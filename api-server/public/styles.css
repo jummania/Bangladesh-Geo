@@ -42,6 +42,9 @@ a{color:var(--green);text-decoration:none}
 .chip:hover{background:rgba(255,255,255,.3)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px;margin-top:34px}
 .stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:14px 8px}
+a.stat{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:background .15s}
+a.stat:hover{background:rgba(255,255,255,.24)}
+a.stat:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .stat b{display:block;font-size:clamp(20px,3vw,28px);line-height:1.1}
 .stat span{font-size:13.5px;opacity:.9}
 .container{max-width:1180px;margin:0 auto;padding:26px clamp(14px,3vw,32px) 60px}

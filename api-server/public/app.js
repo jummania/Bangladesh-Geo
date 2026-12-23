@@ -652,9 +652,16 @@ async function loadStats() {
     const d = await api("");
     const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves","postcodes","thanas"];
     $("stats").innerHTML = order.map(k =>
-      `<div class="stat"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></div>`).join("");
+      `<a class="stat" href="/${k}"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></a>`).join("");
   } catch (e) { $("stats").innerHTML = ""; }
 }
+$("stats").addEventListener("click", e => {
+  const a = e.target.closest("a.stat"); if (!a) return;
+  e.preventDefault();
+  history.pushState(null, "", a.getAttribute("href") + (lang !== "bn" ? "?lang=" + lang : ""));
+  closeDrawerSilent(); applyURL();
+  document.querySelector(".tabs")?.scrollIntoView({ behavior: "smooth" });
+});
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
