@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Sitemap: https://bangladesh-divisions-districts-and.vercel.app/sitemap.xml
+Sitemap: https://bangladeshgeo.vercel.app/sitemap.xml
