@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Bangladesh-Divisions-Districts-and-Upazilas-Information.iml" filepath="$PROJECT_DIR$/.idea/Bangladesh-Divisions-Districts-and-Upazilas-Information.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/full_project.iml" filepath="$PROJECT_DIR$/.idea/full_project.iml" />
     </modules>
   </component>
 </project>
