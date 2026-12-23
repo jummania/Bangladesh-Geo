@@ -1,0 +1,367 @@
+/* Bangladesh Geo UI — API base (change here if the API domain changes) */
+const API_BASE = "/api";
+const REPO_URL = "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information";
+const PAGE = 60;
+
+const I18N = {
+  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর",
+    eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
+    heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
+    searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
+    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", massgravesTitle:"গণকবর ও বধ্যভূমি",
+    footer:"তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS",
+    divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
+    "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
+    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর",
+    population:"জনসংখ্যা", households:"খানা", male:"পুরুষ", female:"নারী", hijra:"হিজড়া",
+    formed:"গঠিত", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
+    results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
+    none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
+    open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
+    source:"উৎস", website:"ওয়েবসাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
+    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে" },
+  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves",
+    eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
+    heroSub:"Division to village — complete administrative data with population, households and location.",
+    searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
+    filterPh:"Filter this list…", loadMore:"Load more", massgravesTitle:"Mass Graves & Killing Fields",
+    footer:"Sources: BBS Census 2022, Geocode & GIS",
+    divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
+    "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
+    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves",
+    population:"Population", households:"Households", male:"Male", female:"Female", hijra:"Hijra",
+    formed:"Formed", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
+    results:"results", total:"Total", showing:"Showing", loading:"Loading…",
+    none:"Nothing found.", error:"Could not load data. Please try again.",
+    open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
+    source:"Source", website:"Website", allDivisions:"All divisions", allCity:"All city corporations",
+    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for" }
+};
+let lang = localStorage.getItem("geo-lang") || "bn";
+const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
+const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
+const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(Number(n).toLocaleString("en-IN")) : Number(n).toLocaleString("en-US"));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
+const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
+const $ = id => document.getElementById(id);
+
+async function api(path) {
+  const res = await fetch(API_BASE + path);
+  if (!res.ok) throw new Error("API " + res.status);
+  return res.json();
+}
+function toast(msg) {
+  const el = $("toast"); el.textContent = msg; el.classList.remove("hidden");
+  setTimeout(() => el.classList.add("hidden"), 4200);
+}
+const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("loading")}</div>`;
+
+function factsHTML(r) {
+  const f = [];
+  if (r.population != null) f.push(`👥 ${t("population")} ${num(r.population)}`);
+  if (r.households != null) f.push(`🏠 ${t("households")} ${num(r.households)}`);
+  if (r.formed_year) f.push(`📅 ${t("formed")} ${num(r.formed_year)}`);
+  if (r.ward) f.push(`${t("ward")}: ${esc(r.ward)}`);
+  if (r.location_text) f.push(`📍 ${esc(r.location_text)}`);
+  return f.length ? `<div class="facts">${f.map(x => `<span>${x}</span>`).join("")}</div>` : "";
+}
+function cardHTML(table, r, clickableLabel) {
+  return `<button class="card" type="button" data-table="${table}" data-id="${r.id}">
+    <span class="badge">${esc(t(table))}</span>
+    <h3>${esc(nameOf(r))}</h3>
+    ${subName(r) ? `<p class="en">${esc(subName(r))}</p>` : ""}
+    ${factsHTML(r)}
+    <div class="go">${clickableLabel || t("detail")}</div>
+  </button>`;
+}
+
+/* ---------- generic paginated list ---------- */
+function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
+  const state = { offset: 0, total: 0, q: "", params: {} };
+  async function load(reset) {
+    if (reset) { state.offset = 0; grid.innerHTML = loadingHTML(); }
+    const p = new URLSearchParams({ limit: PAGE, offset: state.offset, ...state.params });
+    if (state.q) p.set("q", state.q);
+    try {
+      const d = await api(`/${endpoint}?${p}`);
+      state.total = d.total;
+      const html = d.data.map(r => cardHTML(table, r, label)).join("");
+      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
+      else grid.insertAdjacentHTML("beforeend", html);
+      state.offset += d.count;
+      meta.textContent = `${t("total")} ${num(state.total)} · ${t("showing")} ${num(state.offset)}`;
+      more.classList.toggle("hidden", state.offset >= state.total);
+      grid.querySelectorAll(".card").forEach(c => c.onclick = () => onClick(c.dataset.table, +c.dataset.id));
+    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; toast(t("error")); }
+  }
+  more.onclick = () => load(false);
+  return { state, load };
+}
+const debounce = (fn, ms = 350) => { let h; return (...a) => { clearTimeout(h); h = setTimeout(() => fn(...a), ms); }; };
+
+/* ---------- browse hierarchy ---------- */
+const LEVELS = [
+  { table: "divisions", child: "districts", filter: "division_id" },
+  { table: "districts", child: "upazilas", filter: "district_id" },
+  { table: "upazilas", child: "unions", filter: "upazila_id" },
+  { table: "unions", child: "villages", filter: "union_id" },
+  { table: "villages", child: null, filter: null }
+];
+let browseStack = []; // [{level, id, name}]
+const browseList = makeList({
+  grid: $("browseGrid"), more: $("browseMore"), meta: $("browseMeta"),
+  endpoint: "divisions", table: "divisions",
+  onClick: (table, id) => browseOpen(table, id)
+});
+async function browseRender() {
+  const depth = browseStack.length;
+  const level = LEVELS[depth];
+  // breadcrumb
+  let bc = `<button type="button" data-depth="-1" class="${depth === 0 ? "current" : ""}">${t("allDivisions")}</button>`;
+  browseStack.forEach((s, i) => {
+    bc += `<span class="sep">›</span><button type="button" data-depth="${i}" class="${i === depth - 1 ? "current" : ""}">${esc(s.name)}</button>`;
+  });
+  $("breadcrumb").innerHTML = bc;
+  $("breadcrumb").querySelectorAll("button").forEach(b => b.onclick = () => {
+    browseStack = browseStack.slice(0, +b.dataset.depth + 1); browseRender();
+  });
+  $("browseTitle").textContent = depth === 0 ? t("divisions")
+    : `${browseStack[depth - 1].name} — ${t(level.table)}`;
+  // re-point list endpoint/table/label
+  Object.assign(browseList, {});
+  browseList.state.params = depth === 0 ? {} : { [LEVELS[depth - 1].filter]: browseStack[depth - 1].id };
+  browseList.state.q = $("browseFilter").value.trim();
+  // monkey-patch endpoint via closure replacement:
+  await loadBrowse(level);
+}
+async function loadBrowse(level) {
+  const grid = $("browseGrid"), more = $("browseMore"), meta = $("browseMeta");
+  grid.innerHTML = loadingHTML();
+  let offset = 0, total = 0;
+  async function page(reset) {
+    const p = new URLSearchParams({ limit: PAGE, offset, ...browseList.state.params });
+    const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
+    try {
+      const d = await api(`/${level.table}?${p}`);
+      total = d.total;
+      const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
+      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
+      else grid.insertAdjacentHTML("beforeend", html);
+      offset += d.count;
+      meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
+      more.classList.toggle("hidden", offset >= total);
+      grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
+    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
+  }
+  more.onclick = () => page(false);
+  await page(true);
+}
+async function browseOpen(table, id) {
+  const level = LEVELS.find(l => l.table === table);
+  if (!level || !level.child) return showDetail(table, id);
+  try {
+    const d = await api(`/${table}/${id}`);
+    browseStack.push({ level: table, id, name: nameOf(d.data) });
+    $("browseFilter").value = "";
+    browseRender();
+    $("tab-browse").scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) { toast(t("error")); }
+}
+$("browseFilter").addEventListener("input", debounce(() => browseRender()));
+
+/* ---------- city / municipality / mass graves ---------- */
+function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
+  const grid = $(prefix + "Grid"), more = $(prefix + "More"), meta = $(prefix + "Meta");
+  const filter = $(prefix + "Filter"), title = $(prefix + "Title"), crumb = $(prefix + "Crumb");
+  let parent = null, offset = 0, total = 0;
+  async function page(reset) {
+    if (reset) { offset = 0; grid.innerHTML = loadingHTML(); }
+    const table = parent ? childTable : parentTable;
+    const p = new URLSearchParams({ limit: PAGE, offset });
+    if (parent) p.set(filterKey, parent.id);
+    const q = filter.value.trim(); if (q) p.set("q", q);
+    try {
+      const d = await api(`/${table}?${p}`);
+      total = d.total;
+      const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
+      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
+      else grid.insertAdjacentHTML("beforeend", html);
+      offset += d.count;
+      meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
+      more.classList.toggle("hidden", offset >= total);
+      grid.querySelectorAll(".card").forEach(c => c.onclick = async () => {
+        if (!parent) {
+          const dd = await api(`/${parentTable}/${c.dataset.id}`);
+          parent = { id: +c.dataset.id, name: nameOf(dd.data) };
+          filter.value = ""; render();
+        } else showDetail(childTable, +c.dataset.id);
+      });
+    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
+  }
+  function render() {
+    title.textContent = parent ? `${parent.name} — ${t(childTable)}` : t(parentTable);
+    crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
+      (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
+    crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; render(); };
+    page(true);
+  }
+  more.onclick = () => page(false);
+  filter.addEventListener("input", debounce(() => page(true)));
+  return { render, reset: () => { parent = null; render(); } };
+}
+const cityList = drillList("city", "city-corporations", "city-areas", "city_corporation_id", "allCity");
+const muniList = drillList("muni", "municipalities", "municipality-areas", "municipality_id", "allMuni");
+
+let graveOffset = 0, graveTotal = 0;
+async function gravePage(reset) {
+  const grid = $("graveGrid");
+  if (reset) { graveOffset = 0; grid.innerHTML = loadingHTML(); }
+  const p = new URLSearchParams({ limit: PAGE, offset: graveOffset });
+  const q = $("graveFilter").value.trim(); if (q) p.set("q", q);
+  try {
+    const d = await api(`/mass-graves?${p}`);
+    graveTotal = d.total;
+    const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
+    if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
+    else grid.insertAdjacentHTML("beforeend", html);
+    graveOffset += d.count;
+    $("graveMeta").textContent = `${t("total")} ${num(graveTotal)} · ${t("showing")} ${num(graveOffset)}`;
+    $("graveMore").classList.toggle("hidden", graveOffset >= graveTotal);
+    grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
+  } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
+}
+$("graveMore").onclick = () => gravePage(false);
+$("graveFilter").addEventListener("input", debounce(() => gravePage(true)));
+
+/* ---------- detail drawer ---------- */
+async function showDetail(table, id) {
+  const drawer = $("drawer"), body = $("drawerBody");
+  drawer.classList.remove("hidden");
+  body.innerHTML = loadingHTML();
+  try {
+    const d = await api(`/${table}/${id}`);
+    const r = d.data;
+    let html = `<span class="badge">${esc(t(table))}</span><h2>${esc(nameOf(r))}</h2>
+      ${subName(r) ? `<p class="en">${esc(subName(r))}</p>` : ""}`;
+    const kv = [];
+    if (r.population != null) kv.push([t("population"), num(r.population)]);
+    if (r.households != null) kv.push([t("households"), num(r.households)]);
+    if (r.formed_year) kv.push([t("formed"), num(r.formed_year)]);
+    if (r.bbs_code != null) kv.push([t("bbs"), esc(r.bbs_code)]);
+    if (r.ward) kv.push([t("ward"), esc(r.ward)]);
+    if (r.thana_en) kv.push([t("thana"), esc(r.thana_en)]);
+    if (r.mauza_en) kv.push([t("mauza"), esc(r.mauza_en)]);
+    if (r.location_text) kv.push([t("location"), esc(r.location_text)]);
+    if (kv.length) html += `<div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>`;
+    if (r.population_male != null && r.population) {
+      const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
+            h = (r.population_hijra || 0) / r.population * 100;
+      html += `<div class="popbar"><div class="m" style="width:${m}%"></div><div class="f" style="width:${f}%"></div><div class="h" style="width:${h}%"></div></div>
+        <div class="legend"><span>🟢 ${t("male")} ${num(r.population_male)}</span>
+        <span>🔴 ${t("female")} ${num(r.population_female)}</span>
+        ${r.population_hijra ? `<span>🟡 ${t("hijra")} ${num(r.population_hijra)}</span>` : ""}</div>`;
+    }
+    if (r.description) html += `<p class="desc">${esc(r.description)}</p>`;
+    if (r.latitude != null && r.longitude != null) {
+      html += `<p style="color:var(--muted)">📍 ${r.latitude}, ${r.longitude}</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${r.latitude},${r.longitude}">${t("map")} ↗</a>
+        <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${r.latitude}&mlon=${r.longitude}#map=14/${r.latitude}/${r.longitude}">${t("osm")} ↗</a>`;
+    }
+    if (r.subdomain) html += `<a class="btn alt" target="_blank" rel="noopener" href="https://${esc(r.subdomain)}">${t("website")} ↗</a>`;
+    if (r.source_url) html += `<a class="btn alt" target="_blank" rel="noopener" href="${esc(r.source_url)}">${t("source")} ↗</a>`;
+    // drill-down shortcuts
+    const childMap = { divisions:["districts","division_id"], districts:["upazilas","district_id"],
+      upazilas:["unions","upazila_id"], unions:["villages","union_id"],
+      "city-corporations":["city-areas","city_corporation_id"], municipalities:["municipality-areas","municipality_id"] };
+    if (childMap[table]) html += `<div><button class="btn" id="drawerDrill" type="button">${t(childMap[table][0])} ${t("open")}</button></div>`;
+    body.innerHTML = html;
+    const drill = $("drawerDrill");
+    if (drill) drill.onclick = () => {
+      closeDrawer();
+      if (["divisions","districts","upazilas","unions"].includes(table)) {
+        const depth = LEVELS.findIndex(l => l.table === table);
+        browseStack = browseStack.slice(0, depth);
+        browseStack.push({ level: table, id: r.id, name: nameOf(r) });
+        switchTab("browse"); browseRender();
+      } else if (table === "city-corporations") { switchTab("city"); }
+      else if (table === "municipalities") { switchTab("municipality"); }
+    };
+  } catch (e) { body.innerHTML = `<div class="empty">${t("error")}</div>`; }
+}
+function closeDrawer() { $("drawer").classList.add("hidden"); }
+$("drawerClose").onclick = closeDrawer;
+$("drawerBackdrop").onclick = closeDrawer;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
+
+/* ---------- search ---------- */
+async function doSearch(q) {
+  q = q.trim(); if (!q) return;
+  const sec = $("searchSection");
+  sec.classList.remove("hidden");
+  $("searchTitle").textContent = `${t("searchFor")} “${q}”`;
+  $("searchResults").innerHTML = loadingHTML();
+  sec.scrollIntoView({ behavior: "smooth" });
+  try {
+    const d = await api(`/search?q=${encodeURIComponent(q)}&limit=100`);
+    if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
+    const groups = {};
+    d.data.forEach(r => (groups[r.table] ||= []).push(r));
+    $("searchResults").innerHTML =
+      `<p class="meta">${num(d.count)} ${t("results")}</p>` +
+      Object.entries(groups).map(([table, rows]) =>
+        `<h3>${esc(t(table))} (${num(rows.length)})</h3><div class="grid">${rows.map(r => cardHTML(table, r)).join("")}</div>`
+      ).join("");
+    $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () => {
+      const table = c.dataset.table, id = +c.dataset.id;
+      if (LEVELS.some(l => l.table === table && l.child)) {
+        const depth = LEVELS.findIndex(l => l.table === table);
+        browseStack = browseStack.slice(0, depth);
+        api(`/${table}/${id}`).then(dd => {
+          browseStack.push({ level: table, id, name: nameOf(dd.data) });
+          switchTab("browse"); browseRender();
+          $("tab-browse").scrollIntoView({ behavior: "smooth" });
+        });
+      } else showDetail(table, id);
+    });
+  } catch (e) { $("searchResults").innerHTML = `<div class="empty">${t("error")}</div>`; }
+}
+$("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
+document.querySelectorAll(".chip").forEach(c => c.onclick = () => { $("searchInput").value = c.dataset.q; doSearch(c.dataset.q); });
+$("closeSearch").onclick = () => $("searchSection").classList.add("hidden");
+
+/* ---------- tabs / language / stats ---------- */
+function switchTab(name) {
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+  ["browse", "city", "municipality", "massgraves"].forEach(n =>
+    $("tab-" + n).classList.toggle("hidden", n !== name));
+}
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+document.querySelectorAll(".topnav a[href^='#']").forEach(a => a.onclick = e => {
+  e.preventDefault(); switchTab(a.getAttribute("href").slice(1));
+  document.querySelector(".tabs").scrollIntoView({ behavior: "smooth" });
+});
+$("brandHome").onclick = e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+
+async function loadStats() {
+  try {
+    const d = await api("");
+    const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves"];
+    $("stats").innerHTML = order.map(k =>
+      `<div class="stat"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></div>`).join("");
+  } catch (e) { $("stats").innerHTML = ""; }
+}
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
+  $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
+  $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
+  loadStats(); browseRender(); cityList.render(); muniList.render(); gravePage(true);
+}
+$("langToggle").onclick = () => {
+  lang = lang === "bn" ? "en" : "bn";
+  localStorage.setItem("geo-lang", lang);
+  applyLang();
+};
+applyLang();

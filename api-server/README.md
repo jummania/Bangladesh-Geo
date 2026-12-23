@@ -1,7 +1,17 @@
-# Bangladesh Geo API (Vercel)
+# Bangladesh Geo — API + UI (single Vercel project)
 
-Deploy: import this repository in Vercel, set **Root Directory** to `api-server`, Framework Preset: Other.
+One Vercel project, Root Directory: `api-server`, Framework Preset: Other.
 
-Endpoints: `/api`, `/api/divisions`, `/api/districts?division_id=`, `/api/upazilas?district_id=`, `/api/unions?upazila_id=`, `/api/villages?union_id=`, `/api/city-corporations`, `/api/city-areas?city_corporation_id=`, `/api/municipalities?district_id=`, `/api/municipality-areas?municipality_id=`, `/api/special-units`, `/api/mass-graves?district_id=`, `/api/search?q=`
+- `/` — web UI (static files in `public/`)
+- `/api` — API index + counts
+- `/api/divisions`, `/api/districts?division_id=`, `/api/upazilas?district_id=`,
+  `/api/unions?upazila_id=`, `/api/villages?union_id=`
+- `/api/city-corporations`, `/api/city-areas?city_corporation_id=`,
+  `/api/municipalities?district_id=`, `/api/municipality-areas?municipality_id=`
+- `/api/special-units`, `/api/mass-graves?district_id=`
+- `/api/search?q=তালশহর`
+- `/api/<table>/<id>` single item; `limit`/`offset` pagination; CORS open.
 
-Data in `data/` is gzip+base64 bundled for fast cold starts; the open-source JSON/CSV/SQL dataset lives in the repository root `data/` folder.
+Pushing to `main` auto-redeploys the existing Vercel project — no separate
+UI project needed. Data is bundled gzip+base64 in `data/` for fast cold starts;
+the open-source JSON/CSV/SQL dataset lives in `../data/`.
