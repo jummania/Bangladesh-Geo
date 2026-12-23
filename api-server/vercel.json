@@ -11,16 +11,20 @@
     },
     {
       "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)",
-      "destination": "/index.html"
+      "destination": "/api/page?path=$1"
     },
     {
       "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)/:id",
-      "destination": "/index.html"
+      "destination": "/api/page?path=$1/$2"
     }
   ],
   "functions": {
     "api/index.js": {
       "includeFiles": "data/**",
+      "maxDuration": 30
+    },
+    "api/page.js": {
+      "includeFiles": "{data/**,public/index.html}",
       "maxDuration": 30
     }
   },
@@ -35,7 +39,7 @@
       ]
     },
     {
-      "source": "/(robots.txt|sitemap.xml)",
+      "source": "/(robots.txt|sitemap.xml|sitemaps/.*)",
       "headers": [
         {
           "key": "Cache-Control",
