@@ -11,6 +11,7 @@ const TABLES={
  'municipality-areas':{file:'municipality_areas',filters:['municipality_id']},
  'special-units':{file:'special_units',filters:['upazila_id']},
  'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
+ postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
 };
 const cache={};
 function load(name){
@@ -47,7 +48,7 @@ module.exports=async(req,res)=>{
    const results=[];
    for(const [table,cfg] of Object.entries(TABLES)){
      for(const row of load(cfg.file)){
-       const bn=(row.name_bn||'').toLowerCase(),en=(row.name_en||'').toLowerCase();
+       const bn=(row.name_bn||'').toLowerCase(),en=((row.name_en||'')+' '+(row.postcode||'')+' '+(row.upazila_en||'')+' '+(row.district_en||'')).toLowerCase();
        if(bn.includes(term)||en.includes(term)){results.push({table,...row});if(results.length>=limit)break;}
      }
      if(results.length>=limit)break;
@@ -69,7 +70,7 @@ module.exports=async(req,res)=>{
  }
  if(q.q){
    const term=q.q.toLowerCase();
-   filtered=filtered.filter(r=>(r.name_bn||'').toLowerCase().includes(term)||(r.name_en||'').toLowerCase().includes(term));
+   filtered=filtered.filter(r=>(r.name_bn||'').toLowerCase().includes(term)||((r.name_en||'')+' '+(r.postcode||'')+' '+(r.upazila_en||'')+' '+(r.district_en||'')).toLowerCase().includes(term));
  }
  const total=filtered.length;
  const limit=Math.min(parseInt(q.limit)||100,1000);

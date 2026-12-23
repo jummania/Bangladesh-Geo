@@ -1,0 +1,1350 @@
+id,division_id,district_id,upazila_id,name_en,name_bn,upazila_en,district_en,division_en,postcode
+1,5,61,39,Amtali,,Amtali,Barguna,Barishal,8710
+2,5,61,328,Bamna,,Bamna,Barguna,Barishal,8730
+3,5,61,440,Barguna Sadar,,Barguna Sadar,Barguna,Barishal,8700
+4,5,61,440,Nali Bandar,,Barguna Sadar,Barguna,Barishal,8701
+5,5,61,329,Betagi,,Betagi,Barguna,Barishal,8740
+6,5,61,329,Darul Ulam,,Betagi,Barguna,Barishal,8741
+7,5,61,330,Kakchira,,Patharghata,Barguna,Barishal,8721
+8,5,61,330,Patharghata,,Patharghata,Barguna,Barishal,8720
+9,5,11,109,Agailzhara,,Agailzhara,Barishal,Barishal,8240
+10,5,11,109,Gaila,,Agailzhara,Barishal,Barishal,8241
+11,5,11,109,Paisarhat,,Agailzhara,Barishal,Barishal,8242
+12,5,11,110,Babuganj,,Babuganj,Barishal,Barishal,8210
+13,5,11,110,Barisal Cadet,,Babuganj,Barishal,Barishal,8216
+14,5,11,110,Chandpasha,,Babuganj,Barishal,Barishal,8212
+15,5,11,110,Madhabpasha,,Babuganj,Barishal,Barishal,8213
+16,5,11,110,Nizamuddin College,,Babuganj,Barishal,Barishal,8215
+17,5,11,110,Rahamatpur,,Babuganj,Barishal,Barishal,8211
+18,5,11,110,Thakur Mallik,,Babuganj,Barishal,Barishal,8214
+19,5,11,,Barajalia,,Barajalia,Barishal,Barishal,8260
+20,5,11,,Osman Manjil,,Barajalia,Barishal,Barishal,8261
+21,5,11,114,Barisal Sadar,,Barisal Sadar,Barishal,Barishal,8200
+22,5,11,114,Bukhainagar,,Barisal Sadar,Barishal,Barishal,8201
+23,5,11,114,Jaguarhat,,Barisal Sadar,Barishal,Barishal,8206
+24,5,11,114,Kashipur,,Barisal Sadar,Barishal,Barishal,8205
+25,5,11,114,Patang,,Barisal Sadar,Barishal,Barishal,8204
+26,5,11,114,Saheberhat,,Barisal Sadar,Barishal,Barishal,8202
+27,5,11,114,Sugandia,,Barisal Sadar,Barishal,Barishal,8203
+28,5,11,10,Batajor,,Gouranadi,Barishal,Barishal,8233
+29,5,11,10,Gouranadi,,Gouranadi,Barishal,Barishal,8230
+30,5,11,10,Kashemabad,,Gouranadi,Barishal,Barishal,8232
+31,5,11,10,Tarki Bandar,,Gouranadi,Barishal,Barishal,8231
+32,5,11,115,Langutia,,Mahendiganj,Barishal,Barishal,8274
+33,5,11,115,Laskarpur,,Mahendiganj,Barishal,Barishal,8271
+34,5,11,115,Mahendiganj,,Mahendiganj,Barishal,Barishal,8270
+35,5,11,115,Nalgora,,Mahendiganj,Barishal,Barishal,8273
+36,5,11,115,Ulania,,Mahendiganj,Barishal,Barishal,8272
+37,5,11,116,Charkalekhan,,Muladi,Barishal,Barishal,8252
+38,5,11,116,Kazirchar,,Muladi,Barishal,Barishal,8251
+39,5,11,116,Muladi,,Muladi,Barishal,Barishal,8250
+40,5,11,,Charamandi,,Sahebganj,Barishal,Barishal,8281
+41,5,11,,kalaskati,,Sahebganj,Barishal,Barishal,8284
+42,5,11,,Padri Shibpur,,Sahebganj,Barishal,Barishal,8282
+43,5,11,,Sahebganj,,Sahebganj,Barishal,Barishal,8280
+44,5,11,,Shialguni,,Sahebganj,Barishal,Barishal,8283
+45,5,11,117,Dakuarhat,,Uzirpur,Barishal,Barishal,8223
+46,5,11,117,Dhamura,,Uzirpur,Barishal,Barishal,8221
+47,5,11,117,Jugirkanda,,Uzirpur,Barishal,Barishal,8222
+48,5,11,117,Shikarpur,,Uzirpur,Barishal,Barishal,8224
+49,5,11,117,Uzirpur,,Uzirpur,Barishal,Barishal,8220
+50,5,62,441,Bhola Sadar,,Bhola Sadar,Bhola,Barishal,8300
+51,5,62,441,Joynagar,,Bhola Sadar,Bhola,Barishal,8301
+52,5,62,331,Borhanuddin UPO,,Borhanuddin UPO,Bhola,Barishal,8320
+53,5,62,331,Mirzakalu,,Borhanuddin UPO,Bhola,Barishal,8321
+54,5,62,40,Charfashion,,Charfashion,Bhola,Barishal,8340
+55,5,62,40,Dularhat,,Charfashion,Bhola,Barishal,8341
+56,5,62,40,Keramatganj,,Charfashion,Bhola,Barishal,8342
+57,5,62,332,Doulatkhan,,Doulatkhan,Bhola,Barishal,8310
+58,5,62,332,Hajipur,,Doulatkhan,Bhola,Barishal,8311
+59,5,62,,Hajirhat,,Hajirhat,Bhola,Barishal,8360
+60,5,62,,Hatshoshiganj,,Hatshoshiganj,Bhola,Barishal,8350
+61,5,62,333,Daurihat,,Lalmohan UPO,Bhola,Barishal,8331
+62,5,62,333,Gazaria,,Lalmohan UPO,Bhola,Barishal,8332
+63,5,62,333,Lalmohan UPO,,Lalmohan UPO,Bhola,Barishal,8330
+64,5,63,442,Baukathi,,Jhalokathi Sadar,Jhalokati,Barishal,8402
+65,5,63,442,Gabha,,Jhalokathi Sadar,Jhalokati,Barishal,8403
+66,5,63,442,Jhalokathi Sadar,,Jhalokathi Sadar,Jhalokati,Barishal,8400
+67,5,63,442,Nabagram,,Jhalokathi Sadar,Jhalokati,Barishal,8401
+68,5,63,442,Shekherhat,,Jhalokathi Sadar,Jhalokati,Barishal,8404
+69,5,63,453,Amua,,Kathalia,Jhalokati,Barishal,8431
+70,5,63,453,Kathalia,,Kathalia,Jhalokati,Barishal,8430
+71,5,63,453,Niamatee,,Kathalia,Jhalokati,Barishal,8432
+72,5,63,453,Shoulajalia,,Kathalia,Jhalokati,Barishal,8433
+73,5,63,336,Beerkathi,,Nalchhiti,Jhalokati,Barishal,8421
+74,5,63,336,Nalchhiti,,Nalchhiti,Jhalokati,Barishal,8420
+75,5,63,337,Rajapur,,Rajapur,Jhalokati,Barishal,8410
+76,5,18,159,Bagabandar,,Bauphal,Patuakhali,Barishal,8621
+77,5,18,159,Bauphal,,Bauphal,Patuakhali,Barishal,8620
+78,5,18,159,Birpasha,,Bauphal,Patuakhali,Barishal,8622
+79,5,18,159,Kalaia,,Bauphal,Patuakhali,Barishal,8624
+80,5,18,159,Kalishari,,Bauphal,Patuakhali,Barishal,8623
+81,5,18,160,Dashmina,,Dashmina,Patuakhali,Barishal,8630
+82,5,18,164,Galachipa,,Galachipa,Patuakhali,Barishal,8640
+83,5,18,164,Gazipur Bandar,,Galachipa,Patuakhali,Barishal,8641
+84,5,18,,Khepupara,,Khepupara,Patuakhali,Barishal,8650
+85,5,18,,Mahipur,,Khepupara,Patuakhali,Barishal,8651
+86,5,18,163,Dumkee,,Patuakhali Sadar,Patuakhali,Barishal,8602
+87,5,18,163,Moukaran,,Patuakhali Sadar,Patuakhali,Barishal,8601
+88,5,18,163,Patuakhali Sadar,,Patuakhali Sadar,Patuakhali,Barishal,8600
+89,5,18,163,Rahimabad,,Patuakhali Sadar,Patuakhali,Barishal,8603
+90,5,18,,Subidkhali,,Subidkhali,Patuakhali,Barishal,8610
+91,5,64,338,Banaripara,,Banaripara,Pirojpur,Barishal,8530
+92,5,64,338,Chakhar,,Banaripara,Pirojpur,Barishal,8531
+93,5,64,338,Bhandaria,,Bhandaria,Pirojpur,Barishal,8550
+94,5,64,338,Dhaoa,,Bhandaria,Pirojpur,Barishal,8552
+95,5,64,338,Kanudashkathi,,Bhandaria,Pirojpur,Barishal,8551
+96,5,64,339,Jolagati,,kaukhali,Pirojpur,Barishal,8513
+97,5,64,339,Joykul,,kaukhali,Pirojpur,Barishal,8512
+98,5,64,339,Kaukhali,,kaukhali,Pirojpur,Barishal,8510
+99,5,64,339,Keundia,,kaukhali,Pirojpur,Barishal,8511
+100,5,64,41,Betmor Natun Hat,,Mathbaria,Pirojpur,Barishal,8565
+101,5,64,41,Gulishakhali,,Mathbaria,Pirojpur,Barishal,8563
+102,5,64,41,Halta,,Mathbaria,Pirojpur,Barishal,8562
+103,5,64,41,Mathbaria,,Mathbaria,Pirojpur,Barishal,8560
+104,5,64,41,Shilarganj,,Mathbaria,Pirojpur,Barishal,8566
+105,5,64,41,Tiarkhali,,Mathbaria,Pirojpur,Barishal,8564
+106,5,64,41,Tushkhali,,Mathbaria,Pirojpur,Barishal,8561
+107,5,64,340,Nazirpur,,Nazirpur,Pirojpur,Barishal,8540
+108,5,64,340,Sriramkathi,,Nazirpur,Pirojpur,Barishal,8541
+109,5,64,341,Hularhat,,Pirojpur Sadar,Pirojpur,Barishal,8501
+110,5,64,341,Parerhat,,Pirojpur Sadar,Pirojpur,Barishal,8502
+111,5,64,341,Pirojpur Sadar,,Pirojpur Sadar,Pirojpur,Barishal,8500
+112,5,64,,Darus Sunnat,,Swarupkathi,Pirojpur,Barishal,8521
+113,5,64,,Jalabari,,Swarupkathi,Pirojpur,Barishal,8523
+114,5,64,,Kaurikhara,,Swarupkathi,Pirojpur,Barishal,8522
+115,5,64,,Swarupkathi,,Swarupkathi,Pirojpur,Barishal,8520
+116,2,20,172,Alikadam,,Alikadam,Bandarban,Chattogram,4650
+117,2,20,372,Bandarban Sadar,,Bandarban Sadar,Bandarban,Chattogram,4600
+118,2,20,445,Naikhong,,Naikhong,Bandarban,Chattogram,4660
+119,2,20,446,Roanchhari,,Roanchhari,Bandarban,Chattogram,4610
+120,2,20,447,Ruma,,Ruma,Bandarban,Chattogram,4620
+121,2,20,448,Lama,,Thanchi,Bandarban,Chattogram,4641
+122,2,20,448,Thanchi,,Thanchi,Bandarban,Chattogram,4630
+123,2,40,246,Akhaura,,Akhaura,Brahmanbaria,Chattogram,3450
+124,2,40,246,Azampur,,Akhaura,Brahmanbaria,Chattogram,3451
+125,2,40,246,Gangasagar,,Akhaura,Brahmanbaria,Chattogram,3452
+126,2,40,247,Banchharampur,,Banchharampur,Brahmanbaria,Chattogram,3420
+127,2,40,399,Ashuganj,,Brahamanbaria Sadar,Brahmanbaria,Chattogram,3402
+128,2,40,399,Ashuganj Share,,Brahamanbaria Sadar,Brahmanbaria,Chattogram,3403
+129,2,40,399,Brahamanbaria Sadar,,Brahamanbaria Sadar,Brahmanbaria,Chattogram,3400
+130,2,40,399,Poun,,Brahamanbaria Sadar,Brahmanbaria,Chattogram,3404
+131,2,40,399,Talshahar,,Brahamanbaria Sadar,Brahmanbaria,Chattogram,3401
+132,2,40,248,Chandidar,,Kasba,Brahmanbaria,Chattogram,3462
+133,2,40,248,Chargachh,,Kasba,Brahmanbaria,Chattogram,3463
+134,2,40,248,Gopinathpur,,Kasba,Brahmanbaria,Chattogram,3464
+135,2,40,248,Kasba,,Kasba,Brahmanbaria,Chattogram,3460
+136,2,40,248,Kuti,,Kasba,Brahmanbaria,Chattogram,3461
+137,2,40,249,Jibanganj,,Nabinagar,Brahmanbaria,Chattogram,3419
+138,2,40,249,Kaitala,,Nabinagar,Brahmanbaria,Chattogram,3417
+139,2,40,249,Laubfatehpur,,Nabinagar,Brahmanbaria,Chattogram,3411
+140,2,40,249,Nabinagar,,Nabinagar,Brahmanbaria,Chattogram,3410
+141,2,40,249,Rasullabad,,Nabinagar,Brahmanbaria,Chattogram,3412
+142,2,40,249,Ratanpur,,Nabinagar,Brahmanbaria,Chattogram,3414
+143,2,40,249,Salimganj,,Nabinagar,Brahmanbaria,Chattogram,3418
+144,2,40,249,Shahapur,,Nabinagar,Brahmanbaria,Chattogram,3415
+145,2,40,249,Shamgram,,Nabinagar,Brahmanbaria,Chattogram,3413
+146,2,40,250,Fandauk,,Nasirnagar,Brahmanbaria,Chattogram,3441
+147,2,40,250,Nasirnagar,,Nasirnagar,Brahmanbaria,Chattogram,3440
+148,2,40,25,Chandura,,Sarail,Brahmanbaria,Chattogram,3432
+149,2,40,25,Sarial,,Sarail,Brahmanbaria,Chattogram,3430
+150,2,40,25,Shahbajpur,,Sarail,Brahmanbaria,Chattogram,3431
+151,2,41,400,Baburhat,,Chandpur Sadar,Chandpur,Chattogram,3602
+152,2,41,400,Chandpur Sadar,,Chandpur Sadar,Chandpur,Chattogram,3600
+153,2,41,400,Puranbazar,,Chandpur Sadar,Chandpur,Chattogram,3601
+154,2,41,400,Sahatali,,Chandpur Sadar,Chandpur,Chattogram,3603
+155,2,41,26,Chandra,,Faridganj,Chandpur,Chattogram,3651
+156,2,41,26,Faridganj,,Faridganj,Chandpur,Chattogram,3650
+157,2,41,26,Gridkaliandia,,Faridganj,Chandpur,Chattogram,3653
+158,2,41,26,Islampur Shah Isain,,Faridganj,Chandpur,Chattogram,3655
+159,2,41,26,Rampurbazar,,Faridganj,Chandpur,Chattogram,3654
+160,2,41,26,Rupsha,,Faridganj,Chandpur,Chattogram,3652
+161,2,41,251,Bolakhal,,Hajiganj,Chandpur,Chattogram,3611
+162,2,41,251,Hajiganj,,Hajiganj,Chandpur,Chattogram,3610
+163,2,41,401,Gandamara,,Hayemchar,Chandpur,Chattogram,3661
+164,2,41,401,Hayemchar,,Hayemchar,Chandpur,Chattogram,3660
+165,2,41,252,Kachua,,Kachua,Chandpur,Chattogram,3630
+166,2,41,252,Pak Shrirampur,,Kachua,Chandpur,Chattogram,3631
+167,2,41,252,Rahima Nagar,,Kachua,Chandpur,Chattogram,3632
+168,2,41,252,Shachar,,Kachua,Chandpur,Chattogram,3633
+169,2,41,,Kalipur,,Matlobganj,Chandpur,Chattogram,3642
+170,2,41,,Matlobganj,,Matlobganj,Chandpur,Chattogram,3640
+171,2,41,,Mohanpur,,Matlobganj,Chandpur,Chattogram,3641
+172,2,41,253,Chotoshi,,Shahrasti,Chandpur,Chattogram,3623
+173,2,41,253,Islamia Madrasha,,Shahrasti,Chandpur,Chattogram,3624
+174,2,41,253,Khilabazar,,Shahrasti,Chandpur,Chattogram,3621
+175,2,41,253,Pashchim Kherihar Al,,Shahrasti,Chandpur,Chattogram,3622
+176,2,41,253,Shahrasti,,Shahrasti,Chandpur,Chattogram,3620
+177,2,1,5,Anowara,,Anawara,Chattogram,Chattogram,4376
+178,2,1,5,Battali,,Anawara,Chattogram,Chattogram,4378
+179,2,1,5,Paroikora,,Anawara,Chattogram,Chattogram,4377
+180,2,1,43,Boalkhali,,Boalkhali,Chattogram,Chattogram,4366
+181,2,1,43,Charandwip,,Boalkhali,Chattogram,Chattogram,4369
+182,2,1,43,Iqbal Park,,Boalkhali,Chattogram,Chattogram,4365
+183,2,1,43,Kadurkhal,,Boalkhali,Chattogram,Chattogram,4368
+184,2,1,43,Kanungopara,,Boalkhali,Chattogram,Chattogram,4363
+185,2,1,43,Sakpura,,Boalkhali,Chattogram,Chattogram,4367
+186,2,1,43,Saroatoli,,Boalkhali,Chattogram,Chattogram,4364
+187,2,1,,Al- Amin Baria Madra,,Chittagong Sadar,Chattogram,Chattogram,4221
+188,2,1,,Amin Jute Mills,,Chittagong Sadar,Chattogram,Chattogram,4211
+189,2,1,,Anandabazar,,Chittagong Sadar,Chattogram,Chattogram,4215
+190,2,1,,Bayezid Bostami,,Chittagong Sadar,Chattogram,Chattogram,4210
+191,2,1,,Chandgaon,,Chittagong Sadar,Chattogram,Chattogram,4212
+192,2,1,,Chawkbazar,,Chittagong Sadar,Chattogram,Chattogram,4203
+193,2,1,,Chitt. Cantonment,,Chittagong Sadar,Chattogram,Chattogram,4220
+194,2,1,,Chitt. Customs Acca,,Chittagong Sadar,Chattogram,Chattogram,4219
+195,2,1,,Chitt. Politechnic In,,Chittagong Sadar,Chattogram,Chattogram,4209
+196,2,1,,Chitt. Sailers Colon,,Chittagong Sadar,Chattogram,Chattogram,4218
+197,2,1,,Chittagong Airport,,Chittagong Sadar,Chattogram,Chattogram,4205
+198,2,1,,Chittagong Bandar,,Chittagong Sadar,Chattogram,Chattogram,4100
+199,2,1,,Chittagong GPO,,Chittagong Sadar,Chattogram,Chattogram,4000
+200,2,1,,Export Processing,,Chittagong Sadar,Chattogram,Chattogram,4223
+201,2,1,,Firozshah,,Chittagong Sadar,Chattogram,Chattogram,4207
+202,2,1,,Halishahar,,Chittagong Sadar,Chattogram,Chattogram,4216
+203,2,1,,Halishshar,,Chittagong Sadar,Chattogram,Chattogram,4225
+204,2,1,,Jalalabad,,Chittagong Sadar,Chattogram,Chattogram,4214
+205,2,1,,Jaldia Merine Accade,,Chittagong Sadar,Chattogram,Chattogram,4206
+206,2,1,,Middle Patenga,,Chittagong Sadar,Chattogram,Chattogram,4222
+207,2,1,,Mohard,,Chittagong Sadar,Chattogram,Chattogram,4208
+208,2,1,,North Halishahar,,Chittagong Sadar,Chattogram,Chattogram,4226
+209,2,1,,North Katuli,,Chittagong Sadar,Chattogram,Chattogram,4217
+210,2,1,,Pahartoli,,Chittagong Sadar,Chattogram,Chattogram,4202
+211,2,1,,Patenga,,Chittagong Sadar,Chattogram,Chattogram,4204
+212,2,1,,Rampura TSO,,Chittagong Sadar,Chattogram,Chattogram,4224
+213,2,1,,Wazedia,,Chittagong Sadar,Chattogram,Chattogram,4213
+214,2,1,,Barma,,East Joara,Chattogram,Chattogram,4383
+215,2,1,,Dohazari,,East Joara,Chattogram,Chattogram,4382
+216,2,1,,East Joara,,East Joara,Chattogram,Chattogram,4380
+217,2,1,,Gachbaria,,East Joara,Chattogram,Chattogram,4381
+218,2,1,1,Bhandar Sharif,,Fatikchhari,Chattogram,Chattogram,4352
+219,2,1,1,Fatikchhari,,Fatikchhari,Chattogram,Chattogram,4350
+220,2,1,1,Harualchhari,,Fatikchhari,Chattogram,Chattogram,4354
+221,2,1,1,Najirhat,,Fatikchhari,Chattogram,Chattogram,4353
+222,2,1,1,Nanupur,,Fatikchhari,Chattogram,Chattogram,4351
+223,2,1,1,Narayanhat,,Fatikchhari,Chattogram,Chattogram,4355
+224,2,1,45,Chitt.University,,Hathazari,Chattogram,Chattogram,4331
+225,2,1,45,Fatahabad,,Hathazari,Chattogram,Chattogram,4335
+226,2,1,45,Gorduara,,Hathazari,Chattogram,Chattogram,4332
+227,2,1,45,Hathazari,,Hathazari,Chattogram,Chattogram,4330
+228,2,1,45,Katirhat,,Hathazari,Chattogram,Chattogram,4333
+229,2,1,45,Madrasa,,Hathazari,Chattogram,Chattogram,4339
+230,2,1,45,Mirzapur,,Hathazari,Chattogram,Chattogram,4334
+231,2,1,45,Nuralibari,,Hathazari,Chattogram,Chattogram,4337
+232,2,1,45,Yunus Nagar,,Hathazari,Chattogram,Chattogram,4338
+233,2,1,,Banigram,,Jaldi,Chattogram,Chattogram,4393
+234,2,1,,Gunagari,,Jaldi,Chattogram,Chattogram,4392
+235,2,1,,Jaldi,,Jaldi,Chattogram,Chattogram,4390
+236,2,1,,Khan Bahadur,,Jaldi,Chattogram,Chattogram,4391
+237,2,1,46,Chunti,,Lohagara,Chattogram,Chattogram,4398
+238,2,1,46,Lohagara,,Lohagara,Chattogram,Chattogram,4396
+239,2,1,46,Padua,,Lohagara,Chattogram,Chattogram,4397
+240,2,1,47,Abutorab,,Mirsharai,Chattogram,Chattogram,4321
+241,2,1,47,Azampur,,Mirsharai,Chattogram,Chattogram,4325
+242,2,1,47,Bharawazhat,,Mirsharai,Chattogram,Chattogram,4323
+243,2,1,47,Darrogahat,,Mirsharai,Chattogram,Chattogram,4322
+244,2,1,47,Joarganj,,Mirsharai,Chattogram,Chattogram,4324
+245,2,1,47,Korerhat,,Mirsharai,Chattogram,Chattogram,4327
+246,2,1,47,Mirsharai,,Mirsharai,Chattogram,Chattogram,4320
+247,2,1,47,Mohazanhat,,Mirsharai,Chattogram,Chattogram,4328
+248,2,1,48,Budhpara,,Patiya,Chattogram,Chattogram,4371
+249,2,1,48,Patiya Head Office,,Patiya,Chattogram,Chattogram,4370
+250,2,1,49,Dhamair,,Rangunia,Chattogram,Chattogram,4361
+251,2,1,49,Rangunia,,Rangunia,Chattogram,Chattogram,4360
+252,2,1,343,B.I.T Post Office,,Rouzan,Chattogram,Chattogram,4349
+253,2,1,343,Beenajuri,,Rouzan,Chattogram,Chattogram,4341
+254,2,1,343,Dewanpur,,Rouzan,Chattogram,Chattogram,4347
+255,2,1,343,Fatepur,,Rouzan,Chattogram,Chattogram,4345
+256,2,1,343,Gahira,,Rouzan,Chattogram,Chattogram,4343
+257,2,1,343,Guzra Noapara,,Rouzan,Chattogram,Chattogram,4346
+258,2,1,343,jagannath Hat,,Rouzan,Chattogram,Chattogram,4344
+259,2,1,343,Kundeshwari,,Rouzan,Chattogram,Chattogram,4342
+260,2,1,343,Mohamuni,,Rouzan,Chattogram,Chattogram,4348
+261,2,1,343,Rouzan,,Rouzan,Chattogram,Chattogram,4340
+262,2,1,344,Sandwip,,Sandwip,Chattogram,Chattogram,4300
+263,2,1,344,Shiberhat,,Sandwip,Chattogram,Chattogram,4301
+264,2,1,344,Urirchar,,Sandwip,Chattogram,Chattogram,4302
+265,2,1,50,Baitul Ijjat,,Satkania,Chattogram,Chattogram,4387
+266,2,1,50,Bazalia,,Satkania,Chattogram,Chattogram,4388
+267,2,1,50,Satkania,,Satkania,Chattogram,Chattogram,4386
+268,2,1,51,Barabkunda,,Sitakunda,Chattogram,Chattogram,4312
+269,2,1,51,Baroidhala,,Sitakunda,Chattogram,Chattogram,4311
+270,2,1,51,Bawashbaria,,Sitakunda,Chattogram,Chattogram,4313
+271,2,1,51,Bhatiari,,Sitakunda,Chattogram,Chattogram,4315
+272,2,1,51,Fouzdarhat,,Sitakunda,Chattogram,Chattogram,4316
+273,2,1,51,Jafrabad,,Sitakunda,Chattogram,Chattogram,4317
+274,2,1,51,Kumira,,Sitakunda,Chattogram,Chattogram,4314
+275,2,1,51,Sitakunda,,Sitakunda,Chattogram,Chattogram,4310
+276,2,10,99,Barura,,Barura,Cumilla,Chattogram,3560
+277,2,10,99,Murdafarganj,,Barura,Cumilla,Chattogram,3562
+278,2,10,99,Poyalgachha,,Barura,Cumilla,Chattogram,3561
+279,2,10,100,Brahmanpara,,Brahmanpara,Cumilla,Chattogram,3526
+280,2,10,101,Burichang,,Burichang,Cumilla,Chattogram,3520
+281,2,10,101,Maynamoti bazar,,Burichang,Cumilla,Chattogram,3521
+282,2,10,102,Chandia,,Chandina,Cumilla,Chattogram,3510
+283,2,10,102,Madhaiabazar,,Chandina,Cumilla,Chattogram,3511
+284,2,10,103,Batisa,,Chouddagram,Cumilla,Chattogram,3551
+285,2,10,103,Chiora,,Chouddagram,Cumilla,Chattogram,3552
+286,2,10,103,Chouddagram,,Chouddagram,Cumilla,Chattogram,3550
+287,2,10,,Comilla Contoment,,Comilla Sadar,Cumilla,Chattogram,3501
+288,2,10,,Comilla Sadar,,Comilla Sadar,Cumilla,Chattogram,3500
+289,2,10,,Courtbari,,Comilla Sadar,Cumilla,Chattogram,3503
+290,2,10,,Halimanagar,,Comilla Sadar,Cumilla,Chattogram,3502
+291,2,10,,Suaganj,,Comilla Sadar,Cumilla,Chattogram,3504
+292,2,10,104,Dashpara,,Daudkandi,Cumilla,Chattogram,3518
+293,2,10,104,Daudkandi,,Daudkandi,Cumilla,Chattogram,3516
+294,2,10,104,Eliotganj,,Daudkandi,Cumilla,Chattogram,3519
+295,2,10,104,Gouripur,,Daudkandi,Cumilla,Chattogram,3517
+296,2,10,,Barashalghar,,Davidhar,Cumilla,Chattogram,3532
+297,2,10,,Davidhar,,Davidhar,Cumilla,Chattogram,3530
+298,2,10,,Dhamtee,,Davidhar,Cumilla,Chattogram,3533
+299,2,10,,Gangamandal,,Davidhar,Cumilla,Chattogram,3531
+300,2,10,366,Homna,,Homna,Cumilla,Chattogram,3546
+301,2,10,106,Bipulasar,,Laksam,Cumilla,Chattogram,3572
+302,2,10,106,Laksam,,Laksam,Cumilla,Chattogram,3570
+303,2,10,106,Lakshamanpur,,Laksam,Cumilla,Chattogram,3571
+304,2,10,108,Chhariabazar,,Langalkot,Cumilla,Chattogram,3582
+305,2,10,108,Dhalua,,Langalkot,Cumilla,Chattogram,3581
+306,2,10,108,Gunabati,,Langalkot,Cumilla,Chattogram,3583
+307,2,10,108,Langalkot,,Langalkot,Cumilla,Chattogram,3580
+308,2,10,107,Bangra,,Muradnagar,Cumilla,Chattogram,3543
+309,2,10,107,Companyganj,,Muradnagar,Cumilla,Chattogram,3542
+310,2,10,107,Muradnagar,,Muradnagar,Cumilla,Chattogram,3540
+311,2,10,107,Pantibazar,,Muradnagar,Cumilla,Chattogram,3545
+312,2,10,107,Ramchandarpur,,Muradnagar,Cumilla,Chattogram,3541
+313,2,10,107,Sonakanda,,Muradnagar,Cumilla,Chattogram,3544
+314,2,42,,Badarkali,,Chiringga,Cox's Bazar,Chattogram,4742
+315,2,42,,Chiringga,,Chiringga,Cox's Bazar,Chattogram,4740
+316,2,42,,Chiringga S.O,,Chiringga,Cox's Bazar,Chattogram,4741
+317,2,42,,Malumghat,,Chiringga,Cox's Bazar,Chattogram,4743
+318,2,42,255,Coxs Bazar Sadar,,Coxs Bazar Sadar,Cox's Bazar,Chattogram,4700
+319,2,42,255,Eidga,,Coxs Bazar Sadar,Cox's Bazar,Chattogram,4702
+320,2,42,255,Zhilanja,,Coxs Bazar Sadar,Cox's Bazar,Chattogram,4701
+321,2,42,,Gorakghat,,Gorakghat,Cox's Bazar,Chattogram,4710
+322,2,42,256,Kutubdia,,Kutubdia,Cox's Bazar,Chattogram,4720
+323,2,42,258,Ramu,,Ramu,Cox's Bazar,Chattogram,4730
+324,2,42,259,Hnila,,Teknaf,Cox's Bazar,Chattogram,4761
+325,2,42,259,St.Martin,,Teknaf,Cox's Bazar,Chattogram,4762
+326,2,42,259,Teknaf,,Teknaf,Cox's Bazar,Chattogram,4760
+327,2,42,260,Ukhia,,Ukhia,Cox's Bazar,Chattogram,4750
+328,2,43,261,Chhagalnaia,,Chhagalnaia,Feni,Chattogram,3910
+329,2,43,261,Daraga Hat,,Chhagalnaia,Feni,Chattogram,3912
+330,2,43,261,Maharajganj,,Chhagalnaia,Feni,Chattogram,3911
+331,2,43,261,Puabashimulia,,Chhagalnaia,Feni,Chattogram,3913
+332,2,43,262,Chhilonia,,Dagonbhuia,Feni,Chattogram,3922
+333,2,43,262,Dagondhuia,,Dagonbhuia,Feni,Chattogram,3920
+334,2,43,262,Dudmukha,,Dagonbhuia,Feni,Chattogram,3921
+335,2,43,262,Rajapur,,Dagonbhuia,Feni,Chattogram,3923
+336,2,43,402,Fazilpur,,Feni Sadar,Feni,Chattogram,3901
+337,2,43,402,Feni Sadar,,Feni Sadar,Feni,Chattogram,3900
+338,2,43,402,Laskarhat,,Feni Sadar,Feni,Chattogram,3903
+339,2,43,402,Sharshadie,,Feni Sadar,Feni,Chattogram,3902
+340,2,43,263,Fulgazi,,Pashurampur,Feni,Chattogram,3942
+341,2,43,263,Munshirhat,,Pashurampur,Feni,Chattogram,3943
+342,2,43,263,Pashurampur,,Pashurampur,Feni,Chattogram,3940
+343,2,43,263,Shuarbazar,,Pashurampur,Feni,Chattogram,3941
+344,2,43,264,Ahmadpur,,Sonagazi,Feni,Chattogram,3932
+345,2,43,264,Kazirhat,,Sonagazi,Feni,Chattogram,3933
+346,2,43,264,Motiganj,,Sonagazi,Feni,Chattogram,3931
+347,2,43,264,Sonagazi,,Sonagazi,Feni,Chattogram,3930
+348,2,21,373,Diginala,,Diginala,Khagrachari,Chattogram,4420
+349,2,21,374,Khagrachari Sadar,,Khagrachari Sadar,Khagrachari,Chattogram,4400
+350,2,21,174,Laxmichhari,,Laxmichhari,Khagrachari,Chattogram,4470
+351,2,21,13,Mahalchhari,,Mahalchhari,Khagrachari,Chattogram,4430
+352,2,21,173,Manikchhari,,Manikchhari,Khagrachari,Chattogram,4460
+353,2,21,175,Matiranga,,Matiranga,Khagrachari,Chattogram,4450
+354,2,21,375,Panchhari,,Panchhari,Khagrachari,Chattogram,4410
+355,2,21,,Ramghar Head Office,,Ramghar Head Office,Khagrachari,Chattogram,4440
+356,2,44,,Char Alexgander,,Char Alexgander,Lakshmipur,Chattogram,3730
+357,2,44,,Hajirghat,,Char Alexgander,Lakshmipur,Chattogram,3731
+358,2,44,,Ramgatirhat,,Char Alexgander,Lakshmipur,Chattogram,3732
+359,2,44,403,Amani Lakshimpur,,Lakshimpur Sadar,Lakshmipur,Chattogram,3709
+360,2,44,403,Bhabaniganj,,Lakshimpur Sadar,Lakshmipur,Chattogram,3702
+361,2,44,403,Chandraganj,,Lakshimpur Sadar,Lakshmipur,Chattogram,3708
+362,2,44,403,Choupalli,,Lakshimpur Sadar,Lakshmipur,Chattogram,3707
+363,2,44,403,Dalal Bazar,,Lakshimpur Sadar,Lakshmipur,Chattogram,3701
+364,2,44,403,Duttapara,,Lakshimpur Sadar,Lakshmipur,Chattogram,3706
+365,2,44,403,Keramatganj,,Lakshimpur Sadar,Lakshmipur,Chattogram,3704
+366,2,44,403,Lakshimpur Sadar,,Lakshimpur Sadar,Lakshmipur,Chattogram,3700
+367,2,44,403,Mandari,,Lakshimpur Sadar,Lakshmipur,Chattogram,3703
+368,2,44,403,Rupchara,,Lakshimpur Sadar,Lakshmipur,Chattogram,3705
+369,2,44,266,Alipur,,Ramganj,Lakshmipur,Chattogram,3721
+370,2,44,266,Dolta,,Ramganj,Lakshmipur,Chattogram,3725
+371,2,44,266,Kanchanpur,,Ramganj,Lakshmipur,Chattogram,3723
+372,2,44,266,Naagmud,,Ramganj,Lakshmipur,Chattogram,3724
+373,2,44,266,Panpara,,Ramganj,Lakshmipur,Chattogram,3722
+374,2,44,266,Ramganj,,Ramganj,Lakshmipur,Chattogram,3720
+375,2,44,265,Bhuabari,,Raypur,Lakshmipur,Chattogram,3714
+376,2,44,265,Haydarganj,,Raypur,Lakshmipur,Chattogram,3713
+377,2,44,265,Nagerdighirpar,,Raypur,Lakshmipur,Chattogram,3712
+378,2,44,265,Rakhallia,,Raypur,Lakshmipur,Chattogram,3711
+379,2,44,265,Raypur,,Raypur,Lakshmipur,Chattogram,3710
+380,2,12,,Basur Hat,,Basurhat,Noakhali,Chattogram,3850
+381,2,12,,Charhajari,,Basurhat,Noakhali,Chattogram,3851
+382,2,12,118,Alaiarpur,,Begumganj,Noakhali,Chattogram,3831
+383,2,12,118,Amisha Para,,Begumganj,Noakhali,Chattogram,3847
+384,2,12,118,Banglabazar,,Begumganj,Noakhali,Chattogram,3822
+385,2,12,118,Bazra,,Begumganj,Noakhali,Chattogram,3824
+386,2,12,118,Begumganj,,Begumganj,Noakhali,Chattogram,3820
+387,2,12,118,Bhabani Jibanpur,,Begumganj,Noakhali,Chattogram,3837
+388,2,12,118,Choumohani,,Begumganj,Noakhali,Chattogram,3821
+389,2,12,118,Dauti,,Begumganj,Noakhali,Chattogram,3843
+390,2,12,118,Durgapur,,Begumganj,Noakhali,Chattogram,3848
+391,2,12,118,Gopalpur,,Begumganj,Noakhali,Chattogram,3828
+392,2,12,118,Jamidar Hat,,Begumganj,Noakhali,Chattogram,3825
+393,2,12,118,Joyag,,Begumganj,Noakhali,Chattogram,3844
+394,2,12,118,Joynarayanpur,,Begumganj,Noakhali,Chattogram,3829
+395,2,12,118,Khalafat Bazar,,Begumganj,Noakhali,Chattogram,3833
+396,2,12,118,Khalishpur,,Begumganj,Noakhali,Chattogram,3842
+397,2,12,118,Maheshganj,,Begumganj,Noakhali,Chattogram,3838
+398,2,12,118,Mir Owarishpur,,Begumganj,Noakhali,Chattogram,3823
+399,2,12,118,Nadona,,Begumganj,Noakhali,Chattogram,3839
+400,2,12,118,Nandiapara,,Begumganj,Noakhali,Chattogram,3841
+401,2,12,118,Oachhekpur,,Begumganj,Noakhali,Chattogram,3835
+402,2,12,118,Rajganj,,Begumganj,Noakhali,Chattogram,3834
+403,2,12,118,Sonaimuri,,Begumganj,Noakhali,Chattogram,3827
+404,2,12,118,Tangirpar,,Begumganj,Noakhali,Chattogram,3832
+405,2,12,118,Thanar Hat,,Begumganj,Noakhali,Chattogram,3845
+406,2,12,119,Bansa Bazar,,Chatkhil,Noakhali,Chattogram,3879
+407,2,12,119,Bodalcourt,,Chatkhil,Noakhali,Chattogram,3873
+408,2,12,119,Chatkhil,,Chatkhil,Noakhali,Chattogram,3870
+409,2,12,119,Dosh Gharia,,Chatkhil,Noakhali,Chattogram,3878
+410,2,12,119,Karihati,,Chatkhil,Noakhali,Chattogram,3877
+411,2,12,119,Khilpara,,Chatkhil,Noakhali,Chattogram,3872
+412,2,12,119,Palla,,Chatkhil,Noakhali,Chattogram,3871
+413,2,12,119,Rezzakpur,,Chatkhil,Noakhali,Chattogram,3874
+414,2,12,119,Sahapur,,Chatkhil,Noakhali,Chattogram,3881
+415,2,12,119,Sampara,,Chatkhil,Noakhali,Chattogram,3882
+416,2,12,119,Shingbahura,,Chatkhil,Noakhali,Chattogram,3883
+417,2,12,119,Solla,,Chatkhil,Noakhali,Chattogram,3875
+418,2,12,121,Afazia,,Hatiya,Noakhali,Chattogram,3891
+419,2,12,121,Hatiya,,Hatiya,Noakhali,Chattogram,3890
+420,2,12,121,Tamoraddi,,Hatiya,Noakhali,Chattogram,3892
+421,2,12,367,Chaprashir Hat,,Noakhali Sadar,Noakhali,Chattogram,3811
+422,2,12,367,Char Jabbar,,Noakhali Sadar,Noakhali,Chattogram,3812
+423,2,12,367,Charam Tua,,Noakhali Sadar,Noakhali,Chattogram,3809
+424,2,12,367,Din Monir Hat,,Noakhali Sadar,Noakhali,Chattogram,3803
+425,2,12,367,Kabirhat,,Noakhali Sadar,Noakhali,Chattogram,3807
+426,2,12,367,Khalifar Hat,,Noakhali Sadar,Noakhali,Chattogram,3808
+427,2,12,367,Mriddarhat,,Noakhali Sadar,Noakhali,Chattogram,3806
+428,2,12,367,Noakhali College,,Noakhali Sadar,Noakhali,Chattogram,3801
+429,2,12,367,Noakhali Sadar,,Noakhali Sadar,Noakhali,Chattogram,3800
+430,2,12,367,Pak Kishoreganj,,Noakhali Sadar,Noakhali,Chattogram,3804
+431,2,12,367,Sonapur,,Noakhali Sadar,Noakhali,Chattogram,3802
+432,2,12,122,Beezbag,,Senbag,Noakhali,Chattogram,3862
+433,2,12,122,Chatarpaia,,Senbag,Noakhali,Chattogram,3864
+434,2,12,122,Kallyandi,,Senbag,Noakhali,Chattogram,3861
+435,2,12,122,Kankirhat,,Senbag,Noakhali,Chattogram,3863
+436,2,12,122,Senbag,,Senbag,Noakhali,Chattogram,3860
+437,2,12,122,T.P. Lamua,,Senbag,Noakhali,Chattogram,3865
+438,2,22,178,Barakal,,Barakal,Rangamati,Chattogram,4570
+439,2,22,184,Bilaichhari,,Bilaichhari,Rangamati,Chattogram,4550
+440,2,22,180,Jarachhari,,Jarachhari,Rangamati,Chattogram,4560
+441,2,22,,Betbunia,,Kalampati,Rangamati,Chattogram,4511
+442,2,22,,Kalampati,,Kalampati,Rangamati,Chattogram,4510
+443,2,22,179,Chandraghona,,kaptai,Rangamati,Chattogram,4531
+444,2,22,179,Kaptai,,kaptai,Rangamati,Chattogram,4530
+445,2,22,179,Kaptai Nuton Bazar,,kaptai,Rangamati,Chattogram,4533
+446,2,22,179,Kaptai Project,,kaptai,Rangamati,Chattogram,4532
+447,2,22,,Longachh,,Longachh,Rangamati,Chattogram,4580
+448,2,22,,Marishya,,Marishya,Rangamati,Chattogram,4590
+449,2,22,181,Nanichhar,,Naniachhar,Rangamati,Chattogram,4520
+450,2,22,183,Rajsthali,,Rajsthali,Rangamati,Chattogram,4540
+451,2,22,182,Rangamati Sadar,,Rangamati Sadar,Rangamati,Chattogram,4500
+452,1,3,,Demra,,Demra,Dhaka,Dhaka,1360
+453,1,3,,Matuail,,Demra,Dhaka,Dhaka,1362
+454,1,3,,Sarulia,,Demra,Dhaka,Dhaka,1361
+455,1,3,,Dhaka CantonmentTSO,,Dhaka Cantt.,Dhaka,Dhaka,1206
+456,1,3,443,Dhamrai,,Dhamrai,Dhaka,Dhaka,1350
+457,1,3,443,Kamalpur,,Dhamrai,Dhaka,Dhaka,1351
+458,1,3,,Jigatala TSO,,Dhanmondi,Dhaka,Dhaka,1209
+459,1,3,,Banani TSO,,Gulshan,Dhaka,Dhaka,1213
+460,1,3,,Gulshan Model Town,,Gulshan,Dhaka,Dhaka,1212
+461,1,3,,Dhania TSO,,Jatrabari,Dhaka,Dhaka,1232
+462,1,3,,Joypara,,Joypara,Dhaka,Dhaka,1330
+463,1,3,,Narisha,,Joypara,Dhaka,Dhaka,1332
+464,1,3,,Palamganj,,Joypara,Dhaka,Dhaka,1331
+465,1,3,57,Ati,,Keraniganj,Dhaka,Dhaka,1312
+466,1,3,57,Dhaka Jute Mills,,Keraniganj,Dhaka,Dhaka,1311
+467,1,3,57,Kalatia,,Keraniganj,Dhaka,Dhaka,1313
+468,1,3,57,Keraniganj,,Keraniganj,Dhaka,Dhaka,1310
+469,1,3,,KhilgaonTSO,,Khilgaon,Dhaka,Dhaka,1219
+470,1,3,,KhilkhetTSO,,Khilkhet,Dhaka,Dhaka,1229
+471,1,3,,Posta TSO,,Lalbag,Dhaka,Dhaka,1211
+472,1,3,,Mirpur TSO,,Mirpur,Dhaka,Dhaka,1216
+473,1,3,,Mohammadpur Housing,,Mohammadpur,Dhaka,Dhaka,1207
+474,1,3,,Sangsad BhabanTSO,,Mohammadpur,Dhaka,Dhaka,1225
+475,1,3,,BangabhabanTSO,,Motijheel,Dhaka,Dhaka,1222
+476,1,3,,DilkushaTSO,,Motijheel,Dhaka,Dhaka,1223
+477,1,3,58,Agla,,Nawabganj,Dhaka,Dhaka,1323
+478,1,3,58,Churain,,Nawabganj,Dhaka,Dhaka,1325
+479,1,3,58,Daudpur,,Nawabganj,Dhaka,Dhaka,1322
+480,1,3,58,Hasnabad,,Nawabganj,Dhaka,Dhaka,1321
+481,1,3,58,Khalpar,,Nawabganj,Dhaka,Dhaka,1324
+482,1,3,58,Nawabganj,,Nawabganj,Dhaka,Dhaka,1320
+483,1,3,,New Market TSO,,New market,Dhaka,Dhaka,1205
+484,1,3,,Dhaka GPO,,Palton,Dhaka,Dhaka,1000
+485,1,3,,Shantinagr TSO,,Ramna,Dhaka,Dhaka,1217
+486,1,3,,Basabo TSO,,Sabujbag,Dhaka,Dhaka,1214
+487,1,3,59,Amin Bazar,,Savar,Dhaka,Dhaka,1348
+488,1,3,59,Dairy Farm,,Savar,Dhaka,Dhaka,1341
+489,1,3,59,EPZ,,Savar,Dhaka,Dhaka,1349
+490,1,3,59,Jahangirnagar Univer,,Savar,Dhaka,Dhaka,1342
+491,1,3,59,Kashem Cotton Mills,,Savar,Dhaka,Dhaka,1346
+492,1,3,59,Rajphulbaria,,Savar,Dhaka,Dhaka,1347
+493,1,3,59,Savar,,Savar,Dhaka,Dhaka,1340
+494,1,3,59,Savar Canttonment,,Savar,Dhaka,Dhaka,1344
+495,1,3,59,Saver P.A.T.C,,Savar,Dhaka,Dhaka,1343
+496,1,3,59,Shimulia,,Savar,Dhaka,Dhaka,1345
+497,1,3,,Dhaka Sadar HO,,Sutrapur,Dhaka,Dhaka,1100
+498,1,3,,Gendaria TSO,,Sutrapur,Dhaka,Dhaka,1204
+499,1,3,,Wari TSO,,Sutrapur,Dhaka,Dhaka,1203
+500,1,3,,Tejgaon TSO,,Tejgaon,Dhaka,Dhaka,1215
+501,1,3,,Dhaka Politechnic,,Tejgaon Industrial Area,Dhaka,Dhaka,1208
+502,1,3,,Uttara Model TwonTSO,,Uttara,Dhaka,Dhaka,1230
+503,1,7,355,Alfadanga,,Alfadanga,Faridpur,Dhaka,7870
+504,1,7,79,Bhanga,,Bhanga,Faridpur,Dhaka,7830
+505,1,7,80,Boalmari,,Boalmari,Faridpur,Dhaka,7860
+506,1,7,80,Rupatpat,,Boalmari,Faridpur,Dhaka,7861
+507,1,7,81,Charbadrashan,,Charbhadrasan,Faridpur,Dhaka,7810
+508,1,7,82,Ambikapur,,Faridpur Sadar,Faridpur,Dhaka,7802
+509,1,7,82,Baitulaman Politecni,,Faridpur Sadar,Faridpur,Dhaka,7803
+510,1,7,82,Faridpursadar,,Faridpur Sadar,Faridpur,Dhaka,7800
+511,1,7,82,Kanaipur,,Faridpur Sadar,Faridpur,Dhaka,7801
+512,1,7,83,Kamarkali,,Madukhali,Faridpur,Dhaka,7851
+513,1,7,83,Madukhali,,Madukhali,Faridpur,Dhaka,7850
+514,1,7,356,Nagarkanda,,Nagarkanda,Faridpur,Dhaka,7840
+515,1,7,356,Talma,,Nagarkanda,Faridpur,Dhaka,7841
+516,1,7,357,Bishwa jaker Manjil,,Sadarpur,Faridpur,Dhaka,7822
+517,1,7,357,Hat Krishapur,,Sadarpur,Faridpur,Dhaka,7821
+518,1,7,357,Sadarpur,,Sadarpur,Faridpur,Dhaka,7820
+519,1,7,,Shriangan,,Shriangan,Faridpur,Dhaka,7804
+520,1,23,185,B.O.F,,Gazipur Sadar,Gazipur,Dhaka,1703
+521,1,23,185,B.R.R,,Gazipur Sadar,Gazipur,Dhaka,1701
+522,1,23,185,Chandna,,Gazipur Sadar,Gazipur,Dhaka,1702
+523,1,23,185,Gazipur Sadar,,Gazipur Sadar,Gazipur,Dhaka,1700
+524,1,23,185,National University,,Gazipur Sadar,Gazipur,Dhaka,1704
+525,1,23,186,Kaliakaar,,Kaliakaar,Gazipur,Dhaka,1750
+526,1,23,186,Safipur,,Kaliakaar,Gazipur,Dhaka,1751
+527,1,23,187,Kaliganj,,Kaliganj,Gazipur,Dhaka,1720
+528,1,23,187,Pubail,,Kaliganj,Gazipur,Dhaka,1721
+529,1,23,187,Santanpara,,Kaliganj,Gazipur,Dhaka,1722
+530,1,23,187,Vaoal Jamalpur,,Kaliganj,Gazipur,Dhaka,1723
+531,1,23,16,kapashia,,Kapashia,Gazipur,Dhaka,1730
+532,1,23,,Ershad Nagar,,Monnunagar,Gazipur,Dhaka,1712
+533,1,23,,Monnunagar,,Monnunagar,Gazipur,Dhaka,1710
+534,1,23,,Nishat Nagar,,Monnunagar,Gazipur,Dhaka,1711
+535,1,23,188,Barmi,,Sreepur,Gazipur,Dhaka,1743
+536,1,23,188,Bashamur,,Sreepur,Gazipur,Dhaka,1747
+537,1,23,188,Boubi,,Sreepur,Gazipur,Dhaka,1748
+538,1,23,188,Kawraid,,Sreepur,Gazipur,Dhaka,1745
+539,1,23,188,Satkhamair,,Sreepur,Gazipur,Dhaka,1744
+540,1,23,188,Sreepur,,Sreepur,Gazipur,Dhaka,1740
+541,1,23,188,Rajendrapur,,Sripur,Gazipur,Dhaka,1741
+542,1,23,188,Rajendrapur Canttome,,Sripur,Gazipur,Dhaka,1742
+543,1,24,376,Barfa,,Gopalganj Sadar,Gopalganj,Dhaka,8102
+544,1,24,376,Chandradighalia,,Gopalganj Sadar,Gopalganj,Dhaka,8013
+545,1,24,376,Gopalganj Sadar,,Gopalganj Sadar,Gopalganj,Dhaka,8100
+546,1,24,376,Ulpur,,Gopalganj Sadar,Gopalganj,Dhaka,8101
+547,1,24,189,Jonapur,,Kashiani,Gopalganj,Dhaka,8133
+548,1,24,189,Kashiani,,Kashiani,Gopalganj,Dhaka,8130
+549,1,24,189,Ramdia College,,Kashiani,Gopalganj,Dhaka,8131
+550,1,24,189,Ratoil,,Kashiani,Gopalganj,Dhaka,8132
+551,1,24,190,Kotalipara,,Kotalipara,Gopalganj,Dhaka,8110
+552,1,24,17,Batkiamari,,Maksudpur,Gopalganj,Dhaka,8141
+553,1,24,17,Khandarpara,,Maksudpur,Gopalganj,Dhaka,8142
+554,1,24,17,Maksudpur,,Maksudpur,Gopalganj,Dhaka,8140
+555,1,24,458,Patgati,,Tungipara,Gopalganj,Dhaka,8121
+556,1,24,458,Tungipara,,Tungipara,Gopalganj,Dhaka,8120
+557,1,19,166,Dewangonj,,Dewangonj,Jamalpur,Dhaka,2030
+558,1,19,166,Dewangonj S. Mills,,Dewangonj,Jamalpur,Dhaka,2031
+559,1,19,167,Durmoot,,Islampur,Jamalpur,Dhaka,2021
+560,1,19,167,Gilabari,,Islampur,Jamalpur,Dhaka,2022
+561,1,19,167,Islampur,,Islampur,Jamalpur,Dhaka,2020
+562,1,19,168,Jamalpur,,Jamalpur,Jamalpur,Dhaka,2000
+563,1,19,168,Nandina,,Jamalpur,Jamalpur,Dhaka,2001
+564,1,19,168,Narundi,,Jamalpur,Jamalpur,Dhaka,2002
+565,1,19,170,Jamalpur,,Malandah,Jamalpur,Dhaka,2011
+566,1,19,170,Mahmoodpur,,Malandah,Jamalpur,Dhaka,2013
+567,1,19,170,Malancha,,Malandah,Jamalpur,Dhaka,2012
+568,1,19,170,Malandah,,Malandah,Jamalpur,Dhaka,2010
+569,1,19,169,Balijhuri,,Mathargonj,Jamalpur,Dhaka,2041
+570,1,19,169,Mathargonj,,Mathargonj,Jamalpur,Dhaka,2040
+571,1,19,171,Bausee,,Shorishabari,Jamalpur,Dhaka,2052
+572,1,19,171,Gunerbari,,Shorishabari,Jamalpur,Dhaka,2051
+573,1,19,171,Jagannath Ghat,,Shorishabari,Jamalpur,Dhaka,2053
+574,1,19,171,Jamuna Sar Karkhana,,Shorishabari,Jamalpur,Dhaka,2055
+575,1,19,171,Pingna,,Shorishabari,Jamalpur,Dhaka,2054
+576,1,19,171,Shorishabari,,Shorishabari,Jamalpur,Dhaka,2050
+577,1,25,192,Bajitpur,,Bajitpur,Kishoreganj,Dhaka,2336
+578,1,25,192,Laksmipur,,Bajitpur,Kishoreganj,Dhaka,2338
+579,1,25,192,Sararchar,,Bajitpur,Kishoreganj,Dhaka,2337
+580,1,25,193,Bhairab,,Bhairob,Kishoreganj,Dhaka,2350
+581,1,25,194,Hossenpur,,Hossenpur,Kishoreganj,Dhaka,2320
+582,1,25,195,Itna,,Itna,Kishoreganj,Dhaka,2390
+583,1,25,196,Karimganj,,Karimganj,Kishoreganj,Dhaka,2310
+584,1,25,197,Gochhihata,,Katiadi,Kishoreganj,Dhaka,2331
+585,1,25,197,Katiadi,,Katiadi,Kishoreganj,Dhaka,2330
+586,1,25,377,Kishoreganj S.Mills,,Kishoreganj Sadar,Kishoreganj,Dhaka,2301
+587,1,25,377,Kishoreganj Sadar,,Kishoreganj Sadar,Kishoreganj,Dhaka,2300
+588,1,25,377,Maizhati,,Kishoreganj Sadar,Kishoreganj,Dhaka,2302
+589,1,25,377,Nilganj,,Kishoreganj Sadar,Kishoreganj,Dhaka,2303
+590,1,25,378,Chhoysuti,,Kuliarchar,Kishoreganj,Dhaka,2341
+591,1,25,378,Kuliarchar,,Kuliarchar,Kishoreganj,Dhaka,2340
+592,1,25,198,Abdullahpur,,Mithamoin,Kishoreganj,Dhaka,2371
+593,1,25,198,MIthamoin,,Mithamoin,Kishoreganj,Dhaka,2370
+594,1,25,199,Nikli,,Nikli,Kishoreganj,Dhaka,2360
+595,1,25,191,Ostagram,,Ostagram,Kishoreganj,Dhaka,2380
+596,1,25,200,Pakundia,,Pakundia,Kishoreganj,Dhaka,2326
+597,1,25,201,Tarial,,Tarial,Kishoreganj,Dhaka,2316
+598,1,26,,Bahadurpur,,Barhamganj,Madaripur,Dhaka,7932
+599,1,26,,Barhamganj,,Barhamganj,Madaripur,Dhaka,7930
+600,1,26,,Nilaksmibandar,,Barhamganj,Madaripur,Dhaka,7931
+601,1,26,,Umedpur,,Barhamganj,Madaripur,Dhaka,7933
+602,1,26,379,Kalkini,,kalkini,Madaripur,Dhaka,7920
+603,1,26,379,Sahabrampur,,kalkini,Madaripur,Dhaka,7921
+604,1,26,380,Charmugria,,Madaripur Sadar,Madaripur,Dhaka,7901
+605,1,26,380,Habiganj,,Madaripur Sadar,Madaripur,Dhaka,7903
+606,1,26,380,Kulpaddi,,Madaripur Sadar,Madaripur,Dhaka,7902
+607,1,26,380,Madaripur Sadar,,Madaripur Sadar,Madaripur,Dhaka,7900
+608,1,26,380,Mustafapur,,Madaripur Sadar,Madaripur,Dhaka,7904
+609,1,26,381,Khalia,,Rajoir,Madaripur,Dhaka,7911
+610,1,26,381,Rajoir,,Rajoir,Madaripur,Dhaka,7910
+611,1,27,203,Doulatpur,,Doulatpur,Manikganj,Dhaka,1860
+612,1,27,,Gheor,,Gheor,Manikganj,Dhaka,1840
+613,1,27,,Jhitka,,Lechhraganj,Manikganj,Dhaka,1831
+614,1,27,,Lechhraganj,,Lechhraganj,Manikganj,Dhaka,1830
+615,1,27,382,Barangail,,Manikganj Sadar,Manikganj,Dhaka,1804
+616,1,27,382,Gorpara,,Manikganj Sadar,Manikganj,Dhaka,1802
+617,1,27,382,Mahadebpur,,Manikganj Sadar,Manikganj,Dhaka,1803
+618,1,27,382,Manikganj Bazar,,Manikganj Sadar,Manikganj,Dhaka,1801
+619,1,27,382,Manikganj Sadar,,Manikganj Sadar,Manikganj,Dhaka,1800
+620,1,27,383,Baliati,,Saturia,Manikganj,Dhaka,1811
+621,1,27,383,Saturia,,Saturia,Manikganj,Dhaka,1810
+622,1,27,206,Aricha,,Shibloya,Manikganj,Dhaka,1851
+623,1,27,206,Shibaloy,,Shibloya,Manikganj,Dhaka,1850
+624,1,27,206,Tewta,,Shibloya,Manikganj,Dhaka,1852
+625,1,27,206,Uthli,,Shibloya,Manikganj,Dhaka,1853
+626,1,27,207,Baira,,Singari,Manikganj,Dhaka,1821
+627,1,27,207,joymantop,,Singari,Manikganj,Dhaka,1822
+628,1,27,207,Singair,,Singari,Manikganj,Dhaka,1820
+629,1,28,208,Gajaria,,Gajaria,Munshiganj,Dhaka,1510
+630,1,28,208,Hossendi,,Gajaria,Munshiganj,Dhaka,1511
+631,1,28,208,Rasulpur,,Gajaria,Munshiganj,Dhaka,1512
+632,1,28,,Gouragonj,,Lohajong,Munshiganj,Dhaka,1334
+633,1,28,,Gouragonj,,Lohajong,Munshiganj,Dhaka,1534
+634,1,28,,Haldia SO,,Lohajong,Munshiganj,Dhaka,1532
+635,1,28,,Haridia,,Lohajong,Munshiganj,Dhaka,1333
+636,1,28,,Haridia DESO,,Lohajong,Munshiganj,Dhaka,1533
+637,1,28,,Korhati,,Lohajong,Munshiganj,Dhaka,1531
+638,1,28,,Lohajang,,Lohajong,Munshiganj,Dhaka,1530
+639,1,28,,Madini Mandal,,Lohajong,Munshiganj,Dhaka,1335
+640,1,28,,Medini Mandal EDSO,,Lohajong,Munshiganj,Dhaka,1535
+641,1,28,384,Kathakhali,,Munshiganj Sadar,Munshiganj,Dhaka,1503
+642,1,28,384,Mirkadim,,Munshiganj Sadar,Munshiganj,Dhaka,1502
+643,1,28,384,Munshiganj Sadar,,Munshiganj Sadar,Munshiganj,Dhaka,1500
+644,1,28,384,Rikabibazar,,Munshiganj Sadar,Munshiganj,Dhaka,1501
+645,1,28,209,Ichapur,,Sirajdikhan,Munshiganj,Dhaka,1542
+646,1,28,209,Kola,,Sirajdikhan,Munshiganj,Dhaka,1541
+647,1,28,209,Malkha Nagar,,Sirajdikhan,Munshiganj,Dhaka,1543
+648,1,28,209,Shekher Nagar,,Sirajdikhan,Munshiganj,Dhaka,1544
+649,1,28,209,Sirajdikhan,,Sirajdikhan,Munshiganj,Dhaka,1540
+650,1,28,210,Baghra,,Srinagar,Munshiganj,Dhaka,1557
+651,1,28,210,Barikhal,,Srinagar,Munshiganj,Dhaka,1551
+652,1,28,210,Bhaggyakul,,Srinagar,Munshiganj,Dhaka,1558
+653,1,28,210,Hashara,,Srinagar,Munshiganj,Dhaka,1553
+654,1,28,210,Kolapara,,Srinagar,Munshiganj,Dhaka,1554
+655,1,28,210,Kumarbhog,,Srinagar,Munshiganj,Dhaka,1555
+656,1,28,210,Mazpara,,Srinagar,Munshiganj,Dhaka,1552
+657,1,28,210,Srinagar,,Srinagar,Munshiganj,Dhaka,1550
+658,1,28,210,Vaggyakul SO,,Srinagar,Munshiganj,Dhaka,1556
+659,1,28,211,Bajrajugini,,Tangibari,Munshiganj,Dhaka,1523
+660,1,28,211,Baligao,,Tangibari,Munshiganj,Dhaka,1522
+661,1,28,211,Betkahat,,Tangibari,Munshiganj,Dhaka,1521
+662,1,28,211,Dighirpar,,Tangibari,Munshiganj,Dhaka,1525
+663,1,28,211,Hasail,,Tangibari,Munshiganj,Dhaka,1524
+664,1,28,211,Pura,,Tangibari,Munshiganj,Dhaka,1527
+665,1,28,211,Pura EDSO,,Tangibari,Munshiganj,Dhaka,1526
+666,1,28,211,Tangibari,,Tangibari,Munshiganj,Dhaka,1520
+667,1,9,89,Bhaluka,,Bhaluka,Mymensingh,Dhaka,2240
+668,1,9,91,Fulbaria,,Fulbaria,Mymensingh,Dhaka,2216
+669,1,9,92,Duttarbazar,,Gaforgaon,Mymensingh,Dhaka,2234
+670,1,9,92,Gaforgaon,,Gaforgaon,Mymensingh,Dhaka,2230
+671,1,9,92,Kandipara,,Gaforgaon,Mymensingh,Dhaka,2233
+672,1,9,92,Shibganj,,Gaforgaon,Mymensingh,Dhaka,2231
+673,1,9,92,Usti,,Gaforgaon,Mymensingh,Dhaka,2232
+674,1,9,9,Gouripur,,Gouripur,Mymensingh,Dhaka,2270
+675,1,9,9,Ramgopalpur,,Gouripur,Mymensingh,Dhaka,2271
+676,1,9,93,Dhara,,Haluaghat,Mymensingh,Dhaka,2261
+677,1,9,93,Haluaghat,,Haluaghat,Mymensingh,Dhaka,2260
+678,1,9,93,Munshirhat,,Haluaghat,Mymensingh,Dhaka,2262
+679,1,9,94,Atharabari,,Isshwargonj,Mymensingh,Dhaka,2282
+680,1,9,94,Isshwargonj,,Isshwargonj,Mymensingh,Dhaka,2280
+681,1,9,94,Sohagi,,Isshwargonj,Mymensingh,Dhaka,2281
+682,1,9,95,Muktagachha,,Muktagachha,Mymensingh,Dhaka,2210
+683,1,9,365,Agriculture Universi,,Mymensingh Sadar,Mymensingh,Dhaka,2202
+684,1,9,365,Biddyaganj,,Mymensingh Sadar,Mymensingh,Dhaka,2204
+685,1,9,365,Kawatkhali,,Mymensingh Sadar,Mymensingh,Dhaka,2201
+686,1,9,365,Mymensingh Sadar,,Mymensingh Sadar,Mymensingh,Dhaka,2200
+687,1,9,365,Pearpur,,Mymensingh Sadar,Mymensingh,Dhaka,2205
+688,1,9,365,Shombhuganj,,Mymensingh Sadar,Mymensingh,Dhaka,2203
+689,1,9,96,Gangail,,Nandail,Mymensingh,Dhaka,2291
+690,1,9,96,Nandail,,Nandail,Mymensingh,Dhaka,2290
+691,1,9,97,Beltia,,Phulpur,Mymensingh,Dhaka,2251
+692,1,9,97,Phulpur,,Phulpur,Mymensingh,Dhaka,2250
+693,1,9,97,Tarakanda,,Phulpur,Mymensingh,Dhaka,2252
+694,1,9,98,Ahmadbad,,Trishal,Mymensingh,Dhaka,2221
+695,1,9,98,Dhala,,Trishal,Mymensingh,Dhaka,2223
+696,1,9,98,Ram Amritaganj,,Trishal,Mymensingh,Dhaka,2222
+697,1,9,98,Trishal,,Trishal,Mymensingh,Dhaka,2220
+698,1,29,212,Araihazar,,Araihazar,Narayanganj,Dhaka,1450
+699,1,29,212,Gopaldi,,Araihazar,Narayanganj,Dhaka,1451
+700,1,29,,Baidder Bazar,,Baidder Bazar,Narayanganj,Dhaka,1440
+701,1,29,,Bara Nagar,,Baidder Bazar,Narayanganj,Dhaka,1441
+702,1,29,,Barodi,,Baidder Bazar,Narayanganj,Dhaka,1442
+703,1,29,457,Bandar,,Bandar,Narayanganj,Dhaka,1410
+704,1,29,457,BIDS,,Bandar,Narayanganj,Dhaka,1413
+705,1,29,457,D.C Mills,,Bandar,Narayanganj,Dhaka,1411
+706,1,29,457,Madanganj,,Bandar,Narayanganj,Dhaka,1414
+707,1,29,457,Nabiganj,,Bandar,Narayanganj,Dhaka,1412
+708,1,29,,Fatulla Bazar,,Fatullah,Narayanganj,Dhaka,1421
+709,1,29,,Fatullah,,Fatullah,Narayanganj,Dhaka,1420
+710,1,29,385,Narayanganj Sadar,,Narayanganj Sadar,Narayanganj,Dhaka,1400
+711,1,29,214,Bhulta,,Rupganj,Narayanganj,Dhaka,1462
+712,1,29,214,Kanchan,,Rupganj,Narayanganj,Dhaka,1461
+713,1,29,214,Murapara,,Rupganj,Narayanganj,Dhaka,1464
+714,1,29,214,Nagri,,Rupganj,Narayanganj,Dhaka,1463
+715,1,29,214,Rupganj,,Rupganj,Narayanganj,Dhaka,1460
+716,1,29,,Adamjeenagar,,Siddirganj,Narayanganj,Dhaka,1431
+717,1,29,,LN Mills,,Siddirganj,Narayanganj,Dhaka,1432
+718,1,29,,Siddirganj,,Siddirganj,Narayanganj,Dhaka,1430
+719,1,30,215,Belabo,,Belabo,Narsingdi,Dhaka,1640
+720,1,30,19,Hatirdia,,Monohordi,Narsingdi,Dhaka,1651
+721,1,30,19,Katabaria,,Monohordi,Narsingdi,Dhaka,1652
+722,1,30,19,Monohordi,,Monohordi,Narsingdi,Dhaka,1650
+723,1,30,386,Karimpur,,Narsingdi Sadar,Narsingdi,Dhaka,1605
+724,1,30,386,Madhabdi,,Narsingdi Sadar,Narsingdi,Dhaka,1604
+725,1,30,386,Narsingdi College,,Narsingdi Sadar,Narsingdi,Dhaka,1602
+726,1,30,386,Narsingdi Sadar,,Narsingdi Sadar,Narsingdi,Dhaka,1600
+727,1,30,386,Panchdona,,Narsingdi Sadar,Narsingdi,Dhaka,1603
+728,1,30,386,UMC Jute Mills,,Narsingdi Sadar,Narsingdi,Dhaka,1601
+729,1,30,20,Char Sindhur,,Palash,Narsingdi,Dhaka,1612
+730,1,30,20,Ghorashal,,Palash,Narsingdi,Dhaka,1613
+731,1,30,20,Ghorashal Urea Facto,,Palash,Narsingdi,Dhaka,1611
+732,1,30,20,Palash,,Palash,Narsingdi,Dhaka,1610
+733,1,30,21,Bazar Hasnabad,,Raypura,Narsingdi,Dhaka,1631
+734,1,30,21,Radhaganj bazar,,Raypura,Narsingdi,Dhaka,1632
+735,1,30,21,Raypura,,Raypura,Narsingdi,Dhaka,1630
+736,1,30,216,Shibpur,,Shibpur,Narsingdi,Dhaka,1620
+737,1,59,36,Susnng Durgapur,,Susung Durgapur,Netrokona,Dhaka,2420
+738,1,59,317,Atpara,,Atpara,Netrokona,Dhaka,2470
+739,1,59,318,Barhatta,,Barhatta,Netrokona,Dhaka,2440
+740,1,59,,Dharampasha,,Dharmapasha,Netrokona,Dhaka,2450
+741,1,59,,Dhobaura,,Dhobaura,Netrokona,Dhaka,2416
+742,1,59,,Sakoai,,Dhobaura,Netrokona,Dhaka,2417
+743,1,59,320,Kalmakanda,,Kalmakanda,Netrokona,Dhaka,2430
+744,1,59,321,Kendua,,Kendua,Netrokona,Dhaka,2480
+745,1,59,319,Khaliajhri,,Khaliajuri,Netrokona,Dhaka,2460
+746,1,59,319,Shaldigha,,Khaliajuri,Netrokona,Dhaka,2462
+747,1,59,322,Madan,,Madan,Netrokona,Dhaka,2490
+748,1,59,,Moddoynagar,,Moddhynagar,Netrokona,Dhaka,2456
+749,1,59,37,Mohanganj,,Mohanganj,Netrokona,Dhaka,2446
+750,1,59,323,Baikherhati,,Netrakona Sadar,Netrokona,Dhaka,2401
+751,1,59,323,Netrakona Sadar,,Netrakona Sadar,Netrokona,Dhaka,2400
+752,1,59,324,Jaria Jhanjhail,,Purbadhola,Netrokona,Dhaka,2412
+753,1,59,324,Purbadhola,,Purbadhola,Netrokona,Dhaka,2410
+754,1,59,324,Shamgonj,,Purbadhola,Netrokona,Dhaka,2411
+755,1,31,217,Baliakandi,,Baliakandi,Rajbari,Dhaka,7730
+756,1,31,217,Nalia,,Baliakandi,Rajbari,Dhaka,7731
+757,1,31,388,Mrigibazar,,Pangsha,Rajbari,Dhaka,7723
+758,1,31,388,Pangsha,,Pangsha,Rajbari,Dhaka,7720
+759,1,31,388,Ramkol,,Pangsha,Rajbari,Dhaka,7721
+760,1,31,388,Ratandia,,Pangsha,Rajbari,Dhaka,7722
+761,1,31,218,Goalanda,,Rajbari Sadar,Rajbari,Dhaka,7710
+762,1,31,218,Khankhanapur,,Rajbari Sadar,Rajbari,Dhaka,7711
+763,1,31,218,Rajbari Sadar,,Rajbari Sadar,Rajbari,Dhaka,7700
+764,1,32,219,Bhedorganj,,Bhedorganj,Shariatpur,Dhaka,8030
+765,1,32,22,Damudhya,,Damudhya,Shariatpur,Dhaka,8040
+766,1,32,220,Gosairhat,,Gosairhat,Shariatpur,Dhaka,8050
+767,1,32,390,Jajira,,Jajira,Shariatpur,Dhaka,8010
+768,1,32,221,Bhozeshwar,,Naria,Shariatpur,Dhaka,8021
+769,1,32,221,Gharisar,,Naria,Shariatpur,Dhaka,8022
+770,1,32,221,Kartikpur,,Naria,Shariatpur,Dhaka,8024
+771,1,32,221,Naria,,Naria,Shariatpur,Dhaka,8020
+772,1,32,221,Upshi,,Naria,Shariatpur,Dhaka,8023
+773,1,32,389,Angaria,,Shariatpur Sadar,Shariatpur,Dhaka,8001
+774,1,32,389,Chikandi,,Shariatpur Sadar,Shariatpur,Dhaka,8002
+775,1,32,389,Shariatpur Sadar,,Shariatpur Sadar,Shariatpur,Dhaka,8000
+776,1,60,,Bakshigonj,,Bakshigonj,Sherpur,Dhaka,2140
+777,1,60,325,Jhinaigati,,Jhinaigati,Sherpur,Dhaka,2120
+778,1,60,326,Gonopaddi,,Nakla,Sherpur,Dhaka,2151
+779,1,60,326,Nakla,,Nakla,Sherpur,Dhaka,2150
+780,1,60,327,Hatibandha,,Nalitabari,Sherpur,Dhaka,2111
+781,1,60,327,Nalitabari,,Nalitabari,Sherpur,Dhaka,2110
+782,1,60,,Sherpur Shadar,,Sherpur Shadar,Sherpur,Dhaka,2100
+783,1,60,,Shribardi,,Shribardi,Sherpur,Dhaka,2130
+784,1,17,150,Basail,,Basail,Tangail,Dhaka,1920
+785,1,17,151,Bhuapur,,Bhuapur,Tangail,Dhaka,1960
+786,1,17,152,Delduar,,Delduar,Tangail,Dhaka,1910
+787,1,17,152,Elasin,,Delduar,Tangail,Dhaka,1913
+788,1,17,152,Hinga Nagar,,Delduar,Tangail,Dhaka,1914
+789,1,17,152,Jangalia,,Delduar,Tangail,Dhaka,1911
+790,1,17,152,Lowhati,,Delduar,Tangail,Dhaka,1915
+791,1,17,152,Patharail,,Delduar,Tangail,Dhaka,1912
+792,1,17,153,D. Pakutia,,Ghatail,Tangail,Dhaka,1982
+793,1,17,153,Dhalapara,,Ghatail,Tangail,Dhaka,1983
+794,1,17,153,Ghatial,,Ghatail,Tangail,Dhaka,1980
+795,1,17,153,Lohani,,Ghatail,Tangail,Dhaka,1984
+796,1,17,153,Zahidganj,,Ghatail,Tangail,Dhaka,1981
+797,1,17,154,Gopalpur,,Gopalpur,Tangail,Dhaka,1990
+798,1,17,154,Hemnagar,,Gopalpur,Tangail,Dhaka,1992
+799,1,17,154,Jhowail,,Gopalpur,Tangail,Dhaka,1991
+800,1,17,155,Ballabazar,,Kalihati,Tangail,Dhaka,1973
+801,1,17,155,Elinga,,Kalihati,Tangail,Dhaka,1974
+802,1,17,155,Kalihati,,Kalihati,Tangail,Dhaka,1970
+803,1,17,155,Nagarbari,,Kalihati,Tangail,Dhaka,1977
+804,1,17,155,Nagarbari SO,,Kalihati,Tangail,Dhaka,1976
+805,1,17,155,Nagbari,,Kalihati,Tangail,Dhaka,1972
+806,1,17,155,Palisha,,Kalihati,Tangail,Dhaka,1975
+807,1,17,155,Rajafair,,Kalihati,Tangail,Dhaka,1971
+808,1,17,,Kashkawlia,,Kashkaolia,Tangail,Dhaka,1930
+809,1,17,156,Dhobari,,Madhupur,Tangail,Dhaka,1997
+810,1,17,156,Madhupur,,Madhupur,Tangail,Dhaka,1996
+811,1,17,12,Gorai,,Mirzapur,Tangail,Dhaka,1941
+812,1,17,12,Jarmuki,,Mirzapur,Tangail,Dhaka,1944
+813,1,17,12,M.C. College,,Mirzapur,Tangail,Dhaka,1942
+814,1,17,12,Mirzapur,,Mirzapur,Tangail,Dhaka,1940
+815,1,17,12,Mohera,,Mirzapur,Tangail,Dhaka,1945
+816,1,17,12,Warri paikpara,,Mirzapur,Tangail,Dhaka,1943
+817,1,17,157,Dhuburia,,Nagarpur,Tangail,Dhaka,1937
+818,1,17,157,Nagarpur,,Nagarpur,Tangail,Dhaka,1936
+819,1,17,157,Salimabad,,Nagarpur,Tangail,Dhaka,1938
+820,1,17,158,Kochua,,Sakhipur,Tangail,Dhaka,1951
+821,1,17,158,Sakhipur,,Sakhipur,Tangail,Dhaka,1950
+822,1,17,371,Kagmari,,Tangail Sadar,Tangail,Dhaka,1901
+823,1,17,371,Korotia,,Tangail Sadar,Tangail,Dhaka,1903
+824,1,17,371,Purabari,,Tangail Sadar,Tangail,Dhaka,1904
+825,1,17,371,Santosh,,Tangail Sadar,Tangail,Dhaka,1902
+826,1,17,371,Tangail Sadar,,Tangail Sadar,Tangail,Dhaka,1900
+827,4,33,229,Bagerhat Sadar,,Bagerhat Sadar,Bagerhat,Khulna,9300
+828,4,33,229,P.C College,,Bagerhat Sadar,Bagerhat,Khulna,9301
+829,4,33,229,Rangdia,,Bagerhat Sadar,Bagerhat,Khulna,9302
+830,4,33,,Chalna Ankorage,,Chalna Ankorage,Bagerhat,Khulna,9350
+831,4,33,,Mongla Port,,Chalna Ankorage,Bagerhat,Khulna,9351
+832,4,33,222,Barabaria,,Chitalmari,Bagerhat,Khulna,9361
+833,4,33,222,Chitalmari,,Chitalmari,Bagerhat,Khulna,9360
+834,4,33,223,Bhanganpar Bazar,,Fakirhat,Bagerhat,Khulna,9372
+835,4,33,223,Fakirhat,,Fakirhat,Bagerhat,Khulna,9370
+836,4,33,223,Mansa,,Fakirhat,Bagerhat,Khulna,9371
+837,4,33,224,Kachua,,Kachua UPO,Bagerhat,Khulna,9310
+838,4,33,224,Sonarkola,,Kachua UPO,Bagerhat,Khulna,9311
+839,4,33,225,Charkulia,,Mollahat,Bagerhat,Khulna,9383
+840,4,33,225,Dariala,,Mollahat,Bagerhat,Khulna,9382
+841,4,33,225,Kahalpur,,Mollahat,Bagerhat,Khulna,9381
+842,4,33,225,Mollahat,,Mollahat,Bagerhat,Khulna,9380
+843,4,33,225,Nagarkandi,,Mollahat,Bagerhat,Khulna,9384
+844,4,33,225,Pak Gangni,,Mollahat,Bagerhat,Khulna,9385
+845,4,33,449,Morelganj,,Morelganj,Bagerhat,Khulna,9320
+846,4,33,449,Sannasi Bazar,,Morelganj,Bagerhat,Khulna,9321
+847,4,33,449,Telisatee,,Morelganj,Bagerhat,Khulna,9322
+848,4,33,227,Foylahat,,Rampal,Bagerhat,Khulna,9341
+849,4,33,227,Gourambha,,Rampal,Bagerhat,Khulna,9343
+850,4,33,227,Rampal,,Rampal,Bagerhat,Khulna,9340
+851,4,33,227,Sonatunia,,Rampal,Bagerhat,Khulna,9342
+852,4,33,,Rayenda,,Rayenda,Bagerhat,Khulna,9330
+853,4,34,23,Alamdanga,,Alamdanga,Chuadanga,Khulna,7210
+854,4,34,23,Hardi,,Alamdanga,Chuadanga,Khulna,7211
+855,4,34,391,Chuadanga Sadar,,Chuadanga Sadar,Chuadanga,Khulna,7200
+856,4,34,391,Munshiganj,,Chuadanga Sadar,Chuadanga,Khulna,7201
+857,4,34,230,Andulbaria,,Damurhuda,Chuadanga,Khulna,7222
+858,4,34,230,Damurhuda,,Damurhuda,Chuadanga,Khulna,7220
+859,4,34,230,Darshana,,Damurhuda,Chuadanga,Khulna,7221
+860,4,34,,Doulatganj,,Doulatganj,Chuadanga,Khulna,7230
+861,4,5,65,Bagharpara,,Bagharpara,Jashore,Khulna,7470
+862,4,5,65,Gouranagar,,Bagharpara,Jashore,Khulna,7471
+863,4,5,66,Chougachha,,Chaugachha,Jashore,Khulna,7410
+864,4,5,354,Basundia,,Jessore Sadar,Jashore,Khulna,7406
+865,4,5,354,Chanchra,,Jessore Sadar,Jashore,Khulna,7402
+866,4,5,354,Churamankathi,,Jessore Sadar,Jashore,Khulna,7407
+867,4,5,354,Jessore Airbach,,Jessore Sadar,Jashore,Khulna,7404
+868,4,5,354,Jessore canttonment,,Jessore Sadar,Jashore,Khulna,7403
+869,4,5,354,Jessore Sadar,,Jessore Sadar,Jashore,Khulna,7400
+870,4,5,354,Jessore Upa-Shahar,,Jessore Sadar,Jashore,Khulna,7401
+871,4,5,354,Rupdia,,Jessore Sadar,Jashore,Khulna,7405
+872,4,5,67,Jhikargachha,,Jhikargachha,Jashore,Khulna,7420
+873,4,5,68,Keshobpur,,Keshabpur,Jashore,Khulna,7450
+874,4,5,69,Monirampur,,Monirampur,Jashore,Khulna,7440
+875,4,5,,Bhugilhat,,Noapara,Jashore,Khulna,7462
+876,4,5,,Noapara,,Noapara,Jashore,Khulna,7460
+877,4,5,,Rajghat,,Noapara,Jashore,Khulna,7461
+878,4,5,70,Bag Achra,,Sarsa,Jashore,Khulna,7433
+879,4,5,70,Benapole,,Sarsa,Jashore,Khulna,7431
+880,4,5,70,Jadabpur,,Sarsa,Jashore,Khulna,7432
+881,4,5,70,Sarsa,,Sarsa,Jashore,Khulna,7430
+882,4,35,232,Harinakundu,,Harinakundu,Jhenaidah,Khulna,7310
+883,4,35,392,Jinaidaha Cadet College,,Jinaidaha Sadar,Jhenaidah,Khulna,7301
+884,4,35,392,Jinaidaha Sadar,,Jinaidaha Sadar,Jhenaidah,Khulna,7300
+885,4,35,234,Kotchandpur,,Kotchandpur,Jhenaidah,Khulna,7330
+886,4,35,235,Maheshpur,,Maheshpur,Jhenaidah,Khulna,7340
+887,4,35,,Hatbar Bazar,,Naldanga,Jhenaidah,Khulna,7351
+888,4,35,,Naldanga,,Naldanga,Jhenaidah,Khulna,7350
+889,4,35,236,Kumiradaha,,Shailakupa,Jhenaidah,Khulna,7321
+890,4,35,236,Shailakupa,,Shailakupa,Jhenaidah,Khulna,7320
+891,4,15,,Alaipur,,Alaipur,Khulna,Khulna,9240
+892,4,15,,Belphulia,,Alaipur,Khulna,Khulna,9242
+893,4,15,,Rupsha,,Alaipur,Khulna,Khulna,9241
+894,4,15,370,Batiaghat,,Batiaghat,Khulna,Khulna,9260
+895,4,15,370,Surkalee,,Batiaghat,Khulna,Khulna,9261
+896,4,15,,Bajua,,Chalna Bazar,Khulna,Khulna,9272
+897,4,15,,Chalna Bazar,,Chalna Bazar,Khulna,Khulna,9270
+898,4,15,,Dakup,,Chalna Bazar,Khulna,Khulna,9271
+899,4,15,,Nalian,,Chalna Bazar,Khulna,Khulna,9273
+900,4,15,454,Chandni Mahal,,Digalia,Khulna,Khulna,9221
+901,4,15,454,Digalia,,Digalia,Khulna,Khulna,9220
+902,4,15,454,Gazirhat,,Digalia,Khulna,Khulna,9224
+903,4,15,454,Ghoshghati,,Digalia,Khulna,Khulna,9223
+904,4,15,454,Senhati,,Digalia,Khulna,Khulna,9222
+905,4,15,,Atra Shilpa Area,,Khulna Sadar,Khulna,Khulna,9207
+906,4,15,,BIT Khulna,,Khulna Sadar,Khulna,Khulna,9203
+907,4,15,,Doulatpur,,Khulna Sadar,Khulna,Khulna,9202
+908,4,15,,Jahanabad Canttonmen,,Khulna Sadar,Khulna,Khulna,9205
+909,4,15,,Khula Sadar,,Khulna Sadar,Khulna,Khulna,9100
+910,4,15,,Khulna G.P.O,,Khulna Sadar,Khulna,Khulna,9000
+911,4,15,,Khulna Shipyard,,Khulna Sadar,Khulna,Khulna,9201
+912,4,15,,Khulna University,,Khulna Sadar,Khulna,Khulna,9208
+913,4,15,,Siramani,,Khulna Sadar,Khulna,Khulna,9204
+914,4,15,,Sonali Jute Mills,,Khulna Sadar,Khulna,Khulna,9206
+915,4,15,,Amadee,,Madinabad,Khulna,Khulna,9291
+916,4,15,,Madinabad,,Madinabad,Khulna,Khulna,9290
+917,4,15,141,Chandkhali,,Paikgachha,Khulna,Khulna,9284
+918,4,15,141,Garaikhali,,Paikgachha,Khulna,Khulna,9285
+919,4,15,141,Godaipur,,Paikgachha,Khulna,Khulna,9281
+920,4,15,141,Kapilmoni,,Paikgachha,Khulna,Khulna,9282
+921,4,15,141,Katipara,,Paikgachha,Khulna,Khulna,9283
+922,4,15,141,Paikgachha,,Paikgachha,Khulna,Khulna,9280
+923,4,15,,Phultala,,Phultala,Khulna,Khulna,9210
+924,4,15,,Chuknagar,,Sajiara,Khulna,Khulna,9252
+925,4,15,,Ghonabanda,,Sajiara,Khulna,Khulna,9251
+926,4,15,,Sajiara,,Sajiara,Khulna,Khulna,9250
+927,4,15,,Shahapur,,Sajiara,Khulna,Khulna,9253
+928,4,15,144,Pak Barasat,,Terakhada,Khulna,Khulna,9231
+929,4,15,144,Terakhada,,Terakhada,Khulna,Khulna,9230
+930,4,16,145,Allardarga,,Bheramara,Kushtia,Khulna,7042
+931,4,16,145,Bheramara,,Bheramara,Kushtia,Khulna,7040
+932,4,16,145,Ganges Bheramara,,Bheramara,Kushtia,Khulna,7041
+933,4,16,,Janipur,,Janipur,Kushtia,Khulna,7020
+934,4,16,,Khoksa,,Janipur,Kushtia,Khulna,7021
+935,4,16,147,Kumarkhali,,Kumarkhali,Kushtia,Khulna,7010
+936,4,16,147,Panti,,Kumarkhali,Kushtia,Khulna,7011
+937,4,16,148,Islami University,,Kustia Sadar,Kushtia,Khulna,7003
+938,4,16,148,Jagati,,Kustia Sadar,Kushtia,Khulna,7002
+939,4,16,148,Kushtia Mohini,,Kustia Sadar,Kushtia,Khulna,7001
+940,4,16,148,Kustia Sadar,,Kustia Sadar,Kushtia,Khulna,7000
+941,4,16,149,Amla Sadarpur,,Mirpur,Kushtia,Khulna,7032
+942,4,16,149,Mirpur,,Mirpur,Kushtia,Khulna,7030
+943,4,16,149,Poradaha,,Mirpur,Kushtia,Khulna,7031
+944,4,16,,Khasmathurapur,,Rafayetpur,Kushtia,Khulna,7052
+945,4,16,,Rafayetpur,,Rafayetpur,Kushtia,Khulna,7050
+946,4,16,,Taragunia,,Rafayetpur,Kushtia,Khulna,7051
+947,4,36,,Arpara,,Arpara,Magura,Khulna,7620
+948,4,36,237,Magura Sadar,,Magura Sadar,Magura,Khulna,7600
+949,4,36,238,Binodpur,,Mohammadpur,Magura,Khulna,7631
+950,4,36,238,Mohammadpur,,Mohammadpur,Magura,Khulna,7630
+951,4,36,238,Nahata,,Mohammadpur,Magura,Khulna,7632
+952,4,36,,Langalbadh,,Shripur,Magura,Khulna,7611
+953,4,36,,Nachol,,Shripur,Magura,Khulna,7612
+954,4,36,,Shripur,,Shripur,Magura,Khulna,7610
+955,4,37,393,Gangni,,Gangni,Meherpur,Khulna,7110
+956,4,37,394,Amjhupi,,Meherpur Sadar,Meherpur,Khulna,7101
+957,4,37,394,Amjhupi,,Meherpur Sadar,Meherpur,Khulna,7152
+958,4,37,394,Meherpur Sadar,,Meherpur Sadar,Meherpur,Khulna,7100
+959,4,37,394,Mujib Nagar Complex,,Meherpur Sadar,Meherpur,Khulna,7102
+960,4,38,395,Kalia,,Kalia,Narail,Khulna,7520
+961,4,38,,Baradia,,Laxmipasha,Narail,Khulna,7514
+962,4,38,,Itna,,Laxmipasha,Narail,Khulna,7512
+963,4,38,,Laxmipasha,,Laxmipasha,Narail,Khulna,7510
+964,4,38,,Lohagora,,Laxmipasha,Narail,Khulna,7511
+965,4,38,,Naldi,,Laxmipasha,Narail,Khulna,7513
+966,4,38,,Mohajan,,Mohajan,Narail,Khulna,7521
+967,4,38,397,Narail Sadar,,Narail Sadar,Narail,Khulna,7500
+968,4,38,397,Ratanganj,,Narail Sadar,Narail,Khulna,7501
+969,4,39,241,Ashashuni,,Ashashuni,Satkhira,Khulna,9460
+970,4,39,241,Baradal,,Ashashuni,Satkhira,Khulna,9461
+971,4,39,242,Debbhata,,Debbhata,Satkhira,Khulna,9430
+972,4,39,242,Gurugram,,Debbhata,Satkhira,Khulna,9431
+973,4,39,243,Chandanpur,,kalaroa,Satkhira,Khulna,9415
+974,4,39,243,Hamidpur,,kalaroa,Satkhira,Khulna,9413
+975,4,39,243,Jhaudanga,,kalaroa,Satkhira,Khulna,9412
+976,4,39,243,kalaroa,,kalaroa,Satkhira,Khulna,9410
+977,4,39,243,Khordo,,kalaroa,Satkhira,Khulna,9414
+978,4,39,243,Murarikati,,kalaroa,Satkhira,Khulna,9411
+979,4,39,244,Kaliganj UPO,,Kaliganj UPO,Satkhira,Khulna,9440
+980,4,39,244,Nalta Mubaroknagar,,Kaliganj UPO,Satkhira,Khulna,9441
+981,4,39,244,Ratanpur,,Kaliganj UPO,Satkhira,Khulna,9442
+982,4,39,,Buri Goalini,,Nakipur,Satkhira,Khulna,9453
+983,4,39,,Gabura,,Nakipur,Satkhira,Khulna,9454
+984,4,39,,Habinagar,,Nakipur,Satkhira,Khulna,9455
+985,4,39,,Nakipur,,Nakipur,Satkhira,Khulna,9450
+986,4,39,,Naobeki,,Nakipur,Satkhira,Khulna,9452
+987,4,39,,Noornagar,,Nakipur,Satkhira,Khulna,9451
+988,4,39,398,Budhhat,,Satkhira Sadar,Satkhira,Khulna,9403
+989,4,39,398,Gunakar kati,,Satkhira Sadar,Satkhira,Khulna,9402
+990,4,39,398,Satkhira Islamia Acc,,Satkhira Sadar,Satkhira,Khulna,9401
+991,4,39,398,Satkhira Sadar,,Satkhira Sadar,Satkhira,Khulna,9400
+992,4,39,245,Patkelghata,,Taala,Satkhira,Khulna,9421
+993,4,39,245,Taala,,Taala,Satkhira,Khulna,9420
+994,3,13,123,Adamdighi,,Alamdighi,Bogura,Rajshahi,5890
+995,3,13,123,Nasharatpur,,Alamdighi,Bogura,Rajshahi,5892
+996,3,13,123,Santahar,,Alamdighi,Bogura,Rajshahi,5891
+997,3,13,124,Bogra Canttonment,,Bogra Sadar,Bogura,Rajshahi,5801
+998,3,13,124,Bogra Sadar,,Bogra Sadar,Bogura,Rajshahi,5800
+999,3,13,125,Dhunat,,Dhunat,Bogura,Rajshahi,5850
+1000,3,13,125,Gosaibari,,Dhunat,Bogura,Rajshahi,5851
+1001,3,13,126,Dupchachia,,Dupchachia,Bogura,Rajshahi,5880
+1002,3,13,126,Talora,,Dupchachia,Bogura,Rajshahi,5881
+1003,3,13,127,Gabtoli,,Gabtoli,Bogura,Rajshahi,5820
+1004,3,13,127,Sukhanpukur,,Gabtoli,Bogura,Rajshahi,5821
+1005,3,13,128,Kahalu,,Kahalu,Bogura,Rajshahi,5870
+1006,3,13,129,Nandigram,,Nandigram,Bogura,Rajshahi,5860
+1007,3,13,130,Chandan Baisha,,Sariakandi,Bogura,Rajshahi,5831
+1008,3,13,130,Sariakandi,,Sariakandi,Bogura,Rajshahi,5830
+1009,3,13,131,Chandaikona,,Sherpur,Bogura,Rajshahi,5841
+1010,3,13,131,Palli Unnyan Accadem,,Sherpur,Bogura,Rajshahi,5842
+1011,3,13,131,Sherpur,,Sherpur,Bogura,Rajshahi,5840
+1012,3,13,132,Shibganj,,Shibganj,Bogura,Rajshahi,5810
+1013,3,13,368,Sonatola,,Sonatola,Bogura,Rajshahi,5826
+1014,3,48,411,Bholahat,,Bholahat,Chapinawabganj,Rajshahi,6330
+1015,3,48,413,Amnura,,Chapinawabganj Sadar,Chapinawabganj,Rajshahi,6303
+1016,3,48,413,Chapinawbganj Sadar,,Chapinawabganj Sadar,Chapinawabganj,Rajshahi,6300
+1017,3,48,413,Rajarampur,,Chapinawabganj Sadar,Chapinawabganj,Rajshahi,6301
+1018,3,48,413,Ramchandrapur,,Chapinawabganj Sadar,Chapinawabganj,Rajshahi,6302
+1019,3,48,412,Mandumala,,Nachol,Chapinawabganj,Rajshahi,6311
+1020,3,48,412,Nachol,,Nachol,Chapinawabganj,Rajshahi,6310
+1021,3,48,,Gomashtapur,,Rohanpur,Chapinawabganj,Rajshahi,6321
+1022,3,48,,Rohanpur,,Rohanpur,Chapinawabganj,Rajshahi,6320
+1023,3,48,28,Kansart,,Shibganj U.P.O,Chapinawabganj,Rajshahi,6341
+1024,3,48,28,Manaksha,,Shibganj U.P.O,Chapinawabganj,Rajshahi,6342
+1025,3,48,28,Shibganj U.P.O,,Shibganj U.P.O,Chapinawabganj,Rajshahi,6340
+1026,3,45,268,Akklepur,,Akkelpur,Joypurhat,Rajshahi,5940
+1027,3,45,268,jamalganj,,Akkelpur,Joypurhat,Rajshahi,5941
+1028,3,45,268,Tilakpur,,Akkelpur,Joypurhat,Rajshahi,5942
+1029,3,45,404,Joypurhat Sadar,,Joypurhat Sadar,Joypurhat,Rajshahi,5900
+1030,3,45,405,kalai,,kalai,Joypurhat,Rajshahi,5930
+1031,3,45,269,Khetlal,,Khetlal,Joypurhat,Rajshahi,5920
+1032,3,45,27,Panchbibi,,panchbibi,Joypurhat,Rajshahi,5910
+1033,3,46,,Ahsanganj,,Ahsanganj,Naogaon,Rajshahi,6596
+1034,3,46,,Bandai,,Ahsanganj,Naogaon,Rajshahi,6597
+1035,3,46,276,Badalgachhi,,Badalgachhi,Naogaon,Rajshahi,6570
+1036,3,46,271,Dhamuirhat,,Dhamuirhat,Naogaon,Rajshahi,6580
+1037,3,46,272,Mahadebpur,,Mahadebpur,Naogaon,Rajshahi,6530
+1038,3,46,406,Naogaon Sadar,,Naogaon Sadar,Naogaon,Rajshahi,6500
+1039,3,46,273,Niamatpur,,Niamatpur,Naogaon,Rajshahi,6520
+1040,3,46,273,Nitpur,,Nitpur,Naogaon,Rajshahi,6550
+1041,3,46,273,Panguria,,Nitpur,Naogaon,Rajshahi,6552
+1042,3,46,273,Porsa,,Nitpur,Naogaon,Rajshahi,6551
+1043,3,46,274,Patnitala,,Patnitala,Naogaon,Rajshahi,6540
+1044,3,46,,Balihar,,Prasadpur,Naogaon,Rajshahi,6512
+1045,3,46,,Manda,,Prasadpur,Naogaon,Rajshahi,6511
+1046,3,46,,Prasadpur,,Prasadpur,Naogaon,Rajshahi,6510
+1047,3,46,275,Kashimpur,,Raninagar,Naogaon,Rajshahi,6591
+1048,3,46,275,Raninagar,,Raninagar,Naogaon,Rajshahi,6590
+1049,3,46,450,Moduhil,,Sapahar,Naogaon,Rajshahi,6561
+1050,3,46,450,Sapahar,,Sapahar,Naogaon,Rajshahi,6560
+1051,3,47,,Abdulpur,,Gopalpur UPO,Natore,Rajshahi,6422
+1052,3,47,,Gopalpur U.P.O,,Gopalpur UPO,Natore,Rajshahi,6420
+1053,3,47,,Lalpur S.O,,Gopalpur UPO,Natore,Rajshahi,6421
+1054,3,47,,Baraigram,,Harua,Natore,Rajshahi,6432
+1055,3,47,,Dayarampur,,Harua,Natore,Rajshahi,6431
+1056,3,47,,Harua,,Harua,Natore,Rajshahi,6430
+1057,3,47,409,Hatgurudaspur,,Hatgurudaspur,Natore,Rajshahi,6440
+1058,3,47,,Laxman,,Laxman,Natore,Rajshahi,6410
+1059,3,47,410,Baiddyabal Gharia,,Natore Sadar,Natore,Rajshahi,6402
+1060,3,47,410,Digapatia,,Natore Sadar,Natore,Rajshahi,6401
+1061,3,47,410,Madhnagar,,Natore Sadar,Natore,Rajshahi,6403
+1062,3,47,410,Natore Sadar,,Natore Sadar,Natore,Rajshahi,6400
+1063,3,47,279,Singra,,Singra,Natore,Rajshahi,6450
+1064,3,14,,Banwarinagar,,Banwarinagar,Pabna,Rajshahi,6650
+1065,3,14,134,Bera,,Bera,Pabna,Rajshahi,6680
+1066,3,14,134,Kashinathpur,,Bera,Pabna,Rajshahi,6682
+1067,3,14,134,Nakalia,,Bera,Pabna,Rajshahi,6681
+1068,3,14,134,Puran Bharenga,,Bera,Pabna,Rajshahi,6683
+1069,3,14,3,Bhangura,,Bhangura,Pabna,Rajshahi,6640
+1070,3,14,11,Chatmohar,,Chatmohar,Pabna,Rajshahi,6630
+1071,3,14,,Debottar,,Debottar,Pabna,Rajshahi,6610
+1072,3,14,136,Dhapari,,Ishwardi,Pabna,Rajshahi,6621
+1073,3,14,136,Ishwardi,,Ishwardi,Pabna,Rajshahi,6620
+1074,3,14,136,Pakshi,,Ishwardi,Pabna,Rajshahi,6622
+1075,3,14,136,Rajapur,,Ishwardi,Pabna,Rajshahi,6623
+1076,3,14,369,Hamayetpur,,Pabna Sadar,Pabna,Rajshahi,6602
+1077,3,14,369,Kaliko Cotton Mills,,Pabna Sadar,Pabna,Rajshahi,6601
+1078,3,14,369,Pabna Sadar,,Pabna Sadar,Pabna,Rajshahi,6600
+1079,3,14,452,Sathia,,Sathia,Pabna,Rajshahi,6670
+1080,3,14,137,Sagarkandi,,Sujanagar,Pabna,Rajshahi,6661
+1081,3,14,137,Sujanagar,,Sujanagar,Pabna,Rajshahi,6660
+1082,3,4,60,Arani,,Bagha,Rajshahi,Rajshahi,6281
+1083,3,4,60,Bagha,,Bagha,Rajshahi,Rajshahi,6280
+1084,3,4,,Bhabaniganj,,Bhabaniganj,Rajshahi,Rajshahi,6250
+1085,3,4,,Taharpur,,Bhabaniganj,Rajshahi,Rajshahi,6251
+1086,3,4,61,Charghat,,Charghat,Rajshahi,Rajshahi,6270
+1087,3,4,61,Sarda,,Charghat,Rajshahi,Rajshahi,6271
+1088,3,4,350,Durgapur,,Durgapur,Rajshahi,Rajshahi,6240
+1089,3,4,351,Godagari,,Godagari,Rajshahi,Rajshahi,6290
+1090,3,4,351,Premtoli,,Godagari,Rajshahi,Rajshahi,6291
+1091,3,4,,Khodmohanpur,,Khod Mohanpur,Rajshahi,Rajshahi,6220
+1092,3,4,,Lalitganj,,Lalitganj,Rajshahi,Rajshahi,6210
+1093,3,4,,Rajshahi Sugar Mills,,Lalitganj,Rajshahi,Rajshahi,6211
+1094,3,4,,Shyampur,,Lalitganj,Rajshahi,Rajshahi,6212
+1095,3,4,352,Putia,,Putia,Rajshahi,Rajshahi,6260
+1096,3,4,,Binodpur Bazar,,Rajshahi Sadar,Rajshahi,Rajshahi,6206
+1097,3,4,,Ghuramara,,Rajshahi Sadar,Rajshahi,Rajshahi,6100
+1098,3,4,,Kazla,,Rajshahi Sadar,Rajshahi,Rajshahi,6204
+1099,3,4,,Rajshahi Canttonment,,Rajshahi Sadar,Rajshahi,Rajshahi,6202
+1100,3,4,,Rajshahi Court,,Rajshahi Sadar,Rajshahi,Rajshahi,6201
+1101,3,4,,Rajshahi Sadar,,Rajshahi Sadar,Rajshahi,Rajshahi,6000
+1102,3,4,,Rajshahi University,,Rajshahi Sadar,Rajshahi,Rajshahi,6205
+1103,3,4,,Sapura,,Rajshahi Sadar,Rajshahi,Rajshahi,6203
+1104,3,4,64,Tanor,,Tanor,Rajshahi,Rajshahi,6230
+1105,3,49,,Baiddya Jam Toil,,Baiddya Jam Toil,Sirajgonj,Rajshahi,6730
+1106,3,49,281,Belkuchi,,Belkuchi,Sirajgonj,Rajshahi,6740
+1107,3,49,281,Enayetpur,,Belkuchi,Sirajgonj,Rajshahi,6751
+1108,3,49,281,Rajapur,,Belkuchi,Sirajgonj,Rajshahi,6742
+1109,3,49,281,Sohagpur,,Belkuchi,Sirajgonj,Rajshahi,6741
+1110,3,49,281,Sthal,,Belkuchi,Sirajgonj,Rajshahi,6752
+1111,3,49,,Dhangora,,Dhangora,Sirajgonj,Rajshahi,6720
+1112,3,49,,Malonga,,Dhangora,Sirajgonj,Rajshahi,6721
+1113,3,49,416,Gandail,,Kazipur,Sirajgonj,Rajshahi,6712
+1114,3,49,416,Kazipur,,Kazipur,Sirajgonj,Rajshahi,6710
+1115,3,49,416,Shuvgachha,,Kazipur,Sirajgonj,Rajshahi,6711
+1116,3,49,29,Jamirta,,Shahjadpur,Sirajgonj,Rajshahi,6772
+1117,3,49,29,Kaijuri,,Shahjadpur,Sirajgonj,Rajshahi,6773
+1118,3,49,29,Porjana,,Shahjadpur,Sirajgonj,Rajshahi,6771
+1119,3,49,29,Shahjadpur,,Shahjadpur,Sirajgonj,Rajshahi,6770
+1120,3,49,418,Raipur,,Sirajganj Sadar,Sirajgonj,Rajshahi,6701
+1121,3,49,418,Rashidabad,,Sirajganj Sadar,Sirajgonj,Rajshahi,6702
+1122,3,49,418,Sirajganj Sadar,,Sirajganj Sadar,Sirajgonj,Rajshahi,6700
+1123,3,49,282,Tarash,,Tarash,Sirajgonj,Rajshahi,6780
+1124,3,49,283,Lahiri Mohanpur,,Ullapara,Sirajgonj,Rajshahi,6762
+1125,3,49,283,Salap,,Ullapara,Sirajgonj,Rajshahi,6763
+1126,3,49,283,Ullapara,,Ullapara,Sirajgonj,Rajshahi,6760
+1127,3,49,283,Ullapara R.S,,Ullapara,Sirajgonj,Rajshahi,6761
+1128,7,8,,Bangla Hili,,Bangla Hili,Dinajpur,Rangpur,5270
+1129,7,8,358,Biral,,Biral,Dinajpur,Rangpur,5210
+1130,7,8,84,Birampur,,Birampur,Dinajpur,Rangpur,5266
+1131,7,8,85,Birganj,,Birganj,Dinajpur,Rangpur,5220
+1132,7,8,360,Chrirbandar,,Chrirbandar,Dinajpur,Rangpur,5240
+1133,7,8,360,Ranirbandar,,Chrirbandar,Dinajpur,Rangpur,5241
+1134,7,8,8,Dinajpur Rajbari,,Dinajpur Sadar,Dinajpur,Rangpur,5201
+1135,7,8,8,Dinajpur Sadar,,Dinajpur Sadar,Dinajpur,Rangpur,5200
+1136,7,8,86,Khansama,,Khansama,Dinajpur,Rangpur,5230
+1137,7,8,86,Pakarhat,,Khansama,Dinajpur,Rangpur,5231
+1138,7,8,,Maharajganj,,Maharajganj,Dinajpur,Rangpur,5226
+1139,7,8,87,Daudpur,,Nababganj,Dinajpur,Rangpur,5281
+1140,7,8,87,Gopalpur,,Nababganj,Dinajpur,Rangpur,5282
+1141,7,8,87,Nababganj,,Nababganj,Dinajpur,Rangpur,5280
+1142,7,8,,Ghoraghat,,Osmanpur,Dinajpur,Rangpur,5291
+1143,7,8,,Osmanpur,,Osmanpur,Dinajpur,Rangpur,5290
+1144,7,8,88,Parbatipur,,Parbatipur,Dinajpur,Rangpur,5250
+1145,7,8,361,Phulbari,,Phulbari,Dinajpur,Rangpur,5260
+1146,7,8,,Setabganj,,Setabganj,Dinajpur,Rangpur,5216
+1147,7,53,,Bonarpara,,Bonarpara,Gaibandha,Rangpur,5750
+1148,7,53,,saghata,,Bonarpara,Gaibandha,Rangpur,5751
+1149,7,53,426,Gaibandha Sadar,,Gaibandha Sadar,Gaibandha,Rangpur,5700
+1150,7,53,427,Gobindhaganj,,Gobindaganj,Gaibandha,Rangpur,5740
+1151,7,53,427,Mahimaganj,,Gobindaganj,Gaibandha,Rangpur,5741
+1152,7,53,296,Palashbari,,Palashbari,Gaibandha,Rangpur,5730
+1153,7,53,425,Bharatkhali,,Phulchhari,Gaibandha,Rangpur,5761
+1154,7,53,425,Phulchhari,,Phulchhari,Gaibandha,Rangpur,5760
+1155,7,53,428,Naldanga,,Saadullapur,Gaibandha,Rangpur,5711
+1156,7,53,428,Saadullapur,,Saadullapur,Gaibandha,Rangpur,5710
+1157,7,53,429,Bamandanga,,Sundarganj,Gaibandha,Rangpur,5721
+1158,7,53,429,Sundarganj,,Sundarganj,Gaibandha,Rangpur,5720
+1159,7,54,298,Bhurungamari,,Bhurungamari,Kurigram,Rangpur,5670
+1160,7,54,300,Chilmari,,Chilmari,Kurigram,Rangpur,5630
+1161,7,54,300,Jorgachh,,Chilmari,Kurigram,Rangpur,5631
+1162,7,54,430,Kurigram Sadar,,Kurigram Sadar,Kurigram,Rangpur,5600
+1163,7,54,430,Pandul,,Kurigram Sadar,Kurigram,Rangpur,5601
+1164,7,54,430,Phulbari,,Kurigram Sadar,Kurigram,Rangpur,5680
+1165,7,54,431,Nageshwar,,Nageshwar,Kurigram,Rangpur,5660
+1166,7,54,302,Nazimkhan,,Rajarhat,Kurigram,Rangpur,5611
+1167,7,54,302,Rajarhat,,Rajarhat,Kurigram,Rangpur,5610
+1168,7,54,299,Rajibpur,,Rajibpur,Kurigram,Rangpur,5650
+1169,7,54,303,Roumari,,Roumari,Kurigram,Rangpur,5640
+1170,7,54,432,Bazarhat,,Ulipur,Kurigram,Rangpur,5621
+1171,7,54,432,Ulipur,,Ulipur,Kurigram,Rangpur,5620
+1172,7,55,304,Aditmari,,Aditmari,Lalmonirhat,Rangpur,5510
+1173,7,55,305,Hatibandha,,Hatibandha,Lalmonirhat,Rangpur,5530
+1174,7,55,433,Kulaghat SO,,Lalmonirhat Sadar,Lalmonirhat,Rangpur,5502
+1175,7,55,433,Lalmonirhat Sadar,,Lalmonirhat Sadar,Lalmonirhat,Rangpur,5500
+1176,7,55,433,Moghalhat,,Lalmonirhat Sadar,Lalmonirhat,Rangpur,5501
+1177,7,55,434,Baura,,Patgram,Lalmonirhat,Rangpur,5541
+1178,7,55,434,Burimari,,Patgram,Lalmonirhat,Rangpur,5542
+1179,7,55,434,Patgram,,Patgram,Lalmonirhat,Rangpur,5540
+1180,7,55,,Tushbhandar,,Tushbhandar,Lalmonirhat,Rangpur,5520
+1181,7,56,309,Dimla,,Dimla,Nilphamari,Rangpur,5350
+1182,7,56,309,Ghaga Kharibari,,Dimla,Nilphamari,Rangpur,5351
+1183,7,56,435,Chilahati,,Domar,Nilphamari,Rangpur,5341
+1184,7,56,435,Domar,,Domar,Nilphamari,Rangpur,5340
+1185,7,56,307,Jaldhaka,,Jaldhaka,Nilphamari,Rangpur,5330
+1186,7,56,308,Kishoriganj,,Kishoriganj,Nilphamari,Rangpur,5320
+1187,7,56,436,Nilphamari Sadar,,Nilphamari Sadar,Nilphamari,Rangpur,5300
+1188,7,56,436,Nilphamari Sugar Mil,,Nilphamari Sadar,Nilphamari,Rangpur,5301
+1189,7,56,34,Syedpur,,Syedpur,Nilphamari,Rangpur,5310
+1190,7,56,34,Syedpur Upashahar,,Syedpur,Nilphamari,Rangpur,5311
+1191,7,57,35,Boda,,Boda,Panchagarh,Rangpur,5010
+1192,7,57,,Chotto Dab,,Chotto Dab,Panchagarh,Rangpur,5040
+1193,7,57,,Mirjapur,,Chotto Dab,Panchagarh,Rangpur,5041
+1194,7,57,311,Dabiganj,,Dabiganj,Panchagarh,Rangpur,5020
+1195,7,57,437,Panchagarh Sadar,,Panchagarh Sadar,Panchagarh,Rangpur,5000
+1196,7,57,312,Tetulia,,Tetulia,Panchagarh,Rangpur,5030
+1197,7,2,52,Badarganj,,Badarganj,Rangpur,Rangpur,5430
+1198,7,2,52,Shyampur,,Badarganj,Rangpur,Rangpur,5431
+1199,7,2,348,Gangachara,,Gangachara,Rangpur,Rangpur,5410
+1200,7,2,53,Haragachh,,Kaunia,Rangpur,Rangpur,5441
+1201,7,2,53,Kaunia,,Kaunia,Rangpur,Rangpur,5440
+1202,7,2,346,Mithapukur,,Mithapukur,Rangpur,Rangpur,5460
+1203,7,2,54,Pirgachha,,Pirgachha,Rangpur,Rangpur,5450
+1204,7,2,345,Alamnagar,,Rangpur Sadar,Rangpur,Rangpur,5402
+1205,7,2,345,Mahiganj,,Rangpur Sadar,Rangpur,Rangpur,5403
+1206,7,2,345,Rangpur Cadet Colleg,,Rangpur Sadar,Rangpur,Rangpur,5404
+1207,7,2,345,Rangpur Carmiecal Col,,Rangpur Sadar,Rangpur,Rangpur,5405
+1208,7,2,345,Rangpur Sadar,,Rangpur Sadar,Rangpur,Rangpur,5400
+1209,7,2,345,Rangpur Upa-Shahar,,Rangpur Sadar,Rangpur,Rangpur,5401
+1210,7,2,347,Taraganj,,Taraganj,Rangpur,Rangpur,5420
+1211,7,58,313,Baliadangi,,Baliadangi,Thakurgaon,Rangpur,5140
+1212,7,58,313,Lahiri,,Baliadangi,Thakurgaon,Rangpur,5141
+1213,7,58,,Jibanpur,,Jibanpur,Thakurgaon,Rangpur,5130
+1214,7,58,315,Pirganj,,Pirganj,Thakurgaon,Rangpur,5110
+1215,7,58,315,Pirganj,,Pirganj,Thakurgaon,Rangpur,5470
+1216,7,58,316,Nekmarad,,Rani Sankail,Thakurgaon,Rangpur,5121
+1217,7,58,316,Rani Sankail,,Rani Sankail,Thakurgaon,Rangpur,5120
+1218,7,58,438,Ruhia,,Thakurgaon Sadar,Thakurgaon,Rangpur,5103
+1219,7,58,438,Shibganj,,Thakurgaon Sadar,Thakurgaon,Rangpur,5102
+1220,7,58,438,Thakurgaon Road,,Thakurgaon Sadar,Thakurgaon,Rangpur,5101
+1221,7,58,438,Thakurgaon Sadar,,Thakurgaon Sadar,Thakurgaon,Rangpur,5100
+1222,6,50,284,Azmireeganj,,Azmireeganj,Habiganj,Sylhet,3360
+1223,6,50,419,Bahubal,,Bahubal,Habiganj,Sylhet,3310
+1224,6,50,30,Baniachang,,Baniachang,Habiganj,Sylhet,3350
+1225,6,50,30,Jatrapasha,,Baniachang,Habiganj,Sylhet,3351
+1226,6,50,30,Kadirganj,,Baniachang,Habiganj,Sylhet,3352
+1227,6,50,285,Chandpurbagan,,Chunarughat,Habiganj,Sylhet,3321
+1228,6,50,285,Chunarughat,,Chunarughat,Habiganj,Sylhet,3320
+1229,6,50,285,Narapati,,Chunarughat,Habiganj,Sylhet,3322
+1230,6,50,420,Gopaya,,Hobiganj Sadar,Habiganj,Sylhet,3302
+1231,6,50,420,Hobiganj Sadar,,Hobiganj Sadar,Habiganj,Sylhet,3300
+1232,6,50,420,Shaestaganj,,Hobiganj Sadar,Habiganj,Sylhet,3301
+1233,6,50,,Kalauk,,Kalauk,Habiganj,Sylhet,3340
+1234,6,50,,Lakhai,,Kalauk,Habiganj,Sylhet,3341
+1235,6,50,287,Itakhola,,Madhabpur,Habiganj,Sylhet,3331
+1236,6,50,287,Madhabpur,,Madhabpur,Habiganj,Sylhet,3330
+1237,6,50,287,Saihamnagar,,Madhabpur,Habiganj,Sylhet,3333
+1238,6,50,287,Shahajibazar,,Madhabpur,Habiganj,Sylhet,3332
+1239,6,50,288,Digalbak,,Nabiganj,Habiganj,Sylhet,3373
+1240,6,50,288,Golduba,,Nabiganj,Habiganj,Sylhet,3372
+1241,6,50,288,Goplarbazar,,Nabiganj,Habiganj,Sylhet,3371
+1242,6,50,288,Inathganj,,Nabiganj,Habiganj,Sylhet,3374
+1243,6,50,288,Nabiganj,,Nabiganj,Habiganj,Sylhet,3370
+1244,6,51,289,Baralekha,,Baralekha,Maulvibazar,Sylhet,3250
+1245,6,51,289,Dhakkhinbag,,Baralekha,Maulvibazar,Sylhet,3252
+1246,6,51,289,Juri,,Baralekha,Maulvibazar,Sylhet,3251
+1247,6,51,289,Purbashahabajpur,,Baralekha,Maulvibazar,Sylhet,3253
+1248,6,51,290,Kamalganj,,Kamalganj,Maulvibazar,Sylhet,3220
+1249,6,51,290,Keramatnaga,,Kamalganj,Maulvibazar,Sylhet,3221
+1250,6,51,290,Munshibazar,,Kamalganj,Maulvibazar,Sylhet,3224
+1251,6,51,290,Patrakhola,,Kamalganj,Maulvibazar,Sylhet,3222
+1252,6,51,290,Shamsher Nagar,,Kamalganj,Maulvibazar,Sylhet,3223
+1253,6,51,456,Baramchal,,Kulaura,Maulvibazar,Sylhet,3237
+1254,6,51,456,Kajaldhara,,Kulaura,Maulvibazar,Sylhet,3234
+1255,6,51,456,Karimpur,,Kulaura,Maulvibazar,Sylhet,3235
+1256,6,51,456,Kulaura,,Kulaura,Maulvibazar,Sylhet,3230
+1257,6,51,456,Langla,,Kulaura,Maulvibazar,Sylhet,3232
+1258,6,51,456,Prithimpasha,,Kulaura,Maulvibazar,Sylhet,3233
+1259,6,51,456,Tillagaon,,Kulaura,Maulvibazar,Sylhet,3231
+1260,6,51,421,Afrozganj,,Moulvibazar Sadar,Maulvibazar,Sylhet,3203
+1261,6,51,421,Barakapan,,Moulvibazar Sadar,Maulvibazar,Sylhet,3201
+1262,6,51,421,Monumukh,,Moulvibazar Sadar,Maulvibazar,Sylhet,3202
+1263,6,51,421,Moulvibazar Sadar,,Moulvibazar Sadar,Maulvibazar,Sylhet,3200
+1264,6,51,422,Rajnagar,,Rajnagar,Maulvibazar,Sylhet,3240
+1265,6,51,31,Kalighat,,Srimangal,Maulvibazar,Sylhet,3212
+1266,6,51,31,Khejurichhara,,Srimangal,Maulvibazar,Sylhet,3213
+1267,6,51,31,Narain Chora,,Srimangal,Maulvibazar,Sylhet,3211
+1268,6,51,31,Satgaon,,Srimangal,Maulvibazar,Sylhet,3214
+1269,6,51,31,Srimangal,,Srimangal,Maulvibazar,Sylhet,3210
+1270,6,52,291,Bishamsapur,,Bishamsarpur,Sunamganj,Sylhet,3010
+1271,6,52,32,Chhatak,,Chhatak,Sunamganj,Sylhet,3080
+1272,6,52,32,Chhatak Cement Facto,,Chhatak,Sunamganj,Sylhet,3081
+1273,6,52,32,Chhatak Paper Mills,,Chhatak,Sunamganj,Sylhet,3082
+1274,6,52,32,Chourangi Bazar,,Chhatak,Sunamganj,Sylhet,3893
+1275,6,52,32,Gabindaganj,,Chhatak,Sunamganj,Sylhet,3083
+1276,6,52,32,Gabindaganj Natun Ba,,Chhatak,Sunamganj,Sylhet,3084
+1277,6,52,32,Islamabad,,Chhatak,Sunamganj,Sylhet,3088
+1278,6,52,32,jahidpur,,Chhatak,Sunamganj,Sylhet,3087
+1279,6,52,32,Khurma,,Chhatak,Sunamganj,Sylhet,3085
+1280,6,52,32,Moinpur,,Chhatak,Sunamganj,Sylhet,3086
+1281,6,52,,Dhirai Chandpur,,Dhirai Chandpur,Sunamganj,Sylhet,3040
+1282,6,52,,Jagdal,,Dhirai Chandpur,Sunamganj,Sylhet,3041
+1283,6,52,451,Duara bazar,,Duara bazar,Sunamganj,Sylhet,3070
+1284,6,52,,Ghungiar,,Ghungiar,Sunamganj,Sylhet,3050
+1285,6,52,293,Atuajan,,Jagnnathpur,Sunamganj,Sylhet,3062
+1286,6,52,293,Hasan Fatemapur,,Jagnnathpur,Sunamganj,Sylhet,3063
+1287,6,52,293,Jagnnathpur,,Jagnnathpur,Sunamganj,Sylhet,3060
+1288,6,52,293,Rasulganj,,Jagnnathpur,Sunamganj,Sylhet,3064
+1289,6,52,293,Shiramsi,,Jagnnathpur,Sunamganj,Sylhet,3065
+1290,6,52,293,Syedpur,,Jagnnathpur,Sunamganj,Sylhet,3061
+1291,6,52,,Sachna,,Sachna,Sunamganj,Sylhet,3020
+1292,6,52,424,Pagla,,Sunamganj Sadar,Sunamganj,Sylhet,3001
+1293,6,52,424,Patharia,,Sunamganj Sadar,Sunamganj,Sylhet,3002
+1294,6,52,424,Sunamganj Sadar,,Sunamganj Sadar,Sunamganj,Sylhet,3000
+1295,6,52,295,Tahirpur,,Tahirpur,Sunamganj,Sylhet,3030
+1296,6,6,6,Balaganj,,Balaganj,Sylhet,Sylhet,3120
+1297,6,6,6,Begumpur,,Balaganj,Sylhet,Sylhet,3125
+1298,6,6,6,Brahman Shashon,,Balaganj,Sylhet,Sylhet,3122
+1299,6,6,6,Gaharpur,,Balaganj,Sylhet,Sylhet,3128
+1300,6,6,6,Goala Bazar,,Balaganj,Sylhet,Sylhet,3124
+1301,6,6,6,Karua,,Balaganj,Sylhet,Sylhet,3121
+1302,6,6,6,Kathal Khair,,Balaganj,Sylhet,Sylhet,3127
+1303,6,6,6,Natun Bazar,,Balaganj,Sylhet,Sylhet,3129
+1304,6,6,6,Omarpur,,Balaganj,Sylhet,Sylhet,3126
+1305,6,6,6,Tajpur,,Balaganj,Sylhet,Sylhet,3123
+1306,6,6,71,Bianibazar,,Bianibazar,Sylhet,Sylhet,3170
+1307,6,6,71,Churkai,,Bianibazar,Sylhet,Sylhet,3175
+1308,6,6,71,jaldup,,Bianibazar,Sylhet,Sylhet,3171
+1309,6,6,71,Kurar bazar,,Bianibazar,Sylhet,Sylhet,3173
+1310,6,6,71,Mathiura,,Bianibazar,Sylhet,Sylhet,3172
+1311,6,6,71,Salia bazar,,Bianibazar,Sylhet,Sylhet,3174
+1312,6,6,72,Bishwanath,,Bishwanath,Sylhet,Sylhet,3130
+1313,6,6,72,Dashghar,,Bishwanath,Sylhet,Sylhet,3131
+1314,6,6,72,Deokalas,,Bishwanath,Sylhet,Sylhet,3133
+1315,6,6,72,Doulathpur,,Bishwanath,Sylhet,Sylhet,3132
+1316,6,6,72,Singer kanch,,Bishwanath,Sylhet,Sylhet,3134
+1317,6,6,2,Fenchuganj,,Fenchuganj,Sylhet,Sylhet,3116
+1318,6,6,2,Fenchuganj SareKarkh,,Fenchuganj,Sylhet,Sylhet,3117
+1319,6,6,75,Chiknagul,,Jaintapur,Sylhet,Sylhet,3152
+1320,6,6,74,Gowainghat,,Gowainghat,Sylhet,Sylhet,3150
+1321,6,6,74,Jaflong,,Gowainghat,Sylhet,Sylhet,3151
+1322,6,6,73,banigram,,Gopalganj,Sylhet,Sylhet,3164
+1323,6,6,73,Chandanpur,,Gopalganj,Sylhet,Sylhet,3165
+1324,6,6,73,Dakkhin Bhadashore,,Gopalganj,Sylhet,Sylhet,3162
+1325,6,6,73,Dhaka Dakkhin,,Gopalganj,Sylhet,Sylhet,3161
+1326,6,6,73,Gopalgannj,,Gopalganj,Sylhet,Sylhet,3160
+1327,6,6,73,Ranaping,,Gopalganj,Sylhet,Sylhet,3163
+1328,6,6,75,Jaintapur,,Jaintapur,Sylhet,Sylhet,3156
+1329,6,6,78,Ichhamati,,Jakiganj,Sylhet,Sylhet,3191
+1330,6,6,78,Jakiganj,,Jakiganj,Sylhet,Sylhet,3190
+1331,6,6,76,Chatulbazar,,Kanaighat,Sylhet,Sylhet,3181
+1332,6,6,76,Gachbari,,Kanaighat,Sylhet,Sylhet,3183
+1333,6,6,76,Kanaighat,,Kanaighat,Sylhet,Sylhet,3180
+1334,6,6,76,Manikganj,,Kanaighat,Sylhet,Sylhet,3182
+1335,6,6,7,Kompanyganj,,Kompanyganj,Sylhet,Sylhet,3140
+1336,6,6,77,Birahimpur,,Sylhet Sadar,Sylhet,Sylhet,3106
+1337,6,6,77,Jalalabad,,Sylhet Sadar,Sylhet,Sylhet,3107
+1338,6,6,77,Jalalabad Cantoment,,Sylhet Sadar,Sylhet,Sylhet,3104
+1339,6,6,77,Kadamtali,,Sylhet Sadar,Sylhet,Sylhet,3111
+1340,6,6,77,Kamalbazer,,Sylhet Sadar,Sylhet,Sylhet,3112
+1341,6,6,77,Khadimnagar,,Sylhet Sadar,Sylhet,Sylhet,3103
+1342,6,6,77,Lalbazar,,Sylhet Sadar,Sylhet,Sylhet,3113
+1343,6,6,77,Mogla,,Sylhet Sadar,Sylhet,Sylhet,3108
+1344,6,6,77,Ranga Hajiganj,,Sylhet Sadar,Sylhet,Sylhet,3109
+1345,6,6,77,Shahajalal Science &,,Sylhet Sadar,Sylhet,Sylhet,3114
+1346,6,6,77,Silam,,Sylhet Sadar,Sylhet,Sylhet,3105
+1347,6,6,77,Sylhe Sadar,,Sylhet Sadar,Sylhet,Sylhet,3100
+1348,6,6,77,Sylhet Biman Bondar,,Sylhet Sadar,Sylhet,Sylhet,3102
+1349,6,6,77,Sylhet Cadet Col,,Sylhet Sadar,Sylhet,Sylhet,3101

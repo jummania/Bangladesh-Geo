@@ -114,3 +114,10 @@ footer p{margin:4px 0}
   .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
   .searchbox button{padding:11px 18px}
 }
+
+/* professional typography */
+body{font-family:"Hind Siliguri","Noto Sans Bengali",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
+h1,h2,h3,.brand strong{font-family:"Noto Sans Bengali","Hind Siliguri",Inter,sans-serif;letter-spacing:-.01em}
+.hero h1{font-weight:800;line-height:1.15}
+.stat b,.facts,.meta{font-family:Inter,"Hind Siliguri",sans-serif;font-variant-numeric:tabular-nums}
+.postcode{font-family:Inter,monospace;font-weight:800;font-size:1.35rem;letter-spacing:.08em}

@@ -4,15 +4,15 @@ const REPO_URL = "https://github.com/jummania/Bangladesh-Divisions-Districts-and
 const PAGE = 60;
 
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর",
+  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodes:"পোস্টকোড", postcodesTitle:"পোস্ট অফিস ও পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
     filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", massgravesTitle:"গণকবর ও বধ্যভূমি",
-    footer:"তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS",
+    footer:"তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS · পোস্টকোড: ifahimreza/bangladesh-geojson",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
-    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর",
+    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর", postcodes:"পোস্টকোড",
     population:"জনসংখ্যা", households:"খানা", male:"পুরুষ", female:"নারী", hijra:"হিজড়া",
     formed:"গঠিত", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
     results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
@@ -20,15 +20,15 @@ const I18N = {
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
     allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে" },
-  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves",
+  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves", postcodes:"Postcodes", postcodesTitle:"Post Offices & Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
     filterPh:"Filter this list…", loadMore:"Load more", massgravesTitle:"Mass Graves & Killing Fields",
-    footer:"Sources: BBS Census 2022, Geocode & GIS",
+    footer:"Sources: BBS Census 2022, Geocode & GIS · Postcodes: ifahimreza/bangladesh-geojson",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
-    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves",
+    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves", postcodes:"Postcodes",
     population:"Population", households:"Households", male:"Male", female:"Female", hijra:"Hijra",
     formed:"Formed", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
     results:"results", total:"Total", showing:"Showing", loading:"Loading…",
@@ -64,6 +64,8 @@ function factsHTML(r) {
   if (r.formed_year) f.push(`📅 ${t("formed")} ${num(r.formed_year)}`);
   if (r.ward) f.push(`${t("ward")}: ${esc(r.ward)}`);
   if (r.location_text) f.push(`📍 ${esc(r.location_text)}`);
+  if (r.postcode) f.push(`✉️ <span class="postcode">${esc(r.postcode)}</span>`);
+  if (r.upazila_en) f.push(`📍 ${esc(r.upazila_en)}, ${esc(r.district_en||"")}`);
   return f.length ? `<div class="facts">${f.map(x => `<span>${x}</span>`).join("")}</div>` : "";
 }
 function cardHTML(table, r, clickableLabel) {
@@ -234,6 +236,25 @@ async function gravePage(reset) {
 $("graveMore").onclick = () => gravePage(false);
 $("graveFilter").addEventListener("input", debounce(() => gravePage(true)));
 
+let postcodeOffset=0, postcodeTotal=0;
+async function postcodePage(reset){
+  const grid=$("postcodeGrid");
+  if(reset){postcodeOffset=0;grid.innerHTML=loadingHTML();}
+  const p=new URLSearchParams({limit:PAGE,offset:postcodeOffset});
+  const q=$("postcodeFilter").value.trim(); if(q)p.set("q",q);
+  try{
+    const d=await api(`/postcodes?${p}`); postcodeTotal=d.total;
+    const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
+    if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
+    postcodeOffset+=d.count;
+    $("postcodeMeta").textContent=`${t("total")} ${num(postcodeTotal)} · ${t("showing")} ${num(postcodeOffset)}`;
+    $("postcodeMore").classList.toggle("hidden",postcodeOffset>=postcodeTotal);
+    grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
+  }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
+}
+$("postcodeMore").onclick=()=>postcodePage(false);
+$("postcodeFilter").addEventListener("input",debounce(()=>postcodePage(true)));
+
 /* ---------- detail drawer ---------- */
 async function showDetail(table, id) {
   const drawer = $("drawer"), body = $("drawerBody");
@@ -253,6 +274,9 @@ async function showDetail(table, id) {
     if (r.thana_en) kv.push([t("thana"), esc(r.thana_en)]);
     if (r.mauza_en) kv.push([t("mauza"), esc(r.mauza_en)]);
     if (r.location_text) kv.push([t("location"), esc(r.location_text)]);
+    if (r.postcode) kv.push([t("postcodes"), esc(r.postcode)]);
+    if (r.upazila_en) kv.push([t("upazilas"), esc(r.upazila_en)]);
+    if (r.district_en) kv.push([t("districts"), esc(r.district_en)]);
     if (kv.length) html += `<div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>`;
     if (r.population_male != null && r.population) {
       const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
@@ -333,7 +357,7 @@ $("closeSearch").onclick = () => $("searchSection").classList.add("hidden");
 /* ---------- tabs / language / stats ---------- */
 function switchTab(name) {
   document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-  ["browse", "city", "municipality", "massgraves"].forEach(n =>
+  ["browse", "city", "municipality", "massgraves", "postcodes"].forEach(n =>
     $("tab-" + n).classList.toggle("hidden", n !== name));
 }
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
@@ -346,7 +370,7 @@ $("brandHome").onclick = e => { e.preventDefault(); window.scrollTo({ top: 0, be
 async function loadStats() {
   try {
     const d = await api("");
-    const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves"];
+    const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves","postcodes"];
     $("stats").innerHTML = order.map(k =>
       `<div class="stat"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></div>`).join("");
   } catch (e) { $("stats").innerHTML = ""; }
@@ -357,7 +381,7 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
-  loadStats(); browseRender(); cityList.render(); muniList.render(); gravePage(true);
+  loadStats(); browseRender(); cityList.render(); muniList.render(); gravePage(true); postcodePage(true);
 }
 $("langToggle").onclick = () => {
   lang = lang === "bn" ? "en" : "bn";
