@@ -1,0 +1,43 @@
+# Vercel Speed Insights Installation
+
+Successfully installed and configured Vercel Speed Insights for the Bangladesh Geo API project.
+
+## Changes Made
+
+### 1. Package Installation
+- **File Modified**: `package.json`
+- **Action**: Added `@vercel/speed-insights` version ^2.1.1 as a dependency
+- **Lock File**: Updated `package-lock.json` to include the new dependency
+
+### 2. HTML Integration
+- **File Modified**: `public/index.html`
+- **Action**: Added Speed Insights scripts before the closing `</body>` tag
+- **Implementation**: 
+  - Added initialization script: `window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };`
+  - Added deferred script import: `<script defer src="/_vercel/speed-insights/script.js"></script>`
+- **Framework**: HTML/Vanilla JavaScript (following official Vercel documentation for non-framework projects)
+
+### 3. Security Configuration
+- **File Modified**: `vercel.json`
+- **Action**: Updated Content-Security-Policy headers to allow Speed Insights scripts
+- **Changes**:
+  - Added `https://va.vercel-scripts.com` to `script-src` directive (for Speed Insights script loading)
+  - Added `https://vitals.vercel-insights.com` to `connect-src` directive (for data transmission)
+
+## Implementation Details
+
+This project is a Vercel serverless function application with vanilla HTML/JavaScript frontend. Following the official Vercel Speed Insights quickstart documentation (https://vercel.com/docs/speed-insights/quickstart), I used the HTML implementation approach since the project doesn't use a framework like Next.js, React, or Vue.
+
+The Speed Insights will now automatically track Core Web Vitals and performance metrics when the application is deployed to Vercel.
+
+## Verification
+
+- ✅ Package installed successfully via npm
+- ✅ No dependency conflicts
+- ✅ HTML script tags added in correct location
+- ✅ CSP headers updated to allow necessary domains
+- ✅ Lock file (package-lock.json) updated
+
+## Next Steps
+
+After deploying to Vercel, Speed Insights will automatically begin collecting performance data. You can view the metrics in your Vercel dashboard under the "Speed Insights" tab.

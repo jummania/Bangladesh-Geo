@@ -1,1 +1,1 @@
-{"name":"bangladesh-geo-api","version":"1.0.0","private":true,"engines":{"node":">=18"}}
+{"name":"bangladesh-geo-api","version":"1.0.0","private":true,"engines":{"node":">=18"},"dependencies":{"@vercel/speed-insights":"^2.1.1"}}
