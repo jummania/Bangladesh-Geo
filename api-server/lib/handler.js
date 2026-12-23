@@ -1,4 +1,4 @@
-const fs=require('fs'),path=require('path'),zlib=require('zlib');
+const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require('crypto');
 const TABLES={
  divisions:{file:'divisions',filters:[]},
  districts:{file:'districts',filters:['division_id']},
@@ -48,13 +48,20 @@ function load(name){
  const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
  cache[name]=data;return data;
 }
+let currentReq=null;
 function send(res,code,obj){
- res.statusCode=code;
- res.setHeader('Content-Type','application/json; charset=utf-8');
+ const body=code===204?'':JSON.stringify(obj);
  res.setHeader('Access-Control-Allow-Origin','*');
  res.setHeader('Access-Control-Allow-Methods','GET,OPTIONS');
- res.setHeader('Cache-Control','public, max-age=3600, s-maxage=86400');
- res.end(JSON.stringify(obj));
+ res.setHeader('Cache-Control','public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+ if(code===200&&body){
+   const etag='"'+crypto.createHash('sha1').update(body).digest('base64url')+'"';
+   res.setHeader('ETag',etag);
+   if(currentReq&&currentReq.headers['if-none-match']===etag){res.statusCode=304;return res.end();}
+ }
+ res.statusCode=code;
+ res.setHeader('Content-Type','application/json; charset=utf-8');
+ res.end(body);
 }
 
 function pagination(q,total){
@@ -71,6 +78,7 @@ function pagination(q,total){
    hasPrevious,hasNext,offset};
 }
 module.exports=async(req,res)=>{
+ currentReq=req;
  if(req.method==='OPTIONS')return send(res,204,{});
  const url=new URL(req.url,'http://x');
  let parts=url.pathname.replace(/^\/api\/?/,'').split('/').filter(Boolean);
