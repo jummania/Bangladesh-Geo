@@ -5,7 +5,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Hind Siliguri","Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body{margin:0;font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--green);text-decoration:none}
 .hidden{display:none!important}
 .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;
@@ -116,8 +116,8 @@ footer p{margin:4px 0}
 }
 
 /* professional typography */
-body{font-family:"Hind Siliguri","Noto Sans Bengali",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
-h1,h2,h3,.brand strong{font-family:"Noto Sans Bengali","Hind Siliguri",Inter,sans-serif;letter-spacing:-.01em}
+body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
+h1,h2,h3,.brand strong{font-family:"Hind Siliguri","Noto Sans Bengali",sans-serif;letter-spacing:-.01em}
 .hero h1{font-weight:800;line-height:1.15}
-.stat b,.facts,.meta{font-family:Inter,"Hind Siliguri",sans-serif;font-variant-numeric:tabular-nums}
-.postcode{font-family:Inter,monospace;font-weight:800;font-size:1.35rem;letter-spacing:.08em}
+.stat b,.facts,.meta{font-family:"Hind Siliguri","Noto Sans Bengali",sans-serif;font-variant-numeric:tabular-nums}
+.postcode{font-family:"Hind Siliguri",monospace;font-weight:800;font-size:1.35rem;letter-spacing:.08em}
