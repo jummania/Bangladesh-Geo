@@ -15,6 +15,19 @@ const TABLES={
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
 };
 const cache={};
+function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','upazila_en','upazila_bn','postcode','wiki_title','mauza_en','ward'];
+function score(row,term){
+ let best=null;
+ for(const f of SEARCH_FIELDS){
+   const v=norm(row[f]); if(!v||!v.includes(term))continue;
+   const name=(f==='name_bn'||f==='name_en');
+   const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
+   if(best===null||s<best)best=s;
+ }
+ return best;
+}
+function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
 function load(name){
  if(cache[name])return cache[name];
  const dir=path.join(__dirname,'..','data');
@@ -43,18 +56,22 @@ module.exports=async(req,res)=>{
      counts:Object.fromEntries(Object.entries(TABLES).map(([k,v])=>[k,load(v.file).length]))});
  }
  if(parts[0]==='search'){
-   const term=(q.q||'').trim().toLowerCase();
+   const term=norm(q.q);
    if(!term)return send(res,400,{error:'q parameter required'});
-   const limit=Math.min(parseInt(q.limit)||50,500);
-   const results=[];
+   const limit=Math.min(parseInt(q.limit)||100,1000);
+   const offset=parseInt(q.offset)||0;
+   const scored=[];
    for(const [table,cfg] of Object.entries(TABLES)){
      for(const row of load(cfg.file)){
-       const bn=(row.name_bn||'').toLowerCase(),en=((row.name_en||'')+' '+(row.postcode||'')+' '+(row.upazila_en||'')+' '+(row.district_en||'')).toLowerCase();
-       if(bn.includes(term)||en.includes(term)){results.push({table,...row});if(results.length>=limit)break;}
+       const s=score(row,term);
+       if(s!==null)scored.push({s,table,row});
      }
-     if(results.length>=limit)break;
    }
-   return send(res,200,{data:results,count:results.length,q:q.q});
+   scored.sort((a,b)=>a.s-b.s||nameLen(a.row)-nameLen(b.row));
+   const counts={};
+   for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
+   const data=scored.slice(offset,offset+limit).map(x=>({table:x.table,...x.row}));
+   return send(res,200,{data,count:data.length,total:scored.length,counts_by_table:counts,limit,offset,q:q.q});
  }
  const cfg=TABLES[parts[0]];
  if(!cfg)return send(res,404,{error:'unknown endpoint',endpoints:Object.keys(TABLES)});
@@ -70,8 +87,9 @@ module.exports=async(req,res)=>{
    if(q[f]!==undefined)filtered=filtered.filter(r=>String(r[f])===String(q[f]));
  }
  if(q.q){
-   const term=q.q.toLowerCase();
-   filtered=filtered.filter(r=>(r.name_bn||'').toLowerCase().includes(term)||((r.name_en||'')+' '+(r.postcode||'')+' '+(r.upazila_en||'')+' '+(r.district_en||'')).toLowerCase().includes(term));
+   const term=norm(q.q);
+   filtered=filtered.map(r=>({s:score(r,term),r})).filter(x=>x.s!==null)
+     .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
  const total=filtered.length;
  const limit=Math.min(parseInt(q.limit)||100,1000);

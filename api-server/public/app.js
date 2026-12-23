@@ -348,12 +348,12 @@ async function doSearch(q) {
   $("searchResults").innerHTML = loadingHTML();
   sec.scrollIntoView({ behavior: "smooth" });
   try {
-    const d = await api(`/search?q=${encodeURIComponent(q)}&limit=100`);
+    const d = await api(`/search?q=${encodeURIComponent(q)}&limit=500`);
     if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
     $("searchResults").innerHTML =
-      `<p class="meta">${num(d.count)} ${t("results")}</p>` +
+      `<p class="meta">${num(d.total ?? d.count)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
         `<h3>${esc(t(table))} (${num(rows.length)})</h3><div class="grid">${rows.map(r => cardHTML(table, r)).join("")}</div>`
       ).join("");
