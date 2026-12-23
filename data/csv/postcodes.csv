@@ -555,26 +555,26 @@ id,division_id,district_id,upazila_id,name_en,name_bn,upazila_en,postcode
 554,1,24,17,Maksudpur,মকসুদপুর,,8140
 555,1,24,458,Patgati,পাটগাতী,,8121
 556,1,24,458,Tungipara,টুঙ্গিপাড়া,,8120
-557,1,19,166,Dewangonj,দেওয়ানগঞ্জ,,2030
-558,1,19,166,Dewangonj S. Mills,,,2031
-559,1,19,167,Durmoot,,,2021
-560,1,19,167,Gilabari,গিলাবাড়ি,,2022
-561,1,19,167,Islampur,ইসলামপুর,,2020
-562,1,19,168,Jamalpur,জামালপুর,,2000
-563,1,19,168,Nandina,নান্দিনা,,2001
-564,1,19,168,Narundi,৬নং নরুন্দী,,2002
-565,1,19,170,Jamalpur,জামালপুর,,2011
-566,1,19,170,Mahmoodpur,,,2013
-567,1,19,170,Malancha,মালঞ্চা,,2012
-568,1,19,170,Malandah,,,2010
-569,1,19,169,Balijhuri,বালিঝুরি,,2041
-570,1,19,169,Mathargonj,,,2040
-571,1,19,171,Bausee,,,2052
-572,1,19,171,Gunerbari,গুণেরবাড়ি,,2051
-573,1,19,171,Jagannath Ghat,,,2053
-574,1,19,171,Jamuna Sar Karkhana,,,2055
-575,1,19,171,Pingna,৫নং পিংনা,,2054
-576,1,19,171,Shorishabari,,,2050
+557,8,19,166,Dewangonj,দেওয়ানগঞ্জ,,2030
+558,8,19,166,Dewangonj S. Mills,,,2031
+559,8,19,167,Durmoot,,,2021
+560,8,19,167,Gilabari,গিলাবাড়ি,,2022
+561,8,19,167,Islampur,ইসলামপুর,,2020
+562,8,19,168,Jamalpur,জামালপুর,,2000
+563,8,19,168,Nandina,নান্দিনা,,2001
+564,8,19,168,Narundi,৬নং নরুন্দী,,2002
+565,8,19,170,Jamalpur,জামালপুর,,2011
+566,8,19,170,Mahmoodpur,,,2013
+567,8,19,170,Malancha,মালঞ্চা,,2012
+568,8,19,170,Malandah,,,2010
+569,8,19,169,Balijhuri,বালিঝুরি,,2041
+570,8,19,169,Mathargonj,,,2040
+571,8,19,171,Bausee,,,2052
+572,8,19,171,Gunerbari,গুণেরবাড়ি,,2051
+573,8,19,171,Jagannath Ghat,,,2053
+574,8,19,171,Jamuna Sar Karkhana,,,2055
+575,8,19,171,Pingna,৫নং পিংনা,,2054
+576,8,19,171,Shorishabari,,,2050
 577,1,25,192,Bajitpur,বাজিতপুর,,2336
 578,1,25,192,Laksmipur,,,2338
 579,1,25,192,Sararchar,সরারচর,,2337
@@ -665,37 +665,37 @@ id,division_id,district_id,upazila_id,name_en,name_bn,upazila_en,postcode
 664,1,28,211,Pura,,,1527
 665,1,28,211,Pura EDSO,,,1526
 666,1,28,211,Tangibari,,,1520
-667,1,9,89,Bhaluka,ভালুকা,,2240
-668,1,9,91,Fulbaria,ফুলবাড়িয়া,,2216
-669,1,9,92,Duttarbazar,,,2234
-670,1,9,92,Gaforgaon,,,2230
-671,1,9,92,Kandipara,কান্দিপাড়া,,2233
-672,1,9,92,Shibganj,শিবগঞ্জ,,2231
-673,1,9,92,Usti,,,2232
-674,1,9,9,Gouripur,গৌরীপুর,,2270
-675,1,9,9,Ramgopalpur,রামগোপালপুর,,2271
-676,1,9,93,Dhara,ধারা,,2261
-677,1,9,93,Haluaghat,হালুয়াঘাট,,2260
-678,1,9,93,Munshirhat,,,2262
-679,1,9,94,Atharabari,আঠারবাড়ি,,2282
-680,1,9,94,Isshwargonj,,,2280
-681,1,9,94,Sohagi,সোহাগী,,2281
-682,1,9,95,Muktagachha,মুক্তাগাছা,,2210
-683,1,9,365,Agriculture Universi,,,2202
-684,1,9,365,Biddyaganj,,,2204
-685,1,9,365,Kawatkhali,,,2201
-686,1,9,365,Mymensingh Sadar,ময়মনসিংহ সদর,,2200
-687,1,9,365,Pearpur,পেয়ারপুর,,2205
-688,1,9,365,Shombhuganj,,,2203
-689,1,9,96,Gangail,,,2291
-690,1,9,96,Nandail,নান্দাইল,,2290
-691,1,9,97,Beltia,বেলটিয়া,,2251
-692,1,9,97,Phulpur,ফুলপুর,,2250
-693,1,9,97,Tarakanda,তারাকান্দা,,2252
-694,1,9,98,Ahmadbad,,,2221
-695,1,9,98,Dhala,ধলা,,2223
-696,1,9,98,Ram Amritaganj,রাম অমৃতগঞ্জ,,2222
-697,1,9,98,Trishal,ত্রিশাল,,2220
+667,8,9,89,Bhaluka,ভালুকা,,2240
+668,8,9,91,Fulbaria,ফুলবাড়িয়া,,2216
+669,8,9,92,Duttarbazar,,,2234
+670,8,9,92,Gaforgaon,,,2230
+671,8,9,92,Kandipara,কান্দিপাড়া,,2233
+672,8,9,92,Shibganj,শিবগঞ্জ,,2231
+673,8,9,92,Usti,,,2232
+674,8,9,9,Gouripur,গৌরীপুর,,2270
+675,8,9,9,Ramgopalpur,রামগোপালপুর,,2271
+676,8,9,93,Dhara,ধারা,,2261
+677,8,9,93,Haluaghat,হালুয়াঘাট,,2260
+678,8,9,93,Munshirhat,,,2262
+679,8,9,94,Atharabari,আঠারবাড়ি,,2282
+680,8,9,94,Isshwargonj,,,2280
+681,8,9,94,Sohagi,সোহাগী,,2281
+682,8,9,95,Muktagachha,মুক্তাগাছা,,2210
+683,8,9,365,Agriculture Universi,,,2202
+684,8,9,365,Biddyaganj,,,2204
+685,8,9,365,Kawatkhali,,,2201
+686,8,9,365,Mymensingh Sadar,ময়মনসিংহ সদর,,2200
+687,8,9,365,Pearpur,পেয়ারপুর,,2205
+688,8,9,365,Shombhuganj,,,2203
+689,8,9,96,Gangail,,,2291
+690,8,9,96,Nandail,নান্দাইল,,2290
+691,8,9,97,Beltia,বেলটিয়া,,2251
+692,8,9,97,Phulpur,ফুলপুর,,2250
+693,8,9,97,Tarakanda,তারাকান্দা,,2252
+694,8,9,98,Ahmadbad,,,2221
+695,8,9,98,Dhala,ধলা,,2223
+696,8,9,98,Ram Amritaganj,রাম অমৃতগঞ্জ,,2222
+697,8,9,98,Trishal,ত্রিশাল,,2220
 698,1,29,212,Araihazar,আড়াইহাজার,,1450
 699,1,29,212,Gopaldi,গোপালদী,,1451
 700,1,29,,Baidder Bazar,,Baidder Bazar,1440
@@ -735,24 +735,24 @@ id,division_id,district_id,upazila_id,name_en,name_bn,upazila_en,postcode
 734,1,30,21,Radhaganj bazar,রাধাগঞ্জ বাজার,,1632
 735,1,30,21,Raypura,রায়পুরা,,1630
 736,1,30,216,Shibpur,শিবপুর,,1620
-737,1,59,36,Susnng Durgapur,,,2420
-738,1,59,317,Atpara,আটপাড়া,,2470
-739,1,59,318,Barhatta,বারহাট্টা,,2440
-740,1,59,,Dharampasha,,Dharmapasha,2450
-741,1,59,,Dhobaura,ধোবাউড়া,Dhobaura,2416
-742,1,59,,Sakoai,,Dhobaura,2417
-743,1,59,320,Kalmakanda,কলমাকান্দা,,2430
-744,1,59,321,Kendua,কেন্দুয়া,,2480
-745,1,59,319,Khaliajhri,,,2460
-746,1,59,319,Shaldigha,শালদীঘা,,2462
-747,1,59,322,Madan,মদন,,2490
-748,1,59,,Moddoynagar,,Moddhynagar,2456
-749,1,59,37,Mohanganj,মোহনগঞ্জ,,2446
-750,1,59,323,Baikherhati,,,2401
-751,1,59,323,Netrakona Sadar,,,2400
-752,1,59,324,Jaria Jhanjhail,,,2412
-753,1,59,324,Purbadhola,,,2410
-754,1,59,324,Shamgonj,,,2411
+737,8,59,36,Susnng Durgapur,,,2420
+738,8,59,317,Atpara,আটপাড়া,,2470
+739,8,59,318,Barhatta,বারহাট্টা,,2440
+740,8,59,,Dharampasha,,Dharmapasha,2450
+741,8,59,,Dhobaura,ধোবাউড়া,Dhobaura,2416
+742,8,59,,Sakoai,,Dhobaura,2417
+743,8,59,320,Kalmakanda,কলমাকান্দা,,2430
+744,8,59,321,Kendua,কেন্দুয়া,,2480
+745,8,59,319,Khaliajhri,,,2460
+746,8,59,319,Shaldigha,শালদীঘা,,2462
+747,8,59,322,Madan,মদন,,2490
+748,8,59,,Moddoynagar,,Moddhynagar,2456
+749,8,59,37,Mohanganj,মোহনগঞ্জ,,2446
+750,8,59,323,Baikherhati,,,2401
+751,8,59,323,Netrakona Sadar,,,2400
+752,8,59,324,Jaria Jhanjhail,,,2412
+753,8,59,324,Purbadhola,,,2410
+754,8,59,324,Shamgonj,,,2411
 755,1,31,217,Baliakandi,বালিয়াকান্দি,,7730
 756,1,31,217,Nalia,নালিয়া,,7731
 757,1,31,388,Mrigibazar,মৃগীবাজার,,7723
@@ -774,14 +774,14 @@ id,division_id,district_id,upazila_id,name_en,name_bn,upazila_en,postcode
 773,1,32,389,Angaria,আঙ্গারিয়া,,8001
 774,1,32,389,Chikandi,চিকন্দি,,8002
 775,1,32,389,Shariatpur Sadar,শরিয়তপুর সদর,,8000
-776,1,60,,Bakshigonj,,Bakshigonj,2140
-777,1,60,325,Jhinaigati,,,2120
-778,1,60,326,Gonopaddi,,,2151
-779,1,60,326,Nakla,নকলা,,2150
-780,1,60,327,Hatibandha,হাতীবান্ধা,,2111
-781,1,60,327,Nalitabari,নালিতাবাড়ী,,2110
-782,1,60,,Sherpur Shadar,,Sherpur Shadar,2100
-783,1,60,,Shribardi,,Shribardi,2130
+776,8,60,,Bakshigonj,,Bakshigonj,2140
+777,8,60,325,Jhinaigati,,,2120
+778,8,60,326,Gonopaddi,,,2151
+779,8,60,326,Nakla,নকলা,,2150
+780,8,60,327,Hatibandha,হাতীবান্ধা,,2111
+781,8,60,327,Nalitabari,নালিতাবাড়ী,,2110
+782,8,60,,Sherpur Shadar,,Sherpur Shadar,2100
+783,8,60,,Shribardi,,Shribardi,2130
 784,1,17,150,Basail,বাসাইল,,1920
 785,1,17,151,Bhuapur,ভূঞাপুর,,1960
 786,1,17,152,Delduar,দেলদুয়ার,,1910
