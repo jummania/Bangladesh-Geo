@@ -2,13 +2,13 @@
 
 Open dataset, REST API and website for the administrative geography of Bangladesh: divisions, districts, upazilas, unions, villages, city corporations, municipalities, police stations (thanas), postcodes and 1971 mass graves.
 
-[![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://bangladeshgeo.vercel.app/)
-[![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://bangladeshgeo.vercel.app/api)
+[![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
+[![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
 [![License](https://img.shields.io/badge/license-Apache%202.0-555555?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information?style=flat-square)](https://github.com/jummania/Bangladesh-Geo/stargazers)
 
-**Website:** https://bangladeshgeo.vercel.app/  
-**API base URL:** `https://bangladeshgeo.vercel.app/api`
+**Website:** https://geo.jummania.com/  
+**API base URL:** `https://geo.jummania.com/api`
 
 | 90,049 villages | BBS Census 2022 | Bilingual dataset | Relational structure |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Parent names are not duplicated in child rows: a row carries only its parent ids
 
 ## API reference
 
-Base URL: `https://bangladeshgeo.vercel.app/api`
+Base URL: `https://geo.jummania.com/api`
 
 No authentication is required and CORS is open. List responses use a consistent envelope:
 
@@ -127,27 +127,27 @@ The website URL structure mirrors the API: removing `/api` from an API URL opens
 Districts of a division:
 
 ```bash
-curl "https://bangladeshgeo.vercel.app/api/districts?division_id=1"
+curl "https://geo.jummania.com/api/districts?division_id=1"
 ```
 
 Villages of a union, paginated:
 
 ```bash
-curl "https://bangladeshgeo.vercel.app/api/villages?union_id=2969&page=1&perPage=100"
+curl "https://geo.jummania.com/api/villages?union_id=2969&page=1&perPage=100"
 ```
 
 Search in Bengali or English:
 
 ```bash
-curl "https://bangladeshgeo.vercel.app/api/search?q=গুলশান"
-curl "https://bangladeshgeo.vercel.app/api/search?q=gulshan"
+curl "https://geo.jummania.com/api/search?q=গুলশান"
+curl "https://geo.jummania.com/api/search?q=gulshan"
 ```
 
 JavaScript:
 
 ```js
 const response = await fetch(
-  "https://bangladeshgeo.vercel.app/api/search?q=তালশহর"
+  "https://geo.jummania.com/api/search?q=তালশহর"
 );
 const { data, pagination } = await response.json();
 ```
@@ -157,7 +157,7 @@ PHP:
 ```php
 <?php
 $json = file_get_contents(
-    "https://bangladeshgeo.vercel.app/api/postcodes?postcode=1000"
+    "https://geo.jummania.com/api/postcodes?postcode=1000"
 );
 $data = json_decode($json, true);
 ```

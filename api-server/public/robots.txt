@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Sitemap: https://bangladeshgeo.vercel.app/sitemap.xml
+Sitemap: https://geo.jummania.com/sitemap.xml

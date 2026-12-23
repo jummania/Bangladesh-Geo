@@ -1,7 +1,7 @@
 // Server-side meta injection + crawler prerender for UI routes.
 // UI URL mirrors API: /villages/8191 here, /api/villages/8191 for JSON.
 const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require('crypto');
-const SITE='https://bangladeshgeo.vercel.app';
+const SITE='https://geo.jummania.com';
 const TABLES={
  divisions:{file:'divisions',bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
  districts:{file:'districts',bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
