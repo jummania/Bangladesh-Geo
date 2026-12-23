@@ -1,4 +1,5 @@
 /* Bangladesh Geo UI — API base (change here if the API domain changes) */
+document.querySelectorAll(".seo-prerender").forEach(e=>e.remove());
 const API_BASE = "/api";
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage

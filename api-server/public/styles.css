@@ -185,3 +185,6 @@ footer{line-height:1.7}
 [data-theme="dark"] .searchbox input{color:var(--ink)}
 [data-theme="dark"] .chain-node:before{background:var(--card)}
 [data-theme="dark"] .popbar{background:#24382d}
+
+.topnav a[data-tab]{display:none}
+.seo-prerender{max-width:900px;margin:24px auto;padding:0 16px}
