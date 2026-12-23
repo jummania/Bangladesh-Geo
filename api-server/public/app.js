@@ -11,7 +11,7 @@ const I18N = {
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
-    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", massgravesTitle:"গণকবর ও বধ্যভূমি",
+    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"← আগের", next:"পরের →", page:"পৃষ্ঠা", massgravesTitle:"গণকবর ও বধ্যভূমি",
     footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
@@ -27,7 +27,7 @@ const I18N = {
     eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
-    filterPh:"Filter this list…", loadMore:"Load more", massgravesTitle:"Mass Graves & Killing Fields",
+    filterPh:"Filter this list…", loadMore:"Load more", prev:"← Prev", next:"Next →", page:"Page", massgravesTitle:"Mass Graves & Killing Fields",
     footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
@@ -131,17 +131,53 @@ function cardHTML(table, r, clickableLabel) {
   return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${esc(info)}</span>` : ""}</li>`;
 }
 const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
-function tableWrap(rows, withSource=true) {
-  return `<ol class="plain-list">${rows}</ol>${withSource ? sourceLine() : ""}`;
+function tableWrap(rows, withSource=true, start=1) {
+  return `<ol class="plain-list" start="${start}">${rows}</ol>${withSource ? sourceLine() : ""}`;
 }
-function setRows(grid, html) {
-  grid.innerHTML = html ? tableWrap(html) : `<div class="empty">${t("none")}</div>`;
+function setRows(grid, html, start=1) {
+  grid.innerHTML = html ? tableWrap(html, true, start) : `<div class="empty">${t("none")}</div>`;
 }
 function appendRows(grid, html) {
   const ol = grid.querySelector("ol.plain-list");
   if (ol) ol.insertAdjacentHTML("beforeend", html);
   else setRows(grid, html);
 }
+/* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
+function pagerHTML(pg) {
+  if (!pg || pg.totalPages < 2) return "";
+  return `<nav class="pager" aria-label="${t("page")}">
+    <button type="button" class="pager-btn" data-pager="prev" ${pg.hasPrevious ? "" : "disabled"}>${t("prev")}</button>
+    <span class="pager-info">${t("page")} ${num(pg.currentPage)} / ${num(pg.totalPages)}</span>
+    <button type="button" class="pager-btn" data-pager="next" ${pg.hasNext ? "" : "disabled"}>${t("next")}</button>
+  </nav>`;
+}
+function renderPager(anchor, pg, onPage) {
+  // anchor = the old Load-more button; pager sits right below the list, replacing it
+  if (anchor) anchor.classList.add("hidden");
+  let el = anchor && anchor.parentElement.querySelector(":scope > .pager");
+  if (!el && anchor) { el = document.createElement("div"); anchor.after(el); }
+  if (!el) return;
+  el.outerHTML = pagerHTML(pg) || '<div class="pager-empty"></div>';
+  const nav = anchor.parentElement.querySelector(":scope > .pager");
+  if (!nav) return;
+  const prev = nav.querySelector('[data-pager="prev"]'), next = nav.querySelector('[data-pager="next"]');
+  if (prev) prev.onclick = () => { if (pg.previousPage) onPage(pg.previousPage); };
+  if (next) next.onclick = () => { if (pg.nextPage) onPage(pg.nextPage); };
+}
+function goPage(table, params, newPage, reload) {
+  routeTable = table; routeId = null; routeParams = { ...params };
+  currentTab = TABLE_TAB[table] || currentTab;
+  routePage = Math.max(1, newPage);
+  syncURL();
+  reload();
+}
+function pageMeta(meta, pg) {
+  const from = pg.total ? pg.offset + 1 : 0;
+  const to = Math.min(pg.offset + pg.perPage, pg.total);
+  meta.textContent = `${t("total")} ${num(pg.total)} · ${t("page")} ${num(pg.currentPage)}/${num(pg.totalPages || 1)} · ${t("showing")} ${num(from)}–${num(to)}`;
+}
+function listStart(pg) { return pg.offset + 1; }
+
 
 /* ---------- generic paginated list ---------- */
 function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
@@ -208,26 +244,17 @@ async function browseRender() {
 async function loadBrowse(level) {
   const grid = $("browseGrid"), more = $("browseMore"), meta = $("browseMeta");
   grid.innerHTML = loadingHTML();
-  let offset = 0, total = 0;
-  async function page(reset) {
-    const p = new URLSearchParams({ perPage: pageSizeFor(level.table), offset, ...extraParams(level.table), ...browseList.state.params });
-    const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
-    try {
-      const d = await api(`/${level.table}?${p}`);
-      total = d.pagination.total;
-      const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
-      if (reset) setRows(grid, html);
-      else appendRows(grid, html);
-      offset += d.data.length;
-      meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
-      more.classList.toggle("hidden", offset >= total);
-      grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
-    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
-  }
-  more.onclick = () => { shown.browse += routePerPage; routePage++; syncURL(); page(false); };
-  // restore page count from URL (page=N shows first N pages, like the API)
-  await page(true);
-  while(offset < routePage * routePerPage && offset < total) await page(false);
+  const curPage = routeTable === level.table ? routePage : 1;
+  const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor(level.table), ...extraParams(level.table), ...browseList.state.params });
+  const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
+  try {
+    const d = await api(`/${level.table}?${p}`);
+    const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
+    setRows(grid, html, listStart(d.pagination));
+    pageMeta(meta, d.pagination);
+    renderPager(more, d.pagination, np => goPage(level.table, { ...browseList.state.params }, np, () => loadBrowse(level)));
+    grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
+  } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
 async function browseOpen(table, id) {
   const level = LEVELS.find(l => l.table === table);
@@ -245,22 +272,20 @@ $("browseFilter").addEventListener("input", debounce(() => { shown.browse=PAGE; 
 function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
   const grid = $(prefix + "Grid"), more = $(prefix + "More"), meta = $(prefix + "Meta");
   const filter = $(prefix + "Filter"), title = $(prefix + "Title"), crumb = $(prefix + "Crumb");
-  let parent = null, offset = 0, total = 0;
+  let parent = null;
   async function page(reset) {
-    if (reset) { offset = 0; grid.innerHTML = loadingHTML(); }
+    grid.innerHTML = loadingHTML();
     const table = parent ? childTable : parentTable;
-    const p = new URLSearchParams({ perPage: pageSizeFor(table), offset, ...extraParams(table) });
+    const curPage = routeTable === table ? routePage : 1;
+    const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor(table), ...extraParams(table) });
     if (parent) p.set(filterKey, parent.id);
     const q = filter.value.trim(); if (q) p.set("q", q);
     try {
       const d = await api(`/${table}?${p}`);
-      total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
-      if (reset) setRows(grid, html);
-      else appendRows(grid, html);
-      offset += d.data.length;
-      meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
-      more.classList.toggle("hidden", offset >= total);
+      setRows(grid, html, listStart(d.pagination));
+      pageMeta(meta, d.pagination);
+      renderPager(more, d.pagination, np => goPage(table, parent ? { [filterKey]: parent.id } : {}, np, () => page(true)));
       grid.querySelectorAll(".card").forEach(c => c.onclick = async () => {
         if (!parent) {
           const dd = await api(`/${parentTable}/${c.dataset.id}`);
@@ -275,91 +300,80 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
     crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
       (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
     crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; setRoute(parentTable); render(); };
-    (async () => { await page(true); while(offset < routePage * routePerPage && offset < total && routeTable === (parent ? childTable : parentTable)) await page(false); })();
+    page(true);
   }
-  more.onclick = () => { shown[prefix==="city"?"city":"municipality"] += routePerPage; routePage++; syncURL(); page(false); };
   filter.addEventListener("input", debounce(() => { routePage=1; syncURL(false); page(true); }));
   return { render, get parent(){return parent;}, setParent:(v)=>{parent=v;}, reset: () => { parent = null; render(); } };
 }
 const cityList = drillList("city", "city-corporations", "city-areas", "city_corporation_id", "allCity");
 const muniList = drillList("muni", "municipalities", "municipality-areas", "municipality_id", "allMuni");
 
-let graveOffset = 0, graveTotal = 0;
 async function gravePage(reset) {
   const grid = $("graveGrid");
-  if (reset) { graveOffset = 0; grid.innerHTML = loadingHTML(); }
-  const p = new URLSearchParams({ perPage: pageSizeFor("mass-graves"), offset: graveOffset, ...extraParams("mass-graves") });
+  grid.innerHTML = loadingHTML();
+  const curPage = routeTable === "mass-graves" ? routePage : 1;
+  const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor("mass-graves"), ...extraParams("mass-graves") });
   const q = $("graveFilter").value.trim(); if (q) p.set("q", q);
   try {
     const d = await api(`/mass-graves?${p}`);
-    graveTotal = d.pagination.total;
     const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
-    if (reset) setRows(grid, html);
-    else appendRows(grid, html);
-    graveOffset += d.data.length;
-    $("graveMeta").textContent = `${t("total")} ${num(graveTotal)} · ${t("showing")} ${num(graveOffset)}`;
-    $("graveMore").classList.toggle("hidden", graveOffset >= graveTotal);
+    setRows(grid, html, listStart(d.pagination));
+    pageMeta($("graveMeta"), d.pagination);
+    renderPager($("graveMore"), d.pagination, np => goPage("mass-graves", extraParams("mass-graves"), np, () => gravePage(true)));
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
   } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-$("graveMore").onclick = () => { shown.massgraves += routePerPage; routePage++; syncURL(); gravePage(false); };
 $("graveFilter").addEventListener("input", debounce(() => { routePage=1; syncURL(false); gravePage(true); }));
 
-let postcodeOffset=0, postcodeTotal=0;
 async function postcodePage(reset){
   const grid=$("postcodeGrid");
-  if(reset){postcodeOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({perPage:pageSizeFor("postcodes"),offset:postcodeOffset,...extraParams("postcodes")});
+  grid.innerHTML=loadingHTML();
+  const curPage=routeTable==="postcodes"?routePage:1;
+  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("postcodes"),...extraParams("postcodes")});
   const q=$("postcodeFilter").value.trim(); if(q)p.set("q",q);
   try{
-    const d=await api(`/postcodes?${p}`); postcodeTotal=d.pagination.total;
+    const d=await api(`/postcodes?${p}`);
     const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
-    if(reset)setRows(grid,html); else appendRows(grid,html);
-    postcodeOffset+=d.data.length;
-    $("postcodeMeta").textContent=`${t("total")} ${num(postcodeTotal)} · ${t("showing")} ${num(postcodeOffset)}`;
-    $("postcodeMore").classList.toggle("hidden",postcodeOffset>=postcodeTotal);
+    setRows(grid,html,listStart(d.pagination));
+    pageMeta($("postcodeMeta"),d.pagination);
+    renderPager($("postcodeMore"),d.pagination,np=>goPage("postcodes",extraParams("postcodes"),np,()=>postcodePage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
   }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
 }
-$("postcodeMore").onclick=()=>{shown.postcodes+=routePerPage;routePage++;syncURL();postcodePage(false);};
 $("postcodeFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);postcodePage(true);}));
 
-let thanaOffset=0, thanaTotal=0;
 async function thanaPage(reset){
   const grid=$("thanaGrid");
-  if(reset){thanaOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({perPage:pageSizeFor("thanas"),offset:thanaOffset,...extraParams("thanas")});
+  grid.innerHTML=loadingHTML();
+  const curPage=routeTable==="thanas"?routePage:1;
+  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("thanas"),...extraParams("thanas")});
   const q=$("thanaFilter").value.trim(); if(q)p.set("q",q);
   try{
-    const d=await api(`/thanas?${p}`); thanaTotal=d.pagination.total;
+    const d=await api(`/thanas?${p}`);
     const html=d.data.map(r=>cardHTML("thanas",r)).join("");
-    if(reset)setRows(grid,html); else appendRows(grid,html);
-    thanaOffset+=d.data.length;
-    $("thanaMeta").textContent=`${t("total")} ${num(thanaTotal)} · ${t("showing")} ${num(thanaOffset)}`;
-    $("thanaMore").classList.toggle("hidden",thanaOffset>=thanaTotal);
+    setRows(grid,html,listStart(d.pagination));
+    pageMeta($("thanaMeta"),d.pagination);
+    renderPager($("thanaMore"),d.pagination,np=>goPage("thanas",extraParams("thanas"),np,()=>thanaPage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("thanas",+c.dataset.id));
   }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
 }
-$("thanaMore").onclick=()=>{shown.thanas+=routePerPage;routePage++;syncURL();thanaPage(false);};
 $("thanaFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);thanaPage(true);}));
 
-let specialOffset=0, specialTotal=0;
 async function specialPage(reset){
   const grid=$("specialGrid"); if(!grid) return;
-  if(reset){specialOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({perPage:pageSizeFor("special-units"),offset:specialOffset,...extraParams("special-units")});
+  grid.innerHTML=loadingHTML();
+  const curPage=routeTable==="special-units"?routePage:1;
+  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("special-units"),...extraParams("special-units")});
   const q=$("specialFilter").value.trim(); if(q)p.set("q",q);
   try{
-    const d=await api(`/special-units?${p}`); specialTotal=d.pagination.total;
+    const d=await api(`/special-units?${p}`);
     const html=d.data.map(r=>cardHTML("special-units",r)).join("");
-    if(reset)setRows(grid,html); else appendRows(grid,html);
-    specialOffset+=d.data.length;
-    $("specialMeta").textContent=`${t("total")} ${num(specialTotal)} · ${t("showing")} ${num(specialOffset)}`;
-    $("specialMore").classList.toggle("hidden",specialOffset>=specialTotal);
+    setRows(grid,html,listStart(d.pagination));
+    pageMeta($("specialMeta"),d.pagination);
+    renderPager($("specialMore"),d.pagination,np=>goPage("special-units",extraParams("special-units"),np,()=>specialPage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("special-units",+c.dataset.id));
   }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
 }
-if($("specialMore")) $("specialMore").onclick=()=>{shown.special+=routePerPage;routePage++;syncURL();specialPage(false);};
 if($("specialFilter")) $("specialFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);specialPage(true);}));
 
 /* ---------- detail drawer ---------- */
@@ -593,7 +607,13 @@ async function doSearch(q, preservePage=false) {
       `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
         `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false)}`
-      ).join("") + sourceLine();
+      ).join("") + pagerHTML(d.pagination) + sourceLine();
+    const sp = $("searchResults").querySelector(".pager");
+    if (sp) {
+      const pv = sp.querySelector('[data-pager="prev"]'), nx = sp.querySelector('[data-pager="next"]');
+      if (pv) pv.onclick = () => { if (d.pagination.previousPage) { routePage = d.pagination.previousPage; syncURL(); doSearch(q, true); } };
+      if (nx) nx.onclick = () => { if (d.pagination.nextPage) { routePage = d.pagination.nextPage; syncURL(); doSearch(q, true); } };
+    }
     $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () => {
       const table = c.dataset.table, id = +c.dataset.id;
       if (LEVELS.some(l => l.table === table && l.child)) {
@@ -642,9 +662,7 @@ function applyLang() {
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
   loadParentMaps().then(async () => { loadStats(); browseRender(); cityList.render(); muniList.render();
-    await gravePage(true); while(graveOffset<(routeTable==="mass-graves"?routePage*routePerPage:PAGE) && graveOffset<graveTotal) await gravePage(false);
-    await postcodePage(true); while(postcodeOffset<(routeTable==="postcodes"?routePage*routePerPage:PAGE) && postcodeOffset<postcodeTotal) await postcodePage(false);
-    await thanaPage(true); await specialPage(true); while(specialOffset<(routeTable==="special-units"?routePage*routePerPage:PAGE) && specialOffset<specialTotal) await specialPage(false); while(thanaOffset<(routeTable==="thanas"?routePage*routePerPage:PAGE) && thanaOffset<thanaTotal) await thanaPage(false); });
+    gravePage(true); postcodePage(true); thanaPage(true); specialPage(true); });
 }
 $("langToggle").onclick = () => {
   lang = lang === "bn" ? "en" : "bn";
