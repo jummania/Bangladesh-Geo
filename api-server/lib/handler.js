@@ -16,7 +16,18 @@ const TABLES={
 };
 const cache={};
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
-const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','district_bn','division_bn','upazila_en','upazila_bn','postcode','wiki_title','mauza_en','ward'];
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','wiki_title','mauza_en','ward','location_text'];
+const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas'};
+let parentNames=null;
+function parentScore(row,term){
+ if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en)];}}
+ let best=null;
+ for(const f of Object.keys(PARENT_TABLES)){
+   const names=row[f]!=null&&parentNames[f][row[f]]; if(!names)continue;
+   for(const v of names){ if(v&&v.includes(term)){const sc=v===term?3:4; if(best===null||sc<best)best=sc;} }
+ }
+ return best;
+}
 function score(row,term){
  let best=null;
  for(const f of SEARCH_FIELDS){
@@ -25,7 +36,8 @@ function score(row,term){
    const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
    if(best===null||s<best)best=s;
  }
- return best;
+ const ps=parentScore(row,term);
+ return best===null?ps:(ps===null?best:Math.min(best,ps));
 }
 function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
 function load(name){

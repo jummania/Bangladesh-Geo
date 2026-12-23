@@ -73,6 +73,8 @@ Field names are consistent across tables. Typical fields:
 
 Table-specific fields (for example `ward`, `thana_en`, `mauza_en`, `postcode`, `subdomain`) are documented by the data itself and returned unchanged by the API.
 
+Parent names are not duplicated in child rows: a row carries only its parent ids (for example a postcode has `division_id`, `district_id`, `upazila_id`, not `district_en`). Resolve names by joining the parent table, or use `/api/search`, which also matches parent names. The one exception is provenance: where a parent could not be verified and the id is `null`, the source name is kept (for example `upazila_en` on a postcode with no `upazila_id`, or `district_name_source` on an unmatched mass grave).
+
 ## API reference
 
 Base URL: `https://bangladesh-divisions-districts-and.vercel.app/api`

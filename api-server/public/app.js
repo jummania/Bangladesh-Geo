@@ -45,6 +45,15 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
 const $ = id => document.getElementById(id);
+const parentMaps = { districts: {}, upazilas: {} };
+async function loadParentMaps() {
+  try {
+    const [d, u] = await Promise.all([api("/districts?perPage=100"), api("/upazilas?perPage=1000")]);
+    d.data.forEach(r => parentMaps.districts[r.id] = r);
+    u.data.forEach(r => parentMaps.upazilas[r.id] = r);
+  } catch (e) { /* parent names are decorative */ }
+}
+const parentName = (map, id) => { const r = parentMaps[map][id]; return r ? nameOf(r) : ""; };
 
 async function api(path) {
   const res = await fetch(API_BASE + path);
@@ -65,8 +74,9 @@ function factsHTML(r) {
   if (r.ward) f.push(`${t("ward")}: ${esc(r.ward)}`);
   if (r.location_text) f.push(`📍 ${esc(r.location_text)}`);
   if (r.postcode) f.push(`✉️ <span class="postcode">${esc(r.postcode)}</span>`);
-  if (r.upazila_en) f.push(`📍 ${esc(r.upazila_en)}, ${esc(r.district_en||"")}`);
-  if (r.district_bn) f.push(`📍 ${esc(r.district_bn)} জেলা`);
+  const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
+  const distName = r.district_id ? parentName("districts", r.district_id) : "";
+  if (upName || distName) f.push(`📍 ${esc([upName, distName].filter(Boolean).join(", "))}`);
   if (r.type_bn) f.push(esc(r.type_bn));
   return f.length ? `<div class="facts">${f.map(x => `<span>${x}</span>`).join("")}</div>` : "";
 }
@@ -296,8 +306,10 @@ async function showDetail(table, id) {
     if (r.mauza_en) kv.push([t("mauza"), esc(r.mauza_en)]);
     if (r.location_text) kv.push([t("location"), esc(r.location_text)]);
     if (r.postcode) kv.push([t("postcodes"), esc(r.postcode)]);
-    if (r.upazila_en) kv.push([t("upazilas"), esc(r.upazila_en)]);
-    if (r.district_en) kv.push([t("districts"), esc(r.district_en)]);
+    const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
+    const distName = r.district_id ? parentName("districts", r.district_id) : "";
+    if (upName) kv.push([t("upazilas"), esc(upName)]);
+    if (distName) kv.push([t("districts"), esc(distName)]);
     if (kv.length) html += `<div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>`;
     if (r.population_male != null && r.population) {
       const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
@@ -402,7 +414,7 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
-  loadStats(); browseRender(); cityList.render(); muniList.render(); gravePage(true); postcodePage(true); thanaPage(true);
+  loadParentMaps().then(() => { loadStats(); browseRender(); cityList.render(); muniList.render(); gravePage(true); postcodePage(true); thanaPage(true); });
 }
 $("langToggle").onclick = () => {
   lang = lang === "bn" ? "en" : "bn";
