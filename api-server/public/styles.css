@@ -53,10 +53,6 @@ a.stat:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .panel-head{display:flex;justify-content:space-between;align-items:center}
 .panel-head h2{margin:0}
 .ghost{background:none;border:0;font-size:20px;cursor:pointer;color:var(--muted);padding:6px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;
-  font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;color:var(--ink)}
-.tab.active{background:var(--green);border-color:var(--green);color:#fff}
 .breadcrumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;font-weight:600}
 .breadcrumb button{background:#e7f2ec;border:0;color:var(--green);border-radius:999px;
   padding:5px 14px;cursor:pointer;font-family:inherit;font-weight:600;font-size:15px}
@@ -169,3 +165,8 @@ h1,h2,h3,.brand strong{font-family:"Hind Siliguri",sans-serif;font-weight:600;le
 .pager-btn:hover:not(:disabled){background:var(--green2)}
 .pager-btn:disabled{background:#c9d8cf;color:#7d8f85;cursor:default}
 .pager-info{color:var(--muted);font-weight:600}
+
+/* stats as selected/unselected options (tabs removed) */
+a.stat{opacity:.82}
+a.stat.active{background:#fff;color:var(--green);border-color:#fff;opacity:1;box-shadow:inset 0 -4px 0 var(--red)}
+a.stat.active span{opacity:1;font-weight:700}
