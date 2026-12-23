@@ -16,7 +16,7 @@ const TABLES={
 };
 const cache={};
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
-const SEARCH_FIELDS=['name_bn','name_en','thana_en','upazila_en','upazila_bn','postcode','wiki_title','mauza_en','ward'];
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','district_bn','division_bn','upazila_en','upazila_bn','postcode','wiki_title','mauza_en','ward'];
 function score(row,term){
  let best=null;
  for(const f of SEARCH_FIELDS){

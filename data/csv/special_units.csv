@@ -1,13 +1,13 @@
 id,upazila_id,name_en,name_bn,type,formed_year,bbs_code,latitude,longitude
-1,226,Chandpai Range,,forest_range,,997,22.06382601,89.66210193
-2,228,Sundarban (Reserve Forest),,forest_range,,997,22.01173712,89.82162005
-3,468,Bogura Cantonment,,cantonment,,998,24.78621003,89.37683272
-4,471,Cantonment,,cantonment,,998,,
-5,59,Savar Cantonment,,cantonment,,998,23.91142452,90.26972417
-6,185,Gazipur Cantonment,,cantonment,,998,24.09286544,90.43350832
-7,354,Jashore Cantonment,,cantonment,,998,23.18459314,89.16874395
-8,138,Nalian Range,,forest_range,,997,22.13769718,89.53824808
-9,34,Saidpur Cantonment,,cantonment,,998,25.7648432,88.91403803
-10,24,Satkhira Range,,forest_range,,997,21.93375839,89.19005654
+1,226,Chandpai Range,চাঁদপাই রেঞ্জ,forest_range,,997,22.06382601,89.66210193
+2,228,Sundarban (Reserve Forest),সুন্দরবন (রিজার্ভ ফরেস্ট),forest_range,,997,22.01173712,89.82162005
+3,468,Bogura Cantonment,বগুড়া ক্যান্টনমেন্ট,cantonment,,998,24.78621003,89.37683272
+4,471,Cantonment,ক্যান্টনমেন্ট,cantonment,,998,,
+5,59,Savar Cantonment,সাভার ক্যান্টনমেন্ট,cantonment,,998,23.91142452,90.26972417
+6,185,Gazipur Cantonment,গাজীপুর ক্যান্টনমেন্ট,cantonment,,998,24.09286544,90.43350832
+7,354,Jashore Cantonment,যশোর ক্যান্টনমেন্ট,cantonment,,998,23.18459314,89.16874395
+8,138,Nalian Range,নলিয়ান রেঞ্জ,forest_range,,997,22.13769718,89.53824808
+9,34,Saidpur Cantonment,সৈদপুর ক্যান্টনমেন্ট,cantonment,,998,25.7648432,88.91403803
+10,24,Satkhira Range,সাতক্ষীরা রেঞ্জ,forest_range,,997,21.93375839,89.19005654
 11,390,Sheikh Russel Cantonment,,cantonment,,998,23.4054548,90.26338528
-12,77,Cantonment Union,,cantonment,,998,24.92409515,91.97156185
+12,77,Cantonment Union,ক্যান্টনমেন্ট ইউনিয়ন,cantonment,,998,24.92409515,91.97156185
