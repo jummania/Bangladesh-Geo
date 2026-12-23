@@ -97,6 +97,7 @@ function describe(table,row,chain){
 }
 function render(meta,prerender,status){
  let html=getTemplate();
+ if(!meta.keepHome)html=html.replace(/<!--home-->[\s\S]*?<!--\/home-->/,'');
  const rep=(re,val)=>{html=html.replace(re,val);};
  rep(/<title>[^<]*<\/title>/,`<title>${esc(meta.title)}</title>`);
  rep(/(<meta name="description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);
@@ -279,8 +280,8 @@ module.exports=async(req,res)=>{
     const divs=load('divisions');
     out=render({title:'বাংলাদেশ জিও — Bangladesh Geo | ৯০,০৪৯ গ্রাম, বিভাগ, জেলা, উপজেলা, ইউনিয়ন',
       description:'Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
-      canonical:SITE+'/',tab:'browse'},
-      `<section class="seo-prerender"><h2>বিভাগসমূহ</h2><p>${esc(listSentence('divisions',divs.length,null))}</p>${linkList('divisions',divs,null,'/divisions',{})}<p class="source-line">${esc(sourceLine('divisions'))}</p></section>`);
+      canonical:SITE+'/',tab:'browse',keepHome:true},
+'');
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
