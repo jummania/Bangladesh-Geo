@@ -19,7 +19,7 @@ const I18N = {
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
-    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক" },
+    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য" },
   en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves", postcodes:"Postcodes", thanas:"Thanas", thanasTitle:"Thanas (Police Stations)", postcodesTitle:"Post Offices & Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
@@ -35,7 +35,7 @@ const I18N = {
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
     source:"Source", website:"Website", govSite:"Government website of this union", allDivisions:"All divisions", allCity:"All city corporations",
-    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Mass Grave", postcode:"Postcode", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates" }
+    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Mass Grave", postcode:"Postcode", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates", name:"Name", info:"Info" }
 };
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
@@ -107,28 +107,36 @@ function toast(msg) {
 }
 const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("loading")}</div>`;
 
-function factsHTML(r) {
+function infoText(r) {
   const f = [];
-  if (r.population != null) f.push(`👥 ${t("population")} ${num(r.population)}`);
-  if (r.households != null) f.push(`🏠 ${t("households")} ${num(r.households)}`);
-  if (r.formed_year) f.push(`📅 ${t("formed")} ${num(r.formed_year)}`);
-  if (r.ward) f.push(`${t("ward")}: ${esc(r.ward)}`);
-  if (r.location_text) f.push(`📍 ${esc(r.location_text)}`);
-  if (r.postcode) f.push(`✉️ <span class="postcode">${esc(r.postcode)}</span>`);
+  if (r.population != null) f.push(`${t("population")} ${num(r.population)}`);
+  if (r.households != null) f.push(`${t("households")} ${num(r.households)}`);
+  if (r.formed_year) f.push(`${t("formed")} ${lang === "bn" ? bnDigits(r.formed_year) : r.formed_year}`);
+  if (r.ward) f.push(`${t("ward")}: ${r.ward}`);
+  if (r.postcode) f.push(`${t("postcode")} ${r.postcode}`);
+  if (r.location_text) f.push(r.location_text);
   const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
   const distName = r.district_id ? parentName("districts", r.district_id) : "";
-  if (upName || distName) f.push(`📍 ${esc([upName, distName].filter(Boolean).join(", "))}`);
-  if (r.type_bn) f.push(esc(r.type_bn));
-  return f.length ? `<div class="facts">${f.map(x => `<span>${x}</span>`).join("")}</div>` : "";
+  if (upName || distName) f.push([upName, distName].filter(Boolean).join(", "));
+  if (r.type_bn) f.push(r.type_bn);
+  return f.join(" · ");
 }
 function cardHTML(table, r, clickableLabel) {
-  return `<button class="card" type="button" data-table="${table}" data-id="${r.id}">
-    <span class="badge">${esc(t(table))}</span>
-    <h3>${esc(nameOf(r))}</h3>
-    ${subName(r) ? `<p class="en">${esc(subName(r))}</p>` : ""}
-    ${factsHTML(r)}
-    <div class="go">${clickableLabel || t("detail")}</div>
-  </button>`;
+  const bn = r.name_bn || "—", en = r.name_en || "—";
+  const main = lang === "bn" ? bn : en, sub = lang === "bn" ? en : bn;
+  const info = infoText(r);
+  return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${esc(info)}</span>` : ""}</li>`;
+}
+function tableWrap(rows) {
+  return `<ol class="plain-list">${rows}</ol><p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
+}
+function setRows(grid, html) {
+  grid.innerHTML = html ? tableWrap(html) : `<div class="empty">${t("none")}</div>`;
+}
+function appendRows(grid, html) {
+  const ol = grid.querySelector("ol.plain-list");
+  if (ol) ol.insertAdjacentHTML("beforeend", html);
+  else setRows(grid, html);
 }
 
 /* ---------- generic paginated list ---------- */
@@ -142,8 +150,8 @@ function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
       const d = await api(`/${endpoint}?${p}`);
       state.total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, label)).join("");
-      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
-      else grid.insertAdjacentHTML("beforeend", html);
+      if (reset) setRows(grid, html);
+      else appendRows(grid, html);
       state.offset += d.data.length;
       meta.textContent = `${t("total")} ${num(state.total)} · ${t("showing")} ${num(state.offset)}`;
       more.classList.toggle("hidden", state.offset >= state.total);
@@ -204,8 +212,8 @@ async function loadBrowse(level) {
       const d = await api(`/${level.table}?${p}`);
       total = d.pagination.total;
       const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
-      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
-      else grid.insertAdjacentHTML("beforeend", html);
+      if (reset) setRows(grid, html);
+      else appendRows(grid, html);
       offset += d.data.length;
       meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
       more.classList.toggle("hidden", offset >= total);
@@ -244,8 +252,8 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
       const d = await api(`/${table}?${p}`);
       total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
-      if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
-      else grid.insertAdjacentHTML("beforeend", html);
+      if (reset) setRows(grid, html);
+      else appendRows(grid, html);
       offset += d.data.length;
       meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
       more.classList.toggle("hidden", offset >= total);
@@ -282,8 +290,8 @@ async function gravePage(reset) {
     const d = await api(`/mass-graves?${p}`);
     graveTotal = d.pagination.total;
     const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
-    if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
-    else grid.insertAdjacentHTML("beforeend", html);
+    if (reset) setRows(grid, html);
+    else appendRows(grid, html);
     graveOffset += d.data.length;
     $("graveMeta").textContent = `${t("total")} ${num(graveTotal)} · ${t("showing")} ${num(graveOffset)}`;
     $("graveMore").classList.toggle("hidden", graveOffset >= graveTotal);
@@ -302,7 +310,7 @@ async function postcodePage(reset){
   try{
     const d=await api(`/postcodes?${p}`); postcodeTotal=d.pagination.total;
     const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
-    if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
+    if(reset)setRows(grid,html); else appendRows(grid,html);
     postcodeOffset+=d.data.length;
     $("postcodeMeta").textContent=`${t("total")} ${num(postcodeTotal)} · ${t("showing")} ${num(postcodeOffset)}`;
     $("postcodeMore").classList.toggle("hidden",postcodeOffset>=postcodeTotal);
@@ -321,7 +329,7 @@ async function thanaPage(reset){
   try{
     const d=await api(`/thanas?${p}`); thanaTotal=d.pagination.total;
     const html=d.data.map(r=>cardHTML("thanas",r)).join("");
-    if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
+    if(reset)setRows(grid,html); else appendRows(grid,html);
     thanaOffset+=d.data.length;
     $("thanaMeta").textContent=`${t("total")} ${num(thanaTotal)} · ${t("showing")} ${num(thanaOffset)}`;
     $("thanaMore").classList.toggle("hidden",thanaOffset>=thanaTotal);
@@ -340,7 +348,7 @@ async function specialPage(reset){
   try{
     const d=await api(`/special-units?${p}`); specialTotal=d.pagination.total;
     const html=d.data.map(r=>cardHTML("special-units",r)).join("");
-    if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
+    if(reset)setRows(grid,html); else appendRows(grid,html);
     specialOffset+=d.data.length;
     $("specialMeta").textContent=`${t("total")} ${num(specialTotal)} · ${t("showing")} ${num(specialOffset)}`;
     $("specialMore").classList.toggle("hidden",specialOffset>=specialTotal);
@@ -580,7 +588,7 @@ async function doSearch(q, preservePage=false) {
     $("searchResults").innerHTML =
       `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
-        `<h3>${esc(t(table))} (${num(rows.length)})</h3><div class="grid">${rows.map(r => cardHTML(table, r)).join("")}</div>`
+        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""))}`
       ).join("");
     $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () => {
       const table = c.dataset.table, id = +c.dataset.id;
