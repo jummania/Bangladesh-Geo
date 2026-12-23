@@ -19,7 +19,7 @@ const I18N = {
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
-    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে" },
+    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক" },
   en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves", postcodes:"Postcodes", thanas:"Thanas", thanasTitle:"Thanas (Police Stations)", postcodesTitle:"Post Offices & Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
@@ -35,7 +35,7 @@ const I18N = {
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
     source:"Source", website:"Website", allDivisions:"All divisions", allCity:"All city corporations",
-    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for" }
+    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Mass Grave", postcode:"Postcode", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates" }
 };
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
@@ -305,30 +305,180 @@ $("thanaMore").onclick=()=>{shown.thanas+=PAGE;syncURL();thanaPage(false);};
 $("thanaFilter").addEventListener("input",debounce(()=>{syncURL(false);thanaPage(true);}));
 
 /* ---------- detail drawer ---------- */
+const detailCache = new Map();
+async function fetchOne(table, id) {
+  if (!table || id == null) return null;
+  const key = table + ":" + id;
+  if (!detailCache.has(key)) {
+    detailCache.set(key, api(`/${table}/${id}`).then(d => d.data).catch(() => null));
+  }
+  return detailCache.get(key);
+}
+const SINGULAR = { divisions:"division", districts:"district", upazilas:"upazila", unions:"union",
+  villages:"village", "city-corporations":"cityCorporation", "city-areas":"cityArea",
+  municipalities:"municipality", "municipality-areas":"municipalityArea",
+  "special-units":"specialUnit", "mass-graves":"massGrave", postcodes:"postcode", thanas:"thana" };
+async function parentChain(table, r) {
+  // Returns nodes from the record itself up to division: [{table,id,record,label}]
+  const nodes = [{ table, id: r.id, record: r }];
+  const seen = new Set([table + ":" + r.id]);
+  async function add(t2, id) {
+    if (!t2 || id == null || seen.has(t2 + ":" + id)) return null;
+    const rec = await fetchOne(t2, id);
+    if (!rec) return null;
+    seen.add(t2 + ":" + id);
+    nodes.push({ table: t2, id, record: rec });
+    return rec;
+  }
+  async function addUpazilaChain(upId) {
+    const up = await add("upazilas", upId);
+    if (up) await addDistrictChain(up.district_id);
+    return up;
+  }
+  async function addDistrictChain(distId, divId) {
+    const dist = await add("districts", distId);
+    await add("divisions", dist ? dist.division_id : divId);
+    return dist;
+  }
+  async function addUnionChain(unionId) {
+    const un = await add("unions", unionId);
+    if (un) await addUpazilaChain(un.upazila_id);
+    return un;
+  }
+  async function addVillageChain(villageId) {
+    const v = await add("villages", villageId);
+    if (v) {
+      if (v.union_id) await addUnionChain(v.union_id);
+      else if (v.special_unit_id) {
+        const su = await add("special-units", v.special_unit_id);
+        if (su) await addUpazilaChain(su.upazila_id);
+      }
+    }
+    return v;
+  }
+  async function addCityCorpChain(ccId) {
+    const cc = await add("city-corporations", ccId);
+    if (cc) await addDistrictChain(cc.district_id, cc.division_id);
+    return cc;
+  }
+  async function addMunicipalityChain(mId) {
+    const m = await add("municipalities", mId);
+    if (m) {
+      if (m.upazila_id) await addUpazilaChain(m.upazila_id);
+      else await addDistrictChain(m.district_id, m.division_id);
+    }
+    return m;
+  }
+
+  switch (table) {
+    case "divisions": break;
+    case "districts": await add("divisions", r.division_id); break;
+    case "upazilas": await addDistrictChain(r.district_id); break;
+    case "unions": await addUpazilaChain(r.upazila_id); break;
+    case "villages":
+      if (r.union_id) await addUnionChain(r.union_id);
+      else if (r.special_unit_id) {
+        const su = await add("special-units", r.special_unit_id);
+        if (su) await addUpazilaChain(su.upazila_id);
+      }
+      break;
+    case "city-corporations": await addDistrictChain(r.district_id, r.division_id); break;
+    case "city-areas": {
+      const thanaName = lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn);
+      if (thanaName) nodes.push({ table: "thanas", id: null, record: { name_bn: r.thana_bn, name_en: r.thana_en } });
+      await addCityCorpChain(r.city_corporation_id);
+      break;
+    }
+    case "municipalities":
+      if (r.upazila_id) await addUpazilaChain(r.upazila_id);
+      else await addDistrictChain(r.district_id, r.division_id);
+      break;
+    case "municipality-areas": await addMunicipalityChain(r.municipality_id); break;
+    case "special-units": await addUpazilaChain(r.upazila_id); break;
+    case "mass-graves":
+      if (r.village_id) await addVillageChain(r.village_id);
+      else if (r.union_id) await addUnionChain(r.union_id);
+      else if (r.city_corporation_id) await addCityCorpChain(r.city_corporation_id);
+      else if (r.upazila_id) await addUpazilaChain(r.upazila_id);
+      else await addDistrictChain(r.district_id, r.division_id);
+      // Ensure division present even if a mid link was missing
+      if (!nodes.some(n => n.table === "divisions") && r.division_id) await add("divisions", r.division_id);
+      break;
+    case "postcodes":
+    case "thanas":
+      if (r.upazila_id) await addUpazilaChain(r.upazila_id);
+      else await addDistrictChain(r.district_id, r.division_id);
+      if (!nodes.some(n => n.table === "divisions") && r.division_id) await add("divisions", r.division_id);
+      break;
+  }
+  return nodes;
+}
+function chainHTML(nodes) {
+  if (nodes.length < 2) return "";
+  const items = nodes.map((n, i) => {
+    const label = t(SINGULAR[n.table] || n.table);
+    const nm = esc(nameOf(n.record));
+    const sub = subName(n.record);
+    const inner = `<small>${esc(label)}</small><b>${nm}</b>${sub ? `<span>${esc(sub)}</span>` : ""}`;
+    return i === 0
+      ? `<li class="chain-node current"><div>${inner}</div></li>`
+      : (n.id != null
+          ? `<li class="chain-node"><button type="button" data-chain-table="${n.table}" data-chain-id="${n.id}">${inner}</button></li>`
+          : `<li class="chain-node"><div>${inner}</div></li>`);
+  }).join("");
+  return `<section class="detail-section"><h3>${t("parentChain")}</h3><ol class="chain">${items}</ol></section>`;
+}
+function mapHTML(nodes) {
+  const own = nodes[0].record;
+  let lat = own.latitude, lon = own.longitude, approx = false, approxName = "";
+  if (lat == null || lon == null) {
+    const p = nodes.slice(1).find(n => n.record.latitude != null && n.record.longitude != null);
+    if (p) { lat = p.record.latitude; lon = p.record.longitude; approx = true; approxName = nameOf(p.record); }
+  }
+  if (lat == null || lon == null) {
+    return `<section class="detail-section"><h3>${t("mapTitle")}</h3><p class="map-fallback">${t("noLocation")}</p></section>`;
+  }
+  const d = approx ? 0.09 : 0.018;
+  const bbox = `${lon - d},${lat - d},${lon + d},${lat + d}`;
+  const src = `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${lat},${lon}`;
+  return `<section class="detail-section"><h3>${t("mapTitle")}</h3>
+    ${approx ? `<p class="map-note">${t("approxMap")}${approxName ? " · " + esc(approxName) : ""}</p>` : ""}
+    <div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe></div>
+    <p class="map-coords">📍 ${t("coordinates")}: ${lat}, ${lon}</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${lat},${lon}">${t("map")} ↗</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx ? 11 : 14}/${lat}/${lon}">${t("osm")} ↗</a>
+  </section>`;
+}
 async function showDetail(table, id) { detailState={table,id}; syncURL();
   const drawer = $("drawer"), body = $("drawerBody");
   drawer.classList.remove("hidden");
   body.innerHTML = loadingHTML();
   try {
-    const d = await api(`/${table}/${id}`);
-    const r = d.data;
+    const r = await fetchOne(table, id);
+    if (!r) throw new Error("not found");
+    if (!detailState || detailState.table !== table || detailState.id !== id) return;
+    const nodes = await parentChain(table, r);
+    if (!detailState || detailState.table !== table || detailState.id !== id) return;
     let html = `<span class="badge">${esc(t(table))}</span><h2>${esc(nameOf(r))}</h2>
       ${subName(r) ? `<p class="en">${esc(subName(r))}</p>` : ""}`;
+    html += chainHTML(nodes);
     const kv = [];
+    kv.push([t("id"), num(r.id)]);
     if (r.population != null) kv.push([t("population"), num(r.population)]);
     if (r.households != null) kv.push([t("households"), num(r.households)]);
     if (r.formed_year) kv.push([t("formed"), num(r.formed_year)]);
+    if (r.postcode) kv.push([t("postcode"), `<span class="postcode">${esc(r.postcode)}</span>`]);
     if (r.bbs_code != null) kv.push([t("bbs"), esc(r.bbs_code)]);
     if (r.ward) kv.push([t("ward"), esc(r.ward)]);
-    if (r.thana_en) kv.push([t("thana"), esc(r.thana_en)]);
-    if (r.mauza_en) kv.push([t("mauza"), esc(r.mauza_en)]);
+    if (r.mauza_en || r.mouza) kv.push([t("mauza"), esc(r.mauza_en || r.mouza)]);
     if (r.location_text) kv.push([t("location"), esc(r.location_text)]);
-    if (r.postcode) kv.push([t("postcodes"), esc(r.postcode)]);
-    const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
-    const distName = r.district_id ? parentName("districts", r.district_id) : "";
-    if (upName) kv.push([t("upazilas"), esc(upName)]);
-    if (distName) kv.push([t("districts"), esc(distName)]);
-    if (kv.length) html += `<div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>`;
+    if (r.type_bn) kv.push([t("type"), esc(r.type_bn)]);
+    else if (r.type) kv.push([t("type"), esc(Array.isArray(r.type) ? r.type.join(", ") : r.type)]);
+    if (r.date) kv.push([t("date"), esc(r.date)]);
+    if (r.dag_no) kv.push([t("dag"), esc(r.dag_no)]);
+    if (r.khatian_no) kv.push([t("khatian"), esc(r.khatian_no)]);
+    if (r.subdomain) kv.push([t("website"), esc(r.subdomain)]);
+    if (kv.length) html += `<section class="detail-section"><h3>${t("details")}</h3><div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div></section>`;
     if (r.population_male != null && r.population) {
       const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
             h = (r.population_hijra || 0) / r.population * 100;
@@ -338,19 +488,17 @@ async function showDetail(table, id) { detailState={table,id}; syncURL();
         ${r.population_hijra ? `<span>🟡 ${t("hijra")} ${num(r.population_hijra)}</span>` : ""}</div>`;
     }
     if (r.description) html += `<p class="desc">${esc(r.description)}</p>`;
-    if (r.latitude != null && r.longitude != null) {
-      html += `<p style="color:var(--muted)">📍 ${r.latitude}, ${r.longitude}</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${r.latitude},${r.longitude}">${t("map")} ↗</a>
-        <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${r.latitude}&mlon=${r.longitude}#map=14/${r.latitude}/${r.longitude}">${t("osm")} ↗</a>`;
-    }
     if (r.subdomain) html += `<a class="btn alt" target="_blank" rel="noopener" href="https://${esc(r.subdomain)}">${t("website")} ↗</a>`;
     if (r.source_url) html += `<a class="btn alt" target="_blank" rel="noopener" href="${esc(r.source_url)}">${t("source")} ↗</a>`;
-    // drill-down shortcuts
     const childMap = { divisions:["districts","division_id"], districts:["upazilas","district_id"],
       upazilas:["unions","upazila_id"], unions:["villages","union_id"],
       "city-corporations":["city-areas","city_corporation_id"], municipalities:["municipality-areas","municipality_id"] };
     if (childMap[table]) html += `<div><button class="btn" id="drawerDrill" type="button">${t(childMap[table][0])} ${t("open")}</button></div>`;
+    html += mapHTML(nodes);
     body.innerHTML = html;
+    body.scrollTop = 0;
+    body.querySelectorAll("[data-chain-table]").forEach(b => b.onclick = () =>
+      showDetail(b.dataset.chainTable, +b.dataset.chainId));
     const drill = $("drawerDrill");
     if (drill) drill.onclick = () => {
       closeDrawer();

@@ -119,3 +119,23 @@ h1,h2,h3,.brand strong{font-family:"Hind Siliguri",sans-serif;font-weight:600;le
 .hero h1{font-weight:600;line-height:1.3;letter-spacing:.01em}
 .stat b,.facts,.meta{font-family:"Hind Siliguri",sans-serif;font-variant-numeric:tabular-nums}
 .postcode{font-family:"Hind Siliguri",monospace;font-weight:800;font-size:1.35rem;letter-spacing:.08em}
+.detail-section{margin:22px 0}
+.detail-section>h3{margin:0 0 12px;font-size:18px;color:var(--green)}
+.chain{list-style:none;margin:0;padding:0;position:relative}
+.chain:before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--green2),var(--line))}
+.chain-node{position:relative;padding:0 0 10px 34px}
+.chain-node:last-child{padding-bottom:0}
+.chain-node:before{content:"";position:absolute;left:4px;top:14px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green2);z-index:1}
+.chain-node.current:before{background:var(--red);border-color:var(--red)}
+.chain-node>div,.chain-node>button{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 14px;font-family:inherit;color:var(--ink)}
+.chain-node.current>div{background:#e7f2ec;border-color:#bcd8c8}
+.chain-node>button{cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.chain-node>button:hover{border-color:var(--green2);box-shadow:var(--shadow)}
+.chain-node small{display:block;color:var(--muted);font-size:12.5px;font-weight:700;letter-spacing:.04em}
+.chain-node b{display:block;font-size:17px;line-height:1.3}
+.chain-node span{display:block;color:var(--muted);font-size:13.5px}
+.map-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.map-wrap iframe{display:block;width:100%;height:280px;border:0}
+.map-note,.map-fallback{color:var(--muted);background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.map-coords{color:var(--muted);font-size:14px;margin:10px 0 2px;word-break:break-all}
+@media(max-width:480px){.map-wrap iframe{height:230px}.kv{grid-template-columns:1fr 1fr}}
