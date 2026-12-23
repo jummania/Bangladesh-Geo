@@ -1,5 +1,8 @@
 /* Bangladesh Geo UI — API base (change here if the API domain changes) */
 const API_BASE = "/api";
+// JS is running: remove crawler prerender so lists are not shown twice
+// (keep .sources-page — that prerender IS the sources page content)
+document.querySelectorAll(".seo-prerender:not(.sources-page)").forEach(el => el.remove());
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage
 
