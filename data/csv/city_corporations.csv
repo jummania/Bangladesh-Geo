@@ -1,0 +1,13 @@
+id,district_id,division_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude
+1,1,2,Chattogram City Corporation,চট্টগ্রাম সিটি কর্পোরেশন,1990,16,22.35255916,91.8142318
+2,15,4,Khulna City Corporation,খুলনা সিটি কর্পোরেশন,1990,33,22.83333933,89.54699695
+3,4,3,Rajshahi City Corporation,রাজশাহী সিটি কর্পোরেশন,1991,66,24.37665428,88.60467934
+4,6,6,Sylhet City Corporation,সিলেট সিটি কর্পোরেশন,2001,50,24.89737358,91.87176983
+5,11,5,Barishal City Corporation,বরিশাল সিটি কর্পোরেশন,2002,50,22.70168277,90.36156354
+6,10,2,Cumilla City Corporation,কুমিল্লা সিটি কর্পোরেশন,2011,50,23.44253102,91.18536556
+7,3,1,Dhaka South City Corporation,ঢাকা দক্ষিণ সিটি কর্পোরেশন,2011,20,23.7211528,90.41710815
+8,3,1,Dhaka North City Corporation,ঢাকা উত্তর সিটি কর্পোরেশন,2011,25,23.80187125,90.39598094
+9,29,1,Narayanganj City Corporation,নারায়ণগঞ্জ সিটি কর্পোরেশন,2011,44,23.63537885,90.51182361
+10,2,7,Rangpur City Corporation,রংপুর সিটি কর্পোরেশন,2012,75,25.74944451,89.25051023
+11,23,1,Gazipur City Corporation,গাজীপুর সিটি কর্পোরেশন,2013,33,23.94649469,90.39005594
+12,9,8,Mymensingh City Corporation,ময়মনসিংহ সিটি কর্পোরেশন,2018,40,24.75015953,90.40531226
