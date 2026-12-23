@@ -80,10 +80,23 @@ Base URL: `https://bangladesh-divisions-districts-and.vercel.app/api`
 No authentication is required and CORS is open. List responses use a consistent envelope:
 
 ```json
-{ "data": [], "count": 0, "total": 0, "limit": 100, "offset": 0 }
+{
+  "data": [],
+  "pagination": {
+    "currentPage": 1,
+    "perPage": 100,
+    "total": 90049,
+    "totalPages": 901,
+    "previousPage": null,
+    "nextPage": 2,
+    "hasPrevious": false,
+    "hasNext": true,
+    "offset": 0
+  }
+}
 ```
 
-All list endpoints accept `limit` and `offset` for pagination.
+All list endpoints accept `page` and `perPage` for pagination (default `page=1`, `perPage=100`, maximum `perPage=1000`). The legacy `limit` and `offset` parameters are still accepted and map to `perPage` and `offset`. Search responses add `total`, `counts_by_table` and `q` alongside `data` and `pagination`.
 
 | Endpoint | Description |
 |---|---|
@@ -115,7 +128,7 @@ curl "https://bangladesh-divisions-districts-and.vercel.app/api/districts?divisi
 Villages of a union, paginated:
 
 ```bash
-curl "https://bangladesh-divisions-districts-and.vercel.app/api/villages?union_id=2969&limit=100&offset=0"
+curl "https://bangladesh-divisions-districts-and.vercel.app/api/villages?union_id=2969&page=1&perPage=100"
 ```
 
 Search in Bengali or English:
@@ -131,7 +144,7 @@ JavaScript:
 const response = await fetch(
   "https://bangladesh-divisions-districts-and.vercel.app/api/search?q=তালশহর"
 );
-const { data, total } = await response.json();
+const { data, pagination } = await response.json();
 ```
 
 PHP:

@@ -44,6 +44,20 @@ function send(res,code,obj){
  res.setHeader('Cache-Control','public, max-age=3600, s-maxage=86400');
  res.end(JSON.stringify(obj));
 }
+
+function pagination(q,total){
+ const perPage=Math.max(1,Math.min(parseInt(q.perPage||q.limit)||100,1000));
+ let currentPage,offset;
+ if(q.page!==undefined){currentPage=Math.max(1,parseInt(q.page)||1);offset=(currentPage-1)*perPage;}
+ else{offset=Math.max(0,parseInt(q.offset)||0);currentPage=Math.floor(offset/perPage)+1;}
+ const totalPages=total===0?0:Math.ceil(total/perPage);
+ const hasPrevious=currentPage>1&&totalPages>0;
+ const hasNext=currentPage<totalPages;
+ return {currentPage,perPage,total,totalPages,
+   previousPage:hasPrevious?currentPage-1:null,
+   nextPage:hasNext?currentPage+1:null,
+   hasPrevious,hasNext,offset};
+}
 module.exports=async(req,res)=>{
  if(req.method==='OPTIONS')return send(res,204,{});
  const url=new URL(req.url,'http://x');
@@ -58,8 +72,6 @@ module.exports=async(req,res)=>{
  if(parts[0]==='search'){
    const term=norm(q.q);
    if(!term)return send(res,400,{error:'q parameter required'});
-   const limit=Math.min(parseInt(q.limit)||100,1000);
-   const offset=parseInt(q.offset)||0;
    const scored=[];
    for(const [table,cfg] of Object.entries(TABLES)){
      for(const row of load(cfg.file)){
@@ -70,8 +82,9 @@ module.exports=async(req,res)=>{
    scored.sort((a,b)=>a.s-b.s||nameLen(a.row)-nameLen(b.row));
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
-   const data=scored.slice(offset,offset+limit).map(x=>({table:x.table,...x.row}));
-   return send(res,200,{data,count:data.length,total:scored.length,counts_by_table:counts,limit,offset,q:q.q});
+   const page=pagination(q,scored.length);
+   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...x.row}));
+   return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
  }
  const cfg=TABLES[parts[0]];
  if(!cfg)return send(res,404,{error:'unknown endpoint',endpoints:Object.keys(TABLES)});
@@ -80,7 +93,7 @@ module.exports=async(req,res)=>{
  if(id){
    const row=rows.find(r=>String(r.id)===String(id));
    if(!row)return send(res,404,{error:'not found',id});
-   return send(res,200,{data:row,count:1});
+   return send(res,200,{data:row});
  }
  let filtered=rows;
  for(const f of cfg.filters){
@@ -91,9 +104,7 @@ module.exports=async(req,res)=>{
    filtered=filtered.map(r=>({s:score(r,term),r})).filter(x=>x.s!==null)
      .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
- const total=filtered.length;
- const limit=Math.min(parseInt(q.limit)||100,1000);
- const offset=parseInt(q.offset)||0;
- const data=filtered.slice(offset,offset+limit);
- return send(res,200,{data,count:data.length,total,limit,offset});
+ const page=pagination(q,filtered.length);
+ const data=filtered.slice(page.offset,page.offset+page.perPage);
+ return send(res,200,{data,pagination:page});
 };

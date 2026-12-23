@@ -85,15 +85,15 @@ function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
   const state = { offset: 0, total: 0, q: "", params: {} };
   async function load(reset) {
     if (reset) { state.offset = 0; grid.innerHTML = loadingHTML(); }
-    const p = new URLSearchParams({ limit: PAGE, offset: state.offset, ...state.params });
+    const p = new URLSearchParams({ perPage: PAGE, offset: state.offset, ...state.params });
     if (state.q) p.set("q", state.q);
     try {
       const d = await api(`/${endpoint}?${p}`);
-      state.total = d.total;
+      state.total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, label)).join("");
       if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
       else grid.insertAdjacentHTML("beforeend", html);
-      state.offset += d.count;
+      state.offset += d.data.length;
       meta.textContent = `${t("total")} ${num(state.total)} · ${t("showing")} ${num(state.offset)}`;
       more.classList.toggle("hidden", state.offset >= state.total);
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => onClick(c.dataset.table, +c.dataset.id));
@@ -144,15 +144,15 @@ async function loadBrowse(level) {
   grid.innerHTML = loadingHTML();
   let offset = 0, total = 0;
   async function page(reset) {
-    const p = new URLSearchParams({ limit: PAGE, offset, ...browseList.state.params });
+    const p = new URLSearchParams({ perPage: PAGE, offset, ...browseList.state.params });
     const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
     try {
       const d = await api(`/${level.table}?${p}`);
-      total = d.total;
+      total = d.pagination.total;
       const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
       if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
       else grid.insertAdjacentHTML("beforeend", html);
-      offset += d.count;
+      offset += d.data.length;
       meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
       more.classList.toggle("hidden", offset >= total);
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
@@ -182,16 +182,16 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
   async function page(reset) {
     if (reset) { offset = 0; grid.innerHTML = loadingHTML(); }
     const table = parent ? childTable : parentTable;
-    const p = new URLSearchParams({ limit: PAGE, offset });
+    const p = new URLSearchParams({ perPage: PAGE, offset });
     if (parent) p.set(filterKey, parent.id);
     const q = filter.value.trim(); if (q) p.set("q", q);
     try {
       const d = await api(`/${table}?${p}`);
-      total = d.total;
+      total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
       if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
       else grid.insertAdjacentHTML("beforeend", html);
-      offset += d.count;
+      offset += d.data.length;
       meta.textContent = `${t("total")} ${num(total)} · ${t("showing")} ${num(offset)}`;
       more.classList.toggle("hidden", offset >= total);
       grid.querySelectorAll(".card").forEach(c => c.onclick = async () => {
@@ -221,15 +221,15 @@ let graveOffset = 0, graveTotal = 0;
 async function gravePage(reset) {
   const grid = $("graveGrid");
   if (reset) { graveOffset = 0; grid.innerHTML = loadingHTML(); }
-  const p = new URLSearchParams({ limit: PAGE, offset: graveOffset });
+  const p = new URLSearchParams({ perPage: PAGE, offset: graveOffset });
   const q = $("graveFilter").value.trim(); if (q) p.set("q", q);
   try {
     const d = await api(`/mass-graves?${p}`);
-    graveTotal = d.total;
+    graveTotal = d.pagination.total;
     const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
     if (reset) grid.innerHTML = html || `<div class="empty">${t("none")}</div>`;
     else grid.insertAdjacentHTML("beforeend", html);
-    graveOffset += d.count;
+    graveOffset += d.data.length;
     $("graveMeta").textContent = `${t("total")} ${num(graveTotal)} · ${t("showing")} ${num(graveOffset)}`;
     $("graveMore").classList.toggle("hidden", graveOffset >= graveTotal);
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
@@ -242,13 +242,13 @@ let postcodeOffset=0, postcodeTotal=0;
 async function postcodePage(reset){
   const grid=$("postcodeGrid");
   if(reset){postcodeOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({limit:PAGE,offset:postcodeOffset});
+  const p=new URLSearchParams({perPage:PAGE,offset:postcodeOffset});
   const q=$("postcodeFilter").value.trim(); if(q)p.set("q",q);
   try{
-    const d=await api(`/postcodes?${p}`); postcodeTotal=d.total;
+    const d=await api(`/postcodes?${p}`); postcodeTotal=d.pagination.total;
     const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
     if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
-    postcodeOffset+=d.count;
+    postcodeOffset+=d.data.length;
     $("postcodeMeta").textContent=`${t("total")} ${num(postcodeTotal)} · ${t("showing")} ${num(postcodeOffset)}`;
     $("postcodeMore").classList.toggle("hidden",postcodeOffset>=postcodeTotal);
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
@@ -261,13 +261,13 @@ let thanaOffset=0, thanaTotal=0;
 async function thanaPage(reset){
   const grid=$("thanaGrid");
   if(reset){thanaOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({limit:PAGE,offset:thanaOffset});
+  const p=new URLSearchParams({perPage:PAGE,offset:thanaOffset});
   const q=$("thanaFilter").value.trim(); if(q)p.set("q",q);
   try{
-    const d=await api(`/thanas?${p}`); thanaTotal=d.total;
+    const d=await api(`/thanas?${p}`); thanaTotal=d.pagination.total;
     const html=d.data.map(r=>cardHTML("thanas",r)).join("");
     if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
-    thanaOffset+=d.count;
+    thanaOffset+=d.data.length;
     $("thanaMeta").textContent=`${t("total")} ${num(thanaTotal)} · ${t("showing")} ${num(thanaOffset)}`;
     $("thanaMore").classList.toggle("hidden",thanaOffset>=thanaTotal);
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("thanas",+c.dataset.id));
@@ -348,12 +348,12 @@ async function doSearch(q) {
   $("searchResults").innerHTML = loadingHTML();
   sec.scrollIntoView({ behavior: "smooth" });
   try {
-    const d = await api(`/search?q=${encodeURIComponent(q)}&limit=500`);
+    const d = await api(`/search?q=${encodeURIComponent(q)}&perPage=500`);
     if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
     $("searchResults").innerHTML =
-      `<p class="meta">${num(d.total ?? d.count)} ${t("results")}</p>` +
+      `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
         `<h3>${esc(t(table))} (${num(rows.length)})</h3><div class="grid">${rows.map(r => cardHTML(table, r)).join("")}</div>`
       ).join("");
