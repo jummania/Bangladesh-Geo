@@ -12,6 +12,7 @@ const TABLES={
  'special-units':{file:'special_units',filters:['upazila_id']},
  'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
+ thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
 };
 const cache={};
 function load(name){

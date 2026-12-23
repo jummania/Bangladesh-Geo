@@ -23,6 +23,7 @@
     <a href="#municipality" data-i18n="municipality">পৌরসভা</a>
     <a href="#massgraves" data-i18n="massgraves">গণকবর</a>
     <a href="#postcodes" data-i18n="postcodes">পোস্টকোড</a>
+    <a href="#thanas" data-i18n="thanas">থানা</a>
     <a id="apiLink" target="_blank" rel="noopener">API ↗</a>
     <button id="langToggle" class="lang-btn" type="button">EN</button>
   </nav>
@@ -64,6 +65,7 @@
     <button class="tab" data-tab="municipality" type="button">🏛️ <span data-i18n="municipality">পৌরসভা</span></button>
     <button class="tab" data-tab="massgraves" type="button">🕯️ <span data-i18n="massgraves">গণকবর</span></button>
     <button class="tab" data-tab="postcodes" type="button">✉️ <span data-i18n="postcodes">পোস্টকোড</span></button>
+    <button class="tab" data-tab="thanas" type="button">🚓 <span data-i18n="thanas">থানা</span></button>
   </nav>
 
   <section id="tab-browse" class="tabpane">
@@ -109,10 +111,17 @@
     <div id="postcodeGrid" class="grid"></div>
     <button id="postcodeMore" class="more hidden" type="button" data-i18n="loadMore">আরো দেখুন</button>
   </section>
+  <section id="tab-thanas" class="tabpane hidden">
+    <div class="list-tools"><h2 data-i18n="thanasTitle">থানা (পুলিশ স্টেশন)</h2>
+      <input id="thanaFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…"></div>
+    <p class="meta" id="thanaMeta"></p>
+    <div id="thanaGrid" class="grid"></div>
+    <button id="thanaMore" class="more hidden" type="button" data-i18n="loadMore">আরো দেখুন</button>
+  </section>
 </main>
 
 <footer>
-  <p><strong>Bangladesh Geo</strong> · <span data-i18n="footer">তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS · পোস্টকোড: ifahimreza/bangladesh-geojson</span></p>
+  <p><strong>Bangladesh Geo</strong> · <span data-i18n="footer">তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS · পোস্টকোড: ifahimreza/bangladesh-geojson · থানা: বাংলা উইকিপিডিয়া</span></p>
   <p><a href="https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information" target="_blank" rel="noopener">GitHub</a>
      · <a id="apiLink2" target="_blank" rel="noopener">API</a> · Apache-2.0</p>
 </footer>
