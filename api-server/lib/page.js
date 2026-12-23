@@ -202,17 +202,10 @@ module.exports=async(req,res)=>{
         if(kids.length){const cs=listSentence(ch[0],kids.length,row);
           childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids);
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,'')));}}
-      const facts=[];
-      if(row.population!=null)facts.push(`জনসংখ্যা: ${bnNum(row.population)} জন`);
-      if(row.households!=null)facts.push(`খানা: ${bnNum(row.households)}টি`);
-      if(row.postcode)facts.push(`পোস্টকোড: ${esc(row.postcode)}`);
-      if(row.formed_year)facts.push(`গঠিত: ${bnYear(row.formed_year)} সাল`);
-      if(row.latitude!=null&&row.longitude!=null)facts.push(`অবস্থান (অক্ষাংশ, দ্রাঘিমাংশ): ${row.latitude}, ${row.longitude}`);
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
         +`<p>${esc(desc)}</p>`
-        +(facts.length?'<ul>'+facts.map(f=>`<li>${f}</li>`).join('')+'</ul>':'')
         +childHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`;
