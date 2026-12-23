@@ -183,3 +183,27 @@ a.chip{text-decoration:none}
 .pager a{background:var(--green);color:#fff;border-radius:999px;padding:10px 26px;font-weight:700}
 .pager a:hover{background:var(--green2)}
 .pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:10px 26px;font-weight:700}
+
+/* readability / accessibility / mobile-first principles */
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:10px 16px;z-index:50}
+.skip-link:focus{left:8px;top:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.seo-prerender{box-shadow:none;border-radius:8px;font-size:1.05rem}
+.seo-prerender p{max-width:72ch}
+.seo-prerender h2{font-size:1.6rem;line-height:1.3}
+.seo-prerender h3{font-size:1.2rem;line-height:1.35;color:var(--green)}
+a.tab,.chip,.pager a,.filter-form button{min-height:44px}
+a.tab{display:inline-flex;align-items:center}
+@media(max-width:640px){
+ .hero{padding:28px 16px}
+ .hero h1{font-size:1.9rem;line-height:1.3}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .seo-prerender{padding:16px}
+ .tabs{gap:6px}
+ a.tab{padding:9px 14px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important;animation:none!important}
+}

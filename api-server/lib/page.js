@@ -148,7 +148,7 @@ function itemListLd(table,rows,total,name,pg){
    name:nm(r),url:`${SITE}/${table}/${r.id}`}))};
 }
 
-const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্যসূত্র</h2>
+const SOURCES_PAGE=`<section class="seo-prerender sources-page" aria-labelledby="page-title"><h2 id="page-title">তথ্যসূত্র</h2>
 <p>Bangladesh Geo-র তথ্য ঠিক কোন কোন জায়গা থেকে সংগ্রহ করা হয়েছে, তার তালিকা নিচে দেওয়া হলো। প্রতিটি তথ্য যাচাই করে parent-এর সাথে যুক্ত করা হয়েছে; অনিশ্চিত তথ্য অনুমান করে বসানো হয়নি।</p>
 <ol>
 <li><strong>জনশুমারি ও গৃহগণনা ২০২২ — বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)</strong><br>৬৪ জেলার Excel ফাইল থেকে গ্রাম, মহল্লা, সিটি ও পৌর এলাকার ইংরেজি নাম, কোড, খানা ও জনসংখ্যা (নারী, পুরুষ, হিজড়া) নেওয়া হয়েছে। মোট ৯০,০৪৯টি গ্রাম এই তালিকা থেকেই এসেছে।<br><a href="https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220" target="_blank" rel="noopener">BBS জনশুমারি ২০২২-এর পৃষ্ঠা</a></li>
@@ -176,7 +176,7 @@ module.exports=async(req,res)=>{
       SOURCES_PAGE);
   }else if(parts[0]==='search'){
     const term=(q.q||'').trim();
-    let body=`<section class="seo-prerender"><h2>খোঁজা হয়েছে “${esc(term)}”</h2>`;
+    let body=`<section class="seo-prerender" aria-labelledby="page-title"><h2 id="page-title">খোঁজা হয়েছে “${esc(term)}”</h2>`;
     if(term){
       const needle=term.toLowerCase();const hits=[];
       for(const [table,cfg] of Object.entries(TABLES)){
@@ -235,15 +235,15 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
     const hidden=Object.entries(filterParams).filter(([k])=>k!=='q').map(([k,v])=>`<input type="hidden" name="${k}" value="${esc(v)}">`).join('');
-    const filterForm=`<form class="filter-form" method="get" action="/${table}">${hidden}<input type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন"><button type="submit">খুঁজুন</button></form>`;
+    const filterForm=`<form class="filter-form" role="search" method="get" action="/${table}">${hidden}<label class="sr-only" for="filter-q">এই তালিকায় খুঁজুন</label><input id="filter-q" type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন"><button type="submit">খুঁজুন</button></form>`;
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TAB_OF[table]},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${filterForm}${linkList(table,rows,pg,'/'+table,filterParams)}<p class="source-line">${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      `<section class="seo-prerender" aria-labelledby="page-title"><h2 id="page-title">${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${filterForm}${linkList(table,rows,pg,'/'+table,filterParams)}<p class="source-line">${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
       out=render({title:'পাওয়া যায়নি — Bangladesh Geo',description:'এই তথ্যটি পাওয়া যায়নি।',
         canonical:SITE+'/'+table,noindex:true},
-        `<section class="seo-prerender"><h2>পাওয়া যায়নি</h2><p><a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`,404);
+        `<section class="seo-prerender" aria-labelledby="page-title"><h2 id="page-title">পাওয়া যায়নি</h2><p><a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`,404);
     }else{
       const chain=parents(table,row);
       const chainBn=chain.map(p=>nm(p.row)).filter(Boolean).join(', ');
@@ -265,9 +265,9 @@ module.exports=async(req,res)=>{
           const pg=pageInfo(q,kids.length);
           childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,{});
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
-      const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
+      const prerender=`<section class="seo-prerender" aria-labelledby="page-title"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
-        +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
+         +`</nav><h2 id="page-title">${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
         +`<p>${esc(desc)}</p>`
         +(row.subdomain?`<p><a href="https://${esc(row.subdomain)}" target="_blank" rel="noopener">এই ইউনিয়নের গভার্নমেন্ট সাইট</a></p>`:'')
         +(row.latitude!=null&&row.longitude!=null?`<div class="map-wrap"><iframe title="মানচিত্র" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${row.longitude-0.05}%2C${row.latitude-0.05}%2C${row.longitude+0.05}%2C${row.latitude+0.05}&layer=mapnik&marker=${row.latitude}%2C${row.longitude}"></iframe></div>`:'')
