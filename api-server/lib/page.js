@@ -64,6 +64,7 @@ function parents(table,row){
 }
 
 const bnNum=n=>Number(n).toLocaleString('bn-BD');
+const bnYear=y=>String(y).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const SOURCES={
  postcodes:'তথ্যসূত্র: ifahimreza/bangladesh-geojson পোস্টকোড তালিকা।',
  thanas:'তথ্যসূত্র: বাংলা উইকিপিডিয়ার বাংলাদেশের থানার তালিকা।',
@@ -81,15 +82,17 @@ function listSentence(table,total,parentRow){
 
 function describe(table,row,chain){
  const cfg=TABLES[table];
- const chainBn=chain.map(p=>nm(p.row)).filter(Boolean).join(', ');
- const chainEn=chain.map(p=>nmEn(p.row)).filter(Boolean).join(', ');
- let extra='';
- if(row.population!=null)extra+=` জনসংখ্যা ${Number(row.population).toLocaleString('en-IN')}`;
- if(row.households!=null)extra+=`, খানা ${Number(row.households).toLocaleString('en-IN')}`;
- if(row.postcode)extra+=` পোস্টকোড ${row.postcode}`;
- if(row.latitude!=null&&row.longitude!=null)extra+=`, অবস্থান ${row.latitude}, ${row.longitude}`;
- return `${nm(row)} (${nmEn(row)}) — বাংলাদেশের ${cfg.bn}${chainBn?' · '+chainBn:''}।${extra?extra+'।':''} `
-  +`${nmEn(row)} ${cfg.en} of Bangladesh${chainEn?', '+chainEn:''}. BBS Census 2022 based bilingual open data with free API.`;
+ let text=`${nm(row)} একটি ${cfg.bn}`;
+ if(chain.length)text+=`, যা ${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
+ text+='।';
+ const facts=[];
+ if(row.population!=null)facts.push(`জনসংখ্যা ${bnNum(row.population)} জন`);
+ if(row.households!=null)facts.push(`খানা ${bnNum(row.households)}টি`);
+ if(row.postcode)facts.push(`পোস্টকোড ${row.postcode}`);
+ if(row.formed_year)facts.push(`গঠিত ${bnYear(row.formed_year)} সালে`);
+ if(row.latitude!=null&&row.longitude!=null)facts.push(`অবস্থান ${row.latitude}, ${row.longitude}`);
+ if(facts.length)text+=' '+facts.join(', ')+'।';
+ return text;
 }
 function render(meta,prerender,status){
  let html=getTemplate();
@@ -128,9 +131,9 @@ module.exports=async(req,res)=>{
   if(parts[0]==='search'){
     const term=q.q||'';
     out=render({title:`খুঁজুন: ${term} — Bangladesh Geo`,
-      description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন। Search Bangladesh villages, unions, upazilas, districts, thanas and postcodes.`,
+      description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন।`,
       canonical:SITE+'/search',noindex:true},
-      `<section class="seo-prerender"><h2>খুঁজুন / Search${term?': '+esc(term):''}</h2><p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`);
+      `<section class="seo-prerender"><h2>খুঁজুন${term?': '+esc(term):''}</h2><p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
     let rows=load(cfg.file);
@@ -144,20 +147,20 @@ module.exports=async(req,res)=>{
       .filter(f=>q[f]).map(f=>byId({union_id:'unions',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',city_corporation_id:'city-corporations',municipality_id:'municipalities'}[f],q[f]))[0]||null;
     const sentence=listSentence(table,total,parentRow);
     const title=`${cfg.pluralBn} (${cfg.pluralEn})${parentHint?' — '+parentHint:''} — Bangladesh Geo`;
-    const desc=`${sentence.replace(/:$/,'')}। বাংলা ও English নামসহ সম্পূর্ণ তালিকা। ${total.toLocaleString('en-IN')} ${cfg.pluralEn} of Bangladesh, bilingual open data, BBS Census 2022, free API at /api/${table}.`;
+    const desc=`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ সম্পূর্ণ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
     const jsonld={'@context':'https://schema.org','@graph':[
       {'@type':'BreadcrumbList',itemListElement:[
         {'@type':'ListItem',position:1,name:'বাংলাদেশ জিও',item:SITE+'/'},
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''))]};
     out=render({title,description:desc,canonical:SITE+'/'+table,jsonld},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)} (${esc(cfg.pluralEn)})</h2><p>${esc(sentence)}</p>${linkList(table,rows)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${linkList(table,rows)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
-      out=render({title:'পাওয়া যায়নি — Bangladesh Geo',description:'এই তথ্যটি পাওয়া যায়নি। Not found.',
+      out=render({title:'পাওয়া যায়নি — Bangladesh Geo',description:'এই তথ্যটি পাওয়া যায়নি।',
         canonical:SITE+'/'+table,noindex:true},
-        `<section class="seo-prerender"><h2>পাওয়া যায়নি / Not found</h2><p><a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`,404);
+        `<section class="seo-prerender"><h2>পাওয়া যায়নি</h2><p><a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`,404);
     }else{
       const chain=parents(table,row);
       const chainBn=chain.map(p=>nm(p.row)).filter(Boolean).join(', ');
@@ -179,15 +182,15 @@ module.exports=async(req,res)=>{
           childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids);
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,'')));}}
       const facts=[];
-      if(row.population!=null)facts.push(`জনসংখ্যা ${bnNum(row.population)} জন (Population: ${Number(row.population).toLocaleString('en-IN')})`);
-      if(row.households!=null)facts.push(`খানা ${bnNum(row.households)}টি (Households: ${Number(row.households).toLocaleString('en-IN')})`);
-      if(row.postcode)facts.push(`পোস্টকোড / Postcode: ${esc(row.postcode)}`);
-      if(row.formed_year)facts.push(`গঠিত / Formed: ${esc(row.formed_year)}`);
-      if(row.latitude!=null&&row.longitude!=null)facts.push(`অবস্থান / Coordinates: ${row.latitude}, ${row.longitude}`);
+      if(row.population!=null)facts.push(`জনসংখ্যা: ${bnNum(row.population)} জন`);
+      if(row.households!=null)facts.push(`খানা: ${bnNum(row.households)}টি`);
+      if(row.postcode)facts.push(`পোস্টকোড: ${esc(row.postcode)}`);
+      if(row.formed_year)facts.push(`গঠিত: ${bnYear(row.formed_year)} সাল`);
+      if(row.latitude!=null&&row.longitude!=null)facts.push(`অবস্থান (অক্ষাংশ, দ্রাঘিমাংশ): ${row.latitude}, ${row.longitude}`);
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
-        +`<p>${esc(nm(row))} একটি ${esc(cfg.bn)}${chain.length?', যা '+esc(chain.map(p=>parentLoc(p)).join(', '))+' অবস্থিত':''}।</p><p>${esc(desc)}</p>`
+        +`<p>${esc(desc)}</p>`
         +(facts.length?'<ul>'+facts.map(f=>`<li>${f}</li>`).join('')+'</ul>':'')
         +childHtml
         +`<p>${esc(sourceLine(table))}</p>`
