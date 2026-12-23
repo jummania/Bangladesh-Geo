@@ -9,7 +9,7 @@ const I18N = {
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
     filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", massgravesTitle:"গণকবর ও বধ্যভূমি",
-    footer:"তথ্যসূত্র: BBS জনশুমারি ২০২২, জিওকোড ও GIS · পোস্টকোড: ifahimreza/bangladesh-geojson · থানা: বাংলা উইকিপিডিয়া",
+    footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
     "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা",
@@ -25,7 +25,7 @@ const I18N = {
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
     filterPh:"Filter this list…", loadMore:"Load more", massgravesTitle:"Mass Graves & Killing Fields",
-    footer:"Sources: BBS Census 2022, Geocode & GIS · Postcodes: ifahimreza/bangladesh-geojson · Thanas: Bengali Wikipedia",
+    footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
     "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves", postcodes:"Postcodes", thanas:"Thanas",
@@ -710,7 +710,11 @@ async function applyURL(){
   routeTable=null; routeId=null; routeParams={}; currentSearch="";
   const q=p.get("q")||"";
   ["browseFilter","cityFilter","muniFilter","graveFilter","postcodeFilter","thanaFilter","specialFilter"].forEach(id=>{ if($(id)) $(id).value=""; });
-  if(segs[0]==="search"){
+  if(segs[0]==="sources"){
+    currentTab="sources";
+    document.querySelector(".tabs")?.classList.add("hidden");
+    document.querySelectorAll(".tabpane").forEach(el=>el.classList.add("hidden"));
+  } else if(segs[0]==="search"){
     currentSearch=q; currentTab="browse";
   } else if(segs.length && TABLES.includes(segs[0])){
     routeTable=segs[0]; routeId=segs[1]?+segs[1]:null;

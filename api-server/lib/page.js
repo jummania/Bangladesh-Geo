@@ -122,13 +122,34 @@ function itemListLd(table,rows,total,name){
   itemListElement:rows.slice(0,60).map((r,i)=>({'@type':'ListItem',position:i+1,
    name:nm(r),url:`${SITE}/${table}/${r.id}`}))};
 }
+
+const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্যসূত্র</h2>
+<p>Bangladesh Geo-র তথ্য ঠিক কোন কোন জায়গা থেকে সংগ্রহ করা হয়েছে, তার তালিকা নিচে দেওয়া হলো। প্রতিটি তথ্য যাচাই করে parent-এর সাথে যুক্ত করা হয়েছে; অনিশ্চিত তথ্য অনুমান করে বসানো হয়নি।</p>
+<ol>
+<li><strong>জনশুমারি ও গৃহগণনা ২০২২ — বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)</strong><br>৬৪ জেলার Excel ফাইল থেকে গ্রাম, মহল্লা, সিটি ও পৌর এলাকার ইংরেজি নাম, কোড, খানা ও জনসংখ্যা (নারী, পুরুষ, হিজড়া) নেওয়া হয়েছে। মোট ৯০,০৪৯টি গ্রাম এই তালিকা থেকেই এসেছে।<br><a href="https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220" target="_blank" rel="noopener">BBS জনশুমারি ২০২২-এর পৃষ্ঠা</a></li>
+<li><strong>BBS জিওকোড তালিকা ২০১৭ (PDF)</strong><br>৬৪ জেলার জিওকোড PDF থেকে গ্রাম ও ইউনিয়নের বাংলা নাম নেওয়া হয়েছে।<br><a href="https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d" target="_blank" rel="noopener">BBS জিওকোড তালিকার পৃষ্ঠা</a></li>
+<li><strong>BBS GIS / ArcGIS</strong><br>গ্রাম ও এলাকার অবস্থান (অক্ষাংশ, দ্রাঘিমাংশ) এবং ১৯ অঙ্কের জিওকোড এখান থেকে যাচাই করে নেওয়া হয়েছে।<br><a href="https://gis.gov.bd/geoportal-map" target="_blank" rel="noopener">gis.gov.bd</a></li>
+<li><strong>ইউনিয়ন পরিষদের সরকারি ওয়েবসাইট</strong><br>৪,৫৬৮টি ইউনিয়ন পরিষদের gov.bd সাইট থেকে গ্রামের বাংলা নাম সংগ্রহ ও যাচাই করা হয়েছে। বরিশালের ক্ষেত্রে Barisalpedia-ও ব্যবহার করা হয়েছে, আর সন্দেহজনক নাম Wikipedia ও সংবাদমাধ্যম দিয়ে যাচাই করা হয়েছে।</li>
+<li><strong>বাংলা উইকিপিডিয়া — থানার তালিকা</strong><br>৬৩৮টি থানার নাম ও জেলা এখান থেকে নেওয়া হয়েছে।<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">বাংলাদেশের থানার তালিকা</a></li>
+<li><strong>ifahimreza/bangladesh-geojson — পোস্টকোড</strong><br>১,৩৪৯টি পোস্টকোড ও পোস্ট অফিসের নাম এখান থেকে নেওয়া হয়েছে।<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
+<li><strong>সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয় — গণকবর</strong><br>২,৭৬৮টি গণকবর ও বধ্যভূমির নাম, বিবরণ ও অবস্থান এই দুই সূত্র থেকে নেওয়া হয়েছে।<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">সংগ্রামের নোটবুক</a></li>
+<li><strong>Jummania-র নিজস্ব সংগ্রহ</strong><br>বিভাগ, জেলা, উপজেলা ও ইউনিয়নের মূল কাঠামো, গঠনের বছর, ওয়েবসাইটের ঠিকানা এবং অবস্থান Jummania-র হাতে তৈরি ডাটাবেজ থেকে এসেছে।</li>
+</ol>
+<p>কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।</p></section>`;
+
 module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
  let parts=(url.searchParams.get('path')||url.pathname.replace(/^\//,'')).split('/').filter(Boolean);
  const q=Object.fromEntries(url.searchParams);delete q.path;
  let out;
  try{
-  if(parts[0]==='search'){
+  if(parts[0]==='sources'){
+    out=render({title:'তথ্যসূত্র — Bangladesh Geo',
+      description:'Bangladesh Geo-র তথ্য কোথা থেকে সংগ্রহ করা হয়েছে: BBS জনশুমারি ২০২২, জিওকোড ২০১৭, GIS, ইউনিয়ন পরিষদের সাইট, উইকিপিডিয়া, পোস্টকোড ও গণকবরের সূত্র।',
+      canonical:SITE+'/sources',
+      jsonld:{'@context':'https://schema.org','@type':'WebPage',name:'তথ্যসূত্র',url:SITE+'/sources',inLanguage:'bn'}},
+      SOURCES_PAGE);
+  }else if(parts[0]==='search'){
     const term=q.q||'';
     out=render({title:`খুঁজুন: ${term} — Bangladesh Geo`,
       description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন।`,

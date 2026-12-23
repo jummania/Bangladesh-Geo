@@ -139,3 +139,8 @@ h1,h2,h3,.brand strong{font-family:"Hind Siliguri",sans-serif;font-weight:600;le
 .map-note,.map-fallback{color:var(--muted);background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px}
 .map-coords{color:var(--muted);font-size:14px;margin:10px 0 2px;word-break:break-all}
 @media(max-width:480px){.map-wrap iframe{height:230px}.kv{grid-template-columns:1fr 1fr}}
+
+.sources-page{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;margin:22px 0;line-height:1.7}
+.sources-page h2{margin-top:0;color:var(--green)}
+.sources-page li{margin:0 0 18px}
+.sources-page a{color:var(--green);font-weight:600}

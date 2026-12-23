@@ -10,11 +10,11 @@
       "destination": "/api/index?path=$1"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)",
       "destination": "/api/page?path=$1"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)/:id",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)/:id",
       "destination": "/api/page?path=$1/$2"
     }
   ],
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)(/.*)?",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)(/.*)?",
       "headers": [
         {
           "key": "Cache-Control",
