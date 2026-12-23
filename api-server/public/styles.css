@@ -151,37 +151,10 @@ h1,h2,h3,.brand strong{font-family:"Hind Siliguri",sans-serif;font-weight:600;le
 .sources-page li{margin:0 0 18px}
 .sources-page a{color:var(--green);font-weight:600}
 
-/* plain prerender-like UI */
-body{background:#fff;color:#111}
-.topbar{position:static;background:#fff;border-bottom:1px solid #ddd;box-shadow:none}
-.hero{background:#fff;color:#111;padding:24px 16px 8px;text-align:left}
-.hero-inner{max-width:820px;margin:0 auto}
-.hero h1{font-size:28px;font-weight:600;color:#111}
-.hero-sub,.eyebrow{color:#444}
-.stats{display:flex;flex-wrap:wrap;gap:14px;background:none;box-shadow:none;border:0;padding:10px 0}
-.stat{background:none;border:0;box-shadow:none;padding:0;text-align:left}
-.container{max-width:820px}
-.panel,.tabpane{background:#fff;border:0;box-shadow:none;padding:8px 0}
-.tabs{border-bottom:1px solid #ddd;background:#fff}
-.tab{background:none;border:0;border-radius:0;box-shadow:none}
-.tab.active{color:#006a4e;border-bottom:2px solid #006a4e;background:none}
-.searchbox{border:1px solid #bbb;border-radius:4px;box-shadow:none;max-width:560px}
-.chip{background:#fff;border:1px solid #ccc;border-radius:4px}
+/* plain list, previous green/red theme kept */
 .plain-list{margin:8px 0 8px 22px;padding:0;line-height:1.9}
 .plain-list li{cursor:pointer}
-.plain-list a{color:#0645ad;text-decoration:none}
-.plain-list a:hover{text-decoration:underline}
-.c-info{color:#555;font-size:.92em}
-.source-line{color:#444;margin-top:14px}
-.meta{color:#333}
-.list-tools input{border:1px solid #bbb;border-radius:4px}
-.more{background:#fff;color:#0645ad;border:1px solid #bbb;border-radius:4px;box-shadow:none}
-footer{background:#fff;color:#444;border-top:1px solid #ddd}
-.drawer-card{border-radius:4px;box-shadow:none;border:1px solid #ccc}
-@media(max-width:640px){.hero h1{font-size:22px}.topnav{display:none}}
-.chip{color:#0645ad}
-.searchbox button{background:#006a4e;border-radius:4px}
-.breadcrumb button{background:#fff;color:#0645ad;border:1px solid #ccc;border-radius:4px;box-shadow:none}
-.breadcrumb button.current{background:#fff;color:#111;border-color:#006a4e}
-.drawer-card .chain-item,.drawer-card .info-box{background:#fff;border:0;border-bottom:1px solid #eee;border-radius:0;box-shadow:none}
-.drawer-backdrop{background:rgba(0,0,0,.25);backdrop-filter:none}
+.plain-list a{color:var(--green);text-decoration:none;font-weight:600}
+.plain-list a:hover{color:var(--red);text-decoration:underline}
+.c-info{color:var(--muted);font-size:.92em}
+.source-line{color:var(--muted);margin-top:14px}

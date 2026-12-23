@@ -127,8 +127,9 @@ function cardHTML(table, r, clickableLabel) {
   const info = infoText(r);
   return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${esc(info)}</span>` : ""}</li>`;
 }
-function tableWrap(rows) {
-  return `<ol class="plain-list">${rows}</ol><p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
+const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
+function tableWrap(rows, withSource=true) {
+  return `<ol class="plain-list">${rows}</ol>${withSource ? sourceLine() : ""}`;
 }
 function setRows(grid, html) {
   grid.innerHTML = html ? tableWrap(html) : `<div class="empty">${t("none")}</div>`;
@@ -588,8 +589,8 @@ async function doSearch(q, preservePage=false) {
     $("searchResults").innerHTML =
       `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
-        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""))}`
-      ).join("");
+        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false)}`
+      ).join("") + sourceLine();
     $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () => {
       const table = c.dataset.table, id = +c.dataset.id;
       if (LEVELS.some(l => l.table === table && l.child)) {
