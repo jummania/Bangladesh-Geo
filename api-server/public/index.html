@@ -20,27 +20,27 @@
 <meta name="twitter:title" content="বাংলাদেশ জিও — Bangladesh Geo">
 <meta name="twitter:description" content="Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য, থানা, পোস্টকোড, সিটি কর্পোরেশন, পৌরসভা ও গণকবরসহ। BBS Census 2022 ভিত্তিক bilingual relational dataset, free API ও UI। Search all villages of Bangladesh with population, households and coordinates.">
 <meta name="theme-color" content="#006a4e">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Bangladesh Geo","alternateName":"বাংলাদেশ জিও","url":"https://bangladesh-divisions-districts-and.vercel.app/","inLanguage":["bn","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://bangladesh-divisions-districts-and.vercel.app/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Dataset","name":"Bangladesh Geo Dataset","description":"Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য, থানা, পোস্টকোড, সিটি কর্পোরেশন, পৌরসভা ও গণকবরসহ। BBS Census 2022 ভিত্তিক bilingual relational dataset, free API ও UI। Search all villages of Bangladesh with population, households and coordinates.","url":"https://bangladesh-divisions-districts-and.vercel.app/","license":"https://www.apache.org/licenses/LICENSE-2.0","creator":{"@type":"Organization","name":"Jummania"},"keywords":["Bangladesh","villages","divisions","districts","upazilas","unions","thanas","postcodes","mass graves","BBS Census 2022"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://bangladesh-divisions-districts-and.vercel.app/api"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information"}]}]}</script>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Bangladesh Geo","alternateName":"বাংলাদেশ জিও","url":"https://bangladesh-divisions-districts-and.vercel.app/","inLanguage":["bn","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://bangladesh-divisions-districts-and.vercel.app/search?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Dataset","name":"Bangladesh Geo Dataset","description":"Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য, থানা, পোস্টকোড, সিটি কর্পোরেশন, পৌরসভা ও গণকবরসহ। BBS Census 2022 ভিত্তিক bilingual relational dataset, free API ও UI। Search all villages of Bangladesh with population, households and coordinates.","url":"https://bangladesh-divisions-districts-and.vercel.app/","license":"https://www.apache.org/licenses/LICENSE-2.0","creator":{"@type":"Organization","name":"Jummania"},"keywords":["Bangladesh","villages","divisions","districts","upazilas","unions","thanas","postcodes","mass graves","BBS Census 2022"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://bangladesh-divisions-districts-and.vercel.app/api"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information"}]}]}</script>
+<link rel="icon" href="/favicon.svg?v=20261223-routing" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" href="styles.css" as="style">
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="/styles.css?v=20261223-routing" as="style">
+<link rel="stylesheet" href="/styles.css?v=20261223-routing">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#" id="brandHome">
+  <a class="brand" href="/" id="brandHome">
     <span class="brand-mark">🇧🇩</span>
     <span><strong data-i18n="title">বাংলাদেশ জিও</strong><small>Bangladesh Geo</small></span>
   </a>
   <nav class="topnav">
-    <a href="#browse" data-i18n="browse">ব্রাউজ</a>
-    <a href="#city" data-i18n="city">সিটি কর্পোরেশন</a>
-    <a href="#municipality" data-i18n="municipality">পৌরসভা</a>
-    <a href="#massgraves" data-i18n="massgraves">গণকবর</a>
-    <a href="#postcodes" data-i18n="postcodes">পোস্টকোড</a>
-    <a href="#thanas" data-i18n="thanas">থানা</a>
+    <a href="/divisions" data-tab="browse" data-i18n="browse">ব্রাউজ</a>
+    <a href="/city-corporations" data-tab="city" data-i18n="city">সিটি কর্পোরেশন</a>
+    <a href="/municipalities" data-tab="municipality" data-i18n="municipality">পৌরসভা</a>
+    <a href="/mass-graves" data-tab="massgraves" data-i18n="massgraves">গণকবর</a>
+    <a href="/postcodes" data-tab="postcodes" data-i18n="postcodes">পোস্টকোড</a>
+    <a href="/thanas" data-tab="thanas" data-i18n="thanas">থানা</a>
     <a id="apiLink" target="_blank" rel="noopener">API ↗</a>
     <button id="langToggle" class="lang-btn" type="button">EN</button>
   </nav>
@@ -136,6 +136,13 @@
     <div id="thanaGrid" class="grid"></div>
     <button id="thanaMore" class="more hidden" type="button" data-i18n="loadMore">আরো দেখুন</button>
   </section>
+  <section id="tab-special" class="tabpane hidden">
+    <div class="list-tools"><h2 data-i18n="special-units">বিশেষ ইউনিট</h2>
+      <input id="specialFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…"></div>
+    <p class="meta" id="specialMeta"></p>
+    <div id="specialGrid" class="grid"></div>
+    <button id="specialMore" class="more hidden" type="button" data-i18n="loadMore">আরো দেখুন</button>
+  </section>
 </main>
 
 <footer>
@@ -153,6 +160,6 @@
 </div>
 
 <div id="toast" class="toast hidden"></div>
-<script src="app.js" defer></script>
+<script src="/app.js?v=20261223-routing" defer></script>
 </body>
 </html>

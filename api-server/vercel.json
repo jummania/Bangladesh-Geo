@@ -8,6 +8,14 @@
     {
       "source": "/api/(.*)",
       "destination": "/api/index?path=$1"
+    },
+    {
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)/:id",
+      "destination": "/index.html"
     }
   ],
   "functions": {
@@ -37,6 +45,15 @@
     },
     {
       "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search)(/.*)?",
       "headers": [
         {
           "key": "Cache-Control",

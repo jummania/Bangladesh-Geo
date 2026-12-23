@@ -1,7 +1,7 @@
 /* Bangladesh Geo UI — API base (change here if the API domain changes) */
 const API_BASE = "/api";
 const REPO_URL = "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information";
-const PAGE = 60;
+const PAGE = 100; // matches API default perPage
 
 const I18N = {
   bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্ট অফিস ও পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
@@ -18,7 +18,7 @@ const I18N = {
     results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
-    source:"উৎস", website:"ওয়েবসাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
+    source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
     allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক" },
   en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves", postcodes:"Postcodes", thanas:"Thanas", thanasTitle:"Thanas (Police Stations)", postcodesTitle:"Post Offices & Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
@@ -34,27 +34,50 @@ const I18N = {
     results:"results", total:"Total", showing:"Showing", loading:"Loading…",
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
-    source:"Source", website:"Website", allDivisions:"All divisions", allCity:"All city corporations",
+    source:"Source", website:"Website", govSite:"Government website of this union", allDivisions:"All divisions", allCity:"All city corporations",
     allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Mass Grave", postcode:"Postcode", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates" }
 };
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
-const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE };
+const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas"];
+const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", special:"special-units" };
+const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", unions:"browse", villages:"browse",
+  "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
+  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas" };
+let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
+const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, special: PAGE };
+function routeURL(){
+  let path = "/";
+  if(currentSearch && !routeTable) path = "/search";
+  else if(routeTable) path = "/" + routeTable + (routeId ? "/" + routeId : "");
+  const p = new URLSearchParams();
+  Object.entries(routeParams).forEach(([k,v])=>{ if(v!==null&&v!=="") p.set(k,v); });
+  const q = currentSearch && !routeTable ? currentSearch : activeFilter();
+  if(q) p.set("q", q);
+  if(routePage > 1) p.set("page", routePage);
+  if(routePerPage !== PAGE) p.set("perPage", routePerPage);
+  if(lang !== "bn") p.set("lang", lang);
+  return path + (p.toString() ? "?" + p : "");
+}
+function activeFilter(){
+  const map = { browse:"browseFilter", city:"cityFilter", municipality:"muniFilter", massgraves:"graveFilter", postcodes:"postcodeFilter", thanas:"thanaFilter", special:"specialFilter" };
+  const el = $(map[currentTab]); return el ? el.value.trim() : "";
+}
 function syncURL(push=true){
   if(applyingURL) return;
-  const p=new URLSearchParams();
-  if(lang!=="bn")p.set("lang",lang);
-  if(currentSearch)p.set("q",currentSearch);
-  if(currentTab!=="browse")p.set("tab",currentTab);
-  browseStack.forEach((x,i)=>p.set(["division","district","upazila","union"][i],x.id));
-  const bf=$("browseFilter").value.trim(); if(bf)p.set("filter",bf);
-  if(cityList.parent)p.set("city",cityList.parent.id);
-  if(muniList.parent)p.set("municipality",muniList.parent.id);
-  [["city","cityFilter"],["municipality","muniFilter"],["massgraves","graveFilter"],["postcodes","postcodeFilter"],["thanas","thanaFilter"]].forEach(([k,id])=>{const v=$(id).value.trim();if(v)p.set(k+"_filter",v);});
-  Object.entries(shown).forEach(([k,v])=>{if(v>PAGE)p.set(k+"_shown",v);});
-  if(detailState)p.set("detail",detailState.table+":"+detailState.id);
-  const url=location.pathname+(p.toString()?"?"+p:"");
-  if(url!==location.pathname+location.search) history[push?"pushState":"replaceState"](null,"",url);
+  const url = routeURL();
+  if(url !== location.pathname + location.search) history[push?"pushState":"replaceState"](null,"",url);
+}
+function setRoute(table, id=null, params={}, push=true){
+  routeTable = table; routeId = id; routeParams = {...params};
+  if(table) currentTab = TABLE_TAB[table] || currentTab;
+  routePage = 1; routePerPage = PAGE;
+  syncURL(push);
+}
+function pageSizeFor(table){ return routeTable===table ? routePerPage : PAGE; }
+function extraParams(table){
+  if(routeTable !== table) return {};
+  const out = {...routeParams}; delete out.q; return out;
 }
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
 const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
@@ -148,7 +171,8 @@ const browseList = makeList({
 });
 async function browseRender() {
   const depth = browseStack.length;
-  const level = LEVELS[depth];
+  const routeDepth = LEVELS.findIndex(l => l.table === routeTable);
+  const level = LEVELS[Math.max(depth, routeDepth)];
   // breadcrumb
   let bc = `<button type="button" data-depth="-1" class="${depth === 0 ? "current" : ""}">${t("allDivisions")}</button>`;
   browseStack.forEach((s, i) => {
@@ -156,9 +180,11 @@ async function browseRender() {
   });
   $("breadcrumb").innerHTML = bc;
   $("breadcrumb").querySelectorAll("button").forEach(b => b.onclick = () => {
-    browseStack = browseStack.slice(0, +b.dataset.depth + 1); shown.browse=PAGE; syncURL(); browseRender();
+    const d=+b.dataset.depth; browseStack = browseStack.slice(0, d + 1); shown.browse=PAGE;
+    if(d<0) setRoute("divisions"); else setRoute(LEVELS[d+1].table, null, { [LEVELS[d].filter]: browseStack[d].id });
+    browseRender();
   });
-  $("browseTitle").textContent = depth === 0 ? t("divisions")
+  $("browseTitle").textContent = depth === 0 ? t(level.table)
     : `${browseStack[depth - 1].name} — ${t(level.table)}`;
   // re-point list endpoint/table/label
   Object.assign(browseList, {});
@@ -172,7 +198,7 @@ async function loadBrowse(level) {
   grid.innerHTML = loadingHTML();
   let offset = 0, total = 0;
   async function page(reset) {
-    const p = new URLSearchParams({ perPage: PAGE, offset, ...browseList.state.params });
+    const p = new URLSearchParams({ perPage: pageSizeFor(level.table), offset, ...extraParams(level.table), ...browseList.state.params });
     const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
     try {
       const d = await api(`/${level.table}?${p}`);
@@ -186,21 +212,22 @@ async function loadBrowse(level) {
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
   }
-  more.onclick = () => { shown.browse += PAGE; syncURL(); page(false); };
-  // restore shown count
-  while(offset < shown.browse && offset < total) await page(false);
+  more.onclick = () => { shown.browse += routePerPage; routePage++; syncURL(); page(false); };
+  // restore page count from URL (page=N shows first N pages, like the API)
+  await page(true);
+  while(offset < routePage * routePerPage && offset < total) await page(false);
 }
 async function browseOpen(table, id) {
   const level = LEVELS.find(l => l.table === table);
   if (!level || !level.child) return showDetail(table, id);
   try {
-    const d = await api(`/${table}/${id}`);
-    browseStack.push({ level: table, id, name: nameOf(d.data) });
-    $("browseFilter").value = ""; shown.browse=PAGE; syncURL(); browseRender();
+    $("browseFilter").value = ""; shown.browse=PAGE;
+    await buildBrowseStack(level.child, { [level.filter]: id });
+    setRoute(level.child, null, { [level.filter]: id }); browseRender();
     $("tab-browse").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (e) { toast(t("error")); }
 }
-$("browseFilter").addEventListener("input", debounce(() => { shown.browse=PAGE; syncURL(false); browseRender(); }));
+$("browseFilter").addEventListener("input", debounce(() => { shown.browse=PAGE; routePage=1; syncURL(false); browseRender(); }));
 
 /* ---------- city / municipality / mass graves ---------- */
 function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
@@ -210,7 +237,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
   async function page(reset) {
     if (reset) { offset = 0; grid.innerHTML = loadingHTML(); }
     const table = parent ? childTable : parentTable;
-    const p = new URLSearchParams({ perPage: PAGE, offset });
+    const p = new URLSearchParams({ perPage: pageSizeFor(table), offset, ...extraParams(table) });
     if (parent) p.set(filterKey, parent.id);
     const q = filter.value.trim(); if (q) p.set("q", q);
     try {
@@ -226,7 +253,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
         if (!parent) {
           const dd = await api(`/${parentTable}/${c.dataset.id}`);
           parent = { id: +c.dataset.id, name: nameOf(dd.data) };
-          filter.value = ""; syncURL(); render();
+          filter.value = ""; setRoute(childTable, null, { [filterKey]: parent.id }); render();
         } else showDetail(childTable, +c.dataset.id);
       });
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
@@ -235,11 +262,11 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
     title.textContent = parent ? `${parent.name} — ${t(childTable)}` : t(parentTable);
     crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
       (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
-    crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; syncURL(); render(); };
-    page(true);
+    crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; setRoute(parentTable); render(); };
+    (async () => { await page(true); while(offset < routePage * routePerPage && offset < total && routeTable === (parent ? childTable : parentTable)) await page(false); })();
   }
-  more.onclick = () => { shown[prefix==="city"?"city":"municipality"] += PAGE; syncURL(); page(false); };
-  filter.addEventListener("input", debounce(() => { syncURL(false); page(true); }));
+  more.onclick = () => { shown[prefix==="city"?"city":"municipality"] += routePerPage; routePage++; syncURL(); page(false); };
+  filter.addEventListener("input", debounce(() => { routePage=1; syncURL(false); page(true); }));
   return { render, get parent(){return parent;}, setParent:(v)=>{parent=v;}, reset: () => { parent = null; render(); } };
 }
 const cityList = drillList("city", "city-corporations", "city-areas", "city_corporation_id", "allCity");
@@ -249,7 +276,7 @@ let graveOffset = 0, graveTotal = 0;
 async function gravePage(reset) {
   const grid = $("graveGrid");
   if (reset) { graveOffset = 0; grid.innerHTML = loadingHTML(); }
-  const p = new URLSearchParams({ perPage: PAGE, offset: graveOffset });
+  const p = new URLSearchParams({ perPage: pageSizeFor("mass-graves"), offset: graveOffset, ...extraParams("mass-graves") });
   const q = $("graveFilter").value.trim(); if (q) p.set("q", q);
   try {
     const d = await api(`/mass-graves?${p}`);
@@ -263,14 +290,14 @@ async function gravePage(reset) {
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
   } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-$("graveMore").onclick = () => { shown.massgraves += PAGE; syncURL(); gravePage(false); };
-$("graveFilter").addEventListener("input", debounce(() => { syncURL(false); gravePage(true); }));
+$("graveMore").onclick = () => { shown.massgraves += routePerPage; routePage++; syncURL(); gravePage(false); };
+$("graveFilter").addEventListener("input", debounce(() => { routePage=1; syncURL(false); gravePage(true); }));
 
 let postcodeOffset=0, postcodeTotal=0;
 async function postcodePage(reset){
   const grid=$("postcodeGrid");
   if(reset){postcodeOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({perPage:PAGE,offset:postcodeOffset});
+  const p=new URLSearchParams({perPage:pageSizeFor("postcodes"),offset:postcodeOffset,...extraParams("postcodes")});
   const q=$("postcodeFilter").value.trim(); if(q)p.set("q",q);
   try{
     const d=await api(`/postcodes?${p}`); postcodeTotal=d.pagination.total;
@@ -282,14 +309,14 @@ async function postcodePage(reset){
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
   }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
 }
-$("postcodeMore").onclick=()=>{shown.postcodes+=PAGE;syncURL();postcodePage(false);};
-$("postcodeFilter").addEventListener("input",debounce(()=>{syncURL(false);postcodePage(true);}));
+$("postcodeMore").onclick=()=>{shown.postcodes+=routePerPage;routePage++;syncURL();postcodePage(false);};
+$("postcodeFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);postcodePage(true);}));
 
 let thanaOffset=0, thanaTotal=0;
 async function thanaPage(reset){
   const grid=$("thanaGrid");
   if(reset){thanaOffset=0;grid.innerHTML=loadingHTML();}
-  const p=new URLSearchParams({perPage:PAGE,offset:thanaOffset});
+  const p=new URLSearchParams({perPage:pageSizeFor("thanas"),offset:thanaOffset,...extraParams("thanas")});
   const q=$("thanaFilter").value.trim(); if(q)p.set("q",q);
   try{
     const d=await api(`/thanas?${p}`); thanaTotal=d.pagination.total;
@@ -301,8 +328,27 @@ async function thanaPage(reset){
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("thanas",+c.dataset.id));
   }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
 }
-$("thanaMore").onclick=()=>{shown.thanas+=PAGE;syncURL();thanaPage(false);};
-$("thanaFilter").addEventListener("input",debounce(()=>{syncURL(false);thanaPage(true);}));
+$("thanaMore").onclick=()=>{shown.thanas+=routePerPage;routePage++;syncURL();thanaPage(false);};
+$("thanaFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);thanaPage(true);}));
+
+let specialOffset=0, specialTotal=0;
+async function specialPage(reset){
+  const grid=$("specialGrid"); if(!grid) return;
+  if(reset){specialOffset=0;grid.innerHTML=loadingHTML();}
+  const p=new URLSearchParams({perPage:pageSizeFor("special-units"),offset:specialOffset,...extraParams("special-units")});
+  const q=$("specialFilter").value.trim(); if(q)p.set("q",q);
+  try{
+    const d=await api(`/special-units?${p}`); specialTotal=d.pagination.total;
+    const html=d.data.map(r=>cardHTML("special-units",r)).join("");
+    if(reset)grid.innerHTML=html||`<div class="empty">${t("none")}</div>`; else grid.insertAdjacentHTML("beforeend",html);
+    specialOffset+=d.data.length;
+    $("specialMeta").textContent=`${t("total")} ${num(specialTotal)} · ${t("showing")} ${num(specialOffset)}`;
+    $("specialMore").classList.toggle("hidden",specialOffset>=specialTotal);
+    grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("special-units",+c.dataset.id));
+  }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
+}
+if($("specialMore")) $("specialMore").onclick=()=>{shown.special+=routePerPage;routePage++;syncURL();specialPage(false);};
+if($("specialFilter")) $("specialFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);specialPage(true);}));
 
 /* ---------- detail drawer ---------- */
 const detailCache = new Map();
@@ -449,7 +495,7 @@ function mapHTML(nodes) {
     <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx ? 11 : 14}/${lat}/${lon}">${t("osm")} ↗</a>
   </section>`;
 }
-async function showDetail(table, id) { detailState={table,id}; syncURL();
+async function showDetail(table, id) { detailState={table,id}; const keep = routeTable===table ? routeParams : {}; routeTable=table; routeId=id; routeParams=keep; currentTab=TABLE_TAB[table]||currentTab; syncURL();
   const drawer = $("drawer"), body = $("drawerBody");
   drawer.classList.remove("hidden");
   body.innerHTML = loadingHTML();
@@ -477,7 +523,7 @@ async function showDetail(table, id) { detailState={table,id}; syncURL();
     if (r.date) kv.push([t("date"), esc(r.date)]);
     if (r.dag_no) kv.push([t("dag"), esc(r.dag_no)]);
     if (r.khatian_no) kv.push([t("khatian"), esc(r.khatian_no)]);
-    if (r.subdomain) kv.push([t("website"), esc(r.subdomain)]);
+    if (r.subdomain) kv.push([t("website"), `<a href="https://${esc(r.subdomain)}" target="_blank" rel="noopener">${esc(t(table==="unions"?"govSite":"website"))}</a>`]);
     if (kv.length) html += `<section class="detail-section"><h3>${t("details")}</h3><div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div></section>`;
     if (r.population_male != null && r.population) {
       const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
@@ -488,7 +534,7 @@ async function showDetail(table, id) { detailState={table,id}; syncURL();
         ${r.population_hijra ? `<span>🟡 ${t("hijra")} ${num(r.population_hijra)}</span>` : ""}</div>`;
     }
     if (r.description) html += `<p class="desc">${esc(r.description)}</p>`;
-    if (r.subdomain) html += `<a class="btn alt" target="_blank" rel="noopener" href="https://${esc(r.subdomain)}">${t("website")} ↗</a>`;
+    if (r.subdomain) html += `<a class="btn alt" target="_blank" rel="noopener" href="https://${esc(r.subdomain)}">${esc(t(table==="unions"?"govSite":"website"))} ↗</a>`;
     if (r.source_url) html += `<a class="btn alt" target="_blank" rel="noopener" href="${esc(r.source_url)}">${t("source")} ↗</a>`;
     const childMap = { divisions:["districts","division_id"], districts:["upazilas","district_id"],
       upazilas:["unions","upazila_id"], unions:["villages","union_id"],
@@ -504,29 +550,30 @@ async function showDetail(table, id) { detailState={table,id}; syncURL();
       closeDrawer();
       if (["divisions","districts","upazilas","unions"].includes(table)) {
         const depth = LEVELS.findIndex(l => l.table === table);
-        browseStack = browseStack.slice(0, depth);
-        browseStack.push({ level: table, id: r.id, name: nameOf(r) });
-        switchTab("browse"); browseRender();
-      } else if (table === "city-corporations") { switchTab("city"); }
-      else if (table === "municipalities") { switchTab("municipality"); }
+        const lv=LEVELS[depth];
+        buildBrowseStack(lv.child, { [lv.filter]: r.id }).then(() => {
+          setRoute(lv.child, null, { [lv.filter]: r.id }); switchTab("browse", false); browseRender();
+        });
+      } else if (table === "city-corporations") { cityList.setParent({id:r.id,name:nameOf(r)}); setRoute("city-areas", null, {city_corporation_id:r.id}); switchTab("city", false); cityList.render(); }
+      else if (table === "municipalities") { muniList.setParent({id:r.id,name:nameOf(r)}); setRoute("municipality-areas", null, {municipality_id:r.id}); switchTab("municipality", false); muniList.render(); }
     };
   } catch (e) { body.innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-function closeDrawer() { $("drawer").classList.add("hidden"); if(detailState){detailState=null; syncURL();} }
+function closeDrawer() { $("drawer").classList.add("hidden"); if(detailState){detailState=null; routeId=null; syncURL();} }
 $("drawerClose").onclick = closeDrawer;
 $("drawerBackdrop").onclick = closeDrawer;
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
 
 /* ---------- search ---------- */
-async function doSearch(q) {
-  q = q.trim(); if (!q) return; currentSearch=q; $("searchInput").value=q; syncURL();
+async function doSearch(q, preservePage=false) {
+  q = q.trim(); if (!q) return; currentSearch=q; $("searchInput").value=q; routeTable=null; routeId=null; routeParams={}; if(!preservePage){routePage=1;routePerPage=PAGE;} syncURL();
   const sec = $("searchSection");
   sec.classList.remove("hidden");
   $("searchTitle").textContent = `${t("searchFor")} “${q}”`;
   $("searchResults").innerHTML = loadingHTML();
   sec.scrollIntoView({ behavior: "smooth" });
   try {
-    const d = await api(`/search?q=${encodeURIComponent(q)}&perPage=500`);
+    const d = await api(`/search?q=${encodeURIComponent(q)}&page=${routePage}&perPage=${routePerPage}`);
     if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
@@ -540,9 +587,9 @@ async function doSearch(q) {
       if (LEVELS.some(l => l.table === table && l.child)) {
         const depth = LEVELS.findIndex(l => l.table === table);
         browseStack = browseStack.slice(0, depth);
-        api(`/${table}/${id}`).then(dd => {
-          browseStack.push({ level: table, id, name: nameOf(dd.data) });
-          switchTab("browse"); browseRender();
+        const lv=LEVELS[depth]; currentSearch=""; $("searchSection").classList.add("hidden");
+        buildBrowseStack(lv.child, { [lv.filter]: id }).then(() => {
+          setRoute(lv.child, null, { [lv.filter]: id }); switchTab("browse", false); browseRender();
           $("tab-browse").scrollIntoView({ behavior: "smooth" });
         });
       } else showDetail(table, id);
@@ -551,20 +598,22 @@ async function doSearch(q) {
 }
 $("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
 document.querySelectorAll(".chip").forEach(c => c.onclick = () => { $("searchInput").value = c.dataset.q; doSearch(c.dataset.q); });
-$("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); currentSearch=""; syncURL(); };
+$("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); currentSearch=""; setRoute(TAB_TABLE[currentTab]||"divisions"); };
 
 /* ---------- tabs / language / stats ---------- */
-function switchTab(name) { currentTab=name; syncURL();
+function switchTab(name, navigate=true) { currentTab=name;
+  if(navigate && !applyingURL){ currentSearch=""; $("searchSection").classList.add("hidden"); setRoute(TAB_TABLE[name]); }
   document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
-  ["browse", "city", "municipality", "massgraves", "postcodes", "thanas"].forEach(n =>
-    $("tab-" + n).classList.toggle("hidden", n !== name));
+  ["browse", "city", "municipality", "massgraves", "postcodes", "thanas", "special"].forEach(n => {
+    const el=$("tab-" + n); if(el) el.classList.toggle("hidden", n !== name);
+  });
 }
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
-document.querySelectorAll(".topnav a[href^='#']").forEach(a => a.onclick = e => {
-  e.preventDefault(); switchTab(a.getAttribute("href").slice(1));
+document.querySelectorAll(".topnav a[data-tab]").forEach(a => a.onclick = e => {
+  e.preventDefault(); switchTab(a.dataset.tab);
   document.querySelector(".tabs").scrollIntoView({ behavior: "smooth" });
 });
-$("brandHome").onclick = e => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+$("brandHome").onclick = e => { e.preventDefault(); currentSearch=""; $("searchSection").classList.add("hidden"); routeTable=null; routeId=null; routeParams={}; routePage=1; currentTab="browse"; browseStack=[]; syncURL(); switchTab("browse", false); browseRender(); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
 async function loadStats() {
   try {
@@ -581,36 +630,108 @@ function applyLang() {
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
   loadParentMaps().then(async () => { loadStats(); browseRender(); cityList.render(); muniList.render();
-    await gravePage(true); while(graveOffset<shown.massgraves && graveOffset<graveTotal) await gravePage(false);
-    await postcodePage(true); while(postcodeOffset<shown.postcodes && postcodeOffset<postcodeTotal) await postcodePage(false);
-    await thanaPage(true); while(thanaOffset<shown.thanas && thanaOffset<thanaTotal) await thanaPage(false); });
+    await gravePage(true); while(graveOffset<(routeTable==="mass-graves"?routePage*routePerPage:PAGE) && graveOffset<graveTotal) await gravePage(false);
+    await postcodePage(true); while(postcodeOffset<(routeTable==="postcodes"?routePage*routePerPage:PAGE) && postcodeOffset<postcodeTotal) await postcodePage(false);
+    await thanaPage(true); await specialPage(true); while(specialOffset<(routeTable==="special-units"?routePage*routePerPage:PAGE) && specialOffset<specialTotal) await specialPage(false); while(thanaOffset<(routeTable==="thanas"?routePage*routePerPage:PAGE) && thanaOffset<thanaTotal) await thanaPage(false); });
 }
 $("langToggle").onclick = () => {
   lang = lang === "bn" ? "en" : "bn";
   localStorage.setItem("geo-lang", lang); syncURL();
   applyLang();
 };
+function legacyRedirect(p){
+  // Old ?tab=&detail=&q= URLs -> new /<table>[/<id>] routes (replace, no history entry)
+  const hasLegacy = ["tab","detail","filter","division","district","upazila","union","city","municipality",
+    "city_filter","municipality_filter","massgraves_filter","postcodes_filter","thanas_filter"].some(k=>p.has(k))
+    || [...p.keys()].some(k=>k.endsWith("_shown"));
+  if(!hasLegacy && !(location.pathname==="/" && p.has("q"))) return false;
+  const out=new URLSearchParams();
+  if(p.get("lang")) out.set("lang",p.get("lang"));
+  const shownKey={browse:"browse_shown",city:"city_shown",municipality:"municipality_shown",massgraves:"massgraves_shown",postcodes:"postcodes_shown",thanas:"thanas_shown"};
+  const tab=p.get("tab")||"browse";
+  if(shownKey[tab] && +p.get(shownKey[tab])>PAGE) out.set("page",Math.ceil(+p.get(shownKey[tab])/PAGE));
+  let path="/", q=p.get("q")||"";
+  const det=p.get("detail");
+  if(det && det.includes(":")){
+    const [tb,id]=det.split(":");
+    if(TABLES.includes(tb) && id){ path="/"+tb+"/"+id; q = q || p.get(tab+"_filter") || p.get("filter") || ""; }
+  } else if(tab==="browse"){
+    if(p.get("union")){ path="/villages"; out.set("union_id",p.get("union")); }
+    else if(p.get("upazila")){ path="/unions"; out.set("upazila_id",p.get("upazila")); }
+    else if(p.get("district")){ path="/upazilas"; out.set("district_id",p.get("district")); }
+    else if(p.get("division")){ path="/districts"; out.set("division_id",p.get("division")); }
+    else path="/divisions";
+    q = q || p.get("filter") || "";
+    if(q && !p.get("union") && !p.get("upazila") && !p.get("district") && !p.get("division") && p.has("q")) path="/search";
+  } else if(tab==="city"){
+    if(p.get("city")){ path="/city-areas"; out.set("city_corporation_id",p.get("city")); } else path="/city-corporations";
+    q = q || p.get("city_filter") || "";
+  } else if(tab==="municipality"){
+    if(p.get("municipality")){ path="/municipality-areas"; out.set("municipality_id",p.get("municipality")); } else path="/municipalities";
+    q = q || p.get("municipality_filter") || "";
+  } else if(TAB_TABLE[tab]){
+    path="/"+TAB_TABLE[tab]; q = q || p.get(tab+"_filter") || "";
+  } else if(q){ path="/search"; }
+  if(q) out.set("q",q);
+  history.replaceState(null,"",path+(out.toString()?"?"+out:""));
+  return true;
+}
+async function buildBrowseStack(table, params){
+  browseStack=[];
+  const chain=[]; // [levelIndex, id]
+  if(table==="districts" && params.division_id) chain.push([0,params.division_id]);
+  if(table==="upazilas" && params.district_id) chain.push([1,params.district_id]);
+  if(table==="unions" && params.upazila_id) chain.push([2,params.upazila_id]);
+  if(table==="villages" && params.union_id) chain.push([3,params.union_id]);
+  if(table==="villages" && params.special_unit_id) return; // filtered list, no hierarchy stack
+  for(const [i,id] of chain){
+    // fetch ancestors first when only a deep parent id is given
+    let rec=await fetchOne(LEVELS[i].table,+id); if(!rec) break;
+    const nodes=[{level:LEVELS[i].table,id:+id,name:nameOf(rec)}];
+    let cur=rec, idx=i;
+    while(idx>0){
+      const parentKey=["division_id","district_id","upazila_id"][idx-1];
+      const pid=cur[parentKey]; if(!pid) break;
+      const prec=await fetchOne(LEVELS[idx-1].table,+pid); if(!prec) break;
+      nodes.unshift({level:LEVELS[idx-1].table,id:+pid,name:nameOf(prec)});
+      cur=prec; idx--;
+    }
+    browseStack=nodes;
+  }
+}
 async function applyURL(){
   applyingURL=true;
-  const p=new URLSearchParams(location.search);
+  let p=new URLSearchParams(location.search);
+  if(legacyRedirect(p)) p=new URLSearchParams(location.search);
   if(p.get("lang")) lang=p.get("lang");
-  currentSearch=p.get("q")||""; currentTab=p.get("tab")||"browse";
-  $("browseFilter").value=p.get("filter")||"";
-  $("cityFilter").value=p.get("city_filter")||""; $("muniFilter").value=p.get("municipality_filter")||"";
-  $("graveFilter").value=p.get("massgraves_filter")||""; $("postcodeFilter").value=p.get("postcodes_filter")||""; $("thanaFilter").value=p.get("thanas_filter")||"";
-  Object.keys(shown).forEach(k=>shown[k]=Math.max(PAGE,+p.get(k+"_shown")||PAGE));
-  browseStack=[];
-  const ids=[p.get("division"),p.get("district"),p.get("upazila"),p.get("union")];
-  for(let i=0;i<ids.length;i++){ if(!ids[i])break; try{const d=await api(`/${LEVELS[i].table}/${ids[i]}`); browseStack.push({level:LEVELS[i].table,id:+ids[i],name:nameOf(d.data)});}catch(e){break;} }
-  async function setDrill(list,table,id){ if(!id){list.setParent(null);return;} try{const d=await api(`/${table}/${id}`); list.setParent({id:+id,name:nameOf(d.data)});}catch(e){list.setParent(null);} }
-  await setDrill(cityList,"city-corporations",p.get("city"));
-  await setDrill(muniList,"municipalities",p.get("municipality"));
-  switchTab(currentTab);
+  routePage=Math.max(1,+p.get("page")||1);
+  routePerPage=Math.max(1,Math.min(+p.get("perPage")||PAGE,1000));
+  const segs=location.pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  routeTable=null; routeId=null; routeParams={}; currentSearch="";
+  const q=p.get("q")||"";
+  ["browseFilter","cityFilter","muniFilter","graveFilter","postcodeFilter","thanaFilter","specialFilter"].forEach(id=>{ if($(id)) $(id).value=""; });
+  if(segs[0]==="search"){
+    currentSearch=q; currentTab="browse";
+  } else if(segs.length && TABLES.includes(segs[0])){
+    routeTable=segs[0]; routeId=segs[1]?+segs[1]:null;
+    currentTab=TABLE_TAB[routeTable];
+    p.forEach((v,k)=>{ if(!["q","page","perPage","lang","limit","offset"].includes(k)) routeParams[k]=v; });
+    if(p.has("limit") && !p.has("perPage")) routePerPage=Math.max(1,Math.min(+p.get("limit")||PAGE,1000));
+    const filterId={browse:"browseFilter",city:"cityFilter",municipality:"muniFilter",massgraves:"graveFilter",postcodes:"postcodeFilter",thanas:"thanaFilter",special:"specialFilter"}[currentTab];
+    if(filterId && $(filterId)) $(filterId).value=q;
+  } else {
+    currentTab="browse"; // home "/"
+  }
+  Object.keys(shown).forEach(k=>shown[k]=routePage*routePerPage);
+  await buildBrowseStack(routeTable, routeParams);
+  async function setDrill(list,table,id){ if(!id){list.setParent(null);return;} const rec=await fetchOne(table,+id); list.setParent(rec?{id:+id,name:nameOf(rec)}:null); }
+  await setDrill(cityList,"city-corporations",routeTable==="city-areas"?routeParams.city_corporation_id:null);
+  await setDrill(muniList,"municipalities",routeTable==="municipality-areas"?routeParams.municipality_id:null);
+  switchTab(currentTab,false);
   applyingURL=false;
   applyLang();
-  if(currentSearch) doSearch(currentSearch);
-  const det=p.get("detail");
-  if(det){ const [tb,id]=det.split(":"); if(tb&&id) showDetail(tb,+id); }
+  if(currentSearch) doSearch(currentSearch, true);
+  if(routeTable && routeId) showDetail(routeTable, routeId);
 }
 window.addEventListener("popstate",()=>{ closeDrawerSilent(); applyURL(); });
 function closeDrawerSilent(){ $("drawer").classList.add("hidden"); detailState=null; }
