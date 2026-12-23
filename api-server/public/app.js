@@ -48,20 +48,6 @@ const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", u
   "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
   "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
-const STAT_FOR_TABLE = { "city-areas":"city-corporations", "municipality-areas":"municipalities" };
-function activeStatTable(){
-  if(currentTab === "sources" || (currentSearch && !routeTable)) return null;
-  const table = routeTable || "divisions";
-  return STAT_FOR_TABLE[table] || table;
-}
-function updateStatsActive(){
-  const active = activeStatTable();
-  document.querySelectorAll("a.stat").forEach(a => {
-    const on = a.getAttribute("href") === "/" + active;
-    a.classList.toggle("active", on);
-    if(on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
-  });
-}
 const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, special: PAGE };
 function routeURL(){
   let path = "/";
@@ -81,7 +67,6 @@ function activeFilter(){
   const el = $(map[currentTab]); return el ? el.value.trim() : "";
 }
 function syncURL(push=true){
-  updateStatsActive();
   if(applyingURL) return;
   const url = routeURL();
   if(url !== location.pathname + location.search) history[push?"pushState":"replaceState"](null,"",url);
@@ -650,11 +635,16 @@ $("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); c
 /* ---------- tabs / language / stats ---------- */
 function switchTab(name, navigate=true) { currentTab=name;
   if(navigate && !applyingURL){ currentSearch=""; $("searchSection").classList.add("hidden"); setRoute(TAB_TABLE[name]); }
-  updateStatsActive();
+  document.querySelectorAll(".tab").forEach(b => {
+    const on = b.dataset.tab === name;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-selected", on ? "true" : "false");
+  });
   ["browse", "city", "municipality", "massgraves", "postcodes", "thanas", "special"].forEach(n => {
     const el=$("tab-" + n); if(el) el.classList.toggle("hidden", n !== name);
   });
 }
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
 $("brandHome").onclick = e => { e.preventDefault(); currentSearch=""; $("searchSection").classList.add("hidden"); routeTable=null; routeId=null; routeParams={}; routePage=1; currentTab="browse"; browseStack=[]; syncURL(); switchTab("browse", false); browseRender(); window.scrollTo({ top: 0, behavior: "smooth" }); };
 
 async function loadStats() {
@@ -662,16 +652,9 @@ async function loadStats() {
     const d = await api("");
     const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves","postcodes","thanas"];
     $("stats").innerHTML = order.map(k =>
-      `<a class="stat${k===activeStatTable()?" active":""}" href="/${k}"${k===activeStatTable()?' aria-current="page"':""}><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></a>`).join("");
+      `<div class="stat"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></div>`).join("");
   } catch (e) { $("stats").innerHTML = ""; }
 }
-$("stats").addEventListener("click", e => {
-  const a = e.target.closest("a.stat"); if (!a) return;
-  e.preventDefault();
-  history.pushState(null, "", a.getAttribute("href") + (lang !== "bn" ? "?lang=" + lang : ""));
-  closeDrawerSilent(); applyURL();
-  document.querySelector("main.container")?.scrollIntoView({ behavior: "smooth" });
-});
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
