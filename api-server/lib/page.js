@@ -111,15 +111,36 @@ function render(meta,prerender,status){
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
-function linkList(table,rows){
- if(!rows.length)return '';
- return '<ol>'+rows.slice(0,60).map(r=>
-  `<li><a href="/${table}/${r.id}">${esc(nm(r))}${r.name_en&&r.name_bn?' ('+esc(r.name_en)+')':''}</a></li>`).join('')+'</ol>'
-  +(rows.length>60?`<p>মোট ${bnNum(rows.length)}টির মধ্যে প্রথম ${bnNum(60)}টি দেখানো হলো। সম্পূর্ণ তালিকা API-তে পাওয়া যাবে।</p>`:'');
+function pageInfo(q,total){
+ const perPage=Math.min(1000,Math.max(1,parseInt(q.perPage,10)||100));
+ const totalPages=Math.max(1,Math.ceil(total/perPage));
+ const page=Math.min(totalPages,Math.max(1,parseInt(q.page,10)||1));
+ return {page,perPage,totalPages,offset:(page-1)*perPage};
 }
-function itemListLd(table,rows,total,name){
+function pagerHtml(basePath,params,pg){
+ if(pg.totalPages<=1)return '';
+ const href=p=>{const u=new URLSearchParams(params);
+   if(p>1)u.set('page',p);else u.delete('page');
+   if(pg.perPage!==100)u.set('perPage',pg.perPage);else u.delete('perPage');
+   const s=u.toString();return basePath+(s?'?'+s:'');};
+ const prev=pg.page>1?`<a href="${esc(href(pg.page-1))}" rel="prev">← আগের</a>`:'<span aria-disabled="true">← আগের</span>';
+ const next=pg.page<pg.totalPages?`<a href="${esc(href(pg.page+1))}" rel="next">পরের →</a>`:'<span aria-disabled="true">পরের →</span>';
+ return `<nav class="pager" aria-label="পৃষ্ঠা">${prev} <span>পৃষ্ঠা ${bnNum(pg.page)} / ${bnNum(pg.totalPages)}</span> ${next}</nav>`;
+}
+function linkList(table,rows,pg,basePath,params){
+ if(!rows.length)return '';
+ const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
+ const start=pg?pg.offset+1:1;
+ return `<ol start="${start}">`+slice.map(r=>
+  `<li><a href="/${table}/${r.id}">${esc(nm(r))}${r.name_en&&r.name_bn?' ('+esc(r.name_en)+')':''}</a></li>`).join('')+'</ol>'
+  +(pg?pagerHtml(basePath,params||{},pg)
+      :(rows.length>60?`<p>মোট ${bnNum(rows.length)}টির মধ্যে প্রথম ${bnNum(60)}টি দেখানো হলো। সম্পূর্ণ তালিকা API-তে পাওয়া যাবে।</p>`:''));
+}
+function itemListLd(table,rows,total,name,pg){
+ const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
+ const start=pg?pg.offset:0;
  return {'@type':'ItemList',name,numberOfItems:total,
-  itemListElement:rows.slice(0,60).map((r,i)=>({'@type':'ListItem',position:i+1,
+  itemListElement:slice.map((r,i)=>({'@type':'ListItem',position:start+i+1,
    name:nm(r),url:`${SITE}/${table}/${r.id}`}))};
 }
 
@@ -169,13 +190,19 @@ module.exports=async(req,res)=>{
     const sentence=listSentence(table,total,parentRow);
     const title=`${cfg.pluralBn} (${cfg.pluralEn})${parentHint?' — '+parentHint:''} — Bangladesh Geo`;
     const desc=`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ সম্পূর্ণ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
+    const pg=pageInfo(q,total);
+    const filterParams={};for(const f of ['division_id','district_id','upazila_id','union_id','city_corporation_id','municipality_id','postcode'])if(q[f]!==undefined)filterParams[f]=q[f];
+    const canonParams=new URLSearchParams(filterParams);
+    if(pg.page>1)canonParams.set('page',pg.page);
+    if(pg.perPage!==100)canonParams.set('perPage',pg.perPage);
+    const canonQuery=canonParams.toString();
     const jsonld={'@context':'https://schema.org','@graph':[
       {'@type':'BreadcrumbList',itemListElement:[
         {'@type':'ListItem',position:1,name:'বাংলাদেশ জিও',item:SITE+'/'},
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
-      itemListLd(table,rows,total,sentence.replace(/:$/,''))]};
-    out=render({title,description:desc,canonical:SITE+'/'+table,jsonld},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${linkList(table,rows)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
+    out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld},
+      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${linkList(table,rows,pg,'/'+table,filterParams)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -200,8 +227,9 @@ module.exports=async(req,res)=>{
       const ch=CHILDREN[table];
       if(ch){const kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
         if(kids.length){const cs=listSentence(ch[0],kids.length,row);
-          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids);
-          jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,'')));}}
+          const pg=pageInfo(q,kids.length);
+          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,{});
+          jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
