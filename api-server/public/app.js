@@ -110,26 +110,41 @@ function toast(msg) {
 }
 const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("loading")}</div>`;
 
-function infoText(r) {
+const placeLink = (table, id, label) => id != null && label
+  ? `<a class="place-link" href="/${table}/${id}" data-place-table="${table}" data-place-id="${id}">${esc(label)}</a>`
+  : esc(label || "");
+function infoHTML(r) {
   const f = [];
-  if (r.population != null) f.push(`${t("population")} ${num(r.population)}`);
-  if (r.households != null) f.push(`${t("households")} ${num(r.households)}`);
-  if (r.formed_year) f.push(`${t("formed")} ${lang === "bn" ? bnDigits(r.formed_year) : r.formed_year}`);
-  if (r.ward) f.push(`${t("ward")}: ${r.ward}`);
-  if (r.postcode) f.push(`${t("postcode")} ${r.postcode}`);
-  if (r.location_text) f.push(r.location_text);
+  if (r.population != null) f.push(esc(`${t("population")} ${num(r.population)}`));
+  if (r.households != null) f.push(esc(`${t("households")} ${num(r.households)}`));
+  if (r.formed_year) f.push(esc(`${t("formed")} ${lang === "bn" ? bnDigits(r.formed_year) : r.formed_year}`));
+  if (r.ward) f.push(esc(`${t("ward")}: ${r.ward}`));
+  if (r.postcode) f.push(esc(`${t("postcode")} ${r.postcode}`));
+  if (r.location_text) f.push(esc(r.location_text));
   const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
   const distName = r.district_id ? parentName("districts", r.district_id) : "";
-  if (upName || distName) f.push([upName, distName].filter(Boolean).join(", "));
-  if (r.type_bn) f.push(r.type_bn);
+  const places = [
+    upName ? placeLink("upazilas", r.upazila_id, upName) : "",
+    distName ? placeLink("districts", r.district_id, distName) : "",
+  ].filter(Boolean).join(", ");
+  if (places) f.push(places);
+  if (r.type_bn) f.push(esc(r.type_bn));
   return f.join(" · ");
 }
 function cardHTML(table, r, clickableLabel) {
   const bn = r.name_bn || "—", en = r.name_en || "—";
   const main = lang === "bn" ? bn : en, sub = lang === "bn" ? en : bn;
-  const info = infoText(r);
-  return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${esc(info)}</span>` : ""}</li>`;
+  const info = infoHTML(r);
+  return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${info}</span>` : ""}</li>`;
 }
+// Place names mentioned inside info (card parent, titles, map note) open
+// that place's detail; capture phase so the card's own click does not fire.
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest(".place-link");
+  if (!a) return;
+  e.preventDefault(); e.stopPropagation();
+  showDetail(a.dataset.placeTable, +a.dataset.placeId);
+}, true);
 const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
 function tableWrap(rows, withSource=true, start=1) {
   return `<ol class="plain-list" start="${start}">${rows}</ol>${withSource ? sourceLine() : ""}`;
@@ -232,8 +247,8 @@ async function browseRender() {
     if(d<0) setRoute("divisions"); else setRoute(LEVELS[d+1].table, null, { [LEVELS[d].filter]: browseStack[d].id });
     browseRender();
   });
-  $("browseTitle").textContent = depth === 0 ? t(level.table)
-    : `${browseStack[depth - 1].name} — ${t(level.table)}`;
+  $("browseTitle").innerHTML = depth === 0 ? esc(t(level.table))
+    : `${placeLink(LEVELS[depth - 1].table, browseStack[depth - 1].id, browseStack[depth - 1].name)} — ${esc(t(level.table))}`;
   // re-point list endpoint/table/label
   Object.assign(browseList, {});
   browseList.state.params = depth === 0 ? {} : { [LEVELS[depth - 1].filter]: browseStack[depth - 1].id };
@@ -296,7 +311,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
   }
   function render() {
-    title.textContent = parent ? `${parent.name} — ${t(childTable)}` : t(parentTable);
+    title.innerHTML = parent ? `${placeLink(parentTable, parent.id, parent.name)} — ${esc(t(childTable))}` : esc(t(parentTable));
     crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
       (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
     crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; setRoute(parentTable); render(); };
@@ -502,10 +517,10 @@ function chainHTML(nodes) {
 }
 function mapHTML(nodes) {
   const own = nodes[0].record;
-  let lat = own.latitude, lon = own.longitude, approx = false, approxName = "";
+  let lat = own.latitude, lon = own.longitude, approx = false, approxName = "", approxNode = null;
   if (lat == null || lon == null) {
     const p = nodes.slice(1).find(n => n.record.latitude != null && n.record.longitude != null);
-    if (p) { lat = p.record.latitude; lon = p.record.longitude; approx = true; approxName = nameOf(p.record); }
+    if (p) { lat = p.record.latitude; lon = p.record.longitude; approx = true; approxName = nameOf(p.record); approxNode = p; }
   }
   if (lat == null || lon == null) {
     return `<section class="detail-section"><h3>${t("mapTitle")}</h3><p class="map-fallback">${t("noLocation")}</p></section>`;
@@ -514,7 +529,7 @@ function mapHTML(nodes) {
   const bbox = `${lon - d},${lat - d},${lon + d},${lat + d}`;
   const src = `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${lat},${lon}`;
   return `<section class="detail-section"><h3>${t("mapTitle")}</h3>
-    ${approx ? `<p class="map-note">${t("approxMap")}${approxName ? " · " + esc(approxName) : ""}</p>` : ""}
+    ${approx ? `<p class="map-note">${t("approxMap")}${approxName ? " · " + placeLink(approxNode.table, approxNode.id, approxName) : ""}</p>` : ""}
     <div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe></div>
     <p class="map-coords">📍 ${t("coordinates")}: ${lat}, ${lon}</p>
     <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${lat},${lon}">${t("map")} ↗</a>

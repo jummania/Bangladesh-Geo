@@ -79,6 +79,14 @@ function listSentence(table,total,parentRow){
  const where=parentRow?locative(nm(parentRow)):'বাংলাদেশে';
  return `${where} এখন পর্যন্ত তালিকাভুক্ত ${bnNum(total)}টি ${cfg.bn}:`;
 }
+// Same sentence with the parent place name linked to its detail page.
+function listSentenceHtml(table,total,parentRow,parentTable){
+ const cfg=TABLES[table];
+ const where=parentRow&&parentTable
+   ?`<a href="/${parentTable}/${parentRow.id}">${esc(locative(nm(parentRow)))}</a>`
+   :(parentRow?esc(locative(nm(parentRow))):'বাংলাদেশে');
+ return `${where} এখন পর্যন্ত তালিকাভুক্ত ${bnNum(total)}টি ${cfg.bn}:`;
+}
 
 // Excel/API population totals for parent rows (computed from child rows).
 function aggregate(table,row){
@@ -133,6 +141,16 @@ function describeParts(table,row,chain){
  return [first,facts.length?facts.join(', ')+'।':''];
 }
 function describe(table,row,chain){return describeParts(table,row,chain).filter(Boolean).join(' ');}
+// Detail sentence for the page body: every parent place name links to its
+// own detail page (union/upazila/district/division/...), facts stay plain.
+function describeHtml(table,row,chain){
+ const cfg=TABLES[table];
+ let first=`${esc(nm(row))} একটি ${cfg.bn}`;
+ if(chain.length)first+=`, যা ${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
+ first+='।';
+ const facts=describeParts(table,row,chain)[1];
+ return `<p>${first}${facts?'<br>'+esc(facts):''}</p>`;
+}
 // Remaining useful Excel/API fields, shown once as a plain fact list.
 function detailFacts(table,row){
  const items=[];
@@ -251,8 +269,10 @@ module.exports=async(req,res)=>{
     const parentHint=['division_id','district_id','upazila_id','union_id'].filter(f=>q[f])
       .map(f=>{const t={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions'}[f];
         const r=byId(t,q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');
-    const parentRow=['union_id','upazila_id','district_id','division_id','city_corporation_id','municipality_id']
-      .filter(f=>q[f]).map(f=>byId({union_id:'unions',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',city_corporation_id:'city-corporations',municipality_id:'municipalities'}[f],q[f]))[0]||null;
+    const parentField=['union_id','upazila_id','district_id','division_id','city_corporation_id','municipality_id']
+      .find(f=>q[f]);
+    const parentTable=parentField?{union_id:'unions',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',city_corporation_id:'city-corporations',municipality_id:'municipalities'}[parentField]:null;
+    const parentRow=parentField?byId(parentTable,q[parentField]):null;
     const sentence=listSentence(table,total,parentRow);
     const title=`${cfg.pluralBn} (${cfg.pluralEn})${parentHint?' — '+parentHint:''} — Bangladesh Geo`;
     const desc=`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ সম্পূর্ণ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
@@ -268,7 +288,7 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${esc(sentence)}</p>${linkList(table,rows,pg,'/'+table,filterParams)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>${linkList(table,rows,pg,'/'+table,filterParams)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -294,13 +314,12 @@ module.exports=async(req,res)=>{
       if(ch){const kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
         if(kids.length){const cs=listSentence(ch[0],kids.length,row);
           const pg=pageInfo(q,kids.length);
-          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${esc(cs)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,{});
+          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,{});
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
-        +(()=>{const parts=describeParts(table,row,chain);
-          return `<p>${esc(parts[0])}${parts[1]?'<br>'+esc(parts[1]):''}</p>`;})()
+        +describeHtml(table,row,chain)
         +detailFacts(table,row)
         +childHtml
         +`<p>${esc(sourceLine(table))}</p>`
