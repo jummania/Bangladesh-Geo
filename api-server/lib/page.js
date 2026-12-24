@@ -412,6 +412,9 @@ function dataTable(table,rows,pg,basePath,params){
       :(rows.length>60?`<p>মোট <strong>${bnNum(rows.length)}টির</strong> মধ্যে প্রথম <strong>${bnNum(60)}টি</strong> দেখানো হলো। সম্পূর্ণ তালিকা API-তে পাওয়া যাবে।</p>`:''));
 }
 const linkList=dataTable;
+// Table region: the only part re-fetched on SPA sort/pager/filter, so the
+// rest of the page (hero, detail facts, embedded map) is never reloaded.
+const TR='<!--table-region-start--><div class="table-region">',TRE='</div><!--table-region-end-->';
 function itemListLd(table,rows,total,name,pg){
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset:0;
@@ -448,7 +451,7 @@ module.exports=async(req,res)=>{
       SOURCES_PAGE);
   }else if(parts[0]==='search'){
     const term=(q.q||'').trim();
-    let body=`<section class="seo-prerender"><h2>খোঁজা হয়েছে${term?' “'+esc(term)+'”':''}</h2>`;
+    let body=`<section class="seo-prerender">${TR}<h2>খোঁজা হয়েছে${term?' “'+esc(term)+'”':''}</h2>`;
     if(term){
       const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
       const nt=norm(term);const scored=[];
@@ -475,7 +478,7 @@ module.exports=async(req,res)=>{
       body+=pagerHtml('/search',sortParams,pg);
       body+=`<p>${esc(sourceLine('villages'))}</p>`;
     }
-    body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
+    body+=`${TRE}<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
     out=render({title:`খুঁজুন: ${term} — Bangladesh Geo`,
       description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন।`,
       canonical:SITE+'/search',noindex:true,tab:null},body);
@@ -512,13 +515,13 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
+      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2>${TR}<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +`<form class="list-filter" method="get" action="/${table}">`
       +Object.entries({...filterParams,...sortParams}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
       +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন">`
       +`<button type="submit">খুঁজুন</button></form>`
       +`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})})}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})})}${TRE}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -546,7 +549,7 @@ module.exports=async(req,res)=>{
           kids=sortRows(ch[0],kids,q);
           const pg=pageInfo(q,kids.length);
           const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
-          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,sortParams);
+          childHtml=`${TR}<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,sortParams)+TRE;
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
@@ -563,13 +566,17 @@ module.exports=async(req,res)=>{
     out=render({title:'বাংলাদেশ জিও — Bangladesh Geo | ৯০,০৪৯ গ্রাম, বিভাগ, জেলা, উপজেলা, ইউনিয়ন',
       description:'Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
       canonical:SITE+'/'},
-      `<section class="seo-prerender"><h2>বিভাগসমূহ</h2><p>${listSentenceHtml('divisions',8,null,null)}</p>`
+      `<section class="seo-prerender"><h2>বিভাগসমূহ</h2>${TR}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
       +dataTable('divisions',sortRows('divisions',load('divisions'),q),null,'/',sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{})
-      +`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
+      +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
    out={html:getTemplate(),status:200};
+ }
+ if(q.fragment==='table'){
+   const m=out.html.match(/<!--table-region-start-->([\s\S]*?)<!--table-region-end-->/);
+   out={html:m?m[1]:'',status:m?200:404};
  }
  const etag='"'+crypto.createHash('sha1').update(out.html).digest('base64url')+'"';
  res.setHeader('Content-Type','text/html; charset=utf-8');

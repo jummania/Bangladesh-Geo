@@ -795,7 +795,8 @@ function embedDetailMap(){
   </section>`;
 }
 
-/* ---------- SPA navigation (JS on): fetch server HTML, swap main
+/* ---------- SPA navigation (JS on): same-page sort/pager/filter fetches
+   only the table fragment; other navigation fetches server HTML, swaps main
    content, pushState — no full page refresh. JS-off: normal links/forms.
    The swapped section is exactly the server-rendered .seo-prerender, so
    JS on/off show identical data. ---------- */
@@ -829,6 +830,42 @@ async function spaNavigate(url, push = true){
   if(main) main.setAttribute("aria-busy", "true");
   document.body.style.cursor = "progress";
   try{
+    // Sort / pager / filter on the same page: fetch ONLY the table region
+    // fragment (?fragment=table), not the full HTML. Everything else —
+    // hero, detail facts, the embedded map iframe — stays untouched,
+    // so the map does not reload.
+    const existingRegion = main && main.querySelector(".table-region");
+    if(target.pathname === location.pathname && existingRegion){
+      const fragPath = path + (target.search ? "&" : "?") + "fragment=table";
+      let frag = spaCache.get("frag:" + path);
+      if(!frag){
+        const res = await fetch(fragPath, { headers: { "Accept": "text/html" },
+          signal: spaAbort ? spaAbort.signal : undefined });
+        if(res.ok){
+          frag = await res.text();
+          if(spaCache.size >= 30) spaCache.delete(spaCache.keys().next().value);
+          spaCache.set("frag:" + path, frag);
+        }
+      }
+      if(seq !== spaSeq) return;
+      if(frag){
+        const fdoc = new DOMParser().parseFromString(frag, "text/html");
+        const region = fdoc.querySelector(".table-region");
+        if(region){
+          const scrollY = window.scrollY;
+          existingRegion.replaceWith(document.importNode(region, true));
+          spaUpdateRoute(path);
+          if(push) history.pushState({ spa: true }, "", path);
+          if(target.pathname === "/search")
+            document.title = `খুঁজুন: ${target.searchParams.get("q") || ""} — Bangladesh Geo`;
+          const canon = document.querySelector("link[rel=canonical]");
+          if(canon) canon.setAttribute("href", location.origin + path);
+          if(push) window.scrollTo(0, scrollY);
+          return;
+        }
+      }
+      // No fragment (e.g. no child table): fall through to full swap.
+    }
     let html = spaCache.get(path);
     if(!html){
       const res = await fetch(path, { headers: { "Accept": "text/html" },
