@@ -4,7 +4,8 @@ Open dataset, REST API and website for the administrative geography of Banglades
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
-[![License](https://img.shields.io/badge/license-Apache%202.0-555555?style=flat-square)](LICENSE)
+[![Code license](https://img.shields.io/badge/code-Apache%202.0-555555?style=flat-square)](LICENSE)
+[![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-555555?style=flat-square)](LICENSE-DATA)
 [![GitHub stars](https://img.shields.io/github/stars/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information?style=flat-square)](https://github.com/jummania/Bangladesh-Geo/stargazers)
 
 **Website:** https://geo.jummania.com/  
@@ -195,7 +196,10 @@ Original government data remains the property of its respective publishers. This
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE). You may use, share and build upon this dataset, including commercially, with attribution.
+- **Code** (API and website source in `api-server/` and any other source code in this repository) is licensed under the [Apache License 2.0](LICENSE).
+- **Data** (the dataset in `data/`, and data served by the API) is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE-DATA).
+
+You may use, share and build upon both, including commercially, with attribution. For the data, please credit "Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/" and indicate if changes were made. Original government data remains the property of its respective publishers, as noted under Sources and attribution.
 
 ---
 
