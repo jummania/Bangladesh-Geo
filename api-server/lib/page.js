@@ -214,7 +214,7 @@ function detailMapPlaceholder(row,chain){
 }
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
-function detailFacts(table,row){
+function detailFacts(table,row,extraCounts){
  const items=[];
  const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)','আইডি':'ID'};
  const add=(label,value)=>{if(value!=null&&value!=='')items.push([isEn()?(LABEL_EN[label]||label):label,esc(value)]);};
@@ -256,6 +256,7 @@ function detailFacts(table,row){
  if(!row.district_id)add('জেলা (সূত্র অনুযায়ী)',row.district_name_source);
  if(!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_name_source);
  if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
+ if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  add('আইডি',row.id);
  let html='';
  if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
@@ -668,7 +669,24 @@ module.exports=async(req,res)=>{
          ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:`${SITE}/${p.table}/${p.row.id}`}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
       ]};
-      let childHtml='';
+      let childHtml='';let touristHtml='';const extraCounts=[];
+      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',thanas:'thana_id','city-corporations':'city_corporation_id',municipalities:'municipality_id'};
+      const fk=FK[table];
+      const countIn=(t,field)=>field?load(TABLES[t].file).filter(r=>r[field]===row.id).length:null;
+      const ch0=CHILDREN[table];
+      if(ch0)extraCounts.push([isEn()?TABLES[ch0[0]].pluralEn:TABLES[ch0[0]].pluralBn,countIn(ch0[0],ch0[1])]);
+      // numeric/light related counts where a foreign key exists
+      for(const t of ['thanas','postcodes','mass-graves','tourist-places','special-units']){
+        if(t===table||!fk)continue;
+        const c=countIn(t,fk);
+        if(c!=null)extraCounts.push([isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn,c]);
+      }
+      if(fk&&table!=='tourist-places'){
+        const tp=load('tourist_places').filter(r=>r[fk]===row.id);
+        if(tp.length)touristHtml=`${TR}<h3>${L('ভ্রমণের জায়গাসমূহ','Tourist Places')}</h3><p>${listSentenceHtml('tourist-places',tp.length,row,table)}</p>`
+          +dataTable('tourist-places',tp.slice(0,100),null,`/${table}/${row.id}`,{})
+          +(tp.length>100?`<p><a href="/tourist-places?${fk}=${row.id}${isEn()?'&lang=en':''}">${L('সব ভ্রমণের জায়গা দেখুন','View all tourist places')}</a></p>`:'')+TRE;
+      }
       const ch=CHILDREN[table];
       if(ch){let kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
         if(kids.length){const cs=listSentence(ch[0],kids.length,row);
@@ -681,9 +699,10 @@ module.exports=async(req,res)=>{
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
         +describeHtml(table,row,chain)
-        +detailFacts(table,row)
+        +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
         +childHtml
+        +touristHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
       out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld,tab:TABLE_TAB[table]},prerender);
