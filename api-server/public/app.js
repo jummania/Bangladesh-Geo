@@ -21,7 +21,7 @@ const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage
 
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
+  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
@@ -29,7 +29,7 @@ const I18N = {
     footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
-    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা",
+    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", "tourist-places":"ভ্রমণের জায়গা",
     population:"জনসংখ্যা", households:"খানা", male:"পুরুষ", female:"নারী", hijra:"হিজড়া",
     formed:"গঠিত", formedYear:"গঠিত বছর", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
     results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
@@ -37,7 +37,7 @@ const I18N = {
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
     allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য" },
-  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
+  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", touristTab:"Tourist Place", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
@@ -45,7 +45,7 @@ const I18N = {
     footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
-    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves", postcodes:"Postcodes", thanas:"Thanas",
+    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves", postcodes:"Postcodes", thanas:"Thanas", "tourist-places":"Tourist Places",
     population:"Population", households:"Households", male:"Male", female:"Female", hijra:"Hijra",
     formed:"Formed", formedYear:"Formed year", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
     results:"results", total:"Total", showing:"Showing", loading:"Loading…",
@@ -57,12 +57,12 @@ const I18N = {
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
 const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas"];
-const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", special:"special-units" };
+const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", tourist:"tourist-places", special:"special-units" };
 const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", unions:"browse", villages:"browse",
   "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
-  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas" };
+  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "tourist-places":"tourist" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
-const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, special: PAGE };
+const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, tourist: PAGE, special: PAGE };
 function routeURL(){
   let path = "/";
   if(currentSearch && !routeTable) path = "/search";
@@ -172,9 +172,10 @@ const TABLE_COLS = {
   "mass-graves": [typeCol, ["location", r => textCell(r.location_text), "location"], mauzaCol, upazilaCol, districtCol],
   postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
   thanas: [typeCol, upazilaCol, districtCol],
+  "tourist-places": [districtCol, divisionCol],
 };
 // Tables with no population/households of their own get no such columns.
-const NO_POP = new Set(["mass-graves", "postcodes", "thanas"]);
+const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "tourist-places"]);
 function cardHTML(table, r, clickableLabel) {
   const pop = r.population != null ? r.population : r.population_total;
   const hh = r.households != null ? r.households : r.households_total;
