@@ -113,6 +113,56 @@ function send(res,code,obj){
  res.end(body);
 }
 
+// ?sort=<column>&order=asc|desc — same keys as the UI table headers.
+const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
+ 'division','district','upazila','union','mauza','ward','thana','city_corporation',
+ 'municipality','type','location','postcode']);
+function sortValue(table,row,key){
+ const P=parents();
+ const place=(t,id)=>{const r=id!=null?P[t][id]:null;return r?(r.name_bn||r.name_en):null;};
+ const union=row.union_id?P.unions[row.union_id]:null;
+ const muni=row.municipality_id?P.municipalities[row.municipality_id]:null;
+ const cc=row.city_corporation_id?P['city-corporations'][row.city_corporation_id]:null;
+ const upazila_id=row.upazila_id||(union&&union.upazila_id)||(muni&&muni.upazila_id)||null;
+ const up=upazila_id?P.upazilas[upazila_id]:null;
+ const district_id=row.district_id||(muni&&muni.district_id)||(cc&&cc.district_id)||(up&&up.district_id)||null;
+ const dist=district_id?P.districts[district_id]:null;
+ const division_id=row.division_id||(cc&&cc.division_id)||(dist&&dist.division_id)||null;
+ const total=f=>row[f]!=null?row[f]:((totals()[table+':'+row.id]||{})[f+'_total']??null);
+ switch(key){
+  case 'name_bn':return row.name_bn||row.name_en||null;
+  case 'name_en':return row.name_en||row.name_bn||null;
+  case 'population':return total('population');
+  case 'households':return total('households');
+  case 'formed_year':return row.formed_year!=null?Number(row.formed_year):null;
+  case 'division':return place('divisions',division_id);
+  case 'district':return place('districts',district_id);
+  case 'upazila':return place('upazilas',upazila_id);
+  case 'union':return place('unions',row.union_id);
+  case 'city_corporation':return place('city-corporations',row.city_corporation_id);
+  case 'municipality':return place('municipalities',row.municipality_id);
+  case 'mauza':return row.mauza_en||row.mouza||null;
+  case 'ward':return row.ward||null;
+  case 'thana':return row.thana_bn||row.thana_en||null;
+  case 'type':return row.type_bn||(Array.isArray(row.type)?row.type.join(', '):row.type)||null;
+  case 'location':return row.location_text||null;
+  case 'postcode':return row.postcode?Number(row.postcode):null;
+  default:return null;
+ }
+}
+function sortRows(table,rows,q){
+ if(!SORT_KEYS.has(q.sort))return rows;
+ const dir=q.order==='desc'?-1:1;
+ return rows.map((r,i)=>[r,i,sortValue(table,r,q.sort)]).sort((a,b)=>{
+   const x=a[2],y=b[2];
+   if(x==null&&y==null)return a[1]-b[1];
+   if(x==null)return 1;
+   if(y==null)return -1;
+   const c=(typeof x==='number'&&typeof y==='number')?x-y
+     :String(x).localeCompare(String(y),'bn',{numeric:true});
+   return c!==0?c*dir:a[1]-b[1];
+ }).map(x=>x[0]);
+}
 function pagination(q,total){
  const perPage=Math.max(1,Math.min(parseInt(q.perPage||q.limit)||100,1000));
  let currentPage,offset;
@@ -149,6 +199,16 @@ module.exports=async(req,res)=>{
      }
    }
    scored.sort((a,b)=>a.s-b.s||nameLen(a.row)-nameLen(b.row));
+   if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
+     const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
+     for(const [t,xs] of Object.entries(byTable)){
+       const sorted=sortRows(t,xs.map(x=>x.row),q);
+       const pos=new Map(sorted.map((r,i)=>[r.id,i]));
+       xs.sort((a,b)=>pos.get(a.row.id)-pos.get(b.row.id));
+     }
+     const seen=[];for(const x of scored)if(!seen.includes(x.table))seen.push(x.table);
+     scored.length=0;for(const t of seen)scored.push(...byTable[t]);
+   }
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
    const page=pagination(q,scored.length);
@@ -173,6 +233,7 @@ module.exports=async(req,res)=>{
    filtered=filtered.map(r=>({s:score(r,term),r})).filter(x=>x.s!==null)
      .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
+ filtered=sortRows(parts[0],filtered,q);
  const page=pagination(q,filtered.length);
  const data=filtered.slice(page.offset,page.offset+page.perPage).map(r=>enrich(parts[0],r));
  return send(res,200,{data,pagination:page});

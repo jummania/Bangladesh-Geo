@@ -294,32 +294,80 @@ function parentIds(row){
  if(district_id&&!division_id){const d=byId('districts',district_id);if(d)division_id=d.division_id;}
  return {union_id,upazila_id,district_id,division_id};
 }
-const formedCol=['গঠিত বছর',r=>r.formed_year?bnYear(r.formed_year):null];
-const upazilaCol=['উপজেলা',(r,p)=>placeCell('upazilas',p.upazila_id)];
-const districtCol=['জেলা',(r,p)=>placeCell('districts',p.district_id)];
-const divisionCol=['বিভাগ',(r,p)=>placeCell('divisions',p.division_id)];
-const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza)];
-const wardCol=['ওয়ার্ড',r=>textCell(r.ward)];
-const typeCol=['ধরন',r=>textCell(typeLabel(r))];
+const formedCol=['গঠিত বছর',r=>r.formed_year?bnYear(r.formed_year):null,'formed_year'];
+const upazilaCol=['উপজেলা',(r,p)=>placeCell('upazilas',p.upazila_id),'upazila'];
+const districtCol=['জেলা',(r,p)=>placeCell('districts',p.district_id),'district'];
+const divisionCol=['বিভাগ',(r,p)=>placeCell('divisions',p.division_id),'division'];
+const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza),'mauza'];
+const wardCol=['ওয়ার্ড',r=>textCell(r.ward),'ward'];
+const typeCol=['ধরন',r=>textCell(typeLabel(r)),'type'];
 const TABLE_COLS={
  divisions:[formedCol],
  districts:[divisionCol,formedCol],
  upazilas:[districtCol,formedCol],
  unions:[upazilaCol,districtCol],
- villages:[mauzaCol,['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id)],upazilaCol,districtCol],
+ villages:[mauzaCol,['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],upazilaCol,districtCol],
  'city-corporations':[districtCol,divisionCol,formedCol],
- 'city-areas':[wardCol,['থানা',r=>textCell(r.thana_bn||r.thana_en)],mauzaCol,
-   ['সিটি কর্পোরেশন',r=>placeCell('city-corporations',r.city_corporation_id)]],
+ 'city-areas':[wardCol,['থানা',r=>textCell(r.thana_bn||r.thana_en),'thana'],mauzaCol,
+   ['সিটি কর্পোরেশন',r=>placeCell('city-corporations',r.city_corporation_id),'city_corporation']],
  municipalities:[upazilaCol,districtCol],
  'municipality-areas':[wardCol,mauzaCol,
-   ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id)]],
+   ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id),'municipality']],
  'special-units':[typeCol,upazilaCol,districtCol],
- 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text)],mauzaCol,upazilaCol,districtCol],
- postcodes:[['পোস্টকোড',r=>textCell(r.postcode)],upazilaCol,districtCol],
+ 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text),'location'],mauzaCol,upazilaCol,districtCol],
+ postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
 };
 // Tables with no population/households of their own get no such columns.
 const NO_POP=new Set(['mass-graves','postcodes','thanas']);
+// Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
+// pagination so JS on/off show the same order. Header click toggles
+// ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
+const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
+ 'division','district','upazila','union','mauza','ward','thana','city_corporation',
+ 'municipality','type','location','postcode']);
+function sortState(params){
+ const sort=params&&SORT_KEYS.has(params.sort)?params.sort:null;
+ return {sort,order:params&&params.order==='desc'?'desc':'asc'};
+}
+function sortValue(table,row,key){
+ const p=parentIds(row);
+ const place=(t,id)=>{const r=byId(t,id);return r?(r.name_bn||r.name_en):null;};
+ switch(key){
+  case 'name_bn':return row.name_bn||row.name_en||null;
+  case 'name_en':return row.name_en||row.name_bn||null;
+  case 'population':{const t=rowTotals(table,row);return t?t.population:null;}
+  case 'households':{const t=rowTotals(table,row);return t?t.households:null;}
+  case 'formed_year':return row.formed_year!=null?Number(row.formed_year):null;
+  case 'division':return place('divisions',p.division_id);
+  case 'district':return place('districts',p.district_id);
+  case 'upazila':return place('upazilas',p.upazila_id);
+  case 'union':return place('unions',p.union_id);
+  case 'city_corporation':return place('city-corporations',row.city_corporation_id);
+  case 'municipality':return place('municipalities',row.municipality_id);
+  case 'mauza':return row.mauza_en||row.mouza||null;
+  case 'ward':return row.ward||null;
+  case 'thana':return row.thana_bn||row.thana_en||null;
+  case 'type':return typeLabel(row);
+  case 'location':return row.location_text||null;
+  case 'postcode':return row.postcode?Number(row.postcode):null;
+  default:return null;
+ }
+}
+function sortRows(table,rows,params){
+ const {sort,order}=sortState(params);
+ if(!sort)return rows;
+ const dir=order==='desc'?-1:1;
+ return rows.map((r,i)=>[r,i,sortValue(table,r,sort)]).sort((a,b)=>{
+   const x=a[2],y=b[2];
+   if(x==null&&y==null)return a[1]-b[1];
+   if(x==null)return 1; // missing always last
+   if(y==null)return -1;
+   const c=(typeof x==='number'&&typeof y==='number')?x-y
+     :String(x).localeCompare(String(y),'bn',{numeric:true});
+   return c!==0?c*dir:a[1]-b[1];
+ }).map(x=>x[0]);
+}
 function dataTable(table,rows,pg,basePath,params){
  if(!rows.length)return '<p>কিছু পাওয়া যায়নি।</p>';
  const cols=TABLE_COLS[table]||[];
@@ -334,10 +382,22 @@ function dataTable(table,rows,pg,basePath,params){
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
    +cols.map(([,fn])=>`<td>${fn(r,p)||'—'}</td>`).join('')
    +`</tr>`;}).join('');
+ const st=sortState(params);
+ const th=(label,key)=>{
+   if(!key||!basePath)return `<th scope="col">${esc(label)}</th>`;
+   const active=st.sort===key;
+   const nextOrder=active&&st.order==='asc'?'desc':'asc';
+   const u=new URLSearchParams(params||{});
+   u.set('sort',key);u.set('order',nextOrder);u.delete('page');
+   const arrow=active?(st.order==='asc'?' ↑':' ↓'):' ↕';
+   const aria=active?` aria-sort="${st.order==='asc'?'ascending':'descending'}"`:'';
+   const title=nextOrder==='asc'?'ছোট থেকে বড় সাজান':'বড় থেকে ছোট সাজান';
+   return `<th scope="col"${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString())}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+ };
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
-  +`<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
-  +(NO_POP.has(table)?'':'<th scope="col">জনসংখ্যা</th><th scope="col">খানা</th>')
-  +cols.map(([label])=>`<th scope="col">${esc(label)}</th>`).join('')
+  +`<th scope="col">#</th>`+th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en')
+  +(NO_POP.has(table)?'':th('জনসংখ্যা','population')+th('খানা','households'))
+  +cols.map(([label,,key])=>th(label,key)).join('')
   +`</tr></thead>`
   +`<tbody>${body}</tbody></table></div>`
   +(pg?pagerHtml(basePath,params||{},pg)
@@ -400,10 +460,11 @@ module.exports=async(req,res)=>{
       const pg=pageInfo(q,scored.length);
       const pageRows=scored.slice(pg.offset,pg.offset+pg.perPage);
       const groups={};for(const x of pageRows)(groups[x.table]=groups[x.table]||[]).push(x.row);
+      const sortParams={q:term,...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{})};
       body+=`<p class="meta">মোট <strong>${bnNum(scored.length)}টি</strong> ফলাফল</p>`;
       for(const [table,rows] of Object.entries(groups))
-        body+=`<h3>${esc(TABLES[table].bn)} (${bnNum(rows.length)})</h3>`+dataTable(table,rows,null,'/search',{q:term});
-      body+=pagerHtml('/search',{q:term},pg);
+        body+=`<h3>${esc(TABLES[table].bn)} (${bnNum(rows.length)})</h3>`+dataTable(table,sortRows(table,rows,q),null,'/search',sortParams);
+      body+=pagerHtml('/search',sortParams,pg);
       body+=`<p>${esc(sourceLine('villages'))}</p>`;
     }
     body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
@@ -418,6 +479,7 @@ module.exports=async(req,res)=>{
     if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
       rows=rows.filter(r=>['name_bn','name_en','postcode','mauza_en','ward','location_text']
         .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
+    rows=sortRows(table,rows,q);
     const total=rows.length;
     const parentHint=['division_id','district_id','upazila_id','union_id'].filter(f=>q[f])
       .map(f=>{const t={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions'}[f];
@@ -431,7 +493,8 @@ module.exports=async(req,res)=>{
     const desc=`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ সম্পূর্ণ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
     const pg=pageInfo(q,total);
     const filterParams={};for(const f of ['division_id','district_id','upazila_id','union_id','city_corporation_id','municipality_id','postcode'])if(q[f]!==undefined)filterParams[f]=q[f];
-    const canonParams=new URLSearchParams(filterParams);
+    const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
+    const canonParams=new URLSearchParams({...filterParams,...sortParams});
     if(pg.page>1)canonParams.set('page',pg.page);
     if(pg.perPage!==100)canonParams.set('perPage',pg.perPage);
     const canonQuery=canonParams.toString();
@@ -443,11 +506,11 @@ module.exports=async(req,res)=>{
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
       `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +`<form class="list-filter" method="get" action="/${table}">`
-      +Object.entries(filterParams).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
+      +Object.entries({...filterParams,...sortParams}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
       +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন">`
       +`<button type="submit">খুঁজুন</button></form>`
       +`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...(q.q?{q:q.q}:{})})}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})})}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -470,10 +533,12 @@ module.exports=async(req,res)=>{
       ]};
       let childHtml='';
       const ch=CHILDREN[table];
-      if(ch){const kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
+      if(ch){let kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
         if(kids.length){const cs=listSentence(ch[0],kids.length,row);
+          kids=sortRows(ch[0],kids,q);
           const pg=pageInfo(q,kids.length);
-          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,{});
+          const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
+          childHtml=`<h3>${esc(TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,sortParams);
           jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
@@ -491,7 +556,7 @@ module.exports=async(req,res)=>{
       description:'Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
       canonical:SITE+'/'},
       `<section class="seo-prerender"><h2>বিভাগসমূহ</h2><p>${listSentenceHtml('divisions',8,null,null)}</p>`
-      +dataTable('divisions',load('divisions'),null,'/',{})
+      +dataTable('divisions',sortRows('divisions',load('divisions'),q),null,'/',sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{})
       +`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){

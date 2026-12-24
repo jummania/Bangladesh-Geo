@@ -142,28 +142,28 @@ const namedCell = (table, id, bn, en) => {
   const label = lang === "bn" ? (bn || en) : (en || bn);
   return id != null && label ? placeLink(table, id, label) : null;
 };
-const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null];
-const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en)];
-const districtCol = ["district", r => parentCell("districts", "districts", r.district_id)];
-const divisionCol = ["division", r => parentCell("divisions", "divisions", r.division_id)];
-const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza)];
-const wardCol = ["ward", r => textCell(r.ward)];
-const typeCol = ["type", r => textCell(typeLabel(r))];
+const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null, "formed_year"];
+const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en), "upazila"];
+const districtCol = ["district", r => parentCell("districts", "districts", r.district_id), "district"];
+const divisionCol = ["division", r => parentCell("divisions", "divisions", r.division_id), "division"];
+const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza), "mauza"];
+const wardCol = ["ward", r => textCell(r.ward), "ward"];
+const typeCol = ["type", r => textCell(typeLabel(r)), "type"];
 const TABLE_COLS = {
   divisions: [formedCol],
   districts: [divisionCol, formedCol],
   upazilas: [districtCol, formedCol],
   unions: [upazilaCol, districtCol],
-  villages: [mauzaCol, ["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en)], upazilaCol, districtCol],
+  villages: [mauzaCol, ["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en), "union"], upazilaCol, districtCol],
   "city-corporations": [districtCol, divisionCol, formedCol],
-  "city-areas": [wardCol, ["thana", r => textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn))], mauzaCol,
-    ["cityCorporation", r => namedCell("city-corporations", r.city_corporation_id, r.city_corporation_bn, r.city_corporation_en)]],
+  "city-areas": [wardCol, ["thana", r => textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn)), "thana"], mauzaCol,
+    ["cityCorporation", r => namedCell("city-corporations", r.city_corporation_id, r.city_corporation_bn, r.city_corporation_en), "city_corporation"]],
   municipalities: [upazilaCol, districtCol],
   "municipality-areas": [wardCol, mauzaCol,
-    ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en)]],
+    ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en), "municipality"]],
   "special-units": [typeCol, upazilaCol, districtCol],
-  "mass-graves": [typeCol, ["location", r => textCell(r.location_text)], mauzaCol, upazilaCol, districtCol],
-  postcodes: [["postcode", r => textCell(r.postcode)], upazilaCol, districtCol],
+  "mass-graves": [typeCol, ["location", r => textCell(r.location_text), "location"], mauzaCol, upazilaCol, districtCol],
+  postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
   thanas: [typeCol, upazilaCol, districtCol],
 };
 // Tables with no population/households of their own get no such columns.
@@ -190,12 +190,27 @@ document.addEventListener("click", e => {
   e.stopPropagation(); // let the link open that place's detail page
 }, true);
 const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
+// Header click sorts via ?sort=&order= URL (server-side, JS on/off same):
+// first click ছোট থেকে বড় (asc), again বড় থেকে ছোট (desc).
+function sortTh(label, key) {
+  const p = new URLSearchParams(location.search);
+  const active = p.get("sort") === key;
+  const order = p.get("order") === "desc" ? "desc" : "asc";
+  const nextOrder = active && order === "asc" ? "desc" : "asc";
+  p.set("sort", key); p.set("order", nextOrder); p.delete("page");
+  const arrow = active ? (order === "asc" ? " ↑" : " ↓") : " ↕";
+  const aria = active ? ` aria-sort="${order === "asc" ? "ascending" : "descending"}"` : "";
+  const title = lang === "bn"
+    ? (nextOrder === "asc" ? "ছোট থেকে বড় সাজান" : "বড় থেকে ছোট সাজান")
+    : (nextOrder === "asc" ? "Sort ascending" : "Sort descending");
+  return `<th scope="col"${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p)}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+}
 function tableWrap(rows, withSource=true, start=1, table=null) {
   const cols = TABLE_COLS[table] || [];
   return `<div class="table-wrap"><table class="data-table"><thead><tr>`
-    + `<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
-    + (NO_POP.has(table) ? "" : `<th scope="col">${t("population")}</th><th scope="col">${t("households")}</th>`)
-    + cols.map(([key]) => `<th scope="col">${esc(t(key))}</th>`).join("")
+    + `<th scope="col">#</th>` + sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
+    + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
+    + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;
 }
 function fillRowNums(grid) {
@@ -592,7 +607,9 @@ async function doSearch(q, preservePage=false) {
   $("searchResults").innerHTML = loadingHTML();
   sec.scrollIntoView({ behavior: "smooth" });
   try {
-    const d = await api(`/search?q=${encodeURIComponent(q)}&page=${routePage}&perPage=${routePerPage}`);
+    const urlP = new URLSearchParams(location.search);
+    const sortQ = urlP.get("sort") ? `&sort=${encodeURIComponent(urlP.get("sort"))}&order=${urlP.get("order") === "desc" ? "desc" : "asc"}` : "";
+    const d = await api(`/search?q=${encodeURIComponent(q)}&page=${routePage}&perPage=${routePerPage}${sortQ}`);
     if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
