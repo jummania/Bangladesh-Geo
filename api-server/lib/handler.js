@@ -67,10 +67,35 @@ function totals(){
  for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
  totalsCache=T;return T;
 }
+let parentCache=null;
+function parents(){
+ if(parentCache)return parentCache;
+ const byId={};
+ for(const [t,cfg] of Object.entries(TABLES)){byId[t]={};for(const r of load(cfg.file))byId[t][r.id]=r;}
+ parentCache=byId;return byId;
+}
+// Add resolved ancestor ids/names so list tables can show dynamic columns
+// (ইউনিয়ন/উপজেলা/জেলা/বিভাগ/সিটি কর্পোরেশন/পৌরসভা) without extra requests.
 function enrich(table,row){
- if(!row||row.population!=null)return row;
- const t=totals()[table+':'+row.id];
- return t?{...row,...t}:row;
+ if(!row)return row;
+ const P=parents(),out={...row};
+ const union=row.union_id?P.unions[row.union_id]:null;
+ if(union){out.union_bn=union.name_bn;out.union_en=union.name_en;
+   if(out.upazila_id==null)out.upazila_id=union.upazila_id;}
+ const muni=row.municipality_id?P.municipalities[row.municipality_id]:null;
+ if(muni){out.municipality_bn=muni.name_bn;out.municipality_en=muni.name_en;
+   if(out.upazila_id==null)out.upazila_id=muni.upazila_id;
+   if(out.district_id==null)out.district_id=muni.district_id;}
+ const cc=row.city_corporation_id?P['city-corporations'][row.city_corporation_id]:null;
+ if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
+   if(out.district_id==null)out.district_id=cc.district_id;
+   if(out.division_id==null)out.division_id=cc.division_id;}
+ const up=out.upazila_id?P.upazilas[out.upazila_id]:null;
+ if(up&&out.district_id==null)out.district_id=up.district_id;
+ const dist=out.district_id?P.districts[out.district_id]:null;
+ if(dist&&out.division_id==null)out.division_id=dist.division_id;
+ if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
+ return out;
 }
 let currentReq=null;
 function send(res,code,obj){

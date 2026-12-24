@@ -235,38 +235,74 @@ function pagerHtml(basePath,params,pg){
  const next=pg.page<pg.totalPages?`<a href="${esc(href(pg.page+1))}" rel="next">পরের →</a>`:'<span aria-disabled="true">পরের →</span>';
  return `<nav class="pager" aria-label="পৃষ্ঠা">${prev} <span>পৃষ্ঠা ${bnNum(pg.page)} / ${bnNum(pg.totalPages)}</span> ${next}</nav>`;
 }
-function extraInfo(table,row){
- const f=[];
- if(row.formed_year)f.push('গঠিত '+bnYear(row.formed_year));
- if(row.postcode)f.push('পোস্টকোড '+row.postcode);
- if(row.ward)f.push('ওয়ার্ড: '+row.ward);
- if(row.thana_bn||row.thana_en)f.push('থানা: '+(row.thana_bn||row.thana_en));
- if(row.mauza_en||row.mouza)f.push('মৌজা: '+(row.mauza_en||row.mouza));
- if(row.type_bn)f.push(row.type_bn);
- else if(row.type)f.push(Array.isArray(row.type)?row.type.join(', '):row.type);
- if(row.location_text)f.push(row.location_text);
- const places=[];
- const up=row.upazila_id?byId('upazilas',row.upazila_id):null;
- const dist=row.district_id?byId('districts',row.district_id):null;
- if(up&&table!=='upazilas')places.push(`<a href="/upazilas/${up.id}">${esc(nm(up))}</a>`);
- if(dist&&table!=='districts')places.push(`<a href="/districts/${dist.id}">${esc(nm(dist))}</a>`);
- if(places.length)f.push(places.join(', '));
- return f.join(' · ');
+// Dynamic table columns: no generic "তথ্য" column — each table shows the
+// fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…).
+const TYPE_BN={mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',
+ torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',
+ forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন'};
+const typeLabel=row=>row.type_bn||(Array.isArray(row.type)
+ ?row.type.map(t=>TYPE_BN[t]||t).join(', '):(TYPE_BN[row.type]||row.type))||null;
+const placeCell=(table,id)=>{const r=byId(table,id);
+ return r?`<a href="/${table}/${r.id}">${esc(nm(r))}</a>`:null;};
+const textCell=v=>v?esc(v):null;
+// Resolve ancestor ids through the parent chain (village -> union -> …).
+function parentIds(row){
+ let union_id=row.union_id,upazila_id=row.upazila_id,
+     district_id=row.district_id,division_id=row.division_id;
+ if(union_id&&!upazila_id){const u=byId('unions',union_id);if(u)upazila_id=u.upazila_id;}
+ if(row.municipality_id&&!upazila_id){const m=byId('municipalities',row.municipality_id);
+   if(m){upazila_id=m.upazila_id;district_id=district_id||m.district_id;}}
+ if(row.city_corporation_id&&!district_id){const c=byId('city-corporations',row.city_corporation_id);
+   if(c){district_id=c.district_id;division_id=division_id||c.division_id;}}
+ if(upazila_id&&!district_id){const u=byId('upazilas',upazila_id);if(u)district_id=u.district_id;}
+ if(district_id&&!division_id){const d=byId('districts',district_id);if(d)division_id=d.division_id;}
+ return {union_id,upazila_id,district_id,division_id};
 }
+const formedCol=['গঠিত বছর',r=>r.formed_year?bnYear(r.formed_year):null];
+const upazilaCol=['উপজেলা',(r,p)=>placeCell('upazilas',p.upazila_id)];
+const districtCol=['জেলা',(r,p)=>placeCell('districts',p.district_id)];
+const divisionCol=['বিভাগ',(r,p)=>placeCell('divisions',p.division_id)];
+const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza)];
+const wardCol=['ওয়ার্ড',r=>textCell(r.ward)];
+const typeCol=['ধরন',r=>textCell(typeLabel(r))];
+const TABLE_COLS={
+ divisions:[formedCol],
+ districts:[divisionCol,formedCol],
+ upazilas:[districtCol,formedCol],
+ unions:[upazilaCol,districtCol],
+ villages:[mauzaCol,['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id)],upazilaCol,districtCol],
+ 'city-corporations':[districtCol,divisionCol,formedCol],
+ 'city-areas':[wardCol,['থানা',r=>textCell(r.thana_bn||r.thana_en)],mauzaCol,
+   ['সিটি কর্পোরেশন',r=>placeCell('city-corporations',r.city_corporation_id)]],
+ municipalities:[upazilaCol,districtCol],
+ 'municipality-areas':[wardCol,mauzaCol,
+   ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id)]],
+ 'special-units':[typeCol,upazilaCol,districtCol],
+ 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text)],mauzaCol,upazilaCol,districtCol],
+ postcodes:[['পোস্টকোড',r=>textCell(r.postcode)],upazilaCol,districtCol],
+ thanas:[typeCol,upazilaCol,districtCol],
+};
+// Tables with no population/households of their own get no such columns.
+const NO_POP=new Set(['mass-graves','postcodes','thanas']);
 function dataTable(table,rows,pg,basePath,params){
  if(!rows.length)return '<p>কিছু পাওয়া যায়নি।</p>';
+ const cols=TABLE_COLS[table]||[];
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset+1:1;
- const body=slice.map((r,i)=>{const t=rowTotals(table,r);
+ const body=slice.map((r,i)=>{const t=rowTotals(table,r),p=parentIds(r);
   return `<tr><td class="num">${bnNum(start+i)}</td>`
    +`<td><a href="/${table}/${r.id}">${esc(r.name_bn||'—')}</a></td>`
    +`<td>${esc(r.name_en||'—')}</td>`
-   +`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
-   +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`
-   +`<td>${extraInfo(table,r)||'—'}</td></tr>`;}).join('');
+   +(NO_POP.has(table)?''
+     :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
+      +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
+   +cols.map(([,fn])=>`<td>${fn(r,p)||'—'}</td>`).join('')
+   +`</tr>`;}).join('');
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
   +`<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
-  +`<th scope="col">জনসংখ্যা</th><th scope="col">খানা</th><th scope="col">তথ্য</th></tr></thead>`
+  +(NO_POP.has(table)?'':'<th scope="col">জনসংখ্যা</th><th scope="col">খানা</th>')
+  +cols.map(([label])=>`<th scope="col">${esc(label)}</th>`).join('')
+  +`</tr></thead>`
   +`<tbody>${body}</tbody></table></div>`
   +(pg?pagerHtml(basePath,params||{},pg)
       :(rows.length>60?`<p>মোট ${bnNum(rows.length)}টির মধ্যে প্রথম ${bnNum(60)}টি দেখানো হলো। সম্পূর্ণ তালিকা API-তে পাওয়া যাবে।</p>`:''));

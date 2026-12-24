@@ -25,7 +25,7 @@ const I18N = {
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
     "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা",
     population:"জনসংখ্যা", households:"খানা", male:"পুরুষ", female:"নারী", hijra:"হিজড়া",
-    formed:"গঠিত", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
+    formed:"গঠিত", formedYear:"গঠিত বছর", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
     results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
@@ -41,7 +41,7 @@ const I18N = {
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
     "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Mass Graves", postcodes:"Postcodes", thanas:"Thanas",
     population:"Population", households:"Households", male:"Male", female:"Female", hijra:"Hijra",
-    formed:"Formed", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
+    formed:"Formed", formedYear:"Formed year", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
     results:"results", total:"Total", showing:"Showing", loading:"Loading…",
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
@@ -97,10 +97,11 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
 const $ = id => document.getElementById(id);
-const parentMaps = { districts: {}, upazilas: {} };
+const parentMaps = { divisions: {}, districts: {}, upazilas: {} };
 async function loadParentMaps() {
   try {
-    const [d, u] = await Promise.all([api("/districts?perPage=100"), api("/upazilas?perPage=1000")]);
+    const [dv, d, u] = await Promise.all([api("/divisions?perPage=100"), api("/districts?perPage=100"), api("/upazilas?perPage=1000")]);
+    dv.data.forEach(r => parentMaps.divisions[r.id] = r);
     d.data.forEach(r => parentMaps.districts[r.id] = r);
     u.data.forEach(r => parentMaps.upazilas[r.id] = r);
   } catch (e) { /* parent names are decorative */ }
@@ -121,33 +122,61 @@ const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("
 const placeLink = (table, id, label) => id != null && label
   ? `<a class="place-link" href="/${table}/${id}" data-place-table="${table}" data-place-id="${id}">${esc(label)}</a>`
   : esc(label || "");
-function infoHTML(r) {
-  const f = [];
-  if (r.formed_year) f.push(esc(`${t("formed")} ${lang === "bn" ? bnDigits(r.formed_year) : r.formed_year}`));
-  if (r.ward) f.push(esc(`${t("ward")}: ${r.ward}`));
-  if (r.postcode) f.push(esc(`${t("postcode")} ${r.postcode}`));
-  if (r.location_text) f.push(esc(r.location_text));
-  const upName = r.upazila_id ? parentName("upazilas", r.upazila_id) : (r.upazila_en || "");
-  const distName = r.district_id ? parentName("districts", r.district_id) : "";
-  const places = [
-    upName ? placeLink("upazilas", r.upazila_id, upName) : "",
-    distName ? placeLink("districts", r.district_id, distName) : "",
-  ].filter(Boolean).join(", ");
-  if (places) f.push(places);
-  if (r.type_bn) f.push(esc(r.type_bn));
-  return f.join(" · ");
-}
+// Dynamic table columns: no generic "তথ্য" column — each table shows the
+// fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…),
+// matching the server-rendered table.
+const TYPE_BN = { mass_grave:"গণকবর", killing_field:"বধ্যভূমি", boddhobhumi:"বধ্যভূমি",
+  torture_centre:"নির্যাতন কেন্দ্র", genocide_site:"গণহত্যার স্থান",
+  forest_range:"বন রেঞ্জ", cantonment:"সেনানিবাস", forest:"বন" };
+const typeLabel = r => r.type_bn || (Array.isArray(r.type)
+  ? r.type.map(x => lang === "bn" ? (TYPE_BN[x] || x) : x.replace(/_/g, " ")).join(", ")
+  : (lang === "bn" ? (TYPE_BN[r.type] || r.type) : (r.type || "").replace(/_/g, " "))) || null;
+const textCell = v => v ? esc(v) : null;
+const parentCell = (map, table, id) => id != null && parentName(map, id)
+  ? placeLink(table, id, parentName(map, id)) : null;
+const namedCell = (table, id, bn, en) => {
+  const label = lang === "bn" ? (bn || en) : (en || bn);
+  return id != null && label ? placeLink(table, id, label) : null;
+};
+const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null];
+const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en)];
+const districtCol = ["district", r => parentCell("districts", "districts", r.district_id)];
+const divisionCol = ["division", r => parentCell("divisions", "divisions", r.division_id)];
+const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza)];
+const wardCol = ["ward", r => textCell(r.ward)];
+const typeCol = ["type", r => textCell(typeLabel(r))];
+const TABLE_COLS = {
+  divisions: [formedCol],
+  districts: [divisionCol, formedCol],
+  upazilas: [districtCol, formedCol],
+  unions: [upazilaCol, districtCol],
+  villages: [mauzaCol, ["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en)], upazilaCol, districtCol],
+  "city-corporations": [districtCol, divisionCol, formedCol],
+  "city-areas": [wardCol, ["thana", r => textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn))], mauzaCol,
+    ["cityCorporation", r => namedCell("city-corporations", r.city_corporation_id, r.city_corporation_bn, r.city_corporation_en)]],
+  municipalities: [upazilaCol, districtCol],
+  "municipality-areas": [wardCol, mauzaCol,
+    ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en)]],
+  "special-units": [typeCol, upazilaCol, districtCol],
+  "mass-graves": [typeCol, ["location", r => textCell(r.location_text)], mauzaCol, upazilaCol, districtCol],
+  postcodes: [["postcode", r => textCell(r.postcode)], upazilaCol, districtCol],
+  thanas: [typeCol, upazilaCol, districtCol],
+};
+// Tables with no population/households of their own get no such columns.
+const NO_POP = new Set(["mass-graves", "postcodes", "thanas"]);
 function cardHTML(table, r, clickableLabel) {
   const pop = r.population != null ? r.population : r.population_total;
   const hh = r.households != null ? r.households : r.households_total;
-  const info = infoHTML(r);
+  const cols = TABLE_COLS[table] || [];
   return `<tr class="card" tabindex="0" data-table="${table}" data-id="${r.id}">`
     + `<td class="num rownum"></td>`
     + `<td><a href="/${table}/${r.id}">${esc(r.name_bn || "—")}</a></td>`
     + `<td>${esc(r.name_en || "—")}</td>`
-    + `<td class="num">${pop != null ? num(pop) : "—"}</td>`
-    + `<td class="num">${hh != null ? num(hh) : "—"}</td>`
-    + `<td>${info || "—"}</td></tr>`;
+    + (NO_POP.has(table) ? ""
+      : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
+        + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
+    + cols.map(([, fn]) => `<td>${fn(r) || "—"}</td>`).join("")
+    + `</tr>`;
 }
 // Place names mentioned inside info (card parent, titles, map note) open
 // that place's detail; capture phase so the card's own click does not fire.
@@ -157,10 +186,12 @@ document.addEventListener("click", e => {
   e.stopPropagation(); // let the link open that place's detail page
 }, true);
 const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
-function tableWrap(rows, withSource=true, start=1) {
+function tableWrap(rows, withSource=true, start=1, table=null) {
+  const cols = TABLE_COLS[table] || [];
   return `<div class="table-wrap"><table class="data-table"><thead><tr>`
     + `<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
-    + `<th scope="col">${t("population")}</th><th scope="col">${t("households")}</th><th scope="col">${t("info")}</th>`
+    + (NO_POP.has(table) ? "" : `<th scope="col">${t("population")}</th><th scope="col">${t("households")}</th>`)
+    + cols.map(([key]) => `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;
 }
 function fillRowNums(grid) {
@@ -169,14 +200,14 @@ function fillRowNums(grid) {
   let n = +tb.dataset.start || 1;
   tb.querySelectorAll(".rownum").forEach(td => { td.textContent = num(n++); });
 }
-function setRows(grid, html, start=1) {
-  grid.innerHTML = html ? tableWrap(html, true, start) : `<div class="empty">${t("none")}</div>`;
+function setRows(grid, html, start=1, table=null) {
+  grid.innerHTML = html ? tableWrap(html, true, start, table) : `<div class="empty">${t("none")}</div>`;
   fillRowNums(grid);
 }
-function appendRows(grid, html) {
+function appendRows(grid, html, table=null) {
   const tb = grid.querySelector("tbody[data-start]");
   if (tb) { tb.insertAdjacentHTML("beforeend", html); fillRowNums(grid); }
-  else setRows(grid, html);
+  else setRows(grid, html, 1, table);
 }
 /* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
 function pagerHTML(pg) {
@@ -226,8 +257,8 @@ function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
       const d = await api(`/${endpoint}?${p}`);
       state.total = d.pagination.total;
       const html = d.data.map(r => cardHTML(table, r, label)).join("");
-      if (reset) setRows(grid, html);
-      else appendRows(grid, html);
+      if (reset) setRows(grid, html, 1, table);
+      else appendRows(grid, html, table);
       state.offset += d.data.length;
       meta.textContent = `${t("total")} ${num(state.total)} · ${t("showing")} ${num(state.offset)}`;
       more.classList.toggle("hidden", state.offset >= state.total);
@@ -286,7 +317,7 @@ async function loadBrowse(level) {
   try {
     const d = await api(`/${level.table}?${p}`);
     const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
-    setRows(grid, html, listStart(d.pagination));
+    setRows(grid, html, listStart(d.pagination), level.table);
     pageMeta(meta, d.pagination);
     renderPager(more, d.pagination, np => goPage(level.table, { ...browseList.state.params }, np, () => loadBrowse(level)));
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
@@ -310,7 +341,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
     try {
       const d = await api(`/${table}?${p}`);
       const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
-      setRows(grid, html, listStart(d.pagination));
+      setRows(grid, html, listStart(d.pagination), table);
       pageMeta(meta, d.pagination);
       renderPager(more, d.pagination, np => goPage(table, parent ? { [filterKey]: parent.id } : {}, np, () => page(true)));
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail(table, +c.dataset.id));
@@ -338,7 +369,7 @@ async function gravePage(reset) {
   try {
     const d = await api(`/mass-graves?${p}`);
     const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
-    setRows(grid, html, listStart(d.pagination));
+    setRows(grid, html, listStart(d.pagination), "mass-graves");
     pageMeta($("graveMeta"), d.pagination);
     renderPager($("graveMore"), d.pagination, np => goPage("mass-graves", extraParams("mass-graves"), np, () => gravePage(true)));
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
@@ -355,7 +386,7 @@ async function postcodePage(reset){
   try{
     const d=await api(`/postcodes?${p}`);
     const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
-    setRows(grid,html,listStart(d.pagination));
+    setRows(grid,html,listStart(d.pagination),"postcodes");
     pageMeta($("postcodeMeta"),d.pagination);
     renderPager($("postcodeMore"),d.pagination,np=>goPage("postcodes",extraParams("postcodes"),np,()=>postcodePage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
@@ -372,7 +403,7 @@ async function thanaPage(reset){
   try{
     const d=await api(`/thanas?${p}`);
     const html=d.data.map(r=>cardHTML("thanas",r)).join("");
-    setRows(grid,html,listStart(d.pagination));
+    setRows(grid,html,listStart(d.pagination),"thanas");
     pageMeta($("thanaMeta"),d.pagination);
     renderPager($("thanaMore"),d.pagination,np=>goPage("thanas",extraParams("thanas"),np,()=>thanaPage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("thanas",+c.dataset.id));
@@ -389,7 +420,7 @@ async function specialPage(reset){
   try{
     const d=await api(`/special-units?${p}`);
     const html=d.data.map(r=>cardHTML("special-units",r)).join("");
-    setRows(grid,html,listStart(d.pagination));
+    setRows(grid,html,listStart(d.pagination),"special-units");
     pageMeta($("specialMeta"),d.pagination);
     renderPager($("specialMore"),d.pagination,np=>goPage("special-units",extraParams("special-units"),np,()=>specialPage(true)));
     grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("special-units",+c.dataset.id));
@@ -564,7 +595,7 @@ async function doSearch(q, preservePage=false) {
     $("searchResults").innerHTML =
       `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
       Object.entries(groups).map(([table, rows]) =>
-        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false)}`
+        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false, 1, table)}`
       ).join("") + pagerHTML(d.pagination) + sourceLine();
     const sp = $("searchResults").querySelector(".pager");
     if (sp) {
