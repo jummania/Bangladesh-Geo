@@ -217,8 +217,40 @@ function detailFacts(table,row){
  if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">উইকিপিডিয়ায় পড়ুন</a></p>`;
  return html;
 }
+const EN_LABELS={title:'Bangladesh Geo',eyebrow:'Open Data',
+ heroTitle:'Every village of Bangladesh, in one place',
+ heroSub:'Division to village — complete administrative data with population, households and location.',
+ search:'Search',try:'Try:',browse:'Browse',city:'City Corporations',
+ municipality:'Municipalities',massgraves:'Mass Graves',postcodes:'Postcodes',
+ thanas:'Thanas',massgravesTitle:'Mass Graves & Killing Fields',
+ postcodesTitle:'Post Offices & Postcodes',thanasTitle:'Thanas (Police Stations)',
+ 'special-units':'Special Units',loadMore:'Load more',footer:'Sources'};
+const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
+ filterPh:'Filter this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
+let currentLang='bn',currentPath='/',currentQuery='';
 function render(meta,prerender,status){
  let html=getTemplate();
+ // Language button works JS-off too: it is a real link to ?lang=en / ?lang=bn
+ // (server-rendered, preserving path + other query params), and the shell
+ // labels follow the lang param. JS-on keeps its SPA language mode.
+ const en=currentLang==='en';
+ html=html.replace('<html lang="bn">',`<html lang="${en?'en':'bn'}">`);
+ const lp=new URLSearchParams(currentQuery);
+ if(en)lp.delete('lang');else lp.set('lang','en');
+ const langHref=currentPath+(lp.toString()?'?'+lp.toString():'');
+ html=html.replace(/<a id="langToggle"[^>]*>[^<]*<\/a>/,
+   `<a id="langToggle" class="lang-btn" href="${esc(langHref)}" hreflang="${en?'bn':'en'}">${en?'বাংলা':'EN'}</a>`);
+ if(en){
+   html=html.replace(/data-i18n="([^"]+)">[^<]*/g,(m,k)=>EN_LABELS[k]?`data-i18n="${k}">${esc(EN_LABELS[k])}`:m);
+   html=html.replace(/data-i18n-ph="([^"]+)" placeholder="[^"]*"/g,(m,k)=>EN_PH[k]?`data-i18n-ph="${k}" placeholder="${esc(EN_PH[k])}"`:m);
+   html=html.replace(/<p class="hero-note">[\s\S]*?<\/p>/,
+     '<p class="hero-note">Data on 90,049 villages, 4,582 unions, 503 upazilas, 64 districts and 8 divisions of Bangladesh. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en">Search Talshahar</a></p>');
+   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['12','City Corporations'],['327','Municipalities'],['2,768','Mass Graves'],['1,349','Postcodes'],['638','Thanas']];
+   html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
+     '<div id="stats" class="stats" aria-live="polite">'
+     +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
+     +'</div>\n    <p class="hero-note">');
+ }
  // JS-off tab selected state follows the route, not always browse.
  const activeTab=meta.tab===undefined?'browse':meta.tab;
  html=html.replace(/<a class="tab( active)?" data-tab="([^"]+)"/g,
@@ -432,6 +464,7 @@ module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
  let parts=(url.searchParams.get('path')||url.pathname.replace(/^\//,'')).split('/').filter(Boolean);
  const q=Object.fromEntries(url.searchParams);delete q.path;
+ currentLang=q.lang==='en'?'en':'bn';currentPath=url.pathname;currentQuery=url.searchParams.toString();
  let out;
  try{
   if(parts[0]==='sources'){

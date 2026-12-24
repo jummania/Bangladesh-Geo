@@ -663,14 +663,17 @@ function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
-  $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
+  const lt=$("langToggle"); lt.textContent = lang === "bn" ? "EN" : "বাংলা";
+  const lp=new URLSearchParams(location.search);
+  if(lang==="bn") lp.set("lang","en"); else lp.delete("lang");
+  lt.href=location.pathname+(lp.toString()?"?"+lp:"");
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
   if (unifiedMode) { document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden")); return; }
   loadParentMaps().then(async () => { loadStats();
     browseRender(); cityList.render(); muniList.render();
     gravePage(true); postcodePage(true); thanaPage(true); specialPage(true); });
 }
-$("langToggle").onclick = () => {
+$("langToggle").onclick = e => { e.preventDefault();
   lang = lang === "bn" ? "en" : "bn";
   localStorage.setItem("geo-lang", lang); syncURL();
   location.reload();
