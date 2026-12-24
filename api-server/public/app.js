@@ -93,6 +93,10 @@ function extraParams(table){
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
 const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
 const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(Number(n).toLocaleString("en-IN")) : Number(n).toLocaleString("en-US"));
+const totalCount = total => `<strong>${t("total")} ${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
+const resultsCount = total => lang === "bn"
+  ? `<strong>${t("total")} ${num(total)}টি ${t("results")}</strong>`
+  : `<strong>${num(total)} ${t("results")}</strong>`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
@@ -241,7 +245,7 @@ function goPage(table, params, newPage, reload) {
 function pageMeta(meta, pg) {
   const from = pg.total ? pg.offset + 1 : 0;
   const to = Math.min(pg.offset + pg.perPage, pg.total);
-  meta.textContent = `${t("total")} ${num(pg.total)} · ${t("page")} ${num(pg.currentPage)}/${num(pg.totalPages || 1)} · ${t("showing")} ${num(from)}–${num(to)}`;
+  meta.innerHTML = `${totalCount(pg.total)} · ${t("page")} ${num(pg.currentPage)}/${num(pg.totalPages || 1)} · ${t("showing")} ${num(from)}–${num(to)}`;
 }
 function listStart(pg) { return pg.offset + 1; }
 
@@ -260,7 +264,7 @@ function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
       if (reset) setRows(grid, html, 1, table);
       else appendRows(grid, html, table);
       state.offset += d.data.length;
-      meta.textContent = `${t("total")} ${num(state.total)} · ${t("showing")} ${num(state.offset)}`;
+      meta.innerHTML = `${totalCount(state.total)} · ${t("showing")} ${num(state.offset)}${lang === "bn" ? "টি" : ""}`;
       more.classList.toggle("hidden", state.offset >= state.total);
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => onClick(c.dataset.table, +c.dataset.id));
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; toast(t("error")); }
@@ -593,7 +597,7 @@ async function doSearch(q, preservePage=false) {
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
     $("searchResults").innerHTML =
-      `<p class="meta">${num(d.pagination.total)} ${t("results")}</p>` +
+      `<p class="meta">${resultsCount(d.pagination.total)}</p>` +
       Object.entries(groups).map(([table, rows]) =>
         `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false, 1, table)}`
       ).join("") + pagerHTML(d.pagination) + sourceLine();
