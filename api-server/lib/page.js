@@ -40,7 +40,7 @@ function load(name){
 }
 let template=null;
 function getTemplate(){
- if(!template)template=fs.readFileSync(path.join(__dirname,'..','public','index.html'),'utf8');
+ if(!template)template=fs.readFileSync(path.join(__dirname,'..','public','shell.html'),'utf8');
  return template;
 }
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');

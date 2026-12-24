@@ -28,7 +28,7 @@
       "maxDuration": 30
     },
     "api/page.js": {
-      "includeFiles": "{data/**,public/index.html}",
+      "includeFiles": "{data/**,public/shell.html}",
       "maxDuration": 30
     }
   },
