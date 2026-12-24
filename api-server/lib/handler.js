@@ -97,7 +97,7 @@ function parents(table){
 }
 // Add resolved ancestor ids/names so list tables can show dynamic columns
 // (ইউনিয়ন/উপজেলা/জেলা/বিভাগ/সিটি কর্পোরেশন/পৌরসভা) without extra requests.
-function enrich(table,row){
+function enrich(table,row,full){
  if(!row)return row;
  const P={unions:row.union_id?parents('unions'):{},municipalities:row.municipality_id?parents('municipalities'):{},'city-corporations':row.city_corporation_id?parents('city-corporations'):{},upazilas:{},districts:{},divisions:{}};const out={...row};
  const union=row.union_id?P.unions[row.union_id]:null;
@@ -117,6 +117,7 @@ function enrich(table,row){
  if(up&&out.district_id==null)out.district_id=up.district_id;
  const dist=out.district_id?parents('districts')[out.district_id]:null;
  if(dist&&out.division_id==null)out.division_id=dist.division_id;
+ if(table==='tourist-places'&&!full)delete out.description;
  if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
  return out;
 }
@@ -251,7 +252,7 @@ module.exports=async(req,res)=>{
  if(id){
    const row=rows.find(r=>String(r.id)===String(id));
    if(!row)return send(res,404,{error:'not found',id});
-   return send(res,200,{data:enrich(parts[0],row)});
+   return send(res,200,{data:enrich(parts[0],row,true)});
  }
  let filtered=rows;
  for(const f of cfg.filters){
