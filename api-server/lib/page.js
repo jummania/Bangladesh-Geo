@@ -215,6 +215,7 @@ function render(meta,prerender,status){
  if(meta.noindex)rep(/(<meta name="robots" content=")[^"]*(")/,'$1noindex,follow$2');
  if(meta.jsonld)html=html.replace('</head>',
    `<script type="application/ld+json">${JSON.stringify(meta.jsonld).replace(/</g,'\\u003c')}</script>\n</head>`);
+ html=html.replace(/<!--home-table-start-->[\s\S]*?<!--home-table-end-->/,'');
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
