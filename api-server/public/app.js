@@ -92,7 +92,8 @@ function extraParams(table){
 }
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
 const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
-const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(Number(n).toLocaleString("en-IN")) : Number(n).toLocaleString("en-US"));
+const numFmtIn=new Intl.NumberFormat("en-IN"),numFmtUs=new Intl.NumberFormat("en-US");
+const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(numFmtIn.format(Number(n))) : numFmtUs.format(Number(n)));
 const totalCount = total => `${t("total")} <strong>${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
 const resultsCount = total => lang === "bn"
   ? `${t("total")} <strong>${num(total)}টি</strong> ${t("results")}`

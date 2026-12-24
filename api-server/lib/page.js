@@ -27,6 +27,8 @@ const CHILDREN={ // table -> [childTable, foreignKey]
  municipalities:['municipality-areas','municipality_id'],
 };
 const cache={};
+const collator=new Intl.Collator('bn',{numeric:true});
+const bnFmt=new Intl.NumberFormat('bn-BD');
 function load(name){
  if(cache[name])return cache[name];
  const dir=path.join(__dirname,'..','data');
@@ -42,7 +44,10 @@ function getTemplate(){
  return template;
 }
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const byId=(table,id)=>id==null?null:load(TABLES[table].file).find(r=>r.id===Number(id))||null;
+const idCache={};
+const byId=(table,id)=>{if(id==null)return null;
+ if(!idCache[table]){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);}
+ return idCache[table].get(Number(id))||null;};
 const nm=r=>r?(r.name_bn||r.name_en||('#'+r.id)):null;
 const nmEn=r=>r?(r.name_en||r.name_bn||('#'+r.id)):null;
 
@@ -66,7 +71,7 @@ function parents(table,row){
  return out;
 }
 
-const bnNum=n=>Number(n).toLocaleString('bn-BD');
+const bnNum=n=>bnFmt.format(Number(n));
 const bnYear=y=>String(y).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const SOURCES={
  postcodes:'তথ্যসূত্র: ifahimreza/bangladesh-geojson পোস্টকোড তালিকা।',
@@ -91,43 +96,14 @@ function listSentenceHtml(table,total,parentRow,parentTable){
  return `${where} এখন পর্যন্ত তালিকাভুক্ত <strong>${bnNum(total)}টি</strong> ${cfg.bn}:`;
 }
 
-// Excel/API population totals for parent rows (computed from child rows).
-function aggregate(table,row){
- if(row.population!=null)return null;
- let rows=null;
- const villages=()=>load('villages');
- if(table==='unions')rows=villages().filter(r=>r.union_id===row.id);
- else if(table==='special-units')rows=villages().filter(r=>r.special_unit_id===row.id);
- else if(table==='city-corporations')rows=load('city_areas').filter(r=>r.city_corporation_id===row.id);
- else if(table==='municipalities')rows=load('municipality_areas').filter(r=>r.municipality_id===row.id);
- else if(table==='upazilas'){const u=new Set(load('unions').filter(r=>r.upazila_id===row.id).map(r=>r.id));
-   const m=new Set(load('municipalities').filter(r=>r.upazila_id===row.id).map(r=>r.id));
-   rows=villages().filter(r=>u.has(r.union_id))
-     .concat(load('municipality_areas').filter(r=>m.has(r.municipality_id)));}
- else if(table==='districts'){const up=new Set(load('upazilas').filter(r=>r.district_id===row.id).map(r=>r.id));
-   const u=new Set(load('unions').filter(r=>up.has(r.upazila_id)).map(r=>r.id));
-   const cc=new Set(load('city_corporations').filter(r=>r.district_id===row.id).map(r=>r.id));
-   const m=new Set(load('municipalities').filter(r=>r.district_id===row.id).map(r=>r.id));
-   rows=villages().filter(r=>u.has(r.union_id))
-     .concat(load('city_areas').filter(r=>cc.has(r.city_corporation_id)))
-     .concat(load('municipality_areas').filter(r=>m.has(r.municipality_id)));}
- else if(table==='divisions'){const d=new Set(load('districts').filter(r=>r.division_id===row.id).map(r=>r.id));
-   const up=new Set(load('upazilas').filter(r=>d.has(r.district_id)).map(r=>r.id));
-   const u=new Set(load('unions').filter(r=>up.has(r.upazila_id)).map(r=>r.id));
-   const cc=new Set(load('city_corporations').filter(r=>d.has(r.district_id)).map(r=>r.id));
-   const m=new Set(load('municipalities').filter(r=>d.has(r.district_id)).map(r=>r.id));
-   rows=villages().filter(r=>u.has(r.union_id))
-     .concat(load('city_areas').filter(r=>cc.has(r.city_corporation_id)))
-     .concat(load('municipality_areas').filter(r=>m.has(r.municipality_id)));}
- if(!rows||!rows.length)return null;
- const sum=f=>rows.reduce((a,r)=>a+(Number(r[f])||0),0);
- return {population:sum('population'),households:sum('households'),
-   population_male:sum('population_male'),population_female:sum('population_female'),
-   population_hijra:sum('population_hijra')};
-}
 let totalsCache=null;
 function totals(){
  if(totalsCache)return totalsCache;
+ // Precomputed totals (data/totals.json.gz.b64, regenerate when data changes).
+ try{const raw=load('totals');const T={};
+   for(const [k,v] of Object.entries(raw))T[k]={population:v[0],households:v[1],
+     population_male:v[2],population_female:v[3],population_hijra:v[4]};
+   totalsCache=T;return T;}catch(e){/* fall through to compute */}
  const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population:0,households:0,population_male:0,population_female:0,population_hijra:0});
   o.population+=Number(r.population)||0;o.households+=Number(r.households)||0;
   o.population_male+=Number(r.population_male)||0;o.population_female+=Number(r.population_female)||0;
@@ -362,19 +338,26 @@ function sortValue(table,row,key){
   default:return null;
  }
 }
+const sortCache=new WeakMap();
 function sortRows(table,rows,params){
  const {sort,order}=sortState(params);
  if(!sort)return rows;
+ const cacheKey=table+'|'+sort+'|'+order;
+ let byKey=sortCache.get(rows);
+ if(byKey&&byKey.has(cacheKey))return byKey.get(cacheKey);
  const dir=order==='desc'?-1:1;
- return rows.map((r,i)=>[r,i,sortValue(table,r,sort)]).sort((a,b)=>{
+ const sorted=rows.map((r,i)=>[r,i,sortValue(table,r,sort)]).sort((a,b)=>{
    const x=a[2],y=b[2];
    if(x==null&&y==null)return a[1]-b[1];
    if(x==null)return 1; // missing always last
    if(y==null)return -1;
    const c=(typeof x==='number'&&typeof y==='number')?x-y
-     :String(x).localeCompare(String(y),'bn',{numeric:true});
+     :collator.compare(String(x),String(y));
    return c!==0?c*dir:a[1]-b[1];
  }).map(x=>x[0]);
+ if(!byKey){byKey=new Map();sortCache.set(rows,byKey);}
+ byKey.set(cacheKey,sorted);
+ return sorted;
 }
 function dataTable(table,rows,pg,basePath,params){
  if(!rows.length)return '<p>কিছু পাওয়া যায়নি।</p>';
@@ -437,6 +420,14 @@ const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্য
 </ol>
 <p>কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।</p></section>`;
 
+const normCache=new WeakMap();
+const SEARCH_FIELDS=['name_bn','name_en','thana_bn','thana_en','postcode','mauza_en','ward','location_text'];
+function normEntry(row){
+ let e=normCache.get(row);
+ if(!e){const vals=SEARCH_FIELDS.map(f=>String(row[f]||'').normalize('NFC').trim().toLowerCase());
+   e={vals,joined:vals.join('\n')};normCache.set(row,e);}
+ return e;
+}
 module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
  let parts=(url.searchParams.get('path')||url.pathname.replace(/^\//,'')).split('/').filter(Boolean);
@@ -457,9 +448,11 @@ module.exports=async(req,res)=>{
       const nt=norm(term);const scored=[];
       for(const [table,cfg] of Object.entries(TABLES)){
         for(const row of load(cfg.file)){
+          const entry=normEntry(row);
+          if(!nt.includes('\n')&&!entry.joined.includes(nt))continue;
           let best=null;
-          for(const f of ['name_bn','name_en','thana_bn','thana_en','postcode','mauza_en','ward','location_text']){
-            const v=norm(row[f]);if(!v||!v.includes(nt))continue;
+          for(let i=0;i<SEARCH_FIELDS.length;i++){
+            const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v||!v.includes(nt))continue;
             const name=(f==='name_bn'||f==='name_en');
             const sc=v===nt?0:v.startsWith(nt)?(name?1:3):(name?2:4);
             if(best===null||sc<best)best=sc;
@@ -488,7 +481,8 @@ module.exports=async(req,res)=>{
     for(const f of ['division_id','district_id','upazila_id','union_id','city_corporation_id','municipality_id','postcode'])
       if(q[f]!==undefined)rows=rows.filter(r=>String(r[f])===String(q[f]));
     if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
-      rows=rows.filter(r=>['name_bn','name_en','postcode','mauza_en','ward','location_text']
+      rows=rows.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
+        &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
         .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
     rows=sortRows(table,rows,q);
     const total=rows.length;

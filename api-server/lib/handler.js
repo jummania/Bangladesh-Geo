@@ -15,12 +15,16 @@ const TABLES={
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
 };
 const cache={};
+const collator=new Intl.Collator('bn',{numeric:true});
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
 const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','wiki_title','mauza_en','ward','location_text'];
 const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas'};
 let parentNames=null;
-function parentScore(row,term){
+function ensureParentNames(){
  if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en)];}}
+}
+function parentScore(row,term){
+ ensureParentNames();
  let best=null;
  for(const f of Object.keys(PARENT_TABLES)){
    const names=row[f]!=null&&parentNames[f][row[f]]; if(!names)continue;
@@ -31,8 +35,17 @@ function parentScore(row,term){
 const normCache=new WeakMap();
 function score(row,term){
  let best=null;
- let vals=normCache.get(row);
- if(!vals){vals=SEARCH_FIELDS.map(f=>norm(row[f]));normCache.set(row,vals);}
+ let entry=normCache.get(row);
+ if(!entry){
+   const vals=SEARCH_FIELDS.map(f=>norm(row[f]));
+   // Joined haystack (own fields + parent names) for one includes() reject:
+   // most rows don't match, so avoid 10 field checks + parent lookups per row.
+   ensureParentNames();
+   const pn=[];for(const f of Object.keys(PARENT_TABLES)){const n=row[f]!=null&&parentNames[f][row[f]];if(n)pn.push(n[0],n[1]);}
+   entry={vals,joined:vals.concat(pn).join('\n')};normCache.set(row,entry);
+ }
+ if(!term.includes('\n')&&!entry.joined.includes(term))return null;
+ const vals=entry.vals;
  for(let i=0;i<SEARCH_FIELDS.length;i++){
    const f=SEARCH_FIELDS[i],v=vals[i]; if(!v||!v.includes(term))continue;
    const name=(f==='name_bn'||f==='name_en');
@@ -54,6 +67,12 @@ function load(name){
 let totalsCache=null;
 function totals(){
  if(totalsCache)return totalsCache;
+ // Precomputed totals (data/totals.json.gz.b64, regenerate when data changes):
+ // avoids decoding villages/city/municipality areas just for parent totals.
+ try{const raw=load('totals');const T={};
+   for(const [k,v] of Object.entries(raw))T[k]={population_total:v[0],households_total:v[1],
+     population_male_total:v[2],population_female_total:v[3],population_hijra_total:v[4]};
+   totalsCache=T;return T;}catch(e){/* fall through to compute */}
  const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population_total:0,households_total:0,population_male_total:0,population_female_total:0,population_hijra_total:0});
   o.population_total+=Number(r.population)||0;o.households_total+=Number(r.households)||0;
   o.population_male_total+=Number(r.population_male)||0;o.population_female_total+=Number(r.population_female)||0;
@@ -150,18 +169,25 @@ function sortValue(table,row,key){
   default:return null;
  }
 }
+const sortCache=new WeakMap(); // full-table sort order, rows are immutable
 function sortRows(table,rows,q){
  if(!SORT_KEYS.has(q.sort))return rows;
+ const cacheKey=table+'|'+q.sort+'|'+(q.order==='desc'?'desc':'asc');
+ let byKey=sortCache.get(rows);
+ if(byKey&&byKey.has(cacheKey))return byKey.get(cacheKey);
  const dir=q.order==='desc'?-1:1;
- return rows.map((r,i)=>[r,i,sortValue(table,r,q.sort)]).sort((a,b)=>{
+ const sorted=rows.map((r,i)=>[r,i,sortValue(table,r,q.sort)]).sort((a,b)=>{
    const x=a[2],y=b[2];
    if(x==null&&y==null)return a[1]-b[1];
    if(x==null)return 1;
    if(y==null)return -1;
    const c=(typeof x==='number'&&typeof y==='number')?x-y
-     :String(x).localeCompare(String(y),'bn',{numeric:true});
+     :collator.compare(String(x),String(y));
    return c!==0?c*dir:a[1]-b[1];
  }).map(x=>x[0]);
+ if(!byKey){byKey=new Map();sortCache.set(rows,byKey);}
+ byKey.set(cacheKey,sorted);
+ return sorted;
 }
 function pagination(q,total){
  const perPage=Math.max(1,Math.min(parseInt(q.perPage||q.limit)||100,1000));
@@ -195,10 +221,10 @@ module.exports=async(req,res)=>{
    for(const [table,cfg] of Object.entries(TABLES)){
      for(const row of load(cfg.file)){
        const s=score(row,term);
-       if(s!==null)scored.push({s,table,row});
+       if(s!==null)scored.push({s,table,row,len:nameLen(row)});
      }
    }
-   scored.sort((a,b)=>a.s-b.s||nameLen(a.row)-nameLen(b.row));
+   scored.sort((a,b)=>a.s-b.s||a.len-b.len);
    if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
      const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
      for(const [t,xs] of Object.entries(byTable)){
