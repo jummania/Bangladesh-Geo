@@ -1,8 +1,16 @@
 /* Bangladesh Geo UI — API base (change here if the API domain changes) */
 const API_BASE = "/api";
-// JS is running: remove crawler prerender so lists are not shown twice
-// (keep .sources-page — that prerender IS the sources page content)
-document.querySelectorAll(".seo-prerender:not(.sources-page)").forEach(el => el.remove());
+// Unified display: the server-rendered detail/list/search/home section is
+// the main content with JS on too — exactly what JS-off shows. SPA panes
+// only take over when a tab is clicked (or in English mode).
+const prerenderEl = document.querySelector(".seo-prerender:not(.sources-page)");
+let unifiedMode = !!prerenderEl && (new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn") === "bn";
+if (prerenderEl && !unifiedMode) prerenderEl.remove();
+function exitUnified(){
+  if(!unifiedMode) return;
+  unifiedMode = false;
+  if(prerenderEl) prerenderEl.remove();
+}
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage
 
@@ -115,8 +123,6 @@ const placeLink = (table, id, label) => id != null && label
   : esc(label || "");
 function infoHTML(r) {
   const f = [];
-  if (r.population != null) f.push(esc(`${t("population")} ${num(r.population)}`));
-  if (r.households != null) f.push(esc(`${t("households")} ${num(r.households)}`));
   if (r.formed_year) f.push(esc(`${t("formed")} ${lang === "bn" ? bnDigits(r.formed_year) : r.formed_year}`));
   if (r.ward) f.push(esc(`${t("ward")}: ${r.ward}`));
   if (r.postcode) f.push(esc(`${t("postcode")} ${r.postcode}`));
@@ -132,29 +138,44 @@ function infoHTML(r) {
   return f.join(" · ");
 }
 function cardHTML(table, r, clickableLabel) {
-  const bn = r.name_bn || "—", en = r.name_en || "—";
-  const main = lang === "bn" ? bn : en, sub = lang === "bn" ? en : bn;
+  const pop = r.population != null ? r.population : r.population_total;
+  const hh = r.households != null ? r.households : r.households_total;
   const info = infoHTML(r);
-  return `<li class="card" tabindex="0" data-table="${table}" data-id="${r.id}"><a href="/${table}/${r.id}" onclick="return false">${esc(main)}${sub && sub!=="—" ? ` (${esc(sub)})` : ""}</a>${info ? ` <span class="c-info">— ${info}</span>` : ""}</li>`;
+  return `<tr class="card" tabindex="0" data-table="${table}" data-id="${r.id}">`
+    + `<td class="num rownum"></td>`
+    + `<td><a href="/${table}/${r.id}">${esc(r.name_bn || "—")}</a></td>`
+    + `<td>${esc(r.name_en || "—")}</td>`
+    + `<td class="num">${pop != null ? num(pop) : "—"}</td>`
+    + `<td class="num">${hh != null ? num(hh) : "—"}</td>`
+    + `<td>${info || "—"}</td></tr>`;
 }
 // Place names mentioned inside info (card parent, titles, map note) open
 // that place's detail; capture phase so the card's own click does not fire.
 document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest(".place-link");
   if (!a) return;
-  e.preventDefault(); e.stopPropagation();
-  showDetail(a.dataset.placeTable, +a.dataset.placeId);
+  e.stopPropagation(); // let the link open that place's detail page
 }, true);
 const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
 function tableWrap(rows, withSource=true, start=1) {
-  return `<ol class="plain-list" start="${start}">${rows}</ol>${withSource ? sourceLine() : ""}`;
+  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
+    + `<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
+    + `<th scope="col">${t("population")}</th><th scope="col">${t("households")}</th><th scope="col">${t("info")}</th>`
+    + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;
+}
+function fillRowNums(grid) {
+  const tb = grid.querySelector("tbody[data-start]");
+  if (!tb) return;
+  let n = +tb.dataset.start || 1;
+  tb.querySelectorAll(".rownum").forEach(td => { td.textContent = num(n++); });
 }
 function setRows(grid, html, start=1) {
   grid.innerHTML = html ? tableWrap(html, true, start) : `<div class="empty">${t("none")}</div>`;
+  fillRowNums(grid);
 }
 function appendRows(grid, html) {
-  const ol = grid.querySelector("ol.plain-list");
-  if (ol) ol.insertAdjacentHTML("beforeend", html);
+  const tb = grid.querySelector("tbody[data-start]");
+  if (tb) { tb.insertAdjacentHTML("beforeend", html); fillRowNums(grid); }
   else setRows(grid, html);
 }
 /* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
@@ -243,9 +264,9 @@ async function browseRender() {
   });
   $("breadcrumb").innerHTML = bc;
   $("breadcrumb").querySelectorAll("button").forEach(b => b.onclick = () => {
-    const d=+b.dataset.depth; browseStack = browseStack.slice(0, d + 1); shown.browse=PAGE;
-    if(d<0) setRoute("divisions"); else setRoute(LEVELS[d+1].table, null, { [LEVELS[d].filter]: browseStack[d].id });
-    browseRender();
+    const d=+b.dataset.depth;
+    if(d<0) location.href = "/divisions";
+    else showDetail(LEVELS[d].table, browseStack[d].id);
   });
   $("browseTitle").innerHTML = depth === 0 ? esc(t(level.table))
     : `${placeLink(LEVELS[depth - 1].table, browseStack[depth - 1].id, browseStack[depth - 1].name)} — ${esc(t(level.table))}`;
@@ -271,16 +292,7 @@ async function loadBrowse(level) {
     grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
   } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-async function browseOpen(table, id) {
-  const level = LEVELS.find(l => l.table === table);
-  if (!level || !level.child) return showDetail(table, id);
-  try {
-    $("browseFilter").value = ""; shown.browse=PAGE;
-    await buildBrowseStack(level.child, { [level.filter]: id });
-    setRoute(level.child, null, { [level.filter]: id }); browseRender();
-    $("tab-browse").scrollIntoView({ behavior: "smooth", block: "start" });
-  } catch (e) { toast(t("error")); }
-}
+function browseOpen(table, id) { showDetail(table, id); }
 $("browseFilter").addEventListener("input", debounce(() => { shown.browse=PAGE; routePage=1; syncURL(false); browseRender(); }));
 
 /* ---------- city / municipality / mass graves ---------- */
@@ -301,13 +313,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
       setRows(grid, html, listStart(d.pagination));
       pageMeta(meta, d.pagination);
       renderPager(more, d.pagination, np => goPage(table, parent ? { [filterKey]: parent.id } : {}, np, () => page(true)));
-      grid.querySelectorAll(".card").forEach(c => c.onclick = async () => {
-        if (!parent) {
-          const dd = await api(`/${parentTable}/${c.dataset.id}`);
-          parent = { id: +c.dataset.id, name: nameOf(dd.data) };
-          filter.value = ""; setRoute(childTable, null, { [filterKey]: parent.id }); render();
-        } else showDetail(childTable, +c.dataset.id);
-      });
+      grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail(table, +c.dataset.id));
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
   }
   function render() {
@@ -536,70 +542,7 @@ function mapHTML(nodes) {
     <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx ? 11 : 14}/${lat}/${lon}">${t("osm")} ↗</a>
   </section>`;
 }
-async function showDetail(table, id) { detailState={table,id}; const keep = routeTable===table ? routeParams : {}; routeTable=table; routeId=id; routeParams=keep; currentTab=TABLE_TAB[table]||currentTab; syncURL();
-  const drawer = $("drawer"), body = $("drawerBody");
-  drawer.classList.remove("hidden");
-  body.innerHTML = loadingHTML();
-  try {
-    const r = await fetchOne(table, id);
-    if (!r) throw new Error("not found");
-    if (!detailState || detailState.table !== table || detailState.id !== id) return;
-    const nodes = await parentChain(table, r);
-    if (!detailState || detailState.table !== table || detailState.id !== id) return;
-    let html = `<span class="badge">${esc(t(table))}</span><h2>${esc(nameOf(r))}</h2>
-      ${subName(r) ? `<p class="en">${esc(subName(r))}</p>` : ""}`;
-    html += chainHTML(nodes);
-    const kv = [];
-    kv.push([t("id"), num(r.id)]);
-    if (r.population != null) kv.push([t("population"), num(r.population)]);
-    if (r.households != null) kv.push([t("households"), num(r.households)]);
-    if (r.formed_year) kv.push([t("formed"), num(r.formed_year)]);
-    if (r.postcode) kv.push([t("postcode"), `<span class="postcode">${esc(r.postcode)}</span>`]);
-    if (r.bbs_code != null) kv.push([t("bbs"), esc(r.bbs_code)]);
-    if (r.ward) kv.push([t("ward"), esc(r.ward)]);
-    if (r.mauza_en || r.mouza) kv.push([t("mauza"), esc(r.mauza_en || r.mouza)]);
-    if (r.location_text) kv.push([t("location"), esc(r.location_text)]);
-    if (r.type_bn) kv.push([t("type"), esc(r.type_bn)]);
-    else if (r.type) kv.push([t("type"), esc(Array.isArray(r.type) ? r.type.join(", ") : r.type)]);
-    if (r.date) kv.push([t("date"), esc(r.date)]);
-    if (r.dag_no) kv.push([t("dag"), esc(r.dag_no)]);
-    if (r.khatian_no) kv.push([t("khatian"), esc(r.khatian_no)]);
-    if (r.subdomain) kv.push([t("website"), `<a href="https://${esc(r.subdomain)}" target="_blank" rel="noopener">${esc(t(table==="unions"?"govSite":"website"))}</a>`]);
-    if (kv.length) html += `<section class="detail-section"><h3>${t("details")}</h3><div class="kv">${kv.map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div></section>`;
-    if (r.population_male != null && r.population) {
-      const m = r.population_male / r.population * 100, f = (r.population_female || 0) / r.population * 100,
-            h = (r.population_hijra || 0) / r.population * 100;
-      html += `<div class="popbar"><div class="m" style="width:${m}%"></div><div class="f" style="width:${f}%"></div><div class="h" style="width:${h}%"></div></div>
-        <div class="legend"><span>🟢 ${t("male")} ${num(r.population_male)}</span>
-        <span>🔴 ${t("female")} ${num(r.population_female)}</span>
-        ${r.population_hijra ? `<span>🟡 ${t("hijra")} ${num(r.population_hijra)}</span>` : ""}</div>`;
-    }
-    if (r.description) html += `<p class="desc">${esc(r.description)}</p>`;
-    if (r.subdomain) html += `<a class="btn alt" target="_blank" rel="noopener" href="https://${esc(r.subdomain)}">${esc(t(table==="unions"?"govSite":"website"))} ↗</a>`;
-    if (r.source_url) html += `<a class="btn alt" target="_blank" rel="noopener" href="${esc(r.source_url)}">${t("source")} ↗</a>`;
-    const childMap = { divisions:["districts","division_id"], districts:["upazilas","district_id"],
-      upazilas:["unions","upazila_id"], unions:["villages","union_id"],
-      "city-corporations":["city-areas","city_corporation_id"], municipalities:["municipality-areas","municipality_id"] };
-    if (childMap[table]) html += `<div><button class="btn" id="drawerDrill" type="button">${t(childMap[table][0])} ${t("open")}</button></div>`;
-    html += mapHTML(nodes);
-    body.innerHTML = html;
-    body.scrollTop = 0;
-    body.querySelectorAll("[data-chain-table]").forEach(b => b.onclick = () =>
-      showDetail(b.dataset.chainTable, +b.dataset.chainId));
-    const drill = $("drawerDrill");
-    if (drill) drill.onclick = () => {
-      closeDrawer();
-      if (["divisions","districts","upazilas","unions"].includes(table)) {
-        const depth = LEVELS.findIndex(l => l.table === table);
-        const lv=LEVELS[depth];
-        buildBrowseStack(lv.child, { [lv.filter]: r.id }).then(() => {
-          setRoute(lv.child, null, { [lv.filter]: r.id }); switchTab("browse", false); browseRender();
-        });
-      } else if (table === "city-corporations") { cityList.setParent({id:r.id,name:nameOf(r)}); setRoute("city-areas", null, {city_corporation_id:r.id}); switchTab("city", false); cityList.render(); }
-      else if (table === "municipalities") { muniList.setParent({id:r.id,name:nameOf(r)}); setRoute("municipality-areas", null, {municipality_id:r.id}); switchTab("municipality", false); muniList.render(); }
-    };
-  } catch (e) { body.innerHTML = `<div class="empty">${t("error")}</div>`; }
-}
+function showDetail(table, id) { location.href = `/${table}/${id}`; }
 function closeDrawer() { $("drawer").classList.add("hidden"); if(detailState){detailState=null; routeId=null; syncURL();} }
 $("drawerClose").onclick = closeDrawer;
 $("drawerBackdrop").onclick = closeDrawer;
@@ -629,22 +572,13 @@ async function doSearch(q, preservePage=false) {
       if (pv) pv.onclick = () => { if (d.pagination.previousPage) { routePage = d.pagination.previousPage; syncURL(); doSearch(q, true); } };
       if (nx) nx.onclick = () => { if (d.pagination.nextPage) { routePage = d.pagination.nextPage; syncURL(); doSearch(q, true); } };
     }
-    $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () => {
-      const table = c.dataset.table, id = +c.dataset.id;
-      if (LEVELS.some(l => l.table === table && l.child)) {
-        const depth = LEVELS.findIndex(l => l.table === table);
-        browseStack = browseStack.slice(0, depth);
-        const lv=LEVELS[depth]; currentSearch=""; $("searchSection").classList.add("hidden");
-        buildBrowseStack(lv.child, { [lv.filter]: id }).then(() => {
-          setRoute(lv.child, null, { [lv.filter]: id }); switchTab("browse", false); browseRender();
-          $("tab-browse").scrollIntoView({ behavior: "smooth" });
-        });
-      } else showDetail(table, id);
-    });
+    $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () =>
+      showDetail(c.dataset.table, +c.dataset.id));
   } catch (e) { $("searchResults").innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-$("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
-document.querySelectorAll(".chip").forEach(c => c.onclick = () => { $("searchInput").value = c.dataset.q; doSearch(c.dataset.q); });
+if (lang !== "bn") {
+  $("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
+}
 $("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); currentSearch=""; setRoute(TAB_TABLE[currentTab]||"divisions"); };
 
 /* ---------- tabs / language / stats ---------- */
@@ -659,8 +593,10 @@ function switchTab(name, navigate=true) { currentTab=name;
     const el=$("tab-" + n); if(el) el.classList.toggle("hidden", n !== name);
   });
 }
-document.querySelectorAll(".tab").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
-$("brandHome").onclick = e => { e.preventDefault(); currentSearch=""; $("searchSection").classList.add("hidden"); routeTable=null; routeId=null; routeParams={}; routePage=1; currentTab="browse"; browseStack=[]; syncURL(); switchTab("browse", false); browseRender(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+document.querySelectorAll(".tab").forEach(b => b.onclick = e => {
+  e.preventDefault(); exitUnified(); switchTab(b.dataset.tab); applyLang();
+});
+
 
 async function loadStats() {
   try {
@@ -676,13 +612,15 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
-  loadParentMaps().then(async () => { loadStats(); browseRender(); cityList.render(); muniList.render();
+  loadParentMaps().then(async () => { loadStats();
+    if (unifiedMode) { document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden")); return; }
+    browseRender(); cityList.render(); muniList.render();
     gravePage(true); postcodePage(true); thanaPage(true); specialPage(true); });
 }
 $("langToggle").onclick = () => {
   lang = lang === "bn" ? "en" : "bn";
   localStorage.setItem("geo-lang", lang); syncURL();
-  applyLang();
+  location.reload();
 };
 function legacyRedirect(p){
   // Old ?tab=&detail=&q= URLs -> new /<table>[/<id>] routes (replace, no history entry)
@@ -778,8 +716,7 @@ async function applyURL(){
   switchTab(currentTab,false);
   applyingURL=false;
   applyLang();
-  if(currentSearch) doSearch(currentSearch, true);
-  if(routeTable && routeId) showDetail(routeTable, routeId);
+  if (!unifiedMode && currentSearch) doSearch(currentSearch, true);
 }
 window.addEventListener("popstate",()=>{ closeDrawerSilent(); applyURL(); });
 function closeDrawerSilent(){ $("drawer").classList.add("hidden"); detailState=null; }

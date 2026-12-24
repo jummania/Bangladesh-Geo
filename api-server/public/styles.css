@@ -177,3 +177,26 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 .facts dt{font-weight:600;color:var(--green);min-width:150px}
 .facts dd{margin:0}
 @media(max-width:560px){.facts dt{min-width:110px}}
+
+/* unified structured data table — same JS on/off */
+a.tab,a.chip{text-decoration:none;display:inline-block}
+.seo-prerender{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--radius,12px);padding:22px;margin:22px 0;line-height:1.7}
+.seo-prerender h2{margin-top:0;color:var(--green)}
+.seo-prerender a{color:var(--green);font-weight:600;text-decoration:none}
+.seo-prerender a:hover{color:var(--red);text-decoration:underline}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff;margin:10px 0}
+.data-table{border-collapse:collapse;width:100%;min-width:640px;font-variant-numeric:tabular-nums}
+.data-table th,.data-table td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+.data-table thead th{background:var(--green);color:#fff;font-weight:700;white-space:nowrap}
+.data-table tbody tr:hover{background:#eef6f1}
+.data-table td.num,.data-table th.num{text-align:right;white-space:nowrap}
+.data-table tbody tr.card{cursor:pointer}
+.facts-table{min-width:0}
+.facts-table th[scope=row]{color:var(--green);font-weight:700;white-space:nowrap;width:180px;background:#f2f8f4}
+.list-filter{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+.list-filter input[type=search]{flex:1;min-width:200px;padding:10px 14px;border:1.5px solid var(--line);border-radius:999px;font-family:inherit;font-size:16px}
+.list-filter button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:10px 24px;font-weight:700;cursor:pointer;font-family:inherit}
+.pager a{background:var(--green);color:#fff!important;border-radius:999px;padding:10px 26px;font-weight:700}
+.pager a:hover{background:var(--green2);text-decoration:none}
+.pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:10px 26px;font-weight:700}
+@media(max-width:560px){.seo-prerender{padding:16px}.facts-table th[scope=row]{width:120px;white-space:normal}}

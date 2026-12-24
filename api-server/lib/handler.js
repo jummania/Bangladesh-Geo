@@ -48,6 +48,30 @@ function load(name){
  const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
  cache[name]=data;return data;
 }
+let totalsCache=null;
+function totals(){
+ if(totalsCache)return totalsCache;
+ const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population_total:0,households_total:0,population_male_total:0,population_female_total:0,population_hijra_total:0});
+  o.population_total+=Number(r.population)||0;o.households_total+=Number(r.households)||0;
+  o.population_male_total+=Number(r.population_male)||0;o.population_female_total+=Number(r.population_female)||0;
+  o.population_hijra_total+=Number(r.population_hijra)||0;};
+ const unionUp={},muniUp={},upDist={},distDiv={},ccDist={};
+ for(const u of load('upazilas'))upDist[u.id]=u.district_id;
+ for(const d of load('districts'))distDiv[d.id]=d.division_id;
+ for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
+ for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
+ for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
+ const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
+ for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id],r);}
+ for(const r of load('city_areas')){add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
+ for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
+ totalsCache=T;return T;
+}
+function enrich(table,row){
+ if(!row||row.population!=null)return row;
+ const t=totals()[table+':'+row.id];
+ return t?{...row,...t}:row;
+}
 let currentReq=null;
 function send(res,code,obj){
  const body=code===204?'':JSON.stringify(obj);
@@ -103,7 +127,7 @@ module.exports=async(req,res)=>{
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
    const page=pagination(q,scored.length);
-   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...x.row}));
+   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...enrich(x.table,x.row)}));
    return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
  }
  const cfg=TABLES[parts[0]];
@@ -113,7 +137,7 @@ module.exports=async(req,res)=>{
  if(id){
    const row=rows.find(r=>String(r.id)===String(id));
    if(!row)return send(res,404,{error:'not found',id});
-   return send(res,200,{data:row});
+   return send(res,200,{data:enrich(parts[0],row)});
  }
  let filtered=rows;
  for(const f of cfg.filters){
@@ -125,6 +149,6 @@ module.exports=async(req,res)=>{
      .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
  const page=pagination(q,filtered.length);
- const data=filtered.slice(page.offset,page.offset+page.perPage);
+ const data=filtered.slice(page.offset,page.offset+page.perPage).map(r=>enrich(parts[0],r));
  return send(res,200,{data,pagination:page});
 };

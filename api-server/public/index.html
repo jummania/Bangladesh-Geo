@@ -21,12 +21,12 @@
 <meta name="twitter:description" content="Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য, থানা, পোস্টকোড, সিটি কর্পোরেশন, পৌরসভা ও গণকবরসহ। BBS Census 2022 ভিত্তিক bilingual relational dataset, free API ও UI। Search all villages of Bangladesh with population, households and coordinates.">
 <meta name="theme-color" content="#006a4e">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Bangladesh Geo","alternateName":"বাংলাদেশ জিও","url":"https://geo.jummania.com/","inLanguage":["bn","en"],"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://geo.jummania.com/search?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Dataset","name":"Bangladesh Geo Dataset","description":"Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য, থানা, পোস্টকোড, সিটি কর্পোরেশন, পৌরসভা ও গণকবরসহ। BBS Census 2022 ভিত্তিক bilingual relational dataset, free API ও UI। Search all villages of Bangladesh with population, households and coordinates.","url":"https://geo.jummania.com/","license":"https://www.apache.org/licenses/LICENSE-2.0","creator":{"@type":"Organization","name":"Jummania"},"keywords":["Bangladesh","villages","divisions","districts","upazilas","unions","thanas","postcodes","mass graves","BBS Census 2022"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://geo.jummania.com/api"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://github.com/jummania/Bangladesh-Geo"}]}]}</script>
-<link rel="icon" href="/favicon.svg?v=20261224-plain16" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=20261224-plain17" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" href="/styles.css?v=20261224-plain16" as="style">
-<link rel="stylesheet" href="/styles.css?v=20261224-plain16">
+<link rel="preload" href="/styles.css?v=20261224-plain17" as="style">
+<link rel="stylesheet" href="/styles.css?v=20261224-plain17">
 </head>
 <body>
 <header class="topbar">
@@ -45,17 +45,17 @@
     <p class="eyebrow" data-i18n="eyebrow">উন্মুক্ত তথ্য · Open Data</p>
     <h1 data-i18n="heroTitle">বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়</h1>
     <p class="hero-sub" data-i18n="heroSub">বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।</p>
-    <form id="searchForm" class="searchbox" autocomplete="off">
+    <form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search">
       <span class="search-icon">⌕</span>
-      <input id="searchInput" type="search" data-i18n-ph="searchPh" placeholder="গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর">
+      <input id="searchInput" name="q" type="search" data-i18n-ph="searchPh" placeholder="গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর">
       <button type="submit" data-i18n="search">খুঁজুন</button>
     </form>
     <div class="quick">
       <span data-i18n="try">চেষ্টা করুন:</span>
-      <button type="button" class="chip" data-q="তালশহর">তালশহর</button>
-      <button type="button" class="chip" data-q="ঢাকা">ঢাকা</button>
-      <button type="button" class="chip" data-q="Sajek">Sajek</button>
-      <button type="button" class="chip" data-q="কক্সবাজার">কক্সবাজার</button>
+      <a class="chip" href="/search?q=তালশহর">তালশহর</a>
+      <a class="chip" href="/search?q=ঢাকা">ঢাকা</a>
+      <a class="chip" href="/search?q=Sajek">Sajek</a>
+      <a class="chip" href="/search?q=কক্সবাজার">কক্সবাজার</a>
     </div>
     <div id="stats" class="stats" aria-live="polite"><div class="stat"><b>৮</b><span>বিভাগ</span></div><div class="stat"><b>৬৪</b><span>জেলা</span></div><div class="stat"><b>৫০৩</b><span>উপজেলা</span></div><div class="stat"><b>৪,৫৮২</b><span>ইউনিয়ন</span></div><div class="stat"><b>৯০,০৪৯</b><span>গ্রাম</span></div><div class="stat"><b>১২</b><span>সিটি কর্পোরেশন</span></div><div class="stat"><b>৩২৭</b><span>পৌরসভা</span></div><div class="stat"><b>২,৭৬৮</b><span>গণকবর</span></div><div class="stat"><b>১,৩৪৯</b><span>পোস্টকোড</span></div><div class="stat"><b>৬৩৮</b><span>থানা</span></div></div>
     <noscript><p>বাংলাদেশের ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৫০৩ উপজেলা, ৬৪ জেলা ও ৮ বিভাগের তথ্য। API: <a href="/api">/api</a> · <a href="/api/search?q=তালশহর">তালশহর খুঁজুন</a></p></noscript>
@@ -73,12 +73,12 @@
 
 
   <nav class="tabs" role="tablist">
-    <button class="tab active" data-tab="browse" type="button"><span data-i18n="browse">ব্রাউজ</span></button>
-    <button class="tab" data-tab="city" type="button"><span data-i18n="city">সিটি কর্পোরেশন</span></button>
-    <button class="tab" data-tab="municipality" type="button"><span data-i18n="municipality">পৌরসভা</span></button>
-    <button class="tab" data-tab="massgraves" type="button"><span data-i18n="massgraves">গণকবর</span></button>
-    <button class="tab" data-tab="postcodes" type="button"><span data-i18n="postcodes">পোস্টকোড</span></button>
-    <button class="tab" data-tab="thanas" type="button"><span data-i18n="thanas">থানা</span></button>
+    <a class="tab active" data-tab="browse" href="/divisions"><span data-i18n="browse">ব্রাউজ</span></a>
+    <a class="tab" data-tab="city" href="/city-corporations"><span data-i18n="city">সিটি কর্পোরেশন</span></a>
+    <a class="tab" data-tab="municipality" href="/municipalities"><span data-i18n="municipality">পৌরসভা</span></a>
+    <a class="tab" data-tab="massgraves" href="/mass-graves"><span data-i18n="massgraves">গণকবর</span></a>
+    <a class="tab" data-tab="postcodes" href="/postcodes"><span data-i18n="postcodes">পোস্টকোড</span></a>
+    <a class="tab" data-tab="thanas" href="/thanas"><span data-i18n="thanas">থানা</span></a>
   </nav>
 
   <section id="tab-browse" class="tabpane">
@@ -156,7 +156,7 @@
 </div>
 
 <div id="toast" class="toast hidden"></div>
-<script src="/app.js?v=20261224-plain16" defer></script>
+<script src="/app.js?v=20261224-plain17" defer></script>
 <script defer src="https://va.vercel-scripts.com/v1/speed-insights/script.js"></script>
 </body>
 </html>

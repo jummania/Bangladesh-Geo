@@ -122,12 +122,35 @@ function aggregate(table,row){
    population_male:sum('population_male'),population_female:sum('population_female'),
    population_hijra:sum('population_hijra')};
 }
+let totalsCache=null;
+function totals(){
+ if(totalsCache)return totalsCache;
+ const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population:0,households:0,population_male:0,population_female:0,population_hijra:0});
+  o.population+=Number(r.population)||0;o.households+=Number(r.households)||0;
+  o.population_male+=Number(r.population_male)||0;o.population_female+=Number(r.population_female)||0;
+  o.population_hijra+=Number(r.population_hijra)||0;};
+ const unionUp={},muniUp={},upDist={},distDiv={},ccDist={};
+ for(const u of load('upazilas'))upDist[u.id]=u.district_id;
+ for(const d of load('districts'))distDiv[d.id]=d.division_id;
+ for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
+ for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
+ for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
+ const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
+ for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id],r);}
+ for(const r of load('city_areas')){add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
+ for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
+ totalsCache=T;return T;
+}
+function rowTotals(table,row){
+ if(row.population!=null)return row;
+ return totals()[table+':'+row.id]||null;
+}
 function describeParts(table,row,chain){
  const cfg=TABLES[table];
  let first=`${nm(row)} একটি ${cfg.bn}`;
  if(chain.length)first+=`, যা ${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
  first+='।';
- const agg=aggregate(table,row);
+ const agg=row.population==null?rowTotals(table,row):null;
  const pop=row.population!=null?row:agg;
  const facts=[];
  if(pop&&pop.population!=null)facts.push(`${agg?'মোট জনসংখ্যা':'জনসংখ্যা'} ${bnNum(pop.population)} জন`);
@@ -172,7 +195,7 @@ function detailFacts(table,row){
  if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
  add('আইডি',row.id);
  let html='';
- if(items.length)html+='<dl class="facts">'+items.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')+'</dl>';
+ if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')+'</tbody></table></div>';
  if(row.description)html+=`<h3>বিবরণ</h3><p>${esc(row.description)}</p>`;
  if(row.source_url)html+=`<p><a href="${esc(row.source_url)}" target="_blank" rel="noopener">মূল সূত্র</a></p>`;
  if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">উইকিপিডিয়ায় পড়ুন</a></p>`;
@@ -211,15 +234,43 @@ function pagerHtml(basePath,params,pg){
  const next=pg.page<pg.totalPages?`<a href="${esc(href(pg.page+1))}" rel="next">পরের →</a>`:'<span aria-disabled="true">পরের →</span>';
  return `<nav class="pager" aria-label="পৃষ্ঠা">${prev} <span>পৃষ্ঠা ${bnNum(pg.page)} / ${bnNum(pg.totalPages)}</span> ${next}</nav>`;
 }
-function linkList(table,rows,pg,basePath,params){
- if(!rows.length)return '';
+function extraInfo(table,row){
+ const f=[];
+ if(row.formed_year)f.push('গঠিত '+bnYear(row.formed_year));
+ if(row.postcode)f.push('পোস্টকোড '+row.postcode);
+ if(row.ward)f.push('ওয়ার্ড: '+row.ward);
+ if(row.thana_bn||row.thana_en)f.push('থানা: '+(row.thana_bn||row.thana_en));
+ if(row.mauza_en||row.mouza)f.push('মৌজা: '+(row.mauza_en||row.mouza));
+ if(row.type_bn)f.push(row.type_bn);
+ else if(row.type)f.push(Array.isArray(row.type)?row.type.join(', '):row.type);
+ if(row.location_text)f.push(row.location_text);
+ const places=[];
+ const up=row.upazila_id?byId('upazilas',row.upazila_id):null;
+ const dist=row.district_id?byId('districts',row.district_id):null;
+ if(up&&table!=='upazilas')places.push(`<a href="/upazilas/${up.id}">${esc(nm(up))}</a>`);
+ if(dist&&table!=='districts')places.push(`<a href="/districts/${dist.id}">${esc(nm(dist))}</a>`);
+ if(places.length)f.push(places.join(', '));
+ return f.join(' · ');
+}
+function dataTable(table,rows,pg,basePath,params){
+ if(!rows.length)return '<p>কিছু পাওয়া যায়নি।</p>';
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset+1:1;
- return `<ol start="${start}">`+slice.map(r=>
-  `<li><a href="/${table}/${r.id}">${esc(nm(r))}${r.name_en&&r.name_bn?' ('+esc(r.name_en)+')':''}</a></li>`).join('')+'</ol>'
+ const body=slice.map((r,i)=>{const t=rowTotals(table,r);
+  return `<tr><td class="num">${bnNum(start+i)}</td>`
+   +`<td><a href="/${table}/${r.id}">${esc(r.name_bn||'—')}</a></td>`
+   +`<td>${esc(r.name_en||'—')}</td>`
+   +`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
+   +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`
+   +`<td>${extraInfo(table,r)||'—'}</td></tr>`;}).join('');
+ return `<div class="table-wrap"><table class="data-table"><thead><tr>`
+  +`<th scope="col">#</th><th scope="col">নাম (বাংলা)</th><th scope="col">নাম (English)</th>`
+  +`<th scope="col">জনসংখ্যা</th><th scope="col">খানা</th><th scope="col">তথ্য</th></tr></thead>`
+  +`<tbody>${body}</tbody></table></div>`
   +(pg?pagerHtml(basePath,params||{},pg)
       :(rows.length>60?`<p>মোট ${bnNum(rows.length)}টির মধ্যে প্রথম ${bnNum(60)}টি দেখানো হলো। সম্পূর্ণ তালিকা API-তে পাওয়া যাবে।</p>`:''));
 }
+const linkList=dataTable;
 function itemListLd(table,rows,total,name,pg){
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset:0;
@@ -255,16 +306,45 @@ module.exports=async(req,res)=>{
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:'তথ্যসূত্র',url:SITE+'/sources',inLanguage:'bn'}},
       SOURCES_PAGE);
   }else if(parts[0]==='search'){
-    const term=q.q||'';
+    const term=(q.q||'').trim();
+    let body=`<section class="seo-prerender"><h2>খোঁজা হয়েছে${term?' “'+esc(term)+'”':''}</h2>`;
+    if(term){
+      const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
+      const nt=norm(term);const scored=[];
+      for(const [table,cfg] of Object.entries(TABLES)){
+        for(const row of load(cfg.file)){
+          let best=null;
+          for(const f of ['name_bn','name_en','thana_bn','thana_en','postcode','mauza_en','ward','location_text']){
+            const v=norm(row[f]);if(!v||!v.includes(nt))continue;
+            const name=(f==='name_bn'||f==='name_en');
+            const sc=v===nt?0:v.startsWith(nt)?(name?1:3):(name?2:4);
+            if(best===null||sc<best)best=sc;
+          }
+          if(best!==null)scored.push({s:best,table,row});
+        }
+      }
+      scored.sort((a,b)=>a.s-b.s);
+      const pg=pageInfo(q,scored.length);
+      const pageRows=scored.slice(pg.offset,pg.offset+pg.perPage);
+      const groups={};for(const x of pageRows)(groups[x.table]=groups[x.table]||[]).push(x.row);
+      body+=`<p class="meta">${bnNum(scored.length)} ফলাফল</p>`;
+      for(const [table,rows] of Object.entries(groups))
+        body+=`<h3>${esc(TABLES[table].bn)} (${bnNum(rows.length)})</h3>`+dataTable(table,rows,null,'/search',{q:term});
+      body+=pagerHtml('/search',{q:term},pg);
+      body+=`<p>${esc(sourceLine('villages'))}</p>`;
+    }
+    body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
     out=render({title:`খুঁজুন: ${term} — Bangladesh Geo`,
       description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন।`,
-      canonical:SITE+'/search',noindex:true},
-      `<section class="seo-prerender"><h2>খুঁজুন${term?': '+esc(term):''}</h2><p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`);
+      canonical:SITE+'/search',noindex:true},body);
   }else if(TABLES[parts[0]]&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
     let rows=load(cfg.file);
     for(const f of ['division_id','district_id','upazila_id','union_id','city_corporation_id','municipality_id','postcode'])
       if(q[f]!==undefined)rows=rows.filter(r=>String(r[f])===String(q[f]));
+    if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
+      rows=rows.filter(r=>['name_bn','name_en','postcode','mauza_en','ward','location_text']
+        .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
     const total=rows.length;
     const parentHint=['division_id','district_id','upazila_id','union_id'].filter(f=>q[f])
       .map(f=>{const t={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions'}[f];
@@ -288,7 +368,13 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld},
-      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>${linkList(table,rows,pg,'/'+table,filterParams)}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
+      +`<form class="list-filter" method="get" action="/${table}">`
+      +Object.entries(filterParams).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
+      +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন">`
+      +`<button type="submit">খুঁজুন</button></form>`
+      +`<p class="meta">মোট ${bnNum(total)} · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...(q.q?{q:q.q}:{})})}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -329,7 +415,10 @@ module.exports=async(req,res)=>{
   }else{
     out=render({title:'বাংলাদেশ জিও — Bangladesh Geo | ৯০,০৪৯ গ্রাম, বিভাগ, জেলা, উপজেলা, ইউনিয়ন',
       description:'Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
-      canonical:SITE+'/'},'');
+      canonical:SITE+'/'},
+      `<section class="seo-prerender"><h2>বিভাগসমূহ</h2><p>${listSentenceHtml('divisions',8,null,null)}</p>`
+      +dataTable('divisions',load('divisions'),null,'/',{})
+      +`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
