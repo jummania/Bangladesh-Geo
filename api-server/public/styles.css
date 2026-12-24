@@ -200,7 +200,7 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .data-table th,.data-table td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
 .data-table thead th{background:var(--green);color:#fff;font-weight:700;white-space:nowrap}
 .data-table tbody tr:hover{background:#eef6f1}
-.data-table td.num,.data-table th.num{text-align:right;white-space:nowrap}
+.data-table td.num,.data-table th.num{text-align:left;white-space:nowrap}
 .data-table tbody tr.card{cursor:pointer}
 .facts-table{min-width:0}
 .facts-table th[scope=row]{color:var(--green);font-weight:700;white-space:nowrap;width:180px;background:#f2f8f4}
