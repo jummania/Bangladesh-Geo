@@ -464,7 +464,8 @@ module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
  let parts=(url.searchParams.get('path')||url.pathname.replace(/^\//,'')).split('/').filter(Boolean);
  const q=Object.fromEntries(url.searchParams);delete q.path;
- currentLang=q.lang==='en'?'en':'bn';currentPath=url.pathname;currentQuery=url.searchParams.toString();
+ currentLang=q.lang==='en'?'en':'bn';currentPath=url.pathname;
+ const cq=new URLSearchParams(url.searchParams);cq.delete('path');currentQuery=cq.toString();
  let out;
  try{
   if(parts[0]==='sources'){
