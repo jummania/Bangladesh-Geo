@@ -396,10 +396,14 @@ function dataTable(table,rows,pg,basePath,params){
  const cols=TABLE_COLS[table]||[];
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset+1:1;
+ const en=currentLang==='en';
+ if(en)params={...(params||{}),lang:'en'}; // sort/pager keep the language
  const body=slice.map((r,i)=>{const t=rowTotals(table,r),p=parentIds(r);
   return `<tr><td class="num">${bnNum(start+i)}</td>`
-   +`<td><a href="/${table}/${r.id}">${esc(r.name_bn||'—')}</a></td>`
-   +`<td>${esc(r.name_en||'—')}</td>`
+   +(en?`<td><a href="/${table}/${r.id}">${esc(r.name_en||'—')}</a></td>`
+        +`<td>${esc(r.name_bn||'—')}</td>`
+       :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||'—')}</a></td>`
+        +`<td>${esc(r.name_en||'—')}</td>`)
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
@@ -418,7 +422,8 @@ function dataTable(table,rows,pg,basePath,params){
    return `<th scope="col"${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString())}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
  };
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
-  +`<th scope="col">#</th>`+th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en')
+  +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
+                              :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
   +(NO_POP.has(table)?'':th('জনসংখ্যা','population')+th('খানা','households'))
   +cols.map(([label,,key])=>th(label,key)).join('')
   +`</tr></thead>`

@@ -175,8 +175,11 @@ function cardHTML(table, r, clickableLabel) {
   const cols = TABLE_COLS[table] || [];
   return `<tr class="card" tabindex="0" data-table="${table}" data-id="${r.id}">`
     + `<td class="num rownum"></td>`
-    + `<td><a href="/${table}/${r.id}">${esc(r.name_bn || "—")}</a></td>`
-    + `<td>${esc(r.name_en || "—")}</td>`
+    + (lang === "bn"
+      ? `<td><a href="/${table}/${r.id}">${esc(r.name_bn || "—")}</a></td>`
+        + `<td>${esc(r.name_en || "—")}</td>`
+      : `<td><a href="/${table}/${r.id}">${esc(r.name_en || "—")}</a></td>`
+        + `<td>${esc(r.name_bn || "—")}</td>`)
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
         + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
@@ -209,7 +212,9 @@ function sortTh(label, key) {
 function tableWrap(rows, withSource=true, start=1, table=null) {
   const cols = TABLE_COLS[table] || [];
   return `<div class="table-wrap"><table class="data-table"><thead><tr>`
-    + `<th scope="col">#</th>` + sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
+    + `<th scope="col">#</th>` + (lang === "bn"
+      ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
+      : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
     + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
     + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;
