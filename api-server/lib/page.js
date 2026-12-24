@@ -83,13 +83,13 @@ const SOURCES={
  postcodes:'তথ্যসূত্র: ifahimreza/bangladesh-geojson পোস্টকোড তালিকা।',
  thanas:'তথ্যসূত্র: বাংলা উইকিপিডিয়ার বাংলাদেশের থানার তালিকা।',
  'mass-graves':'তথ্যসূত্র: সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের গণকবর/বধ্যভূমির তালিকা।',
- 'tourist-places':'তথ্যসূত্র: VromonGuide, Unseen Bangladesh ও প্রত্নতত্ত্ব অধিদপ্তরের তালিকা; বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24 দিয়ে যাচাই।',
+ 'tourist-places':'তথ্যসূত্র: VromonGuide, Unseen Bangladesh, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24-এর তালিকা মিলিয়ে।',
 };
 const SOURCES_EN={
  postcodes:'Source: ifahimreza/bangladesh-geojson postcode list.',
  thanas:'Source: Bangla Wikipedia list of thanas of Bangladesh.',
  'mass-graves':'Source: Songramer Notebook and Ministry of Liberation War Affairs list of mass graves/killing fields.',
- 'tourist-places':'Source: VromonGuide, Unseen Bangladesh and Department of Archaeology lists; checked against Bengali Wikipedia, Wikivoyage and Goofly24.',
+ 'tourist-places':'Source: VromonGuide, Unseen Bangladesh, Department of Archaeology, Bengali Wikipedia, Wikivoyage and Goofly24 lists merged.',
 };
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
  :(SOURCES[t]||'তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।');
@@ -305,7 +305,7 @@ function render(meta,prerender,status){
    html=html.replace(/<p class="footer-links">[\s\S]*?<\/p>/,
      '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/postcodes?lang=en">Postcode</a> · <a href="/mass-graves?lang=en">Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
    html=html.replace('<a href="/sources" data-i18n="footer">','<a href="/sources?lang=en" data-i18n="footer">');
-   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['2,768','Mass Grave'],['1,349','Postcode'],['638','Thana'],['879','Tourist Place']];
+   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['2,768','Mass Grave'],['1,349','Postcode'],['638','Thana'],['2,175','Tourist Place']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats" aria-live="polite">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -520,7 +520,7 @@ const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্য
 <li><strong>বাংলা উইকিপিডিয়া — থানার তালিকা</strong><br><strong>৬৩৮টি</strong> থানার নাম ও জেলা এখান থেকে নেওয়া হয়েছে।<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">বাংলাদেশের থানার তালিকা</a></li>
 <li><strong>ifahimreza/bangladesh-geojson — পোস্টকোড</strong><br><strong>১,৩৪৯টি</strong> পোস্টকোড ও পোস্ট অফিসের নাম এখান থেকে নেওয়া হয়েছে।<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয় — গণকবর</strong><br><strong>২,৭৬৮টি</strong> গণকবর ও বধ্যভূমির নাম, বিবরণ ও অবস্থান এই দুই সূত্র থেকে নেওয়া হয়েছে।<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">সংগ্রামের নোটবুক</a></li>
-<li><strong>VromonGuide — ভ্রমণের জায়গা</strong><br>বিভাগ ও জেলা অনুযায়ী ভ্রমণের জায়গার নাম ও মূল পাতার লিংক এখান থেকে নেওয়া হয়েছে; Unseen Bangladesh-এর ৬৪ জেলার তালিকা (১১৮টি) মিলিয়ে ২৬টি নতুন যোগ ও ১টি ভুল duplicate বাদ দিয়ে মোট <strong>৮৭৯টি</strong>। প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত প্রত্নস্থল তালিকা, বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24 দিয়ে যাচাই করা হয়েছে।<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
+<li><strong>VromonGuide — ভ্রমণের জায়গা</strong><br>VromonGuide (৮৫৪টি), Unseen Bangladesh-এর ৬৪ জেলার তালিকা (১১৮টি), উইকিভ্রমণের জেলাওয়ারী তালিকা (৯৩২টি, ৬০ জেলা), Goofly24-এর ৬৪ জেলার তালিকা, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত প্রত্নস্থল (২৩৩টি) ও বাংলা উইকিপিডিয়ার উল্লেখযোগ্য স্থান মিলিয়ে, duplicate বাদ দিয়ে মোট <strong>২,১৭৫টি</strong>।<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
 <li><strong>Jummania-র নিজস্ব সংগ্রহ</strong><br>বিভাগ, জেলা, উপজেলা ও ইউনিয়নের মূল কাঠামো, গঠনের বছর, ওয়েবসাইটের ঠিকানা এবং অবস্থান Jummania-র হাতে তৈরি ডাটাবেজ থেকে এসেছে।</li>
 </ol>
 <p>কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।</p></section>`;
@@ -535,7 +535,7 @@ const SOURCES_PAGE_EN=`<section class="seo-prerender sources-page"><h2>Sources</
 <li><strong>Bangla Wikipedia — list of thanas</strong><br>Names and districts of <strong>638</strong> thanas were taken from here.<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">List of thanas of Bangladesh</a></li>
 <li><strong>ifahimreza/bangladesh-geojson — postcodes</strong><br><strong>1,349</strong> postcodes and post office names were taken from here.<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>Songramer Notebook and Ministry of Liberation War Affairs — mass graves</strong><br>Names, descriptions and locations of <strong>2,768</strong> mass graves and killing fields were taken from these two sources.<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">Songramer Notebook</a></li>
-<li><strong>VromonGuide — tourist places</strong><br>Names and original page links of tourist places by division and district were taken from here; the Unseen Bangladesh 64-district list (118 places) was matched against it, adding 26 new places and removing 1 wrong duplicate, for <strong>879</strong> total. Checked against the Department of Archaeology protected-sites list, Bengali Wikipedia, Wikivoyage and Goofly24.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
+<li><strong>VromonGuide — tourist places</strong><br>VromonGuide (854), Unseen Bangladesh 64-district list (118), Wikivoyage district list (932, 60 districts), Goofly24 64-district list, Department of Archaeology protected sites (233) and Bengali Wikipedia notable places merged and deduplicated, for <strong>2,175</strong> total.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
 <li><strong>Jummania's own collection</strong><br>The main structure of divisions, districts, upazilas and unions, formed years, website addresses and locations came from Jummania's hand-made database.</li>
 </ol>
 <p>If you find an error in any data, let us know in the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> and it will be verified and corrected.</p></section>`;
