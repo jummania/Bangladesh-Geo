@@ -1,11 +1,17 @@
 /* Bangladesh Geo UI — API base (change here if the API domain changes) */
 const API_BASE = "/api";
-// Unified display: the server-rendered detail/list/search/home section is
-// the main content with JS on too — exactly what JS-off shows. SPA panes
-// only take over when a tab is clicked (or in English mode).
+// Unified display, both languages: the server-rendered detail/list/search/
+// home section is the main content with JS on too — exactly what JS-off
+// shows, same layout and text structure, only the language differs.
 let prerenderEl = document.querySelector(".seo-prerender:not(.sources-page)");
-let unifiedMode = !!prerenderEl && (new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn") === "bn";
-if (prerenderEl && !unifiedMode) prerenderEl.remove();
+let unifiedMode = !!prerenderEl;
+// Stored English preference on a Bengali URL: reload once with ?lang=en so
+// shell and server content are the same language (never a mixed UI).
+if (unifiedMode && !new URLSearchParams(location.search).get("lang")
+    && localStorage.getItem("geo-lang") === "en") {
+  const u = new URL(location.href); u.searchParams.set("lang", "en");
+  location.replace(u.pathname + u.search);
+}
 function exitUnified(){
   unifiedMode = false;
   document.querySelectorAll("main .seo-prerender").forEach(el => el.remove());
@@ -15,7 +21,7 @@ const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage
 
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্ট অফিস ও পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
+  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
@@ -31,11 +37,11 @@ const I18N = {
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
     allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য" },
-  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporations", municipality:"Municipalities", massgraves:"Mass Graves", postcodes:"Postcodes", thanas:"Thanas", thanasTitle:"Thanas (Police Stations)", postcodesTitle:"Post Offices & Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
-    eyebrow:"Open Data", heroTitle:"Every village of Bangladesh, in one place",
+  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
+    eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
-    filterPh:"Filter this list…", loadMore:"Load more", prev:"← Prev", next:"Next →", page:"Page", massgravesTitle:"Mass Graves & Killing Fields",
+    filterPh:"Search this list…", loadMore:"Load more", prev:"← Previous", next:"Next →", page:"Page", massgravesTitle:"Mass Graves & Killing Fields",
     footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
@@ -97,7 +103,7 @@ const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(numFmtIn.format(N
 const totalCount = total => `${t("total")} <strong>${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
 const resultsCount = total => lang === "bn"
   ? `${t("total")} <strong>${num(total)}টি</strong> ${t("results")}`
-  : `<strong>${num(total)}</strong> ${t("results")}`;
+  : `${t("total")} <strong>${num(total)}</strong> ${t("results")}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
@@ -193,7 +199,9 @@ document.addEventListener("click", e => {
   if (!a) return;
   e.stopPropagation(); // let the link open that place's detail page
 }, true);
-const sourceLine = () => `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বিস্তারিত <a href="/sources">তথ্যসূত্র</a> পাতায়।</p>`;
+const sourceLine = () => lang === "bn"
+  ? `<p class="source-line">তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।</p>`
+  : `<p class="source-line">Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.</p>`;
 // Header click sorts via ?sort=&order= URL (server-side, JS on/off same):
 // first click ছোট থেকে বড় (asc), again বড় থেকে ছোট (desc).
 function sortTh(label, key) {
@@ -634,7 +642,7 @@ async function doSearch(q, preservePage=false) {
       showDetail(c.dataset.table, +c.dataset.id));
   } catch (e) { $("searchResults").innerHTML = `<div class="empty">${t("error")}</div>`; }
 }
-if (lang !== "bn") {
+if (!unifiedMode) {
   $("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
 }
 $("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); currentSearch=""; setRoute(TAB_TABLE[currentTab]||"divisions"); };
@@ -652,7 +660,8 @@ function switchTab(name, navigate=true) { currentTab=name;
   });
 }
 document.querySelectorAll(".tab").forEach(b => b.onclick = e => {
-  e.preventDefault(); exitUnified(); switchTab(b.dataset.tab); applyLang();
+  if (unifiedMode) return; // capture handler SPA-navigates to the tab route
+  e.preventDefault(); switchTab(b.dataset.tab); applyLang();
 });
 
 
@@ -779,7 +788,7 @@ async function applyURL(){
   applyLang();
   if (!unifiedMode && currentSearch) doSearch(currentSearch, true);
 }
-window.addEventListener("popstate",()=>{ closeDrawerSilent(); if(lang==="bn" || document.querySelector("main .seo-prerender")) spaNavigate(location.pathname+location.search,false); else applyURL(); });
+window.addEventListener("popstate",()=>{ closeDrawerSilent(); if(document.querySelector("main .seo-prerender")) spaNavigate(location.pathname+location.search,false); else applyURL(); });
 function closeDrawerSilent(){ $("drawer").classList.add("hidden"); detailState=null; }
 // JS-on only: fill the server-rendered detail map placeholder with the
 // embedded OSM map (like the old sidebar). JS-off shows nothing here.
@@ -813,6 +822,8 @@ const spaCache = new Map();
 let spaSeq = 0, spaAbort = null;
 function spaUpdateRoute(url){
   const u = new URL(url, location.origin);
+  const urlLang = u.searchParams.get("lang") === "en" ? "en" : "bn";
+  if (urlLang !== lang) { lang = urlLang; localStorage.setItem("geo-lang", lang); }
   const segs = u.pathname.split("/").filter(Boolean).map(decodeURIComponent);
   const p = u.searchParams;
   routePage = Math.max(1, +p.get("page") || 1);
@@ -866,7 +877,7 @@ async function spaNavigate(url, push = true){
           spaUpdateRoute(path);
           if(push) history.pushState({ spa: true }, "", path);
           if(target.pathname === "/search")
-            document.title = `খুঁজুন: ${target.searchParams.get("q") || ""} — Bangladesh Geo`;
+            document.title = (lang === "bn" ? "খুঁজুন: " : "Search: ") + (target.searchParams.get("q") || "") + " — Bangladesh Geo";
           const canon = document.querySelector("link[rel=canonical]");
           if(canon) canon.setAttribute("href", location.origin + path);
           if(push) window.scrollTo(0, scrollY);
@@ -944,9 +955,6 @@ document.addEventListener("click", e => {
   const url = new URL(a.getAttribute("href"), location.origin);
   if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api") return;
   if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
-  // English mode keeps its SPA tab panes; other links swap server content
-  // exactly as a refresh would have shown it.
-  if(lang !== "bn" && a.classList.contains("tab")) return;
   e.preventDefault(); e.stopPropagation();
   spaNavigate(url.pathname + url.search);
 }, true);
@@ -955,7 +963,6 @@ document.addEventListener("submit", e => {
   if(!form || (form.method || "get").toLowerCase() !== "get") return;
   const action = new URL(form.getAttribute("action") || location.pathname, location.origin);
   if(action.origin !== location.origin || action.pathname.startsWith("/api")) return;
-  if(lang !== "bn" && form.id === "searchForm") return; // English SPA search
   e.preventDefault();
   const p = new URLSearchParams();
   new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
