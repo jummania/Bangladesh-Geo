@@ -751,4 +751,27 @@ async function applyURL(){
 }
 window.addEventListener("popstate",()=>{ closeDrawerSilent(); applyURL(); });
 function closeDrawerSilent(){ $("drawer").classList.add("hidden"); detailState=null; }
+// JS-on only: fill the server-rendered detail map placeholder with the
+// embedded OSM map (like the old sidebar). JS-off shows nothing here.
+function embedDetailMap(){
+  const el=document.querySelector(".detail-map");
+  if(!el||el.dataset.done)return;
+  el.dataset.done="1";
+  if(el.dataset.empty){
+    el.innerHTML=`<section class="detail-section"><h3>${t("mapTitle")}</h3><p class="map-fallback">${t("noLocation")}</p></section>`;
+    return;
+  }
+  const lat=parseFloat(el.dataset.lat),lon=parseFloat(el.dataset.lon),approx=!!el.dataset.approx;
+  const d=approx?0.09:0.018;
+  const bbox=`${lon-d},${lat-d},${lon+d},${lat+d}`;
+  const src=`https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${lat},${lon}`;
+  const approxNote=approx?`<p class="map-note">${t("approxMap")}${el.dataset.approxName?` · <a class="place-link" href="${esc(el.dataset.approxHref||"#")}">${esc(el.dataset.approxName)}</a>`:""}</p>`:"";
+  el.innerHTML=`<section class="detail-section"><h3>${t("mapTitle")}</h3>${approxNote}
+    <div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe></div>
+    <p class="map-coords">📍 ${t("coordinates")}: ${lat}, ${lon}</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${lat},${lon}">${t("map")} ↗</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx?11:14}/${lat}/${lon}">${t("osm")} ↗</a>
+  </section>`;
+}
+embedDetailMap();
 applyURL();

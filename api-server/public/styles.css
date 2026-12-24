@@ -200,3 +200,8 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .pager a:hover{background:var(--green2);text-decoration:none}
 .pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:10px 26px;font-weight:700}
 @media(max-width:560px){.seo-prerender{padding:16px}.facts-table th[scope=row]{width:120px;white-space:normal}}
+.fact-pct{color:var(--muted);font-size:14px}
+.facts-table td{font-variant-numeric:tabular-nums}
+
+/* detail sentence slightly larger (Jumman, 2026-12-24) */
+.detail-sentence{font-size:18px;line-height:1.75}

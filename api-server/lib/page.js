@@ -165,19 +165,48 @@ function describeParts(table,row,chain){
 }
 function describe(table,row,chain){return describeParts(table,row,chain).filter(Boolean).join(' ');}
 // Detail sentence for the page body: every parent place name links to its
-// own detail page (union/upazila/district/division/...), facts stay plain.
+// own detail page (union/upazila/district/division/...). The numeric facts
+// (population breakdown, households, location…) go in the structured
+// facts table below instead of a comma-separated line.
 function describeHtml(table,row,chain){
  const cfg=TABLES[table];
  let first=`${esc(nm(row))} একটি ${cfg.bn}`;
  if(chain.length)first+=`, যা ${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
  first+='।';
- const facts=describeParts(table,row,chain)[1];
- return `<p>${first}${facts?'<br>'+esc(facts):''}</p>`;
+ return `<p class="detail-sentence">${first}</p>`;
 }
-// Remaining useful Excel/API fields, shown once as a plain fact list.
+// JS-on embedded map placeholder: empty with JS off (no heading, no iframe
+// load); app.js fills it with the OSM embed like the old sidebar map.
+// Own coordinates first, else nearest parent's as approximate location.
+function detailMapPlaceholder(row,chain){
+ const own=row.latitude!=null&&row.longitude!=null;
+ const par=own?null:chain.find(p=>p.row.latitude!=null&&p.row.longitude!=null);
+ const lat=own?row.latitude:(par?par.row.latitude:null);
+ const lon=own?row.longitude:(par?par.row.longitude:null);
+ if(lat==null||lon==null)return '<div class="detail-map" data-empty="1"></div>';
+ return `<div class="detail-map" data-lat="${lat}" data-lon="${lon}"`
+  +(par?` data-approx="1" data-approx-name="${esc(nm(par.row))}" data-approx-href="/${par.table}/${par.row.id}"`:'')
+  +'></div>';
+}
+// All useful Excel/API fields, shown once as a structured table:
+// population breakdown first, then the remaining fields.
 function detailFacts(table,row){
  const items=[];
- const add=(label,value)=>{if(value!=null&&value!=='')items.push([label,String(value)]);};
+ const add=(label,value)=>{if(value!=null&&value!=='')items.push([label,esc(value)]);};
+ const addHtml=(label,html)=>{if(html)items.push([label,html]);};
+ const agg=row.population==null?rowTotals(table,row):null;
+ const pop=row.population!=null?row:agg;
+ const pct=v=>(pop&&pop.population>0&&v!=null)
+   ?` <span class="fact-pct">(${bnNum((v/pop.population*100).toFixed(1))}%)</span>`:'';
+ if(pop&&pop.population!=null)add(agg?'মোট জনসংখ্যা':'জনসংখ্যা',`${bnNum(pop.population)} জন`);
+ if(pop&&pop.population_male!=null)addHtml('পুরুষ',`${bnNum(pop.population_male)} জন${pct(pop.population_male)}`);
+ if(pop&&pop.population_female!=null)addHtml('নারী',`${bnNum(pop.population_female)} জন${pct(pop.population_female)}`);
+ if(pop&&pop.population_hijra!=null)addHtml('হিজড়া',`${bnNum(pop.population_hijra)} জন${pct(pop.population_hijra)}`);
+ if(pop&&pop.households!=null)add('খানা',`${bnNum(pop.households)}টি`);
+ if(row.postcode)add('পোস্টকোড',row.postcode);
+ if(row.formed_year)add('গঠিত',`${bnYear(row.formed_year)} সালে`);
+ if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
+   `${row.latitude}, ${row.longitude} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">মানচিত্রে দেখুন</a>`);
  const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন'};
  if(Array.isArray(row.type))add('ধরন',row.type.map(t=>typeBn[t]||t).join(', '));
  else if(row.type)add('ধরন',typeBn[row.type]||row.type);
@@ -195,7 +224,7 @@ function detailFacts(table,row){
  if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
  add('আইডি',row.id);
  let html='';
- if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')+'</tbody></table></div>';
+ if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  if(row.description)html+=`<h3>বিবরণ</h3><p>${esc(row.description)}</p>`;
  if(row.source_url)html+=`<p><a href="${esc(row.source_url)}" target="_blank" rel="noopener">মূল সূত্র</a></p>`;
  if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">উইকিপিডিয়ায় পড়ুন</a></p>`;
@@ -444,6 +473,7 @@ module.exports=async(req,res)=>{
         +`</nav><h2>${esc(nm(row))}${row.name_en&&row.name_bn?' ('+esc(row.name_en)+')':''}</h2>`
         +describeHtml(table,row,chain)
         +detailFacts(table,row)
+        +detailMapPlaceholder(row,chain)
         +childHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`;
