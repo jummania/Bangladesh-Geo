@@ -932,6 +932,10 @@ document.addEventListener("click", e => {
   if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest && e.target.closest("a[href]");
   if(!a || a.target === "_blank" || a.hasAttribute("download")) return;
+  // Language toggle has its own handler (sets lang + reloads so shell and
+  // content both switch). Intercepting it here (capture phase) stopped that
+  // handler from ever running — JS-on language change silently did nothing.
+  if(a.id === "langToggle") return;
   const url = new URL(a.getAttribute("href"), location.origin);
   if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api") return;
   if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
