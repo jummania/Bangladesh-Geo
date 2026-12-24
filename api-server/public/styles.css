@@ -215,6 +215,6 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .detail-sentence{font-size:18px;line-height:1.75}
 
 /* hero note visible JS on/off, readable on green (Jumman, 2026-12-24) */
-.hero-note{color:#fff;margin:18px auto 0;max-width:760px;font-size:16px;line-height:1.7}
-.hero-note a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.hero-note a:hover,.hero-note a:focus-visible{color:#fff;text-decoration-color:#ffb3ba}
+.hero-note{color:#dff5e3;margin:18px auto 0;max-width:760px;font-size:16px;line-height:1.7}
+.hero-note a{color:#ffedb8;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.hero-note a:hover,.hero-note a:focus-visible{color:#fff3d6;text-decoration-color:#ffb3ba}
