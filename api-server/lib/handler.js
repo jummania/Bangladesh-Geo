@@ -28,10 +28,13 @@ function parentScore(row,term){
  }
  return best;
 }
+const normCache=new WeakMap();
 function score(row,term){
  let best=null;
- for(const f of SEARCH_FIELDS){
-   const v=norm(row[f]); if(!v||!v.includes(term))continue;
+ let vals=normCache.get(row);
+ if(!vals){vals=SEARCH_FIELDS.map(f=>norm(row[f]));normCache.set(row,vals);}
+ for(let i=0;i<SEARCH_FIELDS.length;i++){
+   const f=SEARCH_FIELDS[i],v=vals[i]; if(!v||!v.includes(term))continue;
    const name=(f==='name_bn'||f==='name_en');
    const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
    if(best===null||s<best)best=s;
@@ -67,18 +70,16 @@ function totals(){
  for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
  totalsCache=T;return T;
 }
-let parentCache=null;
-function parents(){
- if(parentCache)return parentCache;
- const byId={};
- for(const [t,cfg] of Object.entries(TABLES)){byId[t]={};for(const r of load(cfg.file))byId[t][r.id]=r;}
- parentCache=byId;return byId;
+const parentCache={};
+function parents(table){
+ if(table){ if(!parentCache[table]){parentCache[table]={};for(const r of load(TABLES[table].file))parentCache[table][r.id]=r;} return parentCache[table]; }
+ const byId={};for(const t of Object.keys(TABLES))byId[t]=parents(t);return byId;
 }
 // Add resolved ancestor ids/names so list tables can show dynamic columns
 // (ইউনিয়ন/উপজেলা/জেলা/বিভাগ/সিটি কর্পোরেশন/পৌরসভা) without extra requests.
 function enrich(table,row){
  if(!row)return row;
- const P=parents(),out={...row};
+ const P={unions:row.union_id?parents('unions'):{},municipalities:row.municipality_id?parents('municipalities'):{},'city-corporations':row.city_corporation_id?parents('city-corporations'):{},upazilas:{},districts:{},divisions:{}};const out={...row};
  const union=row.union_id?P.unions[row.union_id]:null;
  if(union){out.union_bn=union.name_bn;out.union_en=union.name_en;
    if(out.upazila_id==null)out.upazila_id=union.upazila_id;}
@@ -90,9 +91,9 @@ function enrich(table,row){
  if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
    if(out.district_id==null)out.district_id=cc.district_id;
    if(out.division_id==null)out.division_id=cc.division_id;}
- const up=out.upazila_id?P.upazilas[out.upazila_id]:null;
+ const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
  if(up&&out.district_id==null)out.district_id=up.district_id;
- const dist=out.district_id?P.districts[out.district_id]:null;
+ const dist=out.district_id?parents('districts')[out.district_id]:null;
  if(dist&&out.division_id==null)out.division_id=dist.division_id;
  if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
  return out;
@@ -118,15 +119,14 @@ const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_y
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
  'municipality','type','location','postcode']);
 function sortValue(table,row,key){
- const P=parents();
- const place=(t,id)=>{const r=id!=null?P[t][id]:null;return r?(r.name_bn||r.name_en):null;};
- const union=row.union_id?P.unions[row.union_id]:null;
- const muni=row.municipality_id?P.municipalities[row.municipality_id]:null;
- const cc=row.city_corporation_id?P['city-corporations'][row.city_corporation_id]:null;
+ const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
+ const union=row.union_id?parents('unions')[row.union_id]:null;
+ const muni=row.municipality_id?parents('municipalities')[row.municipality_id]:null;
+ const cc=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
  const upazila_id=row.upazila_id||(union&&union.upazila_id)||(muni&&muni.upazila_id)||null;
- const up=upazila_id?P.upazilas[upazila_id]:null;
+ const up=upazila_id?parents('upazilas')[upazila_id]:null;
  const district_id=row.district_id||(muni&&muni.district_id)||(cc&&cc.district_id)||(up&&up.district_id)||null;
- const dist=district_id?P.districts[district_id]:null;
+ const dist=district_id?parents('districts')[district_id]:null;
  const division_id=row.division_id||(cc&&cc.division_id)||(dist&&dist.division_id)||null;
  const total=f=>row[f]!=null?row[f]:((totals()[table+':'+row.id]||{})[f+'_total']??null);
  switch(key){
@@ -186,7 +186,7 @@ module.exports=async(req,res)=>{
  if(parts.length===0){
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর']),
-     counts:Object.fromEntries(Object.entries(TABLES).map(([k,v])=>[k,load(v.file).length]))});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':2768,postcodes:1349,thanas:638}});
  }
  if(parts[0]==='search'){
    const term=norm(q.q);

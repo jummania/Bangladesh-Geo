@@ -664,8 +664,8 @@ function applyLang() {
   document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
   $("langToggle").textContent = lang === "bn" ? "EN" : "বাংলা";
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
+  if (unifiedMode) { document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden")); return; }
   loadParentMaps().then(async () => { loadStats();
-    if (unifiedMode) { document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden")); return; }
     browseRender(); cityList.render(); muniList.render();
     gravePage(true); postcodePage(true); thanaPage(true); specialPage(true); });
 }
