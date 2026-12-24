@@ -264,7 +264,7 @@ function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
       if (reset) setRows(grid, html, 1, table);
       else appendRows(grid, html, table);
       state.offset += d.data.length;
-      meta.innerHTML = `${totalCount(state.total)} · ${t("showing")} ${num(state.offset)}${lang === "bn" ? "টি" : ""}`;
+      meta.innerHTML = `${totalCount(state.total)} · ${t("showing")} <strong>${num(state.offset)}${lang === "bn" ? "টি" : ""}</strong>`;
       more.classList.toggle("hidden", state.offset >= state.total);
       grid.querySelectorAll(".card").forEach(c => c.onclick = () => onClick(c.dataset.table, +c.dataset.id));
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; toast(t("error")); }
