@@ -199,8 +199,16 @@ function detailFacts(table,row){
  const addHtml=(label,html)=>{if(html)items.push([label,html]);};
  const agg=row.population==null?rowTotals(table,row):null;
  const pop=row.population!=null?row:agg;
- const pct=v=>(pop&&pop.population>0&&v!=null)
-   ?` <span class="fact-pct">(${bnNum((v/pop.population*100).toFixed(1))}%)</span>`:'';
+ // Nonzero never rounds to 0%: small shares get more decimals / <0.01%
+ const pct=v=>{
+   if(!(pop&&pop.population>0&&v!=null))return '';
+   const p=v/pop.population*100;
+   const txt=v===0?bnNum(0)+'.'+bnNum(0)
+     :p>=0.1?bnNum(p.toFixed(1))
+     :p>=0.01?bnNum(p.toFixed(2))
+     :'&lt;'+bnNum('0.01');
+   return ` <span class="fact-pct">(${txt}%)</span>`;
+ };
  if(pop&&pop.population!=null)add(agg?'মোট জনসংখ্যা':'জনসংখ্যা',`${bnNum(pop.population)} জন`);
  if(pop&&pop.population_male!=null)addHtml('পুরুষ',`${bnNum(pop.population_male)} জন${pct(pop.population_male)}`);
  if(pop&&pop.population_female!=null)addHtml('নারী',`${bnNum(pop.population_female)} জন${pct(pop.population_female)}`);

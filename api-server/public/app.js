@@ -3,13 +3,13 @@ const API_BASE = "/api";
 // Unified display: the server-rendered detail/list/search/home section is
 // the main content with JS on too — exactly what JS-off shows. SPA panes
 // only take over when a tab is clicked (or in English mode).
-const prerenderEl = document.querySelector(".seo-prerender:not(.sources-page)");
+let prerenderEl = document.querySelector(".seo-prerender:not(.sources-page)");
 let unifiedMode = !!prerenderEl && (new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn") === "bn";
 if (prerenderEl && !unifiedMode) prerenderEl.remove();
 function exitUnified(){
-  if(!unifiedMode) return;
   unifiedMode = false;
-  if(prerenderEl) prerenderEl.remove();
+  document.querySelectorAll("main .seo-prerender").forEach(el => el.remove());
+  prerenderEl = null;
 }
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 100; // matches API default perPage
@@ -315,7 +315,7 @@ async function browseRender() {
   $("breadcrumb").innerHTML = bc;
   $("breadcrumb").querySelectorAll("button").forEach(b => b.onclick = () => {
     const d=+b.dataset.depth;
-    if(d<0) location.href = "/divisions";
+    if(d<0) spaNavigate("/divisions");
     else showDetail(LEVELS[d].table, browseStack[d].id);
   });
   $("browseTitle").innerHTML = depth === 0 ? esc(t(level.table))
@@ -592,7 +592,7 @@ function mapHTML(nodes) {
     <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx ? 11 : 14}/${lat}/${lon}">${t("osm")} ↗</a>
   </section>`;
 }
-function showDetail(table, id) { location.href = `/${table}/${id}`; }
+function showDetail(table, id) { spaNavigate(`/${table}/${id}`); }
 function closeDrawer() { $("drawer").classList.add("hidden"); if(detailState){detailState=null; routeId=null; syncURL();} }
 $("drawerClose").onclick = closeDrawer;
 $("drawerBackdrop").onclick = closeDrawer;
@@ -770,7 +770,7 @@ async function applyURL(){
   applyLang();
   if (!unifiedMode && currentSearch) doSearch(currentSearch, true);
 }
-window.addEventListener("popstate",()=>{ closeDrawerSilent(); applyURL(); });
+window.addEventListener("popstate",()=>{ closeDrawerSilent(); if(lang==="bn" || document.querySelector("main .seo-prerender")) spaNavigate(location.pathname+location.search,false); else applyURL(); });
 function closeDrawerSilent(){ $("drawer").classList.add("hidden"); detailState=null; }
 // JS-on only: fill the server-rendered detail map placeholder with the
 // embedded OSM map (like the old sidebar). JS-off shows nothing here.
@@ -794,5 +794,124 @@ function embedDetailMap(){
     <a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=${approx?11:14}/${lat}/${lon}">${t("osm")} ↗</a>
   </section>`;
 }
+
+/* ---------- SPA navigation (JS on): fetch server HTML, swap main
+   content, pushState — no full page refresh. JS-off: normal links/forms.
+   The swapped section is exactly the server-rendered .seo-prerender, so
+   JS on/off show identical data. ---------- */
+const spaCache = new Map();
+let spaSeq = 0, spaAbort = null;
+function spaUpdateRoute(url){
+  const u = new URL(url, location.origin);
+  const segs = u.pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  const p = u.searchParams;
+  routePage = Math.max(1, +p.get("page") || 1);
+  routePerPage = Math.max(1, Math.min(+p.get("perPage") || PAGE, 1000));
+  routeTable = null; routeId = null; routeParams = {}; currentSearch = "";
+  if(segs[0] === "search"){ currentSearch = p.get("q") || ""; currentTab = "browse"; }
+  else if(segs.length && TABLES.includes(segs[0])){
+    routeTable = segs[0]; routeId = segs[1] ? +segs[1] : null;
+    currentTab = TABLE_TAB[routeTable] || currentTab;
+    p.forEach((v,k)=>{ if(!["q","page","perPage","lang"].includes(k)) routeParams[k] = v; });
+  } else if(segs[0] === "sources"){ currentTab = "sources"; }
+  else currentTab = "browse";
+  const si = $("searchInput");
+  if(si && segs[0] === "search") si.value = currentSearch;
+}
+async function spaNavigate(url, push = true){
+  const target = new URL(url, location.origin);
+  const path = target.pathname + target.search;
+  if(push && path === location.pathname + location.search) return;
+  const seq = ++spaSeq;
+  if(spaAbort) spaAbort.abort();
+  spaAbort = ("AbortController" in window) ? new AbortController() : null;
+  const main = document.querySelector("main.container");
+  if(main) main.setAttribute("aria-busy", "true");
+  document.body.style.cursor = "progress";
+  try{
+    let html = spaCache.get(path);
+    if(!html){
+      const res = await fetch(path, { headers: { "Accept": "text/html" },
+        signal: spaAbort ? spaAbort.signal : undefined });
+      if(!res.ok && res.status !== 404) throw new Error("HTTP " + res.status);
+      html = await res.text();
+      if(spaCache.size >= 30) spaCache.delete(spaCache.keys().next().value);
+      spaCache.set(path, html);
+    }
+    if(seq !== spaSeq) return; // a newer navigation won
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const section = doc.querySelector("main .seo-prerender") || doc.querySelector(".seo-prerender");
+    if(!section || !main) throw new Error("no content section");
+    const samePage = target.pathname === location.pathname;
+    const scrollY = window.scrollY;
+    const node = document.importNode(section, true);
+    const existing = main.querySelector(".seo-prerender");
+    if(existing) existing.replaceWith(node); else main.appendChild(node);
+    prerenderEl = node.classList.contains("sources-page") ? null : node;
+    unifiedMode = true;
+    document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden"));
+    $("searchSection").classList.add("hidden");
+    closeDrawerSilent();
+    // Title + meta follow the fetched page (SEO tags stay correct)
+    if(doc.title) document.title = doc.title;
+    [["meta[name=description]","content"],["link[rel=canonical]","href"],
+     ["meta[property='og:title']","content"],["meta[property='og:description']","content"],
+     ["meta[property='og:url']","content"]].forEach(([sel, attr]) => {
+      const from = doc.querySelector(sel), to = document.querySelector(sel);
+      if(from && to) to.setAttribute(attr, from.getAttribute(attr));
+    });
+    // Tab selected state from the server page (route-based, JS-off parity)
+    const activeTab = doc.querySelector(".tab.active");
+    document.querySelectorAll(".tab").forEach(b => {
+      const on = !!activeTab && b.dataset.tab === activeTab.dataset.tab;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    spaUpdateRoute(path);
+    if(push) history.pushState({ spa: true }, "", path);
+    embedDetailMap();
+    if(samePage && push) window.scrollTo(0, scrollY); // sort/pager/filter: stay put
+    else if(push){
+      const y = main.getBoundingClientRect().top + window.scrollY - 8;
+      window.scrollTo(0, Math.max(0, y));
+      const h = node.querySelector("h2");
+      if(h){ h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    }
+  }catch(e){
+    if(e && e.name === "AbortError") return;
+    location.href = path; // fallback: normal navigation
+  }finally{
+    if(seq === spaSeq){
+      if(main) main.removeAttribute("aria-busy");
+      document.body.style.cursor = "";
+    }
+  }
+}
+document.addEventListener("click", e => {
+  if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest && e.target.closest("a[href]");
+  if(!a || a.target === "_blank" || a.hasAttribute("download")) return;
+  const url = new URL(a.getAttribute("href"), location.origin);
+  if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api") return;
+  if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
+  // English mode keeps its SPA tab panes; other links swap server content
+  // exactly as a refresh would have shown it.
+  if(lang !== "bn" && a.classList.contains("tab")) return;
+  e.preventDefault(); e.stopPropagation();
+  spaNavigate(url.pathname + url.search);
+}, true);
+document.addEventListener("submit", e => {
+  const form = e.target;
+  if(!form || (form.method || "get").toLowerCase() !== "get") return;
+  const action = new URL(form.getAttribute("action") || location.pathname, location.origin);
+  if(action.origin !== location.origin || action.pathname.startsWith("/api")) return;
+  if(lang !== "bn" && form.id === "searchForm") return; // English SPA search
+  e.preventDefault();
+  const p = new URLSearchParams();
+  new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
+  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""));
+}, true);
+history.replaceState({ spa: true }, "", location.pathname + location.search);
+
 embedDetailMap();
 applyURL();
