@@ -11,7 +11,7 @@
     },
     {
       "source": "/",
-      "destination": "/api/page?path="
+      "destination": "/api/page"
     },
     {
       "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)",
