@@ -17,6 +17,9 @@ const TABLES={
  postcodes:{file:'postcodes',bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
  thanas:{file:'thanas',bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
 };
+const TABLE_TAB={divisions:'browse',districts:'browse',upazilas:'browse',unions:'browse',villages:'browse',
+ 'city-corporations':'city','city-areas':'city',municipalities:'municipality','municipality-areas':'municipality',
+ 'special-units':'special','mass-graves':'massgraves',postcodes:'postcodes',thanas:'thanas'};
 const CHILDREN={ // table -> [childTable, foreignKey]
  divisions:['districts','division_id'],districts:['upazilas','district_id'],
  upazilas:['unions','upazila_id'],unions:['villages','union_id'],
@@ -232,6 +235,10 @@ function detailFacts(table,row){
 }
 function render(meta,prerender,status){
  let html=getTemplate();
+ // JS-off tab selected state follows the route, not always browse.
+ const activeTab=meta.tab===undefined?'browse':meta.tab;
+ html=html.replace(/<a class="tab( active)?" data-tab="([^"]+)"/g,
+   (m,_,name)=>`<a class="tab${name===activeTab?' active':''}"${name===activeTab?' aria-current="page"':''} data-tab="${name}"`);
  const rep=(re,val)=>{html=html.replace(re,val);};
  rep(/<title>[^<]*<\/title>/,`<title>${esc(meta.title)}</title>`);
  rep(/(<meta name="description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);
@@ -368,7 +375,7 @@ module.exports=async(req,res)=>{
   if(parts[0]==='sources'){
     out=render({title:'তথ্যসূত্র — Bangladesh Geo',
       description:'Bangladesh Geo-র তথ্য কোথা থেকে সংগ্রহ করা হয়েছে: BBS জনশুমারি ২০২২, জিওকোড ২০১৭, GIS, ইউনিয়ন পরিষদের সাইট, উইকিপিডিয়া, পোস্টকোড ও গণকবরের সূত্র।',
-      canonical:SITE+'/sources',
+      canonical:SITE+'/sources',tab:null,
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:'তথ্যসূত্র',url:SITE+'/sources',inLanguage:'bn'}},
       SOURCES_PAGE);
   }else if(parts[0]==='search'){
@@ -402,7 +409,7 @@ module.exports=async(req,res)=>{
     body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
     out=render({title:`খুঁজুন: ${term} — Bangladesh Geo`,
       description:`বাংলাদেশের গ্রাম, ইউনিয়ন, উপজেলা, জেলা, থানা ও পোস্টকোড খুঁজুন।`,
-      canonical:SITE+'/search',noindex:true},body);
+      canonical:SITE+'/search',noindex:true,tab:null},body);
   }else if(TABLES[parts[0]]&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
     let rows=load(cfg.file);
@@ -433,7 +440,7 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:1,name:'বাংলাদেশ জিও',item:SITE+'/'},
         {'@type':'ListItem',position:2,name:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
-    out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld},
+    out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
       `<section class="seo-prerender"><h2>${esc(cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +`<form class="list-filter" method="get" action="/${table}">`
       +Object.entries(filterParams).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
@@ -445,7 +452,7 @@ module.exports=async(req,res)=>{
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
       out=render({title:'পাওয়া যায়নি — Bangladesh Geo',description:'এই তথ্যটি পাওয়া যায়নি।',
-        canonical:SITE+'/'+table,noindex:true},
+        canonical:SITE+'/'+table,noindex:true,tab:TABLE_TAB[table]},
         `<section class="seo-prerender"><h2>পাওয়া যায়নি</h2><p><a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`,404);
     }else{
       const chain=parents(table,row);
@@ -477,7 +484,7 @@ module.exports=async(req,res)=>{
         +childHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}">${esc(cfg.pluralBn)}</a></p></section>`;
-      out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld},prerender);
+      out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld,tab:TABLE_TAB[table]},prerender);
     }
   }else{
     out=render({title:'বাংলাদেশ জিও — Bangladesh Geo | ৯০,০৪৯ গ্রাম, বিভাগ, জেলা, উপজেলা, ইউনিয়ন',
