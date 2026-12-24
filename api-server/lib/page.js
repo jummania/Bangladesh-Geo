@@ -63,7 +63,8 @@ function parents(table,row){
  for(let i=0;i<8;i++){
    const r=cur.row;let next=null;
    if(r.village_id&&cur.table!=='villages')next=['villages',byId('villages',r.village_id)];
-   else if(r.union_id&&cur.table!=='unions')next=['unions',byId('unions',r.union_id)];
+   else if(r.union_id&&cur.table!=='unions'&&!seen.has('unions:'+r.union_id))next=['unions',byId('unions',r.union_id)];
+   else if(row.thana_id&&cur.table!=='thanas'&&!seen.has('thanas:'+row.thana_id)&&(cur.table==='unions'||cur.table===table))next=['thanas',byId('thanas',row.thana_id)];
    else if(r.city_corporation_id&&cur.table!=='city-corporations')next=['city-corporations',byId('city-corporations',r.city_corporation_id)];
    else if(r.municipality_id&&cur.table!=='municipalities')next=['municipalities',byId('municipalities',r.municipality_id)];
    else if(r.upazila_id&&cur.table!=='upazilas')next=['upazilas',byId('upazilas',r.upazila_id)];
@@ -396,7 +397,7 @@ const TABLE_COLS={
  'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text),'location'],mauzaCol,upazilaCol,districtCol],
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
- 'tourist-places':[districtCol,divisionCol],
+ 'tourist-places':[['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
 };
 // Tables with no population/households of their own get no such columns.
 const NO_POP=new Set(['mass-graves','postcodes','thanas','tourist-places']);
@@ -427,7 +428,7 @@ function sortValue(table,row,key){
   case 'municipality':return place('municipalities',row.municipality_id);
   case 'mauza':return row.mauza_en||row.mouza||null;
   case 'ward':return row.ward||null;
-  case 'thana':return row.thana_bn||row.thana_en||null;
+  case 'thana':return row.thana_bn||row.thana_en||place('thanas',row.thana_id);
   case 'type':return typeLabel(row);
   case 'location':return row.location_text||null;
   case 'postcode':return row.postcode?Number(row.postcode):null;
@@ -464,10 +465,10 @@ function dataTable(table,rows,pg,basePath,params){
  if(en)params={...(params||{}),lang:'en'}; // sort/pager keep the language
  const body=slice.map((r,i)=>{const t=rowTotals(table,r),p=parentIds(r);
   return `<tr><td class="num">${bnNum(start+i)}</td>`
-   +(en?`<td><a href="/${table}/${r.id}?lang=en">${esc(r.name_en||'—')}</a></td>`
-        +`<td>${esc(r.name_bn||'—')}</td>`
-       :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||'—')}</a></td>`
-        +`<td>${esc(r.name_en||'—')}</td>`)
+    +(en?`<td><a href="/${table}/${r.id}?lang=en">${esc(r.name_en||r.name_bn||'—')}</a></td>`
+        +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
+       :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
+        +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)

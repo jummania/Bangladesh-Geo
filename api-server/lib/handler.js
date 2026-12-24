@@ -13,13 +13,13 @@ const TABLES={
  'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
- 'tourist-places':{file:'tourist_places',filters:['division_id','district_id']},
+ 'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
 };
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
 const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','wiki_title','mauza_en','ward','location_text'];
-const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas'};
+const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',thana_id:'thanas',union_id:'unions'};
 let parentNames=null;
 function ensureParentNames(){
  if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en)];}}
@@ -111,6 +111,8 @@ function enrich(table,row){
  if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
    if(out.district_id==null)out.district_id=cc.district_id;
    if(out.division_id==null)out.division_id=cc.division_id;}
+ const th=row.thana_id?parents('thanas')[row.thana_id]:null;
+ if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
  if(up&&out.district_id==null)out.district_id=up.district_id;
  const dist=out.district_id?parents('districts')[out.district_id]:null;
