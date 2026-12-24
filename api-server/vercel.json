@@ -1,27 +1,29 @@
 {
   "version": 2,
-  "rewrites": [
-    {
-      "source": "/api",
-      "destination": "/api/index?path="
-    },
-    {
-      "source": "/api/(.*)",
-      "destination": "/api/index?path=$1"
-    },
-    {
-      "source": "/",
-      "destination": "/api/page?path="
-    },
-    {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)",
-      "destination": "/api/page?path=$1"
-    },
-    {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)/:id",
-      "destination": "/api/page?path=$1/$2"
-    }
-  ],
+  "rewrites": {
+    "beforeFiles": [
+      {
+        "source": "/api",
+        "destination": "/api/index?path="
+      },
+      {
+        "source": "/api/(.*)",
+        "destination": "/api/index?path=$1"
+      },
+      {
+        "source": "/",
+        "destination": "/api/page?path="
+      },
+      {
+        "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)",
+        "destination": "/api/page?path=$1"
+      },
+      {
+        "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|search|sources)/:id",
+        "destination": "/api/page?path=$1/$2"
+      }
+    ]
+  },
   "functions": {
     "api/index.js": {
       "includeFiles": "data/**",
