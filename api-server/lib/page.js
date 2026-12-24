@@ -400,7 +400,7 @@ module.exports=async(req,res)=>{
       const pg=pageInfo(q,scored.length);
       const pageRows=scored.slice(pg.offset,pg.offset+pg.perPage);
       const groups={};for(const x of pageRows)(groups[x.table]=groups[x.table]||[]).push(x.row);
-      body+=`<p class="meta"><strong>মোট ${bnNum(scored.length)}টি ফলাফল</strong></p>`;
+      body+=`<p class="meta">মোট <strong>${bnNum(scored.length)}টি</strong> ফলাফল</p>`;
       for(const [table,rows] of Object.entries(groups))
         body+=`<h3>${esc(TABLES[table].bn)} (${bnNum(rows.length)})</h3>`+dataTable(table,rows,null,'/search',{q:term});
       body+=pagerHtml('/search',{q:term},pg);
@@ -446,7 +446,7 @@ module.exports=async(req,res)=>{
       +Object.entries(filterParams).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
       +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন">`
       +`<button type="submit">খুঁজুন</button></form>`
-      +`<p class="meta"><strong>মোট ${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
+      +`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
       +`${linkList(table,rows,pg,'/'+table,{...filterParams,...(q.q?{q:q.q}:{})})}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);

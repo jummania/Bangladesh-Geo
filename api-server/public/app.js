@@ -93,10 +93,10 @@ function extraParams(table){
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
 const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
 const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(Number(n).toLocaleString("en-IN")) : Number(n).toLocaleString("en-US"));
-const totalCount = total => `<strong>${t("total")} ${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
+const totalCount = total => `${t("total")} <strong>${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
 const resultsCount = total => lang === "bn"
-  ? `<strong>${t("total")} ${num(total)}টি ${t("results")}</strong>`
-  : `<strong>${num(total)} ${t("results")}</strong>`;
+  ? `${t("total")} <strong>${num(total)}টি</strong> ${t("results")}`
+  : `<strong>${num(total)}</strong> ${t("results")}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const subName = r => lang === "bn" ? (r.name_en || "") : (r.name_bn || "");
