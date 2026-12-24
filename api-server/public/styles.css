@@ -15,6 +15,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+button,input,select,textarea{font-family:inherit}
 body{margin:0;font-family:"NumDigits","Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--green);text-decoration:none}
 .hidden{display:none!important}
