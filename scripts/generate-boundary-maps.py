@@ -94,20 +94,34 @@ def svg_map(items, tol):
     allpts = []
     paths = []
     for feat, href, label, pop in items:
-        d = ''
+        d = ''; best = None
         for r in rings(feat['geometry']):
             pts = dp([(x,y) for x,y in r], tol)
             if len(pts) < 3: continue
             allpts += pts
             d += 'M' + 'L'.join(f'{x:.3f},{-y:.3f}' for x,y in pts) + 'Z'
-        paths.append((d, href, label, pop))
+            if best is None or len(pts) > len(best): best = pts
+        # label point: centroid of the largest ring
+        cx = sum(p[0] for p in best)/len(best); cy = -sum(p[1] for p in best)/len(best)
+        bw = max(p[0] for p in best) - min(p[0] for p in best)
+        short = label
+        for w in [' জেলা',' উপজেলা',' বিভাগ',' সিটি কর্পোরেশন']:
+            short = short.replace(w,'')
+        paths.append((d, href, label, pop, cx, cy, bw, short))
     xs = [p[0] for p in allpts]; ys = [-p[1] for p in allpts]
     pad = 0.05
     vb = f'{min(xs)-pad:.3f} {min(ys)-pad:.3f} {max(xs)-min(xs)+2*pad:.3f} {max(ys)-min(ys)+2*pad:.3f}'
-    pops = [p for _,_,_,p in paths]
+    pops = [p[3] for p in paths]
+    width = max(xs)-min(xs)
+    def text(p):
+        d,href,label,pop,cx,cy,bw,short = p
+        fs = min(width/24, bw/max(2,len(short))*1.7)
+        if fs < width/90: return ''
+        return (f'<text x="{cx:.3f}" y="{cy:.3f}" font-size="{fs:.3f}" '
+                f'text-anchor="middle" dominant-baseline="middle">{short}</text>')
     body = ''.join(
-        f'<a href="{href}"><path d="{d}" fill="{shade(pop,pops)}"><title>{label}</title></path></a>'
-        for d,href,label,pop in paths)
+        f'<a href="{p[1]}"><path d="{p[0]}" fill="{shade(p[3],pops)}"><title>{p[2]}</title></path>{text(p)}</a>'
+        for p in paths)
     return (f'<svg viewBox="{vb}" xmlns="http://www.w3.org/2000/svg" role="img">'
             f'<style>path{{stroke:#fff;stroke-width:.012}}a:hover path{{opacity:.75}}</style>{body}</svg>')
 
