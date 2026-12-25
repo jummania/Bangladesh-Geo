@@ -240,3 +240,7 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .div-bar span{display:block;height:100%;background:#2e9e5b}
 .div-bar-val{flex:0 0 auto;color:#33463a}
 .boundary-map text{letter-spacing:0}
+
+.metric-chips{display:flex;flex-wrap:wrap;gap:8px}
+.metric-chips .chip{padding:6px 14px;border:1px solid #cfe0d4;border-radius:999px;text-decoration:none;color:#14532d;background:#fff}
+.metric-chips .chip.active{background:#006a4e;color:#fff;border-color:#006a4e}

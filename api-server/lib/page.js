@@ -231,29 +231,76 @@ function detailBoundaryMap(table,row){
  return '';
 }
 
-// Divisional analysis/compare (home): population bars + compare table.
-function divisionAnalysisHtml(){
- const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),unions=load('unions');
- const distDiv={},upaDiv={};
+// Analysis page (/analysis): division map + charts, colour by metric.
+const METRICS={
+ population:{bn:'জনসংখ্যা',en:'Population'},
+ households:{bn:'খানা',en:'Households'},
+ villages:{bn:'গ্রাম',en:'Villages'},
+ unions:{bn:'ইউনিয়ন',en:'Unions'},
+ upazilas:{bn:'উপজেলা',en:'Upazilas'},
+ districts:{bn:'জেলা',en:'Districts'},
+ tourist:{bn:'ভ্রমণের জায়গা',en:'Tourist places'},
+};
+function divisionStats(){
+ const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),
+       unions=load('unions'),villages=load('villages'),tourist=load('tourist_places');
+ const distDiv={},upaDiv={},unionDiv={};
  for(const d of dists)distDiv[d.id]=d.division_id;
  for(const u of upas)upaDiv[u.id]=distDiv[u.district_id];
+ for(const u of unions)unionDiv[u.id]=upaDiv[u.upazila_id];
  const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
- const nDist=count(dists,d=>d.division_id),nUpa=count(upas,u=>distDiv[u.district_id]),
-       nUnion=count(unions,u=>upaDiv[u.upazila_id]);
- const rows=divs.map(d=>({d,t:rowTotals('divisions',d)||{}}))
-   .sort((a,b)=>(b.t.population||0)-(a.t.population||0));
- const total=rows.reduce((a,r)=>a+(r.t.population||0),0),max=rows[0].t.population||1;
- const pct=v=>{const x=v/total*100;return (isEn()?x.toFixed(1):bnNum(Math.round(x*10)/10))+'%';};
- const bars=rows.map(({d,t})=>`<div class="div-bar-row"><a href="/divisions/${d.id}${langQ()}">${esc(nm(d))}</a>`
-   +`<div class="div-bar"><span style="width:${Math.round((t.population||0)/max*100)}%"></span></div>`
-   +`<span class="div-bar-val">${bnNum(t.population||0)} (${pct(t.population||0)})</span></div>`).join('');
- const head=L('<tr><th>বিভাগ</th><th>জনসংখ্যা</th><th>অংশ</th><th>খানা</th><th>জেলা</th><th>উপজেলা</th><th>ইউনিয়ন</th></tr>',
-   '<tr><th>Division</th><th>Population</th><th>Share</th><th>Households</th><th>Districts</th><th>Upazilas</th><th>Unions</th></tr>');
- const body=rows.map(({d,t})=>`<tr><td><a href="/divisions/${d.id}${langQ()}">${esc(nm(d))}</a></td>`
-   +`<td>${bnNum(t.population||0)}</td><td>${pct(t.population||0)}</td><td>${bnNum(t.households||0)}</td>`
-   +`<td>${bnNum(nDist[d.id]||0)}</td><td>${bnNum(nUpa[d.id]||0)}</td><td>${bnNum(nUnion[d.id]||0)}</td></tr>`).join('');
- return `<h3>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h3>${boundaryMapHtml('home-divisions.svg')}<div class="div-bars">${bars}</div>`
-   +`<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ const n={districts:count(dists,d=>d.division_id),upazilas:count(upas,u=>distDiv[u.district_id]),
+   unions:count(unions,u=>upaDiv[u.upazila_id]),villages:count(villages,v=>unionDiv[v.union_id]),
+   tourist:count(tourist,t=>t.division_id)};
+ return divs.map(d=>{const t=rowTotals('divisions',d)||{};
+   return {d,population:t.population||0,households:t.households||0,
+     male:t.population_male||0,female:t.population_female||0,
+     districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,
+     unions:n.unions[d.id]||0,villages:n.villages[d.id]||0,tourist:n.tourist[d.id]||0};});
+}
+const SHADES=['#d9ead3','#a9d6a5','#6fbf73','#2e9e5b','#006a4e'];
+function analysisMapHtml(stats,metric){
+ try{
+  if(!mapCache['home-divisions.svg'])
+    mapCache['home-divisions.svg']=fs.readFileSync(path.join(__dirname,'..','data','maps','home-divisions.svg'),'utf8');
+  const vals=stats.map(r=>r[metric]).sort((a,b)=>a-b);
+  const byId={};for(const r of stats){
+    const rank=vals.filter(v=>v<r[metric]).length/Math.max(1,vals.length-1);
+    byId[r.d.id]=SHADES[Math.min(4,Math.floor(rank*5))];}
+  let svg=mapCache['home-divisions.svg'].replace(
+    /(<a href="\/divisions\/(\d+)"><path[^>]*fill=")[^"]*(")/g,
+    (m,pre,id,post)=>pre+(byId[id]||'#e8e8e8')+post);
+  if(isEn())svg=svg.replace(/href="(\/[^"]*)"/g,'href="$1?lang=en"');
+  return `<figure class="boundary-map">${svg}<figcaption>${L('রঙ','Shaded by')} ${esc(isEn()?METRICS[metric].en:METRICS[metric].bn)}${L(' অনুযায়ী। সীমানা: BBS / UN OCHA HDX (CC BY-IGO)','. Boundaries: BBS / UN OCHA HDX (CC BY-IGO)')}</figcaption></figure>`;
+ }catch(e){return '';}
+}
+function barChartHtml(stats,key,title){
+ const rows=[...stats].sort((a,b)=>b[key]-a[key]),max=rows[0][key]||1;
+ const total=rows.reduce((a,r)=>a+r[key],0);
+ const bars=rows.map(r=>`<div class="div-bar-row"><a href="/divisions/${r.d.id}${langQ()}">${esc(nm(r.d))}</a>`
+  +`<div class="div-bar"><span style="width:${Math.round(r[key]/max*100)}%"></span></div>`
+  +`<span class="div-bar-val">${bnNum(r[key])} (${isEn()?(r[key]/total*100).toFixed(1):bnNum(Math.round(r[key]/total*1000)/10)}%)</span></div>`).join('');
+ return `<h3>${esc(title)}</h3><div class="div-bars">${bars}</div>`;
+}
+function analysisHtml(metric){
+ if(!METRICS[metric])metric='population';
+ const stats=divisionStats();
+ const chips=Object.entries(METRICS).map(([k,m])=>
+   `<a class="chip${k===metric?' active':''}" href="/analysis?metric=${k}${isEn()?'&lang=en':''}">${esc(isEn()?m.en:m.bn)}</a>`).join(' ');
+ const head=L('<tr><th>বিভাগ</th><th>জনসংখ্যা</th><th>খানা</th><th>পুরুষ</th><th>নারী</th><th>জেলা</th><th>উপজেলা</th><th>ইউনিয়ন</th><th>গ্রাম</th><th>ভ্রমণের জায়গা</th></tr>',
+   '<tr><th>Division</th><th>Population</th><th>Households</th><th>Male</th><th>Female</th><th>Districts</th><th>Upazilas</th><th>Unions</th><th>Villages</th><th>Tourist places</th></tr>');
+ const body=[...stats].sort((a,b)=>b[metric]-a[metric]).map(r=>
+   `<tr><td><a href="/divisions/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
+   +[r.population,r.households,r.male,r.female,r.districts,r.upazilas,r.unions,r.villages,r.tourist]
+     .map(v=>`<td>${bnNum(v)}</td>`).join('')+'</tr>').join('');
+ return `<section class="seo-prerender"><h2>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h2>`
+   +`<p class="metric-chips">${chips}</p>`
+   +analysisMapHtml(stats,metric)
+   +barChartHtml(stats,metric,isEn()?METRICS[metric].en:METRICS[metric].bn)
+   +['population','households','villages','unions'].filter(k=>k!==metric)
+     .map(k=>barChartHtml(stats,k,isEn()?METRICS[k].en:METRICS[k].bn)).join('')
+   +`<h3>${L('তুলনা','Comparison')}</h3><div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`
+   +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
@@ -601,7 +648,14 @@ module.exports=async(req,res)=>{
  const cq=new URLSearchParams(url.searchParams);cq.delete('path');currentQuery=cq.toString();
  let out;
  try{
-  if(parts[0]==='sources'){
+  if(parts[0]==='analysis'){
+    out=render({title:L('বিশ্লেষণ — Bangladesh Geo','Analysis — Bangladesh Geo'),
+      description:L('বাংলাদেশের ৮ বিভাগের তুলনামূলক বিশ্লেষণ: মানচিত্র, জনসংখ্যা, খানা, গ্রাম ও ইউনিয়নের chart।',
+        'Comparative analysis of the 8 divisions of Bangladesh: map and charts of population, households, villages and unions.'),
+      canonical:SITE+'/analysis',tab:'analysis',
+      jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L('বিশ্লেষণ','Analysis'),url:SITE+'/analysis',inLanguage:currentLang}},
+      analysisHtml(q.metric));
+  }else if(parts[0]==='sources'){
     out=render({title:L('তথ্যসূত্র — Bangladesh Geo','Sources — Bangladesh Geo'),
       description:L('Bangladesh Geo-র তথ্য কোথা থেকে সংগ্রহ করা হয়েছে: BBS জনশুমারি ২০২২, জিওকোড ২০১৭, GIS, ইউনিয়ন পরিষদের সাইট, উইকিপিডিয়া, পোস্টকোড ও গণকবরের সূত্র।',
         'Where Bangladesh Geo data was collected from: BBS Census 2022, geocode 2017, GIS, Union Parishad sites, Wikipedia, postcode and mass grave sources.'),
@@ -785,7 +839,7 @@ module.exports=async(req,res)=>{
       canonical:SITE+'/'},
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
       +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
-      +TRE+divisionAnalysisHtml()+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
+      +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
