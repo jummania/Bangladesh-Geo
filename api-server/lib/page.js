@@ -230,6 +230,31 @@ function detailBoundaryMap(table,row){
  if(table==='districts')return boundaryMapHtml(`district-${row.id}-upazilas.svg`);
  return '';
 }
+
+// Divisional analysis/compare (home): population bars + compare table.
+function divisionAnalysisHtml(){
+ const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),unions=load('unions');
+ const distDiv={},upaDiv={};
+ for(const d of dists)distDiv[d.id]=d.division_id;
+ for(const u of upas)upaDiv[u.id]=distDiv[u.district_id];
+ const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
+ const nDist=count(dists,d=>d.division_id),nUpa=count(upas,u=>distDiv[u.district_id]),
+       nUnion=count(unions,u=>upaDiv[u.upazila_id]);
+ const rows=divs.map(d=>({d,t:rowTotals('divisions',d)||{}}))
+   .sort((a,b)=>(b.t.population||0)-(a.t.population||0));
+ const total=rows.reduce((a,r)=>a+(r.t.population||0),0),max=rows[0].t.population||1;
+ const pct=v=>{const x=v/total*100;return (isEn()?x.toFixed(1):bnNum(Math.round(x*10)/10))+'%';};
+ const bars=rows.map(({d,t})=>`<div class="div-bar-row"><a href="/divisions/${d.id}${langQ()}">${esc(nm(d))}</a>`
+   +`<div class="div-bar"><span style="width:${Math.round((t.population||0)/max*100)}%"></span></div>`
+   +`<span class="div-bar-val">${bnNum(t.population||0)} (${pct(t.population||0)})</span></div>`).join('');
+ const head=L('<tr><th>বিভাগ</th><th>জনসংখ্যা</th><th>অংশ</th><th>খানা</th><th>জেলা</th><th>উপজেলা</th><th>ইউনিয়ন</th></tr>',
+   '<tr><th>Division</th><th>Population</th><th>Share</th><th>Households</th><th>Districts</th><th>Upazilas</th><th>Unions</th></tr>');
+ const body=rows.map(({d,t})=>`<tr><td><a href="/divisions/${d.id}${langQ()}">${esc(nm(d))}</a></td>`
+   +`<td>${bnNum(t.population||0)}</td><td>${pct(t.population||0)}</td><td>${bnNum(t.households||0)}</td>`
+   +`<td>${bnNum(nDist[d.id]||0)}</td><td>${bnNum(nUpa[d.id]||0)}</td><td>${bnNum(nUnion[d.id]||0)}</td></tr>`).join('');
+ return `<h3>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h3><div class="div-bars">${bars}</div>`
+   +`<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+}
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts){
@@ -747,7 +772,6 @@ module.exports=async(req,res)=>{
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
-        +detailBoundaryMap(table,row)
         +relatedHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
@@ -759,7 +783,7 @@ module.exports=async(req,res)=>{
       description:L('Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
-      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${boundaryMapHtml('home-divisions.svg')}${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
+      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${boundaryMapHtml('home-divisions.svg')}${divisionAnalysisHtml()}${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
       +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
       +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }

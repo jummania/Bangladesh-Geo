@@ -232,3 +232,11 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .boundary-map{margin:16px auto;max-width:520px;text-align:center}
 .boundary-map svg{width:100%;height:auto;display:block}
 .boundary-map figcaption{font-size:13px;color:#5b6b62;margin-top:6px}
+
+.div-bars{margin:12px 0}
+.div-bar-row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.div-bar-row>a{flex:0 0 92px;text-align:right}
+.div-bar{flex:1;background:#eef3ef;border-radius:4px;height:16px;overflow:hidden}
+.div-bar span{display:block;height:100%;background:#2e9e5b}
+.div-bar-val{flex:0 0 auto;color:#33463a}
+.boundary-map text{letter-spacing:0}
