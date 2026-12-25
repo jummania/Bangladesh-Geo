@@ -213,47 +213,129 @@ function detailMapPlaceholder(row,chain){
   +'></div>';
 }
 
-// Analysis page (/analysis): divisional comparison, table only.
-function divisionStats(){
+// Analysis page (/analysis): comparison tables only, all dynamic.
+function areaStats(level){
  const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),
-       unions=load('unions'),villages=load('villages'),tourist=load('tourist_places');
- const distDiv={},upaDiv={},unionDiv={};
+       unions=load('unions'),villages=load('villages'),tourist=load('tourist_places'),
+       graves=load('mass_graves'),thanas=load('thanas'),postcodes=load('postcodes');
+ const distDiv={},upaDist={},unionUpa={};
  for(const d of dists)distDiv[d.id]=d.division_id;
- for(const u of upas)upaDiv[u.id]=distDiv[u.district_id];
- for(const u of unions)unionDiv[u.id]=upaDiv[u.upazila_id];
+ for(const u of upas)upaDist[u.id]=u.district_id;
+ for(const u of unions)unionUpa[u.id]=u.upazila_id;
+ const upaDiv=id=>distDiv[upaDist[id]],unionDiv=id=>upaDiv(unionUpa[id]);
+ const keyOf={
+  division:{district:d=>d.division_id,upazila:u=>distDiv[u.district_id],union:u=>upaDiv(u.upazila_id),
+    village:v=>unionDiv(v.union_id),tourist:t=>t.division_id,grave:g=>g.division_id,
+    thana:t=>distDiv[t.district_id],postcode:t=>distDiv[t.district_id]},
+  district:{district:d=>d.id,upazila:u=>u.district_id,union:u=>upaDist[u.upazila_id],
+    village:v=>upaDist[unionUpa[v.union_id]],tourist:t=>t.district_id,grave:g=>g.district_id,
+    thana:t=>t.district_id,postcode:t=>t.district_id}}[level];
  const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
- const n={districts:count(dists,d=>d.division_id),upazilas:count(upas,u=>distDiv[u.district_id]),
-   unions:count(unions,u=>upaDiv[u.upazila_id]),villages:count(villages,v=>unionDiv[v.union_id]),
-   tourist:count(tourist,t=>t.division_id)};
- return divs.map(d=>{const t=rowTotals('divisions',d)||{};
-   return {d,population:t.population||0,households:t.households||0,
-     male:t.population_male||0,female:t.population_female||0,
-     districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,
-     unions:n.unions[d.id]||0,villages:n.villages[d.id]||0,tourist:n.tourist[d.id]||0};});
+ const n={districts:count(dists,keyOf.district),upazilas:count(upas,keyOf.upazila),
+   unions:count(unions,keyOf.union),villages:count(villages,keyOf.village),
+   tourist:count(tourist,keyOf.tourist),graves:count(graves,keyOf.grave),
+   thanas:count(thanas,keyOf.thana),postcodes:count(postcodes,keyOf.postcode)};
+ const rows=level==='division'?divs:dists;
+ const table=level==='division'?'divisions':'districts';
+ return rows.map(d=>{const t=rowTotals(table,d)||{};
+   const pop=t.population||0,hh=t.households||0;
+   return {d,population:pop,households:hh,male:t.population_male||0,female:t.population_female||0,
+     districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
+     villages:n.villages[d.id]||0,tourist:n.tourist[d.id]||0,graves:n.graves[d.id]||0,
+     thanas:n.thanas[d.id]||0,postcodes:n.postcodes[d.id]||0,
+     avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
+     villagesPerUnion:n.unions[d.id]?(n.villages[d.id]||0)/n.unions[d.id]:0};});
 }
-function analysisHtml(sortKey){
- const cols=[['population','জনসংখ্যা','Population'],['share','অংশ','Share'],
-  ['households','খানা','Households'],['male','পুরুষ','Male'],['female','নারী','Female'],
-  ['districts','জেলা','Districts'],['upazilas','উপজেলা','Upazilas'],
-  ['unions','ইউনিয়ন','Unions'],['villages','গ্রাম','Villages'],['tourist','ভ্রমণের জায়গা','Tourist places']];
- const stats=divisionStats();
+function compareTable(stats,cols,sortKey,param,linkTable){
  const total=stats.reduce((a,r)=>a+r.population,0);
- for(const r of stats)r.share=r.population/total*100;
+ for(const r of stats)r.share=total?r.population/total*100:0;
  if(!cols.some(c=>c[0]===sortKey))sortKey='population';
- stats.sort((a,b)=>b[sortKey]-a[sortKey]);
- const head='<tr><th>'+L('বিভাগ','Division')+'</th>'+cols.map(([k,bn,en])=>
-   `<th><a href="/analysis?sort=${k}${isEn()?'&lang=en':''}">${esc(isEn()?en:bn)}</a></th>`).join('')+'</tr>';
- const body=stats.map(r=>`<tr><td><a href="/divisions/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
-   +cols.map(([k])=>`<td>${k==='share'?(isEn()?r.share.toFixed(1):bnNum(Math.round(r.share*10)/10))+'%':bnNum(r[k])}</td>`).join('')+'</tr>').join('');
- return `<section class="seo-prerender"><h2>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h2>`
-   +`<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`
+ const rows=[...stats].sort((a,b)=>b[sortKey]-a[sortKey]);
+ const dec=k=>['share','avgHousehold','sexRatio','villagesPerUnion'].includes(k);
+ const fmt=(k,v)=>dec(k)?(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10))+(k==='share'?'%':''):bnNum(v);
+ const head='<tr><th>#</th><th>'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>
+   `<th><a href="/analysis?${param}=${k}${isEn()?'&lang=en':''}">${esc(isEn()?en:bn)}</a></th>`).join('')+'</tr>';
+ const body=rows.map((r,i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
+   +cols.map(([k])=>`<td>${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
+ return `<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+}
+function extremesHtml(){
+ const dists=areaStats('district');
+ const byPop=[...dists].sort((a,b)=>b.population-a.population);
+ const upas=load('upazilas').map(u=>({d:u,population:(rowTotals('upazilas',u)||{}).population||0}))
+   .sort((a,b)=>b.population-a.population);
+ const vils=load('villages').filter(v=>v.population!=null)
+   .sort((a,b)=>b.population-a.population);
+ const oldest=(rows)=>rows.filter(r=>r.formed_year).sort((a,b)=>a.formed_year-b.formed_year)[0];
+ const unionVillages={};for(const v of load('villages'))unionVillages[v.union_id]=(unionVillages[v.union_id]||0)+1;
+ const topUnion=load('unions').map(u=>({d:u,n:unionVillages[u.id]||0})).sort((a,b)=>b.n-a.n)[0];
+ const topGraves=[...dists].sort((a,b)=>b.graves-a.graves)[0];
+ const link=(t,r)=>`<a href="/${t}/${r.id}${langQ()}">${esc(nm(r))}</a>`;
+ const rows=[
+  [L('সবচেয়ে জনবহুল জেলা','Most populous district'),link('districts',byPop[0].d),bnNum(byPop[0].population)],
+  [L('সবচেয়ে কম জনসংখ্যার জেলা','Least populous district'),link('districts',byPop[byPop.length-1].d),bnNum(byPop[byPop.length-1].population)],
+  [L('সবচেয়ে জনবহুল উপজেলা','Most populous upazila'),link('upazilas',upas[0].d),bnNum(upas[0].population)],
+  [L('সবচেয়ে বড় গ্রাম','Largest village'),link('villages',vils[0]),bnNum(vils[0].population)],
+  [L('সবচেয়ে পুরনো জেলা','Oldest district'),link('districts',oldest(load('districts'))),bnYear(oldest(load('districts')).formed_year)],
+  [L('সবচেয়ে পুরনো উপজেলা','Oldest upazila'),link('upazilas',oldest(upas.map(u=>u.d))),bnYear(oldest(upas.map(u=>u.d)).formed_year)],
+  [L('সবচেয়ে বেশি গ্রামের ইউনিয়ন','Union with most villages'),link('unions',topUnion.d),bnNum(topUnion.n)],
+  [L('সবচেয়ে বেশি গণকবরের জেলা','District with most mass graves'),link('districts',topGraves.d),bnNum(topGraves.graves)],
+ ];
+ return `<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
+  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('বিষয়','Item')}</th><th>${L('নাম','Name')}</th><th>${L('মান','Value')}</th></tr></thead><tbody>`
+  +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')
+  +'</tbody></table></div>';
+}
+function commonNamesHtml(){
+ const counts={},districtsOf={};
+ const unionUpa={},upaDist={};
+ for(const u of load('upazilas'))upaDist[u.id]=u.district_id;
+ for(const u of load('unions'))unionUpa[u.id]=u.upazila_id;
+ for(const v of load('villages')){
+   const name=(v.name_bn||'').trim();if(!name)continue;
+   counts[name]=(counts[name]||0)+1;
+   (districtsOf[name]=districtsOf[name]||new Set()).add(upaDist[unionUpa[v.union_id]]);
+ }
+ const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
+ return `<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
+  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>#</th><th>${L('গ্রামের নাম','Village name')}</th><th>${L('কয়টা গ্রাম','Villages')}</th><th>${L('কয়টা জেলায়','Districts')}</th></tr></thead><tbody>`
+  +top.map(([name,n],i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}">${esc(name)}</a></td><td>${bnNum(n)}</td><td>${bnNum(districtsOf[name].size)}</td></tr>`).join('')
+  +'</tbody></table></div>';
+}
+function formedDecadeHtml(){
+ const decades={};
+ const add=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
+   const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{})[key]=((decades[d]||{})[key]||0)+1;}};
+ add(load('districts'),'districts');add(load('upazilas'),'upazilas');add(load('unions'),'unions');
+ const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
+ return `<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`
+  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('দশক','Decade')}</th><th>${L('জেলা','Districts')}</th><th>${L('উপজেলা','Upazilas')}</th><th>${L('ইউনিয়ন','Unions')}</th></tr></thead><tbody>`
+  +rows.map(d=>`<tr><td>${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td>${bnNum(decades[d].districts||0)}</td><td>${bnNum(decades[d].upazilas||0)}</td><td>${bnNum(decades[d].unions||0)}</td></tr>`).join('')
+  +'</tbody></table></div>';
+}
+function analysisHtml(q){
+ const divCols=[['population','জনসংখ্যা','Population'],['share','অংশ','Share'],
+  ['households','খানা','Households'],['avgHousehold','গড় খানার আকার','Avg household size'],
+  ['sexRatio','নারী (প্রতি ১০০ পুরুষে)','Females per 100 males'],
+  ['districts','জেলা','Districts'],['upazilas','উপজেলা','Upazilas'],
+  ['unions','ইউনিয়ন','Unions'],['villages','গ্রাম','Villages'],
+  ['villagesPerUnion','প্রতি ইউনিয়নে গ্রাম','Villages per union'],
+  ['graves','গণকবর','Mass graves'],['thanas','থানা','Thanas'],
+  ['postcodes','পোস্টকোড','Postcodes'],['tourist','ভ্রমণের জায়গা','Tourist places']];
+ const distCols=divCols.filter(c=>c[0]!=='districts');
+ return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
+   +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')
+   +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')
+   +extremesHtml()+commonNamesHtml()+formedDecadeHtml()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts){
  const items=[];
- const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
+ const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','অবস্থান':'Rank','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
  const add=(label,value)=>{if(value!=null&&value!=='')items.push([isEn()?(LABEL_EN[label]||label):label,esc(value)]);};
  const addHtml=(label,html)=>{if(html)items.push([isEn()?(LABEL_EN[label]||label):label,html]);};
  const agg=row.population==null?rowTotals(table,row):null;
@@ -273,6 +355,17 @@ function detailFacts(table,row,extraCounts){
  if(pop&&pop.population_female!=null)addHtml('নারী',`${bnNum(pop.population_female)} ${L('জন','people')}${pct(pop.population_female)}`);
  if(pop&&pop.population_hijra!=null)addHtml('হিজড়া',`${bnNum(pop.population_hijra)} ${L('জন','people')}${pct(pop.population_hijra)}`);
  if(pop&&pop.households!=null)add('খানা',isEn()?bnNum(pop.households):`${bnNum(pop.households)}টি`);
+ if(pop&&pop.population>0&&['divisions','districts','upazilas','unions','villages'].includes(table)){
+   const rows=load(TABLES[table].file);
+   let rank=1,country=0;
+   for(const r of rows){const t=r.population!=null?r:rowTotals(table,r);
+     if(t&&t.population!=null){country+=table==='villages'?0:t.population;
+       if(t.population>pop.population)rank++;}}
+   if(table==='villages')country=165158616;
+   const share=country?pop.population/country*100:0;
+   add('অবস্থান',L(`জনসংখ্যায় ${bnNum(rows.length)}টির মধ্যে ${bnNum(rank)} নম্বর, দেশের ${bnNum(Math.round(share*100)/100)}%`,
+     `rank ${bnNum(rank)} of ${bnNum(rows.length)} by population, ${share.toFixed(2)}% of the country`));
+ }
  if(row.postcode)add('পোস্টকোড',row.postcode);
  if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
  if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
@@ -601,7 +694,7 @@ module.exports=async(req,res)=>{
         'Comparative analysis table of the 8 divisions of Bangladesh: population, households, districts, upazilas, unions and villages.'),
       canonical:SITE+'/analysis',tab:'analysis',
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L('বিশ্লেষণ','Analysis'),url:SITE+'/analysis',inLanguage:currentLang}},
-      analysisHtml(q.sort));
+      analysisHtml(q));
   }else if(parts[0]==='sources'){
     out=render({title:L('তথ্যসূত্র — Bangladesh Geo','Sources — Bangladesh Geo'),
       description:L('Bangladesh Geo-র তথ্য কোথা থেকে সংগ্রহ করা হয়েছে: BBS জনশুমারি ২০২২, জিওকোড ২০১৭, GIS, ইউনিয়ন পরিষদের সাইট, উইকিপিডিয়া, পোস্টকোড ও গণকবরের সূত্র।',
