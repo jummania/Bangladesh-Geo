@@ -177,8 +177,8 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 /* Prev/Next pagination below lists */
 .pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 6px;flex-wrap:nowrap}
 .pager>*{white-space:nowrap}
-.pager-btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:10px 26px;
-  font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.pager-btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:7px 18px;
+  font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
 .pager-btn:hover:not(:disabled){background:var(--green2)}
 .pager-btn:disabled{background:#c9d8cf;color:#7d8f85;cursor:default}
 .pager-info{color:var(--muted);font-weight:600}
@@ -208,11 +208,11 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .list-filter{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
 .list-filter input[type=search]{flex:1;min-width:200px;padding:10px 14px;border:1.5px solid var(--line);border-radius:999px;font-family:inherit;font-size:16px}
 .list-filter button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:10px 24px;font-weight:700;cursor:pointer;font-family:inherit}
-.pager a{background:var(--green);color:#fff!important;border-radius:999px;padding:10px 26px;font-weight:700}
+.pager a{background:var(--green);color:#fff!important;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:700}
 .pager a:hover{background:var(--green2);text-decoration:none}
-.pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:10px 26px;font-weight:700}
+.pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:700}
 @media(max-width:560px){.seo-prerender{padding:16px}.facts-table th[scope=row]{width:120px;white-space:normal}
-.pager{gap:8px}.pager a,.pager span[aria-disabled],.pager-btn{padding:8px 14px;font-size:14px}.pager>span{font-size:14px}}
+.pager{gap:8px}.pager a,.pager span[aria-disabled],.pager-btn{padding:6px 12px;font-size:13px}.pager>span{font-size:13px}}
 .fact-pct{color:var(--muted);font-size:14px}
 .facts-table td{font-variant-numeric:tabular-nums}
 
