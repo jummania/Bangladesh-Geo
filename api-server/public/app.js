@@ -25,7 +25,7 @@ const I18N = {
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
-    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"← আগের", next:"পরের →", page:"পৃষ্ঠা", massgravesTitle:"গণকবর ও বধ্যভূমি",
+    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"← পূর্ববর্তী", next:"পরবর্তী →", page:"পৃষ্ঠা", massgravesTitle:"গণকবর ও বধ্যভূমি",
     footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
@@ -245,7 +245,7 @@ function appendRows(grid, html, table=null) {
 }
 /* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
 function pagerHTML(pg) {
-  if (!pg || pg.totalPages < 2) return "";
+  if (!pg) return "";
   return `<nav class="pager" aria-label="${t("page")}">
     <button type="button" class="pager-btn" data-pager="prev" ${pg.hasPrevious ? "" : "disabled"}>${t("prev")}</button>
     <span class="pager-info">${t("page")} ${num(pg.currentPage)} / ${num(pg.totalPages)}</span>
@@ -840,7 +840,7 @@ function spaUpdateRoute(url){
   const si = $("searchInput");
   if(si && segs[0] === "search") si.value = currentSearch;
 }
-async function spaNavigate(url, push = true){
+async function spaNavigate(url, push = true, regionName = null){
   const target = new URL(url, location.origin);
   const path = target.pathname + target.search;
   if(push && path === location.pathname + location.search) return;
@@ -855,17 +855,20 @@ async function spaNavigate(url, push = true){
     // fragment (?fragment=table), not the full HTML. Everything else —
     // hero, detail facts, the embedded map iframe — stays untouched,
     // so the map does not reload.
-    const existingRegion = main && main.querySelector(".table-region");
+    const existingRegion = main && (regionName
+      ? main.querySelector(`.table-region[data-region="${regionName}"]`)
+      : main.querySelector(".table-region"));
     if(target.pathname === location.pathname && existingRegion){
-      const fragPath = path + (target.search ? "&" : "?") + "fragment=table";
-      let frag = spaCache.get("frag:" + path);
+      const fragPath = path + (target.search ? "&" : "?") + "fragment=table"
+        + (regionName ? "&region=" + encodeURIComponent(regionName) : "");
+      let frag = spaCache.get("frag:" + (regionName || "") + ":" + path);
       if(!frag){
         const res = await fetch(fragPath, { headers: { "Accept": "text/html" },
           signal: spaAbort ? spaAbort.signal : undefined });
         if(res.ok){
           frag = await res.text();
           if(spaCache.size >= 30) spaCache.delete(spaCache.keys().next().value);
-          spaCache.set("frag:" + path, frag);
+          spaCache.set("frag:" + (regionName || "") + ":" + path, frag);
         }
       }
       if(seq !== spaSeq) return;
@@ -957,7 +960,8 @@ document.addEventListener("click", e => {
   if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api") return;
   if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
   e.preventDefault(); e.stopPropagation();
-  spaNavigate(url.pathname + url.search);
+  const regionEl = a.closest && a.closest(".table-region");
+  spaNavigate(url.pathname + url.search, true, regionEl ? regionEl.dataset.region : null);
 }, true);
 document.addEventListener("submit", e => {
   const form = e.target;
