@@ -216,9 +216,58 @@ module.exports=async(req,res)=>{
  const q=Object.fromEntries(url.searchParams);
  if(parts.length===0){
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
-     endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর']),
+     endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
      counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':2768,postcodes:1349,thanas:638,'tourist-places':2175}});
+ }
+
+ if(parts[0]==='analysis'){
+   const T=totals();
+   const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
+     villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),
+     thanas=load('thanas'),postcodes=load('postcodes');
+   const distDiv={},upaDist={},unionUpa={};
+   for(const d of dists)distDiv[d.id]=d.division_id;
+   for(const u of upas)upaDist[u.id]=u.district_id;
+   for(const u of unions)unionUpa[u.id]=u.upazila_id;
+   const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
+   const stats=(level)=>{
+     const K=level==='divisions'
+       ?{district:d=>d.division_id,upazila:u=>distDiv[u.district_id],union:u=>distDiv[upaDist[u.upazila_id]],
+         village:v=>distDiv[upaDist[unionUpa[v.union_id]]],tourist:t=>t.division_id,grave:g=>g.division_id,
+         thana:t=>distDiv[t.district_id],postcode:t=>distDiv[t.district_id]}
+       :{district:d=>d.id,upazila:u=>u.district_id,union:u=>upaDist[u.upazila_id],
+         village:v=>upaDist[unionUpa[v.union_id]],tourist:t=>t.district_id,grave:g=>g.district_id,
+         thana:t=>t.district_id,postcode:t=>t.district_id};
+     const n={districts:count(dists,K.district),upazilas:count(upas,K.upazila),unions:count(unions,K.union),
+       villages:count(villages,K.village),tourist_places:count(tourist,K.tourist),
+       mass_graves:count(graves,K.grave),thanas:count(thanas,K.thana),postcodes:count(postcodes,K.postcode)};
+     const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
+       const pop=t.population_total||0,hh=t.households_total||0;
+       return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
+         population_male:t.population_male_total||0,population_female:t.population_female_total||0,
+         districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
+         villages:n.villages[d.id]||0,mass_graves:n.mass_graves[d.id]||0,thanas:n.thanas[d.id]||0,
+         postcodes:n.postcodes[d.id]||0,tourist_places:n.tourist_places[d.id]||0,
+         avg_household_size:hh?+(pop/hh).toFixed(2):null,
+         females_per_100_males:t.population_male_total?+(t.population_female_total/t.population_male_total*100).toFixed(1):null,
+         villages_per_union:n.unions[d.id]?+((n.villages[d.id]||0)/n.unions[d.id]).toFixed(1):null};});
+     const total=rows.reduce((a,r)=>a+r.population,0);
+     for(const r of rows)r.population_share_percent=total?+(r.population/total*100).toFixed(2):0;
+     return rows.sort((a,b)=>b.population-a.population);
+   };
+   const names={},nameDistricts={};
+   for(const v of villages){const name=(v.name_bn||'').trim();if(!name)continue;
+     names[name]=(names[name]||0)+1;
+     (nameDistricts[name]=nameDistricts[name]||new Set()).add(upaDist[unionUpa[v.union_id]]);}
+   const common_village_names=Object.entries(names).sort((a,b)=>b[1]-a[1]).slice(0,20)
+     .map(([name,count])=>({name_bn:name,villages:count,districts:nameDistricts[name].size}));
+   const decades={};
+   const addDecade=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
+     const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{decade:d,districts:0,upazilas:0,unions:0})[key]++;}};
+   addDecade(dists,'districts');addDecade(upas,'upazilas');addDecade(unions,'unions');
+   return send(res,200,{data:{divisions:stats('divisions'),districts:stats('districts'),
+     common_village_names,formed_by_decade:Object.values(decades).sort((a,b)=>a.decade-b.decade)}});
  }
  if(parts[0]==='search'){
    const term=norm(q.q);
