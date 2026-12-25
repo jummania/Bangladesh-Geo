@@ -86,9 +86,9 @@ No authentication is required and CORS is open. List responses use a consistent 
   "data": [],
   "pagination": {
     "currentPage": 1,
-    "perPage": 25,
+    "perPage": 10,
     "total": 90049,
-    "totalPages": 3602,
+    "totalPages": 9005,
     "previousPage": null,
     "nextPage": 2,
     "hasPrevious": false,
@@ -98,7 +98,7 @@ No authentication is required and CORS is open. List responses use a consistent 
 }
 ```
 
-All list endpoints accept `page` and `perPage` for pagination (default `page=1`, `perPage=25`; `perPage` can be set to any value from a minimum of `5` to a maximum of `100`, for example `?page=2&perPage=50`). The website lists use the same default of 25 rows per page and the same `perPage` parameter. The legacy `limit` and `offset` parameters are still accepted and map to `perPage` and `offset`. Search responses add `total`, `counts_by_table` and `q` alongside `data` and `pagination`.
+All list endpoints accept `page` and `perPage` for pagination (default `page=1`, `perPage=10`; `perPage` can be set to any value from a minimum of `5` to a maximum of `100`, for example `?page=2&perPage=50`). The website lists use the same default of 10 rows per page and the same `perPage` parameter. The legacy `limit` and `offset` parameters are still accepted and map to `perPage` and `offset`. Search responses add `total`, `counts_by_table` and `q` alongside `data` and `pagination`.
 
 The website URL structure mirrors the API: removing `/api` from an API URL opens the same data in the UI, and adding `/api` to a website URL returns the same data as JSON. For example, `/villages?union_id=2969` in the browser and `GET /api/villages?union_id=2969` as JSON; likewise `/villages/8191`, `/thanas?district_id=3` and `/search?q=গুলশান`.
 

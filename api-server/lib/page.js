@@ -332,8 +332,8 @@ function render(meta,prerender,status){
  return {html,status:status||200};
 }
 function pageInfo(q,total,pageParam){
- // 25 per page by default; ?perPage= adjusts it, minimum 5, maximum 100.
- const perPage=Math.min(100,Math.max(5,parseInt(q.perPage,10)||25));
+ // 10 per page by default; ?perPage= adjusts it, minimum 5, maximum 100.
+ const perPage=Math.min(100,Math.max(5,parseInt(q.perPage,10)||10));
  const totalPages=Math.max(1,Math.ceil(total/perPage));
  const page=Math.min(totalPages,Math.max(1,parseInt(q[pageParam||'page'],10)||1));
  return {page,perPage,totalPages,offset:(page-1)*perPage};
@@ -343,7 +343,7 @@ function pagerHtml(basePath,params,pg,pageParam){
  const pp=pageParam||'page';
  const href=p=>{const u=new URLSearchParams(params);
    if(p>1)u.set(pp,p);else u.delete(pp);
-   if(pg.perPage!==25)u.set('perPage',pg.perPage);else u.delete('perPage');
+   if(pg.perPage!==10)u.set('perPage',pg.perPage);else u.delete('perPage');
    const s=u.toString();return basePath+(s?'?'+s:'');};
  const prevLabel=L('পূর্ববর্তী','Previous'),nextLabel=L('পরবর্তী','Next');
  const prev=pg.page>1?`<a href="${esc(href(pg.page-1))}" rel="prev">${prevLabel}</a>`:`<span aria-disabled="true">${prevLabel}</span>`;
@@ -637,7 +637,7 @@ module.exports=async(req,res)=>{
     const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
     const canonParams=new URLSearchParams({...filterParams,...sortParams});
     if(pg.page>1)canonParams.set('page',pg.page);
-    if(pg.perPage!==25)canonParams.set('perPage',pg.perPage);
+    if(pg.perPage!==10)canonParams.set('perPage',pg.perPage);
     const canonQuery=canonParams.toString();
     const jsonld={'@context':'https://schema.org','@graph':[
       {'@type':'BreadcrumbList',itemListElement:[

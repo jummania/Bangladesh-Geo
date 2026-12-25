@@ -18,7 +18,7 @@ function exitUnified(){
   prerenderEl = null;
 }
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
-const PAGE = 25; // matches API default perPage (min 5, max 100)
+const PAGE = 10; // matches API default perPage (min 5, max 100)
 
 const I18N = {
   bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
