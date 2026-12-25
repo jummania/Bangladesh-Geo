@@ -212,6 +212,24 @@ function detailMapPlaceholder(row,chain){
   +(par?` data-approx="1" data-approx-name="${esc(nm(par.row))}" data-approx-href="/${par.table}/${par.row.id}${langQ()}"`:'')
   +'></div>';
 }
+
+// Boundary choropleth: simplified SVG maps generated from HDX COD-AB
+// (BBS via UN OCHA, CC BY-IGO) by scripts/generate-boundary-maps.py.
+// Only the SVG files live in git, not the original GeoJSON.
+const mapCache={};
+function boundaryMapHtml(file){
+ try{
+  if(!mapCache[file])mapCache[file]=fs.readFileSync(path.join(__dirname,'..','data','maps',file),'utf8');
+  let svg=mapCache[file];
+  if(isEn())svg=svg.replace(/href="(\/[^"]*)"/g,'href="$1?lang=en"');
+  return `<figure class="boundary-map">${svg}<figcaption>${L('রঙ জনসংখ্যা অনুযায়ী। সীমানা: BBS / UN OCHA HDX (CC BY-IGO)','Shaded by population. Boundaries: BBS / UN OCHA HDX (CC BY-IGO)')}</figcaption></figure>`;
+ }catch(e){return '';}
+}
+function detailBoundaryMap(table,row){
+ if(table==='divisions')return boundaryMapHtml(`division-${row.id}-districts.svg`);
+ if(table==='districts')return boundaryMapHtml(`district-${row.id}-upazilas.svg`);
+ return '';
+}
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts){
@@ -729,6 +747,7 @@ module.exports=async(req,res)=>{
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
+        +detailBoundaryMap(table,row)
         +relatedHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
@@ -740,7 +759,7 @@ module.exports=async(req,res)=>{
       description:L('Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
-      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
+      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${boundaryMapHtml('home-divisions.svg')}${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
       +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
       +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
