@@ -25,7 +25,7 @@ const I18N = {
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
-    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"← পূর্ববর্তী", next:"পরবর্তী →", page:"পৃষ্ঠা", massgravesTitle:"গণকবর ও বধ্যভূমি",
+    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"পূর্ববর্তী", next:"পরবর্তী", page:"পৃষ্ঠা", massgravesTitle:"গণকবর ও বধ্যভূমি",
     footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
@@ -41,7 +41,7 @@ const I18N = {
     eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
-    filterPh:"Search this list…", loadMore:"Load more", prev:"← Previous", next:"Next →", page:"Page", massgravesTitle:"Mass Graves & Killing Fields",
+    filterPh:"Search this list…", loadMore:"Load more", prev:"Previous", next:"Next", page:"Page", massgravesTitle:"Mass Graves & Killing Fields",
     footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
@@ -247,7 +247,7 @@ function appendRows(grid, html, table=null) {
 }
 /* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
 function pagerHTML(pg) {
-  if (!pg) return "";
+  if (!pg || pg.totalPages < 2) return "";
   return `<nav class="pager" aria-label="${t("page")}">
     <button type="button" class="pager-btn" data-pager="prev" ${pg.hasPrevious ? "" : "disabled"}>${t("prev")}</button>
     <span class="pager-info">${t("page")} ${num(pg.currentPage)} / ${num(pg.totalPages)}</span>
@@ -879,7 +879,23 @@ async function spaNavigate(url, push = true, regionName = null){
         const region = fdoc.querySelector(".table-region");
         if(region){
           const scrollY = window.scrollY;
-          existingRegion.replaceWith(document.importNode(region, true));
+          const newRegion = document.importNode(region, true);
+          existingRegion.replaceWith(newRegion);
+          // Other tables' pager/sort links were rendered before this
+          // change; apply the URL param diff to them so their state
+          // (e.g. another table's page) is not lost on the next click.
+          const oldP = new URLSearchParams(location.search);
+          const newP = target.searchParams;
+          const changed = [...new Set([...oldP.keys(), ...newP.keys()])]
+            .filter(k => oldP.get(k) !== newP.get(k));
+          if(changed.length) main.querySelectorAll("a[href]").forEach(link => {
+            if(newRegion.contains(link)) return;
+            const u = new URL(link.getAttribute("href"), location.origin);
+            if(u.origin !== location.origin || u.pathname !== target.pathname) return;
+            changed.forEach(k => { const v = newP.get(k);
+              if(v === null) u.searchParams.delete(k); else u.searchParams.set(k, v); });
+            link.setAttribute("href", u.pathname + u.search);
+          });
           spaUpdateRoute(path);
           if(push) history.pushState({ spa: true }, "", path);
           if(target.pathname === "/search")

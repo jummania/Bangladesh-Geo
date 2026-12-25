@@ -339,12 +339,13 @@ function pageInfo(q,total,pageParam){
  return {page,perPage,totalPages,offset:(page-1)*perPage};
 }
 function pagerHtml(basePath,params,pg,pageParam){
+ if(pg.totalPages<=1)return ''; // one page: no disabled buttons to click
  const pp=pageParam||'page';
  const href=p=>{const u=new URLSearchParams(params);
    if(p>1)u.set(pp,p);else u.delete(pp);
    if(pg.perPage!==25)u.set('perPage',pg.perPage);else u.delete('perPage');
    const s=u.toString();return basePath+(s?'?'+s:'');};
- const prevLabel=L('← পূর্ববর্তী','← Previous'),nextLabel=L('পরবর্তী →','Next →');
+ const prevLabel=L('পূর্ববর্তী','Previous'),nextLabel=L('পরবর্তী','Next');
  const prev=pg.page>1?`<a href="${esc(href(pg.page-1))}" rel="prev">${prevLabel}</a>`:`<span aria-disabled="true">${prevLabel}</span>`;
  const next=pg.page<pg.totalPages?`<a href="${esc(href(pg.page+1))}" rel="next">${nextLabel}</a>`:`<span aria-disabled="true">${nextLabel}</span>`;
  return `<nav class="pager" aria-label="${L('পৃষ্ঠা','Page')}">${prev} <span>${L('পৃষ্ঠা','Page')} ${bnNum(pg.page)} / ${bnNum(pg.totalPages)}</span> ${next}</nav>`;
