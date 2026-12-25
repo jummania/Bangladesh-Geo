@@ -13,7 +13,10 @@
 <url><loc>https://geo.jummania.com/mass-graves</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/postcodes</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/thanas</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/tourist-places</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/villages</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/sources</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/divisions/1</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/divisions/2</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/divisions/3</loc><changefreq>monthly</changefreq></url>
@@ -12997,7 +13000,4 @@
 <url><loc>https://geo.jummania.com/municipality-areas/3178</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/3179</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/3180</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/3181</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/3182</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/3183</loc><changefreq>monthly</changefreq></url>
 </urlset>
