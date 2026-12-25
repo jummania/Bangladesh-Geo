@@ -18,7 +18,7 @@ function exitUnified(){
   prerenderEl = null;
 }
 const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
-const PAGE = 100; // matches API default perPage
+const PAGE = 25; // matches API default perPage (min 5, max 100)
 
 const I18N = {
   bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
@@ -111,10 +111,12 @@ const $ = id => document.getElementById(id);
 const parentMaps = { divisions: {}, districts: {}, upazilas: {} };
 async function loadParentMaps() {
   try {
-    const [dv, d, u] = await Promise.all([api("/divisions?perPage=100"), api("/districts?perPage=100"), api("/upazilas?perPage=1000")]);
+    const [dv, d, ...upPages] = await Promise.all([
+      api("/divisions?perPage=100"), api("/districts?perPage=100"),
+      ...[1,2,3,4,5,6].map(pg => api(`/upazilas?perPage=100&page=${pg}`))]);
     dv.data.forEach(r => parentMaps.divisions[r.id] = r);
     d.data.forEach(r => parentMaps.districts[r.id] = r);
-    u.data.forEach(r => parentMaps.upazilas[r.id] = r);
+    upPages.forEach(u => u.data.forEach(r => parentMaps.upazilas[r.id] = r));
   } catch (e) { /* parent names are decorative */ }
 }
 const parentName = (map, id) => { const r = parentMaps[map][id]; return r ? nameOf(r) : ""; };
@@ -759,7 +761,7 @@ async function applyURL(){
   if(legacyRedirect(p)) p=new URLSearchParams(location.search);
   if(p.get("lang")) lang=p.get("lang");
   routePage=Math.max(1,+p.get("page")||1);
-  routePerPage=Math.max(1,Math.min(+p.get("perPage")||PAGE,1000));
+  routePerPage=Math.max(5,Math.min(+p.get("perPage")||PAGE,100));
   const segs=location.pathname.split("/").filter(Boolean).map(decodeURIComponent);
   routeTable=null; routeId=null; routeParams={}; currentSearch="";
   const q=p.get("q")||"";
@@ -773,7 +775,7 @@ async function applyURL(){
     routeTable=segs[0]; routeId=segs[1]?+segs[1]:null;
     currentTab=TABLE_TAB[routeTable];
     p.forEach((v,k)=>{ if(!["q","page","perPage","lang","limit","offset"].includes(k)) routeParams[k]=v; });
-    if(p.has("limit") && !p.has("perPage")) routePerPage=Math.max(1,Math.min(+p.get("limit")||PAGE,1000));
+    if(p.has("limit") && !p.has("perPage")) routePerPage=Math.max(5,Math.min(+p.get("limit")||PAGE,100));
     const filterId={browse:"browseFilter",city:"cityFilter",municipality:"muniFilter",massgraves:"graveFilter",postcodes:"postcodeFilter",thanas:"thanaFilter",special:"specialFilter"}[currentTab];
     if(filterId && $(filterId)) $(filterId).value=q;
   } else {
@@ -828,7 +830,7 @@ function spaUpdateRoute(url){
   const segs = u.pathname.split("/").filter(Boolean).map(decodeURIComponent);
   const p = u.searchParams;
   routePage = Math.max(1, +p.get("page") || 1);
-  routePerPage = Math.max(1, Math.min(+p.get("perPage") || PAGE, 1000));
+  routePerPage = Math.max(5, Math.min(+p.get("perPage") || PAGE, 100));
   routeTable = null; routeId = null; routeParams = {}; currentSearch = "";
   if(segs[0] === "search"){ currentSearch = p.get("q") || ""; currentTab = "browse"; }
   else if(segs.length && TABLES.includes(segs[0])){

@@ -331,8 +331,9 @@ function render(meta,prerender,status){
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
-function pageInfo(q,total,pageParam,defaultPerPage){
- const perPage=defaultPerPage||Math.min(1000,Math.max(1,parseInt(q.perPage,10)||100));
+function pageInfo(q,total,pageParam){
+ // 25 per page by default; ?perPage= adjusts it, minimum 5, maximum 100.
+ const perPage=Math.min(100,Math.max(5,parseInt(q.perPage,10)||25));
  const totalPages=Math.max(1,Math.ceil(total/perPage));
  const page=Math.min(totalPages,Math.max(1,parseInt(q[pageParam||'page'],10)||1));
  return {page,perPage,totalPages,offset:(page-1)*perPage};
@@ -341,7 +342,7 @@ function pagerHtml(basePath,params,pg,pageParam){
  const pp=pageParam||'page';
  const href=p=>{const u=new URLSearchParams(params);
    if(p>1)u.set(pp,p);else u.delete(pp);
-   if(pp==='page'){if(pg.perPage!==100)u.set('perPage',pg.perPage);else u.delete('perPage');}
+   if(pg.perPage!==25)u.set('perPage',pg.perPage);else u.delete('perPage');
    const s=u.toString();return basePath+(s?'?'+s:'');};
  const prevLabel=L('← পূর্ববর্তী','← Previous'),nextLabel=L('পরবর্তী →','Next →');
  const prev=pg.page>1?`<a href="${esc(href(pg.page-1))}" rel="prev">${prevLabel}</a>`:`<span aria-disabled="true">${prevLabel}</span>`;
@@ -461,7 +462,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
  if(!rows.length)return `<p>${L('কিছু পাওয়া যায়নি।','Nothing found.')}</p>`;
  const cols=TABLE_COLS[table]||[];
  const pageParam=(opts&&opts.pageParam)||'page';
- if(!pg)pg=pageInfo(params||{},rows.length,pageParam,60);
+ if(!pg)pg=pageInfo(params||{},rows.length,pageParam);
  const slice=rows.slice(pg.offset,pg.offset+pg.perPage);
  const start=pg.offset+1;
  const en=currentLang==='en';
@@ -585,7 +586,7 @@ module.exports=async(req,res)=>{
       }
       scored.sort((a,b)=>a.s-b.s);
       const groups={};for(const x of scored)(groups[x.table]=groups[x.table]||[]).push(x.row);
-      const sortParams={q:term,...(isEn()?{lang:'en'}:{})};
+      const sortParams={q:term,...(isEn()?{lang:'en'}:{}),...(q.perPage?{perPage:q.perPage}:{})};
       for(const t of Object.keys(groups)){
         if(q['page_'+t])sortParams['page_'+t]=q['page_'+t];
         if(sortState(q,'sort_'+t,'order_'+t).sort){sortParams['sort_'+t]=q['sort_'+t];sortParams['order_'+t]=sortState(q,'sort_'+t,'order_'+t).order;}
@@ -593,7 +594,7 @@ module.exports=async(req,res)=>{
       body+=isEn()?`<p class="meta">Total <strong>${bnNum(scored.length)}</strong> results</p>`
         :`<p class="meta">মোট <strong>${bnNum(scored.length)}টি</strong> ফলাফল</p>`;
       for(const [table,rows] of Object.entries(groups)){
-        const gpg=pageInfo(q,rows.length,'page_'+table,20);
+        const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
         body+=TR('search-'+table)+`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`
           +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table})+TRE;
@@ -635,7 +636,7 @@ module.exports=async(req,res)=>{
     const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
     const canonParams=new URLSearchParams({...filterParams,...sortParams});
     if(pg.page>1)canonParams.set('page',pg.page);
-    if(pg.perPage!==100)canonParams.set('perPage',pg.perPage);
+    if(pg.perPage!==25)canonParams.set('perPage',pg.perPage);
     const canonQuery=canonParams.toString();
     const jsonld={'@context':'https://schema.org','@graph':[
       {'@type':'BreadcrumbList',itemListElement:[
@@ -651,7 +652,7 @@ module.exports=async(req,res)=>{
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})})}${TRE}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -674,45 +675,60 @@ module.exports=async(req,res)=>{
          ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:`${SITE}/${p.table}/${p.row.id}`}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
       ]};
-      let childHtml='';let touristHtml='';const extraCounts=[];
-      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',thanas:'thana_id','city-corporations':'city_corporation_id',municipalities:'municipality_id'};
+      // Every list that sits under this parent (direct foreign key):
+      // child table first, then the rest — districts, upazilas, unions,
+      // villages, city corporations/areas, municipalities/areas, thanas,
+      // postcodes, mass graves, special units, tourist places.
+      let relatedHtml='';const extraCounts=[];
+      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id'};
       const fk=FK[table];
-      const countIn=(t,field)=>field?load(TABLES[t].file).filter(r=>r[field]===row.id).length:null;
-      const ch0=CHILDREN[table];
-      if(ch0)extraCounts.push([isEn()?TABLES[ch0[0]].pluralEn:TABLES[ch0[0]].pluralBn,countIn(ch0[0],ch0[1])]);
-      // numeric/light related counts where a foreign key exists
-      for(const t of ['thanas','postcodes','mass-graves','tourist-places','special-units']){
-        if(t===table||!fk)continue;
-        const c=countIn(t,fk);
-        if(c!=null)extraCounts.push([isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn,c]);
-      }
-      const detailParams={};
-      if(q.page&&q.page!=='1')detailParams.page=q.page;
-      if(sortState(q).sort){detailParams.sort=q.sort;detailParams.order=sortState(q).order;}
-      if(q.touristPage&&q.touristPage!=='1')detailParams.touristPage=q.touristPage;
-      if(sortState(q,'tsort','torder').sort){detailParams.tsort=q.tsort;detailParams.torder=sortState(q,'tsort','torder').order;}
-      if(fk&&table!=='tourist-places'){
-        let tp=load('tourist_places').filter(r=>r[fk]===row.id);
-        if(tp.length){tp=sortRows('tourist-places',tp,{sort:q.tsort,order:q.torder});
-          const tpg=pageInfo(q,tp.length,'touristPage',60);
-          touristHtml=`${TR('tourist')}<h3>${L('ভ্রমণের জায়গাসমূহ','Tourist Places')}</h3><p>${listSentenceHtml('tourist-places',tp.length,row,table)}</p>`
-          +dataTable('tourist-places',tp,tpg,`/${table}/${row.id}`,detailParams,{pageParam:'touristPage',sortParam:'tsort',orderParam:'torder'})+TRE;}
-      }
+      const RELATED={
+        division_id:['districts','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
+        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
+        upazila_id:['unions','municipalities','thanas','postcodes','mass-graves','special-units','tourist-places'],
+        union_id:['villages','mass-graves','tourist-places'],
+        village_id:['mass-graves'],
+        thana_id:['tourist-places'],
+        city_corporation_id:['city-areas','mass-graves'],
+        municipality_id:['municipality-areas'],
+        special_unit_id:['villages'],
+      };
       const ch=CHILDREN[table];
-      if(ch){let kids=load(TABLES[ch[0]].file).filter(r=>r[ch[1]]===row.id);
-        if(kids.length){const cs=listSentence(ch[0],kids.length,row);
-          kids=sortRows(ch[0],kids,q);
-          const pg=pageInfo(q,kids.length);
-          childHtml=`${TR('child')}<h3>${esc(isEn()?TABLES[ch[0]].pluralEn:TABLES[ch[0]].pluralBn)}</h3><p>${listSentenceHtml(ch[0],kids.length,row,table)}</p>`+linkList(ch[0],kids,pg,`/${table}/${row.id}`,detailParams)+TRE;
-          jsonld['@graph'].push(itemListLd(ch[0],kids,kids.length,cs.replace(/:$/,''),pg));}}
+      let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
+      if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
+      const relData=relTables
+        .map(t=>[t,load(TABLES[t].file).filter(r=>r[fk]===row.id)])
+        .filter(([,rows])=>rows.length);
+      for(const [t,rows] of relData)
+        extraCounts.push([isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn,rows.length]);
+      // Each related table paginates/sorts independently; child keeps the
+      // plain ?page=&sort= names, tourist its touristPage/tsort names.
+      const paramNames=t=>ch&&t===ch[0]?['page','sort','order']
+        :t==='tourist-places'?['touristPage','tsort','torder']
+        :['page_'+t,'sort_'+t,'order_'+t];
+      const detailParams={};
+      if(q.perPage)detailParams.perPage=q.perPage;
+      for(const [t] of relData){const [pp,sp,op]=paramNames(t);
+        if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
+        if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
+      for(const [t,rows0] of relData){const [pp,sp,op]=paramNames(t);
+        const rows=sortRows(t,rows0,{sort:q[sp],order:q[op]});
+        const pg=pageInfo(q,rows.length,pp);
+        const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
+        relatedHtml+=TR(region)
+          +`<h3>${esc(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn)}</h3>`
+          +`<p>${listSentenceHtml(t,rows.length,row,table)}</p>`
+          +dataTable(t,rows,pg,`/${table}/${row.id}`,detailParams,{pageParam:pp,sortParam:sp,orderParam:op})
+          +TRE;
+        if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));
+      }
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2>${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
-        +childHtml
-        +touristHtml
+        +relatedHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
       out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld,tab:TABLE_TAB[table]},prerender);
@@ -724,7 +740,7 @@ module.exports=async(req,res)=>{
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
-      +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{})
+      +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
       +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
