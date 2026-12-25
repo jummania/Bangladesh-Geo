@@ -313,6 +313,7 @@ function formedDecadeHtml(){
   +rows.map(d=>`<tr><td>${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td>${bnNum(decades[d].districts||0)}</td><td>${bnNum(decades[d].upazilas||0)}</td><td>${bnNum(decades[d].unions||0)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
+const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ দ্রষ্টব্য:','Note:')}</strong> ${L('এই তথ্যগুলো আমাদের ডাটাবেজে থাকা তথ্য অনুযায়ী হিসাব করা।','These figures are calculated from the data in our database.')}</p>`;
 function analysisHtml(q){
  const divCols=[['population','জনসংখ্যা','Population'],['share','অংশ','Share'],
   ['households','খানা','Households'],['avgHousehold','গড় খানার আকার','Avg household size'],
@@ -325,10 +326,10 @@ function analysisHtml(q){
  const distCols=divCols.filter(c=>c[0]!=='districts');
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
    +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
-   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')+analysisNote()
    +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
-   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')
-   +extremesHtml()+commonNamesHtml()+formedDecadeHtml()
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')+analysisNote()
+   +extremesHtml()+analysisNote()+commonNamesHtml()+analysisNote()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
