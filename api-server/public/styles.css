@@ -175,7 +175,8 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 .source-line{color:var(--muted);margin-top:14px}
 
 /* Prev/Next pagination below lists */
-.pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 6px;flex-wrap:wrap}
+.pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 6px;flex-wrap:nowrap}
+.pager>*{white-space:nowrap}
 .pager-btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:10px 26px;
   font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
 .pager-btn:hover:not(:disabled){background:var(--green2)}
@@ -210,7 +211,8 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .pager a{background:var(--green);color:#fff!important;border-radius:999px;padding:10px 26px;font-weight:700}
 .pager a:hover{background:var(--green2);text-decoration:none}
 .pager span[aria-disabled]{background:#c9d8cf;color:#7d8f85;border-radius:999px;padding:10px 26px;font-weight:700}
-@media(max-width:560px){.seo-prerender{padding:16px}.facts-table th[scope=row]{width:120px;white-space:normal}}
+@media(max-width:560px){.seo-prerender{padding:16px}.facts-table th[scope=row]{width:120px;white-space:normal}
+.pager{gap:8px}.pager a,.pager span[aria-disabled],.pager-btn{padding:8px 14px;font-size:14px}.pager>span{font-size:14px}}
 .fact-pct{color:var(--muted);font-size:14px}
 .facts-table td{font-variant-numeric:tabular-nums}
 
