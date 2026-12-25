@@ -1,0 +1,4052 @@
+[
+ {
+  "id": 1,
+  "name_bn": "আবুয়া (নান্দিয়াগাং)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 2,
+  "name_bn": "আফ্রা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 3,
+  "name_bn": "আখিরা মাচ্চা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 4,
+  "name_bn": "আলাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 5,
+  "name_bn": "আলাই কুমারী (বুড়াইল)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 6,
+  "name_bn": "আমরী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 7,
+  "name_bn": "আন্দার মানিক",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 8,
+  "name_bn": "আড়িয়াল খা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 9,
+  "name_bn": "আড়িয়াল খা (নরসিংদী)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 10,
+  "name_bn": "আর্পানগাসিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 11,
+  "name_bn": "আর্সি-নালিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 12,
+  "name_bn": "আতাই",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 13,
+  "name_bn": "আঠারবাঁকী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 14,
+  "name_bn": "আত্রাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 15,
+  "name_bn": "আত্রাই (দিনাজপুর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 16,
+  "name_bn": "আত্রাই (নওগাঁ-নাটোর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 17,
+  "name_bn": "আত্রাই (পাবনা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 18,
+  "name_bn": "আত্রাখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 19,
+  "name_bn": "আইমান-আখিলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 20,
+  "name_bn": "আইমান-মোবারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 21,
+  "name_bn": "বাদাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 22,
+  "name_bn": "বাদুরগাছা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 23,
+  "name_bn": "বাজ্জা মেধুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 24,
+  "name_bn": "বাকখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 25,
+  "name_bn": "বাকসাতরা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 26,
+  "name_bn": "বলেশ্বর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 27,
+  "name_bn": "বালই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 28,
+  "name_bn": "বালু",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 29,
+  "name_bn": "বেলুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 30,
+  "name_bn": "বানার লোয়ার",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 31,
+  "name_bn": "বানার আপার",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 32,
+  "name_bn": "বাঙ্গালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 33,
+  "name_bn": "বংশী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 34,
+  "name_bn": "বংশী (সাভার)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 35,
+  "name_bn": "বান্নী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 36,
+  "name_bn": "বড়গাং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 37,
+  "name_bn": "বরাল লোয়ার (পাবনা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 38,
+  "name_bn": "বরাল আপার (বরাল-নন্দকুজা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 39,
+  "name_bn": "বার্নাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 40,
+  "name_bn": "বটর খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 41,
+  "name_bn": "বাথাইল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 42,
+  "name_bn": "বাউলা (বালুয়া)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 43,
+  "name_bn": "বেদুরি খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 44,
+  "name_bn": "বেগবতী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 45,
+  "name_bn": "বেকড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 46,
+  "name_bn": "বেলান",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 47,
+  "name_bn": "বেরং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 48,
+  "name_bn": "বেসানী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 49,
+  "name_bn": "বেতনা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 50,
+  "name_bn": "বেতৈর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 51,
+  "name_bn": "ভাদাই (বগুড়া)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 52,
+  "name_bn": "ভদ্রা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 53,
+  "name_bn": "ভৈরব (বাগেরহাট)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 54,
+  "name_bn": "ভৈরব",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 55,
+  "name_bn": "ভৈরব-কপতাক্ষ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 56,
+  "name_bn": "ভোগাই কংশ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 57,
+  "name_bn": "ভোলা (বাগেরহাট)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 58,
+  "name_bn": "ভোলা খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 59,
+  "name_bn": "ভুলনী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 60,
+  "name_bn": "ভুলুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 61,
+  "name_bn": "ভুবনেশ্বর",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 62,
+  "name_bn": "ভাবনা-বাশিয়া-বহিয়া গাং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 63,
+  "name_bn": "বিবিয়ানা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 64,
+  "name_bn": "বিজনা-গুঙ্গাইজুড়ি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 65,
+  "name_bn": "বিশারকন্দ-বাগদা খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 66,
+  "name_bn": "বিশখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 67,
+  "name_bn": "বিজনী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 68,
+  "name_bn": "বগী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 69,
+  "name_bn": "বৈরান",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 70,
+  "name_bn": "বোশখালীর খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 71,
+  "name_bn": "ব্রক্ষ্মপুত্র (নরিংদী-মুন্সিগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 72,
+  "name_bn": "ব্রক্ষ্মপুত্র-যমুনা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 73,
+  "name_bn": "বুলনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 74,
+  "name_bn": "বুড়া মাতামুহুরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 75,
+  "name_bn": "বুরাইল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 76,
+  "name_bn": "বুড়ি",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 77,
+  "name_bn": "বুড়িগঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 78,
+  "name_bn": "বুড়িখোড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 79,
+  "name_bn": "বুড়িশ্বর-পায়রা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 80,
+  "name_bn": "বুড়িতিস্তা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 81,
+  "name_bn": "বোরকা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 82,
+  "name_bn": "চামতি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 83,
+  "name_bn": "চন্দনা-বারাসিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 84,
+  "name_bn": "চাপাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 85,
+  "name_bn": "চাতাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 86,
+  "name_bn": "চা‌টখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 87,
+  "name_bn": "ছাতনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 88,
+  "name_bn": "চতরা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 89,
+  "name_bn": "চাওয়াই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 90,
+  "name_bn": "চেলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 91,
+  "name_bn": "চিকলী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 92,
+  "name_bn": "চিকনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 93,
+  "name_bn": "চিলাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 94,
+  "name_bn": "চিংড়ী (চেংগী)",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 95,
+  "name_bn": "চিরি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 96,
+  "name_bn": "চিড়ি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 97,
+  "name_bn": "চিতলখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 98,
+  "name_bn": "চিত্রা (চুয়াডাঙ্গা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 99,
+  "name_bn": "ছোট ঢেপা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 100,
+  "name_bn": "ছোট ফেনী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 101,
+  "name_bn": "ছোট যমুনা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 102,
+  "name_bn": "ছোট সেনুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 103,
+  "name_bn": "চুঙ্গাভাঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 104,
+  "name_bn": "চুনকুড়ি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 105,
+  "name_bn": "কুলিক",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 106,
+  "name_bn": "কুমলাল-নাওতারা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 107,
+  "name_bn": "ডাহুক",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 108,
+  "name_bn": "ডাকাতীয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 109,
+  "name_bn": "ডলু খাল-টংকাবতী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 110,
+  "name_bn": "দড়াটানা-পয়লাহারা",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 111,
+  "name_bn": "দাড়িরগাং",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 112,
+  "name_bn": "ডাসাডিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 113,
+  "name_bn": "ডাউকা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 114,
+  "name_bn": "দেলুতি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 115,
+  "name_bn": "দেওনাই-চাড়াল কাটা-যমুনেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 116,
+  "name_bn": "ধাইজান",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 117,
+  "name_bn": "ঢাকী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 118,
+  "name_bn": "ধলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 119,
+  "name_bn": "ধলাই (মৌলভীবাজার)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 120,
+  "name_bn": "ধলাই-বিসনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 121,
+  "name_bn": "ধলেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 122,
+  "name_bn": "ধনাগোদা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 123,
+  "name_bn": "ধনু",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 124,
+  "name_bn": "ধরলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 125,
+  "name_bn": "ঢেপা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 126,
+  "name_bn": "ধুম",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 127,
+  "name_bn": "দোলতা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 128,
+  "name_bn": "দুধদা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 129,
+  "name_bn": "দুধকুমার",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 130,
+  "name_bn": "ঈদগাঁও",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 131,
+  "name_bn": "ইলিশমারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 132,
+  "name_bn": "এলংজানী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 133,
+  "name_bn": "ফকিরণী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 134,
+  "name_bn": "ফটকি",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 135,
+  "name_bn": "ফেনী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 136,
+  "name_bn": "ফুলকুমার",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 137,
+  "name_bn": "গদাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 138,
+  "name_bn": "গলঘেসিয়া (গুতিয়া খালী)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 139,
+  "name_bn": "গাঙ্গডুবি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 140,
+  "name_bn": "গঙ্গা (পদ্মা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 141,
+  "name_bn": "গাংনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 142,
+  "name_bn": "গড়াই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 143,
+  "name_bn": "গভেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 144,
+  "name_bn": "গাজীখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 145,
+  "name_bn": "ঘাঘর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 146,
+  "name_bn": "ঘাঘট",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 147,
+  "name_bn": "ঘাঘটিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 148,
+  "name_bn": "ঘানুরা-বগগালা (বুখা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 149,
+  "name_bn": "ঘাসিয়াখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 150,
+  "name_bn": "ঘিরনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 151,
+  "name_bn": "ঘোড়া উত্রা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 152,
+  "name_bn": "ঘোড়ামারা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 153,
+  "name_bn": "ঘড়িয়া খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 154,
+  "name_bn": "ঘুংঘুর",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 155,
+  "name_bn": "গিরাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 156,
+  "name_bn": "গিদারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 157,
+  "name_bn": "গোল­ার খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 158,
+  "name_bn": "গোবরা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 159,
+  "name_bn": "গোহালা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 160,
+  "name_bn": "গুলিশাখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 161,
+  "name_bn": "গুমাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 162,
+  "name_bn": "গোমতী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 163,
+  "name_bn": "গুনাখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 164,
+  "name_bn": "হালদা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 165,
+  "name_bn": "হামকুড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 166,
+  "name_bn": "হাপরখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 167,
+  "name_bn": "হারাবতী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 168,
+  "name_bn": "হরি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 169,
+  "name_bn": "হাড়িয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 170,
+  "name_bn": "হাড়িদোয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 171,
+  "name_bn": "হরিহর",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 172,
+  "name_bn": "হাবরখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 173,
+  "name_bn": "হাওড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 174,
+  "name_bn": "হাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 175,
+  "name_bn": "হিশনা-ঝাঞ্ঝা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 176,
+  "name_bn": "হুড়া সাগর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 177,
+  "name_bn": "ইছামতি (বগুড়া)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 178,
+  "name_bn": "ইছামতি (বগুড়া-সিরাজগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 179,
+  "name_bn": "ইছামতি (দিনাজপুর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 180,
+  "name_bn": "ইছামতি (মানিকগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 181,
+  "name_bn": "ইছামতি (পাবনা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 182,
+  "name_bn": "ইছামতি (রাঙ্গামাটি)",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 183,
+  "name_bn": "ইছামতি (সিরাজদীখান)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 184,
+  "name_bn": "ইছামতি-কালিন্দি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 185,
+  "name_bn": "ইরামতী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 186,
+  "name_bn": "ইসদার খাল - বারভাঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 187,
+  "name_bn": "যাদুকাটা-রক্তি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 188,
+  "name_bn": "জাফলং-ডাউকি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 189,
+  "name_bn": "জালিয়া ছড়া (ভোলাগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 190,
+  "name_bn": "জালুখালী (চলতী)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 191,
+  "name_bn": "যমুনা (পঞ্চগড়)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 192,
+  "name_bn": "জয়পাড়া খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 193,
+  "name_bn": "ঝপঝপিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 194,
+  "name_bn": "ঝারকাটা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 195,
+  "name_bn": "ঝিনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 196,
+  "name_bn": "জিঞ্জিরাম",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 197,
+  "name_bn": "জুরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 198,
+  "name_bn": "কচা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 199,
+  "name_bn": "কাগেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 200,
+  "name_bn": "কাকড়ী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 201,
+  "name_bn": "কাকশিয়ালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 202,
+  "name_bn": "কালা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 203,
+  "name_bn": "কালাপানি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 204,
+  "name_bn": "কালাপানি ঝরা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 205,
+  "name_bn": "কালদাহার-কানিয়াকুল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 206,
+  "name_bn": "কালীগঙ্গা (মানিকগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 207,
+  "name_bn": "কালিগঙ্গা (পিরোজপুর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 208,
+  "name_bn": "কালনী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 209,
+  "name_bn": "কালুদাহা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 210,
+  "name_bn": "কামারখাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 211,
+  "name_bn": "কামারখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 212,
+  "name_bn": "কাঁচামাটিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 213,
+  "name_bn": "কাপনা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 214,
+  "name_bn": "করতোয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 215,
+  "name_bn": "করতোয়া (নীলফামারী)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 216,
+  "name_bn": "করিস",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 217,
+  "name_bn": "কর্ণ-বালজা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 218,
+  "name_bn": "কর্ণফুলী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 219,
+  "name_bn": "কর্ণঝরা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 220,
+  "name_bn": "কাসালং",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 221,
+  "name_bn": "কাস্তি",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 222,
+  "name_bn": "কাটাখাল (টুঙ্গিপাড়া)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 223,
+  "name_bn": "কাটাখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 224,
+  "name_bn": "কাটাখালী (গাইবান্ধা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 225,
+  "name_bn": "কাটাখালী (নড়াইল)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 226,
+  "name_bn": "কাজিবাছা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 227,
+  "name_bn": "খায়রাবাদ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 228,
+  "name_bn": "খাজাংঞ্চি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 229,
+  "name_bn": "খালসিডিঙ্গি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 230,
+  "name_bn": "খর খড়িয়া-তিলাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 231,
+  "name_bn": "খাসিমারা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 232,
+  "name_bn": "খেপা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 233,
+  "name_bn": "খিরো (ভালুকা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 234,
+  "name_bn": "খিরো (ত্রিশাল)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 235,
+  "name_bn": "খোলপেটুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 236,
+  "name_bn": "খোয়াই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 237,
+  "name_bn": "কীর্তনখোলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 238,
+  "name_bn": "কপোতাক্ষ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 239,
+  "name_bn": "কয়রা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 240,
+  "name_bn": "কোরাঙ্গী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 241,
+  "name_bn": "কুমার (চুয়াডাঙ্গা)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 242,
+  "name_bn": "কুমার (ফরিদপুর-গোপালগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 243,
+  "name_bn": "কুমার (লোয়ার)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 244,
+  "name_bn": "কুমার আপার",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 245,
+  "name_bn": "কুরুলিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 246,
+  "name_bn": "কুরুম",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 247,
+  "name_bn": "কুশিয়ারা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 248,
+  "name_bn": "লাবুন্ধা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 249,
+  "name_bn": "লহর",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 250,
+  "name_bn": "লেংগা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 251,
+  "name_bn": "লংগন বলভদ্রা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পূর্বাঞ্চল",
+  "bwdb_zone_en": "South-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 252,
+  "name_bn": "লাংলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 253,
+  "name_bn": "লাউরানজানি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 254,
+  "name_bn": "লাইন",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 255,
+  "name_bn": "লোহালিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 256,
+  "name_bn": "লোনা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 257,
+  "name_bn": "লৌহজং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 258,
+  "name_bn": "লুভা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 259,
+  "name_bn": "মাদারগাং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 260,
+  "name_bn": "মাদারীপুর বিলরূট",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 261,
+  "name_bn": "মধুমতি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 262,
+  "name_bn": "মগড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 263,
+  "name_bn": "মহানন্দা লোয়ার (নবাবগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 264,
+  "name_bn": "মহানন্দা আপার (পঞ্চগড়)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 265,
+  "name_bn": "মহারশি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 266,
+  "name_bn": "মাহারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 267,
+  "name_bn": "মহাসিং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 268,
+  "name_bn": "মাইলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 269,
+  "name_bn": "মালঞ্চ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 270,
+  "name_bn": "মালদাহা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 271,
+  "name_bn": "মালিজী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 272,
+  "name_bn": "মানস",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 273,
+  "name_bn": "মনু",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 274,
+  "name_bn": "মরা জিঞ্জিরাম",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 275,
+  "name_bn": "মরা সুরমা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 276,
+  "name_bn": "মরিরচাপ-লবঙ্গবতী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 277,
+  "name_bn": "মাতামুহুরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 278,
+  "name_bn": "মাথাভাং‌গা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 279,
+  "name_bn": "মেঘনা  (লোয়ার)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 280,
+  "name_bn": "মেঘনা (আপার)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 281,
+  "name_bn": "মাইনী",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 282,
+  "name_bn": "মিনহাজ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 283,
+  "name_bn": "মিনিখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 284,
+  "name_bn": "মিরগী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 285,
+  "name_bn": "মংলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 286,
+  "name_bn": "মুহুরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 287,
+  "name_bn": "মুক্তেশ্বরী টেকা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 288,
+  "name_bn": "মুছাখান",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 289,
+  "name_bn": "নবগঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 290,
+  "name_bn": "নাফ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 291,
+  "name_bn": "নাগর লোয়ার (বগুড়া-নাটোর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 292,
+  "name_bn": "নাগর আপার",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 293,
+  "name_bn": "নাগদা খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 294,
+  "name_bn": "নলেয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 295,
+  "name_bn": "নলশীসা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 296,
+  "name_bn": "নারদ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 297,
+  "name_bn": "নরসুন্দা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 298,
+  "name_bn": "নারিয়া খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 299,
+  "name_bn": "নর্ত",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 300,
+  "name_bn": "নয়াগাং (জৈন্তাপুর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 301,
+  "name_bn": "নয়াগাং (খাসিয়ামারা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 302,
+  "name_bn": "নেহালগঞ্জ-রংমাটিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 303,
+  "name_bn": "নিতাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 304,
+  "name_bn": "নকলা-সুন্দ্রাকাশি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 305,
+  "name_bn": "নলজুর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 306,
+  "name_bn": "নালজুরি খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 307,
+  "name_bn": "নুন্দা-উতরা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 308,
+  "name_bn": "নাঙ্গলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 309,
+  "name_bn": "নাংলী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 310,
+  "name_bn": "পুরাতন ব্রক্ষ্মপুত্র",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 311,
+  "name_bn": "পুরাতন ধলেশ্বলী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 312,
+  "name_bn": "পুরাতন পশুর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 313,
+  "name_bn": "পুরাতন সুরমা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 314,
+  "name_bn": "পাবিজুরি-কুশি গাং কুশিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 315,
+  "name_bn": "পদ্মা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 316,
+  "name_bn": "পাগারিয়া-শিলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 317,
+  "name_bn": "পাগলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 318,
+  "name_bn": "পাহাড়ীয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 319,
+  "name_bn": "পালং",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 320,
+  "name_bn": "পাণ্ডব",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 321,
+  "name_bn": "পানগুছি",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 322,
+  "name_bn": "পারুলি খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 323,
+  "name_bn": "পশুর",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 324,
+  "name_bn": "পাথরঘাটা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 325,
+  "name_bn": "পাথরাজ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 326,
+  "name_bn": "পাটনাই পাইকার তলা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 327,
+  "name_bn": "পটুয়াখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 328,
+  "name_bn": "পেটকী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 329,
+  "name_bn": "পিয়াইন (সুনামগঞ্জ-নেত্রকোনা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 330,
+  "name_bn": "পিয়াইন (সিলেট-সুনামগঞ্জ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 331,
+  "name_bn": "পলিমারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 332,
+  "name_bn": "পোড়া খাল- খাইয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 333,
+  "name_bn": "পূনর্ভবা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 334,
+  "name_bn": "পুংলী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 335,
+  "name_bn": "পুটিমারি",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 336,
+  "name_bn": "রাবনাবাদ",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 337,
+  "name_bn": "রায়মঙ্গল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 338,
+  "name_bn": "রাখাইন",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 339,
+  "name_bn": "রাক্ষুসীনি-তেঁতুলিয়া (তুলাই)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 340,
+  "name_bn": "রামচন্ডি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 341,
+  "name_bn": "রতনাই (লালমনিরহাট)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 342,
+  "name_bn": "রূপসা (খুলনা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 343,
+  "name_bn": "সাইদুলি-বারনী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 344,
+  "name_bn": "সালদা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 345,
+  "name_bn": "সালদা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 346,
+  "name_bn": "শালদহ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 347,
+  "name_bn": "সালতা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 348,
+  "name_bn": "সন্ধ্যা",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 349,
+  "name_bn": "সাংগু",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 350,
+  "name_bn": "সাপমারা-হাবড়া (খুটিক খালী)",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 351,
+  "name_bn": "সারি গোয়াইন",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 352,
+  "name_bn": "সাতার খালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 353,
+  "name_bn": "সতী-স্বর্ণামতি-ভাটেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 354,
+  "name_bn": "সয়া-হাড়িভাঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 355,
+  "name_bn": "সেলোনিয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 356,
+  "name_bn": "সেনুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 357,
+  "name_bn": "শাকবাড়িয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 358,
+  "name_bn": "শাতলা-হারতা-নাথারকান্দা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 359,
+  "name_bn": "শীতলক্ষা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 360,
+  "name_bn": "শিবসা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 361,
+  "name_bn": "শীব",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 362,
+  "name_bn": "শৈলমারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 363,
+  "name_bn": "শুকসী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 364,
+  "name_bn": "সিমলাজান",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 365,
+  "name_bn": "সিনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 366,
+  "name_bn": "সিংগিমারী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 367,
+  "name_bn": "সিংগুয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 368,
+  "name_bn": "সিরাজপুর হাওড়",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 369,
+  "name_bn": "সিরমাখালী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 370,
+  "name_bn": "সোজ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 371,
+  "name_bn": "সোমেশ্বরী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 372,
+  "name_bn": "সোমেশ্বরী (ধর্মপাশা)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 373,
+  "name_bn": "সোমেশ্বরী (শ্রীবর্ধি-ঝিনাইগাতি)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 374,
+  "name_bn": "সোনাই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 375,
+  "name_bn": "সোনাই-বরদাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 376,
+  "name_bn": "সোনাখালী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 377,
+  "name_bn": "সুগন্ধা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 378,
+  "name_bn": "সুই",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 379,
+  "name_bn": "সুরমা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 380,
+  "name_bn": "সুতাং",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পূর্বাঞ্চল",
+  "bwdb_zone_en": "North-Eastern",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 381,
+  "name_bn": "সুতীয়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 382,
+  "name_bn": "সুতি",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 383,
+  "name_bn": "তালমা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 384,
+  "name_bn": "তালতলা খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 385,
+  "name_bn": "টা‌ঙ্গন",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": true,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 386,
+  "name_bn": "টাংকী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 387,
+  "name_bn": "টর্কী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 388,
+  "name_bn": "তীরনই (ঠাকুরগাঁহ)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 389,
+  "name_bn": "তেলিগঙ্গা-ঘেংরাইল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 390,
+  "name_bn": "তেতুলিয়া (বরিশাল)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 391,
+  "name_bn": "টিয়াখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "দক্ষিণ পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "South-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 392,
+  "name_bn": "তীরনই (পঞ্চগড়)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 393,
+  "name_bn": "তিসড়া",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 394,
+  "name_bn": "তিসড়া (পঞ্চগড়)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 395,
+  "name_bn": "তিতাস",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 396,
+  "name_bn": "তিতাস (নরসিংদী সদর-বাঞ্ছারামপুর)",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 397,
+  "name_bn": "টংগী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 398,
+  "name_bn": "তুলসী গঙ্গা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 399,
+  "name_bn": "তুলসীখালী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 400,
+  "name_bn": "তুরাগ",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 401,
+  "name_bn": "উমিয়াম",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 402,
+  "name_bn": "উপদাখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর কেন্দ্রীয় অঞ্চল",
+  "bwdb_zone_en": "North-Central",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 403,
+  "name_bn": "ভারুয়াখালী খাল",
+  "name_en": null,
+  "bwdb_zone_bn": "পূর্ব পাহাড়ী অঞ্চল",
+  "bwdb_zone_en": "Eastern Hilly",
+  "border_river": false,
+  "flow": "seasonal",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 404,
+  "name_bn": "ভেরসা",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ },
+ {
+  "id": 405,
+  "name_bn": "বিষ্ণূ-কুমারখালী",
+  "name_en": null,
+  "bwdb_zone_bn": "উত্তর পশ্চিমাঞ্চল",
+  "bwdb_zone_en": "North-Western",
+  "border_river": false,
+  "flow": "perennial",
+  "source": "Bangladesh Water Development Board (BWDB) river list, 405 rivers (2011 list, as published on bwdb.gov.bd/rivers-information)"
+ }
+]
