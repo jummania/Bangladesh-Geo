@@ -129,7 +129,7 @@ footer p{margin:4px 0}
   .data-table th,.data-table td{padding:9px 8px}
   .data-table .c-name,.data-table .c-en{white-space:normal}
   .data-table .c-info{font-size:13.5px}
-  .data-table .c-go,.data-table th:last-child{display:none}
+  .data-table .c-go{display:none}
   .searchbox button{padding:11px 18px}
 }
 body{font-family:"NumDigits","Hind Siliguri",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
