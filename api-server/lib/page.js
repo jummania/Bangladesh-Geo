@@ -252,7 +252,7 @@ function divisionAnalysisHtml(){
  const body=rows.map(({d,t})=>`<tr><td><a href="/divisions/${d.id}${langQ()}">${esc(nm(d))}</a></td>`
    +`<td>${bnNum(t.population||0)}</td><td>${pct(t.population||0)}</td><td>${bnNum(t.households||0)}</td>`
    +`<td>${bnNum(nDist[d.id]||0)}</td><td>${bnNum(nUpa[d.id]||0)}</td><td>${bnNum(nUnion[d.id]||0)}</td></tr>`).join('');
- return `<h3>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h3><div class="div-bars">${bars}</div>`
+ return `<h3>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h3>${boundaryMapHtml('home-divisions.svg')}<div class="div-bars">${bars}</div>`
    +`<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
@@ -783,9 +783,9 @@ module.exports=async(req,res)=>{
       description:L('Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
-      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${boundaryMapHtml('home-divisions.svg')}${divisionAnalysisHtml()}${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
+      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
       +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
-      +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
+      +TRE+divisionAnalysisHtml()+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
