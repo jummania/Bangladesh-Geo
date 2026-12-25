@@ -230,3 +230,6 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .data-table th a.sort-link.active{text-decoration:underline;text-underline-offset:3px}
 
 .seo-prerender h3{margin:36px 0 10px;color:var(--green)}
+
+.data-table thead th a{color:#fff;text-decoration:none}
+.data-table thead th a:hover{text-decoration:underline;text-underline-offset:3px}
