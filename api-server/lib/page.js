@@ -52,8 +52,8 @@ const byId=(table,id)=>{if(id==null)return null;
 const isEn=()=>currentLang==='en';
 const L=(bn,en)=>isEn()?en:bn;
 const langQ=()=>isEn()?'?lang=en':'';
-const nm=r=>r?(isEn()?(r.name_en||r.name_bn||('#'+r.id)):(r.name_bn||r.name_en||('#'+r.id))):null;
-const nmEn=r=>r?(r.name_en||r.name_bn||('#'+r.id)):null;
+const nm=r=>r?(isEn()?(r.name_en||r.name_bn||'—'):(r.name_bn||r.name_en||'—')):null;
+const nmEn=r=>r?(r.name_en||r.name_bn||'—'):null;
 
 // Full parent chain, nearest first: [{table,row}]
 function parents(table,row){
@@ -216,7 +216,7 @@ function detailMapPlaceholder(row,chain){
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts){
  const items=[];
- const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)','আইডি':'ID'};
+ const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
  const add=(label,value)=>{if(value!=null&&value!=='')items.push([isEn()?(LABEL_EN[label]||label):label,esc(value)]);};
  const addHtml=(label,html)=>{if(html)items.push([isEn()?(LABEL_EN[label]||label):label,html]);};
  const agg=row.population==null?rowTotals(table,row):null;
@@ -257,7 +257,6 @@ function detailFacts(table,row,extraCounts){
  if(!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_name_source);
  if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
- add('আইডি',row.id);
  let html='';
  if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  if(row.description)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(row.description)}</p>`;
