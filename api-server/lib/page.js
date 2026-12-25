@@ -329,10 +329,10 @@ function analysisHtml(q){
  const distCols=divCols.filter(c=>c[0]!=='districts');
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
    +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
-   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')+analysisNote()
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')
    +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
-   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')+analysisNote()
-   +extremesHtml()+analysisNote()+commonNamesHtml()+analysisNote()+formedDecadeHtml()+analysisNote()
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')
+   +extremesHtml()+commonNamesHtml()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
