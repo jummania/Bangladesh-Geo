@@ -282,6 +282,27 @@ function barChartHtml(stats,key,title){
   +`<span class="div-bar-val">${bnNum(r[key])} (${isEn()?(r[key]/total*100).toFixed(1):bnNum(Math.round(r[key]/total*1000)/10)}%)</span></div>`).join('');
  return `<h3>${esc(title)}</h3><div class="div-bars">${bars}</div>`;
 }
+
+function donutHtml(stats){
+ const rows=[...stats].sort((a,b)=>b.population-a.population);
+ const total=rows.reduce((a,r)=>a+r.population,0);
+ const cols=['#006a4e','#2e9e5b','#6fbf73','#a9d6a5','#f42a41','#ffb703','#118ab2','#8338ec'];
+ let acc=0;const R=70,C=2*Math.PI*R;
+ const segs=rows.map((r,i)=>{const frac=r.population/total;
+   const seg=`<circle cx="90" cy="90" r="${R}" fill="none" stroke="${cols[i]}" stroke-width="34" stroke-dasharray="${(frac*C).toFixed(1)} ${C.toFixed(1)}" stroke-dashoffset="${(-acc*C).toFixed(1)}" transform="rotate(-90 90 90)"><title>${esc(nm(r.d))} ${(frac*100).toFixed(1)}%</title></circle>`;
+   acc+=frac;return seg;}).join('');
+ const legend=rows.map((r,i)=>`<span class="donut-key"><i style="background:${cols[i]}"></i>${esc(nm(r.d))} ${isEn()?(r.population/total*100).toFixed(1):bnNum(Math.round(r.population/total*1000)/10)}%</span>`).join('');
+ return `<h3>${L('জনসংখ্যার অংশ','Population share')}</h3><div class="donut-wrap"><svg viewBox="0 0 180 180" class="donut">${segs}</svg><div class="donut-legend">${legend}</div></div>`;
+}
+function genderHtml(stats){
+ const rows=[...stats].sort((a,b)=>b.population-a.population);
+ const bars=rows.map(r=>{const t=r.male+r.female||1,mp=Math.round(r.male/t*1000)/10;
+   return `<div class="div-bar-row"><a href="/divisions/${r.d.id}${langQ()}">${esc(nm(r.d))}</a>`
+   +`<div class="gender-bar"><span class="male" style="width:${mp}%"></span><span class="female" style="width:${100-mp}%"></span></div>`
+   +`<span class="div-bar-val">${L('পুরুষ','Male')} ${isEn()?mp:bnNum(mp)}%</span></div>`;}).join('');
+ return `<h3>${L('পুরুষ ও নারী','Male and female')}</h3><div class="div-bars">${bars}</div>`
+   +`<p class="chart-note"><span class="donut-key"><i style="background:#006a4e"></i>${L('পুরুষ','Male')}</span> <span class="donut-key"><i style="background:#f42a41"></i>${L('নারী','Female')}</span></p>`;
+}
 function analysisHtml(metric){
  if(!METRICS[metric])metric='population';
  const stats=divisionStats();
@@ -296,7 +317,7 @@ function analysisHtml(metric){
  return `<section class="seo-prerender"><h2>${L('বিভাগীয় বিশ্লেষণ','Divisional analysis')}</h2>`
    +`<p class="metric-chips">${chips}</p>`
    +analysisMapHtml(stats,metric)
-   +barChartHtml(stats,metric,isEn()?METRICS[metric].en:METRICS[metric].bn)
+   +barChartHtml(stats,metric,isEn()?METRICS[metric].en:METRICS[metric].bn)+donutHtml(stats)+genderHtml(stats)
    +['population','households','villages','unions'].filter(k=>k!==metric)
      .map(k=>barChartHtml(stats,k,isEn()?METRICS[k].en:METRICS[k].bn)).join('')
    +`<h3>${L('তুলনা','Comparison')}</h3><div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`

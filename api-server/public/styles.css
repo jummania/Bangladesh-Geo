@@ -244,3 +244,11 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .metric-chips{display:flex;flex-wrap:wrap;gap:8px}
 .metric-chips .chip{padding:6px 14px;border:1px solid #cfe0d4;border-radius:999px;text-decoration:none;color:#14532d;background:#fff}
 .metric-chips .chip.active{background:#006a4e;color:#fff;border-color:#006a4e}
+
+.donut-wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.donut{width:200px;height:200px}
+.donut-legend{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.donut-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.gender-bar{flex:1;display:flex;height:16px;border-radius:4px;overflow:hidden;background:#eef3ef}
+.gender-bar .male{background:#006a4e}.gender-bar .female{background:#f42a41}
+.chart-note{font-size:13px;color:#5b6b62}

@@ -14,11 +14,11 @@
       "destination": "/api/page"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources)",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources|analysis)",
       "destination": "/api/page?path=$1"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources)/:id",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources|analysis)/:id",
       "destination": "/api/page?path=$1/$2"
     }
   ],
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources)(/.*)?",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|search|sources|analysis)(/.*)?",
       "headers": [
         {
           "key": "Cache-Control",
