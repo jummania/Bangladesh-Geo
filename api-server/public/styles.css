@@ -56,7 +56,7 @@ a{color:var(--green);text-decoration:none}
 .stat b{display:block;font-size:clamp(20px,3vw,28px);line-height:1.1}
 .stat span{font-size:13.5px;opacity:.9}
 .container{max-width:1180px;margin:0 auto;padding:26px clamp(14px,3vw,32px) 60px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+.panel{background:var(--card);border:0;border-radius:var(--radius);box-shadow:var(--shadow);
   padding:20px;margin-bottom:26px}
 .panel-head{display:flex;justify-content:space-between;align-items:center}
 .panel-head h2{margin:0}
@@ -192,7 +192,7 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 
 /* unified structured data table — same JS on/off */
 a.tab,a.chip{text-decoration:none;display:inline-block}
-.seo-prerender{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--radius,12px);padding:22px;margin:22px 0;line-height:1.7}
+.seo-prerender{background:var(--card,#fff);border:0;border-radius:var(--radius,12px);padding:22px;margin:22px 0;line-height:1.7}
 .seo-prerender h2{margin-top:0;color:var(--green)}
 .seo-prerender a{color:var(--green);font-weight:600;text-decoration:none}
 .seo-prerender a:hover{color:var(--red);text-decoration:underline}
@@ -240,6 +240,7 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .page-search-section .list-filter{margin:8px 0 10px}
 .page-search-section .list-filter input[type=search]{background:#fff}
 
+/* Main outer card stroke width 0 (Jumman, 2026-12-26); inner table cards keep theirs. */
 /* Each table/list in its own card (Jumman, 2026-12-26): title, sentence,
    search (first card), meta, table and pager all inside the card. */
 .table-card{background:#fff;border:1.5px solid #cfe3d6;border-radius:14px;
