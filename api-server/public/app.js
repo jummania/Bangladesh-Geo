@@ -151,8 +151,11 @@ const namedCell = (table, id, bn, en) => {
   const label = lang === "bn" ? (bn || en) : (en || bn);
   return id != null && label ? placeLink(table, id, label) : null;
 };
-// Header reads naturally — এলাকা (the area it sits in); rivers may show
-// their main river instead, so মূল নদী / এলাকা there. Matches page.js.
+// এলাকা column only for variable-parent datasets; fixed-hierarchy tables
+// show their exact parent column instead. Matches page.js.
+const FIXED_PARENT = new Set(["divisions", "districts", "upazilas", "unions", "villages",
+  "city-corporations", "city-areas", "municipalities", "municipality-areas"]);
+const showArea = table => !FIXED_PARENT.has(table);
 const nearestParentLabel = table => table === "rivers"
   ? (lang === "bn" ? "মূল নদী / এলাকা" : "Main river / area")
   : (lang === "bn" ? "এলাকা" : "Area");
@@ -222,7 +225,7 @@ function cardHTML(table, r, clickableLabel) {
         + `<td>${esc(r.name_en || "—")}</td>`
       : `<td><a href="/${table}/${r.id}">${esc(r.name_en || "—")}</a></td>`
         + `<td>${esc(r.name_bn || "—")}</td>`)
-    + `<td>${nearestParentCell(r) || "—"}</td>`
+    + (showArea(table) ? `<td>${nearestParentCell(r) || "—"}</td>` : "")
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
         + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
@@ -260,7 +263,7 @@ function tableWrap(rows, withSource=true, start=1, table=null) {
     + `<th scope="col">#</th>` + (lang === "bn"
       ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
       : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
-    + sortTh(nearestParentLabel(table), "nearest_parent")
+    + (showArea(table) ? sortTh(nearestParentLabel(table), "nearest_parent") : "")
     + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
     + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;

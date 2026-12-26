@@ -560,10 +560,13 @@ const typeLabel=row=>isEn()
 const placeCell=(table,id)=>{const r=byId(table,id);
  return r?`<a href="/${table}/${r.id}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
-// Nearest parent column (Jumman, 2026-12-26): visible in EVERY table,
-// always the closest known parent (union/thana/upazila before district).
-// Header reads naturally — এলাকা (the area it sits in); rivers may show
-// their main river instead, so মূল নদী / এলাকা there.
+// এলাকা column (Jumman, 2026-12-26): ONLY for variable-parent datasets
+// (parent may be union/thana/upazila/district…). Fixed-hierarchy tables
+// show their exact parent column instead (জেলা→বিভাগ, উপজেলা→জেলা…);
+// divisions have no parent, so no এলাকা dash there either.
+const FIXED_PARENT=new Set(['divisions','districts','upazilas','unions','villages',
+ 'city-corporations','city-areas','municipalities','municipality-areas']);
+const showArea=table=>!FIXED_PARENT.has(table);
 const nearestParentLabel=table=>table==='rivers'
  ?L('মূল নদী / এলাকা','Main river / area'):L('এলাকা','Area');
 function nearestParentCell(table,r){
@@ -718,7 +721,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
         +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
-   +`<td>${nearestParentCell(table,r)||'—'}</td>`
+   +(showArea(table)?`<td>${nearestParentCell(table,r)||'—'}</td>`:'')
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
@@ -740,7 +743,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
   +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
                               :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
-  +th(nearestParentLabel(table),'nearest_parent')
+  +(showArea(table)?th(nearestParentLabel(table),'nearest_parent'):'')
   +(NO_POP.has(table)?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
   +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode'}[label]||label):label,key)).join('')
   +`</tr></thead>`
