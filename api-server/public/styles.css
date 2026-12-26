@@ -233,3 +233,9 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 
 .data-table thead th a{color:#fff;text-decoration:none}
 .data-table thead th a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* One search = own section, distinct from first table (Jumman, 2026-12-26) */
+.page-search-section{background:#eef6f1;border:1.5px solid var(--green);border-radius:12px;padding:14px 16px 6px;margin:20px 0 28px}
+.seo-prerender h3.page-search-title{margin:0 0 4px;color:var(--green);font-size:18px}
+.page-search-section .list-filter{margin:8px 0 10px}
+.page-search-section .list-filter input[type=search]{background:#fff}
