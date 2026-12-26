@@ -5145,5 +5145,124 @@
   "area_ha": 27.0,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 303,
+  "name_bn": "লোভার হাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [
+   295
+  ],
+  "area_ha": 3540,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 304,
+  "name_bn": "ধুপনীহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 305,
+  "name_bn": "বেদুহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 306,
+  "name_bn": "ডেঙ্গাইহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 307,
+  "name_bn": "শিখারখাঁহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 308,
+  "name_bn": "রুহিলাকান্দিহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 309,
+  "name_bn": "দেওচাপড়াহাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
  }
 ]
