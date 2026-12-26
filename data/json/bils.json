@@ -3763,7 +3763,7 @@
  },
  {
   "id": 220,
-  "name_bn": null,
+  "name_bn": "বামুনজি বিল",
   "name_en": "Bamuji Beel",
   "division_ids": [
    8
@@ -5422,7 +5422,7 @@
  },
  {
   "id": 316,
-  "name_bn": null,
+  "name_bn": "বড়বিলা বিল",
   "name_en": "Barabila Beel",
   "division_ids": [
    8
@@ -18981,7 +18981,7 @@
  },
  {
   "id": 1107,
-  "name_bn": null,
+  "name_bn": "গাজনার বিল",
   "name_en": "Gajnar Beel",
   "division_ids": [
    3
@@ -29824,7 +29824,7 @@
  },
  {
   "id": 1740,
-  "name_bn": null,
+  "name_bn": "খরকা বিল",
   "name_en": "Kharka Beel",
   "division_ids": [
    8
@@ -41293,7 +41293,7 @@
  },
  {
   "id": 2410,
-  "name_bn": null,
+  "name_bn": "রক্তদহ বিল",
   "name_en": "Raktadaha Beel",
   "division_ids": [
    3
@@ -48413,5 +48413,318 @@
   "area_ha": 10.76,
   "segments": 1,
   "source": "DBHWD Classification of Wetlands of Bangladesh, Annexure 4: Beels of Bangladesh (Dec 2016); data: WARPO National Water Resources Database (NWRD)"
+ },
+ {
+  "name_bn": "গুমাই বিল",
+  "name_en": "Gumai Beel",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   49
+  ],
+  "area_ha": 3000,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — গুমাই বিল (রাঙ্গুনিয়া, চট্টগ্রাম; আয়তন ৩,০০০ হেক্টর)",
+  "id": 2826,
+  "segments": 1
+ },
+ {
+  "name_bn": "ঘাগুটিয়া পদ্মবিল",
+  "name_en": "Ghagutia Padma Beel",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   246
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — ঘাগুটিয়া পদ্মবিল; adarbepari.com/tag/beel — ঘাগুটিয়ার পদ্মবিল (আখাউড়া, ব্রাহ্মণবাড়িয়া)",
+  "id": 2827,
+  "segments": 1
+ },
+ {
+  "name_bn": "ঘুকসি বিল",
+  "name_en": "Ghuksi Beel",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   271
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — ঘুকসি বিল (ধামইরহাট, নওগাঁ)",
+  "id": 2828,
+  "segments": 1
+ },
+ {
+  "name_bn": "চলন বিল",
+  "name_en": "Chalan Beel",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47,
+   49,
+   14
+  ],
+  "upazila_ids": [],
+  "area_ha": 207200,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — চলন বিল (নাটোর, সিরাজগঞ্জ, পাবনা; ১৯৮৬ জরিপে ২০৭২ বর্গকিমি); adarbepari.com/tag/beel — চলন বিল",
+  "id": 2829,
+  "segments": 1
+ },
+ {
+  "name_bn": "চাপাইগাছি বিল",
+  "name_en": "Chapaigachi Beel",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — চাপাইগাছি বিল (ঝাউদিয়া, কুষ্টিয়া; উপজেলা নিশ্চিত নয়)",
+  "id": 2830,
+  "segments": 1
+ },
+ {
+  "name_bn": "চিকলি বিল",
+  "name_en": "Chikli Beel",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "area_ha": 4.05,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — চিকলি বিল ও পার্ক (রংপুর শহরের উত্তরে; পার্ক ১০০ একর)",
+  "id": 2831,
+  "segments": 1
+ },
+ {
+  "name_bn": "তালবাড়িয়া বিল",
+  "name_en": "Talbaria Beel",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   146
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — তালবাড়িয়া বিল (দৌলতপুর, কুষ্টিয়া)",
+  "id": 2832,
+  "segments": 1
+ },
+ {
+  "name_bn": "দিঘলী বিল",
+  "name_en": "Dighli Beel",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   406
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — দিঘলী বিল (নওগাঁ সদর)",
+  "id": 2833,
+  "segments": 1
+ },
+ {
+  "name_bn": "বিল ডাকাতিয়া",
+  "name_en": "Dakatia Beel",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "area_ha": 12140.57,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — বিল ডাকাতিয়া (খুলনা; ৩০ হাজার একর)",
+  "id": 2834,
+  "segments": 1
+ },
+ {
+  "name_bn": "রৌমারী বিল",
+  "name_en": "Rowmari Beel",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   170
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — রৌমারী বিল (মেলান্দহ, জামালপুর)",
+  "id": 2835,
+  "segments": 1
+ },
+ {
+  "name_bn": "সাতলার বিল",
+  "name_en": "Satla Beel",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   11
+  ],
+  "upazila_ids": [
+   117
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — সাতলার বিল (উজিরপুর, বরিশাল)",
+  "id": 2836,
+  "segments": 1
+ },
+ {
+  "name_bn": "হাঁসাইগাড়ী বিল",
+  "name_en": "Hansaigari Beel",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   406
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia.org বিষয়শ্রেণী:বাংলাদেশের বিল — হাঁসাইগাড়ী বিল (নওগাঁ সদর)",
+  "id": 2837,
+  "segments": 1
+ },
+ {
+  "name_bn": "দেউন্দি শাপলা বিল",
+  "name_en": "Deundi Shapla Beel",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   285
+  ],
+  "area_ha": null,
+  "source": "adarbepari.com/tag/beel — দেউন্দি শাপলা বিল (চুনারুঘাট, হবিগঞ্জ)",
+  "id": 2838,
+  "segments": 1
+ },
+ {
+  "name_bn": "কাতুরিয়া পদ্মবিল",
+  "name_en": "Katuria Padma Beel",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "area_ha": null,
+  "source": "adarbepari.com/tag/beel — কাতুরিয়া পদ্মবিল (গাজীপুর; উপজেলা উল্লেখ নেই)",
+  "id": 2839,
+  "segments": 1
+ },
+ {
+  "name_bn": "ভূতিয়ার পদ্মবিল",
+  "name_en": "Bhutia Padma Beel",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [
+   144
+  ],
+  "area_ha": null,
+  "source": "adarbepari.com/tag/beel — ভূতিয়ার পদ্মবিল (তেরখাদা, খুলনা)",
+  "id": 2840,
+  "segments": 1
+ },
+ {
+  "name_bn": "আড়িয়াল বিল",
+  "name_en": "Arial Beel",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [
+   210
+  ],
+  "area_ha": 13600,
+  "source": "adarbepari.com/tag/beel — আড়িয়াল বিল (শ্রীনগর, মুন্সীগঞ্জ; প্রায় ১৩৬ বর্গকিমি)",
+  "id": 2841,
+  "segments": 1
+ },
+ {
+  "name_bn": "হালতির বিল",
+  "name_en": "Halti Beel",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   487
+  ],
+  "area_ha": null,
+  "source": "adarbepari.com/tag/beel — হালতির বিল (নলডাঙ্গা, নাটোর)",
+  "id": 2842,
+  "segments": 1
+ },
+ {
+  "name_bn": "বেলাই বিল",
+  "name_en": "Belai Beel",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "area_ha": null,
+  "source": "adarbepari.com/tag/beel — বেলাই বিল (গাজীপুর, কানাইয়া বাজার; উপজেলা উল্লেখ নেই)",
+  "id": 2843,
+  "segments": 1
+ },
+ {
+  "name_bn": "বাইক্কা বিল",
+  "name_en": "Baikka Beel",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   31
+  ],
+  "area_ha": 100,
+  "source": "adarbepari.com/tag/beel — বাইক্কা বিল (শ্রীমঙ্গল, মৌলভীবাজার; প্রায় ১০০ হেক্টর)",
+  "id": 2844,
+  "segments": 1
  }
 ]
