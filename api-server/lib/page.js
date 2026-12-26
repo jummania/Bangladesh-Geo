@@ -298,7 +298,16 @@ function detailMapPlaceholder(row,chain){
 function areaStats(level){
  const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),
        unions=load('unions'),villages=load('villages'),tourist=load('tourist_places'),
-       graves=load('mass_graves'),thanas=load('thanas'),postcodes=load('postcodes');
+       graves=load('mass_graves'),thanas=load('thanas'),postcodes=load('postcodes'),
+       postOffices=load('post_offices');
+ // Newer datasets (2026-12-26): many-to-many rows carry district_ids/
+ // division_ids; a river/haor/bil spanning several districts is counted
+ // in each one it flows through (basis note shown once on the page).
+ const nature={rivers:load('rivers'),haors:load('haors'),bils:load('bils'),
+   islands:load('islands'),chars:load('chars'),hills:load('hills'),
+   waterfalls:load('waterfalls'),forests:load('forests')};
+ const services={railway:load('railway_stations'),airports:load('airports'),
+   ports:load('ports'),universities:load('universities')};
  const distDiv={},upaDist={},unionUpa={};
  for(const d of dists)distDiv[d.id]=d.division_id;
  for(const u of upas)upaDist[u.id]=u.district_id;
@@ -315,7 +324,12 @@ function areaStats(level){
  const n={districts:count(dists,keyOf.district),upazilas:count(upas,keyOf.upazila),
    unions:count(unions,keyOf.union),villages:count(villages,keyOf.village),
    tourist:count(tourist,keyOf.tourist),graves:count(graves,keyOf.grave),
-   thanas:count(thanas,keyOf.thana),postcodes:count(postcodes,keyOf.postcode)};
+   thanas:count(thanas,keyOf.thana),postcodes:count(postcodes,keyOf.postcode),
+   postOffices:count(postOffices,r=>level==='division'?r.division_id:r.district_id)};
+ const idField=level==='division'?'division_ids':'district_ids';
+ const countIds=rows=>{const c={};for(const r of rows)for(const k of new Set(r[idField]||[]))c[k]=(c[k]||0)+1;return c;};
+ for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
+ for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
  const rows=level==='division'?divs:dists;
  const table=level==='division'?'divisions':'districts';
  return rows.map(d=>{const t=rowTotals(table,d)||{};
@@ -324,18 +338,28 @@ function areaStats(level){
      districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
      villages:n.villages[d.id]||0,tourist:n.tourist[d.id]||0,graves:n.graves[d.id]||0,
      thanas:n.thanas[d.id]||0,postcodes:n.postcodes[d.id]||0,
+     rivers:n.rivers[d.id]||0,haors:n.haors[d.id]||0,bils:n.bils[d.id]||0,
+     islands:n.islands[d.id]||0,chars:n.chars[d.id]||0,hills:n.hills[d.id]||0,
+     waterfalls:n.waterfalls[d.id]||0,forests:n.forests[d.id]||0,
+     railway:n.railway[d.id]||0,airports:n.airports[d.id]||0,
+     ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
+     postOffices:n.postOffices[d.id]||0,
+     gravesShare:graves.length?(n.graves[d.id]||0)/graves.length*100:0,
+     postOfficesPerLakh:pop?(n.postOffices[d.id]||0)/pop*100000:0,
      avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
      villagesPerUnion:n.unions[d.id]?(n.villages[d.id]||0)/n.unions[d.id]:0};});
 }
-function compareTable(stats,cols,sortKey,param,linkTable){
+function compareTable(stats,cols,sortKey,param,linkTable,q){
  const total=stats.reduce((a,r)=>a+r.population,0);
  for(const r of stats)r.share=total?r.population/total*100:0;
- if(!cols.some(c=>c[0]===sortKey))sortKey='population';
+ if(!cols.some(c=>c[0]===sortKey))sortKey=cols[0][0];
  const rows=[...stats].sort((a,b)=>b[sortKey]-a[sortKey]);
- const dec=k=>['share','avgHousehold','sexRatio','villagesPerUnion'].includes(k);
- const fmt=(k,v)=>dec(k)?(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10))+(k==='share'?'%':''):bnNum(v);
+ const dec=k=>['share','avgHousehold','sexRatio','villagesPerUnion','gravesShare','postOfficesPerLakh'].includes(k);
+ const keep=Object.entries(q||{}).filter(([k])=>k!==param&&k!=='lang')
+   .map(([k,v])=>'&'+k+'='+encodeURIComponent(v)).join('');
+ const fmt=(k,v)=>k==='gravesShare'?((v>0&&v<0.1)?(isEn()?v.toFixed(2):bnNum(v.toFixed(2))):(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10)))+'%':dec(k)?(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10))+(k==='share'?'%':''):bnNum(v);
  const head='<tr><th>#</th><th>'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>
-   `<th><a href="/analysis?${param}=${k}${isEn()?'&lang=en':''}">${esc(isEn()?en:bn)}</a></th>`).join('')+'</tr>';
+   `<th><a href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}">${esc(isEn()?en:bn)}</a></th>`).join('')+'</tr>';
  const body=rows.map((r,i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>`<td>${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
  return `<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
@@ -351,6 +375,12 @@ function extremesHtml(){
  const unionVillages={};for(const v of load('villages'))unionVillages[v.union_id]=(unionVillages[v.union_id]||0)+1;
  const topUnion=load('unions').map(u=>({d:u,n:unionVillages[u.id]||0})).sort((a,b)=>b.n-a.n)[0];
  const topGraves=[...dists].sort((a,b)=>b.graves-a.graves)[0];
+ const topBy=k=>[...dists].sort((a,b)=>b[k]-a[k])[0];
+ const maxBy=(rows,f)=>rows.filter(r=>r[f]!=null).sort((a,b)=>b[f]-a[f])[0];
+ const longestRiver=maxBy(load('rivers'),'length_km');
+ const largestHaor=maxBy(load('haors'),'area_ha');
+ const largestBil=maxBy(load('bils'),'area_ha');
+ const highestHill=maxBy(load('hills'),'height_m');
  const link=(t,r)=>`<a href="/${t}/${r.id}${langQ()}">${esc(nm(r))}</a>`;
  const rows=[
   [L('সবচেয়ে জনবহুল জেলা','Most populous district'),link('districts',byPop[0].d),bnNum(byPop[0].population)],
@@ -361,6 +391,15 @@ function extremesHtml(){
   [L('সবচেয়ে পুরনো উপজেলা','Oldest upazila'),link('upazilas',oldest(upas.map(u=>u.d))),bnYear(oldest(upas.map(u=>u.d)).formed_year)],
   [L('সবচেয়ে বেশি গ্রামের ইউনিয়ন','Union with most villages'),link('unions',topUnion.d),bnNum(topUnion.n)],
   [L('সবচেয়ে বেশি বধ্যভূমি ও গণকবরের জেলা','District with most killing fields and mass graves'),link('districts',topGraves.d),bnNum(topGraves.graves)],
+  [L('সবচেয়ে বেশি নদীর জেলা','District with most rivers'),link('districts',topBy('rivers').d),bnNum(topBy('rivers').rivers)],
+  [L('সবচেয়ে বেশি বিলের জেলা','District with most bils'),link('districts',topBy('bils').d),bnNum(topBy('bils').bils)],
+  [L('সবচেয়ে বেশি ভ্রমণের জায়গার জেলা','District with most tourist places'),link('districts',topBy('tourist').d),bnNum(topBy('tourist').tourist)],
+  [L('সবচেয়ে বেশি রেলস্টেশনের জেলা','District with most railway stations'),link('districts',topBy('railway').d),bnNum(topBy('railway').railway)],
+  [L('সবচেয়ে বেশি বিশ্ববিদ্যালয়ের জেলা','District with most universities'),link('districts',topBy('universities').d),bnNum(topBy('universities').universities)],
+  [L('সবচেয়ে লম্বা নদী','Longest river'),link('rivers',longestRiver),bnNum(longestRiver.length_km)+' '+L('কিমি','km')],
+  [L('সবচেয়ে বড় হাওর','Largest haor'),link('haors',largestHaor),bnNum(Math.round(largestHaor.area_ha))+' '+L('হেক্টর','ha')],
+  [L('সবচেয়ে বড় বিল','Largest bil'),link('bils',largestBil),bnNum(Math.round(largestBil.area_ha))+' '+L('হেক্টর','ha')],
+  [L('সর্বোচ্চ পাহাড়','Highest hill'),link('hills',highestHill),bnNum(highestHill.height_m)+' '+L('মিটার','m')],
  ];
  return `<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
   +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('বিষয়','Item')}</th><th>${L('নাম','Name')}</th><th>${L('মান','Value')}</th></tr></thead><tbody>`
@@ -405,11 +444,32 @@ function analysisHtml(q){
   ['graves','বধ্যভূমি ও গণকবর','Killing fields'],['thanas','থানা','Thanas'],
   ['postcodes','পোস্টকোড','Postcodes'],['tourist','ভ্রমণের জায়গা','Tourist places']];
  const distCols=divCols.filter(c=>c[0]!=='districts');
+ const natureCols=[['rivers','নদী','Rivers'],['haors','হাওর','Haors'],
+  ['bils','বিল','Bils'],['islands','দ্বীপ','Islands'],['chars','চর','Chars'],
+  ['hills','পাহাড়','Hills'],['waterfalls','ঝরনা','Waterfalls'],
+  ['forests','বন ও জাতীয় উদ্যান','Forests & national parks']];
+ const placeCols=[['tourist','ভ্রমণের জায়গা','Tourist places'],
+  ['graves','বধ্যভূমি ও গণকবর','Killing fields'],
+  ['gravesShare','বধ্যভূমি ও গণকবর (মোটের %)','Killing fields (% of total)'],
+  ['railway','রেলস্টেশন','Railway stations'],['airports','বিমানবন্দর','Airports'],
+  ['ports','বন্দর','Ports'],['universities','বিশ্ববিদ্যালয়','Universities'],
+  ['postOffices','পোস্ট অফিস','Post offices'],
+  ['postOfficesPerLakh','প্রতি লাখ জনে পোস্ট অফিস','Post offices per lakh people']];
+ const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে প্রবাহিত নদী, হাওর ও বিল প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor or bil flowing through several districts or divisions is counted in each of them, so these tables can add up to more than the national total. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
    +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
-   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions',q)
    +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
-   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts',q)
+   +basis
+   +`<h3>${L('প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division')}</h3>`
+   +compareTable(areaStats('division'),natureCols,q.nsort,'nsort','divisions',q)
+   +`<h3>${L('প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district')}</h3>`
+   +compareTable(areaStats('district'),natureCols,q.ndsort,'ndsort','districts',q)
+   +`<h3>${L('জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division')}</h3>`
+   +compareTable(areaStats('division'),placeCols,q.psort,'psort','divisions',q)
+   +`<h3>${L('জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district')}</h3>`
+   +compareTable(areaStats('district'),placeCols,q.pdsort,'pdsort','districts',q)
    +extremesHtml()+commonNamesHtml()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }

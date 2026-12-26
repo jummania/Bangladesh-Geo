@@ -310,7 +310,14 @@ module.exports=async(req,res)=>{
    const T=totals();
    const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
      villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),
-     thanas=load('thanas'),postcodes=load('postcodes');
+     thanas=load('thanas'),postcodes=load('postcodes'),postOffices=load('post_offices');
+   // Newer datasets: many-to-many rows counted in each district/division
+   // they span (same basis as the /analysis page note).
+   const nature={rivers:load('rivers'),haors:load('haors'),bils:load('bils'),
+     islands:load('islands'),chars:load('chars'),hills:load('hills'),
+     waterfalls:load('waterfalls'),forests:load('forests')};
+   const services={railway_stations:load('railway_stations'),airports:load('airports'),
+     ports:load('ports'),universities:load('universities')};
    const distDiv={},upaDist={},unionUpa={};
    for(const d of dists)distDiv[d.id]=d.division_id;
    for(const u of upas)upaDist[u.id]=u.district_id;
@@ -326,7 +333,12 @@ module.exports=async(req,res)=>{
          thana:t=>t.district_id,postcode:t=>t.district_id};
      const n={districts:count(dists,K.district),upazilas:count(upas,K.upazila),unions:count(unions,K.union),
        villages:count(villages,K.village),tourist_places:count(tourist,K.tourist),
-       mass_graves:count(graves,K.grave),thanas:count(thanas,K.thana),postcodes:count(postcodes,K.postcode)};
+       mass_graves:count(graves,K.grave),thanas:count(thanas,K.thana),postcodes:count(postcodes,K.postcode),
+       post_offices:count(postOffices,r=>level==='divisions'?r.division_id:r.district_id)};
+     const idField=level==='divisions'?'division_ids':'district_ids';
+     const countIds=rows=>{const c={};for(const r of rows)for(const k of new Set(r[idField]||[]))c[k]=(c[k]||0)+1;return c;};
+     for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
+     for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
      const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
        const pop=t.population_total||0,hh=t.households_total||0;
        return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
@@ -334,6 +346,14 @@ module.exports=async(req,res)=>{
          districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
          villages:n.villages[d.id]||0,mass_graves:n.mass_graves[d.id]||0,thanas:n.thanas[d.id]||0,
          postcodes:n.postcodes[d.id]||0,tourist_places:n.tourist_places[d.id]||0,
+         rivers:n.rivers[d.id]||0,haors:n.haors[d.id]||0,bils:n.bils[d.id]||0,
+         islands:n.islands[d.id]||0,chars:n.chars[d.id]||0,hills:n.hills[d.id]||0,
+         waterfalls:n.waterfalls[d.id]||0,forests:n.forests[d.id]||0,
+         railway_stations:n.railway_stations[d.id]||0,airports:n.airports[d.id]||0,
+         ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
+         post_offices:n.post_offices[d.id]||0,
+         mass_graves_share_percent:graves.length?+((n.mass_graves[d.id]||0)/graves.length*100).toFixed(2):null,
+         post_offices_per_lakh:pop?+((n.post_offices[d.id]||0)/pop*100000).toFixed(2):null,
          avg_household_size:hh?+(pop/hh).toFixed(2):null,
          females_per_100_males:t.population_male_total?+(t.population_female_total/t.population_male_total*100).toFixed(1):null,
          villages_per_union:n.unions[d.id]?+((n.villages[d.id]||0)/n.unions[d.id]).toFixed(1):null};});
