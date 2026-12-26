@@ -446,7 +446,7 @@ function detailFacts(table,row,extraCounts){
 const EN_LABELS={title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
  heroTitle:'Every village of Bangladesh, in one place',
  heroSub:'Division to village — complete administrative data with population, households and location.',
- search:'Search',try:'Try:',browse:'Division',city:'City Corporation',
+ search:'Search',try:'Try:',browse:'Division',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',analysisTab:'Analysis',specialTab:'Special Unit',city:'City Corporation',
  municipality:'Municipality',massgraves:'Killing Field & Mass Grave',postcodesTab:'Post Office & Postcode',
  thanasTab:'Thana',postofficesTab:'Post Office & Postcode',haorsTab:'Haor',haorsTitle:'Haors',bilsTab:'Bil',islandsTab:'Island',charsTab:'Char',riversTab:'River',touristTab:'Tourist Place',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
  postcodesTitle:'Postcode',postofficesTitle:'Post Offices',thanasTitle:'Thana (Police Station)',
@@ -478,8 +478,8 @@ function render(meta,prerender,status){
      '$1<a class="chip" href="/search?q=Talshahar&amp;lang=en">Talshahar</a><a class="chip" href="/search?q=Dhaka&amp;lang=en">Dhaka</a><a class="chip" href="/search?q=Sajek&amp;lang=en">Sajek</a><a class="chip" href="/search?q=Cox%27s+Bazar&amp;lang=en">Cox\'s Bazar</a>');
    html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search">',
      '<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search"><input type="hidden" name="lang" value="en">');
-   html=html.replace(/<a class="tab( active)?" data-tab="([^"]+)" href="([^"]+)"/g,
-     (m,a,n,h)=>`<a class="tab${a||''}" data-tab="${n}" href="${h}?lang=en"`);
+   html=html.replace(/<a class="(tab|tab-sub)( active)?" data-tab="([^"]+)" href="([^"]+)"/g,
+     (m,c,a,n,h)=>`<a class="${c}${a||''}" data-tab="${n}" href="${h}?lang=en"`);
    html=html.replace('<a class="brand" href="/" id="brandHome">','<a class="brand" href="/?lang=en" id="brandHome">');
    html=html.replace(/<p class="footer-links">[\s\S]*?<\/p>/,
      '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/mass-graves?lang=en">Killing Field & Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/post-offices?lang=en">Post Office &amp; Postcode</a> · <a href="/rivers?lang=en">River</a> · <a href="/haors?lang=en">Haor</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
@@ -492,8 +492,14 @@ function render(meta,prerender,status){
  }
  // JS-off tab selected state follows the route, not always browse.
  const activeTab=meta.tab===undefined?'browse':meta.tab;
- html=html.replace(/<a class="tab( active)?" data-tab="([^"]+)"/g,
-   (m,_,name)=>`<a class="tab${name===activeTab?' active':''}"${name===activeTab?' aria-current="page"':''} data-tab="${name}"`);
+ const TAB_GROUP={browse:'admin',city:'admin',municipality:'admin',thanas:'admin',special:'admin',
+   rivers:'nature',haors:'nature',bils:'nature',islands:'nature',chars:'nature',hills:'nature',waterfalls:'nature',
+   tourist:'places',postcodes:'places',massgraves:'places'};
+ const activeGroup=TAB_GROUP[activeTab];
+ html=html.replace(/<summary class="tab( active)?" data-group="([^"]+)"/g,
+   (m,_,g)=>`<summary class="tab${g===activeGroup?' active':''}" data-group="${g}"`);
+ html=html.replace(/<a class="(tab|tab-sub)( active)?" data-tab="([^"]+)"/g,
+   (m,c,_,name)=>`<a class="${c}${name===activeTab?' active':''}"${name===activeTab?' aria-current="page"':''} data-tab="${name}"`);
  const rep=(re,val)=>{html=html.replace(re,val);};
  rep(/<title>[^<]*<\/title>/,`<title>${esc(meta.title)}</title>`);
  rep(/(<meta name="description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);

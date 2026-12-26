@@ -239,3 +239,13 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 .seo-prerender h3.page-search-title{margin:0 0 4px;color:var(--green);font-size:18px}
 .page-search-section .list-filter{margin:8px 0 10px}
 .page-search-section .list-filter input[type=search]{background:#fff}
+
+/* grouped tabs: 15 sections under 4 top tabs */
+.tab-group{position:relative}
+.tab-group>summary.tab{list-style:none;display:inline-block}
+.tab-group>summary.tab::-webkit-details-marker{display:none}
+.tab-menu{position:absolute;top:calc(100% + 6px);left:0;z-index:50;min-width:230px;background:#fff;border:1.5px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;display:flex;flex-direction:column;gap:2px}
+.tab-sub{display:block;padding:9px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap}
+.tab-sub:hover{background:#e7f2ec;color:var(--green)}
+.tab-sub.active{background:var(--green);color:#fff}
+@media(max-width:560px){.tab-menu{min-width:200px}}
