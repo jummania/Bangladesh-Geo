@@ -19,7 +19,6 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 18,62,5,40,Charfasson Paurashava,,,50,22.19295133,90.76295173
 19,62,5,332,Daulatkhan Paurashava,দৌলতখাঁ পৌরসভা,,67,22.60082752,90.74664221
 20,62,5,333,Lalmohan Paurashava,লালমোহন পৌরসভা,,83,22.33930715,90.73412257
-21,13,3,468,Bogura Paurashava,বগুড়া পৌরসভা,,20,24.81931579,89.38447903
 22,13,3,124,Bogura Paurashava,বগুড়া পৌরসভা,,20,24.85125963,89.36905111
 23,13,3,125,Dhunat Paurashava,৬নং ধুনট সদর পৌরসভা,,30,24.68378812,89.5438911
 24,13,3,126,Dupchachia Paurashava,দুপচাঁচিয়া পৌরসভা,,37,24.87300031,89.17464849

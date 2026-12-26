@@ -964,7 +964,7 @@
  },
  {
   "id": 62,
-  "name_bn": "ইউনিভার্সিটি অব ক্রিয়েটিভ টেকনোলজি, চট্টগ্রাম",
+  "name_bn": null,
   "name_en": "University of Science & Technology Chittagong",
   "type": "private",
   "division_ids": [
@@ -1279,7 +1279,7 @@
  },
  {
   "id": 83,
-  "name_bn": "ইসলামী বিশ্ববিদ্যালয়, বাংলাদেশ",
+  "name_bn": null,
   "name_en": "City University, Bangladesh",
   "type": "private",
   "division_ids": [
@@ -1459,7 +1459,7 @@
  },
  {
   "id": 95,
-  "name_bn": "এশিয়ান ইউনিভার্সিটি অব বাংলাদেশ",
+  "name_bn": null,
   "name_en": "Eastern University, Bangladesh",
   "type": "private",
   "division_ids": [
@@ -1684,7 +1684,7 @@
  },
  {
   "id": 110,
-  "name_bn": "ইসলামী বিশ্ববিদ্যালয়, বাংলাদেশ",
+  "name_bn": null,
   "name_en": "Asa University Bangladesh",
   "type": "private",
   "division_ids": [
