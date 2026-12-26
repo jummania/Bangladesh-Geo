@@ -125,7 +125,7 @@ const SOURCES={
  hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
  waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
  forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়া ও RailTrack BD-র তালিকা মিলিয়ে ৫৭১টি; এর মধ্যে প্রস্তাবিত/বন্ধগুলো অবস্থা কলামে চিহ্নিত। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
+ 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়া ও RailTrack BD-র তালিকা মিলিয়ে ৫৭১টি; অবস্থা জানা থাকলে বিস্তারিত পেজে দেওয়া আছে। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
  airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, বাকিগুলো সীমিত/নির্মাণাধীন।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
@@ -144,7 +144,7 @@ const SOURCES_EN={
  hills:'Note: no official complete hill list exists; this follows Bengali Wikipedia peak list and categories. Heights are GPS-based; officially recognised highest is Tazing Dong (Bijoy), by GPS Saka Haphong is highest.',
  waterfalls:'Note: no official complete waterfall list exists; this follows the Bengali Wikipedia waterfall category with verified locations.',
  forests:'Note: terrestrial protected forests — 19 national parks, 19 wildlife sanctuaries, 10 ecoparks, 2 safari parks, 3 others; per Forest Department declarations (Wikipedia list). Marine protected areas and dolphin sanctuaries are not included.',
- 'railway-stations':'Note: 571 stations per Bengali Wikipedia and RailTrack BD lists; proposed/closed ones are marked (marked in the status column, not yet operating). No official complete list is published.',
+ 'railway-stations':'Note: 571 stations per Bengali Wikipedia and RailTrack BD lists; status is shown on the detail page where known. No official complete list is published.',
  airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, rest limited/under construction.',
  ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
@@ -704,6 +704,13 @@ const typeCol=['ধরন',r=>textCell(typeLabel(r)),'type'];
 const STATUS_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'চালু',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
 const STATUS_EN={operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
 const statusCol=['অবস্থা',r=>textCell(r.status?(isEn()?(STATUS_EN[r.status]||String(r.status).replace(/_/g,' ')):(STATUS_BN[r.status]||String(r.status).replace(/_/g,' '))):'—'),'status'];
+// Dash-heavy list columns removed (Jumman, 2026-12-26): a column mostly
+// '—' is useless in the list; the value stays on the detail page and in
+// the API. Removed: mass-graves মৌজা (dash 2,842/3,030 = 93.8%) and
+// অবস্থান (location_text mostly repeats এলাকা/জেলা), waterfalls উচ্চতা
+// (dash 38/40), railway অবস্থা (status dash 571/571; status_bn on detail),
+// islands আয়তন (dash 58/108 = 53.7%). Rivers মূল নদী kept despite 62.3%
+// dash: parent relation Jumman explicitly asked for (534 filled).
 const TABLE_COLS={
  divisions:[formedCol],
  districts:[divisionCol,formedCol],
@@ -717,19 +724,19 @@ const TABLE_COLS={
  'municipality-areas':[wardCol,mauzaCol,
    ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id),'municipality']],
  'special-units':[typeCol,upazilaCol,districtCol],
- 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text),'location'],mauzaCol,districtCol],
+ 'mass-graves':[typeCol,districtCol],
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
  'post-offices':[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol,['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
  'tourist-places':[districtCol],
  haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol],
  chars:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  hills:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
- waterfalls:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
+ waterfalls:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol],
  forests:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- 'railway-stations':[typeCol,['স্টেশন কোড',r=>textCell(r.station_code),'type'],statusCol],
+ 'railway-stations':[typeCol,['স্টেশন কোড',r=>textCell(r.station_code),'type']],
  airports:[typeCol,['IATA',r=>textCell(r.iata),'type']],
  ports:[typeCol,statusCol],
  universities:[['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnNum(r.established_year):'—'),'established_year']],
