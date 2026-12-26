@@ -5264,5 +5264,91 @@
   "area_ha": null,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 310,
+  "name_bn": "বরাম হাওর",
+  "name_en": "Baram",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [
+   33,
+   294
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "হাওর বোর্ড Master Plan 2012 (DBHWD, Dec 2016); সাম্প্রতিক অস্তিত্ব যাচাইকৃত"
+ },
+ {
+  "id": 311,
+  "name_bn": "কালিয়াকোটা হাওর",
+  "name_en": "Kalikota",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [
+   294
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "হাওর বোর্ড Master Plan 2012 (DBHWD, Dec 2016); সাম্প্রতিক অস্তিত্ব যাচাইকৃত"
+ },
+ {
+  "id": 312,
+  "name_bn": "উগদল বিল",
+  "name_en": "Udgal Beel",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [
+   294
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "হাওর বোর্ড Master Plan 2012 (DBHWD, Dec 2016); সাম্প্রতিক অস্তিত্ব যাচাইকৃত"
+ },
+ {
+  "id": 313,
+  "name_bn": "চাউলধনী হাওর",
+  "name_en": "Chauldhani",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   72
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "হাওর বোর্ড Master Plan 2012 (DBHWD, Dec 2016); সাম্প্রতিক অস্তিত্ব যাচাইকৃত"
+ },
+ {
+  "id": 314,
+  "name_bn": "পাঙ্গাসিয়া হাওর",
+  "name_en": "Pangachia",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   319
+  ],
+  "area_ha": null,
+  "segments": 1,
+  "source": "হাওর বোর্ড Master Plan 2012 (DBHWD, Dec 2016); সাম্প্রতিক অস্তিত্ব যাচাইকৃত"
  }
 ]
