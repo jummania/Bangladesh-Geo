@@ -185,14 +185,15 @@ function totals(){
   o.population+=Number(r.population)||0;o.households+=Number(r.households)||0;
   o.population_male+=Number(r.population_male)||0;o.population_female+=Number(r.population_female)||0;
   o.population_hijra+=Number(r.population_hijra)||0;};
- const unionUp={},muniUp={},upDist={},distDiv={},ccDist={};
+ const unionUp={},muniUp={},upDist={},distDiv={},ccDist={},specUp={};
  for(const u of load('upazilas'))upDist[u.id]=u.district_id;
  for(const d of load('districts'))distDiv[d.id]=d.division_id;
  for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
  for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
  for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
+ for(const s of load('special_units'))specUp[s.id]=s.upazila_id;
  const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
- for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id],r);}
+ for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id]||specUp[r.special_unit_id],r);}
  for(const r of load('city_areas')){add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
  for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
  totalsCache=T;return T;
@@ -503,7 +504,7 @@ function render(meta,prerender,status){
    html=html.replace(/<p class="footer-links">[\s\S]*?<\/p>/,
      '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/postcodes?lang=en">Postcode</a> · <a href="/post-offices?lang=en">Post Office</a> · <a href="/mass-graves?lang=en">Killing Field & Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
    html=html.replace('<a href="/sources" data-i18n="footer">','<a href="/sources?lang=en" data-i18n="footer">');
-   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['326','Municipality'],['3,040','Killing Field & Mass Grave'],['1,349','Postcode'],['638','Thana'],['9,788','Post Office'],['2,017','Tourist Place']];
+   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['13','City Corporation'],['325','Municipality'],['3,030','Killing Field & Mass Grave'],['1,349','Postcode'],['639','Thana'],['9,788','Post Office'],['2,012','Tourist Place']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats" aria-live="polite">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -791,7 +792,7 @@ const SOURCES_PAGE_EN=`<section class="seo-prerender sources-page"><h2>Sources</
 <li><strong>BBS Geocode List 2017 (PDF)</strong><br>Bengali names of villages and unions were taken from the geocode PDFs of 64 districts.<br><a href="https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d" target="_blank" rel="noopener">BBS geocode list page</a></li>
 <li><strong>BBS GIS / ArcGIS</strong><br>Locations (latitude, longitude) of villages and areas and the 19-digit geocode were verified and taken from here.<br><a href="https://gis.gov.bd/geoportal-map" target="_blank" rel="noopener">gis.gov.bd</a></li>
 <li><strong>Union Parishad government websites</strong><br>Bengali village names were collected and verified from the gov.bd sites of <strong>4,568</strong> Union Parishads. Barisalpedia was also used for Barishal, and doubtful names were verified with Wikipedia and news media.</li>
-<li><strong>Bangla Wikipedia — list of thanas</strong><br>Names and districts of <strong>638</strong> thanas were taken from here.<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">List of thanas of Bangladesh</a></li>
+<li><strong>Bangla Wikipedia — list of thanas</strong><br>Names and districts of <strong>639</strong> thanas (638 from here, Halda Thana approved 2026-07-01 added) were taken from here.<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">List of thanas of Bangladesh</a></li>
 <li><strong>ifahimreza/bangladesh-geojson — postcodes</strong><br><strong>1,349</strong> postcodes and post office names were taken from here.<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>Songramer Notebook and Ministry of Liberation War Affairs — killing fields and mass graves</strong><br>Names, descriptions and locations of <strong>3,040</strong> killing fields and mass graves were taken from these two sources.<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">Songramer Notebook</a></li>
 <li><strong>VromonGuide — tourist places</strong><br>VromonGuide (854), Unseen Bangladesh 64-district list (118), Wikivoyage district list (932, 60 districts), Goofly24 64-district list, Department of Archaeology protected sites (233) and Bengali Wikipedia notable places merged and deduplicated, for <strong>2,175</strong> total.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>

@@ -127,14 +127,15 @@ function totals(){
   o.population_total+=Number(r.population)||0;o.households_total+=Number(r.households)||0;
   o.population_male_total+=Number(r.population_male)||0;o.population_female_total+=Number(r.population_female)||0;
   o.population_hijra_total+=Number(r.population_hijra)||0;};
- const unionUp={},muniUp={},upDist={},distDiv={},ccDist={};
+ const unionUp={},muniUp={},upDist={},distDiv={},ccDist={},specUp={};
  for(const u of load('upazilas'))upDist[u.id]=u.district_id;
  for(const d of load('districts'))distDiv[d.id]=d.division_id;
  for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
  for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
  for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
+ for(const s of load('special_units'))specUp[s.id]=s.upazila_id;
  const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
- for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id],r);}
+ for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id]||specUp[r.special_unit_id],r);}
  for(const r of load('city_areas')){add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
  for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
  totalsCache=T;return T;
@@ -296,7 +297,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:326,'municipality-areas':10846,'special-units':12,'mass-graves':3040,postcodes:1349,thanas:638,'post-offices':9788,'tourist-places':2017,rivers:1415,haors:313,bils:2844,islands:109,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:181}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3030,postcodes:1349,thanas:639,'post-offices':9788,'tourist-places':2012,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:181}});
  }
 
  if(parts[0]==='analysis'){
