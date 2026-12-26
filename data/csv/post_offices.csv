@@ -58,7 +58,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 57,1,3,25,,লেদার ইনস্টিটিউট টিএসও,Leather Institute TSO,1209,458,TSO,7,4,Hazaribag,1,True
 58,1,3,37,,কারিগরি শিক্ষা বোর্ড টিএসও,karigori shikkha board TSO,1210,,TSO,66,23,Sher-E-Banglanagar,1,True
 59,1,3,2,,আলিয়া মাদ্রাসা টিএসও,Alia Madrasha TSO,1211,471,TSO,6,3,Chalk Bazar,1,True
-60,1,3,,57,আশরাফাবাদ ইডিবিও,Ashrafabad EDBO,1211,471,EDBO,192,44,Keraniganj,1,True
+60,1,3,52,57,আশরাফাবাদ ইডিবিও,Ashrafabad EDBO,1211,471,EDBO,192,44,Keraniganj,1,True
 61,1,3,2,,চক বাজার ডে টিএসও,Chalk Bazar(Day) TSO,1211,471,TSO,5,3,Chalk Bazar,1,True
 62,1,3,3,,পোস্তা টিএসও,Posta TSO,1211,471,TSO,10,5,Lalbag,1,True
 63,1,3,3,,মাধ্যমিক শিক্ষা টিএসও,Secondary Education TSO,1211,471,TSO,8,5,Lalbag,1,True
@@ -104,29 +104,29 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 103,1,3,25,,ইসলামী আরবি বিশ্ববিদ্যালয় টিএসও,islami arbi university TSO,1231,,TSO,79,27,Hazaribagh,1,True
 104,1,3,8,,ধনিয়া টিএসও,Dhania TSO,1236,,TSO,28,12,Kadamtoli,1,True
 105,1,3,43,,ভাটারা টিএসও,Vatara TSO,1245,,TSO,94,35,Vatara,1,True
-106,1,3,,57,বেউতা ইডিবিও,Bewta EDBO,1310,468,EDBO,188,44,Keraniganj,1,True
-107,1,3,,57,ভাগাইর ইডিবিও,Bhagair EDBO,1310,468,EDBO,171,44,Keraniganj,1,True
-108,1,3,,57,,Brammankrita EDBO,1310,468,EDBO,186,44,Keraniganj,1,True
-109,1,3,,57,কেরাণীগঞ্জ ইউপিও,Keraniganj UPO,1310,468,UPO,168,44,Keraniganj,1,True
-110,1,3,,57,পশ্চিমদী ইডিবিও,Paschimdi EDBO,1310,468,EDBO,172,44,Keraniganj,1,True
-111,1,3,,57,রাজাবাড়ি ইডিবিও,Rajabari EDBO,1310,468,EDBO,185,44,Keraniganj,1,True
-112,1,3,,57,রুহিতপুর ইডিবিও,Ruhitpur EDBO,1310,468,EDBO,187,44,Keraniganj,1,True
-113,1,3,,57,শাক্তা ইডিবিও,Shakta EDBO,1310,468,EDBO,184,44,Keraniganj,1,True
-114,1,3,,57,শ্যামলাপুর ইডিবিও,Shaymlapur EDBO,1310,468,EDBO,183,44,Keraniganj,1,True
-115,1,3,,57,,Shuvedda EDBO,1310,468,EDBO,182,44,Keraniganj,1,True
-116,1,3,,57,সোনাকান্দা ইডিবিও,Sonakanda EDBO,1310,468,EDBO,181,44,Keraniganj,1,True
-117,1,3,,57,,Telepur EDBO,1310,468,EDBO,189,44,Keraniganj,1,True
-118,1,3,,57,,Abdullahpur EDBO,1311,466,EDBO,174,44,Keraniganj,1,True
-119,1,3,,57,ঢাকা জুট মিলস এসও,Dhaka Jute Mills SO,1311,466,SO,190,44,Keraniganj,1,True
-120,1,3,,57,,Dholesshor EDBO,1311,466,EDBO,179,44,Keraniganj,1,True
-121,1,3,,57,পার গেন্ডারিয়া ইডিবিও,Par Gendaria EDBO,1311,466,EDBO,180,44,Keraniganj,1,True
-122,1,3,,57,,Teghria EDBO,1311,466,EDBO,173,44,Keraniganj,1,True
-123,1,3,,57,আটি ইডিএসও,Ati EDSO,1312,465,EDSO,178,44,Keraniganj,1,True
-124,1,3,,57,ইটাভাড়া ইডিবিও,Itavara EDBO,1313,467,EDBO,175,44,Keraniganj,1,True
-125,1,3,,57,কলাতিয়া এসও,Kalatia SO,1313,467,SO,191,44,Keraniganj,1,True
-126,1,3,,57,খাড়াকান্দি ইডিবিও,Kharakandi EDBO,1313,467,EDBO,177,44,Keraniganj,1,True
-127,1,3,,57,তারানগর ইডিবিও,Taranagar EDBO,1313,467,EDBO,176,44,Keraniganj,1,True
-128,1,3,,57,ভাকুর্তা ইডিবিও,Vakurta EDBO,1313,467,EDBO,193,44,Keraniganj,1,True
+106,1,3,52,57,বেউতা ইডিবিও,Bewta EDBO,1310,468,EDBO,188,44,Keraniganj,1,True
+107,1,3,52,57,ভাগাইর ইডিবিও,Bhagair EDBO,1310,468,EDBO,171,44,Keraniganj,1,True
+108,1,3,52,57,,Brammankrita EDBO,1310,468,EDBO,186,44,Keraniganj,1,True
+109,1,3,52,57,কেরাণীগঞ্জ ইউপিও,Keraniganj UPO,1310,468,UPO,168,44,Keraniganj,1,True
+110,1,3,52,57,পশ্চিমদী ইডিবিও,Paschimdi EDBO,1310,468,EDBO,172,44,Keraniganj,1,True
+111,1,3,52,57,রাজাবাড়ি ইডিবিও,Rajabari EDBO,1310,468,EDBO,185,44,Keraniganj,1,True
+112,1,3,52,57,রুহিতপুর ইডিবিও,Ruhitpur EDBO,1310,468,EDBO,187,44,Keraniganj,1,True
+113,1,3,52,57,শাক্তা ইডিবিও,Shakta EDBO,1310,468,EDBO,184,44,Keraniganj,1,True
+114,1,3,52,57,শ্যামলাপুর ইডিবিও,Shaymlapur EDBO,1310,468,EDBO,183,44,Keraniganj,1,True
+115,1,3,52,57,,Shuvedda EDBO,1310,468,EDBO,182,44,Keraniganj,1,True
+116,1,3,52,57,সোনাকান্দা ইডিবিও,Sonakanda EDBO,1310,468,EDBO,181,44,Keraniganj,1,True
+117,1,3,52,57,,Telepur EDBO,1310,468,EDBO,189,44,Keraniganj,1,True
+118,1,3,52,57,,Abdullahpur EDBO,1311,466,EDBO,174,44,Keraniganj,1,True
+119,1,3,52,57,ঢাকা জুট মিলস এসও,Dhaka Jute Mills SO,1311,466,SO,190,44,Keraniganj,1,True
+120,1,3,52,57,,Dholesshor EDBO,1311,466,EDBO,179,44,Keraniganj,1,True
+121,1,3,52,57,পার গেন্ডারিয়া ইডিবিও,Par Gendaria EDBO,1311,466,EDBO,180,44,Keraniganj,1,True
+122,1,3,52,57,,Teghria EDBO,1311,466,EDBO,173,44,Keraniganj,1,True
+123,1,3,52,57,আটি ইডিএসও,Ati EDSO,1312,465,EDSO,178,44,Keraniganj,1,True
+124,1,3,52,57,ইটাভাড়া ইডিবিও,Itavara EDBO,1313,467,EDBO,175,44,Keraniganj,1,True
+125,1,3,52,57,কলাতিয়া এসও,Kalatia SO,1313,467,SO,191,44,Keraniganj,1,True
+126,1,3,52,57,খাড়াকান্দি ইডিবিও,Kharakandi EDBO,1313,467,EDBO,177,44,Keraniganj,1,True
+127,1,3,52,57,তারানগর ইডিবিও,Taranagar EDBO,1313,467,EDBO,176,44,Keraniganj,1,True
+128,1,3,52,57,ভাকুর্তা ইডিবিও,Vakurta EDBO,1313,467,EDBO,193,44,Keraniganj,1,True
 129,1,3,56,,,Awna EDBO,1320,482,EDBO,220,45,Nawabganj,1,True
 130,1,3,56,,বাহ্রা ইডিবিও,Bahra EDBO,1320,482,EDBO,196,45,Nawabganj,1,True
 131,1,3,56,,,Bardhan Parha EDBO,1320,482,EDBO,201,45,Nawabganj,1,True
@@ -247,9 +247,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 246,1,29,70,,,Charbaktaboli EDBO,1421,708,EDBO,1207,97,Narayanganj Sadar,9,True
 247,1,29,70,,,Dapaldrakpur EDBO,1421,708,EDBO,1200,97,Narayanganj Sadar,9,True
 248,1,29,70,,ফতুল্লা বাজার এসও,Fatullah Bazar SO,1421,708,SO,1204,97,Narayanganj Sadar,9,True
-249,1,3,,57,,Kunda EDBO,1421,708,EDBO,170,44,Keraniganj,1,True
+249,1,3,52,57,,Kunda EDBO,1421,708,EDBO,170,44,Keraniganj,1,True
 250,1,29,70,,কুতুবপুর ইডিবিও,Kutubpur EDBO,1421,708,EDBO,1208,97,Narayanganj Sadar,9,True
-251,1,3,,57,,Uttar panagaon EDBO,1421,708,EDBO,169,44,Keraniganj,1,True
+251,1,3,52,57,,Uttar panagaon EDBO,1421,708,EDBO,169,44,Keraniganj,1,True
 252,1,29,76,,,Kachpur EDBO,1430,718,EDBO,1266,101,Sonargaon,9,True
 253,1,3,10,,,Mizmizi Bazar EDBO,1430,718,EDBO,231,46,Demra,1,True
 254,1,29,70,,সিদ্ধিরগঞ্জ ইউপিও,Siddirganj UPO,1430,718,UPO,1214,97,Narayanganj Sadar,9,True
