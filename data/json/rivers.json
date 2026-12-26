@@ -109,7 +109,9 @@
   "district_ids": [
    9
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   98
+  ],
   "parent_river_id": 769,
   "source_mouth": "পুরাতন ব্রহ্মপুত্র নদ",
   "outfall_mouth": "খিরু (ত্রিশাল)",
@@ -555,7 +557,9 @@
   "district_ids": [
    14
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   134
+  ],
   "parent_river_id": null,
   "source_mouth": "ইছামতি (পাবনা) সীথিয়া (পাবনা)",
   "outfall_mouth": "বাদাই (বেড়া, পাবনা)",
@@ -573,7 +577,10 @@
   "district_ids": [
    59
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   36,
+   320
+  ],
   "parent_river_id": 1351,
   "source_mouth": "সোমেশ্বরী (দুর্গাপুর, নেত্রকোণা)",
   "outfall_mouth": "উপদাখালী (কলমাকান্দা, নেত্রকোণা)",
@@ -714,7 +721,9 @@
   "district_ids": [
    5
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   70
+  ],
   "parent_river_id": 1380,
   "source_mouth": "হাকর (শার্শা, যশোর)",
   "outfall_mouth": "ইছামতি কালিন্দী শোর যশোর)",
@@ -1163,7 +1172,9 @@
   "district_ids": [
    14
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   134
+  ],
   "parent_river_id": null,
   "source_mouth": "পদ্মা পাবনা সদর)",
   "outfall_mouth": "হরাসাগড় (বেড়া, পাবনা)",
@@ -2419,7 +2430,9 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   360
+  ],
   "parent_river_id": 24,
   "source_mouth": "আত্রাই (ভূষিরবন্দর, চিরিরবন্দর)",
   "outfall_mouth": "আত্রাই (মোহনপুর, সদর, দিনাজপুর)",
@@ -2533,7 +2546,9 @@
   "district_ids": [
    14
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   134
+  ],
   "parent_river_id": null,
   "source_mouth": "গাঙ্গভাঙ্গা বিল( সীথিয়া পাবনা)",
   "outfall_mouth": "ব্রহ্মপুত্র-যমুনা (বেড়া,পাবনা)",
@@ -3444,7 +3459,9 @@
   "district_ids": [
    60
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   325
+  ],
   "parent_river_id": null,
   "source_mouth": "ভারতের (মেঘালয় রাজ্যের বিনাইগাতী গান্ধীগাও )",
   "outfall_mouth": "পুরাতন ব্রহ্মপুত্র (ঝিনাইগাতী, শেরপুর)",
@@ -3837,7 +3854,9 @@
   "district_ids": [
    25
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   378
+  ],
   "parent_river_id": 1136,
   "source_mouth": "মেঘনা (আপার)",
   "outfall_mouth": "নিম্নাঞ্চল (কুলিয়ারচর)",
@@ -6857,7 +6876,9 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   186
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল (টাঙ্গাইল)",
   "outfall_mouth": "তুরাগ (কালিয়াকৈর, গাজীপুর)",
@@ -8453,7 +8474,9 @@
    22,
    21
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   375
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা(পানছড়ি, খাগড়াছড়ি)",
   "outfall_mouth": "কাপ্তাই হুদ (নোনিয়রচর, রাঙামাটি)",
@@ -8715,7 +8738,9 @@
   "district_ids": [
    37
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   393
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল (গাংনী)",
   "outfall_mouth": "কাজলা",
@@ -9772,7 +9797,9 @@
    20,
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   445
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা (নাইক্ষ্যংছড়ি, বান্দরবান)",
   "outfall_mouth": "ঙ্লু",
@@ -10030,7 +10057,9 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   180
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা (দুমদুমিয়া, জুরাছড়ি, রাঙ্গামাটি)",
   "outfall_mouth": "কর্ণফুলী(বেরকল, রাঙামাটি)",
@@ -10069,7 +10098,9 @@
    20,
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   372
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা (বান্দরবান সদর, বান্দরবান)",
   "outfall_mouth": "সাঙ্জু চন্দনাইশ, চট্টগ্রাম)",
@@ -10490,7 +10521,9 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   85
+  ],
   "parent_river_id": 24,
   "source_mouth": "আত্রাই (মালিজল, বীরগঞ্জ, দিনাজপুর)",
   "outfall_mouth": "পুনর্ভবা (রাজাপাড়াঘাট, সদর, দিনাজপুর)",
@@ -10816,7 +10849,9 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   469
+  ],
   "parent_river_id": 151,
   "source_mouth": "কাঠালিয়া (তিতাস)",
   "outfall_mouth": "লোয়ার তিতাস",
@@ -11610,7 +11645,9 @@
   "district_ids": [
    60
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   325
+  ],
   "parent_river_id": null,
   "source_mouth": "সোমশ্বরী (তীতিহাটি শ্রীবরদী)",
   "outfall_mouth": "বালিয়া বিল (ঝিনাইগাতী)",
@@ -12712,7 +12749,10 @@
    21,
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   492,
+   1
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা (গুইমারা, খাগড়াছড়ি)",
   "outfall_mouth": "হালদা (ফটিকছড়ি, চট্টগ্রাম)",
@@ -12919,7 +12959,10 @@
   "district_ids": [
    47
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   277,
+   409
+  ],
   "parent_river_id": 807,
   "source_mouth": "বড়াল আপার (আটঘরিয়া, বড়াইগ্রাম, নাটোর)",
   "outfall_mouth": "আত্রাই (চাচকৈড়, গুরুদাসপুর, নাটোর)",
@@ -17086,7 +17129,9 @@
   "district_ids": [
    9
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   89
+  ],
   "parent_river_id": 847,
   "source_mouth": "বাজ্জা-মেধুয়া",
   "outfall_mouth": "খিরো (ভালুকা)",
@@ -17337,7 +17382,10 @@
   "district_ids": [
    14
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   137,
+   134
+  ],
   "parent_river_id": 707,
   "source_mouth": "পদ্মা (সুজানগর, পাবনা)",
   "outfall_mouth": "ব্রহ্মপুত্র-যমুনা (বেড়া,পাবনা)",
@@ -18981,7 +19029,10 @@
    3,
    29
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   59,
+   57
+  ],
   "parent_river_id": 542,
   "source_mouth": "তুরাগ (সাভার, ঢাকা)",
   "outfall_mouth": "ধলেশ্বরী (কেরানীগঞ্জ, ঢাকা)",
@@ -19278,7 +19329,9 @@
   "district_ids": [
    25
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   196
+  ],
   "parent_river_id": 613,
   "source_mouth": "ধলেশ্বরী (ময়মনসিংহ)",
   "outfall_mouth": "নরসুন্দা (গুজাদিয়া, করিমগঞ্জ)",
@@ -24342,7 +24395,9 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   188
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল (শ্রীপুর)",
   "outfall_mouth": "তুরাগ",
@@ -24924,7 +24979,9 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   180
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাউী এলাকা (জুরাছড়ি, রাঙামাটি)",
   "outfall_mouth": "কর্ণফুলী(বেরকল, রাঙামাটি)",
@@ -26554,7 +26611,9 @@
   "district_ids": [
    25
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   200
+  ],
   "parent_river_id": null,
   "source_mouth": "কাহারুয়া বিল(পাকুন্দিয়া)",
   "outfall_mouth": "অডাশিমুহাকেরগাও, কটিয়াদী)",
