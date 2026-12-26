@@ -793,7 +793,7 @@ const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','height_m','established_year']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year']);
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';
  const sort=params&&SORT_KEYS.has(params[sp])?params[sp]:null;
@@ -823,6 +823,7 @@ function sortValue(table,row,key){
   case 'postcode':return row.postcode?Number(row.postcode):null;
   case 'nearest_parent':return areaName(table,row);
   case 'parent_river':return place('rivers',row.parent_river_id);
+  case 'river':return place('rivers',(row.river_ids||[])[0]);
   case 'length_km':return row.length_km!=null?Number(row.length_km):null;
   case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'area_ha':return row.area_ha!=null?Number(row.area_ha):null;
@@ -868,6 +869,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
         +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
+   +(table==='ports'?`<td>${(r.river_ids||[]).map(id=>placeCell('rivers',id)).filter(Boolean).join(', ')||'—'}</td>`:'')
    +(showArea(table)?`<td>${areaCell(table,r)||'—'}</td>`:'')
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
@@ -890,6 +892,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
   +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
                               :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
+  +(table==='ports'?th(L('নদী','River'),'river'):'')
   +(showArea(table)?th(nearestParentLabel(table),'nearest_parent'):'')
   +(NO_POP.has(table)?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
   +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode','মূল নদী':'Parent River','প্রবাহিত উপজেলা':'Flowing Upazilas','দৈর্ঘ্য (কিমি)':'Length (km)','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','আয়তন (হেক্টর)':'Area (hectares)','উচ্চতা (মিটার)':'Height (m)','স্টেশন কোড':'Station code','অবস্থা':'Status','প্রতিষ্ঠিত':'Established'}[label]||label):label,key)).join('')

@@ -164,6 +164,8 @@ function enrich(table,row,full){
    if(out.division_id==null)out.division_id=cc.division_id;}
  const pr=row.parent_river_id?parents('rivers')[row.parent_river_id]:null;
  if(pr){out.parent_river_bn=pr.name_bn;out.parent_river_en=pr.name_en;}
+ // Port rivers (port_rivers junction): resolved names for the list নদী column.
+ if(Array.isArray(row.river_ids)&&row.river_ids.length)out.rivers=row.river_ids.map(id=>{const x=parents('rivers')[id];return x?{id:x.id,name_bn:x.name_bn||null,name_en:x.name_en||null}:null;}).filter(Boolean);
  const th=row.thana_id?parents('thanas')[row.thana_id]:null;
  if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
@@ -214,7 +216,7 @@ function send(res,code,obj){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','height_m']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
@@ -249,6 +251,7 @@ function sortValue(table,row,key){
   case 'length_km':return row.length_km!=null?Number(row.length_km):null;
   case 'nearest_parent':{const np=nearestParent(table,row);return np?(np.name_bn||np.name_en):null;}
   case 'parent_river':return place('rivers',row.parent_river_id);
+  case 'river':return place('rivers',(row.river_ids||[])[0]);
   case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'source_mouth':return row.source_mouth||null;
   case 'outfall_mouth':return row.outfall_mouth||null;

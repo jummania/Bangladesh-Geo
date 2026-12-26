@@ -256,6 +256,7 @@ function cardHTML(table, r, clickableLabel) {
         + `<td>${esc(r.name_en || "—")}</td>`
       : `<td><a href="/${table}/${r.id}">${esc(r.name_en || "—")}</a></td>`
         + `<td>${esc(r.name_bn || "—")}</td>`)
+    + (table === "ports" ? `<td>${(r.rivers || []).map(x => placeLink("rivers", x.id, lang === "bn" ? (x.name_bn || x.name_en) : (x.name_en || x.name_bn))).join(", ") || "—"}</td>` : "")
     + (showArea(table) ? `<td>${nearestParentCell(r, table) || "—"}</td>` : "")
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
@@ -294,6 +295,7 @@ function tableWrap(rows, withSource=true, start=1, table=null) {
     + `<th scope="col">#</th>` + (lang === "bn"
       ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
       : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
+    + (table === "ports" ? sortTh(t("river"), "river") : "")
     + (showArea(table) ? sortTh(nearestParentLabel(table), "nearest_parent") : "")
     + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
     + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
