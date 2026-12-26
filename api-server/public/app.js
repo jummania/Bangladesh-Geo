@@ -21,7 +21,7 @@ const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 10; // matches API default perPage (min 5, max 100)
 
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"বধ্যভূমি ও গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", riversTab:"নদী", haorsTab:"হাওর", bilsTab:"বিল", islandsTab:"দ্বীপ", charsTab:"চর", hillsTab:"পাহাড়", waterfallsTab:"ঝরনা", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
+  bn: { title:"বাংলাদেশ জিও", browse:"বিভাগ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"বধ্যভূমি ও গণকবর", postcodesTab:"পোস্ট অফিস ও পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", riversTab:"নদী", postofficesTab:"পোস্ট অফিস ও পোস্টকোড", haorsTab:"হাওর", bilsTab:"বিল", islandsTab:"দ্বীপ", charsTab:"চর", hillsTab:"পাহাড়", waterfallsTab:"ঝরনা", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
@@ -37,7 +37,7 @@ const I18N = {
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
     allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"বধ্যভূমি ও গণকবর", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য", lengthKm:"দৈর্ঘ্য (কিমি)", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ" },
-  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Killing Field & Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", touristTab:"Tourist Place", riversTab:"Rivers", haorsTab:"Haors", bilsTab:"Bils", islandsTab:"Islands", charsTab:"Chars", hillsTab:"Hills", waterfallsTab:"Waterfalls", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
+  en: { title:"Bangladesh Geo", browse:"Division", city:"City Corporation", municipality:"Municipality", massgraves:"Killing Field & Mass Grave", postcodesTab:"Post Office & Postcode", thanasTab:"Thana", touristTab:"Tourist Place", riversTab:"River", postofficesTab:"Post Office & Postcode", haorsTab:"Haor", bilsTab:"Bil", islandsTab:"Island", charsTab:"Char", hillsTab:"Hills", waterfallsTab:"Waterfalls", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
@@ -62,7 +62,7 @@ const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", u
   "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
   "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "tourist-places":"tourist", rivers:"rivers" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
-const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, tourist: PAGE, rivers: PAGE, haors: PAGE, bils: PAGE, islands: PAGE, chars: PAGE, hills: PAGE, waterfalls: PAGE, special: PAGE };
+const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, tourist: PAGE, rivers: PAGE, special: PAGE };
 function routeURL(){
   let path = "/";
   if(currentSearch && !routeTable) path = "/search";
@@ -176,15 +176,9 @@ const TABLE_COLS = {
   thanas: [typeCol, upazilaCol, districtCol],
   "tourist-places": [districtCol, divisionCol],
   rivers: [["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
-  haors: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  bils: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  islands: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  chars: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  hills: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
-  waterfalls: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
 };
 // Tables with no population/households of their own get no such columns.
-const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "tourist-places", "rivers", "haors", "bils", "islands", "chars", "hills", "waterfalls"]);
+const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "tourist-places", "rivers"]);
 function cardHTML(table, r, clickableLabel) {
   const pop = r.population != null ? r.population : r.population_total;
   const hh = r.households != null ? r.households : r.households_total;
@@ -864,7 +858,7 @@ async function spaNavigate(url, push = true, regionName = null){
     // fragment (?fragment=table), not the full HTML. Everything else —
     // hero, detail facts, the embedded map iframe — stays untouched,
     // so the map does not reload.
-    const existingRegion = main && (regionName
+    const existingRegion = main && (regionName && regionName !== "all"
       ? main.querySelector(`.table-region[data-region="${regionName}"]`)
       : main.querySelector(".table-region"));
     if(target.pathname === location.pathname && existingRegion){
@@ -883,11 +877,20 @@ async function spaNavigate(url, push = true, regionName = null){
       if(seq !== spaSeq) return;
       if(frag){
         const fdoc = new DOMParser().parseFromString(frag, "text/html");
-        const region = fdoc.querySelector(".table-region");
-        if(region){
+        const regions = [...fdoc.querySelectorAll(".table-region")];
+        if(regions.length){
           const scrollY = window.scrollY;
-          const newRegion = document.importNode(region, true);
-          existingRegion.replaceWith(newRegion);
+          // One-search submit returns every table region; sort/pager one.
+          // Replace each by name so hero/facts/map stay untouched.
+          const newRegions = regions.map(region => {
+            const existing = main.querySelector(
+              `.table-region[data-region="${region.dataset.region}"]`);
+            if(!existing) return null;
+            const node = document.importNode(region, true);
+            existing.replaceWith(node);
+            return node;
+          }).filter(Boolean);
+          const newRegion = newRegions[0];
           // Other tables' pager/sort links were rendered before this
           // change; apply the URL param diff to them so their state
           // (e.g. another table's page) is not lost on the next click.
@@ -896,7 +899,7 @@ async function spaNavigate(url, push = true, regionName = null){
           const changed = [...new Set([...oldP.keys(), ...newP.keys()])]
             .filter(k => oldP.get(k) !== newP.get(k));
           if(changed.length) main.querySelectorAll("a[href]").forEach(link => {
-            if(newRegion.contains(link)) return;
+            if(newRegions.some(r => r.contains(link))) return;
             const u = new URL(link.getAttribute("href"), location.origin);
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
@@ -996,7 +999,11 @@ document.addEventListener("submit", e => {
   e.preventDefault();
   const p = new URLSearchParams();
   new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
-  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""));
+  const regionEl = form.closest && form.closest(".table-region");
+  // The one page search queries all tables: refresh every region.
+  const region = form.classList.contains("page-search") ? "all"
+    : regionEl ? regionEl.dataset.region : null;
+  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""), true, region);
 }, true);
 history.replaceState({ spa: true }, "", location.pathname + location.search);
 
