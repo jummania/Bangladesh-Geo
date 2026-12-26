@@ -57,7 +57,7 @@ const I18N = {
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
 const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas"];
-const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", tourist:"tourist-places", rivers:"rivers", special:"special-units" };
+const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", special:"special-units" };
 const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", unions:"browse", villages:"browse",
   "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
   "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "tourist-places":"tourist", rivers:"rivers" };
