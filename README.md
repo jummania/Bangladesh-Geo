@@ -48,6 +48,9 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
 | `tourist_places` | ভ্রমণের জায়গা | 2,027 | union, thana, upazila, district, division |
 | `rivers` | নদী | 1,415 | parent river (`parent_river_id`, distributary relation) |
+| `haors` | হাওর | 309 | division, district, upazila (junction tables) |
+| `river_divisions` / `river_districts` / `river_upazilas` | নদী junction | — | river ↔ division/district/upazila |
+| `haor_divisions` / `haor_districts` / `haor_upazilas` | হাওর junction | — | haor ↔ division/district/upazila |
 | `post_offices` | পোস্ট অফিস | 9,788 | thana, district, division |
 
 Files are organised as follows:
@@ -124,6 +127,8 @@ The website URL structure mirrors the API: removing `/api` from an API URL opens
 | `GET /api/special-units` | Cantonments and reserved forests |
 | `GET /api/tourist-places?district_id=` | Tourist places |
 | `GET /api/rivers?parent_river_id=` | Rivers; `parent_river_id` lists the distributaries (শাখা নদী) of a parent river |
+| `GET /api/haors?district_ids=` | Haors |
+| `GET /api/river-districts?river_id=` | River–district junction (also river-divisions, river-upazilas, haor-divisions, haor-districts, haor-upazilas) |
 | `GET /api/post-offices?district_id=` | Post offices with postcodes |
 | `GET /api/<table>/<id>` | A single row by id |
 | `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
