@@ -587,13 +587,41 @@ const typeLabel=row=>isEn()
 const placeCell=(table,id)=>{const r=byId(table,id);
  return r?`<a href="/${table}/${r.id}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
-// এলাকা column (Jumman, 2026-12-26): ONLY for variable-parent datasets
-// (parent may be union/thana/upazila/district…). Fixed-hierarchy tables
-// show their exact parent column instead (জেলা→বিভাগ, উপজেলা→জেলা…);
-// divisions have no parent, so no এলাকা dash there either.
-const FIXED_PARENT=new Set(['divisions','districts','upazilas','unions','villages',
- 'city-corporations','city-areas','municipalities','municipality-areas']);
-const showArea=table=>!FIXED_PARENT.has(table);
+// এলাকা column (Jumman, 2026-12-26): only when needed. Fixed-hierarchy
+// tables show their exact parent column instead (জেলা→বিভাগ, উপজেলা→জেলা…),
+// and tables whose own ইউনিয়ন/থানা/উপজেলা/জেলা columns already cover the
+// smallest parent (special-units, postcodes, thanas, post-offices) get no
+// এলাকা either — it only repeated the value beside it (শাহবাগ থানা twice).
+// এলাকা stays where it is the only parent column (rivers, nature tables,
+// railway, airports, ports, universities), and on tourist-places /
+// mass-graves only for a smaller parent that has no column of its own
+// (village/city area/…), never repeating a neighbouring column's value.
+const NO_AREA=new Set(['divisions','districts','upazilas','unions','villages',
+ 'city-corporations','city-areas','municipalities','municipality-areas',
+ 'special-units','postcodes','thanas','post-offices']);
+const showArea=table=>!NO_AREA.has(table);
+const AREA_ONLY_TABLES={
+ // tourist columns already show ইউনিয়ন/থানা/উপজেলা/জেলা
+ 'tourist-places':['villages','municipality-areas','city-areas','municipalities','city-corporations'],
+ // mass-graves columns already show উপজেলা/জেলা
+ 'mass-graves':['villages','municipality-areas','city-areas','unions','thanas','municipalities','city-corporations'],
+};
+const AREA_ID_FIELD={villages:'village_id','municipality-areas':'municipality_area_id',
+ 'city-areas':'city_area_id',unions:'union_id',thanas:'thana_id',
+ municipalities:'municipality_id','city-corporations':'city_corporation_id'};
+function areaCell(table,r){
+ const only=AREA_ONLY_TABLES[table];
+ if(!only)return nearestParentCell(table,r);
+ for(const t of only){const c=placeCell(t,r[AREA_ID_FIELD[t]]);if(c)return c;}
+ return null;
+}
+function areaName(table,r){
+ const only=AREA_ONLY_TABLES[table];
+ if(!only)return nearestParentName(table,r);
+ for(const t of only){const x=r[AREA_ID_FIELD[t]]!=null?byId(t,r[AREA_ID_FIELD[t]]):null;
+  if(x)return x.name_bn||x.name_en;}
+ return null;
+}
 const nearestParentLabel=table=>table==='rivers'
  ?L('মূল নদী / এলাকা','Main river / area'):L('এলাকা','Area');
 function nearestParentCell(table,r){
@@ -708,7 +736,7 @@ function sortValue(table,row,key){
   case 'status':return row.status||null;
   case 'location':return row.location_text||null;
   case 'postcode':return row.postcode?Number(row.postcode):null;
-  case 'nearest_parent':return nearestParentName(table,row);
+  case 'nearest_parent':return areaName(table,row);
   default:return null;
  }
 }
@@ -748,7 +776,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
         +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
-   +(showArea(table)?`<td>${nearestParentCell(table,r)||'—'}</td>`:'')
+   +(showArea(table)?`<td>${areaCell(table,r)||'—'}</td>`:'')
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
@@ -781,6 +809,24 @@ const linkList=dataTable;
 // Table region: the only part re-fetched on SPA sort/pager/filter, so the
 // rest of the page (hero, detail facts, embedded map) is never reloaded.
 const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
+// One search, own boxed section above the tables (Jumman, 2026-12-26):
+// a single ?q= filters EVERY table on the page, not just the first.
+// The box sits outside every table region, so a JS-on fragment swap of
+// one table never removes or resets it.
+function pageSearchHtml(action,hidden,term,placeholder){
+ return `<div class="page-search-section"><h3 class="page-search-title">${L('সব টেবিলে খুঁজুন','Search all tables')}</h3>`
+  +`<form class="list-filter" method="get" action="${esc(action)}">`
+  +Object.entries(hidden||{}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
+  +`<input type="search" name="q" value="${esc(term||'')}" placeholder="${esc(placeholder)}" aria-label="${L('সব টেবিলে খুঁজুন','Search all tables')}">`
+  +`<button type="submit">${L('খুঁজুন','Search')}</button></form></div>`;
+}
+const qFilter=(rows,term)=>{
+ if(!term)return rows;
+ const nt=String(term).normalize('NFC').trim().toLowerCase();
+ return rows.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
+  &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
+  .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));
+};
 function itemListLd(table,rows,total,name,pg){
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset:0;
@@ -850,7 +896,8 @@ module.exports=async(req,res)=>{
       isEn()?SOURCES_PAGE_EN:SOURCES_PAGE);
   }else if(parts[0]==='search'){
     const term=(q.q||'').trim();
-    let body=`<section class="seo-prerender"><h2>${L('খোঁজা হয়েছে','Searched')}${term?' “'+esc(term)+'”':''}</h2>`;
+    let body=`<section class="seo-prerender"><h2>${L('খোঁজা হয়েছে','Searched')}${term?' “'+esc(term)+'”':''}</h2>`
+      +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('সব টেবিলে খুঁজুন…','Search all tables…'));
     if(term){
       const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
       const nt=norm(term);const scored=[];
@@ -895,10 +942,7 @@ module.exports=async(req,res)=>{
     let rows=load(cfg.file);
     for(const f of ['division_id','district_id','upazila_id','union_id','thana_id','postcode_id','city_corporation_id','municipality_id','postcode'])
       if(q[f]!==undefined)rows=rows.filter(r=>String(r[f])===String(q[f]));
-    if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
-      rows=rows.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
-        &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
-        .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
+    rows=qFilter(rows,q.q);
     rows=sortRows(table,rows,q);
     const total=rows.length;
     const parentHint=['division_id','district_id','upazila_id','union_id'].filter(f=>q[f])
@@ -937,10 +981,7 @@ module.exports=async(req,res)=>{
       let rows2=load(TABLES[combined].file);
       for(const f of Object.keys(filterParams))
         if(rows2.some(r=>f in r))rows2=rows2.filter(r=>String(r[f])===String(q[f]));
-      if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
-        rows2=rows2.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
-          &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
-          .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
+      rows2=qFilter(rows2,q.q);
       const st2=sortState(q,'sort_'+combined,'order_'+combined);
       rows2=sortRows(combined,rows2,{sort:q['sort_'+combined],order:q['order_'+combined]});
       const total2=rows2.length,pg2=pageInfo(q,total2,'page_'+combined);
@@ -961,11 +1002,10 @@ module.exports=async(req,res)=>{
     const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
       :(isEn()?cfg.pluralEn:cfg.pluralBn);
     out=render({title:combined?`${heading} — Bangladesh Geo`:title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
-      `<section class="seo-prerender"><h2>${esc(heading)}</h2>${TR()}${combined?`<h3>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`:''}<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
-      +`<form class="list-filter" method="get" action="/${table}">`
-      +Object.entries({...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
-      +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="${combined?L('দুই তালিকায় খুঁজুন…','Search both lists…'):L('এই তালিকায় খুঁজুন…','Search this list…')}" aria-label="${combined?L('দুই তালিকায় খুঁজুন','Search both lists'):L('এই তালিকায় খুঁজুন','Search this list')}">`
-      +`<button type="submit">${L('খুঁজুন','Search')}</button></form>`
+      `<section class="seo-prerender"><h2>${esc(heading)}</h2>`
+      +pageSearchHtml('/'+table,{...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})},q.q,
+        combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
+      +`${TR()}${combined?`<h3>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`:''}<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
@@ -1031,11 +1071,12 @@ module.exports=async(req,res)=>{
         :['page_'+t,'sort_'+t,'order_'+t];
       const detailParams={};
       if(q.perPage)detailParams.perPage=q.perPage;
+      if(q.q)detailParams.q=q.q; // one ?q= filters every related table below
       for(const [t] of relData){const [pp,sp,op]=paramNames(t);
         if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
         if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
       for(const [t,rows0] of relData){const [pp,sp,op]=paramNames(t);
-        const rows=sortRows(t,rows0,{sort:q[sp],order:q[op]});
+        const rows=sortRows(t,qFilter(rows0,q.q),{sort:q[sp],order:q[op]});
         const pg=pageInfo(q,rows.length,pp);
         const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         relatedHtml+=TR(region)
@@ -1051,6 +1092,9 @@ module.exports=async(req,res)=>{
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
+        +(relData.length?pageSearchHtml(`/${table}/${row.id}`,
+          {...Object.fromEntries(Object.entries(detailParams).filter(([k])=>k!=='q'&&!k.startsWith('page')&&k!=='touristPage')),
+           ...(isEn()?{lang:'en'}:{})},q.q,L('সব টেবিলে খুঁজুন…','Search all tables…')):'')
         +relatedHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
@@ -1062,8 +1106,10 @@ module.exports=async(req,res)=>{
       description:L('Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
-      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>${TR()}<p>${listSentenceHtml('divisions',8,null,null)}</p>`
-      +dataTable('divisions',sortRows('divisions',load('divisions'),q),pageInfo(q,8),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
+      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>`
+      +pageSearchHtml('/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})},q.q,L('এই তালিকায় খুঁজুন…','Search this list…'))
+      +`${TR()}<p>${listSentenceHtml('divisions',qFilter(load('divisions'),q.q).length,null,null)}</p>`
+      +dataTable('divisions',sortRows('divisions',qFilter(load('divisions'),q.q),q),pageInfo(q,qFilter(load('divisions'),q.q).length),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})
       +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
