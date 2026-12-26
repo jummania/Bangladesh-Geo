@@ -130,26 +130,26 @@ const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Censu
  :(SOURCES[t]||'তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।');
 const locative=name=>{name=String(name||'');return /[া]$/.test(name)?name+'য়':/[নরলগ]$/.test(name)?name+'ে':name+'তে';};
 const parentLoc=p=>{const n=nm(p.row),t=TABLES[p.table].bn;const norm=x=>x.replace(/\u09df/g,'\u09af\u09bc');return locative(norm(n).includes(norm(t))?n:n+' '+t);};
-// Human sentence: "চতুল ইউনিয়নে এখন পর্যন্ত তালিকাভুক্ত ২৪টি গ্রাম:"
+// Human sentence: "চতুল ইউনিয়নে আমাদের কাছে তালিকাভুক্ত ২৪টি গ্রাম:" / "আমাদের কাছে তালিকাভুক্ত ১,৪১৫টি নদী:"
 function listSentence(table,total,parentRow){
  const cfg=TABLES[table];
- if(isEn())return `${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed so far in ${parentRow?nm(parentRow):'Bangladesh'}:`;
- const where=parentRow?locative(nm(parentRow)):'বাংলাদেশে';
- return `${where} এখন পর্যন্ত তালিকাভুক্ত ${bnNum(total)}টি ${cfg.bn}:`;
+ if(isEn())return parentRow?`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far in ${nm(parentRow)}:`:`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far:`;
+ const where=parentRow?locative(nm(parentRow))+' ':'';
+ return `${where}আমাদের কাছে তালিকাভুক্ত ${bnNum(total)}টি ${cfg.bn}:`;
 }
 // Same sentence with the parent place name linked to its detail page.
 function listSentenceHtml(table,total,parentRow,parentTable){
  const cfg=TABLES[table];
  if(isEn()){
    const where=parentRow&&parentTable
-     ?`<a href="/${parentTable}/${parentRow.id}?lang=en">${esc(nm(parentRow))}</a>`
-     :(parentRow?esc(nm(parentRow)):'Bangladesh');
-   return `<strong>${bnNum(total)}</strong> ${total===1?cfg.en:cfg.pluralEn} listed so far in ${where}:`;
+     ?` in <a href="/${parentTable}/${parentRow.id}?lang=en">${esc(nm(parentRow))}</a>`
+     :(parentRow?' in '+esc(nm(parentRow)):'');
+   return `<strong>${bnNum(total)}</strong> ${total===1?cfg.en:cfg.pluralEn} listed with us so far${where}:`;
  }
  const where=parentRow&&parentTable
-   ?`<a href="/${parentTable}/${parentRow.id}">${esc(locative(nm(parentRow)))}</a>`
-   :(parentRow?esc(locative(nm(parentRow))):'বাংলাদেশে');
- return `${where} এখন পর্যন্ত তালিকাভুক্ত <strong>${bnNum(total)}টি</strong> ${cfg.bn}:`;
+   ?`<a href="/${parentTable}/${parentRow.id}">${esc(locative(nm(parentRow)))}</a> `
+   :(parentRow?esc(locative(nm(parentRow)))+' ':'');
+ return `${where}আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(total)}টি</strong> ${cfg.bn}:`;
 }
 
 let totalsCache=null;
