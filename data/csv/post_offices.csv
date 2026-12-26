@@ -262,7 +262,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 261,1,29,76,,,Dhondi Bazar EDBO,1440,700,EDBO,1262,101,Sonargaon,9,True
 262,1,29,76,,,Hamsadi EDBO,1440,700,EDBO,1271,101,Sonargaon,9,True
 263,1,29,73,212,,High Jadi EDBO,1440,700,EDBO,1227,99,Araihazar,9,True
-264,1,29,73,212,,Kalapaharia EDBO,1440,700,EDBO,1226,99,Araihazar,9,True
+264,1,29,73,212,কালাপাহাড়িয়া ইডিবিও,Kalapaharia EDBO,1440,700,EDBO,1226,99,Araihazar,9,True
 265,1,29,76,,,Lokshi Bordi EDBO,1440,700,EDBO,1270,101,Sonargaon,9,True
 266,1,29,76,,,Mohazampur EDBO,1440,700,EDBO,9806,101,Sonargaon,9,True
 267,1,29,73,212,,Naynabad EDBO,1440,700,EDBO,1225,99,Araihazar,9,True
@@ -279,7 +279,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 278,1,29,76,,,Shamvupura EDBO,1450,698,EDBO,1267,101,Sonargaon,9,True
 279,1,29,73,212,,Srenibasdi EDBO,1450,698,EDBO,1232,99,Araihazar,9,True
 280,1,29,73,212,সুলতান সাদী ইডিবিও,Sultansadi EDBO,1450,698,EDBO,1233,99,Araihazar,9,True
-281,1,29,73,212,,Char Dighaldi EDBO,1451,699,EDBO,1234,99,Araihazar,9,True
+281,1,29,73,212,চর দিঘলদী,Char Dighaldi EDBO,1451,699,EDBO,1234,99,Araihazar,9,True
 282,1,29,73,212,গোপালদী এসও,Gopaldi SO,1451,699,SO,1224,99,Araihazar,9,True
 283,1,29,73,212,বালিয়াপাড়া ইডিবিও,BaliaPara EDBO,1460,715,EDBO,1239,99,Araihazar,9,True
 284,1,29,73,212,দুপ্তারা ইডিবিও,Dhuptara EDBO,1460,715,EDBO,1237,99,Araihazar,9,True
@@ -302,7 +302,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 301,1,28,89,384,,Ghoshipukur Parh EDBO,1500,643,EDBO,1064,91,Munshiganj sadar,8,True
 302,1,28,89,384,,Jajira Saidpur EDBO,1500,643,EDBO,1059,91,Munshiganj sadar,8,True
 303,1,29,76,,,Kasemnagor EDBO,1500,643,EDBO,1281,101,Sonargaon,9,True
-304,1,28,89,384,,Keoar EDBO,1500,643,EDBO,1055,91,Munshiganj sadar,8,True
+304,1,28,89,384,চরকেওয়ার ইডিবিও,Keoar EDBO,1500,643,EDBO,1055,91,Munshiganj sadar,8,True
 305,1,28,89,384,মাকহাটি ইডিবিও,Makhati EDBO,1500,643,EDBO,1054,91,Munshiganj sadar,8,True
 306,1,28,89,384,মুন্সীগঞ্জ সদর এইচও,Munshiganj HO,1500,643,HO,1053,91,Munshiganj sadar,8,True
 307,1,28,89,384,পঞ্চসার ইডিবিও,Panchasar EDBO,1500,643,EDBO,1062,91,Munshiganj sadar,8,True
@@ -363,7 +363,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 362,1,28,92,18,,Jhauta EDBO,1530,638,EDBO,1126,94,Lohajong,8,True
 363,1,28,92,18,,Kolma EDBO,1530,638,EDBO,1124,94,Lohajong,8,True
 364,1,28,92,18,,Konkasar EDBO,1530,638,EDBO,1127,94,Lohajong,8,True
-365,1,28,91,210,,Kukutia EDBO,1530,638,EDBO,1162,96,Srinagar,8,True
+365,1,28,91,210,কুকুটিয়া ইডিবিও,Kukutia EDBO,1530,638,EDBO,1162,96,Srinagar,8,True
 366,1,28,92,18,,Lohajong UPO,1530,638,UPO,1115,94,Lohajong,8,True
 367,1,28,92,18,নাগেরহাট ইডিবিও,Nagerhat EDBO,1530,638,EDBO,1118,94,Lohajong,8,True
 368,1,28,92,18,,Varakor EDBO,1530,638,EDBO,1128,94,Lohajong,8,True
@@ -382,7 +382,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 381,1,28,94,209,,Sikarpur Nimtola Bazar EDBO,1540,649,EDBO,1147,95,Sirajdikhan,8,True
 382,1,28,94,209,সিরাজদিখান ইউপিও,Sirajdikhan UPO,1540,649,UPO,1134,95,Sirajdikhan,8,True
 383,1,28,94,209,,Tolbasail EDBO,1540,649,EDBO,1146,95,Sirajdikhan,8,True
-384,1,28,91,210,,Atpara EDBO,1541,646,EDBO,1179,96,Srinagar,8,True
+384,1,28,91,210,আটপাড়া ইডিবিও,Atpara EDBO,1541,646,EDBO,1179,96,Srinagar,8,True
 385,1,28,91,210,,Beltöli EDBO,1541,646,EDBO,1180,96,Srinagar,8,True
 386,1,28,91,210,,Bibondi EDBO,1541,646,EDBO,1187,96,Srinagar,8,True
 387,1,28,91,210,,Boltoli-Atpara EDBO,1541,646,EDBO,1183,96,Srinagar,8,True
@@ -395,7 +395,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 394,1,28,94,209,বিক্রমপুর খিলগাঁও ইডিবিও,Bikrampur Khilgaon EDBO,1542,645,EDBO,1153,95,Sirajdikhan,8,True
 395,1,28,94,209,,Bikrampur Modhopara EDBO,1542,645,EDBO,1154,95,Sirajdikhan,8,True
 396,1,28,94,209,,Chandondhul EDBO,1542,645,EDBO,1148,95,Sirajdikhan,8,True
-397,1,28,94,209,,Ichapura SO,1542,645,SO,1160,95,Sirajdikhan,8,True
+397,1,28,94,209,ইছাপুরা,Ichapura SO,1542,645,SO,1160,95,Sirajdikhan,8,True
 398,1,28,94,209,,Jainosar EDBO,1542,645,EDBO,1149,95,Sirajdikhan,8,True
 399,1,28,92,18,,Khodirpara EDBO,1542,645,EDBO,1120,94,Lohajong,8,True
 400,1,28,94,209,কুসুমপুর ইডিবিও,Kusumpur EDBO,1542,645,EDBO,1150,95,Sirajdikhan,8,True
@@ -450,7 +450,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 449,1,30,122,386,,Kumerpara EDBO,1600,726,EDBO,1314,102,Narshingdi Sadar,10,True
 450,1,30,125,216,,Kumradi EDBO,1600,726,EDBO,1337,103,Shibpur,10,True
 451,1,30,128,21,,Lakhsmipura EDBO,1600,726,EDBO,1427,107,Raypura,10,True
-452,1,30,122,386,,Narshingdi HO,1600,726,HO,1282,102,Narshingdi Sadar,10,True
+452,1,30,122,386,নরসিংদী,Narshingdi HO,1600,726,HO,1282,102,Narshingdi Sadar,10,True
 453,1,30,122,386,,Narsingdi Night SO,1600,726,SO,1285,102,Narshingdi Sadar,10,True
 454,1,30,122,386,,Nilokkah EDBO,1600,726,EDBO,1312,102,Narshingdi Sadar,10,True
 455,1,30,125,216,নোয়াদিয়া ইডিবিও,Noadia EDBO,1600,726,EDBO,1339,103,Shibpur,10,True
@@ -463,7 +463,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 462,1,30,122,386,উত্তর মির্জানগর ইডিবিও,Uttar Mirjanagar EDBO,1600,726,EDBO,1313,102,Narshingdi Sadar,10,True
 463,1,30,122,386,,UMC Jute Mills SO,1601,728,SO,1283,102,Narshingdi Sadar,10,True
 464,1,30,122,386,নরসিংদী কলেজ এসও,Narsingdi College SO,1602,725,SO,1284,102,Narshingdi Sadar,10,True
-465,1,30,122,386,,Amdia EDBO,1603,727,EDBO,1300,102,Narshingdi Sadar,10,True
+465,1,30,122,386,আমদিয়া ইডিবিও,Amdia EDBO,1603,727,EDBO,1300,102,Narshingdi Sadar,10,True
 466,1,30,122,386,,Balshair EDBO,1603,727,EDBO,1289,102,Narshingdi Sadar,10,True
 467,1,30,122,386,,Batsar EDBO,1603,727,EDBO,1302,102,Narshingdi Sadar,10,True
 468,1,30,122,386,,Bhatipara EDBO,1603,727,EDBO,1303,102,Narshingdi Sadar,10,True
@@ -515,7 +515,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 514,1,30,125,216,সাতপাড়া ইডিবিও,Satpara EDBO,1620,736,EDBO,1332,103,Shibpur,10,True
 515,1,30,125,216,শিবপুর ইউপিও,Shibpur UPO,1620,736,UPO,1315,103,Shibpur,10,True
 516,1,30,125,216,,Sonakara Bazar EDBO,1620,736,EDBO,1333,103,Shibpur,10,True
-517,1,30,128,21,,Algi EDBO,1630,735,EDBO,1405,107,Raypura,10,True
+517,1,30,128,21,আলগী ইডিবিও,Algi EDBO,1630,735,EDBO,1405,107,Raypura,10,True
 518,1,30,127,215,আমলাব ইডিবিও,Amlabo EDBO,1630,735,EDBO,1355,104,Belabo,10,True
 519,1,30,128,21,আশারামপুর ইডিবিও,Asharampur EDBO,1630,735,EDBO,1429,107,Raypura,10,True
 520,1,30,128,21,,Bakhornagar EDBO,1630,735,EDBO,1414,107,Raypura,10,True
@@ -541,7 +541,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 540,1,30,125,216,,Noukaghata EDBO,1630,735,EDBO,1322,103,Shibpur,10,True
 541,1,30,128,21,,Paratoli EDBO,1630,735,EDBO,1410,107,Raypura,10,True
 542,1,30,128,21,পিরিজকান্দি ইডিবিও,Pirijkandi EDBO,1630,735,EDBO,1411,107,Raypura,10,True
-543,1,30,128,21,,Pirpur EDBO,1630,735,EDBO,1412,107,Raypura,10,True
+543,1,30,128,21,পিরপুর ইডিবিও,Pirpur EDBO,1630,735,EDBO,1412,107,Raypura,10,True
 544,1,30,128,21,রাজপ্রাসাদ ইডিবিও,Rajprashad EDBO,1630,735,EDBO,1413,107,Raypura,10,True
 545,1,30,128,21,,Ramnagar EDBO,1630,735,EDBO,1431,107,Raypura,10,True
 546,1,30,128,21,রায়পুরা ইউপিও,Raypura UPO,1630,735,UPO,1399,107,Raypura,10,True
@@ -611,7 +611,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 610,1,23,,185,,B.R.R.I SO,1701,521,SO,394,57,Gazipur sadar,3,True
 611,1,23,,185,,Chandna,1702,522,,395,57,Gazipur sadar,3,True
 612,1,23,,185,,B.O.F SO,1703,520,SO,393,57,Gazipur sadar,3,True
-613,1,23,67,186,,Boali EDBO,1703,520,EDBO,531,61,Kaliakair,3,True
+613,1,23,67,186,বোয়ালী ইডিবিও,Boali EDBO,1703,520,EDBO,531,61,Kaliakair,3,True
 614,1,23,69,188,,BT Para Bazar EDBO,1703,520,EDBO,508,60,Sreepur,3,True
 615,1,23,67,186,চা বাগান ইডিবিও,Cha Bagan EDBO,1703,520,EDBO,529,61,Kaliakair,3,True
 616,1,23,67,186,ফুলবাড়িয়া ইডিবিও,Fulbaria EDBO,1703,520,EDBO,530,61,Kaliakair,3,True
@@ -623,8 +623,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 622,1,23,,185,,Salna EDBO,1703,520,EDBO,400,57,Gazipur sadar,3,True
 623,1,23,,185,,Gacha EDBO,1704,524,EDBO,422,57,Gazipur sadar,3,True
 624,1,23,,185,,Kolomeswar Board Bazar EDBO,1704,524,EDBO,423,57,Gazipur sadar,3,True
-625,1,23,,185,,National University SO,1704,524,SO,396,57,Gazipur sadar,3,True
-626,1,23,,185,,Bangladesh Open University,1705,,,397,57,Gazipur sadar,3,True
+625,1,23,,185,জাতীয় বিশ্ববিদ্যালয়,National University SO,1704,524,SO,396,57,Gazipur sadar,3,True
+626,1,23,,185,বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়,Bangladesh Open University,1705,,,397,57,Gazipur sadar,3,True
 627,1,23,,185,,BSMRAU SO,1706,,SO,398,57,Gazipur sadar,3,True
 628,1,23,,185,,DUET SO,1707,,SO,399,57,Gazipur sadar,3,True
 629,1,23,,185,,Bogdadia Dorbar Sarif EDBO,1710,533,EDBO,410,57,Gazipur sadar,3,True
@@ -665,7 +665,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 664,1,23,66,16,,Hasanpur EDBO,1730,531,EDBO,463,59,Kapasia,3,True
 665,1,23,66,16,কামারগাঁও ইডিবিও,Kamargaon EDBO,1730,531,EDBO,470,59,Kapasia,3,True
 666,1,23,66,16,কাপাসিয়া ইউপিও,Kapasia UPO,1730,531,UPO,452,59,Kapasia,3,True
-667,1,23,66,16,,Khamer EDBO,1730,531,EDBO,483,59,Kapasia,3,True
+667,1,23,66,16,চর খামের ইডিবিও,Khamer EDBO,1730,531,EDBO,483,59,Kapasia,3,True
 668,1,23,66,16,খিরাটি ইডিবিও,Khirati EDBO,1730,531,EDBO,455,59,Kapasia,3,True
 669,1,23,66,16,লোহাদী ইডিবিও,Lohadi EDBO,1730,531,EDBO,496,59,Kapasia,3,True
 670,1,23,66,16,মেরুয়া মাদ্রাসা ইডিবিও,Merua Madrasha EDBO,1730,531,EDBO,466,59,Kapasia,3,True
@@ -840,7 +840,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 839,1,27,83,207,,Joymantop SO,1822,627,SO,988,86,Singair,7,True
 840,1,3,54,443,নান্নার ইডিবিও,Nannar EDBO,1822,627,EDBO,155,43,Dhamrai,1,True
 841,1,3,54,443,,Rowail EDBO,1822,627,EDBO,156,43,Dhamrai,1,True
-842,1,27,83,207,,Sahrail EDBO,1822,627,EDBO,986,86,Singair,7,True
+842,1,27,83,207,চর শাহরাইল ইডিবিও,Sahrail EDBO,1822,627,EDBO,986,86,Singair,7,True
 843,1,27,83,207,সিরাজপুর ইডিবিও,Sirajpur EDBO,1822,627,EDBO,985,86,Singair,7,True
 844,1,27,85,205,চৌধুরী বোয়ালী ইডিবিও,Chowdhury Boali EDBO,1830,614,EDBO,9802,87,Hariampur,7,True
 845,1,27,85,205,,Hariampur UPO,1830,614,UPO,993,87,Hariampur,7,True
@@ -874,12 +874,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 873,1,27,88,206,শিবালয় ইউপিও,Shibaloy UPO,1850,623,UPO,1025,89,Shibaloy,7,True
 874,1,27,88,206,,Tapra Kalibari EDBO,1850,623,EDBO,1037,89,Shibaloy,7,True
 875,1,27,88,206,,Zatorgony EDBO,1850,623,EDBO,1036,89,Shibaloy,7,True
-876,1,27,88,206,,Arichaghat EDSO,1851,622,EDSO,1038,89,Shibaloy,7,True
+876,1,27,88,206,আরিচা ঘাট ইডিএসও,Arichaghat EDSO,1851,622,EDSO,1038,89,Shibaloy,7,True
 877,1,27,88,206,,Tewta EDSO,1852,624,EDSO,1027,89,Shibaloy,7,True
 878,1,27,88,206,,Utholi EDSO,1853,625,EDSO,1028,89,Shibaloy,7,True
 879,1,27,87,203,আমতলি ইডিবিও,Amtoli EDBO,1860,611,EDBO,1044,90,Doulatpur,7,True
 880,1,27,87,203,বাচামারা ইডিবিও,Bachamara EDBO,1860,611,EDBO,1047,90,Doulatpur,7,True
-881,1,27,87,203,,Chakmirpur EDBO,1860,611,EDBO,1045,90,Doulatpur,7,True
+881,1,27,87,203,চকমিরপুর ইডিবিও,Chakmirpur EDBO,1860,611,EDBO,1045,90,Doulatpur,7,True
 882,1,27,87,203,চরকাটারী ইডিবিও,Charkatari EDBO,1860,611,EDBO,1048,90,Doulatpur,7,True
 883,1,27,87,203,,Charmastol EDBO,1860,611,EDBO,1046,90,Doulatpur,7,True
 884,1,27,87,203,দৌলতপুর ইউপিও,Doulatpur UPO,1860,611,UPO,1041,90,Doulatpur,7,True
@@ -943,7 +943,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 942,1,17,106,152,জান মাহমুদাবাদ ইডিবিও,Janmahmudabad EDBO,1910,786,EDBO,1641,120,Delduar,13,True
 943,1,17,106,152,মেরুয়াঘোনা ইডিবিও,Meruaghona EDBO,1910,786,EDBO,1643,120,Delduar,13,True
 944,1,17,106,152,পুটিয়াজানী ইডিবিও,Putiajani EDBO,1910,786,EDBO,1642,120,Delduar,13,True
-945,1,17,106,152,,Bhabki EDBO,1911,789,EDBO,1650,120,Delduar,13,True
+945,1,17,106,152,ভাবকী ইডিবিও,Bhabki EDBO,1911,789,EDBO,1650,120,Delduar,13,True
 946,1,17,106,152,জাঙ্গালিয়া এসও,Jangalia SO,1911,789,SO,1649,120,Delduar,13,True
 947,1,17,106,152,লালহারা ইডিবিও,Lalhara EDBO,1911,789,EDBO,1651,120,Delduar,13,True
 948,1,17,106,152,নাল্লাপাড়া ইডিবিও,Nalla para EDBO,1911,789,EDBO,1652,120,Delduar,13,True
@@ -993,7 +993,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 992,1,17,105,157,সলিমাবাদ ইডিবিও,Salimabad EDBO,1938,819,EDBO,1694,122,Nagarpur,13,True
 993,1,17,105,157,আগ তাড়াইল ইডিবিও,Agtarail EDBO,1939,,EDBO,1685,122,Nagarpur,13,True
 994,1,17,99,12,বারিন্দা বাজার ইডিবিও,Barinda Bazar EDBO,1939,,EDBO,1736,123,Mirzapur,13,True
-995,1,27,84,383,,Dighulia EDBO,1939,,EDBO,971,85,Saturia,7,True
+995,1,27,84,383,দিঘুলিয়া ইডিবিও,Dighulia EDBO,1939,,EDBO,971,85,Saturia,7,True
 996,1,17,105,157,কেদারপুর ইডিবিও,Kedarpur EDBO,1939,,EDBO,1680,122,Nagarpur,13,True
 997,1,17,105,157,পাকুটিয়া এসও,Pakutia SO,1939,,SO,1695,122,Nagarpur,13,True
 998,1,17,105,157,সেওয়াইল ইডিবিও,Seoail EDBO,1939,,EDBO,1699,122,Nagarpur,13,True
@@ -1041,7 +1041,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1040,1,17,97,158,বোয়ালী বাজার ইডিবিও,Boali Bazar EDBO,1950,821,EDBO,1757,124,Sakhipur,13,True
 1041,1,17,97,158,,Boheratoil EDBO,1950,821,EDBO,1745,124,Sakhipur,13,True
 1042,1,17,97,158,,Ebadatnagar EDBO,1950,821,EDBO,1746,124,Sakhipur,13,True
-1043,1,17,97,158,,Ichadighi EDBO,1950,821,EDBO,1747,124,Sakhipur,13,True
+1043,1,17,97,158,ইছাদিঘি ইডিবিও,Ichadighi EDBO,1950,821,EDBO,1747,124,Sakhipur,13,True
 1044,1,17,97,158,কাকড়াজান ইডিবিও,Kakrajan EDBO,1950,821,EDBO,1748,124,Sakhipur,13,True
 1045,1,17,97,158,,Kalia para EDBO,1950,821,EDBO,1744,124,Sakhipur,13,True
 1046,1,17,97,158,কালিদাস ইডিবিও,Kalidash EDBO,1950,821,EDBO,1758,124,Sakhipur,13,True
@@ -1149,7 +1149,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1148,1,17,103,154,বাগুয়া ইডিবিও,Bagua EDBO,1991,799,EDBO,1864,128,Gopalpur,13,True
 1149,1,17,103,154,চাতুটিয়া ইডিবিও,Chatutia EDBO,1991,799,EDBO,1865,128,Gopalpur,13,True
 1150,1,17,103,154,ঝাওয়াইল এসও,Jhawail SO,1991,799,SO,1863,128,Gopalpur,13,True
-1151,1,17,103,154,,Nagdashimla EDBO,1991,799,EDBO,1866,128,Gopalpur,13,True
+1151,1,17,103,154,নগদাশিমলা ইডিবিও,Nagdashimla EDBO,1991,799,EDBO,1866,128,Gopalpur,13,True
 1152,1,17,104,151,অর্জুনা ইডিবিও,Arjuna EDBO,1992,798,EDBO,1771,125,Bhuapur,13,True
 1153,1,17,103,154,বেলুয়া বাজার ইডিবিও,Belua Bazar EDBO,1992,798,EDBO,1860,128,Gopalpur,13,True
 1154,1,17,104,151,,Char Shoshua EDBO,1992,798,EDBO,1769,125,Bhuapur,13,True
@@ -1163,7 +1163,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1162,1,17,98,156,দরি হাতিল ইডিবিও,Darihatil EDBO,1996,810,EDBO,1873,129,Madhupur,13,True
 1163,1,17,98,156,,Gangair Bazar,1996,810,,1871,129,Madhupur,13,True
 1164,1,17,98,156,,Golabari EDBO,1996,810,EDBO,1875,129,Madhupur,13,True
-1165,1,17,98,156,,Jalchatra EDBO,1996,810,EDBO,1870,129,Madhupur,13,True
+1165,1,17,98,156,জলছত্র ইডিবিও,Jalchatra EDBO,1996,810,EDBO,1870,129,Madhupur,13,True
 1166,1,17,98,156,,Jotabari EDBO,1996,810,EDBO,1868,129,Madhupur,13,True
 1167,1,17,98,156,,Kakraid Arunkhola EDBO,1996,810,EDBO,1879,129,Madhupur,13,True
 1168,1,17,98,156,কুড়ালিয়া ইডিবিও,Kuralia EDBO,1996,810,EDBO,1869,129,Madhupur,13,True
@@ -1199,7 +1199,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1198,8,19,611,168,নারিকেলী ইডিবিও,Narikeli EDBO,2000,562,EDBO,7933,471,Jamalpur Sadar,53,True
 1199,8,19,611,168,,Paboi Bazar EDBO,2000,562,EDBO,7945,471,Jamalpur Sadar,53,True
 1200,8,19,611,168,সাহবাজপুর ইডিবিও,Sahbajpur EDBO,2000,562,EDBO,7932,471,Jamalpur Sadar,53,True
-1201,8,19,611,168,,Sharifpur EDBO,2000,562,EDBO,7946,471,Jamalpur Sadar,53,True
+1201,8,19,611,168,শরিফপুর ইডিবিও,Sharifpur EDBO,2000,562,EDBO,7946,471,Jamalpur Sadar,53,True
 1202,8,19,611,168,,Banarer Para EDBO,20001,,EDBO,7948,471,Jamalpur Sadar,53,True
 1203,8,19,611,168,,Banshchora EDBO,20001,,EDBO,7949,471,Jamalpur Sadar,53,True
 1204,8,19,611,168,বারুয়ামারী ইডিবিও,Baruamari EDBO,20001,,EDBO,7950,471,Jamalpur Sadar,53,True
@@ -1212,7 +1212,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1211,8,19,611,168,লাহিড়ীকান্দা ইডিবিও,Lahiri Kanda EDBO,20001,,EDBO,7953,471,Jamalpur Sadar,53,True
 1212,8,19,611,168,নান্দিনা এসও,Nandina SO,20001,,SO,7947,471,Jamalpur Sadar,53,True
 1213,8,19,611,168,,Polashtola EDBO,20001,,EDBO,7954,471,Jamalpur Sadar,53,True
-1214,8,19,611,168,,Ranagacha EDBO,20001,,EDBO,7955,471,Jamalpur Sadar,53,True
+1214,8,19,611,168,রানাগাছা ইডিবিও,Ranagacha EDBO,20001,,EDBO,7955,471,Jamalpur Sadar,53,True
 1215,1,17,98,156,শোলাকুড়ি ইডিবিও,Solakuri EDBO,20001,,EDBO,1884,129,Madhupur,13,True
 1216,8,19,611,168,শ্রীপুর কুমারিয়া ইডিবিও,Sreepur Kumaria EDBO,20001,,EDBO,7956,471,Jamalpur Sadar,53,True
 1217,8,19,611,168,,Sreepur Notun Bazar EDBO,20001,,EDBO,7938,471,Jamalpur Sadar,53,True
@@ -1223,9 +1223,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1222,8,19,611,168,,Bharuakhali EDBO,20002,,EDBO,7917,471,Jamalpur Sadar,53,True
 1223,8,19,611,168,,Boroikura EDBO,20002,,EDBO,7918,471,Jamalpur Sadar,53,True
 1224,8,19,611,168,,Douatola EDBO,20002,,EDBO,7919,471,Jamalpur Sadar,53,True
-1225,8,19,611,168,,Ghoradhap EDBO,20002,,EDBO,7920,471,Jamalpur Sadar,53,True
+1225,8,19,611,168,ঘোড়াধাপ ইডিবিও,Ghoradhap EDBO,20002,,EDBO,7920,471,Jamalpur Sadar,53,True
 1226,8,19,611,168,গোপালপুর ইডিবিও,Gopalpur EDBO,20002,,EDBO,7921,471,Jamalpur Sadar,53,True
-1227,8,19,611,168,,Itail EDBO,20002,,EDBO,7922,471,Jamalpur Sadar,53,True
+1227,8,19,611,168,ইটাইল ইডিবিও,Itail EDBO,20002,,EDBO,7922,471,Jamalpur Sadar,53,True
 1228,8,19,611,168,৬নং নরুন্দী এসও,Narundi SO,20002,,SO,7916,471,Jamalpur Sadar,53,True
 1229,8,19,611,168,,Vasani Nagar EDBO,20002,,EDBO,7923,471,Jamalpur Sadar,53,True
 1230,8,19,617,170,,Adra Bazar EDBO,2010,568,EDBO,8005,472,Melandaha,53,True
@@ -1245,7 +1245,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1244,8,19,617,170,জাঙ্গালিয়া ইডিবিও,Jangalia EDBO,2010,568,EDBO,7984,472,Melandaha,53,True
 1245,8,19,617,170,,Kayet para EDBO,2010,568,EDBO,7998,472,Melandaha,53,True
 1246,8,19,617,170,খাসীমারা ইডিবিও,Khasimara EDBO,2010,568,EDBO,7999,472,Melandaha,53,True
-1247,8,19,617,170,,Mahmudpur EDBO,2010,568,EDBO,8002,472,Melandaha,53,True
+1247,8,19,617,170,মাহমুদপুর ইডিবিও,Mahmudpur EDBO,2010,568,EDBO,8002,472,Melandaha,53,True
 1248,8,19,617,170,মেলান্দহ ইউপিও,Melandaha UPO,2010,568,UPO,7966,472,Melandaha,53,True
 1249,8,19,616,169,,Milon Bazar EDBO,2010,568,EDBO,8050,475,Madarganj,53,True
 1250,8,19,617,170,,Mohis Bazar EDBO,2010,568,EDBO,7985,472,Melandaha,53,True
@@ -1282,11 +1282,11 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1281,8,19,613,167,,Sirajabad EDBO,2020,561,EDBO,8013,473,Islampur,53,True
 1282,8,19,617,170,,Ambana EDBO,2021,559,EDBO,7993,472,Melandaha,53,True
 1283,8,19,617,170,,Digrer Chor EDBO,2021,559,EDBO,8004,472,Melandaha,53,True
-1284,8,19,617,170,,Durmoot SO,2021,559,SO,8003,472,Melandaha,53,True
+1284,8,19,617,170,দুরমুট,Durmoot SO,2021,559,SO,8003,472,Melandaha,53,True
 1285,8,19,617,170,কাঙ্গাল কুর্শা ইডিবিও,Kangalkursha EDBO,2021,559,EDBO,7990,472,Melandaha,53,True
 1286,8,19,617,170,,Sadipati EDBO,2021,559,EDBO,7991,472,Melandaha,53,True
 1287,8,19,617,170,,Tonki Bazar EDBO,2021,559,EDBO,7992,472,Melandaha,53,True
-1288,8,19,613,167,,Belgacha EDBO,2022,560,EDBO,8009,473,Islampur,53,True
+1288,8,19,613,167,বেলগাছা ইডিবিও,Belgacha EDBO,2022,560,EDBO,8009,473,Islampur,53,True
 1289,8,19,613,167,,Bimondoner para EDBO,2022,560,EDBO,8022,473,Islampur,53,True
 1290,8,19,613,167,৩নং চিনাডুলী ইডিবিও,Chinaduli EDBO,2022,560,EDBO,8025,473,Islampur,53,True
 1291,8,19,613,167,গিলাবাড়ি এসও,Gilabari SO,2022,560,SO,8010,473,Islampur,53,True
@@ -1321,7 +1321,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1320,8,19,616,169,তারতাপাড়া ইডিবিও,Tarta Para EDBO,2041,569,EDBO,8052,475,Madarganj,53,True
 1321,8,19,611,168,বগারপাড় ইডিবিও,Bagar Par EDBO,2050,576,EDBO,7965,471,Jamalpur Sadar,53,True
 1322,8,19,612,171,চাপারকোনা ইডিবিও,Chapar Kona EDBO,2050,576,EDBO,8086,476,Sarishabari,53,True
-1323,8,19,612,171,,Chataria EDBO,2050,576,EDBO,8069,476,Sarishabari,53,True
+1323,8,19,612,171,ছাতারিয়া ইডিবিও,Chataria EDBO,2050,576,EDBO,8069,476,Sarishabari,53,True
 1324,1,17,107,479,,Doail-Kendua EDBO,2050,576,EDBO,1895,130,Dhonbari,13,True
 1325,8,19,612,171,গড়াডোবা ইডিবিও,Garadoba EDBO,2050,576,EDBO,8072,476,Sarishabari,53,True
 1326,1,17,107,479,ইসপিনজারপুর ইডিবিও,Ispinjarpur EDBO,2050,576,EDBO,1892,130,Dhonbari,13,True
@@ -1342,15 +1342,15 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1341,8,19,616,169,,Rayerchora EDBO,2051,572,EDBO,8064,475,Madarganj,53,True
 1342,8,19,612,171,,Baroi Potol EDBO,2052,571,EDBO,8082,476,Sarishabari,53,True
 1343,8,19,612,171,,Bausee Bengali SO,2052,571,SO,8080,476,Sarishabari,53,True
-1344,8,19,612,171,,Bhatara EDBO,2052,571,EDBO,8081,476,Sarishabari,53,True
+1344,8,19,612,171,ভাটারা ইডিবিও,Bhatara EDBO,2052,571,EDBO,8081,476,Sarishabari,53,True
 1345,1,17,107,479,,Boldi Ata EDBO,2052,571,EDBO,8083,130,Dhonbari,13,True
 1346,8,19,611,168,চাঁদপুর কাচারি ইডিবিও,Chandpur Kachari EDBO,2052,571,EDBO,7939,471,Jamalpur Sadar,53,True
-1347,8,19,611,168,,Chontia Bazar EDBO,2052,571,EDBO,7940,471,Jamalpur Sadar,53,True
+1347,8,19,611,168,ছোনটিয়া বাজার ইডিবিও,Chontia Bazar EDBO,2052,571,EDBO,7940,471,Jamalpur Sadar,53,True
 1348,8,19,612,171,,Hosnabad EDBO,2052,571,EDBO,8070,476,Sarishabari,53,True
 1349,1,17,107,479,,Jodunathpur EDBO,2052,571,EDBO,1893,130,Dhonbari,13,True
 1350,8,19,611,168,,Kastosinga EDBO,2052,571,EDBO,7944,471,Jamalpur Sadar,53,True
-1351,8,19,611,168,,Mesta EDBO,2052,571,EDBO,7941,471,Jamalpur Sadar,53,True
-1352,8,19,611,168,,Rashidpur EDBO,2052,571,EDBO,7942,471,Jamalpur Sadar,53,True
+1351,8,19,611,168,মেষ্টা ইডিবিও,Mesta EDBO,2052,571,EDBO,7941,471,Jamalpur Sadar,53,True
+1352,8,19,611,168,রশিদপুর ইডিবিও,Rashidpur EDBO,2052,571,EDBO,7942,471,Jamalpur Sadar,53,True
 1353,8,19,611,168,,Saunia-Bashchora EDBO,2052,571,EDBO,7943,471,Jamalpur Sadar,53,True
 1354,8,19,612,171,শিবপুর ইডিবিও,Shibpur EDBO,2052,571,EDBO,8092,476,Sarishabari,53,True
 1355,8,19,612,171,,Jagannathganj Ghat,2053,573,,8093,476,Sarishabari,53,True
@@ -1410,13 +1410,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1409,8,60,632,38,,Poschim Gopalkhila EDBO,2100,782,EDBO,8770,504,Shribardi,56,True
 1410,8,60,628,439,রামপুর বাজার ইডিবিও,Rampur Bazar EDBO,2100,782,EDBO,8713,501,Sherpur Sadar,56,True
 1411,8,60,628,439,সাপমারী ইডিবিও,Sapmari EDBO,2100,782,EDBO,8716,501,Sherpur Sadar,56,True
-1412,8,60,628,439,,Sherpur HO,2100,782,HO,8694,501,Sherpur Sadar,56,True
+1412,8,60,628,439,চরশেরপুর,Sherpur HO,2100,782,HO,8694,501,Sherpur Sadar,56,True
 1413,8,60,628,439,,Sherpur Night SO,2100,782,SO,8695,501,Sherpur Sadar,56,True
 1414,8,60,628,439,,Sonkanda EDBO,2100,782,EDBO,8715,501,Sherpur Sadar,56,True
 1415,8,60,628,439,,Tatalpur EDBO,2100,782,EDBO,8717,501,Sherpur Sadar,56,True
 1416,8,60,628,439,ভাতশালা ইডিবিও,Vatshala EDBO,2100,782,EDBO,8699,501,Sherpur Sadar,56,True
 1417,8,60,632,38,,Votpur EDBO,2100,782,EDBO,8773,504,Shribardi,56,True
-1418,8,60,629,327,,Baghber EDBO,2110,781,EDBO,8734,502,Nalitabari,56,True
+1418,8,60,629,327,বাঘবেড় ইডিবিও,Baghber EDBO,2110,781,EDBO,8734,502,Nalitabari,56,True
 1419,8,60,629,327,বাথুয়ারকান্দা ইডিবিও,Bathuar kanda EDBO,2110,781,EDBO,8730,502,Nalitabari,56,True
 1420,8,60,629,327,,Chaikia Chourasta EDBO,2110,781,EDBO,8739,502,Nalitabari,56,True
 1421,8,60,629,327,,Daodhara EDBO,2110,781,EDBO,8737,502,Nalitabari,56,True
@@ -1462,7 +1462,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1461,8,60,632,38,,Dielpara EDBO,2130,783,EDBO,8789,504,Shribardi,56,True
 1462,8,60,632,38,ফতেহপুর ইডিবিও,Fatehpur EDBO,2130,783,EDBO,8787,504,Shribardi,56,True
 1463,8,60,632,38,গেরামারা ইডিবিও,Geramara EDBO,2130,783,EDBO,8793,504,Shribardi,56,True
-1464,8,60,632,38,,Gilagacha EDBO,2130,783,EDBO,8781,504,Shribardi,56,True
+1464,8,60,632,38,গিলাগাছা ইডিবিও,Gilagacha EDBO,2130,783,EDBO,8781,504,Shribardi,56,True
 1465,8,60,631,325,,Gurucharon Dudhnoi EDBO,2130,783,EDBO,8765,503,Jhinaigati,56,True
 1466,8,60,632,38,,kakila EDBO,2130,783,EDBO,8802,504,Shribardi,56,True
 1467,8,60,632,38,,Khurrom Bazar EDBO,2130,783,EDBO,8799,504,Shribardi,56,True
@@ -1471,13 +1471,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1470,8,60,632,38,মামদামারী ইডিবিও,Mamdamari EDBO,2130,783,EDBO,8803,504,Shribardi,56,True
 1471,8,60,632,38,মাটিফাটা ইডিবিও,Matifata EDBO,2130,783,EDBO,8792,504,Shribardi,56,True
 1472,8,60,632,38,,Molamari EDBO,2130,783,EDBO,8791,504,Shribardi,56,True
-1473,8,60,632,38,,Rani Shimul EDBO,2130,783,EDBO,8780,504,Shribardi,56,True
+1473,8,60,632,38,রানীশিমুল ইডিবিও,Rani Shimul EDBO,2130,783,EDBO,8780,504,Shribardi,56,True
 1474,8,60,632,38,,Shribardi UPO,2130,783,UPO,8767,504,Shribardi,56,True
 1475,8,60,632,38,টাঙ্গারপাড়া ইডিবিও,Tangarpara EDBO,2130,783,EDBO,8788,504,Shribardi,56,True
 1476,8,60,632,38,ভাড়েরা ইডিবিও,Varera EDBO,2130,783,EDBO,8778,504,Shribardi,56,True
 1477,8,60,632,38,,Vayadanga EDBO,2130,783,EDBO,8800,504,Shribardi,56,True
 1478,8,60,632,38,,Velua EDBO,2130,783,EDBO,8779,504,Shribardi,56,True
-1479,8,19,615,165,,Airmari EDBO,2140,776,EDBO,8096,477,Bakshigonj,53,True
+1479,8,19,615,165,আইরমারি ইডিবিও,Airmari EDBO,2140,776,EDBO,8096,477,Bakshigonj,53,True
 1480,8,19,615,165,আলীরপাড়া ইডিবিও,Alir para EDBO,2140,776,EDBO,8097,477,Bakshigonj,53,True
 1481,8,19,615,165,,Bakshigonj UPO,2140,776,UPO,8095,477,Bakshigonj,53,True
 1482,8,19,615,165,,Batrajor Jinnah Bazar EDBO,2140,776,EDBO,8098,477,Bakshigonj,53,True
@@ -1496,7 +1496,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1495,8,60,632,38,খোশালপুর ইডিবিও,Khoshalpur EDBO,2140,776,EDBO,8804,504,Shribardi,56,True
 1496,8,19,615,165,,Kushol Nagor EDBO,2140,776,EDBO,8121,477,Bakshigonj,53,True
 1497,8,19,615,165,,Malichar Ghospara EDBO,2140,776,EDBO,8116,477,Bakshigonj,53,True
-1498,8,19,615,165,,Merurchar EDBO,2140,776,EDBO,8108,477,Bakshigonj,53,True
+1498,8,19,615,165,মেরুরচর ইডিবিও,Merurchar EDBO,2140,776,EDBO,8108,477,Bakshigonj,53,True
 1499,8,19,615,165,মির্ধাপাড়া ইডিবিও,Mirdhapara EDBO,2140,776,EDBO,8104,477,Bakshigonj,53,True
 1500,8,19,615,165,,MODDHO Palashtola EDBO,2140,776,EDBO,8112,477,Bakshigonj,53,True
 1501,8,19,615,165,মোড়ারপাড়া ইডিবিও,Morarpara EDBO,2140,776,EDBO,8103,477,Bakshigonj,53,True
@@ -1534,12 +1534,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1533,8,9,597,365,,Aulia Nagor EDSO,2200,686,EDSO,8154,478,Mymensingh sadar,54,True
 1534,8,9,601,485,,Bishka EDBO,2200,686,EDBO,8369,485,Tarakanda,54,True
 1535,8,9,602,98,,Boilar EDBO,2200,686,EDBO,8221,481,Trishal,54,True
-1536,8,9,601,485,,Chandpur EDBO,2200,686,EDBO,8370,485,Tarakanda,54,True
+1536,8,9,601,485,চান্দপুর ইডিবিও,Chandpur EDBO,2200,686,EDBO,8370,485,Tarakanda,54,True
 1537,8,9,597,365,চরখাই ইডিবিও,Charkhai EDBO,2200,686,EDBO,8147,478,Mymensingh sadar,54,True
 1538,8,9,597,365,,chorghagra EDBO,2200,686,EDBO,8145,478,Mymensingh sadar,54,True
 1539,8,9,597,365,,ChotoBazar SO,2200,686,SO,8128,478,Mymensingh sadar,54,True
 1540,8,9,597,365,ডাকেরচর ইডিবিও,Dakerchar EDBO,2200,686,EDBO,8157,478,Mymensingh sadar,54,True
-1541,8,9,597,365,,Dapunia EDBO,2200,686,EDBO,8137,478,Mymensingh sadar,54,True
+1541,8,9,597,365,দাপুনিয়া ইডিবিও,Dapunia EDBO,2200,686,EDBO,8137,478,Mymensingh sadar,54,True
 1542,8,9,602,98,ধানীখোলা ইডিবিও,Dhanikhola EDBO,2200,686,EDBO,8224,481,Trishal,54,True
 1543,8,9,602,98,,Fatema Nagor EDBO,2200,686,EDBO,8219,481,Trishal,54,True
 1544,8,9,597,365,কান্দাপাড়া ইডিবিও,Kandapara EDBO,2200,686,EDBO,8146,478,Mymensingh sadar,54,True
@@ -1553,7 +1553,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1552,8,9,597,365,,Mohammadnagor EDBO,2200,686,EDBO,8138,478,Mymensingh sadar,54,True
 1553,8,9,601,485,,Mojahardi EDBO,2200,686,EDBO,8372,485,Tarakanda,54,True
 1554,8,9,598,94,,Moricharch EDBO,2200,686,EDBO,8409,488,Isshwargonj,54,True
-1555,8,9,597,365,,Mymensingh HO,2200,686,HO,8127,478,Mymensingh sadar,54,True
+1555,8,9,597,365,ময়মনসিংহ,Mymensingh HO,2200,686,HO,8127,478,Mymensingh sadar,54,True
 1556,8,9,597,365,,Mymensingh Night SO,2200,686,SO,8131,478,Mymensingh sadar,54,True
 1557,8,9,597,365,,Namakatlasen EDBO,2200,686,EDBO,8149,478,Mymensingh sadar,54,True
 1558,8,9,597,365,,Nasirabad College EDSO,2200,686,EDSO,8141,478,Mymensingh sadar,54,True
@@ -1614,7 +1614,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1613,8,9,607,,,Babugonj EDBO,2216,668,EDBO,8193,480,Fulbaria,54,True
 1614,8,9,607,,,Babuler Bazar EDBO,2216,668,EDBO,8195,480,Fulbaria,54,True
 1615,8,9,607,,বাইলাজান ইডিবিও,Bailazan EDBO,2216,668,EDBO,8216,480,Fulbaria,54,True
-1616,8,9,607,,,Bakta EDBO,2216,668,EDBO,8214,480,Fulbaria,54,True
+1616,8,9,607,,বাক্তা ইডিবিও,Bakta EDBO,2216,668,EDBO,8214,480,Fulbaria,54,True
 1617,8,9,607,,,Balurghat EDBO,2216,668,EDBO,8215,480,Fulbaria,54,True
 1618,8,9,607,,,Barobila EDBO,2216,668,EDBO,8213,480,Fulbaria,54,True
 1619,8,9,607,,বরুকা ইডিবিও,Baruka EDBO,2216,668,EDBO,8201,480,Fulbaria,54,True
@@ -1672,17 +1672,17 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1671,8,9,599,92,ধীতপুর ইডিবিও,Dheetpur EDBO,2223,695,EDBO,8291,482,Gaforgaon,54,True
 1672,8,9,605,96,হাটশিরা ইডিবিও,Hatshira EDBO,2223,695,EDBO,8476,490,Nandail UPO,54,True
 1673,8,9,599,92,,Kathai Dinga EDBO,2223,695,EDBO,8275,482,Gaforgaon,54,True
-1674,8,9,605,96,,Kharua EDBO,2223,695,EDBO,8473,490,Nandail UPO,54,True
+1674,8,9,605,96,খারুয়া ইডিবিও,Kharua EDBO,2223,695,EDBO,8473,490,Nandail UPO,54,True
 1675,8,9,605,96,,Mcheshkura EDBO,2223,695,EDBO,8477,490,Nandail UPO,54,True
 1676,8,9,599,92,,Rosulpur EDBO,2223,695,EDBO,8278,482,Gaforgaon,54,True
-1677,8,9,605,96,,Sakhua EDBO,2223,695,EDBO,8479,490,Nandail UPO,54,True
+1677,8,9,605,96,সাখুয়া ইডিবিও,Sakhua EDBO,2223,695,EDBO,8479,490,Nandail UPO,54,True
 1678,8,9,598,94,তাজপুর ইডিবিও,Tajpur EDBO,2223,695,EDBO,8430,488,Isshwargonj,54,True
 1679,8,9,599,92,,Uttor Noapara EDBO,2223,695,EDBO,8274,482,Gaforgaon,54,True
 1680,8,9,602,98,,Kabi Nazrul Islam University SO,2224,,SO,8250,481,Trishal,54,True
 1681,8,9,599,92,,Ansarnagor EDBO,2230,670,EDBO,8264,482,Gaforgaon,54,True
 1682,8,9,599,92,,Athardana EDBO,2230,670,EDBO,8265,482,Gaforgaon,54,True
 1683,8,9,599,92,বির খারুয়া ইডিবিও,Birkharua EDBO,2230,670,EDBO,8284,482,Gaforgaon,54,True
-1684,8,9,608,89,,Birunia EDBO,2230,670,EDBO,8298,483,Bhaluka,54,True
+1684,8,9,608,89,বিরুনিয়া ইডিবিও,Birunia EDBO,2230,670,EDBO,8298,483,Bhaluka,54,True
 1685,8,9,599,92,,Charmoslondo EDBO,2230,670,EDBO,8273,482,Gaforgaon,54,True
 1686,8,9,599,92,দিঘা ইডিবিও,Digha EDBO,2230,670,EDBO,8282,482,Gaforgaon,54,True
 1687,8,9,599,92,,Dugachia EDBO,2230,670,EDBO,8281,482,Gaforgaon,54,True
@@ -1727,7 +1727,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1726,8,9,608,89,ভালুকা ইউপিও,Bhaluka UPO,2240,667,UPO,8292,483,Bhaluka,54,True
 1727,8,9,608,89,ভাওয়ালিয়া বাজু ইডিবিও,BHAWALIA BAZU EDBO,2240,667,EDBO,8319,483,Bhaluka,54,True
 1728,8,9,608,89,,Bhoradoba EDBO,2240,667,EDBO,8318,483,Bhaluka,54,True
-1729,8,9,608,89,,Dakatia EDBO,2240,667,EDBO,8306,483,Bhaluka,54,True
+1729,8,9,608,89,ডাকাতিয়া ইডিবিও,Dakatia EDBO,2240,667,EDBO,8306,483,Bhaluka,54,True
 1730,8,9,608,89,,Dhetpur EDBO,2240,667,EDBO,8307,483,Bhaluka,54,True
 1731,8,9,608,89,হাজির বাজার ইডিবিও,Hazir Bazar EDBO,2240,667,EDBO,8326,483,Bhaluka,54,True
 1732,8,9,608,89,,Hobirbari Seed Store EDBO,2240,667,EDBO,8327,483,Bhaluka,54,True
@@ -1744,7 +1744,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1743,8,9,608,89,নিশিন্দা ইডিবিও,Nishinda EDBO,2240,667,EDBO,8310,483,Bhaluka,54,True
 1744,8,9,608,89,,Paragao EDBO,2240,667,EDBO,8312,483,Bhaluka,54,True
 1745,8,9,608,89,পোনাশাইল ইডিবিও,Ponashail EDBO,2240,667,EDBO,8311,483,Bhaluka,54,True
-1746,8,9,608,89,,Purura EDBO,2240,667,EDBO,8313,483,Bhaluka,54,True
+1746,8,9,608,89,পুরুড়া (অংশ) ইডিবিও,Purura EDBO,2240,667,EDBO,8313,483,Bhaluka,54,True
 1747,8,9,608,89,রাং চাপড়া ইডিবিও,Rangchapra EDBO,2240,667,EDBO,8325,483,Bhaluka,54,True
 1748,8,9,608,89,তামাট বাজার ইডিবিও,Tamat Bazar EDBO,2240,667,EDBO,8308,483,Bhaluka,54,True
 1749,8,9,608,89,উড়াহাটি ইডিবিও,Urahati EDBO,2240,667,EDBO,8301,483,Bhaluka,54,True
@@ -1755,7 +1755,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1754,8,9,606,97,বাহাদুরপুর ইডিবিও,Bahadurpur EDBO,2250,692,EDBO,8333,484,Phulpur,54,True
 1755,8,9,606,97,বাহিরশিমুল ইডিবিও,Bahirshimul EDBO,2250,692,EDBO,8334,484,Phulpur,54,True
 1756,8,9,606,97,বেলটিয়া ইডিবিও,Beltia EDBO,2250,692,EDBO,8349,484,Phulpur,54,True
-1757,8,9,606,97,,Chandhara EDBO,2250,692,EDBO,8336,484,Phulpur,54,True
+1757,8,9,606,97,ছনধরা ইডিবিও,Chandhara EDBO,2250,692,EDBO,8336,484,Phulpur,54,True
 1758,8,9,606,97,ডেফুলিয়া ইডিবিও,Defulia EDBO,2250,692,EDBO,8337,484,Phulpur,54,True
 1759,8,9,606,97,ঘোমগাঁও ইডিবিও,Gomgaon EDBO,2250,692,EDBO,8345,484,Phulpur,54,True
 1760,8,9,606,97,,Horinadi EDBO,2250,692,EDBO,8353,484,Phulpur,54,True
@@ -1797,7 +1797,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1796,8,9,610,93,,alijan EDBO,2260,677,EDBO,8393,486,Haluaghat,54,True
 1797,8,9,610,93,,Baghaitola EDBO,2260,677,EDBO,8394,486,Haluaghat,54,True
 1798,8,9,610,93,,Chargorokpur EDBO,2260,677,EDBO,8381,486,Haluaghat,54,True
-1799,8,9,610,93,,Chatugaon EDBO,2260,677,EDBO,8390,486,Haluaghat,54,True
+1799,8,9,610,93,ছাতুগাঁও ইডিবিও,Chatugaon EDBO,2260,677,EDBO,8390,486,Haluaghat,54,True
 1800,8,9,610,93,ধারা ইডিবিও,Dhara EDBO,2260,677,EDBO,8389,486,Haluaghat,54,True
 1801,8,9,610,93,ধুরাইল ইডিবিও,Dhurail EDBO,2260,677,EDBO,8383,486,Haluaghat,54,True
 1802,8,9,610,93,,Gajirvita EDBO,2260,677,EDBO,8384,486,Haluaghat,54,True
@@ -1832,13 +1832,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1831,8,9,598,94,,Gafuria Madrasa EDBO,2280,680,EDBO,8418,488,Isshwargonj,54,True
 1832,8,9,598,94,,Isshwarganj RS,2280,680,,8424,488,Isshwargonj,54,True
 1833,8,9,598,94,,Isshwargonj UPO,2280,680,UPO,8408,488,Isshwargonj,54,True
-1834,8,9,598,94,,Jatia EDBO,2280,680,EDBO,8426,488,Isshwargonj,54,True
+1834,8,9,598,94,জাটিয়া ইডিবিও,Jatia EDBO,2280,680,EDBO,8426,488,Isshwargonj,54,True
 1835,8,9,598,94,কোনাপাড়া ইডিবিও,Konapara EDBO,2280,680,EDBO,8420,488,Isshwargonj,54,True
 1836,8,9,598,94,কুল্লাপাড়া ইডিবিও,Kullapara EDBO,2280,680,EDBO,8419,488,Isshwargonj,54,True
 1837,8,9,598,94,,Naharabazar EDBO,2280,680,EDBO,8416,488,Isshwargonj,54,True
 1838,8,9,598,94,,Nashtibazar EDBO,2280,680,EDBO,8428,488,Isshwargonj,54,True
 1839,8,9,598,94,,Sayed Vakuri EDBO,2280,680,EDBO,8429,488,Isshwargonj,54,True
-1840,8,9,598,94,,Tarundia EDBO,2280,680,EDBO,8421,488,Isshwargonj,54,True
+1840,8,9,598,94,তারুন্দিয়া ইডিবিও,Tarundia EDBO,2280,680,EDBO,8421,488,Isshwargonj,54,True
 1841,8,9,598,94,উচাখিলা ইডিবিও,Uchakhila EDBO,2280,680,EDBO,8423,488,Isshwargonj,54,True
 1842,8,9,598,94,ভোলার আলগি ইডিবিও,Volar Algi EDBO,2280,680,EDBO,8417,488,Isshwargonj,54,True
 1843,8,9,598,94,সোহাগী,Sohagi,2281,681,,8439,488,Isshwargonj,54,True
@@ -1862,7 +1862,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1861,8,9,598,94,কুমারুলি ইডিবিও,Kumaruli EDBO,2282,679,EDBO,8434,488,Isshwargonj,54,True
 1862,8,9,598,94,,Kurshipara EDBO,2282,679,EDBO,8433,488,Isshwargonj,54,True
 1863,8,59,621,321,কুতুবপুর ইডিবিও,Kutubpur EDBO,2282,679,EDBO,8678,499,Kendua,55,True
-1864,8,59,621,321,,Machiali EDBO,2282,679,EDBO,8674,499,Kendua,55,True
+1864,8,59,621,321,মাছিয়ালী ইডিবিও,Machiali EDBO,2282,679,EDBO,8674,499,Kendua,55,True
 1865,8,9,598,94,মহেশপুর ইডিবিও,Moheshpur EDBO,2282,679,EDBO,8440,488,Isshwargonj,54,True
 1866,8,9,605,96,নিজ বানাইল ইডিবিও,Nijbanail EDBO,2282,679,EDBO,8454,490,Nandail UPO,54,True
 1867,8,9,605,96,নিভিয়াঘাটা ইডিবিও,Niviaghata EDBO,2282,679,EDBO,8453,490,Nandail UPO,54,True
@@ -1873,7 +1873,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1872,8,9,598,94,,Gosalchandura EDBO,2290,690,EDBO,8437,488,Isshwargonj,54,True
 1873,8,9,605,96,,Hamgonj Bazar EDBO,2290,690,EDBO,8468,490,Nandail UPO,54,True
 1874,8,9,605,96,কালেঙ্গা ইডিবিও,Kalenga EDBO,2290,690,EDBO,8463,490,Nandail UPO,54,True
-1875,8,9,605,96,,Kamalpur EDBO,2290,690,EDBO,8469,490,Nandail UPO,54,True
+1875,8,9,605,96,কামালপুর ইডিবিও,Kamalpur EDBO,2290,690,EDBO,8469,490,Nandail UPO,54,True
 1876,8,9,605,96,খামারগাঁও ইডিবিও,Khamargaon EDBO,2290,690,EDBO,8471,490,Nandail UPO,54,True
 1877,8,9,605,96,,Kismot Bongram EDBO,2290,690,EDBO,8464,490,Nandail UPO,54,True
 1878,8,9,598,94,মাইজবাগ ইডিবিও,Maijbag EDBO,2290,690,EDBO,8438,488,Isshwargonj,54,True
@@ -1886,7 +1886,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1885,8,9,605,96,,Chongvadera EDBO,2291,689,EDBO,8457,490,Nandail UPO,54,True
 1886,8,9,605,96,,Gangail SO,2291,689,SO,8470,490,Nandail UPO,54,True
 1887,8,9,605,96,মহাদেবপুর ইডিবিও,Mahadebpur EDBO,2291,689,EDBO,8460,490,Nandail UPO,54,True
-1888,8,59,621,321,,Paikura EDBO,2291,689,EDBO,8680,499,Kendua,55,True
+1888,8,59,621,321,পাইকুড়া ইডিবিও,Paikura EDBO,2291,689,EDBO,8680,499,Kendua,55,True
 1889,8,9,605,96,,Panchdorilla EDBO,2291,689,EDBO,8458,490,Nandail UPO,54,True
 1890,8,9,605,96,সুন্দাইল ইডিবিও,Sundail EDBO,2291,689,EDBO,8461,490,Nandail UPO,54,True
 1891,8,9,605,96,উলুহাটি ইডিবিও,Uluhati EDBO,2291,689,EDBO,8456,490,Nandail UPO,54,True
@@ -1917,7 +1917,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1916,1,25,113,196,,Nansre EDBO,2300,587,EDBO,708,68,Karimganj,5,True
 1917,1,25,110,194,পুমদি ইডিবিও,Pumdi EDBO,2300,587,EDBO,729,70,Hossenpur,5,True
 1918,1,25,109,377,,Solpo Maria EDBO,2300,587,EDBO,700,67,Kishoreganj sadar,5,True
-1919,1,25,111,200,,Sukhia EDBO,2300,587,EDBO,756,71,Pakundia,5,True
+1919,1,25,111,200,সুখিয়া ইডিবিও,Sukhia EDBO,2300,587,EDBO,756,71,Pakundia,5,True
 1920,1,25,110,194,সুরাটি ইডিবিও,Surati EDBO,2300,587,EDBO,730,70,Hossenpur,5,True
 1921,1,25,113,196,তালজাঙ্গা ইডিবিও,Taljanga EDBO,2300,587,EDBO,711,68,Karimganj,5,True
 1922,1,25,113,196,উড়াদিঘি মাদ্রাসা ইডিবিও,Uradighi Madrasha EDBO,2300,587,EDBO,709,68,Karimganj,5,True
@@ -1938,8 +1938,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1937,1,25,114,201,দামিহা ইডিবিও,Damiha EDBO,2316,597,EDBO,720,69,Tarial,5,True
 1938,1,25,114,201,জাওয়ার ইডিবিও,Jawar EDBO,2316,597,EDBO,718,69,Tarial,5,True
 1939,1,25,114,201,,Purbo Dorijahangirpur EDBO,2316,597,EDBO,722,69,Tarial,5,True
-1940,1,25,114,201,,Purura EDBO,2316,597,EDBO,723,69,Tarial,5,True
-1941,1,25,116,195,,Raytuti EDBO,2316,597,EDBO,833,79,Itna,5,True
+1940,1,25,114,201,পুরুরা ইডিবিও,Purura EDBO,2316,597,EDBO,723,69,Tarial,5,True
+1941,1,25,116,195,রায়টুটি ইডিবিও,Raytuti EDBO,2316,597,EDBO,833,79,Itna,5,True
 1942,1,25,114,201,সেকান্দারনগর ইডিবিও,Sekandarnagar EDBO,2316,597,EDBO,721,69,Tarial,5,True
 1943,1,25,114,201,,Tarial UPO,2316,597,UPO,716,69,Tarial,5,True
 1944,1,25,110,194,আশুতিয়া ইডিবিও,Ashutia EDBO,2320,581,EDBO,738,70,Hossenpur,5,True
@@ -1947,7 +1947,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 1946,1,25,110,194,হারেঞ্জা ইডিবিও,Harenja EDBO,2320,581,EDBO,736,70,Hossenpur,5,True
 1947,1,25,110,194,হোসেনপুর ইউপিও,Hossenpur UPO,2320,581,UPO,725,70,Hossenpur,5,True
 1948,1,25,110,194,জামাইল ইডিবিও,Jamail EDBO,2320,581,EDBO,732,70,Hossenpur,5,True
-1949,1,25,111,200,,Jangalia EDBO,2320,581,EDBO,751,71,Pakundia,5,True
+1949,1,25,111,200,জাঙ্গালিয়া ইডিবিও,Jangalia EDBO,2320,581,EDBO,751,71,Pakundia,5,True
 1950,1,25,110,194,কুড়িমারা ইডিবিও,Kurimara EDBO,2320,581,EDBO,731,70,Hossenpur,5,True
 1951,1,25,110,194,মেচেরা ইডিবিও,Mechera EDBO,2320,581,EDBO,734,70,Hossenpur,5,True
 1952,1,25,110,194,পিপলাকান্দি ইডিবিও,Piplakandi EDBO,2320,581,EDBO,733,70,Hossenpur,5,True
@@ -2022,7 +2022,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2021,1,25,121,193,,Kalikaprosad EDBO,2350,580,EDBO,804,75,Bhairab,5,True
 2022,1,25,121,193,শিমুলকান্দি ইডিবিও,Shimul Kandi EDBO,2350,580,EDBO,806,75,Bhairab,5,True
 2023,1,25,121,193,,Somvupur Necharia Madrasha EDBO,2350,580,EDBO,803,75,Bhairab,5,True
-2024,1,25,115,199,,Dampara EDBO,2360,594,EDBO,813,76,Nikli,5,True
+2024,1,25,115,199,দামপাড়া ইডিবিও,Dampara EDBO,2360,594,EDBO,813,76,Nikli,5,True
 2025,1,25,115,199,নিকলী ইউপিও,Nikli UPO,2360,594,UPO,812,76,Nikli,5,True
 2026,1,25,115,199,শিংপুর বাজার ইডিবিও,Shingpur Bazar EDBO,2360,594,EDBO,814,76,Nikli,5,True
 2027,1,25,115,199,,Sohormul EDBO,2360,594,EDBO,815,76,Nikli,5,True
@@ -2035,7 +2035,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2034,1,25,118,191,,Abdullahpur SO,2371,592,SO,831,78,Ostagram,5,True
 2035,1,25,117,198,কাটাখাল ইডিবিও,Katakhal EDBO,2371,592,EDBO,818,77,Mithamoin,5,True
 2036,1,25,118,191,,Kodomchal EDBO,2371,592,EDBO,829,78,Ostagram,5,True
-2037,1,25,118,191,,Bangalpara EDBO,2380,595,EDBO,825,78,Ostagram,5,True
+2037,1,25,118,191,বাঙ্গালপাড়া ইডিবিও,Bangalpara EDBO,2380,595,EDBO,825,78,Ostagram,5,True
 2038,1,25,118,191,,Kastol Bazar EDBO,2380,595,EDBO,826,78,Ostagram,5,True
 2039,1,25,118,191,,Ostagram UPO,2380,595,UPO,824,78,Ostagram,5,True
 2040,1,25,118,191,সাপান্ত ইডিবিও,Sapanta EDBO,2380,595,EDBO,827,78,Ostagram,5,True
@@ -2047,7 +2047,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2046,1,25,116,195,মৃগা ইডিবিও,Mriga EDBO,2390,582,EDBO,836,79,Itna,5,True
 2047,8,59,622,,পাঁচহাট ইডিবিও,Panch Hat EDBO,2390,582,EDBO,8632,497,Khaliajuri,55,True
 2048,8,59,618,323,,Anontopur EDBO,2400,751,EDBO,8484,491,Netrakona Sadar,55,True
-2049,8,59,621,321,,Ashujia EDBO,2400,751,EDBO,8642,499,Kendua,55,True
+2049,8,59,621,321,আশুজিয়া ইডিবিও,Ashujia EDBO,2400,751,EDBO,8642,499,Kendua,55,True
 2050,8,59,618,323,,Avoypasha EDBO,2400,751,EDBO,8502,491,Netrakona Sadar,55,True
 2051,8,59,618,323,বাঙ্গলা ইডিবিও,Bangla EDBO,2400,751,EDBO,8495,491,Netrakona Sadar,55,True
 2052,8,59,618,323,বেতাটী ইডিবিও,Betati EDBO,2400,751,EDBO,8510,491,Netrakona Sadar,55,True
@@ -2081,7 +2081,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2080,8,59,618,323,,Netrakona HO,2400,751,HO,8481,491,Netrakona Sadar,55,True
 2081,8,59,618,323,,Netrakona Night SO,2400,751,SO,8483,491,Netrakona Sadar,55,True
 2082,8,59,618,323,,RAMSIDDHO EDBO,2400,751,EDBO,8506,491,Netrakona Sadar,55,True
-2083,8,59,625,318,,Raypur EDBO,2400,751,EDBO,8599,495,Barhatta,55,True
+2083,8,59,625,318,রায়পুর ইডিবিও,Raypur EDBO,2400,751,EDBO,8599,495,Barhatta,55,True
 2084,8,59,618,323,,Rejvia Etimkhana EDBO,2400,751,EDBO,8499,491,Netrakona Sadar,55,True
 2085,8,59,625,318,,Rupgon) EDBO,2400,751,EDBO,8597,495,Barhatta,55,True
 2086,8,59,618,323,সাহতা ইডিবিও,Shahata EDBO,2400,751,EDBO,8494,491,Netrakona Sadar,55,True
@@ -2093,7 +2093,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2092,8,59,618,323,তেতুলিয়া ইডিবিও,Tetulia EDBO,2400,751,EDBO,8491,491,Netrakona Sadar,55,True
 2093,8,59,618,323,,Thakurakona EDBO,2400,751,EDBO,8511,491,Netrakona Sadar,55,True
 2094,8,59,624,324,,Baikherhati SO,2401,750,SO,8552,492,Purbadhola,55,True
-2095,8,59,624,324,,Agia EDBO,2410,753,EDBO,8522,492,Purbadhola,55,True
+2095,8,59,624,324,আগিয়া ইডিবিও,Agia EDBO,2410,753,EDBO,8522,492,Purbadhola,55,True
 2096,8,59,624,324,,Bariol EDBO,2410,753,EDBO,8525,492,Purbadhola,55,True
 2097,8,59,624,324,বিলজোড়া ইডিবিও,Biljora EDBO,2410,753,EDBO,8526,492,Purbadhola,55,True
 2098,8,59,624,324,,Boula EDBO,2410,753,EDBO,8546,492,Purbadhola,55,True
@@ -2109,7 +2109,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2108,8,59,624,324,,Maudam EDBO,2410,753,EDBO,8523,492,Purbadhola,55,True
 2109,8,59,624,324,মেঘশিমুল ইডিবিও,Meghshimul EDBO,2410,753,EDBO,8555,492,Purbadhola,55,True
 2110,8,59,624,324,,Naraiondohor EDBO,2410,753,EDBO,8520,492,Purbadhola,55,True
-2111,8,59,624,324,,Patra EDBO,2410,753,EDBO,8521,492,Purbadhola,55,True
+2111,8,59,624,324,পাটরা ইডিবিও,Patra EDBO,2410,753,EDBO,8521,492,Purbadhola,55,True
 2112,8,9,605,96,,Purakandulia EDBO,2410,753,EDBO,8480,490,Nandail UPO,54,True
 2113,8,59,624,324,,Purbadhola UPO,2410,753,UPO,8513,492,Purbadhola,55,True
 2114,8,59,624,324,,Raidom Rouha EDBO,2410,753,EDBO,8516,492,Purbadhola,55,True
@@ -2126,7 +2126,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2125,8,59,624,324,লাউখাই ইডিবিও,Laukhai EDBO,2411,754,EDBO,8533,492,Purbadhola,55,True
 2126,8,59,624,324,,Nobobalijuri EDBO,2411,754,EDBO,8541,492,Purbadhola,55,True
 2127,8,59,624,324,,Paboi EDBO,2411,754,EDBO,8529,492,Purbadhola,55,True
-2128,8,59,624,324,,Pailati EDBO,2411,754,EDBO,8530,492,Purbadhola,55,True
+2128,8,59,624,324,পাইলাটী ইডিবিও,Pailati EDBO,2411,754,EDBO,8530,492,Purbadhola,55,True
 2129,8,59,624,324,,Shamgonj SO,2411,754,SO,8553,492,Purbadhola,55,True
 2130,8,59,624,324,,Shorishtola EDBO,2411,754,EDBO,8550,492,Purbadhola,55,True
 2131,8,59,624,324,সিধলা ইডিবিও,Sidhla EDBO,2411,754,EDBO,8543,492,Purbadhola,55,True
@@ -2141,12 +2141,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2140,8,9,603,90,চারুয়াপাড়া ইডিবিও,Charuapara EDBO,2416,741,EDBO,8444,489,Dhobaura,54,True
 2141,8,9,603,90,ধোবাউড়া ইউপিও,Dhobaura UPO,2416,741,UPO,8441,489,Dhobaura,54,True
 2142,8,9,603,90,,Dudhnol EDBO,2416,741,EDBO,8442,489,Dhobaura,54,True
-2143,8,9,603,90,,"Ghosgaon, EDBO",2416,741,EDBO,8446,489,Dhobaura,54,True
+2143,8,9,603,90,ঘোষগাঁও ইডিবিও,"Ghosgaon, EDBO",2416,741,EDBO,8446,489,Dhobaura,54,True
 2144,8,9,603,90,,Kalsindu: EDBO,2416,741,EDBO,8443,489,Dhobaura,54,True
 2145,8,9,603,90,,Ransinghopur EDBO,2416,741,EDBO,8445,489,Dhobaura,54,True
 2146,8,59,624,324,,Shakuai EDBO,2417,742,EDBO,8556,492,Purbadhola,55,True
 2147,8,59,620,320,,Anondopur EDBO,2420,737,EDBO,8584,494,Kalmakanda,55,True
-2148,8,59,620,320,,Baluchara EDBO,2420,737,EDBO,8585,494,Kalmakanda,55,True
+2148,8,59,620,320,বালুচরা ইডিবিও,Baluchara EDBO,2420,737,EDBO,8585,494,Kalmakanda,55,True
 2149,8,59,623,36,,Birishini EDBO,2420,737,EDBO,8563,493,Susung Durgapur,55,True
 2150,8,59,623,36,,Boroiundo EDBO,2420,737,EDBO,8562,493,Susung Durgapur,55,True
 2151,8,59,623,36,,Chondigor EDBO,2420,737,EDBO,8560,493,Susung Durgapur,55,True
@@ -2155,7 +2155,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2154,8,59,623,36,কালিকাপুর ইডিবিও,Kalikapur EDBO,2420,737,EDBO,8558,493,Susung Durgapur,55,True
 2155,8,59,623,36,,Krisnopur EDBO,2420,737,EDBO,8572,493,Susung Durgapur,55,True
 2156,8,59,626,322,,Kumudgan] EDBO,2420,737,EDBO,8693,500,Madan,55,True
-2157,8,59,623,36,,Lengura EDBO,2420,737,EDBO,8566,493,Susung Durgapur,55,True
+2157,8,59,623,36,লেঙ্গুড়া ইডিবিও,Lengura EDBO,2420,737,EDBO,8566,493,Susung Durgapur,55,True
 2158,8,59,623,36,,Mou Madrasa EDBO,2420,737,EDBO,8564,493,Susung Durgapur,55,True
 2159,8,59,620,320,নাজিরপুর ইডিবিও,Najirpur EDBO,2420,737,EDBO,8583,494,Kalmakanda,55,True
 2160,8,59,623,36,ফুলপুর মাদ্রাসা ইডিবিও,Phulpur Madrasa EDBO,2420,737,EDBO,8567,493,Susung Durgapur,55,True
@@ -2209,7 +2209,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2208,6,52,469,292,,Dewla EDBO,2450,740,EDBO,6688,414,Dormopasha,45,True
 2209,6,52,469,292,,Dormopasha UPO,2450,740,UPO,6686,414,Dormopasha,45,True
 2210,6,52,469,292,,Golopur EDBO,2450,740,EDBO,6689,414,Dormopasha,45,True
-2211,6,52,469,292,,Joysree EDBO,2450,740,EDBO,6690,414,Dormopasha,45,True
+2211,6,52,469,292,জয়শ্রী ইডিবিও,Joysree EDBO,2450,740,EDBO,6690,414,Dormopasha,45,True
 2212,8,59,627,37,,Kolongka EDBO,2450,740,EDBO,8621,496,Mohanganj,55,True
 2213,6,52,469,292,,Paikorhati EDBO,2450,740,EDBO,6691,414,Dormopasha,45,True
 2214,6,52,469,292,রাজাপুর ইডিবিও,Rajapur EDBO,2450,740,EDBO,6692,414,Dormopasha,45,True
@@ -2289,7 +2289,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2288,6,52,464,481,পাগলা এসও,Pagla SO,3001,1292,SO,6668,412,Santigonj,45,True
 2289,6,52,467,32,,Sheuterpara EDBO,3001,1292,EDBO,6583,404,Chatak,45,True
 2290,6,52,467,32,,Tajganj EDBO,3001,1292,EDBO,6581,404,Chatak,45,True
-2291,6,52,461,33,,Bhatipara EDBO,3002,1293,EDBO,6650,409,Derai,45,True
+2291,6,52,461,33,ভাটিপাড়া ইডিবিও,Bhatipara EDBO,3002,1293,EDBO,6650,409,Derai,45,True
 2292,6,52,461,33,,Gochia EDBO,3002,1293,EDBO,6648,409,Derai,45,True
 2293,6,52,464,481,,Goniganj EDBO,3002,1293,EDBO,6677,412,Santigonj,45,True
 2294,6,52,461,33,,Nowapara Doulotpur EDBO,3002,1293,EDBO,6647,409,Derai,45,True
@@ -2381,7 +2381,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2380,6,52,467,32,,Gonipur EDBO,3084,1276,EDBO,6590,404,Chatak,45,True
 2381,6,52,467,32,,Jatua EDBO,3084,1276,EDBO,6572,404,Chatak,45,True
 2382,6,52,467,32,,Jawa Bazar EDBO,3084,1276,EDBO,6570,404,Chatak,45,True
-2383,6,52,467,32,,Pirpur EDBO,3084,1276,EDBO,6575,404,Chatak,45,True
+2383,6,52,467,32,পীরপুর ইডিবিও,Pirpur EDBO,3084,1276,EDBO,6575,404,Chatak,45,True
 2384,6,52,467,32,সিরাজগঞ্জ ইডিবিও,Sirajganj EDBO,3084,1276,EDBO,6574,404,Chatak,45,True
 2385,6,52,467,32,খুরমা ইডিএসও,Khurma EDSO,3085,1279,EDSO,6577,404,Chatak,45,True
 2386,6,52,467,32,,Moinpur SO,3086,1280,SO,6578,404,Chatak,45,True
@@ -2490,7 +2490,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2489,6,6,441,488,,Dulali madovpur EDBO,3123,1305,EDBO,6773,419,Osmani Nagar,46,True
 2490,6,6,441,488,তাজপুর এসও,Tajpur SO,3123,1305,SO,6771,419,Osmani Nagar,46,True
 2491,6,6,441,488,,Usmanpur EDBO,3123,1305,EDBO,6772,419,Osmani Nagar,46,True
-2492,6,6,441,488,,Goalabazar SO,3124,1300,SO,6774,419,Osmani Nagar,46,True
+2492,6,6,441,488,গোয়ালাবাজার,Goalabazar SO,3124,1300,SO,6774,419,Osmani Nagar,46,True
 2493,6,6,441,488,,Govurtaki EDBO,3124,1300,EDBO,6775,419,Osmani Nagar,46,True
 2494,6,6,441,488,,Mukterpur EDBO,3124,1300,EDBO,6778,419,Osmani Nagar,46,True
 2495,6,6,441,488,নিজ বুরুঙ্গা ইডিবিও,Nizburunga EDBO,3124,1300,EDBO,6776,419,Osmani Nagar,46,True
@@ -2526,7 +2526,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2525,6,6,451,72,,Kaligonj Bazar EDBO,3130,1312,EDBO,6793,420,Bishwanath,46,True
 2526,6,6,451,72,রায়কেলী ইডিবিও,Raikheli EDBO,3130,1312,EDBO,6802,420,Bishwanath,46,True
 2527,6,6,451,72,,Rajagonj Bazar EDBO,3130,1312,EDBO,6795,420,Bishwanath,46,True
-2528,6,6,451,72,,Ramdhana EDBO,3130,1312,EDBO,6803,420,Bishwanath,46,True
+2528,6,6,451,72,রামধানা ইডিবিও,Ramdhana EDBO,3130,1312,EDBO,6803,420,Bishwanath,46,True
 2529,6,6,451,72,রামপাশা ইডিবিও,Rampassa EDBO,3130,1312,EDBO,6794,420,Bishwanath,46,True
 2530,6,6,451,72,দশঘর এসও,Dashghar SO,3131,1313,SO,6804,420,Bishwanath,46,True
 2531,6,6,451,72,মান্দারুকা ইডিবিও,Mandarukha EDBO,3131,1313,EDBO,6805,420,Bishwanath,46,True
@@ -2550,7 +2550,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2549,6,6,444,74,হাদারপার ইডিবিও,Hadarpar EDBO,3150,1320,EDBO,6830,422,Goainghat,46,True
 2550,6,6,444,74,লাফনাউট ইডিবিও,Lafnaut EDBO,3150,1320,EDBO,6832,422,Goainghat,46,True
 2551,6,6,444,74,,Maturtal EDBO,3150,1320,EDBO,6831,422,Goainghat,46,True
-2552,6,6,444,74,,Baurbhag Haor EDBO,3151,1321,EDBO,6835,422,Goainghat,46,True
+2552,6,6,444,74,বাউরভাগ হাওর,Baurbhag Haor EDBO,3151,1321,EDBO,6835,422,Goainghat,46,True
 2553,6,6,444,74,,Jaflong SO,3151,1321,SO,6834,422,Goainghat,46,True
 2554,6,6,447,75,চিকনাগুল ইডিএসও,Chiknagul EDSO,3152,1319,EDSO,6841,423,Jaintapur,46,True
 2555,6,6,447,75,জৈন্তাপুর ইউপিও,Jaintapur UPO,3156,1328,UPO,6840,423,Jaintapur,46,True
@@ -2606,7 +2606,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2605,6,6,450,71,,Joldhup SO,3171,1308,SO,6898,425,Beanibazar,46,True
 2606,6,6,450,71,দাসউরা বাজার ইডিবিও,Dasura Bazar EDBO,3172,1310,EDBO,6901,425,Beanibazar,46,True
 2607,6,6,450,71,মাথিউরা এসও,Mathiura SO,3172,1310,SO,6899,425,Beanibazar,46,True
-2608,6,6,450,71,,Tilpara EDBO,3172,1310,EDBO,6900,425,Beanibazar,46,True
+2608,6,6,450,71,তিলপাড়া ইডিবিও,Tilpara EDBO,3172,1310,EDBO,6900,425,Beanibazar,46,True
 2609,6,6,450,71,কুড়ারবাজার ইডিএসও,Kurarbazar EDSO,3173,1309,EDSO,6902,425,Beanibazar,46,True
 2610,6,6,450,71,,Shelia Bazar EDSO,3174,1311,EDSO,6903,425,Beanibazar,46,True
 2611,6,6,450,71,বালিঙ্গা বাজার ইডিবিও,Balinga Bazar EDBO,3175,1307,EDBO,6910,425,Beanibazar,46,True
@@ -2636,7 +2636,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2635,6,6,442,76,,Bhardesh Bazar EDBO,3182,1334,EDBO,6928,426,Kanaighat,46,True
 2636,6,6,442,76,মানিকগঞ্জ এসও,Manikganj SO,3182,1334,SO,6927,426,Kanaighat,46,True
 2637,6,6,442,76,,Umarganj EDBO,3182,1334,EDBO,6929,426,Kanaighat,46,True
-2638,6,6,442,76,,Gachbari SO,3183,1332,SO,6930,426,Kanaighat,46,True
+2638,6,6,442,76,গাছবাড়ি,Gachbari SO,3183,1332,SO,6930,426,Kanaighat,46,True
 2639,6,6,442,76,,Simar Bazar EDBO,3183,1332,EDBO,6931,426,Kanaighat,46,True
 2640,6,6,446,78,,Badedewrail EDBO,3190,1330,EDBO,6954,427,Zakigonj,46,True
 2641,6,6,446,78,বলাউট ইডিবিও,Balaut EDBO,3190,1330,EDBO,6944,427,Zakigonj,46,True
@@ -2646,7 +2646,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2645,6,6,446,78,,Eidgahbazar EDBO,3190,1330,EDBO,6946,427,Zakigonj,46,True
 2646,6,6,446,78,,Gongajol Madrasa EDBO,3190,1330,EDBO,6949,427,Zakigonj,46,True
 2647,6,6,446,78,কামালপুর ইডিবিও,Kamalpur EDBO,3190,1330,EDBO,6945,427,Zakigonj,46,True
-2648,6,6,446,78,,Khalachara EDBO,3190,1330,EDBO,6939,427,Zakigonj,46,True
+2648,6,6,446,78,খলাছড়া ইডিবিও,Khalachara EDBO,3190,1330,EDBO,6939,427,Zakigonj,46,True
 2649,6,6,446,78,মুন্সীপাড়া ইডিবিও,Munshipara EDBO,3190,1330,EDBO,6953,427,Zakigonj,46,True
 2650,6,6,446,78,,Pirnogar EDBO,3190,1330,EDBO,6942,427,Zakigonj,46,True
 2651,6,6,446,78,,Pollisree EDBO,3190,1330,EDBO,6948,427,Zakigonj,46,True
@@ -2702,7 +2702,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2701,6,50,474,288,,kamargaon EDBO,3203,1260,EDBO,6404,395,Nabiganj,43,True
 2702,6,50,474,288,সাদরাবাদ ইডিবিও,Sadrabad EDBO,3203,1260,EDBO,6405,395,Nabiganj,43,True
 2703,6,50,474,288,,Sunaitta Madhabpur EDBO,3203,1260,EDBO,6406,395,Nabiganj,43,True
-2704,6,51,452,421,,Giash Nagar EDBO,3210,1269,EDBO,6446,396,Moulvibazar Sadar,44,True
+2704,6,51,452,421,গিয়াসনগর ইডিবিও,Giash Nagar EDBO,3210,1269,EDBO,6446,396,Moulvibazar Sadar,44,True
 2705,6,51,453,31,,Jagchara EDBO,3210,1269,EDBO,6506,400,Srimangal,44,True
 2706,6,51,453,31,,Janaura EDBO,3210,1269,EDBO,6507,400,Srimangal,44,True
 2707,6,51,453,31,কালাপুর ইডিবিও,Kalapur EDBO,3210,1269,EDBO,6508,400,Srimangal,44,True
@@ -2786,7 +2786,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2785,6,51,457,289,তালিমপুর ইডিবিও,Talimpur EDBO,3250,1244,EDBO,6454,397,Baralekha,44,True
 2786,6,51,458,476,,Bituli EDBO,3251,1246,EDBO,6499,399,Juri,44,True
 2787,6,51,458,476,ফুলতলা ইডিবিও,Fultola EDBO,3251,1246,EDBO,6498,399,Juri,44,True
-2788,6,51,458,476,,Juri UPO,3251,1246,UPO,6497,399,Juri,44,True
+2788,6,51,458,476,জুড়ী ইউপিও,Juri UPO,3251,1246,UPO,6497,399,Juri,44,True
 2789,6,51,458,476,,Noyabazar Madrasa EDBO,3251,1246,EDBO,6500,399,Juri,44,True
 2790,6,51,458,476,,Sagornal EDBO,3251,1246,EDBO,6502,399,Juri,44,True
 2791,6,51,458,476,,Shiluabazar EDBO,3251,1246,EDBO,6501,399,Juri,44,True
@@ -2811,12 +2811,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2810,6,50,472,30,ইকরাম ইডিবিও,Ikram EDBO,3300,1231,EDBO,6353,392,Baniachang,43,True
 2811,6,50,475,284,জলসুখা ইডিবিও,Jalsukha EDBO,3300,1231,EDBO,6340,391,Azmireeganj,43,True
 2812,6,50,471,420,,Kaliarbhanga EDBO,3300,1231,EDBO,6282,387,Hobiganj Sadar,43,True
-2813,6,50,472,30,,Khagaura EDBO,3300,1231,EDBO,6351,392,Baniachang,43,True
+2813,6,50,472,30,খাগাউড়া ইডিবিও,Khagaura EDBO,3300,1231,EDBO,6351,392,Baniachang,43,True
 2814,6,50,471,420,,Korab EDBO,3300,1231,EDBO,6286,387,Hobiganj Sadar,43,True
 2815,6,50,471,420,মদনা ইডিবিও,Madna EDBO,3300,1231,EDBO,6287,387,Hobiganj Sadar,43,True
 2816,6,50,474,288,মান্দারকান্দি ইডিবিও,Mandarkandi EDBO,3300,1231,EDBO,6408,395,Nabiganj,43,True
 2817,6,50,471,420,,Mosajan EDBO,3300,1231,EDBO,6288,387,Hobiganj Sadar,43,True
-2818,6,50,477,286,,Muriauk EDBO,3300,1231,EDBO,6334,390,Lakhai,43,True
+2818,6,50,477,286,মুড়িয়াউক ইডিবিও,Muriauk EDBO,3300,1231,EDBO,6334,390,Lakhai,43,True
 2819,6,50,471,420,,Poil EDBO,3300,1231,EDBO,6289,387,Hobiganj Sadar,43,True
 2820,6,50,472,30,পুকড়া ইডিবিও,Pukra EDBO,3300,1231,EDBO,6355,392,Baniachang,43,True
 2821,6,50,472,30,রতনপুর ইডিবিও,Ratanpur EDBO,3300,1231,EDBO,6356,392,Baniachang,43,True
@@ -2858,11 +2858,11 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2857,6,50,473,285,,Aiton EDBO,3320,1228,EDBO,6368,394,Chunarughat,43,True
 2858,6,50,473,285,চুনারুঘাট ইউপিও,Chunarughat UPO,3320,1228,UPO,6367,394,Chunarughat,43,True
 2859,6,50,473,285,গাজীপুর ইডিবিও,Gazipur EDBO,3320,1228,EDBO,6369,394,Chunarughat,43,True
-2860,6,50,473,285,,Gochapara EDBO,3320,1228,EDBO,6370,394,Chunarughat,43,True
+2860,6,50,473,285,গোছাপাড়া ইডিবিও,Gochapara EDBO,3320,1228,EDBO,6370,394,Chunarughat,43,True
 2861,6,50,473,285,,Mirasing EDBO,3320,1228,EDBO,6371,394,Chunarughat,43,True
 2862,6,50,473,285,মুচিকান্দি ইডিবিও,Muchikandi EDBO,3320,1228,EDBO,6372,394,Chunarughat,43,True
 2863,6,50,473,285,,Rajar Bazar EDBO,3320,1228,EDBO,6373,394,Chunarughat,43,True
-2864,6,50,473,285,,Ranigaon EDBO,3320,1228,EDBO,6374,394,Chunarughat,43,True
+2864,6,50,473,285,রাণীগাঁও ইডিবিও,Ranigaon EDBO,3320,1228,EDBO,6374,394,Chunarughat,43,True
 2865,6,50,473,285,,Sakir Mohammadpur EDBO,3320,1228,EDBO,6375,394,Chunarughat,43,True
 2866,6,50,473,285,,Sonachong Bazar EDBO,3320,1228,EDBO,6376,394,Chunarughat,43,True
 2867,6,50,473,285,,Sutong Bazar EDBO,3320,1228,EDBO,6377,394,Chunarughat,43,True
@@ -2871,7 +2871,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2870,6,50,479,287,মাধবপুর ইউপিও,Madhabpur UPO,3330,1236,UPO,6306,389,Madhabpur,43,True
 2871,6,50,479,287,আদাঐর ইডিবিও,Adaoir EDBO,3331,1235,EDBO,6308,389,Madhabpur,43,True
 2872,6,50,479,287,,Ahmodpur EDBO,3331,1235,EDBO,6309,389,Madhabpur,43,True
-2873,6,50,479,287,,Andiura EDBO,3331,1235,EDBO,6310,389,Madhabpur,43,True
+2873,6,50,479,287,আন্দিউড়া ইডিবিও,Andiura EDBO,3331,1235,EDBO,6310,389,Madhabpur,43,True
 2874,6,50,479,287,,Aoliabad EDBO,3331,1235,EDBO,6311,389,Madhabpur,43,True
 2875,6,50,479,287,,Bejura EDBO,3331,1235,EDBO,6312,389,Madhabpur,43,True
 2876,6,50,479,287,,Bohora EDBO,3331,1235,EDBO,6313,389,Madhabpur,43,True
@@ -2888,10 +2888,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2887,6,50,471,420,,Brammondura EDBO,3332,1238,EDBO,6294,387,Hobiganj Sadar,43,True
 2888,6,50,479,287,,Shahajibazar SO,3332,1238,SO,6322,389,Madhabpur,43,True
 2889,6,50,478,491,,Suraboi EDBO,3332,1238,EDBO,6305,388,Shaestaganj,43,True
-2890,6,50,479,287,,Chatiain EDBO,3333,1237,EDBO,6325,389,Madhabpur,43,True
+2890,6,50,479,287,ছাতিয়াইন ইডিবিও,Chatiain EDBO,3333,1237,EDBO,6325,389,Madhabpur,43,True
 2891,6,50,477,286,,Morakori EDBO,3333,1237,EDBO,6331,390,Lakhai,43,True
 2892,6,50,479,287,,Saihamnagar SO,3333,1237,SO,6324,389,Madhabpur,43,True
-2893,6,50,479,287,,Shahpur EDBO,3333,1237,EDBO,6326,389,Madhabpur,43,True
+2893,6,50,479,287,শাহপুর ইডিবিও,Shahpur EDBO,3333,1237,EDBO,6326,389,Madhabpur,43,True
 2894,6,50,477,286,,Bamoi EDBO,3340,1233,EDBO,6328,390,Lakhai,43,True
 2895,6,50,477,286,,Kalauk UPO,3340,1233,UPO,6327,390,Lakhai,43,True
 2896,6,50,477,286,মানপুর ইডিবিও,Manpur EDBO,3340,1233,EDBO,6329,390,Lakhai,43,True
@@ -2908,7 +2908,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2907,6,50,472,30,,Kadirganj SO,3352,1226,SO,6349,392,Baniachang,43,True
 2908,6,50,475,284,,Azmireeganj UPO,3360,1222,UPO,6336,391,Azmireeganj,43,True
 2909,6,50,472,30,,Bithonggol EDBO,3360,1222,EDBO,6350,392,Baniachang,43,True
-2910,6,50,475,284,,Kakailcheo EDBO,3360,1222,EDBO,6337,391,Azmireeganj,43,True
+2910,6,50,475,284,কাকাইলছেও ইডিবিও,Kakailcheo EDBO,3360,1222,EDBO,6337,391,Azmireeganj,43,True
 2911,6,50,475,284,পাহাড়পুর ইডিবিও,Paharpur EDBO,3360,1222,EDBO,6338,391,Azmireeganj,43,True
 2912,6,52,462,294,সল্লা ইডিবিও,Salla EDBO,3360,1222,EDBO,6637,408,Shalla,45,True
 2913,6,50,475,284,শিবপাশা ইডিবিও,Shibpasa EDBO,3360,1222,EDBO,6339,391,Azmireeganj,43,True
@@ -2964,7 +2964,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2963,2,40,274,249,শিবপুর ইডিবিও,Shibpur EDBO,3400,129,EDBO,1985,140,Nabinagar,15,True
 2964,2,40,270,399,সুহিলপুর (দঃ) ইডিবিও,Suhilpur EDBO,3400,129,EDBO,1932,138,Brahmanbaria Sadar,15,True
 2965,2,40,270,399,সুলতানপুর ইডিবিও,Sultanpur EDBO,3400,129,EDBO,1933,138,Brahmanbaria Sadar,15,True
-2966,2,40,272,462,,Tarua EDBO,3400,129,EDBO,1948,139,Ashuganj,15,True
+2966,2,40,272,462,তারুয়া ইডিবিও,Tarua EDBO,3400,129,EDBO,1948,139,Ashuganj,15,True
 2967,2,40,270,399,উলচাপাড়া ইডিবিও,Ulchapara EDBO,3400,129,EDBO,1934,138,Brahmanbaria Sadar,15,True
 2968,2,40,272,462,,Talshahor EDSO,3401,131,EDSO,1949,139,Ashuganj,15,True
 2969,2,40,272,462,আড়াইসিধা ইডিবিও,Araisidha EDBO,3402,127,EDBO,1943,139,Ashuganj,15,True
@@ -2973,7 +2973,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2972,2,40,278,25,,Bertola EDBO,3402,127,EDBO,2017,142,Sarail Upzila,15,True
 2973,2,40,274,249,বীরগাঁও ইডিবিও,Birgaon EDBO,3402,127,EDBO,1968,140,Nabinagar,15,True
 2974,2,40,272,462,লালপুর ইডিবিও,Lalpur EDBO,3402,127,EDBO,1945,139,Ashuganj,15,True
-2975,2,40,272,462,,Sarifpur EDBO,3402,127,EDBO,1946,139,Ashuganj,15,True
+2975,2,40,272,462,শরীফপুর ইডিবিও,Sarifpur EDBO,3402,127,EDBO,1946,139,Ashuganj,15,True
 2976,2,40,272,462,,Ashuganj Fertilzer FACTORYSO,3403,128,,1947,139,Ashuganj,15,True
 2977,2,40,277,483,,Potton EDSO,3404,130,EDSO,2090,146,Bijoynagar,15,True
 2978,2,40,274,249,,Bholachang EDBO,3410,140,EDBO,1951,140,Nabinagar,15,True
@@ -2990,7 +2990,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 2989,2,40,274,249,শ্রীরামপুর ইডিবিও,Sreerampur EDBO,3410,140,EDBO,1961,140,Nabinagar,15,True
 2990,2,40,274,249,লাউর ফতেপুর ইডিএসও,Laur Fatepur EDSO,3411,139,EDSO,1962,140,Nabinagar,15,True
 2991,2,40,274,249,রসুল্লাবাদ ইডিবিও,Rasullabad EDBO,3412,141,EDBO,1963,140,Nabinagar,15,True
-2992,2,40,276,247,,ChayfullaKandi EDBO,3413,145,EDBO,1999,141,Banchharampur Upzia,15,True
+2992,2,40,276,247,ছয়ফুল্লাকান্দি ইডিবিও,ChayfullaKandi EDBO,3413,145,EDBO,1999,141,Banchharampur Upzia,15,True
 2993,2,40,274,249,দক্ষিণ শাহবাজপুর ইডিবিও,Dakshin Shahbazpur EDBO,3413,145,EDBO,1972,140,Nabinagar,15,True
 2994,2,40,276,247,দরিকান্দি ইডিবিও,Dorikandi EDBO,3413,145,EDBO,2001,141,Banchharampur Upzia,15,True
 2995,2,40,274,249,কালঘরা ইডিবিও,Kalghara EDBO,3413,145,EDBO,1970,140,Nabinagar,15,True
@@ -3007,13 +3007,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3006,2,40,276,247,বিষ্ণুরামপুর ইডিবিও,Bishnurampur EDBO,3418,143,EDBO,1996,141,Banchharampur Upzia,15,True
 3007,2,40,274,249,,Borikandi EDBO,3418,143,EDBO,1969,140,Nabinagar,15,True
 3008,2,40,276,247,মরিচাকান্দি ইডিবিও,Marichakandi EDBO,3418,143,EDBO,1995,141,Banchharampur Upzia,15,True
-3009,2,40,276,247,,Pahariakandi EDBO,3418,143,EDBO,1997,141,Banchharampur Upzia,15,True
+3009,2,40,276,247,পাহাড়িয়া কান্দি ইডিবিও,Pahariakandi EDBO,3418,143,EDBO,1997,141,Banchharampur Upzia,15,True
 3010,2,40,274,249,ছলিমগঞ্জ এসও,Salimganj SO,3418,143,SO,1986,140,Nabinagar,15,True
 3011,2,40,276,247,তেজখালী ইডিবিও,Tejkhali EDBO,3418,143,EDBO,1998,141,Banchharampur Upzia,15,True
 3012,2,40,276,247,আইয়ুবপুর ইডিবিও,Ayubpur EDBO,3420,126,EDBO,1989,141,Banchharampur Upzia,15,True
 3013,2,40,276,247,বাঞ্ছারামপুর ইউপিও,Banchharampur UPO,3420,126,UPO,1988,141,Banchharampur Upzia,15,True
 3014,2,40,276,247,,Doria Dowlat EDBO,3420,126,EDBO,1990,141,Banchharampur Upzia,15,True
-3015,2,40,276,247,,Mirpur EDBO,3420,126,EDBO,1991,141,Banchharampur Upzia,15,True
+3015,2,40,276,247,মীরপুর ইডিবিও,Mirpur EDBO,3420,126,EDBO,1991,141,Banchharampur Upzia,15,True
 3016,2,40,276,247,পাইকারচর ইডিবিও,Paikarchar EDBO,3420,126,EDBO,1992,141,Banchharampur Upzia,15,True
 3017,2,40,276,247,ছলিমাবাদ ইডিবিও,Salimabad EDBO,3420,126,EDBO,1993,141,Banchharampur Upzia,15,True
 3018,2,40,276,247,সোনারামপুর ইডিবিও,Sonarampur EDBO,3420,126,EDBO,1994,141,Banchharampur Upzia,15,True
@@ -3033,7 +3033,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3032,2,40,277,483,চান্দুরা এসও,Chandura SO,3432,148,SO,2091,146,Bijoynagar,15,True
 3033,2,40,277,483,দাউদপুর ইছাপুরা ইডিবিও,Daudpur Ichhapura EDBO,3432,148,EDBO,2083,146,Bijoynagar,15,True
 3034,2,40,277,483,পূর্ব ইসলামপুর ইডিবিও,East Islampur EDBO,3432,148,EDBO,2097,146,Bijoynagar,15,True
-3035,2,40,275,250,,Guniauk EDBO,3432,148,EDBO,2032,143,Nasirnagar,15,True
+3035,2,40,275,250,গুনিয়াউক ইডিবিও,Guniauk EDBO,3432,148,EDBO,2032,143,Nasirnagar,15,True
 3036,2,40,275,250,,Horinber EDBO,3432,148,EDBO,2033,143,Nasirnagar,15,True
 3037,2,40,277,483,,Mohamnmadpur Alia Madrasha,3432,148,,2095,146,Bijoynagar,15,True
 3038,2,40,277,483,মুকুন্দপুর ইডিবিও,Mukundapur EDBO,3432,148,EDBO,2085,146,Bijoynagar,15,True
@@ -3046,7 +3046,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3045,2,40,275,250,জেঠাগ্রাম ইডিবিও,Jethagram EDBO,3440,147,EDBO,2023,143,Nasirnagar,15,True
 3046,2,40,275,250,,Kunda EDBO,3440,147,EDBO,2024,143,Nasirnagar,15,True
 3047,2,40,275,250,,Lakshmipur EDBO,3440,147,EDBO,2025,143,Nasirnagar,15,True
-3048,2,40,275,250,,Machma EDBO,3440,147,EDBO,2026,143,Nasirnagar,15,True
+3048,2,40,275,250,মাছমা ইডিবিও,Machma EDBO,3440,147,EDBO,2026,143,Nasirnagar,15,True
 3049,2,40,275,250,নাসিরনগর ইউপিও,Nasirnagar UPO,3440,147,UPO,2018,143,Nasirnagar,15,True
 3050,2,40,275,250,নূরপুর মাদ্রাসা ইডিবিও,Nurpur Madrasa EDBO,3440,147,EDBO,2027,143,Nasirnagar,15,True
 3051,2,40,275,250,,Purbo Bhagh EDBO,3440,147,EDBO,2028,143,Nasirnagar,15,True
@@ -3100,7 +3100,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3099,2,40,273,248,,Bishnuri EDBO,3462,132,EDBO,2063,145,Kasba,15,True
 3100,2,40,273,248,,Chandidar SO,3462,132,SO,2061,145,Kasba,15,True
 3101,2,40,273,248,বাউরখণ্ড ইডিবিও,BaurKhanda EDBO,3463,133,EDBO,2065,145,Kasba,15,True
-3102,2,40,273,248,,Chargach SO,3463,133,SO,2064,145,Kasba,15,True
+3102,2,40,273,248,চারগাছ,Chargach SO,3463,133,SO,2064,145,Kasba,15,True
 3103,2,40,273,248,হাতুরাবাড়ি ইডিবিও,Haturabari EDBO,3463,133,EDBO,2066,145,Kasba,15,True
 3104,2,40,273,248,মূলগ্রাম ইডিবিও,Mulgram EDBO,3463,133,EDBO,2067,145,Kasba,15,True
 3105,2,40,273,248,,Raitola EDBO,3463,133,EDBO,2068,145,Kasba,15,True
@@ -3109,7 +3109,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3108,2,40,273,248,গোপীনাথপুর এসও,Gopinathpur SO,3464,134,SO,2069,145,Kasba,15,True
 3109,2,40,271,246,,Moniondo EDBO,3464,134,EDBO,2040,144,Akhaura,15,True
 3110,2,40,273,248,নেমতাবাদ ইডিবিও,Nemtabad EDBO,3464,134,EDBO,2072,145,Kasba,15,True
-3111,2,40,277,483,,Bijoynagar UPO,3470,,UPO,9791,146,Bijoynagar,15,True
+3111,2,40,277,483,বিজয়নগর ইউপিও,Bijoynagar UPO,3470,,UPO,9791,146,Bijoynagar,15,True
 3112,2,10,190,,আহমেদনগর এসও,Ahmednagar SO,3500,288,SO,2759,183,Cumilla Sadar South,18,True
 3113,2,10,198,99,,Amratoli EDBO,3500,288,EDBO,2807,184,Barura,18,True
 3114,2,10,192,103,,Amzadnagor EDBO,3500,288,EDBO,2914,188,Chouddagram,18,True
@@ -3214,14 +3214,14 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3213,2,10,194,102,আবিদপুর ইডিবিও,Abidpur EDBO,3510,282,EDBO,3146,198,Chandina,18,True
 3214,2,10,194,102,,Amborpur EDBO,3510,282,EDBO,3147,198,Chandina,18,True
 3215,2,10,194,102,বদরপুর বাজার ইডিবিও,Badarpur Bazar EDBO,3510,282,EDBO,3143,198,Chandina,18,True
-3216,2,41,263,252,,Baichara EDBO,3510,282,EDBO,2266,152,Kachua,16,True
+3216,2,41,263,252,বাইছারা ইডিবিও,Baichara EDBO,3510,282,EDBO,2266,152,Kachua,16,True
 3217,2,10,194,102,বাড়েরা ইডিবিও,Barera EDBO,3510,282,EDBO,3142,198,Chandina,18,True
 3218,2,10,194,102,ভোমরকান্দি ইডিবিও,Bhomarkandi EDBO,3510,282,EDBO,3149,198,Chandina,18,True
 3219,2,10,194,102,,Borkoit EDBO,3510,282,EDBO,3148,198,Chandina,18,True
-3220,2,10,194,102,,Chaigharia EDBO,3510,282,EDBO,3151,198,Chandina,18,True
+3220,2,10,194,102,ছয়ঘরিয়া ইডিবিও,Chaigharia EDBO,3510,282,EDBO,3151,198,Chandina,18,True
 3221,2,10,194,102,চান্দিনা ইউপিও,Chandina UPO,3510,282,UPO,3140,198,Chandina,18,True
 3222,2,10,194,102,,Chilora EDBO,3510,282,EDBO,3150,198,Chandina,18,True
-3223,2,10,197,105,,Chotna EDBO,3510,282,EDBO,3108,196,Debidwar UPO,18,True
+3223,2,10,197,105,ছোটনা ইডিবিও,Chotna EDBO,3510,282,EDBO,3108,196,Debidwar UPO,18,True
 3224,2,10,194,102,,Dollai Nowabpur EDBO,3510,282,EDBO,3141,198,Chandina,18,True
 3225,2,10,194,102,,Gollai EDBO,3510,282,EDBO,3152,198,Chandina,18,True
 3226,2,10,194,102,কাদুটি বাজার ইডিবিও,Kaduti Bazar EDBO,3510,282,EDBO,3153,198,Chandina,18,True
@@ -3231,7 +3231,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3230,2,10,194,102,,Mohichail EDBO,3510,282,EDBO,3145,198,Chandina,18,True
 3231,2,10,197,105,মোহনপুর ইডিবিও,Mohonpur EDBO,3510,282,EDBO,3111,196,Debidwar UPO,18,True
 3232,2,10,197,105,,Nur Manik Chor EDBO,3510,282,EDBO,3112,196,Debidwar UPO,18,True
-3233,2,10,197,105,,Radhanagar EDBO,3510,282,EDBO,3113,196,Debidwar UPO,18,True
+3233,2,10,197,105,রাধানগর ইডিবিও,Radhanagar EDBO,3510,282,EDBO,3113,196,Debidwar UPO,18,True
 3234,2,10,194,102,,Rammohon Bazar EDBO,3510,282,EDBO,3144,198,Chandina,18,True
 3235,2,10,194,102,,Satbaria Munshi Bari EDBO,3510,282,EDBO,3155,198,Chandina,18,True
 3236,2,10,197,105,সুলতানপুর ইডিবিও,Sultanpur EDBO,3510,282,EDBO,3114,196,Debidwar UPO,18,True
@@ -3272,9 +3272,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3271,2,41,266,,,Pitambordi EDBO,3517,295,EDBO,2182,149,Motlob dokkhin,16,True
 3272,2,10,195,469,,PolaKandi EDBO,3517,295,EDBO,2954,191,Titash,18,True
 3273,2,10,196,104,,Rafardla EDBO,3517,295,EDBO,2980,192,Daudkandi,18,True
-3274,2,10,195,469,,Satani EDBO,3517,295,EDBO,2955,191,Titash,18,True
+3274,2,10,195,469,সাতানী ইডিবিও,Satani EDBO,3517,295,EDBO,2955,191,Titash,18,True
 3275,2,10,196,104,,Bayna gar EDBO,3519,294,EDBO,2987,192,Daudkandi,18,True
-3276,2,10,202,107,,Chaliakandi EDBO,3519,294,EDBO,3079,195,Muradnagar,18,True
+3276,2,10,202,107,ছালিয়াকান্দি ইডিবিও,Chaliakandi EDBO,3519,294,EDBO,3079,195,Muradnagar,18,True
 3277,2,10,196,104,,Eliotganj SO,3519,294,SO,2981,192,Daudkandi,18,True
 3278,2,10,202,107,গান্দ্রা ইডিবিও,Gandra EDBO,3519,294,EDBO,3080,195,Muradnagar,18,True
 3279,2,10,196,104,গ্রাম রাইপুর ইডিবিও,Gram Raipur EDBO,3519,294,EDBO,2982,192,Daudkandi,18,True
@@ -3314,7 +3314,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3313,2,10,200,100,সাহেবাবাদ ইডিবিও,Sahebabad EDBO,3526,279,EDBO,3016,194,Brahmanpara,18,True
 3314,2,10,200,100,ষাইটশালা ইডিবিও,Shaitsala EDBO,3526,279,EDBO,3028,194,Brahmanpara,18,True
 3315,2,10,200,100,,Sidlai EDBO,3526,279,EDBO,3027,194,Brahmanpara,18,True
-3316,2,10,197,105,,Balibari EDBO,3530,297,EDBO,3085,196,Debidwar UPO,18,True
+3316,2,10,197,105,বলিবাড়ী ইডিবিও,Balibari EDBO,3530,297,EDBO,3085,196,Debidwar UPO,18,True
 3317,2,10,197,105,,Banggori EDBO,3530,297,EDBO,3086,196,Debidwar UPO,18,True
 3318,2,10,197,105,বাড়েরা ইডিবিও,Barera EDBO,3530,297,EDBO,3087,196,Debidwar UPO,18,True
 3319,2,10,197,105,,Bhallabpur EDBO,3530,297,EDBO,3088,196,Debidwar UPO,18,True
@@ -3334,7 +3334,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3333,2,10,197,105,,gangamandal SO,3531,299,SO,3093,196,Debidwar UPO,18,True
 3334,2,10,197,105,খলিলপুর ইডিবিও,Khalilpur EDBO,3531,299,EDBO,3099,196,Debidwar UPO,18,True
 3335,2,10,199,101,,Kongshanagar EDBO,3531,299,EDBO,3010,193,Burichong,18,True
-3336,2,10,200,100,,Laruchou EDBO,3531,299,EDBO,3035,194,Brahmanpara,18,True
+3336,2,10,200,100,লাড়ুচু ইডিবিও,Laruchou EDBO,3531,299,EDBO,3035,194,Brahmanpara,18,True
 3337,2,10,197,105,মাদ্রাসা সুলতানপুর ইডিবিও,Madrasha Sultanpur EDBO,3531,299,EDBO,3100,196,Debidwar UPO,18,True
 3338,2,10,200,100,মালাপাড়া ইডিবিও,Malapara EDBO,3531,299,EDBO,3036,194,Brahmanpara,18,True
 3339,2,10,199,101,,Parouara Bazar EDBO,3531,299,EDBO,3011,193,Burichong,18,True
@@ -3350,7 +3350,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3349,2,10,202,107,,Darora EDBO,3540,310,EDBO,3045,195,Muradnagar,18,True
 3350,2,10,202,107,ঘোড়াশাল মাদ্রাসা ইডিবিও,Ghorashal Madrasha EDBO,3540,310,EDBO,3039,195,Muradnagar,18,True
 3351,2,10,202,107,১৭ নং জাহাপুর ইডিবিও,Jahapur EDBO,3540,310,EDBO,3046,195,Muradnagar,18,True
-3352,2,10,202,107,,Kamalla EDBO,3540,310,EDBO,3042,195,Muradnagar,18,True
+3352,2,10,202,107,কামাল্লা ইডিবিও,Kamalla EDBO,3540,310,EDBO,3042,195,Muradnagar,18,True
 3353,2,10,205,366,কাশীপুর ইডিবিও,Kashipur EDBO,3540,310,EDBO,2933,189,Homna,18,True
 3354,2,10,202,107,,Kaziatol EDBO,3540,310,EDBO,3047,195,Muradnagar,18,True
 3355,2,10,202,107,কৃষ্ণপুর ইডিবিও,Krishnapur EDBO,3540,310,EDBO,3041,195,Muradnagar,18,True
@@ -3373,7 +3373,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3372,2,10,202,107,বাইড়া ইডিবিও,Baira EDBO,3542,309,EDBO,3053,195,Muradnagar,18,True
 3373,2,10,202,107,বাখরনগর ইডিবিও,Bakhar Nagar EDBO,3542,309,EDBO,3054,195,Muradnagar,18,True
 3374,2,10,202,107,,Companygonj SO,3542,309,SO,3052,195,Muradnagar,18,True
-3375,2,10,202,107,,Jatrapur EDBO,3542,309,EDBO,3056,195,Muradnagar,18,True
+3375,2,10,202,107,যাত্রাপুর ইডিবিও,Jatrapur EDBO,3542,309,EDBO,3056,195,Muradnagar,18,True
 3376,2,10,197,105,,Morichakanda EDBO,3542,309,EDBO,3115,196,Debidwar UPO,18,True
 3377,2,10,197,105,নবীপুর ইডিবিও,Nabipur EDBO,3542,309,EDBO,3116,196,Debidwar UPO,18,True
 3378,2,10,202,107,পাক গাজীপুর ইডিবিও,Pak Gazipur EDBO,3542,309,EDBO,3057,195,Muradnagar,18,True
@@ -3415,10 +3415,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3414,2,10,195,469,বাতাকান্দি এসও,Batakandi SO,3547,,SO,2947,191,Titash,18,True
 3415,2,10,205,366,চম্পকনগর ইডিবিও,Champaknagar EDBO,3547,,EDBO,2939,189,Homna,18,True
 3416,2,10,195,469,জয়পুর ইডিবিও,Joypur EDBO,3547,,EDBO,2948,191,Titash,18,True
-3417,2,10,195,469,,Machimpur EDBO,3547,,EDBO,2950,191,Titash,18,True
+3417,2,10,195,469,মাছিমপুর ইডিবিও,Machimpur EDBO,3547,,EDBO,2950,191,Titash,18,True
 3418,2,10,192,103,বাঙ্গড্ডা ইডিবিও,Banggodda EDBO,3550,286,EDBO,2886,188,Chouddagram,18,True
 3419,2,10,192,103,চৌদ্দগ্রাম ইউপিও,Chouddagram UPO,3550,286,UPO,2884,188,Chouddagram,18,True
-3420,2,10,192,103,,Gholpasha EDBO,3550,286,EDBO,2887,188,Chouddagram,18,True
+3420,2,10,192,103,ঘোলপাশা ইডিবিও,Gholpasha EDBO,3550,286,EDBO,2887,188,Chouddagram,18,True
 3421,2,10,192,103,,Jamukora EDBO,3550,286,EDBO,2888,188,Chouddagram,18,True
 3422,2,10,192,103,,Khiron Shal EDBO,3550,286,EDBO,2889,188,Chouddagram,18,True
 3423,2,10,192,103,,Meshtoli Bazar EDBO,3550,286,EDBO,2885,188,Chouddagram,18,True
@@ -3481,8 +3481,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3480,2,10,191,106,লাকসাম নাইট এসও,Laksam night SO,3570,302,SO,2812,185,Laksam,18,True
 3481,2,10,191,106,লাকসাম ইউপিও,Laksam UPO,3570,302,UPO,2811,185,Laksam,18,True
 3482,2,10,191,106,মেল্লা বাজার ইডিবিও,Mella Bazar EDBO,3570,302,EDBO,2822,185,Laksam,18,True
-3483,2,10,201,473,,Nather Petua EDBO,3570,302,EDBO,3131,197,Monohorgonj,18,True
-3484,2,10,191,106,,"Panchthubi EDBO,",3570,302,,2814,185,Laksam,18,True
+3483,2,10,201,473,নাথেরপেটুয়া ইডিবিও,Nather Petua EDBO,3570,302,EDBO,3131,197,Monohorgonj,18,True
+3484,2,10,191,106,পাঁচথুবী ইডিবিও,"Panchthubi EDBO,",3570,302,,2814,185,Laksam,18,True
 3485,2,10,191,106,,Poschimgaon EDBO,3570,302,EDBO,2823,185,Laksam,18,True
 3486,2,10,193,108,পূজকরা ইডিবিও,Pujkara EDBO,3570,302,EDBO,2863,186,Nangolkot,18,True
 3487,2,10,191,106,রাজাপুর ইডিবিও,Rajapur EDBO,3570,302,EDBO,2824,185,Laksam,18,True
@@ -3549,7 +3549,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3548,2,10,192,103,,Morkota EDBO,3583,306,EDBO,2905,188,Chouddagram,18,True
 3549,2,10,192,103,,Podua EDBO,3583,306,EDBO,2906,188,Chouddagram,18,True
 3550,2,10,192,103,,Sangisshar EDBO,3583,306,EDBO,2907,188,Chouddagram,18,True
-3551,2,10,193,108,,Satbaria EDBO,3583,306,EDBO,2868,186,Nangolkot,18,True
+3551,2,10,193,108,সাতবাড়ীয়া ইডিবিও,Satbaria EDBO,3583,306,EDBO,2868,186,Nangolkot,18,True
 3552,2,10,192,103,শুকচাইল ইডিবিও,Shukchail EDBO,3583,306,EDBO,2908,188,Chouddagram,18,True
 3553,2,10,192,103,সোনাপুর ইডিবিও,Sonapur EDBO,3583,306,EDBO,2909,188,Chouddagram,18,True
 3554,2,10,192,103,তারাশাইল ইডিবিও,Tarashail EDBO,3583,306,EDBO,2910,188,Chouddagram,18,True
@@ -3615,7 +3615,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3614,2,41,267,253,,Oaruk EDBO,3610,162,EDBO,2162,148,Shahrasti,16,True
 3615,2,41,269,251,পালিশারা ইডিবিও,Palishara EDBO,3610,162,EDBO,2283,154,Hazigonj,16,True
 3616,2,41,269,251,পাতানিশ ইডিবিও,Patanish EDBO,3610,162,EDBO,2284,154,Hazigonj,16,True
-3617,2,41,269,251,,Sendra EDBO EDBO,3610,162,EDBO,2275,154,Hazigonj,16,True
+3617,2,41,269,251,সেন্দ্রা ইডিবিও,Sendra EDBO EDBO,3610,162,EDBO,2275,154,Hazigonj,16,True
 3618,2,41,269,251,বাকিলা ইডিবিও,Bakila EDBO,3611,161,EDBO,2287,154,Hazigonj,16,True
 3619,2,41,264,26,বাসারা হাই স্কুল ইডিবিও,Bashara High School EDBO,3611,161,EDBO,2234,151,Faridgonj,16,True
 3620,2,41,269,251,,Bolakhal SO,3611,161,SO,2286,154,Hazigonj,16,True
@@ -3767,9 +3767,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3766,2,44,633,403,,Jobbor Miar hat EDBO,3700,366,EDBO,3386,223,Lakshmipur Sadar,22,True
 3767,2,44,633,403,,Joksin Hat EDBO,3700,366,EDBO,3385,223,Lakshmipur Sadar,22,True
 3768,2,44,636,480,,Khasher hat EDBO,3700,366,EDBO,3507,227,Kamal nagar,22,True
-3769,2,44,633,403,,Khil Baicha EDBO,3700,366,EDBO,3380,223,Lakshmipur Sadar,22,True
+3769,2,44,633,403,খিলবাইছা ইডিবিও,Khil Baicha EDBO,3700,366,EDBO,3380,223,Lakshmipur Sadar,22,True
 3770,2,44,633,403,,Lakshmipur Court TSO,3700,366,TSO,3378,223,Lakshmipur Sadar,22,True
-3771,2,44,633,403,,Lakshmipur HO,3700,366,HO,3377,223,Lakshmipur Sadar,22,True
+3771,2,44,633,403,লক্ষ্মীপুর,Lakshmipur HO,3700,366,HO,3377,223,Lakshmipur Sadar,22,True
 3772,2,44,636,480,,Munshiganj Bazar EDBO,3700,366,EDBO,3508,227,Kamal nagar,22,True
 3773,2,44,633,403,পাক বিজয়নগর ইডিবিও,Pak Bijoynagar EDBO,3700,366,EDBO,3383,223,Lakshmipur Sadar,22,True
 3774,2,44,633,403,,Parboti nagar EDBO,3700,366,EDBO,3387,223,Lakshmipur Sadar,22,True
@@ -3797,7 +3797,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3796,2,44,633,403,,Boroitola EDBO,3704,365,EDBO,3405,223,Lakshmipur Sadar,22,True
 3797,2,44,633,403,চর চামিতা ইডিবিও,Charchamita EDBO,3704,365,EDBO,3406,223,Lakshmipur Sadar,22,True
 3798,2,44,633,403,,Keramatganj SO,3704,365,SO,3403,223,Lakshmipur Sadar,22,True
-3799,2,44,633,403,,Mirpur EDBO EDBO,3704,365,EDBO,3404,223,Lakshmipur Sadar,22,True
+3799,2,44,633,403,মিরপুর ইডিবিও,Mirpur EDBO EDBO,3704,365,EDBO,3404,223,Lakshmipur Sadar,22,True
 3800,2,44,633,403,পূর্ব সৈয়দপুর ইডিবিও,East Syedpur EDBO,3705,368,EDBO,3409,223,Lakshmipur Sadar,22,True
 3801,2,44,633,403,,Khagurea EDBO,3705,368,EDBO,3410,223,Lakshmipur Sadar,22,True
 3802,2,44,633,403,,Nurullahpur EDBO EDBO,3705,368,EDBO,3408,223,Lakshmipur Sadar,22,True
@@ -3816,7 +3816,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3815,2,44,633,403,,Romarkhil EDBO,3706,364,EDBO,3423,223,Lakshmipur Sadar,22,True
 3816,2,44,633,403,,Roshidpur EDBO,3706,364,EDBO,3424,223,Lakshmipur Sadar,22,True
 3817,2,44,633,403,সোবহানপুর ইডিবিও,Sobhanpur EDBO,3706,364,EDBO,3425,223,Lakshmipur Sadar,22,True
-3818,2,44,633,403,,Uttar Joypur EDBO,3706,364,EDBO,3417,223,Lakshmipur Sadar,22,True
+3818,2,44,633,403,উত্তর জয়পুর ইডিবিও,Uttar Joypur EDBO,3706,364,EDBO,3417,223,Lakshmipur Sadar,22,True
 3819,2,44,633,403,,Chowpoll EDSO EDSO,3707,362,EDSO,3426,223,Lakshmipur Sadar,22,True
 3820,2,44,633,403,,Akabbarpur EDBO,3708,361,EDBO,3431,223,Lakshmipur Sadar,22,True
 3821,2,44,633,403,চন্দ্রগঞ্জ এসও,Chandraganj SO,3708,361,SO,3427,223,Lakshmipur Sadar,22,True
@@ -3825,7 +3825,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3824,2,44,633,403,,Gobinder Khil Pathan Bari,3708,361,,3432,223,Lakshmipur Sadar,22,True
 3825,2,44,633,403,,Islampur EDBO,3708,361,EDBO,3435,223,Lakshmipur Sadar,22,True
 3826,2,44,633,403,,Kafil Uddin Degree College,3708,361,,3433,223,Lakshmipur Sadar,22,True
-3827,2,44,633,403,,Panchpara EDBO EDBO,3708,361,EDBO,3430,223,Lakshmipur Sadar,22,True
+3827,2,44,633,403,পাঁচপাড়া ইডিবিও,Panchpara EDBO EDBO,3708,361,EDBO,3430,223,Lakshmipur Sadar,22,True
 3828,2,44,633,403,,West Alaiarpur EDBO,3708,361,EDBO,3434,223,Lakshmipur Sadar,22,True
 3829,2,44,633,403,আমানী লক্ষ্মীপুর ইডিএসও,Amani Laksmipur EDSO,3709,359,EDSO,3436,223,Lakshmipur Sadar,22,True
 3830,2,44,638,265,,Ashrafganj,3710,379,,3440,224,Raipur,22,True
@@ -3942,22 +3942,22 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3941,2,12,213,367,,Bawkunthapur EDBO,3809,423,EDBO,3548,228,Noakhali Sadar,23,True
 3942,2,12,213,367,,Brammapur EDBO,3809,423,EDBO,3547,228,Noakhali Sadar,23,True
 3943,2,12,213,367,,Char Kawniya EDBO,3809,423,EDBO,3546,228,Noakhali Sadar,23,True
-3944,2,12,213,367,,Char Matua SO,3809,423,SO,3543,228,Noakhali Sadar,23,True
+3944,2,12,213,367,চর মটুয়া,Char Matua SO,3809,423,SO,3543,228,Noakhali Sadar,23,True
 3945,2,12,213,367,,Islamia Madrasa EDBO EDBO,3809,423,EDBO,3544,228,Noakhali Sadar,23,True
 3946,2,12,213,367,,Shafigonj EDBO EDBO,3809,423,EDBO,3545,228,Noakhali Sadar,23,True
 3947,2,12,215,475,,Suborno Char SO,3810,,SO,3549,229,Suborno Char,23,True
 3948,2,12,210,478,চাপরাশিরহাট এসও,Chaprashirhat SO,3811,421,SO,3687,234,Kabirhat,23,True
-3949,2,12,210,478,,Char Elahi EDBO,3811,421,EDBO,3688,234,Kabirhat,23,True
+3949,2,12,210,478,চর এলাহী,Char Elahi EDBO,3811,421,EDBO,3688,234,Kabirhat,23,True
 3950,2,12,210,478,,Char Fokira EDBO,3811,421,EDBO,3689,234,Kabirhat,23,True
 3951,2,12,210,478,,Lamchi Prosad EDBO,3811,421,EDBO,3690,234,Kabirhat,23,True
 3952,2,12,210,478,,Patoari Hat EDBO,3811,421,EDBO,3691,234,Kabirhat,23,True
 3953,2,12,215,475,,Charjabbar EDSO,3812,422,EDSO,3556,229,Suborno Char,23,True
 3954,2,12,215,475,,Ansar Miarhat EDBO,3813,,EDBO,3551,229,Suborno Char,23,True
-3955,2,12,215,475,,Char Bata SO,3813,,SO,3550,229,Suborno Char,23,True
+3955,2,12,215,475,চর বাটা,Char Bata SO,3813,,SO,3550,229,Suborno Char,23,True
 3956,2,12,215,475,,Char Lakshmi EDBO,3813,,EDBO,3553,229,Suborno Char,23,True
 3957,2,12,215,475,,Janota Bazar EDBO,3813,,EDBO,3554,229,Suborno Char,23,True
 3958,2,12,215,475,,Somir Hat EDBO,3813,,EDBO,3552,229,Suborno Char,23,True
-3959,2,12,215,475,,Noakhali Science and Technology University TSO,3814,,TSO,3555,229,Suborno Char,23,True
+3959,2,12,215,475,নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় টিএসও,Noakhali Science and Technology University TSO,3814,,TSO,3555,229,Suborno Char,23,True
 3960,2,12,214,118,,Begumganj UP,3820,386,,3603,232,Begumganj,23,True
 3961,2,12,214,118,,Jirtoli Bazar EDBO,3820,386,EDBO,3604,232,Begumganj,23,True
 3962,2,12,214,118,মিরালীপুর ইডিবিও,Miralipur EDBO,3820,386,EDBO,3607,232,Begumganj,23,True
@@ -3981,13 +3981,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 3980,2,12,214,118,,Shaheber Hut EDBO,3821,388,EDBO,3623,232,Begumganj,23,True
 3981,2,12,214,118,শরীফপুর ইডিবিও,Sharifpur EDBO,3821,388,EDBO,3624,232,Begumganj,23,True
 3982,2,12,214,118,,Somirmunshir hat EDBO,3821,388,EDBO,3612,232,Begumganj,23,True
-3983,2,12,214,118,,Babupur EDBO EDBO,3822,384,EDBO,3627,232,Begumganj,23,True
+3983,2,12,214,118,বাবুপুর ইডিবিও,Babupur EDBO EDBO,3822,384,EDBO,3627,232,Begumganj,23,True
 3984,2,12,214,118,বাংলাবাজার এসও,Banglabazar SO,3822,384,SO,3625,232,Begumganj,23,True
 3985,2,12,214,118,,Kendur Bug EDBO,3822,384,EDBO,3628,232,Begumganj,23,True
 3986,2,12,214,118,,Mirerpara EDBO,3822,384,EDBO,3626,232,Begumganj,23,True
 3987,2,12,214,118,,Panna Bazar EDBO,3822,384,EDBO,3629,232,Begumganj,23,True
 3988,2,12,214,118,,Sultanpur EDB0,3822,384,,3630,232,Begumganj,23,True
-3989,2,12,214,118,,Mirwarishpur EDSO,3823,398,EDSO,3631,232,Begumganj,23,True
+3989,2,12,214,118,মিরওয়ারিশপুর ইডিএসও,Mirwarishpur EDSO,3823,398,EDSO,3631,232,Begumganj,23,True
 3990,2,12,211,,বাজরা এসও,Bazra SO,3824,385,SO,3676,233,Sonaimuri,23,True
 3991,2,12,211,,ঘোষকামতা ইডিবিও,Ghosh Kamta EDBO,3824,385,EDBO,3677,233,Sonaimuri,23,True
 3992,2,12,211,,,Noya Hut EDBO,3824,385,EDBO,3678,233,Sonaimuri,23,True
@@ -4017,7 +4017,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4016,2,12,214,118,,Ram Vallobpur EDBO,3834,402,EDBO,3644,232,Begumganj,23,True
 4017,2,12,214,118,,Rayer Hut EDBO,3834,402,EDBO,3645,232,Begumganj,23,True
 4018,2,12,214,118,ওয়াসেকপুর ইডিএসও,Wasekpur EDSO,3835,401,EDSO,3646,232,Begumganj,23,True
-4019,2,12,211,,,Abir Para EDBO EDBO,3836,,EDBO,3680,233,Sonaimuri,23,True
+4019,2,12,211,,আবিরপাড়া ইডিবিও,Abir Para EDBO EDBO,3836,,EDBO,3680,233,Sonaimuri,23,True
 4020,2,12,211,,আমিশাপাড়া এসও,Amisha Para SO,3836,,SO,3679,233,Sonaimuri,23,True
 4021,2,12,211,,ঈদগাঁও আমিনবাজার ইডিবিও,Eidgaon Amin Bazar EDBO,3836,,EDBO,3681,233,Sonaimuri,23,True
 4022,2,12,211,,,Nawrl Sayed Bari EDBO,3836,,EDBO,3682,233,Sonaimuri,23,True
@@ -4067,7 +4067,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4066,2,12,209,122,,Somaspur EDBO,3860,436,EDBO,3584,231,Senbag,23,True
 4067,2,12,209,122,,Kollyandi EDSO,3861,434,EDSO,3585,231,Senbag,23,True
 4068,2,12,209,122,বিজবাগ এসও,Beezbag SO,3862,432,SO,3586,231,Senbag,23,True
-4069,2,12,209,122,,Kazir Khil EDBO,3862,432,EDBO,3587,231,Senbag,23,True
+4069,2,12,209,122,কাজিরখিল ইডিবিও,Kazir Khil EDBO,3862,432,EDBO,3587,231,Senbag,23,True
 4070,2,12,209,122,,Kutuber Hut EDBO,3862,432,EDBO,3588,231,Senbag,23,True
 4071,2,12,209,122,গাজীরহাট ইডিবিও,Gazirhat EDBO,3863,435,EDBO,3592,231,Senbag,23,True
 4072,2,12,209,122,,Kankirhat SO,3863,435,SO,3589,231,Senbag,23,True
@@ -4076,7 +4076,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4075,2,12,209,122,,Motain EDBO,3863,435,EDBO,3591,231,Senbag,23,True
 4076,2,12,209,122,পরিকোট ইডিবিও,Parikot EDBO,3863,435,EDBO,3593,231,Senbag,23,True
 4077,2,12,209,122,,Bashantopur EDBO,3864,433,EDBO,3596,231,Senbag,23,True
-4078,2,12,209,122,,Chatarpaia SO,3864,433,SO,3595,231,Senbag,23,True
+4078,2,12,209,122,ছাতারপাইয়া,Chatarpaia SO,3864,433,SO,3595,231,Senbag,23,True
 4079,2,12,209,122,চিলাদি ইডিবিও,Chiladi EDBO,3864,433,EDBO,3597,231,Senbag,23,True
 4080,2,12,209,122,খাজুরিয়া ইডিবিও,Khajuria EDBO,3865,437,EDBO,3599,231,Senbag,23,True
 4081,2,12,209,122,,T.P.Lamua SO,3865,437,SO,3598,231,Senbag,23,True
@@ -4123,7 +4123,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4122,2,12,212,121,,Sahebanir Hut EDBO,3890,419,EDBO,3566,230,Hatiya,23,True
 4123,2,12,212,121,,Sayed Miarhat EDBO,3890,419,EDBO,3563,230,Hatiya,23,True
 4124,2,12,212,121,সোনাদিয়া ইডিবিও,Sonadiya EDBO,3890,419,EDBO,3559,230,Hatiya,23,True
-4125,2,12,212,121,,Sukhchar EDBO EDBO,3890,419,EDBO,3565,230,Hatiya,23,True
+4125,2,12,212,121,সুখচর ইডিবিও,Sukhchar EDBO EDBO,3890,419,EDBO,3565,230,Hatiya,23,True
 4126,2,12,212,121,,Surjomukhi EDBO,3890,419,EDBO,3564,230,Hatiya,23,True
 4127,2,12,212,121,,Afazia Bazar SO,3891,418,SO,3567,230,Hatiya,23,True
 4128,2,12,212,121,,Daser Hut EDBO EDBO,3891,418,EDBO,3570,230,Hatiya,23,True
@@ -4164,7 +4164,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4163,2,43,217,402,,lzzatpur EDBO,3900,337,EDBO,3255,208,Feni Sadar,20,True
 4164,2,43,217,402,মিয়ার বাজার ইডিবিও,Mear Bazar EDBO,3900,337,EDBO,3267,208,Feni Sadar,20,True
 4165,2,43,217,402,,Momotaz Mear Hat EDBO,3900,337,EDBO,3268,208,Feni Sadar,20,True
-4166,2,43,217,402,,Panchgachia SO,3900,337,SO,3240,208,Feni Sadar,20,True
+4166,2,43,217,402,পাঁচগাছিয়া,Panchgachia SO,3900,337,SO,3240,208,Feni Sadar,20,True
 4167,2,43,220,261,পাঠান নগর ইডিবিও,Pathan Nagor EDBO,3900,337,EDBO,3304,209,Chagalnaia,20,True
 4168,2,43,217,402,সিন্দুরপুর ইডিবিও,Sindur Pur EDBO,3900,337,EDBO,3269,208,Feni Sadar,20,True
 4169,2,43,217,402,,Sorajpur EDBO,3900,337,EDBO,3247,208,Feni Sadar,20,True
@@ -4186,7 +4186,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4185,2,43,217,402,মোহাম্মদ আলি বাজার ইডিবিও,Mohammad Ali Bazar EDBO,3902,339,EDBO,3283,208,Feni Sadar,20,True
 4186,2,43,217,402,,Sharshadie SO,3902,339,SO,3281,208,Feni Sadar,20,True
 4187,2,43,217,402,লস্করহাট ইডিএসও,Laskarhat EDSO,3903,338,EDSO,3243,208,Feni Sadar,20,True
-4188,2,43,220,261,,Chagalnaia UPO,3910,328,UPO,3284,209,Chagalnaia,20,True
+4188,2,43,220,261,ছাগলনাইয়া ইউপিও,Chagalnaia UPO,3910,328,UPO,3284,209,Chagalnaia,20,True
 4189,2,43,220,261,,Chandgazi EDBO,3910,328,EDBO,3285,209,Chagalnaia,20,True
 4190,2,43,220,261,,Dokkhin Sottor EDBO,3910,328,EDBO,3286,209,Chagalnaia,20,True
 4191,2,43,220,261,কাশীপুর ইডিবিও,Kashipur EDBO,3910,328,EDBO,3287,209,Chagalnaia,20,True
@@ -4214,7 +4214,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4213,2,43,218,262,,Taltoli Bazar EDBO,3920,333,EDBO,3315,210,Dagonbhuia,20,True
 4214,2,43,218,262,,Yakubpur Etim Khana EDBO,3920,333,EDBO,3316,210,Dagonbhuia,20,True
 4215,2,43,218,262,,Dudmukha EDSO,3921,334,EDSO,3317,210,Dagonbhuia,20,True
-4216,2,43,218,262,,Chilonia EDSO,3922,332,EDSO,3318,210,Dagonbhuia,20,True
+4216,2,43,218,262,ছিলোনিয়া ইডিএসও,Chilonia EDSO,3922,332,EDSO,3318,210,Dagonbhuia,20,True
 4217,2,43,218,262,রাজাপুর ইডিএসও,Rajapur EDSO,3923,335,EDSO,3319,210,Dagonbhuia,20,True
 4218,2,43,219,264,,Bhuiar Hat EDBO,3930,347,EDBO,3322,211,Sonagazi,20,True
 4219,2,43,219,264,,Bohaddar Hat EDBO,3930,347,EDBO,3323,211,Sonagazi,20,True
@@ -4241,7 +4241,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4240,2,43,221,466,মুন্সিরহাট এসও,Munshirhat SO,3943,341,SO,3347,213,Fulgazi,20,True
 4241,2,43,221,466,নতুন মুন্সিরহাট ইডিবিও,Natun Munsir Hat EDBO,3943,341,EDBO,3349,213,Fulgazi,20,True
 4242,2,43,221,466,,Purbo Boshikpur EDBO,3943,341,EDBO,3350,213,Fulgazi,20,True
-4243,2,43,221,466,,Amzad Hat EDBO EDBO,3950,,EDBO,3344,213,Fulgazi,20,True
+4243,2,43,221,466,আমজাদহাট ইডিবিও,Amzad Hat EDBO EDBO,3950,,EDBO,3344,213,Fulgazi,20,True
 4244,2,43,221,466,বক্সমাহমুদ ইডিবিও,Box Mahmud EDBO,3950,,EDBO,3345,213,Fulgazi,20,True
 4245,2,43,221,466,ফুলগাজী দুর্গাপুর ইডিবিও,Fulgazi Durgapur EDBO,3950,,EDBO,3346,213,Fulgazi,20,True
 4246,2,43,221,466,ফুলগাজী ইউপিও,Fulgazi UPO,3950,,UPO,3341,213,Fulgazi,20,True
@@ -4255,7 +4255,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4254,2,1,158,,,Chaktai TSO,4000,199,TSO,2335,161,Chandgaon,17,True
 4255,2,1,157,,চট্টগ্রাম শিক্ষা বোর্ড টিএসও,Chattogram Education Board TSO,4000,199,TSO,2353,166,Panchlaaish,17,True
 4256,2,1,156,,চট্টগ্রাম জিপিও,Chattogram GPO,4000,199,GPO,2301,155,Kotwali,17,True
-4257,2,1,156,,,CRB TSO,4000,199,TSO,2303,155,Kotwali,17,True
+4257,2,1,156,,সিআরবি টিএসও,CRB TSO,4000,199,TSO,2303,155,Kotwali,17,True
 4258,2,1,156,,,Ctg Court Building TSO,4000,199,TSO,2305,155,Kotwali,17,True
 4259,2,1,187,5,,Ctg Urla Fertilizer Factory EDBO,4000,199,EDBO,2434,171,Anowara,17,True
 4260,2,1,156,,চট্টগ্রাম জিপিও নাইট এসও,Ctg. GPO night SO,4000,199,SO,2302,155,Kotwali,17,True
@@ -4285,7 +4285,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4284,2,1,163,,চট্টগ্রাম বিমানবন্দর টিএসও,Chattogram Airport TSO,4205,197,TSO,2320,158,Patenga,17,True
 4285,2,1,167,489,,Jaldia Merine Accadey TSO,4206,205,TSO,2362,168,Karnaphuli,17,True
 4286,2,1,161,,,Firozshah Collony TSO,4207,201,TSO,2322,159,Pahartoli,17,True
-4287,2,1,158,,,Mohara TSO,4208,207,TSO,2331,161,Chandgaon,17,True
+4287,2,1,158,,চর মোহড়া টিএসও,Mohara TSO,4208,207,TSO,2331,161,Chandgaon,17,True
 4288,2,1,165,,,Cig Politechnic Ins TSO,4209,195,TSO,2324,160,Bayazid,17,True
 4289,2,1,165,,,Bayezid Bostami,4210,190,,2325,160,Bayazid,17,True
 4290,2,1,165,,,Bayezid Bostami Night TSO,4210,190,TSO,2328,160,Bayazid,17,True
@@ -4314,8 +4314,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4313,2,1,188,344,,Bhulyar Hut EDBO,4300,262,EDBO,2605,177,Sandwip,17,True
 4314,2,1,188,344,,Bokterhut EDBO,4300,262,EDBO,2584,177,Sandwip,17,True
 4315,2,1,188,344,,Doza Nagor EDBO,4300,262,EDBO,2590,177,Sandwip,17,True
-4316,2,1,188,344,,Gachua EDBO,4300,262,EDBO,2583,177,Sandwip,17,True
-4317,2,1,188,344,,Kalapania EDBO,4300,262,EDBO,2591,177,Sandwip,17,True
+4316,2,1,188,344,গাছুয়া ইডিবিও,Gachua EDBO,4300,262,EDBO,2583,177,Sandwip,17,True
+4317,2,1,188,344,কালাপানিয়া ইডিবিও,Kalapania EDBO,4300,262,EDBO,2591,177,Sandwip,17,True
 4318,2,1,188,344,,Might Bhanga EDBO,4300,262,EDBO,2592,177,Sandwip,17,True
 4319,2,1,188,344,,Mogdhara EDBO,4300,262,EDBO,2593,177,Sandwip,17,True
 4320,2,1,188,344,,Moulavir Bazar EDBO,4300,262,EDBO,2594,177,Sandwip,17,True
@@ -4524,7 +4524,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4523,2,1,185,43,কধুরখীল ইডিএসও,Kadhurkhil EDSO,4368,183,EDSO,2445,172,Boalkhali,17,True
 4524,2,1,185,43,চরণদ্বীপ এসও,Charandwip SO,4369,181,SO,2446,172,Boalkhali,17,True
 4525,2,1,181,48,,AlJamiatul Islamia Madrasha EDBO,4370,249,EDBO,2385,170,Patia,17,True
-4526,2,1,181,48,,Ashia EDBO,4370,249,EDBO,2388,170,Patia,17,True
+4526,2,1,181,48,আশিয়া ইডিবিও,Ashia EDBO,4370,249,EDBO,2388,170,Patia,17,True
 4527,2,1,181,48,,Bugdondi EDBO,4370,249,EDBO,2389,170,Patia,17,True
 4528,2,1,181,48,,Chakroshala EDBO,4370,249,EDBO,2390,170,Patia,17,True
 4529,2,1,181,48,,Chanhora EDBO,4370,249,EDBO,2391,170,Patia,17,True
@@ -4550,7 +4550,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4549,2,1,167,489,,Fazilkhar Hut EDBO,4371,248,EDBO,2359,168,Karnaphuli,17,True
 4550,2,1,167,489,,Fokirnir Hut EDBO,4371,248,EDBO,2360,168,Karnaphuli,17,True
 4551,2,1,181,48,,Kalarpul EDBO,4371,248,EDBO,2407,170,Patia,17,True
-4552,2,1,181,48,,Kashiaish EDBO,4371,248,EDBO,2408,170,Patia,17,True
+4552,2,1,181,48,কাশিয়াইশ ইডিবিও,Kashiaish EDBO,4371,248,EDBO,2408,170,Patia,17,True
 4553,2,1,181,48,মালিয়ারা ইডিবিও,Maliara EDBO,4371,248,EDBO,2409,170,Patia,17,True
 4554,2,1,181,48,,perpere EDBO,4371,248,EDBO,2404,170,Patia,17,True
 4555,2,1,167,489,,ShikolBaha EDBO,4371,248,EDBO,2361,168,Karnaphuli,17,True
@@ -4578,7 +4578,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4577,2,1,187,5,বটতলী ইডিএসও,Bottoli EDSO,4378,178,EDSO,2433,171,Anowara,17,True
 4578,2,1,182,44,পূর্ব জোয়ারা ইউপিও,East Joara UPO,4380,216,UPO,2363,169,Chandanish,17,True
 4579,2,1,182,44,জোয়ারা ইডিবিও,Joara EDBO,4380,216,EDBO,2364,169,Chandanish,17,True
-4580,2,1,182,44,,Gachbaria SO,4381,217,SO,2365,169,Chandanish,17,True
+4580,2,1,182,44,গাছবাড়িয়া,Gachbaria SO,4381,217,SO,2365,169,Chandanish,17,True
 4581,2,1,182,44,হাশিমপুর ইডিবিও,Hasimpur EDBO,4381,217,EDBO,2367,169,Chandanish,17,True
 4582,2,1,182,44,কাঞ্চন নগর ইডিবিও,Kanchan Nagar EDBO,4381,217,EDBO,2368,169,Chandanish,17,True
 4583,2,1,182,44,,Korunachar EDBO,4381,217,EDBO,2366,169,Chandanish,17,True
@@ -4637,12 +4637,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4636,2,1,186,42,,Gunagori EDSO,4392,234,EDSO,2668,180,Bashkhali,17,True
 4637,2,1,186,42,,Balgaon EDBO,4393,233,EDBO,2670,180,Bashkhali,17,True
 4638,2,1,186,42,বাণীগ্রাম এসও,Banigram SO,4393,233,SO,2669,180,Bashkhali,17,True
-4639,2,1,186,42,,Chapachari EDBO,4393,233,EDBO,2671,180,Bashkhali,17,True
+4639,2,1,186,42,চাপাছড়ি ইডিবিও,Chapachari EDBO,4393,233,EDBO,2671,180,Bashkhali,17,True
 4640,2,1,186,42,কদমরসুল ইডিবিও,Kadam Rasul EDBO,4393,233,EDBO,2673,180,Bashkhali,17,True
 4641,2,1,186,42,,lisha EDBO,4393,233,EDBO,2672,180,Bashkhali,17,True
 4642,2,1,186,42,,Momen Shah EDBO,4393,233,EDBO,2674,180,Bashkhali,17,True
-4643,2,1,186,42,,Pukuria EDBO,4393,233,EDBO,2675,180,Bashkhali,17,True
-4644,2,1,186,42,,Raychata EDBO,4393,233,EDBO,2676,180,Bashkhali,17,True
+4643,2,1,186,42,পুকুরিয়া ইডিবিও,Pukuria EDBO,4393,233,EDBO,2675,180,Bashkhali,17,True
+4644,2,1,186,42,রায়ছটা ইডিবিও,Raychata EDBO,4393,233,EDBO,2676,180,Bashkhali,17,True
 4645,2,1,186,42,,Sadhonpur EDBO,4393,233,EDBO,2677,180,Bashkhali,17,True
 4646,2,1,183,50,,Tulatoll EDBO,4393,233,EDBO,2650,179,Satkania,17,True
 4647,2,1,184,46,,Adhunagor EDBO,4396,238,EDBO,2609,178,Lohagara,17,True
@@ -4655,7 +4655,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4654,2,1,184,46,মাস্টার হাট ইডিবিও,Master Hat EDBO,4396,238,EDBO,2615,178,Lohagara,17,True
 4655,2,1,184,46,,Sharol EDBO,4396,238,EDBO,2617,178,Lohagara,17,True
 4656,2,1,184,46,,South Sukhchari Darbar Sarif EDBO,4396,238,EDBO,2611,178,Lohagara,17,True
-4657,2,1,184,46,,Sukhchari EDBO,4396,238,EDBO,2618,178,Lohagara,17,True
+4657,2,1,184,46,সুখছড়ি ইডিবিও,Sukhchari EDBO,4396,238,EDBO,2618,178,Lohagara,17,True
 4658,2,1,184,46,,Sukkur All EDBO,4396,238,EDBO,2619,178,Lohagara,17,True
 4659,2,1,184,46,,Ujrer Hat EDBO,4396,238,EDBO,2620,178,Lohagara,17,True
 4660,2,1,184,46,,Choromba EDBO,4397,239,EDBO,2623,178,Lohagara,17,True
@@ -4665,7 +4665,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4664,2,1,184,46,পদুয়া এসও,Padua SO,4397,239,SO,2621,178,Lohagara,17,True
 4665,2,1,184,46,,Sodaha EDBO,4397,239,EDBO,2622,178,Lohagara,17,True
 4666,2,1,184,46,,Chunti EDSO,4398,237,EDSO,2627,178,Lohagara,17,True
-4667,2,21,246,374,,Bhaibonchara EDBO,4400,349,EDBO,3352,214,Khagrachari Sadar,21,True
+4667,2,21,246,374,ভাইবোনছড়া ইডিবিও,Bhaibonchara EDBO,4400,349,EDBO,3352,214,Khagrachari Sadar,21,True
 4668,2,21,246,374,,Bhuachori EDBO,4400,349,EDBO,3353,214,Khagrachari Sadar,21,True
 4669,2,21,246,374,খাগড়াছড়ি এইচও,Khagrachari HO,4400,349,HO,3351,214,Khagrachari Sadar,21,True
 4670,2,21,246,374,,Maijchon EDBO,4400,349,EDBO,3354,214,Khagrachari Sadar,21,True
@@ -4684,7 +4684,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4683,2,21,249,176,,Nolua EDBO,4440,355,EDBO,3364,218,Ramgor,21,True
 4684,2,21,249,176,,Ramgor HO,4440,355,HO,3361,218,Ramgor,21,True
 4685,2,21,253,175,,Aojoddha EDBO,4450,353,EDBO,3369,220,Matiranga,21,True
-4686,2,21,253,175,,Belchari EDBO,4450,353,EDBO,3370,220,Matiranga,21,True
+4686,2,21,253,175,বেলছড়ি ইডিবিও,Belchari EDBO,4450,353,EDBO,3370,220,Matiranga,21,True
 4687,2,21,253,175,,Deowan Bazar EDBO,4450,353,EDBO,3371,220,Matiranga,21,True
 4688,2,21,253,175,,Gomoti EDBO,4450,353,EDBO,3372,220,Matiranga,21,True
 4689,2,21,253,175,মাটিরাঙ্গা ইউপিও,Matiranga UPO,4450,353,UPO,3368,220,Matiranga,21,True
@@ -4721,11 +4721,11 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4720,2,22,242,178,বরকল ইউপিও,Barkal UPO,4570,438,UPO,3758,242,Barkal,24,True
 4721,2,22,242,178,,Bhusonchara EDBO,4570,438,EDBO,3759,242,Barkal,24,True
 4722,2,22,239,15,,LANGADUUPO,4580,447,,3761,243,Langadu,24,True
-4723,2,22,243,177,,Baghaichari UPO,4590,448,UPO,3763,244,Baghaichari,24,True
+4723,2,22,243,177,বাঘাইছড়ি ইউপিও,Baghaichari UPO,4590,448,UPO,3763,244,Baghaichari,24,True
 4724,2,20,255,372,বান্দরবান সদর এইচও,Bandarban HO,4600,117,HO,1896,131,Bandorban Sadar,14,True
 4725,2,20,255,372,,Sualock EDBO,4600,117,EDBO,1897,131,Bandorban Sadar,14,True
 4726,2,20,255,372,,Tarachamuk EDBO,4600,117,EDBO,1898,131,Bandorban Sadar,14,True
-4727,2,20,260,446,,Rowangchari UPO,4610,119,UPO,1904,135,Rowangchari,14,True
+4727,2,20,260,446,রোয়াংছড়ি ইউপিও,Rowangchari UPO,4610,119,UPO,1904,135,Rowangchari,14,True
 4728,2,20,261,447,রুমা ইউপিও,Ruma UPO,4620,120,UPO,1899,132,Ruma,14,True
 4729,2,20,256,448,থানচি ইউপিও,Thanchi UPO,4630,122,UPO,1900,133,Thanchi,14,True
 4730,2,20,257,444,লামা এসও,Lama SO,4640,,SO,1901,134,Lama,14,True
@@ -4737,19 +4737,19 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4736,2,42,230,258,,Boro Bil EDBO,4660,118,EDBO,3204,204,Ramu,19,True
 4737,2,20,259,445,,Chakdhala EDBO,4660,118,EDBO,1908,137,Naikhyongcharl,14,True
 4738,2,42,230,258,,Gorjonia EDBO,4660,118,EDBO,3203,204,Ramu,19,True
-4739,2,20,259,445,,Naikhyongchari UPO,4660,118,UPO,1907,137,Naikhyongcharl,14,True
+4739,2,20,259,445,নাইক্ষ্যংছড়ি সদর ইউপিও,Naikhyongchari UPO,4660,118,UPO,1907,137,Naikhyongcharl,14,True
 4740,2,42,223,255,কক্স বাজার এইচও,Coxs Bazar HO,4700,318,HO,3161,199,Cox's Bazar sadar,19,True
 4741,2,42,223,255,কক্সবাজার সদর নাইট এসও,CoxsBazar night SO,4700,318,SO,3162,199,Cox's Bazar sadar,19,True
-4742,2,42,230,258,,Dhalirchara EDBO,4700,318,EDBO,3202,204,Ramu,19,True
+4742,2,42,230,258,ধলিরছড়া ইডিবিও,Dhalirchara EDBO,4700,318,EDBO,3202,204,Ramu,19,True
 4743,2,42,223,255,খুরুশকুল ইডিবিও,Khurushkul EDBO,4700,318,EDBO,3163,199,Cox's Bazar sadar,19,True
-4744,2,42,227,257,,Matarbari EDBO,4700,318,EDBO,3236,207,Moheskhali,19,True
+4744,2,42,227,257,মাতারবাড়ী ইডিবিও,Matarbari EDBO,4700,318,EDBO,3236,207,Moheskhali,19,True
 4745,2,42,226,260,,Morichcha Palong EDBO,4700,318,EDBO,3179,201,Ukhiya,19,True
 4746,2,42,223,255,,Patli Machua Khall EDBO,4700,318,EDBO,3164,199,Cox's Bazar sadar,19,True
 4747,2,42,230,258,রাবেতা হসপিটাল ইডিবিও,Rabeta Hospital EDBO,4700,318,EDBO,3201,204,Ramu,19,True
 4748,2,42,223,255,,Saikat SO,4700,318,SO,3166,199,Cox's Bazar sadar,19,True
 4749,2,42,227,257,শাপলাপুর ইডিবিও,Shaplapur EDBO,4700,318,EDBO,3237,207,Moheskhali,19,True
 4750,2,42,223,255,,Jhilongiha EDSO,4701,320,EDSO,3165,199,Cox's Bazar sadar,19,True
-4751,2,42,231,494,,Bharuakhali EDBO,4702,319,EDBO,3168,200,Eidgah,19,True
+4751,2,42,231,494,ভারুয়াখালী ইডিবিও,Bharuakhali EDBO,4702,319,EDBO,3168,200,Eidgah,19,True
 4752,2,42,231,494,,Chaufal Dandi EDBO,4702,319,EDBO,3169,200,Eidgah,19,True
 4753,2,42,231,494,,Eidgah SO,4702,319,SO,3167,200,Eidgah,19,True
 4754,2,42,230,258,,Eldgarh EDBO,4702,319,EDBO,3200,204,Ramu,19,True
@@ -4792,16 +4792,16 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4791,2,42,224,254,,PohorChada EDBO,4741,316,EDBO,3221,205,Chakaria,19,True
 4792,2,42,224,254,বদরখালী ইডিএসও,Badarkhali EDSO,4742,314,EDSO,3222,205,Chakaria,19,True
 4793,2,42,224,254,মালুমঘাট ইডিএসও,Malumghat EDSO,4743,317,EDSO,3223,205,Chakaria,19,True
-4794,2,42,225,259,,Baharchara EDBO,4750,327,EDBO,3189,202,Teknaf,19,True
+4794,2,42,225,259,বাহারছড়া ইডিবিও,Baharchara EDBO,4750,327,EDBO,3189,202,Teknaf,19,True
 4795,2,42,226,260,বালুখালী ইডিবিও,Balukhali EDBO,4750,327,EDBO,3175,201,Ukhiya,19,True
 4796,2,42,226,260,চাকবৈঠা ইডিবিও,Chakbaitha EDBO,4750,327,EDBO,3176,201,Ukhiya,19,True
 4797,2,42,226,260,ইনানী ইডিবিও,Inani EDBO,4750,327,EDBO,3177,201,Ukhiya,19,True
 4798,2,42,226,260,রত্না পালং ইডিবিও,Ratna Palong EDBO,4750,327,EDBO,3178,201,Ukhiya,19,True
-4799,2,42,226,260,,Ukhiya UPO,4750,327,UPO,3174,201,Ukhiya,19,True
+4799,2,42,226,260,উখিয়া ইউপিও,Ukhiya UPO,4750,327,UPO,3174,201,Ukhiya,19,True
 4800,2,42,225,259,,Whoaykkong EDBO,4750,327,EDBO,3190,202,Teknaf,19,True
 4801,2,42,225,259,,Mitha Panir Chora EDBO,4760,326,EDBO,3181,202,Teknaf,19,True
 4802,2,42,225,259,সাবরাং ইডিবিও,Sabrang EDBO,4760,326,EDBO,3182,202,Teknaf,19,True
-4803,2,42,225,259,,Shahporir Dwip EDBO,4760,326,EDBO,3183,202,Teknaf,19,True
+4803,2,42,225,259,শাহপরীর দ্বীপ,Shahporir Dwip EDBO,4760,326,EDBO,3183,202,Teknaf,19,True
 4804,2,42,225,259,টেকনাফ ইউপিও,Teknaf UPO,4760,326,UPO,3180,202,Teknaf,19,True
 4805,2,42,225,259,,Hnila SO,4761,324,SO,3184,202,Teknaf,19,True
 4806,2,42,225,259,জাহাজপুরা ইডিবিও,Jahajpura EDBO,4761,324,EDBO,3185,202,Teknaf,19,True
@@ -4951,7 +4951,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 4950,7,58,515,316,ভেলাই,Velai,5120,1217,,9776,563,Rani Sankail,64,True
 4951,7,58,515,316,,Nekmarod,5121,1216,,9780,563,Rani Sankail,64,True
 4952,7,58,516,314,,Amgao,5130,1213,,9743,561,Horipur,64,True
-4953,7,53,542,296,,Amlagachi,5130,1213,,9124,522,Palashbsri,58,True
+4953,7,53,542,296,আমলাগাছি,Amlagachi,5130,1213,,9124,522,Palashbsri,58,True
 4954,7,53,542,296,বাসুদেবপুর,Basudebpur,5130,1213,,9125,522,Palashbsri,58,True
 4955,7,53,542,296,,Bengulia,5130,1213,,9126,522,Palashbsri,58,True
 4956,7,53,545,428,,Boksigonj,5130,1213,,9193,525,Saadullapur,58,True
@@ -5057,7 +5057,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5056,7,8,504,359,মাহেরপুর,Maherpur,5216,1146,,8939,511,Bachaganj,57,True
 5057,7,8,504,359,,Mojatibazar,5216,1146,,8940,511,Bachaganj,57,True
 5058,7,8,504,359,মোল্লাপাড়া,Mollapara,5216,1146,,8941,511,Bachaganj,57,True
-5059,7,8,504,359,,Muraripur,5216,1146,,8942,511,Bachaganj,57,True
+5059,7,8,504,359,মুরারিপুর,Muraripur,5216,1146,,8942,511,Bachaganj,57,True
 5060,7,8,494,364,,Rangachata hat,5216,1146,,9017,516,Kaharole,57,True
 5061,7,8,504,359,,Rangao,5216,1146,,8943,511,Bachaganj,57,True
 5062,7,8,504,359,,Setabganj UPO,5216,1146,UPO,8934,511,Bachaganj,57,True
@@ -5109,7 +5109,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5108,7,8,497,360,,Dangar Hat,5240,1132,,8955,512,Chrirbandar,57,True
 5109,7,8,497,360,,Dokhin Palasbari,5240,1132,,8956,512,Chrirbandar,57,True
 5110,7,8,497,360,,Ghantaghar Hat,5240,1132,,8957,512,Chrirbandar,57,True
-5111,7,8,495,86,,Goaldihi,5240,1132,,9031,517,Khansama,57,True
+5111,7,8,495,86,গোয়ালডিহি,Goaldihi,5240,1132,,9031,517,Khansama,57,True
 5112,7,8,497,360,,Gomira Hat,5240,1132,,8958,512,Chrirbandar,57,True
 5113,7,8,497,360,হাসিমপুর,Hasimpur,5240,1132,,8959,512,Chrirbandar,57,True
 5114,7,8,497,360,,Kaligonj,5240,1132,,8960,512,Chrirbandar,57,True
@@ -5160,7 +5160,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5159,7,8,499,87,,Malbhobanipur,5260,1145,,9044,518,Nababganj,57,True
 5160,7,8,500,361,,Melabari,5260,1145,,8983,513,Phulbari,57,True
 5161,7,8,499,87,মনোহরপুর,Monoharpur,5260,1145,,9045,518,Nababganj,57,True
-5162,7,8,500,361,,Muraripur.,5260,1145,,8984,513,Phulbari,57,True
+5162,7,8,500,361,মুরারিপুর,Muraripur.,5260,1145,,8984,513,Phulbari,57,True
 5163,7,8,499,87,,Nobingonj,5260,1145,,9043,518,Nababganj,57,True
 5164,7,8,500,361,নন্দিগ্রাম হাই স্কুল,Nondigram High School,5260,1145,,8985,513,Phulbari,57,True
 5165,7,8,500,361,ফুলবাড়ি ইউপিও,Phulbari UPO,5260,1145,UPO,8975,513,Phulbari,57,True
@@ -5211,7 +5211,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5210,7,8,499,87,,Nandonpur,5280,1141,,9036,518,Nababganj,57,True
 5211,7,8,499,87,নারায়ণপুর,Narayanpur,5280,1141,,9037,518,Nababganj,57,True
 5212,7,8,499,87,রঘুনাথপুর,Roghunathpur,5280,1141,,9038,518,Nababganj,57,True
-5213,7,8,499,87,,Shalkhuria,5280,1141,,9039,518,Nababganj,57,True
+5213,7,8,499,87,শালখুরিয়া,Shalkhuria,5280,1141,,9039,518,Nababganj,57,True
 5214,7,8,499,87,,Azompur,5281,1139,,9051,518,Nababganj,57,True
 5215,7,8,499,87,,Barobaria,5281,1139,,9052,518,Nababganj,57,True
 5216,7,8,499,87,দারিয়া,Daria,5281,1139,,9053,518,Nababganj,57,True
@@ -5240,7 +5240,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5239,7,56,506,436,,Choyonnogor EDBO,5300,1187,EDBO,9379,540,Nilphamari ‍Sadar,61,True
 5240,7,56,506,436,দারোয়ানী ইডিবিও,Darwani EDBO,5300,1187,EDBO,9373,540,Nilphamari ‍Sadar,61,True
 5241,7,56,506,436,দুহুলী শান্তিনগর ইডিবিও,Duhuli Santi nagar EDBO,5300,1187,EDBO,9380,540,Nilphamari ‍Sadar,61,True
-5242,7,56,506,436,,Gorgram EDBO,5300,1187,EDBO,9390,540,Nilphamari ‍Sadar,61,True
+5242,7,56,506,436,গোড়গ্রাম ইডিবিও,Gorgram EDBO,5300,1187,EDBO,9390,540,Nilphamari ‍Sadar,61,True
 5243,7,56,506,436,,Itakhola kanial khata EDBO,5300,1187,EDBO,9398,540,Nilphamari ‍Sadar,61,True
 5244,7,56,506,436,,Jadurhat EDBO,5300,1187,EDBO,9382,540,Nilphamari ‍Sadar,61,True
 5245,7,56,506,436,,Kachua Chourongihat EDBO,5300,1187,EDBO,9394,540,Nilphamari ‍Sadar,61,True
@@ -5268,7 +5268,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5267,7,2,491,52,,Laldighi hat EDBO,5310,1189,EDBO,9599,553,Badarganj,63,True
 5268,7,56,511,34,,Laxmonpur,5310,1189,,9463,545,Syedpur,61,True
 5269,7,56,511,34,,Moydanpur,5310,1189,,9466,545,Syedpur,61,True
-5270,7,56,507,308,,Nitai,5310,1189,,9456,544,Kishoriganj,61,True
+5270,7,56,507,308,নিতাই,Nitai,5310,1189,,9456,544,Kishoriganj,61,True
 5271,7,56,511,34,,Shashkandar Bosunia Hat,5310,1189,,9467,545,Syedpur,61,True
 5272,7,56,511,34,,Sonakhuli,5310,1189,,9468,545,Syedpur,61,True
 5273,7,56,511,34,সৈয়দপুর,Syedpur,5310,1189,,9461,545,Syedpur,61,True
@@ -5295,7 +5295,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5294,7,56,508,307,গোপালঝাড়,Gopaljhar,5330,1185,,9433,543,Jaldhaka,61,True
 5295,7,56,508,307,জলঢাকা ইউপিও,Jaldhaka UPO,5330,1185,UPO,9426,543,Jaldhaka,61,True
 5296,7,56,508,307,ঝাড়পাড়া,Jharpara,5330,1185,,9435,543,Jaldhaka,61,True
-5297,7,56,508,307,,Kaimari,5330,1185,,9429,543,Jaldhaka,61,True
+5297,7,56,508,307,কৈমারী,Kaimari,5330,1185,,9429,543,Jaldhaka,61,True
 5298,7,56,508,307,,Kathali deshi bai,5330,1185,,9432,543,Jaldhaka,61,True
 5299,7,56,508,307,৯নং খুটামারা,Khutamara,5330,1185,,9430,543,Jaldhaka,61,True
 5300,7,56,508,307,,Mirganj hat,5330,1185,,9431,543,Jaldhaka,61,True
@@ -5310,7 +5310,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5309,7,56,508,307,খেড়কাটি,Kherkati,5340,1184,,9442,543,Jaldhaka,61,True
 5310,7,56,510,435,,Melapanga,5340,1184,,9417,542,Domar,61,True
 5311,7,56,510,435,,Mohammadia Madrasa,5340,1184,,9418,542,Domar,61,True
-5312,7,56,510,435,,Sonaray,5340,1184,,9419,542,Domar,61,True
+5312,7,56,510,435,সোনারায়,Sonaray,5340,1184,,9419,542,Domar,61,True
 5313,7,56,508,307,,Tinbot busstand,5340,1184,,9444,543,Jaldhaka,61,True
 5314,7,56,510,435,৫নং বামুনীয়া,Bamunia,5341,1183,,9424,542,Domar,61,True
 5315,7,56,510,435,চিলাহাটি এসও,Chilahati SO,5341,1183,SO,9420,542,Domar,61,True
@@ -5352,7 +5352,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5351,7,2,,345,,Monohorpur Golaganj EDBO,5400,1208,EDBO,9556,551,Rangpur Sadar,63,True
 5352,7,2,,345,নিউ সাহেবগঞ্জ ইডিবিও,New Sahebganj EDBO,5400,1208,EDBO,9559,551,Rangpur Sadar,63,True
 5353,7,2,,345,,Paglapir EDBO,5400,1208,EDBO,9567,551,Rangpur Sadar,63,True
-5354,7,2,488,348,,Pakuria EDBO,5400,1208,EDBO,9589,552,Gangachara,63,True
+5354,7,2,488,348,পাকুরিয়া ইডিবিও,Pakuria EDBO,5400,1208,EDBO,9589,552,Gangachara,63,True
 5355,7,2,492,346,,PAYRABONDEDBO,5400,1208,,9646,555,Mithapukur,63,True
 5356,7,2,,345,রংপুর বাজার টিএসও,Rangpur bazar TSO,5400,1208,TSO,9542,551,Rangpur Sadar,63,True
 5357,7,2,,345,রংপুর এইচও,Rangpur HO,5400,1208,HO,9541,551,Rangpur Sadar,63,True
@@ -5396,7 +5396,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5395,7,2,491,52,,Aulia ganj,5430,1197,,9591,553,Badarganj,63,True
 5396,7,2,491,52,,Badarganj UPO,5430,1197,UPO,9590,553,Badarganj,63,True
 5397,7,2,491,52,,Bisnopur EDBO,5430,1197,EDBO,9592,553,Badarganj,63,True
-5398,7,2,491,52,,Kalupara EDBO,5430,1197,EDBO,9593,553,Badarganj,63,True
+5398,7,2,491,52,কালুপাড়া ইডিবিও,Kalupara EDBO,5430,1197,EDBO,9593,553,Badarganj,63,True
 5399,7,2,491,52,কাজীর হাট ইডিবিও,Kazir hat EDBO,5430,1197,EDBO,9594,553,Badarganj,63,True
 5400,7,2,491,52,,Mondalpara EDBO,5430,1197,EDBO,9595,553,Badarganj,63,True
 5401,7,2,491,52,রাধানগর ইডিবিও,Radhanagar EDBO,5430,1197,EDBO,9596,553,Badarganj,63,True
@@ -5404,10 +5404,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5403,7,2,491,52,,Shekherhat,5430,1197,,9598,553,Badarganj,63,True
 5404,7,2,491,52,,Balachora Hat,5431,1198,,9606,553,Badarganj,63,True
 5405,7,2,491,52,,Chandonpat EDBO,5431,1198,EDBO,9607,553,Badarganj,63,True
-5406,7,2,492,346,,Khoragach EDBO,5431,1198,EDBO,9645,555,Mithapukur,63,True
-5407,7,2,491,52,,Kutubpur EDBO.,5431,1198,,9608,553,Badarganj,63,True
+5406,7,2,492,346,খোরাগাছ ইডিবিও,Khoragach EDBO,5431,1198,EDBO,9645,555,Mithapukur,63,True
+5407,7,2,491,52,কুতুবপুর ইডিবিও,Kutubpur EDBO.,5431,1198,,9608,553,Badarganj,63,True
 5408,7,2,,345,,Lahhiri hat EDBO,5431,1198,EDBO,9564,551,Rangpur Sadar,63,True
-5409,7,2,491,52,,Lohani para EDBO,5431,1198,EDBO,9609,553,Badarganj,63,True
+5409,7,2,491,52,লোহানীপাড়া ইডিবিও,Lohani para EDBO,5431,1198,EDBO,9609,553,Badarganj,63,True
 5410,7,2,491,52,,Mather hat EDBO,5431,1198,EDBO,9610,553,Badarganj,63,True
 5411,7,2,491,52,,Notaram EDBO,5431,1198,EDBO,9611,553,Badarganj,63,True
 5412,7,2,491,52,,Orunnesa hat EDBO,5431,1198,EDBO,9612,553,Badarganj,63,True
@@ -5465,7 +5465,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5464,7,2,487,55,,jaforpara EDBO,5470,1215,EDBO,9661,556,Pirganj,63,True
 5465,7,2,487,55,কাদিরাবাদ ইডিবিও,Kadirabad EDBO,5470,1215,EDBO,9662,556,Pirganj,63,True
 5466,7,2,487,55,,Khalaspir EDBO,5470,1215,EDBO,9663,556,Pirganj,63,True
-5467,7,2,487,55,,Pirganj UPO.,5470,1215,,9656,556,Pirganj,63,True
+5467,7,2,487,55,পীরগঞ্জ ইউপিও,Pirganj UPO.,5470,1215,,9656,556,Pirganj,63,True
 5468,7,2,487,55,রায়পুর ইডিবিও,Raypur EDBO,5470,1215,EDBO,9666,556,Pirganj,63,True
 5469,7,2,487,55,,Shanerhatr EDBO,5470,1215,EDBO,9667,556,Pirganj,63,True
 5470,7,2,487,55,টুকুরিয়া ইডিবিও,Tukuria EDBO,5470,1215,EDBO,9668,556,Pirganj,63,True
@@ -5499,7 +5499,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5498,7,55,528,306,,Chowdhurirht EDBO,5520,1180,EDBO,9346,538,Kaliganj,60,True
 5499,7,55,528,306,,Dolgram EDBO,5520,1180,EDBO,9348,538,Kaliganj,60,True
 5500,7,55,528,306,দুহুলী ইডিবিও,Duhuli EDBO,5520,1180,EDBO,9349,538,Kaliganj,60,True
-5501,7,55,528,306,,Ghonga gach EDBO,5520,1180,EDBO,9350,538,Kaliganj,60,True
+5501,7,55,528,306,ঘোঙ্গাগাছ ইডিবিও,Ghonga gach EDBO,5520,1180,EDBO,9350,538,Kaliganj,60,True
 5502,7,55,528,306,,Gorol,5520,1180,,9351,538,Kaliganj,60,True
 5503,7,55,528,306,কাকিনা,kakina,5520,1180,,9352,538,Kaliganj,60,True
 5504,7,55,528,306,,korimpur EDBO,5520,1180,EDBO,9353,538,Kaliganj,60,True
@@ -5551,8 +5551,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5550,7,54,529,430,কুড়িগ্রাম এইচও,Kurigram HO,5600,1162,HO,9198,526,Kurigram ‍Sadar,59,True
 5551,7,54,529,430,,Mogolbasa EDBO,5600,1162,EDBO,9206,526,Kurigram ‍Sadar,59,True
 5552,7,54,534,431,,Narayanpur EDBO,5600,1162,EDBO,9293,532,Nageshwari,59,True
-5553,7,54,534,431,,Newashi EDBO,5600,1162,EDBO,9287,532,Nageshwari,59,True
-5554,7,54,534,431,,Noonkhawa EDBO,5600,1162,EDBO,9289,532,Nageshwari,59,True
+5553,7,54,534,431,নেওয়াশী ইডিবিও,Newashi EDBO,5600,1162,EDBO,9287,532,Nageshwari,59,True
+5554,7,54,534,431,নুনখাওয়া ইডিবিও,Noonkhawa EDBO,5600,1162,EDBO,9289,532,Nageshwari,59,True
 5555,7,54,529,430,,Pachgachi EDBO,5600,1162,EDBO,9202,526,Kurigram ‍Sadar,59,True
 5556,7,54,534,431,পায়রাডাঙ্গা ইডিবিও,Payradanga EDBO,5600,1162,EDBO,9294,532,Nageshwari,59,True
 5557,7,54,534,431,,Shlmara EDBO,5600,1162,EDBO,9292,532,Nageshwari,59,True
@@ -5564,7 +5564,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5563,7,54,537,302,,Boidder bazar,5610,1167,,9260,531,Rajarhat,59,True
 5564,7,54,537,302,,Dangrarhat,5610,1167,,9264,531,Rajarhat,59,True
 5565,7,55,524,433,,Deotirhat,5610,1167,,9319,535,Lalmonirhat Sadar,60,True
-5566,7,54,537,302,,Gharial danga,5610,1167,,9261,531,Rajarhat,59,True
+5566,7,54,537,302,ঘড়িয়ালডাঙ্গা,Gharial danga,5610,1167,,9261,531,Rajarhat,59,True
 5567,7,54,537,302,,Mirerbari,5610,1167,,9262,531,Rajarhat,59,True
 5568,7,54,537,302,নীলেরকুটি,Niler kuthi,5610,1167,,9263,531,Rajarhat,59,True
 5569,7,54,537,302,রাজারহাট,Rajarhat.,5610,1167,,9259,531,Rajarhat,59,True
@@ -5604,7 +5604,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5603,7,54,539,303,,Datvanga EDBO,5640,1169,EDBO,9298,533,Roumari,59,True
 5604,7,54,531,432,গেন্দার আলগা ইডিবিও,Gendar alga EDBO,5640,1169,EDBO,9244,528,Ulipur,59,True
 5605,7,54,539,303,যাদুরচর ইডিবিও,Jadur Char EDBO,5640,1169,EDBO,9299,533,Roumari,59,True
-5606,7,54,539,303,,Nayarhat EDBO,5640,1169,EDBO,9300,533,Roumari,59,True
+5606,7,54,539,303,নয়ারহাট ইডিবিও,Nayarhat EDBO,5640,1169,EDBO,9300,533,Roumari,59,True
 5607,7,54,539,303,রৌমারী ইউপিও,Roumari UPO,5640,1169,UPO,9295,533,Roumari,59,True
 5608,7,54,539,303,,Shaulomari EDBO,5640,1169,EDBO,9301,533,Roumari,59,True
 5609,7,54,539,303,টাপুরচর ইডিবিও,Tapur Char EDBO,5640,1169,EDBO,9302,533,Roumari,59,True
@@ -5631,7 +5631,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5630,7,54,536,298,চরভূরুঙ্গামারী,Char Bhurungamari,5670,1159,,9212,527,Bhurungamari,59,True
 5631,7,54,536,298,ফুলকুমার,Fulkumar,5670,1159,,9213,527,Bhurungamari,59,True
 5632,7,54,536,298,,Joymonir hat,5670,1159,,9214,527,Bhurungamari,59,True
-5633,7,54,536,298,,Paiker Chara,5670,1159,,9215,527,Bhurungamari,59,True
+5633,7,54,536,298,পাইকেরছড়া,Paiker Chara,5670,1159,,9215,527,Bhurungamari,59,True
 5634,7,54,536,298,শিলখুড়ি,Shilkuri,5670,1159,,9216,527,Bhurungamari,59,True
 5635,7,54,535,301,,Boroloi EDBO,5680,1164,EDBO,9251,530,Phulbari,59,True
 5636,7,54,535,301,,Ghugurhur hat,5680,1164,,9253,530,Phulbari,59,True
@@ -5645,7 +5645,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5644,7,53,540,426,,Ballomjhar,5700,1149,,9060,519,Gaibandha Sadar,58,True
 5645,7,53,543,425,,Bhowanigonj,5700,1149,,9081,520,Phulchari,58,True
 5646,7,53,540,426,বিষ্ণুপুর,Bishnupur,5700,1149,,9062,519,Gaibandha Sadar,58,True
-5647,7,53,540,426,,Boali,5700,1149,,9063,519,Gaibandha Sadar,58,True
+5647,7,53,540,426,বোয়ালী,Boali,5700,1149,,9063,519,Gaibandha Sadar,58,True
 5648,7,53,546,429,,Chaparhati Mondolerhat,5700,1149,,9173,524,Sundarganj,58,True
 5649,7,53,542,296,,Charer Hat,5700,1149,,9132,522,Palashbsri,58,True
 5650,7,53,546,429,,Dharmopur.,5700,1149,,9176,524,Sundarganj,58,True
@@ -5688,17 +5688,17 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5687,7,53,545,428,সাদুল্লাপুর,Saadullapur,5710,1156,,9182,525,Saadullapur,58,True
 5688,7,53,545,428,ভাতগ্রাম,Vatgram,5710,1156,,9188,525,Saadullapur,58,True
 5689,7,53,546,429,বাজারপাড়া,Bazar para,5711,1155,,9180,524,Sundarganj,58,True
-5690,7,53,545,428,,Chandiapur,5711,1155,,9192,525,Saadullapur,58,True
+5690,7,53,545,428,ছান্দিয়াপুর,Chandiapur,5711,1155,,9192,525,Saadullapur,58,True
 5691,7,53,546,429,ধোপাডাঙ্গা বাজার,Dhopadanga bazar,5711,1155,,9179,524,Sundarganj,58,True
 5692,7,53,540,426,,Hat lokhipur,5711,1155,,9077,519,Gaibandha Sadar,58,True
-5693,7,53,545,428,,Kamarpara,5711,1155,,9190,525,Saadullapur,58,True
+5693,7,53,545,428,কামারপাড়া,Kamarpara,5711,1155,,9190,525,Saadullapur,58,True
 5694,7,53,545,428,,Kantanagor,5711,1155,,9191,525,Saadullapur,58,True
 5695,7,53,545,428,নলডাঙ্গা এসও,Naldanga SO,5711,1155,SO,9189,525,Saadullapur,58,True
 5696,7,53,546,429,,Uottor Rajibpur,5711,1155,,9178,524,Sundarganj,58,True
 5697,7,53,546,429,বাংলা বাজার,Bangla bazar,5720,1158,,9155,524,Sundarganj,58,True
 5698,7,53,546,429,বেলকা,Belka,5720,1158,,9156,524,Sundarganj,58,True
 5699,7,53,546,429,,Chaitentola,5720,1158,,9164,524,Sundarganj,58,True
-5700,7,53,546,429,,Chandipur,5720,1158,,9157,524,Sundarganj,58,True
+5700,7,53,546,429,চন্ডিপুর,Chandipur,5720,1158,,9157,524,Sundarganj,58,True
 5701,7,53,546,429,ধুবনী বাজার,Dhubni bazar,5720,1158,,9158,524,Sundarganj,58,True
 5702,7,53,546,429,,Jhinia,5720,1158,,9159,524,Sundarganj,58,True
 5703,7,53,546,429,,Kalitola bazar,5720,1158,,9160,524,Sundarganj,58,True
@@ -5713,7 +5713,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5712,7,53,546,429,বামনডাঙ্গা এসও,Bamandanga SO,5721,1157,SO,9167,524,Sundarganj,58,True
 5713,7,2,490,54,চৌধুরাণী,Chowdhurani,5721,1157,,9690,557,Pirgacha,63,True
 5714,7,2,492,346,,Deulgara,5721,1157,,9650,555,Mithapukur,63,True
-5715,7,53,546,429,,Falgacha,5721,1157,,9168,524,Sundarganj,58,True
+5715,7,53,546,429,ফলগাছা,Falgacha,5721,1157,,9168,524,Sundarganj,58,True
 5716,7,2,492,346,ফরিদপুর,Faridpur,5721,1157,,9653,555,Mithapukur,63,True
 5717,7,53,546,429,,Herobazar,5721,1157,,9170,524,Sundarganj,58,True
 5718,7,2,492,346,,Hulasugonj,5721,1157,,9654,555,Mithapukur,63,True
@@ -5737,7 +5737,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5736,7,53,541,427,,Gobindogonj College EDBO,5740,1150,EDBO,9110,521,Gobindoganj,58,True
 5737,7,53,541,427,,Horirampur EDBO,5740,1150,EDBO,9109,521,Gobindoganj,58,True
 5738,7,53,541,427,কাজলা ইডিবিও,Kajla EDBO,5740,1150,EDBO,9089,521,Gobindoganj,58,True
-5739,7,53,541,427,,Kamdia EDBO,5740,1150,EDBO,9099,521,Gobindoganj,58,True
+5739,7,53,541,427,কামদিয়া ইডিবিও,Kamdia EDBO,5740,1150,EDBO,9099,521,Gobindoganj,58,True
 5740,7,53,541,427,,Katabari Bagdarhat EDBO,5740,1150,EDBO,9100,521,Gobindoganj,58,True
 5741,7,53,541,427,,Nakaihat EDBO,5740,1150,EDBO,9088,521,Gobindoganj,58,True
 5742,7,53,541,427,,Pargoyra EDBO,5740,1150,EDBO,9102,521,Gobindoganj,58,True
@@ -5753,7 +5753,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5752,7,53,541,427,,Chadpara EDBO,5741,1151,EDBO,9113,521,Gobindoganj,58,True
 5753,7,53,541,427,,Jagodishpur EDBO,5741,1151,EDBO,9114,521,Gobindoganj,58,True
 5754,7,53,541,427,জালালাবাদ ইডিবিও,Jalalabad EDBO,5741,1151,EDBO,9115,521,Gobindoganj,58,True
-5755,7,53,544,297,,Kamalerpara EDBO,5741,1151,EDBO,9153,523,Saghata,58,True
+5755,7,53,544,297,কামালেরপাড়া ইডিবিও,Kamalerpara EDBO,5741,1151,EDBO,9153,523,Saghata,58,True
 5756,7,53,541,427,,Kochashahor EDBO,5741,1151,EDBO,9116,521,Gobindoganj,58,True
 5757,7,53,541,427,,Mohimagonj SO,5741,1151,SO,9111,521,Gobindoganj,58,True
 5758,7,53,541,427,,Ratonpur EDBO,5741,1151,EDBO,9117,521,Gobindoganj,58,True
@@ -5766,12 +5766,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5765,7,53,544,297,,Ullasonstola,5750,1147,,9144,523,Saghata,58,True
 5766,7,53,544,297,,Barkona,5751,1148,,9149,523,Saghata,58,True
 5767,7,53,544,297,,Dak bangla bazar,5751,1148,,9150,523,Saghata,58,True
-5768,7,53,544,297,,Haldia,5751,1148,,9151,523,Saghata,58,True
+5768,7,53,544,297,হলদিয়া,Haldia,5751,1148,,9151,523,Saghata,58,True
 5769,7,53,544,297,,Munsir hat,5751,1148,,9152,523,Saghata,58,True
 5770,7,53,544,297,সাঘাটা এসও,Saghata SO,5751,1148,SO,9148,523,Saghata,58,True
 5771,7,53,540,426,বাদিয়াখালী,Badiakhali,5760,1154,,9078,519,Gaibandha Sadar,58,True
 5772,7,53,543,425,,Gunvori,5760,1154,,9080,520,Phulchari,58,True
-5773,7,53,543,425,,Phulchari UPO,5760,1154,UPO,9079,520,Phulchari,58,True
+5773,7,53,543,425,ফুলছড়ি ইউপিও,Phulchari UPO,5760,1154,UPO,9079,520,Phulchari,58,True
 5774,7,53,544,297,ভরতখালী এসও,Bharatkhali SO,5761,1153,SO,9145,523,Saghata,58,True
 5775,7,53,544,297,গোটিয়া,Gotia,5761,1153,,9146,523,Saghata,58,True
 5776,7,53,544,297,,Khamar Dhanruha,5761,1153,,9147,523,Saghata,58,True
@@ -5783,7 +5783,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5782,3,13,299,124,বেড়েরবাড়ি ইডিবিও,Bererbari EDBO,5800,998,EDBO,5115,313,Bogura Sadar,35,True
 5783,3,13,299,124,বেতগাড়ি ইডিবিও,Betgari EDBO,5800,998,EDBO,5111,313,Bogura Sadar,35,True
 5784,3,13,299,124,,Bogura DPI TSO,5800,998,TSO,5072,313,Bogura Sadar,35,True
-5785,3,13,299,124,,Bogura HO,5800,998,HO,5068,313,Bogura Sadar,35,True
+5785,3,13,299,124,বগুড়া,Bogura HO,5800,998,HO,5068,313,Bogura Sadar,35,True
 5786,3,13,299,124,,Bogura night TSO,5800,998,TSO,5090,313,Bogura Sadar,35,True
 5787,3,13,299,124,,Chadni Bazar TSO,5800,998,TSO,5070,313,Bogura Sadar,35,True
 5788,3,13,299,124,,Chandmuha hat EDBO,5800,998,EDBO,5082,313,Bogura Sadar,35,True
@@ -5825,11 +5825,11 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5824,3,13,299,124,,Subgram EDBO,5800,998,EDBO,5077,313,Bogura Sadar,35,True
 5825,3,13,299,124,,Subrul EDBO,5800,998,EDBO,5104,313,Bogura Sadar,35,True
 5826,3,13,299,124,,Vobanigonj EDBO,5800,998,EDBO,5078,313,Bogura Sadar,35,True
-5827,3,13,307,468,,Bogura Canttonment,5801,997,,5273,324,Sajahanpur,35,True
+5827,3,13,307,468,বগুড়া ক্যান্টনমেন্ট,Bogura Canttonment,5801,997,,5273,324,Sajahanpur,35,True
 5828,3,13,307,468,বোহাইল ইডিবিও,Bohail EDBO,5801,997,EDBO,5275,324,Sajahanpur,35,True
 5829,3,13,307,468,ডেমাজানি ইডিবিও,Demajani EDBO,5801,997,EDBO,5276,324,Sajahanpur,35,True
 5830,3,13,307,468,কামারপাড়া ইডিবিও,Kamarpara EDBO,5801,997,EDBO,5277,324,Sajahanpur,35,True
-5831,3,13,307,468,,Majhira EDBO,5801,997,EDBO,5274,324,Sajahanpur,35,True
+5831,3,13,307,468,মাঝিড়া ইডিবিও,Majhira EDBO,5801,997,EDBO,5274,324,Sajahanpur,35,True
 5832,3,13,307,468,,Nogorhat EDBO,5801,997,EDBO,5278,324,Sajahanpur,35,True
 5833,3,13,307,468,,Shahjahanpur UPO,5801,997,,5271,324,Sajahanpur,35,True
 5834,3,13,308,,,Aliyer hat EDBO,5810,1012,EDBO,5247,322,Shibgonj,35,True
@@ -5861,7 +5861,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5860,3,13,310,368,,Korpur EDBO,5821,1004,EDBO,5267,323,Sonatola,35,True
 5861,3,13,310,368,,Mohichoron hat EDBO,5821,1004,EDBO,5268,323,Sonatola,35,True
 5862,3,13,303,127,,Sayed Ahmed College EDBO,5821,1004,EDBO,5178,317,Gabtoli,35,True
-5863,3,13,303,127,,Sonarai EDBO,5821,1004,EDBO,5177,317,Gabtoli,35,True
+5863,3,13,303,127,সোনারায় ইডিবিও,Sonarai EDBO,5821,1004,EDBO,5177,317,Gabtoli,35,True
 5864,3,13,303,127,সুখানপুকুর এসও,Sukhanpukur SO,5821,1004,SO,5174,317,Gabtoli,35,True
 5865,3,13,310,368,,Baluahat EDBO,5826,1013,EDBO,5260,323,Sonatola,35,True
 5866,3,13,308,,,Boria hat EDBO,5826,1013,EDBO,5256,322,Shibgonj,35,True
@@ -5876,7 +5876,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5875,3,13,309,130,তেলিগাড়ি ইডিবিও,Teligari EDBO,5826,1013,EDBO,5216,320,Sariakandi,35,True
 5876,3,13,310,368,ভেলুরপাড়া ইডিবিও,Velurpara EDBO,5826,1013,EDBO,5259,323,Sonatola,35,True
 5877,3,13,309,130,,Digholkandi EDBO,5830,1008,EDBO,5211,320,Sariakandi,35,True
-5878,3,13,309,130,,Hatsherpur EDBO,5830,1008,EDBO,5209,320,Sariakandi,35,True
+5878,3,13,309,130,হাটশেরপুর ইডিবিও,Hatsherpur EDBO,5830,1008,EDBO,5209,320,Sariakandi,35,True
 5879,3,13,309,130,নারচী ইডিবিও,Narchi EDBO,5830,1008,EDBO,5212,320,Sariakandi,35,True
 5880,3,13,309,130,,New sonatola EDBO,5830,1008,EDBO,5213,320,Sariakandi,35,True
 5881,3,13,309,130,,Nijbolail EDBO,5830,1008,EDBO,5214,320,Sariakandi,35,True
@@ -5888,15 +5888,15 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5887,3,13,309,130,,Jorgacha EDBO,5831,1007,EDBO,5218,320,Sariakandi,35,True
 5888,3,13,309,130,কুতুবপুর ইডিবিও,kutubpur EDBO,5831,1007,EDBO,5219,320,Sariakandi,35,True
 5889,3,13,309,130,মথুরাপাড়া ইডিবিও,Mathurapara EDBO,5831,1007,EDBO,5222,320,Sariakandi,35,True
-5890,3,13,300,131,,Aira EDBO,5840,1011,EDBO,5228,321,Sherpur,35,True
+5890,3,13,300,131,আয়ড়া ইডিবিও,Aira EDBO,5840,1011,EDBO,5228,321,Sherpur,35,True
 5891,3,13,300,131,,Altadighi EDBO,5840,1011,EDBO,5229,321,Sherpur,35,True
-5892,3,13,300,131,,Bishalpur EDBO,5840,1011,EDBO,5230,321,Sherpur,35,True
+5892,3,13,300,131,বিশালপুর ইডিবিও,Bishalpur EDBO,5840,1011,EDBO,5230,321,Sherpur,35,True
 5893,3,13,300,131,বিশা ইডিবিও,Bissha EDBO,5840,1011,EDBO,5231,321,Sherpur,35,True
 5894,3,13,300,131,জামুর ইডিবিও,Jamur EDBO,5840,1011,EDBO,5226,321,Sherpur,35,True
 5895,3,13,300,131,,Kallani EDBO,5840,1011,EDBO,5232,321,Sherpur,35,True
-5896,3,13,300,131,,Khamarkandi EDBO,5840,1011,EDBO,5233,321,Sherpur,35,True
-5897,3,13,300,131,,Khanpur EDBO,5840,1011,EDBO,5227,321,Sherpur,35,True
-5898,3,13,300,131,,Mirzapur EDBO,5840,1011,EDBO,5225,321,Sherpur,35,True
+5896,3,13,300,131,খামারকান্দি ইডিবিও,Khamarkandi EDBO,5840,1011,EDBO,5233,321,Sherpur,35,True
+5897,3,13,300,131,খানপুর ইডিবিও,Khanpur EDBO,5840,1011,EDBO,5227,321,Sherpur,35,True
+5898,3,13,300,131,মির্জাপুর ইডিবিও,Mirzapur EDBO,5840,1011,EDBO,5225,321,Sherpur,35,True
 5899,3,13,300,131,,Paychul EDBO,5840,1011,EDBO,5234,321,Sherpur,35,True
 5900,3,13,300,131,শালফা ইডিবিও,Shalfa EDBO,5840,1011,EDBO,5235,321,Sherpur,35,True
 5901,3,13,300,131,,Sherpur bus stand EDBO,5840,1011,EDBO,5236,321,Sherpur,35,True
@@ -5908,19 +5908,19 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5907,3,13,305,125,,Pachthupi niamotia EDBO,5841,1009,EDBO,5149,315,Dhunat,35,True
 5908,3,13,305,125,পীরহাটী ইডিবিও,Pirhati EDBO,5841,1009,EDBO,5152,315,Dhunat,35,True
 5909,3,13,305,125,,Satiani EDBO,5841,1009,EDBO,5150,315,Dhunat,35,True
-5910,3,13,300,131,,Sughat EDBO,5841,1009,EDBO,5239,321,Sherpur,35,True
+5910,3,13,300,131,সুঘাট ইডিবিও,Sughat EDBO,5841,1009,EDBO,5239,321,Sherpur,35,True
 5911,3,13,300,131,,Vobanipur kalibari EDBO,5841,1009,EDBO,5240,321,Sherpur,35,True
 5912,3,13,300,131,,Palli Unnyan Accadamy SO,5842,1010,SO,5237,321,Sherpur,35,True
 5913,3,13,305,125,,Alangi EDBO,5850,999,EDBO,5135,315,Dhunat,35,True
 5914,3,13,305,125,বিল চাপড়ী ইডিবিও,Bilchapri EDBO,5850,999,EDBO,5146,315,Dhunat,35,True
 5915,3,13,305,125,,Bishshohorigacha EDBO,5850,999,EDBO,5136,315,Dhunat,35,True
-5916,3,13,305,125,,Chikashi EDBO,5850,999,EDBO,5133,315,Dhunat,35,True
+5916,3,13,305,125,চিকাশী ইডিবিও,Chikashi EDBO,5850,999,EDBO,5133,315,Dhunat,35,True
 5917,3,13,305,125,,Choukibari EDBO,5850,999,EDBO,5137,315,Dhunat,35,True
 5918,3,13,305,125,৬নং ধুনট সদর ইউপিও,Dhunat UPO,5850,999,UPO,5130,315,Dhunat,35,True
 5919,3,49,326,,,Horinathpur EDBO,5850,999,EDBO,9782,380,Kazipur,42,True
 5920,3,13,305,125,ঝিনাই ইডিবিও,Jhinai EDBO,5850,999,EDBO,5138,315,Dhunat,35,True
 5921,3,13,305,125,,Jorshimul EDBO,5850,999,EDBO,5139,315,Dhunat,35,True
-5922,3,13,305,125,,Kalerpara EDBO,5850,999,EDBO,5134,315,Dhunat,35,True
+5922,3,13,305,125,কালেরপাড়া ইডিবিও,Kalerpara EDBO,5850,999,EDBO,5134,315,Dhunat,35,True
 5923,3,13,305,125,,Kantonagor EDBO,5850,999,EDBO,5140,315,Dhunat,35,True
 5924,3,13,305,125,খোকশাবাড়ি ইডিবিও,Khokshabari EDBO,5850,999,EDBO,5141,315,Dhunat,35,True
 5925,3,13,305,125,নাটাবাড়ি ইডিবিও,Natabari EDBO,5850,999,EDBO,5142,315,Dhunat,35,True
@@ -6006,7 +6006,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6005,3,46,337,271,,Isobpur EDBO,5900,1029,EDBO,5405,332,Dhamurhat,37,True
 6006,3,45,358,404,,Joy-Parbotipur EDBO,5900,1029,EDBO,5286,325,Joypurhat Sadar,36,True
 6007,3,45,358,404,,Joypurhat cadet college SO,5900,1029,SO,5296,325,Joypurhat Sadar,36,True
-6008,3,45,358,404,,Joypurhat HO,5900,1029,HO,5279,325,Joypurhat Sadar,36,True
+6008,3,45,358,404,জয়পুরহাট,Joypurhat HO,5900,1029,HO,5279,325,Joypurhat Sadar,36,True
 6009,3,45,358,404,,Khonjonpur EDBO,5900,1029,EDBO,5281,325,Joypurhat Sadar,36,True
 6010,3,45,358,404,,Koroi Madrasa EDBO,5900,1029,EDBO,5280,325,Joypurhat Sadar,36,True
 6011,3,45,358,404,মল্লিকপুর ইডিবিও,Mollikpur EDBO,5900,1029,EDBO,5292,325,Joypurhat Sadar,36,True
@@ -6054,11 +6054,11 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6053,3,45,359,268,,Jamalgonj SO,5941,1027,SO,5340,329,Akkelpur,36,True
 6054,3,46,341,276,,Oitihasik Paharpur EDBO,5941,1027,EDBO,5463,336,Badalgachi,37,True
 6055,3,46,341,276,বিলাশবাড়ী ইডিবিও,Bilashbari EDBO,5942,1028,EDBO,5464,336,Badalgachi,37,True
-6056,3,13,301,,,Chatiangram EDBO,5942,1028,EDBO,5127,314,Adamdighi,35,True
+6056,3,13,301,,ছাতিয়ানগ্রাম ইডিবিও,Chatiangram EDBO,5942,1028,EDBO,5127,314,Adamdighi,35,True
 6057,3,45,359,268,কাশীরা ইডিবিও,Kashira EDBO,5942,1028,EDBO,5343,329,Akkelpur,36,True
 6058,3,45,359,268,মোহনপুর ইডিবিও,Mohonpur EDBO,5942,1028,EDBO,5344,329,Akkelpur,36,True
 6059,3,45,359,268,,Pundoria EDBO,5942,1028,EDBO,5345,329,Akkelpur,36,True
-6060,3,45,359,268,,Raykali EDBO,5942,1028,EDBO,5342,329,Akkelpur,36,True
+6060,3,45,359,268,রায়কালী ইডিবিও,Raykali EDBO,5942,1028,EDBO,5342,329,Akkelpur,36,True
 6061,3,45,359,268,,Tilokpur SO,5942,1028,SO,5341,329,Akkelpur,36,True
 6062,3,13,304,,,Unahotsingra,5942,1028,,5167,316,Dupchachia,35,True
 6063,3,4,291,351,,Baliadying EDBO,6000,1101,EDBO,6015,369,Godagari,41,True
@@ -6122,7 +6122,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6121,3,4,298,62,কোটালীপাড়া ইডিবিও,Kotalipara EDBO,6220,1091,EDBO,6035,370,Mohonpur,41,True
 6122,3,4,298,62,মোহনপুর ইউপিও,Mohanpur UPO,6220,1091,UPO,6028,370,Mohonpur,41,True
 6123,3,4,298,62,,Mougachhi hat EDBO,6220,1091,EDBO,6036,370,Mohonpur,41,True
-6124,3,46,343,455,,Narayanpur EDBO .,6220,1091,,5489,337,Manda,37,True
+6124,3,46,343,455,নারায়ণপুর ইডিবিও,Narayanpur EDBO .,6220,1091,,5489,337,Manda,37,True
 6125,3,46,343,455,,Shongkorpur EDBO,6220,1091,EDBO,5490,337,Manda,37,True
 6126,3,46,343,455,,Tetulia EDBO.,6220,1091,,5491,337,Manda,37,True
 6127,3,4,294,64,,Alokchotro EDBO,6230,1104,EDBO,5968,367,Tanore,41,True
@@ -6179,7 +6179,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6178,3,4,296,349,,Nasirganj,6250,1084,,5931,365,Baghmara,41,True
 6179,3,4,296,349,পাশুরিয়া,Pashuria,6250,1084,,5938,365,Baghmara,41,True
 6180,3,4,296,349,,Roghupara,6250,1084,,5932,365,Baghmara,41,True
-6181,3,4,296,349,,Saipara,6250,1084,,5933,365,Baghmara,41,True
+6181,3,4,296,349,সাইপাড়া,Saipara,6250,1084,,5933,365,Baghmara,41,True
 6182,3,4,296,349,,Surjopara,6250,1084,,5935,365,Baghmara,41,True
 6183,3,4,296,349,আলিয়াবাদ,Aliabad,6251,1085,,5940,365,Baghmara,41,True
 6184,3,4,292,352,,Aroil,6251,1085,,5894,363,Puthia,41,True
@@ -6240,7 +6240,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6239,3,4,291,351,পিরিজপুর ইডিবিও,Pirijpur EDBO,6290,1089,EDBO,6009,369,Godagari,41,True
 6240,3,4,291,351,,Sultangajn EDBO,6290,1089,EDBO,6010,369,Godagari,41,True
 6241,3,4,291,351,,Premtoli EDSO,6291,1090,EDSO,6011,369,Godagari,41,True
-6242,3,48,353,413,,Baliadanga EDBO,6300,1016,EDBO,5656,348,Chapai Sadar,39,True
+6242,3,48,353,413,বালিয়াডাঙ্গা ইডিবিও,Baliadanga EDBO,6300,1016,EDBO,5656,348,Chapai Sadar,39,True
 6243,3,48,354,,,Bamunga EDBO,6300,1016,EDBO,5704,350,Shibganj,39,True
 6244,3,48,353,413,,Baroghoria EDBO,6300,1016,EDBO,5651,348,Chapai Sadar,39,True
 6245,3,4,291,351,,Basudebpur EDBO,6300,1016,EDBO,6013,369,Godagari,41,True
@@ -6255,7 +6255,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6254,3,48,354,,ধাইনগর ইডিবিও,Dhainagar EDBO,6300,1016,EDBO,5705,350,Shibganj,39,True
 6255,3,4,291,351,,Ghonshympur EDBO,6300,1016,EDBO,6012,369,Godagari,41,True
 6256,3,48,353,413,,Gobratola EDBO,6300,1016,EDBO,5654,348,Chapai Sadar,39,True
-6257,3,48,353,413,,Islampur EDBO .,6300,1016,,5655,348,Chapai Sadar,39,True
+6257,3,48,353,413,ইসলামপুর ইডিবিও,Islampur EDBO .,6300,1016,,5655,348,Chapai Sadar,39,True
 6258,3,48,353,413,মহারাজপুর ইডিবিও,Maharajpur EDBO,6300,1016,EDBO,5650,348,Chapai Sadar,39,True
 6259,3,48,353,413,,Mohipur EDBO,6300,1016,EDBO,5657,348,Chapai Sadar,39,True
 6260,3,48,353,413,,Namoshonkar Bati EDBO,6300,1016,EDBO,5658,348,Chapai Sadar,39,True
@@ -6292,7 +6292,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6291,3,48,354,,,Argora hat,6320,1022,,5710,350,Shibganj,39,True
 6292,3,48,355,280,বাঙ্গাবাড়ী,Bangabari,6320,1022,,5677,349,Gamostapur,39,True
 6293,3,48,355,280,,Barodadpur,6320,1022,,5678,349,Gamostapur,39,True
-6294,3,48,355,280,,Boalia,6320,1022,,5679,349,Gamostapur,39,True
+6294,3,48,355,280,বোয়ালিয়া,Boalia,6320,1022,,5679,349,Gamostapur,39,True
 6295,3,48,354,,,Chadpur,6320,1022,,5711,350,Shibganj,39,True
 6296,3,48,355,280,,Chaudala,6320,1022,,5680,349,Gamostapur,39,True
 6297,3,48,355,280,দেওপুরা,Deopura,6320,1022,,5681,349,Gamostapur,39,True
@@ -6500,12 +6500,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6499,3,46,342,272,খাজুর,Khajur,6530,1037,,5416,333,Mohadebpur,37,True
 6500,3,46,342,272,মহাদেবপুর ইউপিও,Mahadebpur UPO,6530,1037,UPO,5406,333,Mohadebpur,37,True
 6501,3,46,342,272,,Mohishbathan,6530,1037,,5417,333,Mohadebpur,37,True
-6502,3,46,342,272,,Paharpur,6530,1037,,5407,333,Mohadebpur,37,True
+6502,3,46,342,272,পাহাড়পুর,Paharpur,6530,1037,,5407,333,Mohadebpur,37,True
 6503,3,46,342,272,পীরগঞ্জ হাট,Pirganj hat,6530,1037,,5418,333,Mohadebpur,37,True
 6504,3,46,342,272,,Raiga,6530,1037,,5419,333,Mohadebpur,37,True
 6505,3,46,342,272,সুজাইল হাট,Sujail hat,6530,1037,,5420,333,Mohadebpur,37,True
 6506,3,46,342,272,,Uttorgram,6530,1037,,5421,333,Mohadebpur,37,True
-6507,3,46,339,274,,Amair,6540,1043,,5376,331,Patnitola,37,True
+6507,3,46,339,274,আমাইড়,Amair,6540,1043,,5376,331,Patnitola,37,True
 6508,3,46,340,407,,Baliachanda,6540,1043,,5432,334,Porsha,37,True
 6509,3,46,339,274,,Bamoil.,6540,1043,,5370,331,Patnitola,37,True
 6510,3,46,340,407,,Barogram .,6540,1043,,5434,334,Porsha,37,True
@@ -6531,17 +6531,17 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6530,3,46,340,407,কালাইবাড়ি,Kalaibari,6550,1040,,5428,334,Porsha,37,True
 6531,3,46,340,407,নিতপুর ইউপিও,Nitpur UPO,6550,1040,UPO,5425,334,Porsha,37,True
 6532,3,46,340,407,পোরশা ইডিএসও,Porsha EDSO,6551,1042,EDSO,5429,334,Porsha,37,True
-6533,3,46,340,407,,Ganguria EDSO,6552,1041,EDSO,5430,334,Porsha,37,True
+6533,3,46,340,407,গাঙ্গুরিয়া ইডিএসও,Ganguria EDSO,6552,1041,EDSO,5430,334,Porsha,37,True
 6534,3,46,345,450,আইহাই,Aihai,6560,1050,,5438,335,Sapahar,37,True
 6535,3,46,345,450,,Asharandro,6560,1050,,5439,335,Sapahar,37,True
 6536,3,46,345,450,,Behetor,6560,1050,,5440,335,Sapahar,37,True
 6537,3,46,339,274,বিদিরপুর,Bidirpur,6560,1050,,5385,331,Patnitola,37,True
-6538,3,46,345,450,,Goala,6560,1050,,5441,335,Sapahar,37,True
+6538,3,46,345,450,গোয়ালা,Goala,6560,1050,,5441,335,Sapahar,37,True
 6539,3,46,345,450,গোপালপুর,Gopalpur .,6560,1050,,5442,335,Sapahar,37,True
 6540,3,46,345,450,জবই,Jabai,6560,1050,,5443,335,Sapahar,37,True
 6541,3,46,345,450,করমুডাঙ্গা,Karmudanga,6560,1050,,5444,335,Sapahar,37,True
 6542,3,46,345,450,,Oronpur,6560,1050,,5445,335,Sapahar,37,True
-6543,3,46,345,450,,Patari,6560,1050,,5446,335,Sapahar,37,True
+6543,3,46,345,450,পাতাড়ী,Patari,6560,1050,,5446,335,Sapahar,37,True
 6544,3,46,345,450,সাপাহার ইউপিও,Sapahar UPO,6560,1050,UPO,5437,335,Sapahar,37,True
 6545,3,46,339,274,শামপুর,Shampur,6560,1050,,5386,331,Patnitola,37,True
 6546,3,46,345,450,,Viol,6560,1050,,5447,335,Sapahar,37,True
@@ -6551,7 +6551,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6550,3,46,339,274,জামালপুর,Jamalpur,6561,1049,,5382,331,Patnitola,37,True
 6551,3,46,339,274,,Mandail,6561,1049,,5383,331,Patnitola,37,True
 6552,3,46,339,274,,Modhuil SO,6561,1049,SO,5378,331,Patnitola,37,True
-6553,3,46,337,271,,Shihara,6561,1049,,5400,332,Dhamurhat,37,True
+6553,3,46,337,271,শিহাড়া,Shihara,6561,1049,,5400,332,Dhamurhat,37,True
 6554,3,46,337,271,,Shitol,6561,1049,,5402,332,Dhamurhat,37,True
 6555,3,46,339,274,,Shuvorajpur,6561,1049,,5384,331,Patnitola,37,True
 6556,3,46,339,274,উষ্টি,Usti,6561,1049,,5379,331,Patnitola,37,True
@@ -6566,7 +6566,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6565,3,46,341,276,ভাতসাইল,Vatshail,6570,1035,,5458,336,Badalgachi,37,True
 6566,3,46,337,271,বীরগ্রাম,Beergram,6580,1036,,5389,332,Dhamurhat,37,True
 6567,3,46,337,271,,Chaktaiyob,6580,1036,,5390,332,Dhamurhat,37,True
-6568,3,46,337,271,,Chandipur .,6580,1036,,5391,332,Dhamurhat,37,True
+6568,3,46,337,271,চণ্ডীপুর,Chandipur .,6580,1036,,5391,332,Dhamurhat,37,True
 6569,3,46,337,271,,Dhamuirhat UPO,6580,1036,UPO,5388,332,Dhamurhat,37,True
 6570,3,46,337,271,ফার্সিপাড়া,Farsipara,6580,1036,,5392,332,Dhamurhat,37,True
 6571,3,46,337,271,ফতেপুর বাজার,Fatepur Bazar,6580,1036,,5393,332,Dhamurhat,37,True
@@ -6621,7 +6621,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6620,3,14,312,369,চর আশুতোষপুর ইডিবিও,Char Asutospur EDBO,6600,1078,EDBO,5741,353,Pabna Sadar,40,True
 6621,3,14,322,137,,Chinakhora EDBO,6600,1078,EDBO,5871,361,Sujanagar,40,True
 6622,3,14,312,369,,Dapuniya EDBO,6600,1078,EDBO,5742,353,Pabna Sadar,40,True
-6623,3,14,312,369,,Dogachi EDBO,6600,1078,EDBO,5743,353,Pabna Sadar,40,True
+6623,3,14,312,369,দোগাছী ইডিবিও,Dogachi EDBO,6600,1078,EDBO,5743,353,Pabna Sadar,40,True
 6624,3,14,312,369,,Dubila EDBO,6600,1078,EDBO,5737,353,Pabna Sadar,40,True
 6625,3,14,322,137,দুলাই ইডিবিও,Dulai EDBO,6600,1078,EDBO,5872,361,Sujanagar,40,True
 6626,3,14,312,369,,Edruk Labratories EDBO,6600,1078,EDBO,5733,353,Pabna Sadar,40,True
@@ -6681,7 +6681,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6680,3,14,316,133,পার খিদিরপুর ইডিবিও,Par Khidirpur EDBO,6623,1075,EDBO,5759,354,Atgharia,40,True
 6681,3,14,316,133,,RP Bazar EDBO,6623,1075,EDBO,5760,354,Atgharia,40,True
 6682,3,14,319,11,,Bamon Gram EDBO,6630,1070,EDBO,5777,356,Chatmohar,40,True
-6683,3,14,319,11,,Chaikola EDBO,6630,1070,EDBO,5780,356,Chatmohar,40,True
+6683,3,14,319,11,ছাইকোলা ইডিবিও,Chaikola EDBO,6630,1070,EDBO,5780,356,Chatmohar,40,True
 6684,3,14,319,11,চাটমোহর নতুন বাজার ইডিবিও,Chatmohar Notun Bazar EDBO,6630,1070,EDBO,5778,356,Chatmohar,40,True
 6685,3,14,319,11,,Chatmohar RS EDBO,6630,1070,EDBO,5779,356,Chatmohar,40,True
 6686,3,14,319,11,চাটমোহর ইউপিও,Chatmohar UPO,6630,1070,UPO,5776,356,Chatmohar,40,True
@@ -6690,7 +6690,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6689,3,14,319,11,,Gunajgacha EDBO,6630,1070,EDBO,5781,356,Chatmohar,40,True
 6690,3,14,319,11,,Horipur EDBO .,6630,1070,,5782,356,Chatmohar,40,True
 6691,3,47,352,277,,Jonail EDBO,6630,1070,EDBO,5584,343,Boraigram,38,True
-6692,3,47,347,409,,Kachikata EDBO,6630,1070,EDBO,5595,344,Gurudaspur,38,True
+6692,3,47,347,409,কাছিকাটা ইডিবিও,Kachikata EDBO,6630,1070,EDBO,5595,344,Gurudaspur,38,True
 6693,3,14,319,11,কাটাখালী ইডিবিও,Katakhali EDBO,6630,1070,EDBO,5783,356,Chatmohar,40,True
 6694,3,14,319,11,কাটেঙ্গা ইডিবিও,Katenga EDBO,6630,1070,EDBO,5784,356,Chatmohar,40,True
 6695,3,14,319,11,মথুরাপুর ইডিবিও,Mathurapur EDBO,6630,1070,EDBO,5785,356,Chatmohar,40,True
@@ -6707,9 +6707,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6706,3,14,321,,পূর্ব আদাবাড়িয়া ইডিবিও,East Adabariya EDBO,6640,1069,EDBO,5822,359,Bhangura,40,True
 6707,3,14,319,11,,Handial EDBO,6640,1069,EDBO,5790,356,Chatmohar,40,True
 6708,3,14,321,,,Moydandighi EDBO,6640,1069,EDBO,5823,359,Bhangura,40,True
-6709,3,14,319,11,,Shitlai EDBO .,6640,1069,,5789,356,Chatmohar,40,True
+6709,3,14,319,11,শীতলাই ইডিবিও,Shitlai EDBO .,6640,1069,,5789,356,Chatmohar,40,True
 6710,3,14,320,135,,Allahbad EDBO,6650,1064,EDBO,5795,357,Faridpud,40,True
-6711,3,14,320,135,,Arkandi EDBO,6650,1064,EDBO,5796,357,Faridpud,40,True
+6711,3,14,320,135,আরকান্দি ইডিবিও,Arkandi EDBO,6650,1064,EDBO,5796,357,Faridpud,40,True
 6712,3,14,320,135,বনওয়ারীনগর ইউপিও,Banwarinagar UPO,6650,1064,UPO,5794,357,Faridpud,40,True
 6713,3,14,320,135,বেড় হাউলিয়া ইডিবিও,Berhaulia EDBO,6650,1064,EDBO,5797,357,Faridpud,40,True
 6714,3,14,315,452,,Bilsolongi EDBO,6650,1064,EDBO,5848,360,Santhia,40,True
@@ -6736,7 +6736,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6735,3,14,322,137,,Udoypur High School EDBO,6662,,EDBO,5864,361,Sujanagar,40,True
 6736,3,14,315,452,ধোপাদহ ইডিবিও,Dhopadaha EDBO,6670,1079,EDBO,5826,360,Santhia,40,True
 6737,3,14,315,452,গৌরীগ্রাম ইডিবিও,Gourigram EDBO,6670,1079,EDBO,5827,360,Santhia,40,True
-6738,3,14,315,452,,Jorgacha EDBO,6670,1079,EDBO,5828,360,Santhia,40,True
+6738,3,14,315,452,জোরগাছা ইডিবিও,Jorgacha EDBO,6670,1079,EDBO,5828,360,Santhia,40,True
 6739,3,14,315,452,কল্যাণপুর ইডিবিও,Kallyanpur EDBO,6670,1079,EDBO,5829,360,Santhia,40,True
 6740,3,14,315,452,,Khetupara EDBO,6670,1079,EDBO,5830,360,Santhia,40,True
 6741,3,14,315,452,,Nandonpur EDBO,6670,1079,EDBO,5831,360,Santhia,40,True
@@ -6750,7 +6750,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6749,3,14,315,452,,Tolot EDBO,6680,1065,EDBO,5846,360,Santhia,40,True
 6750,3,14,313,134,,Chak Chapari EDBO,6681,1067,EDBO,5815,358,Bera,40,True
 6751,3,14,313,134,,Koitola EDBO,6681,1067,EDBO,5816,358,Bera,40,True
-6752,3,14,313,134,,Nakalia SO,6681,1067,SO,5814,358,Bera,40,True
+6752,3,14,313,134,চর নাকালিয়া,Nakalia SO,6681,1067,SO,5814,358,Bera,40,True
 6753,3,49,328,,,Shoyla jana EDBO,6681,1067,EDBO,6181,382,Chouhali,42,True
 6754,3,14,322,137,আহম্মদপুর ইডিবিও,Ahammadpur EDBO,6682,1066,EDBO,5868,361,Sujanagar,40,True
 6755,3,14,315,452,,Baghulpur EDBO,6682,1066,EDBO,5839,360,Santhia,40,True
@@ -6795,8 +6795,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6794,3,49,327,415,,Paikosha EDBO,6700,1122,EDBO,6177,381,Kamar Khanda,42,True
 6795,3,49,323,418,পাঙ্গাসী ইডিবিও,Panggashi EDBO,6700,1122,EDBO,6079,378,Sirajganj Sadar,42,True
 6796,3,49,323,418,রুপসা হাটখোলা ইডিবিও,Rupsa hatkhola EDBO,6700,1122,EDBO,6092,378,Sirajganj Sadar,42,True
-6797,3,49,323,418,,Shahangacha EDBO,6700,1122,EDBO,6093,378,Sirajganj Sadar,42,True
-6798,3,49,323,418,,Shialkol EDBO,6700,1122,EDBO,6078,378,Sirajganj Sadar,42,True
+6797,3,49,323,418,সাহানগাছা ইডিবিও,Shahangacha EDBO,6700,1122,EDBO,6093,378,Sirajganj Sadar,42,True
+6798,3,49,323,418,শিয়ালকোল ইডিবিও,Shialkol EDBO,6700,1122,EDBO,6078,378,Sirajganj Sadar,42,True
 6799,3,49,323,418,শিমলা কলেজ ইডিবিও,Shimla college EDBO,6700,1122,EDBO,6094,378,Sirajganj Sadar,42,True
 6800,3,49,323,418,সিরাজগঞ্জ বাজার টিএসও,Sirajganj bazar TSO,6700,1122,TSO,6064,378,Sirajganj Sadar,42,True
 6801,3,49,323,418,সিরাজগঞ্জ এইচও,Sirajganj HO,6700,1122,HO,6061,378,Sirajganj Sadar,42,True
@@ -6834,7 +6834,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6833,3,49,326,,গান্দাইল এসও,Gandail SO,6712,1113,SO,6159,380,Kazipur,42,True
 6834,3,49,326,,কাচিহারা ইডিবিও,Kachihara EDBO,6712,1113,EDBO,6161,380,Kazipur,42,True
 6835,3,49,323,418,,Kuralia EDBO,6712,1113,EDBO,6071,378,Sirajganj Sadar,42,True
-6836,3,49,323,418,,Mechra EDBO,6712,1113,EDBO,6072,378,Sirajganj Sadar,42,True
+6836,3,49,323,418,মেছড়া ইডিবিও,Mechra EDBO,6712,1113,EDBO,6072,378,Sirajganj Sadar,42,True
 6837,3,49,326,,,Tanglahata EDBO,6712,1113,EDBO,6163,380,Kazipur,42,True
 6838,3,49,326,,তারাকান্দি ইডিবিও,Tarakandi EDBO,6712,1113,EDBO,6164,380,Kazipur,42,True
 6839,3,49,326,,উদগাড়ি ইডিবিও,Udgari EDBO,6712,1113,EDBO,6165,380,Kazipur,42,True
@@ -6847,7 +6847,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6846,3,49,331,417,,Brommogacha EDBO,6720,1111,EDBO,6230,385,Rayganj,42,True
 6847,3,49,331,417,,Daobhog EDBO,6720,1111,EDBO,6231,385,Rayganj,42,True
 6848,3,49,331,417,,Dhangora UPO,6720,1111,UPO,6224,385,Rayganj,42,True
-6849,3,49,331,417,,Ghurka EDBO,6720,1111,EDBO,6232,385,Rayganj,42,True
+6849,3,49,331,417,ঘুড়কা ইডিবিও,Ghurka EDBO,6720,1111,EDBO,6232,385,Rayganj,42,True
 6850,3,49,324,283,হাটিকুমরুল ইডিবিও,Hatikumrul EDBO,6720,1111,EDBO,6133,379,Ullapar,42,True
 6851,3,49,331,417,জগন্নাথপুর ইডিবিও,Jagannathpur EDBO,6720,1111,EDBO,6233,385,Rayganj,42,True
 6852,3,49,331,417,,Nimgachi EDO,6720,1111,,6225,385,Rayganj,42,True
@@ -6944,24 +6944,24 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6943,3,49,324,283,,Salop EDSO,6763,1125,EDSO,6131,379,Ullapar,42,True
 6944,3,49,332,29,বাঘাবাড়ি ঘাট ইডিবিও,Baghabari Ghat EDBO,6770,1119,EDBO,6249,386,Shahjadpur,42,True
 6945,3,49,332,29,,Beltoil EDBO,6770,1119,EDBO,6250,386,Shahjadpur,42,True
-6946,3,49,332,29,,Betkandi EDBO,6770,1119,EDBO,6251,386,Shahjadpur,42,True
+6946,3,49,332,29,বেতকান্দি ইডিবিও,Betkandi EDBO,6770,1119,EDBO,6251,386,Shahjadpur,42,True
 6947,3,49,332,29,,Borodhunail EDBO,6770,1119,EDBO,6252,386,Shahjadpur,42,True
 6948,3,49,332,29,,Chornobipur EDBO,6770,1119,EDBO,6253,386,Shahjadpur,42,True
 6949,3,49,324,283,,Degrerchar EDBO,6770,1119,EDBO,6138,379,Ullapar,42,True
-6950,3,49,332,29,,Garadaha EDBO,6770,1119,EDBO,6254,386,Shahjadpur,42,True
+6950,3,49,332,29,গাড়াদহ ইডিবিও,Garadaha EDBO,6770,1119,EDBO,6254,386,Shahjadpur,42,True
 6951,3,49,332,29,ইসলামপুর ইডিবিও,Islampur EDBO,6770,1119,EDBO,6255,386,Shahjadpur,42,True
-6952,3,49,332,29,,Kayempur EDBO,6770,1119,EDBO,6256,386,Shahjadpur,42,True
+6952,3,49,332,29,কায়েমপুর ইডিবিও,Kayempur EDBO,6770,1119,EDBO,6256,386,Shahjadpur,42,True
 6953,3,49,332,29,খাস সাতবাড়িয়া ইডিবিও,Khas Satbaria EDBO,6770,1119,EDBO,6257,386,Shahjadpur,42,True
 6954,3,49,332,29,খুকনী ইডিবিও,Khukni EDBO,6770,1119,EDBO,6258,386,Shahjadpur,42,True
 6955,3,49,332,29,,Mosipur EDBO,6770,1119,EDBO,6259,386,Shahjadpur,42,True
 6956,3,49,332,29,নগরডালা ইডিবিও,Nagardala EDBO,6770,1119,EDBO,6260,386,Shahjadpur,42,True
 6957,3,49,332,29,নরিনা ইডিবিও,Narina EDBO,6770,1119,EDBO,6261,386,Shahjadpur,42,True
 6958,3,49,332,29,,Nondolalpur EDBO,6770,1119,EDBO,6262,386,Shahjadpur,42,True
-6959,3,49,332,29,,Potazia EDBO,6770,1119,EDBO,6263,386,Shahjadpur,42,True
+6959,3,49,332,29,পোতাজিয়া ইডিবিও,Potazia EDBO,6770,1119,EDBO,6263,386,Shahjadpur,42,True
 6960,3,49,332,29,রতনকান্দি ইডিবিও,Ratankandi EDBO,6770,1119,EDBO,6264,386,Shahjadpur,42,True
 6961,3,49,332,29,শাহজাদপুর ইউপিও,Shahjadpur UPO,6770,1119,UPO,6248,386,Shahjadpur,42,True
 6962,3,49,332,29,শ্রীফলতলা ইডিবিও,Srifaltala EDBO,6770,1119,EDBO,6265,386,Shahjadpur,42,True
-6963,3,49,332,29,,Talgachi EDBO,6770,1119,EDBO,6266,386,Shahjadpur,42,True
+6963,3,49,332,29,তালগাছী ইডিবিও,Talgachi EDBO,6770,1119,EDBO,6266,386,Shahjadpur,42,True
 6964,3,49,332,29,,Porzona EDSO,6771,1118,EDSO,6276,386,Shahjadpur,42,True
 6965,3,49,332,29,,Binotia EDBO,6772,1116,EDBO,6272,386,Shahjadpur,42,True
 6966,3,49,332,29,,Dewan tartia EDBO,6772,1116,EDBO,6273,386,Shahjadpur,42,True
@@ -6998,7 +6998,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 6997,4,16,423,148,,Kustia Bazar TSO,7000,940,TSO,4570,290,Kushtia Sadar,30,True
 6998,4,16,423,148,,Kustia Collectorate TSO,7000,940,TSO,4572,290,Kushtia Sadar,30,True
 6999,4,16,423,148,,Kustia Govt. College TSO,7000,940,TSO,4571,290,Kushtia Sadar,30,True
-7000,4,16,423,148,,Kustia HO,7000,940,HO,4569,290,Kushtia Sadar,30,True
+7000,4,16,423,148,কুষ্টিয়া,Kustia HO,7000,940,HO,4569,290,Kushtia Sadar,30,True
 7001,4,16,423,148,,Kustia Housing State TSO,7000,940,TSO,4584,290,Kushtia Sadar,30,True
 7002,4,16,423,148,,Kustia Police Line TSO,7000,940,TSO,4585,290,Kushtia Sadar,30,True
 7003,4,16,423,148,,Kustia Polytechnique Institute TSO,7000,940,TSO,4574,290,Kushtia Sadar,30,True
@@ -7047,7 +7047,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7046,4,16,425,4,,Shomospur SO,7021,934,SO,4625,292,Khoksa,30,True
 7047,4,16,425,4,,Sridham Uttor Shampur EDBO,7021,934,EDBO,4629,292,Khoksa,30,True
 7048,4,16,428,149,,Aburi Magura EDBO,7030,942,EDBO,4632,293,Mirpur,30,True
-7049,4,16,428,149,,Baruipara EDBO,7030,942,EDBO,4631,293,Mirpur,30,True
+7049,4,16,428,149,বারুইপাড়া ইডিবিও,Baruipara EDBO,7030,942,EDBO,4631,293,Mirpur,30,True
 7050,4,16,428,149,,Boholbaria EDBO,7030,942,EDBO,4633,293,Mirpur,30,True
 7051,4,16,428,149,,Chitholia EDBO,7030,942,EDBO,4635,293,Mirpur,30,True
 7052,4,16,428,149,,Dhuboil EDBO,7030,942,EDBO,4636,293,Mirpur,30,True
@@ -7058,7 +7058,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7057,4,16,427,146,পিপুলবাড়িয়া ইডিবিও,Pipulbaria EDBO,7030,942,EDBO,4677,295,Daulatpur,30,True
 7058,4,16,428,149,পুরাতন আজমপুর ইডিবিও,Puratan Azampur EDBO,7030,942,EDBO,4634,293,Mirpur,30,True
 7059,4,16,427,146,,Satarapara EDBO,7030,942,EDBO,4679,295,Daulatpur,30,True
-7060,4,16,428,149,,Chatian EDBO,7031,943,EDBO,4639,293,Mirpur,30,True
+7060,4,16,428,149,ছাতিয়ান ইডিবিও,Chatian EDBO,7031,943,EDBO,4639,293,Mirpur,30,True
 7061,4,16,423,148,,Gosami Durgapur EDBO,7031,943,EDBO,4595,290,Kushtia Sadar,30,True
 7062,4,16,428,149,হালসা ইডিবিও,Halsa EDBO,7031,943,EDBO,4641,293,Mirpur,30,True
 7063,4,16,423,148,,Khordo Ailchara EDBO,7031,943,EDBO,4596,290,Kushtia Sadar,30,True
@@ -7104,7 +7104,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7103,4,37,421,461,,Anando Bas EDBO,7100,958,EDBO,4772,301,Mujibnagar,32,True
 7104,4,37,420,394,আশরাফপুর ইডিবিও,Ashrafpur EDBO,7100,958,EDBO,4757,300,Meherpur Sadar,32,True
 7105,4,37,420,394,আজিজাবাদ ইডিবিও,Azizabad EDBO,7100,958,EDBO,4758,300,Meherpur Sadar,32,True
-7106,4,37,420,394,,Baradi EDBO,7100,958,EDBO,4763,300,Meherpur Sadar,32,True
+7106,4,37,420,394,বারাদি ইডিবিও,Baradi EDBO,7100,958,EDBO,4763,300,Meherpur Sadar,32,True
 7107,4,37,420,394,,Bilkola EDBO,7100,958,EDBO,4759,300,Meherpur Sadar,32,True
 7108,4,37,421,461,দারিয়াপুর ইডিবিও,Daria Pur EDBO,7100,958,EDBO,4770,301,Mujibnagar,32,True
 7109,4,37,420,394,গাড়াডোব ইডিবিও,Garadob EDBO,7100,958,EDBO,4760,300,Meherpur Sadar,32,True
@@ -7233,7 +7233,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7232,4,35,410,392,,Hiradanga EDBO,7300,884,EDBO,4260,268,Jhenaidah Sadar,28,True
 7233,4,35,410,392,,Holidhani EDBO,7300,884,EDBO,4261,268,Jhenaidah Sadar,28,True
 7234,4,35,410,392,,Horisonkorpur EDBO,7300,884,EDBO,4257,268,Jhenaidah Sadar,28,True
-7235,4,35,410,392,,Jhenaidah HO,7300,884,HO,4247,268,Jhenaidah Sadar,28,True
+7235,4,35,410,392,ঝিনাইদহ,Jhenaidah HO,7300,884,HO,4247,268,Jhenaidah Sadar,28,True
 7236,4,35,410,392,,Jhenaidah night TSO,7300,884,TSO,4248,268,Jhenaidah Sadar,28,True
 7237,4,35,410,392,,Kalicharanpur EDBO,7300,884,EDBO,4262,268,Jhenaidah Sadar,28,True
 7238,4,35,410,392,,Kalmonkhali EDBO,7300,884,EDBO,4263,268,Jhenaidah Sadar,28,True
@@ -7247,7 +7247,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7246,4,35,410,392,,Nogorbathan EDBO,7300,884,EDBO,4270,268,Jhenaidah Sadar,28,True
 7247,4,35,414,236,,Ochintapur EDBO,7300,884,EDBO,4314,270,Shailakupa,28,True
 7248,4,35,410,392,,Phulhori EDBO,7300,884,EDBO,4271,268,Jhenaidah Sadar,28,True
-7249,4,35,410,392,,Porahati EDBO,7300,884,EDBO,4273,268,Jhenaidah Sadar,28,True
+7249,4,35,410,392,পোড়াহাটী ইডিবিও,Porahati EDBO,7300,884,EDBO,4273,268,Jhenaidah Sadar,28,True
 7250,4,35,414,236,রামচন্দ্রপুর ইডিবিও,Ramchandrapur EDBO,7300,884,EDBO,4313,270,Shailakupa,28,True
 7251,4,35,410,392,রতনহাট ইডিবিও,Ratanhat EDBO,7300,884,EDBO,4274,268,Jhenaidah Sadar,28,True
 7252,4,35,410,392,,Robi Narikel Baria EDBO,7300,884,EDBO,4275,268,Jhenaidah Sadar,28,True
@@ -7279,7 +7279,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7278,4,35,411,234,,Alangl EDBO,7330,885,EDBO,4322,271,Kotchandpur,28,True
 7279,4,35,413,235,,Biddadhorpur EDBO,7330,885,EDBO,4340,272,Maheshpur,28,True
 7280,4,35,411,234,,Boluhor EDBO,7330,885,EDBO,4325,271,Kotchandpur,28,True
-7281,4,35,411,234,,Dora EDBO,7330,885,EDBO,4326,271,Kotchandpur,28,True
+7281,4,35,411,234,দোড়া ইডিবিও,Dora EDBO,7330,885,EDBO,4326,271,Kotchandpur,28,True
 7282,4,35,411,234,,Doyarampur EDBO,7330,885,EDBO,4327,271,Kotchandpur,28,True
 7283,4,35,411,234,গুড়পাড়া ইডিবিও,Gurpara EDBO,7330,885,EDBO,4328,271,Kotchandpur,28,True
 7284,4,35,411,234,,Harindia EDBO,7330,885,EDBO,4329,271,Kotchandpur,28,True
@@ -7371,7 +7371,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7370,4,5,380,354,বারিনগর ইডিবিও,Barinagar EDBO,7407,866,EDBO,4085,260,Jashore Sadar,27,True
 7371,4,5,380,354,চান্দুটিয়া ইডিবিও,Chandutia EDBO,7407,866,EDBO,4086,260,Jashore Sadar,27,True
 7372,4,5,380,354,চূড়ামনকাটি এসও,Churamankathi SO,7407,866,SO,4084,260,Jashore Sadar,27,True
-7373,4,5,380,354,,Dogachia EDBO,7407,866,EDBO,4087,260,Jashore Sadar,27,True
+7373,4,5,380,354,দোগাছিয়া ইডিবিও,Dogachia EDBO,7407,866,EDBO,4087,260,Jashore Sadar,27,True
 7374,4,5,380,354,খোজারহাট ইডিবিও,Khojarhat EDBO,7407,866,EDBO,4088,260,Jashore Sadar,27,True
 7375,4,5,380,354,নাটুয়াপাড়া ইডিবিও,Natuapara EDBO,7407,866,EDBO,4089,260,Jashore Sadar,27,True
 7376,4,5,380,354,রায়নগর ইডিবিও,Raynagar EDBO,7407,866,EDBO,4090,260,Jashore Sadar,27,True
@@ -7379,7 +7379,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7378,4,5,384,66,সলুয়া বাজার ইডিবিও,Shalua Bazar EDBO,7407,866,EDBO,4113,261,Chougachha,27,True
 7379,4,5,380,354,তীরেরহাট ইডিবিও,Teerer Hat EDBO,7407,866,EDBO,4092,260,Jashore Sadar,27,True
 7380,4,5,380,354,,JUST SO,7408,,SO,4093,260,Jashore Sadar,27,True
-7381,4,35,413,235,,Bathangachi EDBO,7410,863,EDBO,4342,272,Maheshpur,28,True
+7381,4,35,413,235,বাথানগাছি ইডিবিও,Bathangachi EDBO,7410,863,EDBO,4342,272,Maheshpur,28,True
 7382,4,5,384,66,চৌগাছা ইউপিও,Chougachha UPO,7410,863,UPO,4095,261,Chougachha,27,True
 7383,4,5,384,66,,Fulsara EDBO,7410,863,EDBO,4098,261,Chougachha,27,True
 7384,4,5,384,66,,Guatoli EDBO,7410,863,EDBO,4099,261,Chougachha,27,True
@@ -7518,7 +7518,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7517,4,5,387,65,ধলগ্রাম ইডিবিও,Dhalgram EDBO,7470,861,EDBO,4221,266,Bagharpara,27,True
 7518,4,5,387,65,জামদিয়া ইডিবিও,Jamdia EDBO,7470,861,EDBO,4225,266,Bagharpara,27,True
 7519,4,5,387,65,,Narikel Baria EDBO,7470,861,EDBO,4226,266,Bagharpara,27,True
-7520,4,5,387,65,,Raipur EDBO,7470,861,EDBO,4227,266,Bagharpara,27,True
+7520,4,5,387,65,রায়পুর ইডিবিও,Raipur EDBO,7470,861,EDBO,4227,266,Bagharpara,27,True
 7521,4,5,387,65,,Vitabolla EDBO,7470,861,EDBO,4228,266,Bagharpara,27,True
 7522,4,5,387,65,গৌরনগর এসও,Gouranagar SO,7471,862,SO,4230,266,Bagharpara,27,True
 7523,4,38,389,397,আগদিয়া শিমুলিয়া ইডিবিও,Agdia Shimulia EDBO,7500,967,EDBO,4796,303,Narail Sadar,33,True
@@ -7544,7 +7544,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7543,4,38,389,397,সিঙ্গাশোলপুর ইডিবিও,Shingasholpur EDBO,7500,967,EDBO,4810,303,Narail Sadar,33,True
 7544,4,38,389,397,,Shingia EDBO,7500,967,EDBO,4811,303,Narail Sadar,33,True
 7545,4,38,389,397,তুলারামপুর ইডিবিও,Tularampur EDBO,7500,967,EDBO,4812,303,Narail Sadar,33,True
-7546,4,38,389,397,,Mulia EDBO,7501,968,EDBO,4814,303,Narail Sadar,33,True
+7546,4,38,389,397,মুলিয়া ইডিবিও,Mulia EDBO,7501,968,EDBO,4814,303,Narail Sadar,33,True
 7547,4,38,389,397,রতনগঞ্জ এসও,Ratanganj SO,7501,968,SO,4813,303,Narail Sadar,33,True
 7548,4,38,391,396,আমাদা ইডিবিও,Amada EDBO,7510,963,EDBO,4822,304,Lohagara,33,True
 7549,4,38,391,396,চর বালিদিয়া ইডিবিও,Charbalidia EDBO,7510,963,EDBO,4836,304,Lohagara,33,True
@@ -7603,7 +7603,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7602,4,36,416,237,আলুকদিয়া ইডিবিও,Alukdia EDBO,7600,948,EDBO,4689,296,Magura Sadar,31,True
 7603,4,36,416,237,আমুড়িয়া ইডিবিও,Amuria EDBO,7600,948,EDBO,4690,296,Magura Sadar,31,True
 7604,4,36,418,238,,Babu Khali EDBO,7600,948,EDBO,4755,299,Mohammadpur,31,True
-7605,4,36,416,237,,Bagia EDBO,7600,948,EDBO,4691,296,Magura Sadar,31,True
+7605,4,36,416,237,বগিয়া ইডিবিও,Bagia EDBO,7600,948,EDBO,4691,296,Magura Sadar,31,True
 7606,4,36,416,237,,Bengaberull EDBO,7600,948,EDBO,4692,296,Magura Sadar,31,True
 7607,4,36,416,237,চাঁদপুর ইডিবিও,Chandpur EDBO,7600,948,EDBO,4693,296,Magura Sadar,31,True
 7608,4,36,418,238,,Charsalamotpur EDBO,7600,948,EDBO,4753,299,Mohammadpur,31,True
@@ -7663,7 +7663,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7662,4,36,418,238,পাল্লা ইডিবিও,Palla EDBO,7630,950,EDBO,4745,299,Mohammadpur,31,True
 7663,4,36,418,238,,Zhama Bazar EDBO,7630,950,EDBO,4746,299,Mohammadpur,31,True
 7664,4,36,418,238,বিনোদপুর ইডিএসও,Binodpur EDSO,7631,949,EDSO,4747,299,Mohammadpur,31,True
-7665,4,36,418,238,,Balidia EDBO,7632,951,EDBO,4749,299,Mohammadpur,31,True
+7665,4,36,418,238,বালিদিয়া ইডিবিও,Balidia EDBO,7632,951,EDBO,4749,299,Mohammadpur,31,True
 7666,4,36,416,237,,Beroil Polita EDBO,7632,951,EDBO,4705,296,Magura Sadar,31,True
 7667,4,36,416,237,গাংনী ইডিবিও,Gangni EDBO,7632,951,EDBO,4706,296,Magura Sadar,31,True
 7668,4,36,419,239,হরিতলা ইডিবিও,Haritala EDBO,7632,951,EDBO,4740,298,Shalikha,31,True
@@ -7834,7 +7834,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7833,1,7,133,356,বিল নালিয়া ইডিবিও,Bil Nalia EDBO,7841,515,EDBO,323,53,Nagarkanda,2,True
 7834,1,7,133,356,,Kathia kalibari EDBO,7841,515,EDBO,324,53,Nagarkanda,2,True
 7835,1,7,133,356,,Kazi Korial EDBO,7841,515,EDBO,325,53,Nagarkanda,2,True
-7836,1,7,133,356,,Laskardia EDBO,7841,515,EDBO,326,53,Nagarkanda,2,True
+7836,1,7,133,356,লস্করদিয়া ইডিবিও,Laskardia EDBO,7841,515,EDBO,326,53,Nagarkanda,2,True
 7837,1,7,133,356,রাহুতপাড়া ইডিবিও,Rahutpara EDBO,7841,515,EDBO,327,53,Nagarkanda,2,True
 7838,1,7,133,356,শাকরাইল ইডিবিও,Shakrail EDBO,7841,515,EDBO,328,53,Nagarkanda,2,True
 7839,1,7,133,356,তালমা এসও,Talma SO,7841,515,SO,322,53,Nagarkanda,2,True
@@ -7885,7 +7885,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 7884,1,26,143,380,,Ahmadia Aliya Madrasa EDBO,7900,607,EDBO,846,80,Madaripur Sadar,6,True
 7885,1,26,144,493,,Ameria Gopalpur EDBO,7900,607,EDBO,900,566,Dasar,6,True
 7886,1,26,144,493,,Beermohon EDBO,7900,607,EDBO,893,566,Dasar,6,True
-7887,1,26,143,380,,Chilarchar EDBO,7900,607,EDBO,842,80,Madaripur Sadar,6,True
+7887,1,26,143,380,ছিলারচর ইডিবিও,Chilarchar EDBO,7900,607,EDBO,842,80,Madaripur Sadar,6,True
 7888,1,26,144,493,,Darshona Bazar EDBO,7900,607,EDBO,901,566,Dasar,6,True
 7889,1,26,144,493,ডাসার ইডিবিও,Dasar EDBO,7900,607,EDBO,899,566,Dasar,6,True
 7890,1,26,144,493,,Dhuasar EDBO,7900,607,EDBO,894,566,Dasar,6,True
@@ -8082,8 +8082,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8081,1,26,146,379,,Khaserhat EDBO,8050,766,EDBO,904,82,Kalkini,6,True
 8082,1,32,150,220,কোদালপুর ইডিবিও,Kodalpur EDBO,8050,766,EDBO,1596,118,Gosairhat,12,True
 8083,1,32,150,220,,Kuchaipotti EDBO,8050,766,EDBO,1599,118,Gosairhat,12,True
-8084,1,32,150,220,,Machuakhali EDBO,8050,766,EDBO,1597,118,Gosairhat,12,True
-8085,1,32,150,220,,Nagerpara EDBO,8050,766,EDBO,1598,118,Gosairhat,12,True
+8084,1,32,150,220,মাছুয়াখালি ইডিবিও,Machuakhali EDBO,8050,766,EDBO,1597,118,Gosairhat,12,True
+8085,1,32,150,220,নাগের পাড়া ইডিবিও,Nagerpara EDBO,8050,766,EDBO,1598,118,Gosairhat,12,True
 8086,1,32,150,220,,Samontosar EDBO,8050,766,EDBO,1600,118,Gosairhat,12,True
 8087,1,26,146,379,স্নানঘাটা ইডিবিও,Snanghata EDBO,8050,766,EDBO,905,82,Kalkini,6,True
 8088,1,24,77,376,,Bedgram EDBO,8100,545,EDBO,550,62,Gopalganj Sadar,4,True
@@ -8107,7 +8107,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8106,1,24,77,376,সিলনা ইডিবিও,Silna EDBO,8100,545,EDBO,566,62,Gopalganj Sadar,4,True
 8107,1,24,77,376,ভেড়ারহাট ইডিবিও,Verarhat EDBO,8100,545,EDBO,567,62,Gopalganj Sadar,4,True
 8108,1,24,77,376,,Vojergati EDBO,8100,545,EDBO,568,62,Gopalganj Sadar,4,True
-8109,1,24,81,189,,Hatiara EDBO,8101,546,EDBO,642,65,Kashiani,4,True
+8109,1,24,81,189,হাতিয়াড়া ইডিবিও,Hatiara EDBO,8101,546,EDBO,642,65,Kashiani,4,True
 8110,1,24,81,189,,Jotkura Ghonapara EDBO,8101,546,EDBO,643,65,Kashiani,4,True
 8111,1,24,81,189,নিজামকান্দি ইডিবিও,Nizamkandi EDBO,8101,546,EDBO,644,65,Kashiani,4,True
 8112,1,24,81,189,উলপুর এসও,Ulpur SO,8101,546,SO,641,65,Kashiani,4,True
@@ -8245,7 +8245,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8244,5,11,552,117,,Dohorpara EDBO,8200,21,EDBO,7231,437,Uzirpur,48,True
 8245,5,63,593,442,,Gogon EDBO,8200,21,EDBO,7507,451,Jhalokathi Sadar,50,True
 8246,5,11,,114,,Gonopara EDBO,8200,21,EDBO,7100,434,Barishal Sadar,48,True
-8247,5,11,552,117,,Guthia EDBO,8200,21,EDBO,7230,437,Uzirpur,48,True
+8247,5,11,552,117,গুঠিয়া ইডিবিও,Guthia EDBO,8200,21,EDBO,7230,437,Uzirpur,48,True
 8248,5,11,,114,,Harinafulia EDBO,8200,21,EDBO,7097,434,Barishal Sadar,48,True
 8249,5,11,,114,,Hijoltola EDBO,8200,21,EDBO,7095,434,Barishal Sadar,48,True
 8250,5,11,,114,হোগলা ইডিবিও,Hogla EDBO,8200,21,EDBO,7096,434,Barishal Sadar,48,True
@@ -8279,7 +8279,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8278,5,11,557,110,মাধবপাশা ইডিএসও,Madhabpasha EDSO,8213,15,EDSO,7185,436,Babuganj,48,True
 8279,5,11,554,10,হোসনাবাদ ইডিবিও,Hosnabad EDBO,8214,18,EDBO,7239,438,Gouranadi,48,True
 8280,5,11,,114,ইসলামপুর ইডিবিও,Islampur EDBO,8214,18,EDBO,7120,434,Barishal Sadar,48,True
-8281,5,11,,114,,Jahapur EDBO,8214,18,EDBO,7121,434,Barishal Sadar,48,True
+8281,5,11,,114,চর জাহাপুর ইডিবিও,Jahapur EDBO,8214,18,EDBO,7121,434,Barishal Sadar,48,True
 8282,5,11,557,110,ঠাকুর মল্লিক এসও,Thakur Mallik SO,8214,18,SO,7186,436,Babuganj,48,True
 8283,5,11,554,10,,Nizam Uddin College EDSO,8215,16,EDSO,7238,438,Gouranadi,48,True
 8284,5,11,557,110,,Ballakhali EDBO,8216,13,EDBO,7198,436,Babuganj,48,True
@@ -8357,7 +8357,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8356,5,11,554,10,,Shahjira EDBO,8233,28,EDBO,7257,438,Gouranadi,48,True
 8357,5,11,554,10,,Sharikol EDBO,8233,28,EDBO,7258,438,Gouranadi,48,True
 8358,5,11,552,117,,Sholok EDBO,8233,28,EDBO,7228,437,Uzirpur,48,True
-8359,5,11,551,109,,Agailzhara UPO,8240,9,UPO,7260,439,Agailzhara,48,True
+8359,5,11,551,109,আগৈলঝাড়া ইউপিও,Agailzhara UPO,8240,9,UPO,7260,439,Agailzhara,48,True
 8360,5,11,551,109,,Asker EDBO,8240,9,EDBO,7261,439,Agailzhara,48,True
 8361,5,11,551,109,বারোপাইকা ইডিবিও,Baropaika EDBO,8240,9,EDBO,7263,439,Agailzhara,48,True
 8362,5,11,551,109,,Joberpar EDBO,8240,9,EDBO,7262,439,Agailzhara,48,True
@@ -8380,7 +8380,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8379,5,11,558,116,,Chithirhat EDBO,8250,39,EDBO,7287,440,Muladi,48,True
 8380,5,11,558,116,,Dharmoganj EDBO,8250,39,EDBO,7288,440,Muladi,48,True
 8381,5,11,558,116,,Dumurtola EDBO,8250,39,EDBO,7289,440,Muladi,48,True
-8382,5,11,558,116,,Gachua EDBO,8250,39,EDBO,7281,440,Muladi,48,True
+8382,5,11,558,116,গাছুয়া ইডিবিও,Gachua EDBO,8250,39,EDBO,7281,440,Muladi,48,True
 8383,5,11,558,116,,Hesamuddin EDBO,8250,39,EDBO,7290,440,Muladi,48,True
 8384,5,11,558,116,জালালাবাদ ইডিবিও,Jalalabad EDBO,8250,39,EDBO,7291,440,Muladi,48,True
 8385,5,11,559,115,কাদিরাবাদ ইডিবিও,Kadirabad EDBO,8250,39,EDBO,7339,442,Mahendiganj,48,True
@@ -8405,12 +8405,12 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8404,5,11,559,115,,Lota EDBO,8260,19,EDBO,7338,442,Mahendiganj,48,True
 8405,5,11,560,113,,Mollar hat EDBO,8260,19,EDBO,7305,441,Hizla,48,True
 8406,5,11,560,113,,Badortuni EDBO,8261,20,EDBO,7310,441,Hizla,48,True
-8407,5,11,560,113,,Guabaria EDBO,8261,20,EDBO,7311,441,Hizla,48,True
+8407,5,11,560,113,গুয়াবাড়িয়া ইডিবিও,Guabaria EDBO,8261,20,EDBO,7311,441,Hizla,48,True
 8408,5,11,560,113,হরিনাথপুর ইডিবিও,Harinathpur EDBO,8261,20,EDBO,7308,441,Hizla,48,True
 8409,5,11,560,113,,Kowriabandor EDBO,8261,20,EDBO,7309,441,Hizla,48,True
-8410,5,11,560,113,,Memania EDBO,8261,20,EDBO,7307,441,Hizla,48,True
+8410,5,11,560,113,মেমানিয়া ইডিবিও,Memania EDBO,8261,20,EDBO,7307,441,Hizla,48,True
 8411,5,11,560,113,,Osman Manjil SO,8261,20,SO,7306,441,Hizla,48,True
-8412,5,11,560,113,,Barajalia EDBO,8270,34,EDBO,7312,441,Hizla,48,True
+8412,5,11,560,113,বড়জালিয়া ইডিবিও,Barajalia EDBO,8270,34,EDBO,7312,441,Hizla,48,True
 8413,5,11,559,115,,Chandpur EDBO,8270,34,EDBO,7317,442,Mahendiganj,48,True
 8414,5,11,559,115,চর হোগলা ইডিবিও,Charhogla EDBO,8270,34,EDBO,7319,442,Mahendiganj,48,True
 8415,5,11,559,115,,Charlota EDBO,8270,34,EDBO,7318,442,Mahendiganj,48,True
@@ -8468,7 +8468,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8467,5,11,555,111,,Shadish EDBO,8284,41,EDBO,7179,435,Bakerganj,48,True
 8468,5,11,555,111,,Bamonikathi EDBO,8285,,EDBO,7131,435,Bakerganj,48,True
 8469,5,11,,114,চন্দ্রমোহন ইডিবিও,Chandramohan EDBO,8285,,EDBO,7123,434,Barishal Sadar,48,True
-8470,5,11,555,111,,Darial EDBO,8285,,EDBO,7132,435,Bakerganj,48,True
+8470,5,11,555,111,দাড়িয়াল ইডিবিও,Darial EDBO,8285,,EDBO,7132,435,Bakerganj,48,True
 8471,5,11,555,111,কালেঙ্গা ইডিবিও,Kalenga EDBO,8285,,EDBO,7133,435,Bakerganj,48,True
 8472,5,11,555,111,,Kamerkhali EDBO,8285,,EDBO,7130,435,Bakerganj,48,True
 8473,5,11,555,111,,Kazlakathi SO,8285,,SO,7129,435,Bakerganj,48,True
@@ -8547,7 +8547,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8546,5,62,576,331,কাশীগঞ্জ ইডিবিও,Kashiganj EDBO,8320,52,EDBO,7405,446,Borhanuddin,49,True
 8547,5,62,572,335,,Khaserhat EDBO,8320,52,EDBO,7463,449,Tojumoddin,49,True
 8548,5,62,576,331,,Kunjerhat EDBO,8320,52,EDBO,7397,446,Borhanuddin,49,True
-8549,5,62,576,331,,Manika EDBO,8320,52,EDBO,7400,446,Borhanuddin,49,True
+8549,5,62,576,331,চরমানিকা ইডিবিও,Manika EDBO,8320,52,EDBO,7400,446,Borhanuddin,49,True
 8550,5,62,576,331,,Munsirhat EDBO,8320,52,EDBO,7406,446,Borhanuddin,49,True
 8551,5,62,576,331,উত্তর বাটামারা ইডিবিও,North Batamara EDBO,8320,52,EDBO,7404,446,Borhanuddin,49,True
 8552,5,62,576,331,,North Joypur EDBO,8320,52,EDBO,7408,446,Borhanuddin,49,True
@@ -8616,13 +8616,13 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8615,5,63,593,442,,Jhalokathi Bar TSO,8400,66,TSO,7472,451,Jhalokathi Sadar,50,True
 8616,5,63,593,442,,Jhalokathi HO,8400,66,HO,7471,451,Jhalokathi Sadar,50,True
 8617,5,63,593,442,,Jhalokathi Night TSO,8400,66,TSO,7473,451,Jhalokathi Sadar,50,True
-8618,5,63,593,442,,Keora EDBO,8400,66,EDBO,7482,451,Jhalokathi Sadar,50,True
+8618,5,63,593,442,কেওড়া ইডিবিও,Keora EDBO,8400,66,EDBO,7482,451,Jhalokathi Sadar,50,True
 8619,5,63,593,442,,Kirtipasha EDBO,8400,66,EDBO,7475,451,Jhalokathi Sadar,50,True
 8620,5,63,596,337,নিজামিয়া ইডিবিও,Nizamia EDBO,8400,66,EDBO,7524,452,Rajapur,50,True
 8621,5,63,593,442,,North kistakathi EDBO,8400,66,EDBO,7479,451,Jhalokathi Sadar,50,True
 8622,5,63,596,337,,Palot EDBO,8400,66,EDBO,7525,452,Rajapur,50,True
 8623,5,63,593,442,,Pingre EDBO,8400,66,EDBO,7483,451,Jhalokathi Sadar,50,True
-8624,5,63,595,336,,Ponabalia EDBO,8400,66,EDBO,7551,453,Nalchhiti,50,True
+8624,5,63,595,336,পোনাবালিয়া ইডিবিও,Ponabalia EDBO,8400,66,EDBO,7551,453,Nalchhiti,50,True
 8625,5,63,593,442,,Protab EDBO,8400,66,EDBO,7474,451,Jhalokathi Sadar,50,True
 8626,5,63,593,442,রুনসী ইডিবিও,Runshi EDBO,8400,66,EDBO,7484,451,Jhalokathi Sadar,50,True
 8627,5,63,593,442,,Sarengol EDBO,8400,66,EDBO,7485,451,Jhalokathi Sadar,50,True
@@ -8708,7 +8708,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8707,5,61,585,329,,Goriabunia EDBO,8432,71,EDBO,7092,433,Betagi,47,True
 8708,5,11,555,111,কাফিলা ইডিবিও,Kafila EDBO,8432,71,EDBO,7139,435,Bakerganj,48,True
 8709,5,11,555,111,মহেশপুর ইডিবিও,Moheshpur EDBO,8432,71,EDBO,7137,435,Bakerganj,48,True
-8710,5,11,555,111,,Niamatee SO,8432,71,SO,7136,435,Bakerganj,48,True
+8710,5,11,555,111,নিয়ামতি,Niamatee SO,8432,71,SO,7136,435,Bakerganj,48,True
 8711,5,61,585,329,,Polli Mongol EDBO,8432,71,EDBO,7093,433,Betagi,47,True
 8712,5,63,594,453,,Poschim Chitki EDBO,8432,71,EDBO,7575,454,Kathalia,50,True
 8713,5,11,555,111,,Talgachia EDBO,8432,71,EDBO,7140,435,Bakerganj,48,True
@@ -8736,10 +8736,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8735,5,64,591,338,দারুলহুদা ইডিবিও,Darulhuda EDBO,8502,110,EDBO,7881,469,Bhandaria,52,True
 8736,5,64,588,467,,Ghoserhat EDBO,8502,110,EDBO,7789,464,Indurkani,52,True
 8737,5,64,588,467,,Horinagazipur EDBO,8502,110,EDBO,7790,464,Indurkani,52,True
-8738,5,64,588,467,,Indurkani EDBO,8502,110,EDBO,7787,464,Indurkani,52,True
+8738,5,64,588,467,ইন্দুরকানী ইডিবিও,Indurkani EDBO,8502,110,EDBO,7787,464,Indurkani,52,True
 8739,5,64,588,467,কালিবাড়ি হাট ইডিবিও,Kalibari hat EDBO,8502,110,EDBO,7791,464,Indurkani,52,True
 8740,5,64,588,467,পাড়েরহাট এসও,Parerhat SO,8502,110,SO,7785,464,Indurkani,52,True
-8741,5,64,588,467,,Pattashi EDBO,8502,110,EDBO,7792,464,Indurkani,52,True
+8741,5,64,588,467,পত্তাশি ইডিবিও,Pattashi EDBO,8502,110,EDBO,7792,464,Indurkani,52,True
 8742,5,64,588,467,,Saidkhali EDBO,8502,110,EDBO,7793,464,Indurkani,52,True
 8743,5,64,587,339,,Airon EDBO,8510,98,EDBO,7804,465,Kaukhali,52,True
 8744,5,64,587,339,,Amrajhuri EDBO,8510,98,EDBO,7797,465,Kaukhali,52,True
@@ -8825,7 +8825,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8824,5,63,596,337,কানুদাসকাঠি ইডিএসও,Kanudashkathi EDSO,8551,95,EDSO,7522,452,Rajapur,50,True
 8825,5,64,591,338,,Dhowa EDSO,8552,94,EDSO,7876,469,Bhandaria,52,True
 8826,5,64,592,,,Algipatakata EDBO,8560,103,EDBO,7883,470,Mathbaria,52,True
-8827,5,64,592,,,Amragachia EDBO,8560,103,EDBO,7886,470,Mathbaria,52,True
+8827,5,64,592,,আমড়াগাছিয়া ইডিবিও,Amragachia EDBO,8560,103,EDBO,7886,470,Mathbaria,52,True
 8828,5,64,592,,,Baromachua EDBO,8560,103,EDBO,7884,470,Mathbaria,52,True
 8829,5,64,592,,,Boroharzi EDBO,8560,103,EDBO,7887,470,Mathbaria,52,True
 8830,5,64,592,,,Chirukhali EDBO,8560,103,EDBO,7888,470,Mathbaria,52,True
@@ -8858,9 +8858,9 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8857,5,18,561,163,,Baitosh Market EDSO,8600,88,EDSO,7585,455,Patuakhali sadar,51,True
 8858,5,18,561,163,,Barobari EDBO,8600,88,EDBO,7587,455,Patuakhali sadar,51,True
 8859,5,18,561,163,,Barobighai EDBO,8600,88,EDBO,7588,455,Patuakhali sadar,51,True
-8860,5,18,561,163,,Bhuria EDBO,8600,88,EDBO,7589,455,Patuakhali sadar,51,True
+8860,5,18,561,163,ভুরিয়া ইডিবিও,Bhuria EDBO,8600,88,EDBO,7589,455,Patuakhali sadar,51,True
 8861,5,18,561,163,,Bohal Gaccia EDSO,8600,88,EDSO,7584,455,Patuakhali sadar,51,True
-8862,5,18,563,164,,Chonkhola EDBO,8600,88,EDBO,7735,460,Galachipa,51,True
+8862,5,18,563,164,ছোনখোলা ইডিবিও,Chonkhola EDBO,8600,88,EDBO,7735,460,Galachipa,51,True
 8863,5,18,561,163,,Chwddobhuria EDBO,8600,88,EDBO,7605,455,Patuakhali sadar,51,True
 8864,5,18,561,163,,D.Chandu khali EDBO,8600,88,EDBO,7591,455,Patuakhali sadar,51,True
 8865,5,18,561,163,,Dhorandhi EDBO,8600,88,EDBO,7590,455,Patuakhali sadar,51,True
@@ -8869,7 +8869,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8868,5,18,561,163,,Islampur gumanishing EDBO,8600,88,EDBO,7604,455,Patuakhali sadar,51,True
 8869,5,18,561,163,,Itbaria EDBO,8600,88,EDBO,7593,455,Patuakhali sadar,51,True
 8870,5,18,561,163,জৈনকাঠী ইডিবিও,Jainkathi EDBO,8600,88,EDBO,7602,455,Patuakhali sadar,51,True
-8871,5,18,561,163,,Khalishakhali EDBO,8600,88,EDBO,7603,455,Patuakhali sadar,51,True
+8871,5,18,561,163,খলিশাখালী ইডিবিও,Khalishakhali EDBO,8600,88,EDBO,7603,455,Patuakhali sadar,51,True
 8872,5,18,561,163,,Khankae Siddikia EDSO,8600,88,EDSO,7583,455,Patuakhali sadar,51,True
 8873,5,18,563,164,খারিজ জমা ইডিবিও,Kharijjama EDBO,8600,88,EDBO,7733,460,Galachipa,51,True
 8874,5,18,561,163,খাটাশিয়া বাজার ইডিবিও,Khatashia Bazar EDBO,8600,88,EDBO,7606,455,Patuakhali sadar,51,True
@@ -8882,7 +8882,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8881,5,18,561,163,,Nondi para EDBO,8600,88,EDBO,7596,455,Patuakhali sadar,51,True
 8882,5,18,561,163,,Patuakhali Collage EDSO,8600,88,EDSO,7582,455,Patuakhali sadar,51,True
 8883,5,18,561,163,,Patuakhali Collectorate TSO,8600,88,TSO,7580,455,Patuakhali sadar,51,True
-8884,5,18,561,163,,Patuakhali HO,8600,88,HO,7579,455,Patuakhali sadar,51,True
+8884,5,18,561,163,পটুয়াখালী,Patuakhali HO,8600,88,HO,7579,455,Patuakhali sadar,51,True
 8885,5,18,561,163,,Patuakhali Night EDSO,8600,88,EDSO,7581,455,Patuakhali sadar,51,True
 8886,5,18,561,163,পুকুরজানা ইডিবিও,Pukurjana EDBO,8600,88,EDBO,7597,455,Patuakhali sadar,51,True
 8887,5,18,561,163,সাইচাবুনিয়া ইডিবিও,Saichabunia EDBO,8600,88,EDBO,7607,455,Patuakhali sadar,51,True
@@ -8906,10 +8906,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8905,5,61,585,329,রহিমাবাদ ইডিএসও,Rahimabad EDSO,8603,89,EDSO,7086,433,Betagi,47,True
 8906,5,61,585,329,,Anarjalisha EDBO,8610,90,EDBO,7087,433,Betagi,47,True
 8907,5,18,568,162,,Asoruddin Hat EDBO,8610,90,EDBO,7628,457,Mirzaganj,51,True
-8908,5,61,585,329,,chopkhali EDBO,8610,90,EDBO,7088,433,Betagi,47,True
+8908,5,61,585,329,ছোপখালি ইডিবিও,chopkhali EDBO,8610,90,EDBO,7088,433,Betagi,47,True
 8909,5,18,561,163,ছোট বিঘাই ইডিবিও,Choto Bighai EDBO,8610,90,EDBO,7610,455,Patuakhali sadar,51,True
 8910,5,61,585,329,,Dakhin Hopkhali EDBO,8610,90,EDBO,7089,433,Betagi,47,True
-8911,5,18,568,162,,Dakhin Kalagachia EDBO,8610,90,EDBO,7629,457,Mirzaganj,51,True
+8911,5,18,568,162,দক্ষিণ কলাগাছিয়া ইডিবিও,Dakhin Kalagachia EDBO,8610,90,EDBO,7629,457,Mirzaganj,51,True
 8912,5,18,568,162,দেউলী ইডিবিও,Deuly EDBO,8610,90,EDBO,7630,457,Mirzaganj,51,True
 8913,5,18,568,162,গাবুয়া ইডিবিও,Gabua EDBO,8610,90,EDBO,7631,457,Mirzaganj,51,True
 8914,5,18,568,162,গাজীপুরা স্কুল ইডিবিও,Gazipura School EDBO,8610,90,EDBO,7632,457,Mirzaganj,51,True
@@ -8957,10 +8957,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8956,5,18,566,159,,Nagarerhat EDBO,8621,76,EDBO,7666,458,Bauphal,51,True
 8957,5,18,566,159,,Sabupura EDBO,8621,76,EDBO,7667,458,Bauphal,51,True
 8958,5,18,566,159,পশ্চিম ঝিলনা ইডিবিও,West Jhilna EDBO,8621,76,EDBO,7668,458,Bauphal,51,True
-8959,5,18,566,159,,Amirabad EDBO,8622,78,EDBO,7672,458,Bauphal,51,True
+8959,5,18,566,159,আমীরাবাদ ইডিবিও,Amirabad EDBO,8622,78,EDBO,7672,458,Bauphal,51,True
 8960,5,18,566,159,আয়লা হাই স্কুল ইডিবিও,Ayla High School EDBO,8622,78,EDBO,7673,458,Bauphal,51,True
 8961,5,18,566,159,বীরপাশা এসও,Birpasha SO,8622,78,SO,7670,458,Bauphal,51,True
-8962,5,18,566,159,,Chatrakanda EDBO,8622,78,EDBO,7674,458,Bauphal,51,True
+8962,5,18,566,159,ছত্রকান্দা ইডিবিও,Chatrakanda EDBO,8622,78,EDBO,7674,458,Bauphal,51,True
 8963,5,18,566,159,,Dipasha EDBO,8622,78,EDBO,7675,458,Bauphal,51,True
 8964,5,18,566,159,কাছিপাড়া ইডিবিও,kachipara EDBO,8622,78,EDBO,7681,458,Bauphal,51,True
 8965,5,18,566,159,কনকদিয়া ইডিবিও,Kanakdia EDBO,8622,78,EDBO,7671,458,Bauphal,51,True
@@ -8971,7 +8971,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8970,5,18,566,159,সিংহেরা কাঠী ইডিবিও,Shinghera Kathi EDBO,8622,78,EDBO,7680,458,Bauphal,51,True
 8971,5,18,566,159,বাজেমহল ইডিবিও,Bajemahal EDBO,8623,80,EDBO,7693,458,Bauphal,51,True
 8972,5,11,555,111,ভাতশালা ইডিবিও,Bhatshala EDBO,8623,80,EDBO,7143,435,Bakerganj,48,True
-8973,5,18,566,159,,Chitka EDBO,8623,80,EDBO,7683,458,Bauphal,51,True
+8973,5,18,566,159,ছিটকা ইডিবিও,Chitka EDBO,8623,80,EDBO,7683,458,Bauphal,51,True
 8974,5,18,566,159,ধুলিয়া বন্দর ইডিবিও,Dhulia Bandar EDBO,8623,80,EDBO,7684,458,Bauphal,51,True
 8975,5,11,555,111,দুর্গাপাশা ইডিবিও,Durgapasha EDBO,8623,80,EDBO,7144,435,Bakerganj,48,True
 8976,5,18,566,159,,Gulbag Senior Madrasa EDBO,8623,80,EDBO,7686,458,Bauphal,51,True
@@ -8988,7 +8988,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 8987,5,11,555,111,,Ragunaththe Zanater hat EDBO,8623,80,EDBO,7142,435,Bakerganj,48,True
 8988,5,11,555,111,জিরাইল হাট ইডিবিও,Zirail Hat EDBO,8623,80,EDBO,7147,435,Bakerganj,48,True
 8989,5,18,566,159,,Barodalima EDBO,8624,79,EDBO,7695,458,Bauphal,51,True
-8990,5,18,566,159,,Dashpara EDBO,8624,79,EDBO,7698,458,Bauphal,51,True
+8990,5,18,566,159,দাসপাড়া ইডিবিও,Dashpara EDBO,8624,79,EDBO,7698,458,Bauphal,51,True
 8991,5,18,566,159,কালাইয়া এসও,Kalaia SO,8624,79,SO,7694,458,Bauphal,51,True
 8992,5,18,566,159,,Korpurkathi EDBO,8624,79,EDBO,7696,458,Bauphal,51,True
 8993,5,18,566,159,উত্তর শৌলা ইডিবিও,Uttar Shaula EDBO,8624,79,EDBO,7697,458,Bauphal,51,True
@@ -9007,7 +9007,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9006,5,18,569,484,,Barobaisdia EDBO,8640,82,EDBO,7740,461,Rangabali,51,True
 9007,5,18,563,164,বোয়ালিয়া মাদ্রাসা ইডিবিও,Boalia Madrasa EDBO,8640,82,EDBO,7732,460,Galachipa,51,True
 9008,5,61,581,39,,Chalitabunla EDBO,8640,82,EDBO,7011,429,Amtali,47,True
-9009,5,18,569,484,,Char Montaj EDBO,8640,82,EDBO,7739,461,Rangabali,51,True
+9009,5,18,569,484,চর মোন্তাজ,Char Montaj EDBO,8640,82,EDBO,7739,461,Rangabali,51,True
 9010,5,18,563,164,,Charagachti EDBO,8640,82,EDBO,7724,460,Galachipa,51,True
 9011,5,18,563,164,,Charbiswas EDBO,8640,82,EDBO,7725,460,Galachipa,51,True
 9012,5,18,563,164,চর চন্দ্রাইল ইডিবিও,Charchandrail EDBO,8640,82,EDBO,7731,460,Galachipa,51,True
@@ -9132,7 +9132,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9131,5,61,583,330,,Bujrukpur EDBO,8720,8,EDBO,7028,431,Patharghata,47,True
 9132,5,61,583,330,চরদুয়ানী ইডিবিও,Charduani EDBO,8720,8,EDBO,7029,431,Patharghata,47,True
 9133,5,61,583,330,,Choto Tengra EDBO,8720,8,EDBO,7030,431,Patharghata,47,True
-9134,5,61,583,330,,Ghutabacha EDBO,8720,8,EDBO,7032,431,Patharghata,47,True
+9134,5,61,583,330,ঘুটাবাছা ইডিবিও,Ghutabacha EDBO,8720,8,EDBO,7032,431,Patharghata,47,True
 9135,5,61,583,330,জ্ঞানপাড়া ইডিবিও,Gyanpara EDBO,8720,8,EDBO,7031,431,Patharghata,47,True
 9136,5,61,583,330,হাড়িটানা ইডিবিও,Haritana EDBO,8720,8,EDBO,7033,431,Patharghata,47,True
 9137,5,61,583,330,হাতেমপুর ইডিবিও,Hatempur EDBO,8720,8,EDBO,7034,431,Patharghata,47,True
@@ -9142,7 +9142,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9141,5,61,583,330,,Kamarerhat EDBO,8720,8,EDBO,7041,431,Patharghata,47,True
 9142,5,61,583,330,,Karamjatala EDBO,8720,8,EDBO,7038,431,Patharghata,47,True
 9143,5,61,583,330,,Munshirhat Kalibari EDBO,8720,8,EDBO,7039,431,Patharghata,47,True
-9144,5,61,580,440,,Nishanbaria EDBO,8720,8,EDBO,6992,428,Barguna Sadar,47,True
+9144,5,61,580,440,নিশানবাড়িয়া ইডিবিও,Nishanbaria EDBO,8720,8,EDBO,6992,428,Barguna Sadar,47,True
 9145,5,61,583,330,পাথরঘাটা ইউপিও,Patharghata UPO,8720,8,UPO,7026,431,Patharghata,47,True
 9146,5,61,583,330,,Poschim Taluker Charduani EDBO,8720,8,EDBO,7040,431,Patharghata,47,True
 9147,5,61,583,330,,Borhan Mahal EDBO,8721,7,EDBO,7051,431,Patharghata,47,True
@@ -9181,7 +9181,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9180,5,61,585,329,কিসমত ছোট মোকামিয়া ইডিবিও,Kismat Choto Mokamia EDBO,8740,5,EDBO,7072,433,Betagi,47,True
 9181,5,61,585,329,মোকামিয়া ইডিবিও,Mokamia EDBO,8740,5,EDBO,7073,433,Betagi,47,True
 9182,5,61,585,329,দক্ষিণ বেতাগী ইডিবিও,South Betagi EDBO,8740,5,EDBO,7074,433,Betagi,47,True
-9183,5,63,594,453,,Talgachia EDBO,8740,5,EDBO,7577,454,Kathalia,50,True
+9183,5,63,594,453,তালগাছিয়া ইডিবিও,Talgachia EDBO,8740,5,EDBO,7577,454,Kathalia,50,True
 9184,5,61,585,329,,Darul Ulum EDSO,8741,6,EDSO,7075,433,Betagi,47,True
 9185,4,15,377,454,আড়ংঘাটা ইডিবিও,Aranghata EDBO,9000,910,EDBO,4499,285,Digalia,29,True
 9186,4,15,365,,,BDR Camp EDSO,9000,910,EDSO,4386,275,Khalishpur,29,True
@@ -9210,7 +9210,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9209,4,15,363,,,KDSB TSO,9100,909,TSO,4374,274,Khulna Kotwali,29,True
 9210,4,15,363,,খুলনা বাজার নাইট টিএসও,Khulna Bazar Night TSO,9100,909,TSO,4372,274,Khulna Kotwali,29,True
 9211,4,15,363,,খুলনা বাজার টিএসও,Khulna Bazar TSO,9100,909,TSO,4371,274,Khulna Kotwali,29,True
-9212,4,15,363,,,Khulna City HO,9100,909,HO,4368,274,Khulna Kotwali,29,True
+9212,4,15,363,,খুলনা,Khulna City HO,9100,909,HO,4368,274,Khulna Kotwali,29,True
 9213,4,15,363,,খুলনা কোর্ট টিএসও,Khulna Court TSO,9100,909,TSO,4370,274,Khulna Kotwali,29,True
 9214,4,15,363,,খুলনা জিপিও নাইট টিএসও,Khulna GPO Night TSO,9100,909,TSO,4373,274,Khulna Kotwali,29,True
 9215,4,15,363,,,Koylaghata TSO,9100,909,TSO,4369,274,Khulna Kotwali,29,True
@@ -9303,10 +9303,10 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9302,4,15,374,139,শাহ্ পুর এসও,Shahpur SO,9253,927,SO,4451,282,Dumuria,29,True
 9303,4,15,378,141,,Alokdwip EDBO,9260,894,EDBO,4527,286,Paikgachha,29,True
 9304,4,15,372,370,,Baroaria Bazar EDBO,9260,894,EDBO,4532,287,Batiaghata,29,True
-9305,4,15,372,370,,Batiaghata UPO,9260,894,UPO,4528,287,Batiaghata,29,True
+9305,4,15,372,370,বটিয়াঘাটা ইউপিও,Batiaghata UPO,9260,894,UPO,4528,287,Batiaghata,29,True
 9306,4,15,372,370,বয়ারভাঙ্গা ইডিবিও,BayarBhanga EDBO,9260,894,EDBO,4531,287,Batiaghata,29,True
 9307,4,15,372,370,বিরাট ইডিবিও,Birat EDBO,9260,894,EDBO,4533,287,Batiaghata,29,True
-9308,4,15,372,370,,Chaygharia EDBO,9260,894,EDBO,4535,287,Batiaghata,29,True
+9308,4,15,372,370,ছয়ঘরিয়া ইডিবিও,Chaygharia EDBO,9260,894,EDBO,4535,287,Batiaghata,29,True
 9309,4,15,372,370,গাড়িয়ারডাঙ্গা ইডিবিও,Gariardanga EDBO,9260,894,EDBO,4536,287,Batiaghata,29,True
 9310,4,15,372,370,,Halia EDBO,9260,894,EDBO,4538,287,Batiaghata,29,True
 9311,4,15,372,370,জলমা ইডিবিও,Jalma EDBO,9260,894,EDBO,4534,287,Batiaghata,29,True
@@ -9377,8 +9377,8 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9376,4,15,373,140,হাতিয়ারডাঙ্গা ইডিবিও,Hatiardanga EDBO,9290,916,EDBO,4411,281,Koyra,29,True
 9377,4,15,373,140,জোড়শিং ইডিবিও,Jorshing EDBO,9290,916,EDBO,4408,281,Koyra,29,True
 9378,4,39,403,241,খাজরা ইডিবিও,Khazra EDBO,9290,916,EDBO,5062,312,Ashashuni,34,True
-9379,4,15,373,140,,Koyra EDBO,9290,916,EDBO,4409,281,Koyra,29,True
-9380,4,15,373,140,,Koyra UPO,9290,916,UPO,4404,281,Koyra,29,True
+9379,4,15,373,140,কয়রা ইডিবিও,Koyra EDBO,9290,916,EDBO,4409,281,Koyra,29,True
+9380,4,15,373,140,কয়রা ইউপিও,Koyra UPO,9290,916,UPO,4404,281,Koyra,29,True
 9381,4,15,373,140,মহেশ্বরীপুর ইডিবিও,Maheshwaripur EDBO,9290,916,EDBO,4415,281,Koyra,29,True
 9382,4,15,373,140,,Moharajpur EDBO,9290,916,EDBO,4405,281,Koyra,29,True
 9383,4,15,373,140,সরিষামুট ইডিবিও,Sarishamuth EDBO,9290,916,EDBO,4414,281,Koyra,29,True
@@ -9402,7 +9402,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9401,4,33,393,229,,K.Gotapara EDBO,9300,827,EDBO,3792,247,Bagerhat Sadar,25,True
 9402,4,33,393,229,,Kamar Gati Depara EDBO,9300,827,EDBO,3780,247,Bagerhat Sadar,25,True
 9403,4,33,393,229,কান্দাপাড়া ইডিবিও,Kandapara EDBO,9300,827,EDBO,3791,247,Bagerhat Sadar,25,True
-9404,4,33,393,229,,Karapara EDBO,9300,827,EDBO,3786,247,Bagerhat Sadar,25,True
+9404,4,33,393,229,কাড়াপাড়া ইডিবিও,Karapara EDBO,9300,827,EDBO,3786,247,Bagerhat Sadar,25,True
 9405,4,33,393,229,কাশিমপুর বাজার ইডিবিও,Kashimpur Bazar EDBO,9300,827,EDBO,3784,247,Bagerhat Sadar,25,True
 9406,4,33,395,222,খালিশপুর ইডিবিও,Khalishpur EDBO,9300,827,EDBO,3834,248,Chitalmari,25,True
 9407,4,33,393,229,,Khanjahan Ali Dargah EDBO,9300,827,EDBO,3788,247,Bagerhat Sadar,25,True
@@ -9424,23 +9424,23 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9423,4,33,394,224,,Fultalahat EDBO,9310,837,EDBO,3872,251,Kachua,25,True
 9424,4,33,394,224,গোপালপুর ইডিবিও,Gopalpur EDBO,9310,837,EDBO,3873,251,Kachua,25,True
 9425,4,33,394,224,কচুয়া ইউপিও,Kachua UPO,9310,837,UPO,3870,251,Kachua,25,True
-9426,4,33,394,224,,Maghia EDBO,9310,837,EDBO,3874,251,Kachua,25,True
+9426,4,33,394,224,মঘিয়া ইডিবিও,Maghia EDBO,9310,837,EDBO,3874,251,Kachua,25,True
 9427,4,33,394,224,টেংরাখালী ইডিবিও,Tangrakhali EDBO,9310,837,EDBO,3875,251,Kachua,25,True
 9428,4,33,394,224,বাঁধাল বাজার ইডিবিও,Bandhal Bazar EDBO,9311,838,EDBO,3878,251,Kachua,25,True
 9429,4,33,398,449,বৌলপুর ইডিবিও,Boulpur EDBO,9311,838,EDBO,3974,255,Morrelganj,25,True
 9430,4,33,398,449,চক কুমারিয়াজোলা ইডিবিও,Chak kumaria Jola EDBO,9311,838,EDBO,3986,255,Morrelganj,25,True
 9431,4,33,394,224,চর কাঠি ইডিবিও,Charkati EDBO,9311,838,EDBO,3879,251,Kachua,25,True
-9432,4,33,398,449,,Chingrakhali EDBO,9311,838,EDBO,3977,255,Morrelganj,25,True
+9432,4,33,398,449,চিংড়াখালী ইডিবিও,Chingrakhali EDBO,9311,838,EDBO,3977,255,Morrelganj,25,True
 9433,4,33,398,449,,Daibaggyahati EDBO,9311,838,EDBO,3980,255,Morrelganj,25,True
-9434,4,33,398,449,,Devraj EDBO,9311,838,EDBO,3987,255,Morrelganj,25,True
+9434,4,33,398,449,দেবরাজ ইডিবিও,Devraj EDBO,9311,838,EDBO,3987,255,Morrelganj,25,True
 9435,4,33,398,449,ঢেপুয়ারপাড় ইডিবিও,Dhepuarpar EDBO,9311,838,EDBO,3978,255,Morrelganj,25,True
 9436,4,33,398,449,,Dhuligati EDBO,9311,838,EDBO,3979,255,Morrelganj,25,True
 9437,4,33,398,449,হাবিবুল্লাহ আবাদ ইডিবিও,Habibullah Abad EDBO,9311,838,EDBO,3984,255,Morrelganj,25,True
 9438,4,33,398,449,,Hermahat EDBO,9311,838,EDBO,3985,255,Morrelganj,25,True
 9439,4,33,394,224,কচুবুনিয়া ইডিবিও,Kachubunia EDBO,9311,838,EDBO,3883,251,Kachua,25,True
 9440,4,33,394,224,কাঠালতলা ইডিবিও,Kathaltala EDBO,9311,838,EDBO,3880,251,Kachua,25,True
-9441,4,33,398,449,,Kumarkhali EDBO,9311,838,EDBO,3973,255,Morrelganj,25,True
-9442,4,33,398,449,,Malamgacha EDBO,9311,838,EDBO,3982,255,Morrelganj,25,True
+9441,4,33,398,449,কুমারখালী ইডিবিও,Kumarkhali EDBO,9311,838,EDBO,3973,255,Morrelganj,25,True
+9442,4,33,398,449,মালমগাছা ইডিবিও,Malamgacha EDBO,9311,838,EDBO,3982,255,Morrelganj,25,True
 9443,4,33,394,224,মসনী ইডিবিও,Masni EDBO,9311,838,EDBO,3881,251,Kachua,25,True
 9444,4,33,398,449,,Polerhat EDBO,9311,838,EDBO,3981,255,Morrelganj,25,True
 9445,4,33,394,224,সাংদিয়া ইডিবিও,Sangdia EDBO,9311,838,EDBO,3882,251,Kachua,25,True
@@ -9450,7 +9450,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9449,4,33,394,224,শোলারকোলা এসও,Solarkola SO,9311,838,SO,3877,251,Kachua,25,True
 9450,4,33,398,449,আমতলী বাজার ইডিবিও,Amtali Bazar EDBO,9320,845,EDBO,3951,255,Morrelganj,25,True
 9451,4,33,398,449,,Badshahmiarhat EDBO,9320,845,EDBO,3948,255,Morrelganj,25,True
-9452,4,33,398,449,,Baharbunia EDBO,9320,845,EDBO,3952,255,Morrelganj,25,True
+9452,4,33,398,449,বহরবুনিয়া ইডিবিও,Baharbunia EDBO,9320,845,EDBO,3952,255,Morrelganj,25,True
 9453,4,33,398,449,,Baro Hoglabunia EDBO,9320,845,EDBO,3953,255,Morrelganj,25,True
 9454,4,33,398,449,বিশারিঘাটা ইডিবিও,Bisharighata EDBO,9320,845,EDBO,3954,255,Morrelganj,25,True
 9455,4,33,398,449,চালিতাবুনিয়া ইডিবিও,Chalitabunia EDBO,9320,845,EDBO,3955,255,Morrelganj,25,True
@@ -9470,7 +9470,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9469,4,33,398,449,,PC Baroikhali EDBO,9320,845,EDBO,3946,255,Morrelganj,25,True
 9470,4,33,398,449,,Putikhali EDBO,9320,845,EDBO,3963,255,Morrelganj,25,True
 9471,4,33,398,449,সানকিডাঙ্গা ইডিবিও,Sankivanga EDBO,9320,845,EDBO,3964,255,Morrelganj,25,True
-9472,4,33,398,449,,Shonakhali EDBO,9320,845,EDBO,3942,255,Morrelganj,25,True
+9472,4,33,398,449,সোনাখালী ইডিবিও,Shonakhali EDBO,9320,845,EDBO,3942,255,Morrelganj,25,True
 9473,4,33,398,449,,Sutalari EDBO,9320,845,EDBO,3965,255,Morrelganj,25,True
 9474,4,33,398,449,,Tetulbarihat EDBO,9320,845,EDBO,3950,255,Morrelganj,25,True
 9475,4,33,398,449,,Zomaddarpara EDBO,9320,845,EDBO,3966,255,Morrelganj,25,True
@@ -9505,7 +9505,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9504,4,33,400,227,কালেখারবেড় ইডিবিও,Kalekharber EDBO,9340,850,EDBO,3907,252,Rampal,25,True
 9505,4,33,400,227,খেজুরমহাল ইডিবিও,Khejur Mahal EDBO,9340,850,EDBO,3904,252,Rampal,25,True
 9506,4,33,400,227,কুমলাই ইডিবিও,Kumlai EDBO,9340,850,EDBO,3905,252,Rampal,25,True
-9507,4,33,400,227,,Perikhali EDBO,9340,850,EDBO,3887,252,Rampal,25,True
+9507,4,33,400,227,পেড়িখালী ইডিবিও,Perikhali EDBO,9340,850,EDBO,3887,252,Rampal,25,True
 9508,4,33,400,227,পিপুলবুনিয়া ইডিবিও,Pipulbunia EDBO,9340,850,EDBO,3892,252,Rampal,25,True
 9509,4,33,400,227,রামপাল ইউপিও,Rampal UPO,9340,850,UPO,3885,252,Rampal,25,True
 9510,4,33,400,227,সানবান্দা ইডিবিও,Sanbandha EDBO,9340,850,EDBO,3897,252,Rampal,25,True
@@ -9527,7 +9527,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9526,4,33,397,226,,Ghoperhat EDBO,9350,830,EDBO,3936,254,Mongla,25,True
 9527,4,33,397,226,,Haldibunia EDBO,9350,830,EDBO,3932,254,Mongla,25,True
 9528,4,15,371,138,কৈলাশগঞ্জ ইডিবিও,Kailashganj EDBO,9350,830,EDBO,4482,284,Dacope,29,True
-9529,4,15,371,138,,Laudov EDBO,9350,830,EDBO,4483,284,Dacope,29,True
+9529,4,15,371,138,লাউডোব ইডিবিও,Laudov EDBO,9350,830,EDBO,4483,284,Dacope,29,True
 9530,4,33,397,226,মিঠাখালী ইডিবিও,Mithakhali EDBO,9350,830,EDBO,3926,254,Mongla,25,True
 9531,4,33,397,226,মোংলা ইউপিও,Mongla UPO,9350,830,UPO,3925,254,Mongla,25,True
 9532,4,33,397,226,,Sahebermeth EDBO,9350,830,EDBO,3927,254,Mongla,25,True
@@ -9550,7 +9550,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9549,4,33,395,222,,Shailadah EDBO,9360,833,EDBO,3823,248,Chitalmari,25,True
 9550,4,33,395,222,শিবপুর ইডিবিও,Shibpur EDBO,9360,833,EDBO,3824,248,Chitalmari,25,True
 9551,4,33,395,222,,Taker Bazar EDBO,9360,833,EDBO,3826,248,Chitalmari,25,True
-9552,4,33,395,222,,Umajuri EDBO,9360,833,EDBO,3819,248,Chitalmari,25,True
+9552,4,33,395,222,উমাজুরী ইডিবিও,Umajuri EDBO,9360,833,EDBO,3819,248,Chitalmari,25,True
 9553,4,33,395,222,বড়বাড়িয়া এসও,Barabaria SO,9361,832,SO,3831,248,Chitalmari,25,True
 9554,4,33,393,229,আফরা ইডিবিও,Afra EDBO,9370,835,EDBO,3809,247,Bagerhat Sadar,25,True
 9555,4,33,396,223,আট্টাকা ইডিবিও,Attaka EDBO,9370,835,EDBO,3839,249,Fakirhat,25,True
@@ -9578,7 +9578,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9577,4,33,396,223,,Shahauliabag EDBO,9370,835,EDBO,3843,249,Fakirhat,25,True
 9578,4,33,396,223,,Shatshaia EDBO,9370,835,EDBO,3836,249,Fakirhat,25,True
 9579,4,33,396,223,ষাটতলা ইডিবিও,Shattala EDBO,9370,835,EDBO,3846,249,Fakirhat,25,True
-9580,4,33,396,223,,Shubhadia EDBO,9370,835,EDBO,3845,249,Fakirhat,25,True
+9580,4,33,396,223,শুভদিয়া ইডিবিও,Shubhadia EDBO,9370,835,EDBO,3845,249,Fakirhat,25,True
 9581,4,33,396,223,সিংগাতি ইডিবিও,Singgati EDBO,9370,835,EDBO,3842,249,Fakirhat,25,True
 9582,4,33,396,223,,Town Nawapara EDBO,9370,835,EDBO,3849,249,Fakirhat,25,True
 9583,4,33,393,229,উৎকুল ইডিবিও,Utkul EDBO,9370,835,EDBO,3806,247,Bagerhat Sadar,25,True
@@ -9602,7 +9602,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9601,4,39,402,398,আগরদাড়ী ইডিবিও,Agardari EDBO,9400,991,EDBO,4888,306,Satkhira,34,True
 9602,4,39,402,398,আগরদাড়ী মাদ্রাসা ইডিবিও,Agardari Madrasah EDBO,9400,991,EDBO,4895,306,Satkhira,34,True
 9603,4,39,402,398,আখড়াখোলা ইডিবিও,Akhrakhola EDBO,9400,991,EDBO,4889,306,Satkhira,34,True
-9604,4,39,402,398,,Alipur EDBO,9400,991,EDBO,4885,306,Satkhira,34,True
+9604,4,39,402,398,আলিপুর ইডিবিও,Alipur EDBO,9400,991,EDBO,4885,306,Satkhira,34,True
 9605,4,39,402,398,আড়ুয়াখালি মাদ্রাসা ইডিবিও,Aruakhali Madrasah EDBO,9400,991,EDBO,4896,306,Satkhira,34,True
 9606,4,39,402,398,বাবুলিয়া ইডিবিও,Babulia EDBO,9400,991,EDBO,4897,306,Satkhira,34,True
 9607,4,39,403,241,,Badortala EDBO,9400,991,EDBO,5067,312,Ashashuni,34,True
@@ -9686,7 +9686,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9685,4,39,406,245,রাজাপুর ইডিবিও,Rajapur EDBO,9420,993,EDBO,4930,307,Tala,34,True
 9686,4,39,406,245,শিরাশুনি ইডিবিও,Shirashuni EDBO,9420,993,EDBO,4925,307,Tala,34,True
 9687,4,39,406,245,,Sujon Saha EDBO,9420,993,EDBO,4918,307,Tala,34,True
-9688,4,39,406,245,,Sukdevpur EDBO,9420,993,EDBO,4919,307,Tala,34,True
+9688,4,39,406,245,সুকদেবপুর ইডিবিও,Sukdevpur EDBO,9420,993,EDBO,4919,307,Tala,34,True
 9689,4,39,406,245,সুভাষিণী ইডিবিও,Suvashini EDBO,9420,993,EDBO,4913,307,Tala,34,True
 9690,4,39,406,245,তালা ইউপিও,Tala UPO,9420,993,UPO,4912,307,Tala,34,True
 9691,4,39,406,245,বাহাদুরপুর ইডিবিও,Bahadurpur EDBO,9421,992,EDBO,4936,307,Tala,34,True
@@ -9700,7 +9700,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9699,4,39,406,245,,Sarulia Kashipur EDBO,9421,992,EDBO,4934,307,Tala,34,True
 9700,4,39,406,245,সেনেরগাতি ইডিবিও,Senergati EDBO,9421,992,EDBO,4940,307,Tala,34,True
 9701,4,39,406,245,টিকারামপুর ইডিবিও,Tikarampur EDBO,9421,992,EDBO,4941,307,Tala,34,True
-9702,4,39,407,242,,Devhata UPO,9430,971,UPO,4943,308,Devhata,34,True
+9702,4,39,407,242,দেবহাটা ইউপিও,Devhata UPO,9430,971,UPO,4943,308,Devhata,34,True
 9703,4,39,405,,,Khanzia EDBO,9430,971,EDBO,5000,310,Kaliganj,34,True
 9704,4,39,407,242,টাউন শ্রীপুর ইডিবিও,Town Shripur EDBO,9430,971,EDBO,4944,308,Devhata,34,True
 9705,4,39,407,242,ভাতশালা ইডিবিও,Vatshala EDBO,9430,971,EDBO,4945,308,Devhata,34,True
@@ -9711,7 +9711,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9710,4,39,405,,বিষ্ণুপুর ইডিবিও,BishnuPur EDBO,9440,979,EDBO,4974,310,Kaliganj,34,True
 9711,4,39,405,,দক্ষিণ শ্রীপুর ইডিবিও,Dakkhin Shripur EDBO,9440,979,EDBO,4977,310,Kaliganj,34,True
 9712,4,39,405,,ফতেপুর ইডিবিও,Fatepur EDBO,9440,979,EDBO,4986,310,Kaliganj,34,True
-9713,4,39,405,,,Gobindakati EDBO,9440,979,EDBO,4984,310,Kaliganj,34,True
+9713,4,39,405,,গোবিন্দকাটী ইডিবিও,Gobindakati EDBO,9440,979,EDBO,4984,310,Kaliganj,34,True
 9714,4,39,405,,,Jahurnagar EDBO,9440,979,EDBO,4983,310,Kaliganj,34,True
 9715,4,39,405,,কালিগঞ্জ বাজার ইডিবিও,Kaliganj Bazar EDBO,9440,979,EDBO,4990,310,Kaliganj,34,True
 9716,4,39,405,,,Kaliganj UPO,9440,979,UPO,4973,310,Kaliganj,34,True
@@ -9742,7 +9742,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9741,4,39,409,24,,Hawalvangi EDBO,9450,985,EDBO,5018,311,Shyamnagar,34,True
 9742,4,39,409,24,হেঞ্চি ইডিবিও,Henchi EDBO,9450,985,EDBO,5028,311,Shyamnagar,34,True
 9743,4,39,409,24,যতীন্দ্রনগর ইডিবিও,Jatindranagar EDBO,9450,985,EDBO,5025,311,Shyamnagar,34,True
-9744,4,39,409,24,,Jelekhali EDBO,9450,985,EDBO,5027,311,Shyamnagar,34,True
+9744,4,39,409,24,জেলেখালী ইডিবিও,Jelekhali EDBO,9450,985,EDBO,5027,311,Shyamnagar,34,True
 9745,4,39,409,24,ঝাঁপা ইডিবিও,Jhanpa EDBO,9450,985,EDBO,5004,311,Shyamnagar,34,True
 9746,4,39,409,24,কদমতলা ইডিবিও,Kadamtala EDBO,9450,985,EDBO,5022,311,Shyamnagar,34,True
 9747,4,39,409,24,কলবাড়ি ইডিবিও,Kalbari EDBO,9450,985,EDBO,5026,311,Shyamnagar,34,True
@@ -9763,7 +9763,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 9762,4,39,409,24,,Vurulia EDBO,9450,985,EDBO,5017,311,Shyamnagar,34,True
 9763,4,39,409,24,,Nurnagar EDSO,9451,987,EDSO,5032,311,Shyamnagar,34,True
 9764,4,39,409,24,,Nawabeki EDSO,9452,986,EDSO,5033,311,Shyamnagar,34,True
-9765,4,39,409,24,,Burigoalini EDSO,9453,982,EDSO,5034,311,Shyamnagar,34,True
+9765,4,39,409,24,বুড়িগোয়ালিনী ইডিএসও,Burigoalini EDSO,9453,982,EDSO,5034,311,Shyamnagar,34,True
 9766,4,39,409,24,গাবুরা ইডিএসও,Gabura EDSO,9454,983,EDSO,5035,311,Shyamnagar,34,True
 9767,4,39,409,24,হরিনগর এসও,Harinagar SO,9455,984,SO,5036,311,Shyamnagar,34,True
 9768,4,39,403,241,আনুলিয়া ইডিবিও,Anulia EDBO,9460,969,EDBO,5039,312,Ashashuni,34,True

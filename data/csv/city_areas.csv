@@ -26,10 +26,10 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 25,5,Bhatikhana Uttar-Purba-3,,,1006505100004034026,22.72434479,90.37787546,Ward No. 04,004,Barishal Sadar Thana,51,Amanatganj (Part)*,034,026,365,1526,728,798,0,কোতোয়ালী থানা
 26,5,Purba Town School,পূর্ব টাউন স্কুল,,1006505100004034184,22.7111792,90.37459745,Ward No. 04,004,Barishal Sadar Thana,51,Amanatganj (Part)*,034,184,220,917,458,459,0,কোতোয়ালী থানা
 27,5,Swa Road Natun Bakla,,,1006505100004034217,22.71225441,90.37534185,Ward No. 04,004,Barishal Sadar Thana,51,Amanatganj (Part)*,034,217,166,697,337,360,0,কোতোয়ালী থানা
-28,5,Ulanghuni City,,,1006505100004793210,22.72980189,90.37565873,Ward No. 04,004,Barishal Sadar Thana,51,Ulanghuni*,793,210,311,1343,646,697,0,কোতোয়ালী থানা
+28,5,Ulanghuni City,চর উলানঘুনি,,1006505100004793210,22.72980189,90.37565873,Ward No. 04,004,Barishal Sadar Thana,51,Ulanghuni*,793,210,311,1343,646,697,0,কোতোয়ালী থানা
 29,5,Uttar Amanatganj Rokeya Azim Road,,,1006505100004034239,22.72508869,90.37455527,Ward No. 04,004,Barishal Sadar Thana,51,Amanatganj (Part)*,034,239,469,1802,949,853,0,কোতোয়ালী থানা
 30,5,Uttar Amanatganj Uttar,,,1006505100004034240,22.72698075,90.37766999,Ward No. 04,004,Barishal Sadar Thana,51,Amanatganj (Part)*,034,240,172,646,342,304,0,কোতোয়ালী থানা
-31,5,Char Badna City,,,1006505100005118030,22.70726315,90.38374672,Ward No. 05,005,Barishal Sadar Thana,51,Char Badna (Part)*,118,030,598,2318,1176,1142,0,কোতোয়ালী থানা
+31,5,Char Badna City,চর বদনা,,1006505100005118030,22.70726315,90.38374672,Ward No. 05,005,Barishal Sadar Thana,51,Char Badna (Part)*,118,030,598,2318,1176,1142,0,কোতোয়ালী থানা
 32,5,Char Upen Dakkhin Palashpur,,,1006505100005034038,22.71058321,90.37926142,Ward No. 05,005,Barishal Sadar Thana,51,Amanatganj (Part)*,034,038,429,1760,897,863,0,কোতোয়ালী থানা
 33,5,Char Upen Palashpur Guchchhagram-1,,,1006505100005118031,22.70952868,90.38011222,Ward No. 05,005,Barishal Sadar Thana,51,Char Badna (Part)*,118,031,192,756,395,361,0,কোতোয়ালী থানা
 34,5,Char Upen Palashpur Guchchhagram-2,,,1006505100005118032,22.71183495,90.38098171,Ward No. 05,005,Barishal Sadar Thana,51,Char Badna (Part)*,118,032,239,934,469,465,0,কোতোয়ালী থানা
@@ -315,8 +315,8 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 314,1,Khulshi Khamarbari,খুলশী খামারবাড়ি,,2015164300008409216,22.36618161,91.80568357,Ward No. 08 (Part),008,Khulshi Thana,43,Khulshi*,409,216,1565,6879,3543,3335,1,খুলশী থানা
 315,1,Khulshi R/A,খুলশী আর/এ,,2015164300008409224,22.36400991,91.81393692,Ward No. 08 (Part),008,Khulshi Thana,43,Khulshi*,409,224,958,3625,1742,1883,0,খুলশী থানা
 316,1,Maijpara,মাইজপাড়া,,2015165700008600248,22.37385616,91.81690869,Ward No. 08 (Part),008,Panchlaish Thana,57,Purba Nasirabad (Part)*,600,248,522,1910,990,920,0,পাঁচলাইশ থানা
-317,1,Muradpur (Part-1),,,2015165700008482248,22.3653568,91.82920336,Ward No. 08 (Part),008,Panchlaish Thana,57,Muradpur*,482,248,4219,19438,9570,9868,0,পাঁচলাইশ থানা
-318,1,Muradpur (Part-2),,,2015165700008482249,22.37089327,91.83174747,Ward No. 08 (Part),008,Panchlaish Thana,57,Muradpur*,482,249,1927,8297,4633,3664,0,পাঁচলাইশ থানা
+317,1,Muradpur (Part-1),মুরাদপুর,,2015165700008482248,22.3653568,91.82920336,Ward No. 08 (Part),008,Panchlaish Thana,57,Muradpur*,482,248,4219,19438,9570,9868,0,পাঁচলাইশ থানা
+318,1,Muradpur (Part-2),মুরাদপুর,,2015165700008482249,22.37089327,91.83174747,Ward No. 08 (Part),008,Panchlaish Thana,57,Muradpur*,482,249,1927,8297,4633,3664,0,পাঁচলাইশ থানা
 319,1,Nasirabad Industrial Area,নাছিরাবাদ শিল্প এলাকা,,2015165700008600268,22.37708415,91.81635362,Ward No. 08 (Part),008,Panchlaish Thana,57,Purba Nasirabad (Part)*,600,268,1238,4664,2540,2112,12,পাঁচলাইশ থানা
 320,1,Polytechnical,,,2015164300008600308,22.36913501,91.8119825,Ward No. 08 (Part),008,Khulshi Thana,43,Purba Nasirabad (Part)*,600,308,2312,9032,4897,4134,1,খুলশী থানা
 321,1,Rahmannagar,রহমাননগর,,2015165700008600348,22.37343457,91.82085814,Ward No. 08 (Part),008,Panchlaish Thana,57,Purba Nasirabad (Part)*,600,348,1688,6783,3684,3099,0,পাঁচলাইশ থানা
@@ -325,7 +325,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 324,1,Tulatali,তুলাতলি,,2015164300008600388,22.36769009,91.81644156,Ward No. 08 (Part),008,Khulshi Thana,43,Purba Nasirabad (Part)*,600,388,1704,6527,3476,3048,3,খুলশী থানা
 325,1,Zakir Hossain Road,,,2015164300008600508,22.36355319,91.81918122,Ward No. 08 (Part),008,Khulshi Thana,43,Purba Nasirabad (Part)*,600,508,5501,21327,11473,9850,4,খুলশী থানা
 326,1,Abdul Ali Nagar (Jolapara),,,2015160200009783041,22.36002612,91.78529969,Ward No. 09,009,Akbarshah Thana,02,Uttar Pahartali (Part)*,783,041,3061,12727,6755,5972,0,আকবর শাহ থানা
-327,1,Akbar Shah,,,2015160200009448053,22.36484657,91.79184551,Ward No. 09,009,Akbarshah Thana,02,Lot 9 Pahartali*,448,053,2406,9804,4827,4977,0,আকবর শাহ থানা
+327,1,Akbar Shah,আকবর শাহ,,2015160200009448053,22.36484657,91.79184551,Ward No. 09,009,Akbarshah Thana,02,Lot 9 Pahartali*,448,053,2406,9804,4827,4977,0,আকবর শাহ থানা
 328,1,Eagle Star Textile Mills,,,2015160200009783088,22.37605674,91.78542978,Ward No. 09,009,Akbarshah Thana,02,Uttar Pahartali (Part)*,783,088,130,566,306,260,0,আকবর শাহ থানা
 329,1,Foys Lake,,,2015160200009448108,22.37772601,91.79227725,Ward No. 09,009,Akbarshah Thana,02,Lot 9 Pahartali*,448,108,1743,6918,3621,3297,0,আকবর শাহ থানা
 330,1,Kaibalyadham,,,2015160200009783208,22.36438204,91.78631888,Ward No. 09,009,Akbarshah Thana,02,Uttar Pahartali (Part)*,783,208,1850,6835,3367,3468,0,আকবর শাহ থানা
@@ -497,7 +497,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 496,1,Andarkilla,,,2015164100032038057,22.33809532,91.8360017,Ward No. 32,032,Kotwali Thana,41,Andarkilla*,038,057,6105,30077,20945,9125,7,কোতোয়ালী থানা
 497,1,Andarkilla,,,2015164100032706057,22.33303196,91.83947355,Ward No. 32,032,Kotwali Thana,41,Suja Katgar (Part)*,706,057,105,450,255,195,0,কোতোয়ালী থানা
 498,1,Firingi Bazar,ফিরিঙ্গি বাজার,,2015167700033261108,22.32358307,91.83530967,Ward No. 33,033,Sadarghat Thana,77,Guri Bazar*,261,108,515,2090,1082,1008,0,সদরঘাট থানা
-499,1,Firingibazar,,,2015164100033224108,22.32713843,91.83799677,Ward No. 33,033,Kotwali Thana,41,Firingibazar*,224,108,6085,26318,13485,12833,0,কোতোয়ালী থানা
+499,1,Firingibazar,ফিরিঙ্গি বাজার,,2015164100033224108,22.32713843,91.83799677,Ward No. 33,033,Kotwali Thana,41,Firingibazar*,224,108,6085,26318,13485,12833,0,কোতোয়ালী থানা
 500,1,Patharghata,পাথরঘাটা,,2015164100034706308,22.32709777,91.84406581,Ward No. 34,034,Kotwali Thana,41,Suja Katgar (Part)*,706,308,1456,6127,3082,3045,0,কোতোয়ালী থানা
 501,1,Patharghata(Part),পাথরঘাটা,,2015164100034593308,22.33357698,91.84329145,Ward No. 34,034,Kotwali Thana,41,Patharghata (Part)*,593,308,6258,26520,13549,12971,0,কোতোয়ালী থানা
 502,1,Asadganj,,,2015164100035593064,22.33672443,91.84448599,Ward No. 35,035,Kotwali Thana,41,Patharghata (Part)*,593,064,805,2946,1704,1242,0,কোতোয়ালী থানা
@@ -588,7 +588,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 587,6,Kazipara,কাজীপাড়া,,2019503300020433110,23.42654654,91.18161929,Ward No. 20,020,Sadar Dakkhin Thana,33,Kazipara*,433,110,604,2499,1208,1291,0,কুমিল্লা সদর দক্ষিণ থানা
 588,6,Lakkhinagar,লক্ষ্মীনগর,,2019503300020470120,23.42625379,91.19493039,Ward No. 20,020,Sadar Dakkhin Thana,33,Lakkhinagar*,470,120,215,982,469,513,0,কুমিল্লা সদর দক্ষিণ থানা
 589,6,Unaisar,,,2019503300020815210,23.43828538,91.18201187,Ward No. 20,020,Sadar Dakkhin Thana,33,Unaisar*,815,210,3198,11271,6044,5225,2,কুমিল্লা সদর দক্ষিণ থানা
-590,6,Ashrafpur,,,2019503300021028010,23.44055767,91.17771006,Ward No. 21,021,Sadar Dakkhin Thana,33,Ashrafpur*,028,010,4729,19367,9627,9740,0,কুমিল্লা সদর দক্ষিণ থানা
+590,6,Ashrafpur,আশ্রাফপুর,,2019503300021028010,23.44055767,91.17771006,Ward No. 21,021,Sadar Dakkhin Thana,33,Ashrafpur*,028,010,4729,19367,9627,9740,0,কুমিল্লা সদর দক্ষিণ থানা
 591,6,Jangalia,জাঙ্গালিয়া,,2019503300021382100,23.43463254,91.16969519,Ward No. 21,021,Sadar Dakkhin Thana,33,Jangalia*,382,100,375,1594,832,762,0,কুমিল্লা সদর দক্ষিণ থানা
 592,6,Ramnagar,রামনগর,,2019503300021688180,23.43119606,91.1756099,Ward No. 21,021,Sadar Dakkhin Thana,33,Ramnagar*,688,180,397,1661,821,840,0,কুমিল্লা সদর দক্ষিণ থানা
 593,6,Shaktala,শাকতলা,,2019503300021724190,23.44415628,91.17030279,Ward No. 21,021,Sadar Dakkhin Thana,33,Shaktala*,724,190,2935,12407,6135,6267,5,কুমিল্লা সদর দক্ষিণ থানা
@@ -704,7 +704,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 703,8,Estern Housing,,,3026257000006888212,23.82557882,90.35021256,Ward No. 06 (Part),006,Rupnagar Thana,70,Gran Chatbari*,888,212,4777,17683,9250,8433,0,রূপনগর থানা
 704,8,Extention Pallabi,,,3026256400006784088,23.82273554,90.35890549,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,088,2506,10025,5277,4748,0,পল্লবী থানা
 705,8,Milkvita,,,3026256400006784248,23.82024383,90.36183218,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,248,656,2260,1249,1011,0,পল্লবী থানা
-706,8,Pallabi (Uttardakkhin),,,3026256400006784316,23.82625998,90.36197891,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,316,6956,27233,14108,13125,0,পল্লবী থানা
+706,8,Pallabi (Uttardakkhin),পল্লবী,,3026256400006784316,23.82625998,90.36197891,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,316,6956,27233,14108,13125,0,পল্লবী থানা
 707,8,Rupnagar Tinshed,,,3026257000006150348,23.82168361,90.35574424,Ward No. 06 (Part),006,Rupnagar Thana,70,Duaripara*,150,348,5320,17260,9143,8113,4,রূপনগর থানা
 708,8,Section-06 Block-C,,,3026256400006784368,23.81286719,90.36541681,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,368,3715,14125,7271,6854,0,পল্লবী থানা
 709,8,Section-6 Block-D,,,3026256400006784504,23.81225568,90.36255577,Ward No. 06 (Part),006,Pallabi Thana,64,Uttar Senpara (Part)*,784,504,4300,15608,8482,7126,0,পল্লবী থানা
@@ -763,7 +763,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 762,8,Shah Ali Nagar Housing,শাহ আলী নগর হাউজিং,,3026257400008075440,23.8000596,90.34697664,Ward No. 08,008,Shah Ali Thana,74,Bishil (Part)*,075,440,416,1607,824,783,0,শাহ আলী থানা
 763,8,Shantikunja Bohumukhi Samiti,,,3026257400008784009,23.80636702,90.35118737,Ward No. 08,008,Shah Ali Thana,74,Uttar Senpara (Part)*,784,009,83,332,165,167,0,শাহ আলী থানা
 764,8,Shinepukur Residential Area,,,3026257400008075448,23.80805829,90.34873147,Ward No. 08,008,Shah Ali Thana,74,Bishil (Part)*,075,448,273,1130,541,589,0,শাহ আলী থানা
-765,8,Turag City,,,3026257400008075308,23.80195314,90.34574446,Ward No. 08,008,Shah Ali Thana,74,Bishil (Part)*,075,308,1808,7573,3988,3585,0,শাহ আলী থানা
+765,8,Turag City,তুরাগ,,3026257400008075308,23.80195314,90.34574446,Ward No. 08,008,Shah Ali Thana,74,Bishil (Part)*,075,308,1808,7573,3988,3585,0,শাহ আলী থানা
 766,8,Anandanagar,আনন্দনগর,,3026251100009037057,23.7878612,90.3425659,Ward No. 09,009,Darussalam Thana,11,Anandanagar*,037,057,1744,6951,3681,3270,0,দারুস সালাম থানা
 767,8,Bagbari,বাগবাড়ি,,3026251100009478028,23.78459413,90.34184691,Ward No. 09,009,Darussalam Thana,11,Mirpur (Part)*,478,028,2898,11311,6331,4977,3,দারুস সালাম থানা
 768,8,Bardhanbari,,,3026251100009590028,23.79177457,90.34443225,Ward No. 09,009,Darussalam Thana,11,Pashchim Kandar*,590,028,1799,7324,3710,3614,0,দারুস সালাম থানা
@@ -775,7 +775,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 774,8,Jahurabad,,,3026251100009368196,23.79485305,90.34369264,Ward No. 09,009,Darussalam Thana,11,Jahurabad*,368,196,1888,7010,3644,3366,0,দারুস সালাম থানা
 775,8,Kotbari,কোটবাড়ি,,3026251100009478208,23.78495431,90.33814251,Ward No. 09,009,Darussalam Thana,11,Mirpur (Part)*,478,208,1886,7201,4216,2985,0,দারুস সালাম থানা
 776,8,Mirpur Bazar,মিরপুর বাজার,,3026251100009478248,23.78730382,90.33962394,Ward No. 09,009,Darussalam Thana,11,Mirpur (Part)*,478,248,1286,5073,2881,2192,0,দারুস সালাম থানা
-777,8,Darussalam,,,3026251100010074068,23.78000354,90.35434033,Ward No. 10,010,Darussalam Thana,11,Bara Sayek (Part)*,074,068,6629,21353,11519,9834,0,দারুস সালাম থানা
+777,8,Darussalam,দারুস সালাম,,3026251100010074068,23.78000354,90.35434033,Ward No. 10,010,Darussalam Thana,11,Bara Sayek (Part)*,074,068,6629,21353,11519,9834,0,দারুস সালাম থানা
 778,8,Eastern Housing Project-1,,,3026251100010076088,23.7772296,90.35756462,Ward No. 10,010,Darussalam Thana,11,Bishil (Part)*,076,088,116,381,209,172,0,দারুস সালাম থানা
 779,8,Eastern Housing Project-2,,,3026251100010076096,23.77782491,90.35829408,Ward No. 10,010,Darussalam Thana,11,Bishil (Part)*,076,096,294,987,532,455,0,দারুস সালাম থানা
 780,8,First Colony,,,3026251100010516108,23.78676218,90.34767067,Ward No. 10,010,Darussalam Thana,11,Nandarbag*,516,108,5754,20617,11001,9616,0,দারুস সালাম থানা
@@ -785,8 +785,8 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 784,8,Third Colony,,,3026251100010075388,23.78835714,90.34512143,Ward No. 10,010,Darussalam Thana,11,Basupara*,075,388,5855,20576,10501,10075,0,দারুস সালাম থানা
 785,8,Dakkhin Kalyanpur,দক্ষিণ চাঁচড়া কল্যাণপুর,,3026254800011074068,23.7777707,90.3600934,Ward No. 11,011,Mirpur Thana,48,Bara Sayek (Part)*,074,068,558,2514,1141,1373,0,মিরপুর থানা
 786,8,Dakkhin Paikpara,দক্ষিণ পাইকপাড়া,,3026254800011595068,23.78555759,90.36288969,Ward No. 11,011,Mirpur Thana,48,Paikpara (Part)*,595,068,7389,28189,14972,13216,1,মিরপুর থানা
-787,8,Kalyanpur-1,,,3026254800011074208,23.78132105,90.3622839,Ward No. 11,011,Mirpur Thana,48,Bara Sayek (Part)*,074,208,8070,31163,17162,14001,0,মিরপুর থানা
-788,8,Kalyanpur-2,,,3026254800011074209,23.78239639,90.35814137,Ward No. 11,011,Mirpur Thana,48,Bara Sayek (Part)*,074,209,4815,17392,9130,8262,0,মিরপুর থানা
+787,8,Kalyanpur-1,কল্যাণপুর,,3026254800011074208,23.78132105,90.3622839,Ward No. 11,011,Mirpur Thana,48,Bara Sayek (Part)*,074,208,8070,31163,17162,14001,0,মিরপুর থানা
+788,8,Kalyanpur-2,কল্যাণপুর,,3026254800011074209,23.78239639,90.35814137,Ward No. 11,011,Mirpur Thana,48,Bara Sayek (Part)*,074,209,4815,17392,9130,8262,0,মিরপুর থানা
 789,8,Madhya Paikpara,মধ্য পাইকপাড়া,,3026254800011595248,23.78990458,90.35938421,Ward No. 11,011,Mirpur Thana,48,Paikpara (Part)*,595,248,7707,28224,14900,13324,0,মিরপুর থানা
 790,8,Paikpara,পাইকপাড়া,,3026254800011595308,23.78707909,90.3566802,Ward No. 11,011,Mirpur Thana,48,Paikpara (Part)*,595,308,2224,7403,3911,3492,0,মিরপুর থানা
 791,8,Ahammadnagar,আহম্মদনগর,,3026254800012595049,23.79373231,90.35910345,Ward No. 12 (Part),012,Mirpur Thana,48,Paikpara (Part)*,595,049,13554,51527,27066,24461,0,মিরপুর থানা
@@ -974,7 +974,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 973,8,Manipuripara,মণিপুরীপাড়া,,3026258000027744248,23.76157558,90.38635107,Ward No. 27,027,Shere Bangla Nagar Thana,80,Tejturi Bazar (Part)*,744,248,3544,14726,7663,7063,0,শেরে বাংলা নগর থানা
 974,8,Pashchim Razabazar,,,3026258000027668308,23.75594566,90.38244838,Ward No. 27,027,Shere Bangla Nagar Thana,80,Razabazar*,668,308,5044,20391,11482,8909,0,শেরে বাংলা নগর থানা
 975,8,Purba Razabazar,,,3026258000027668316,23.75534494,90.38687424,Ward No. 27,027,Shere Bangla Nagar Thana,80,Razabazar*,668,316,6512,25079,13539,11540,0,শেরে বাংলা নগর থানা
-976,8,Shere Bangla Nagar,,,3026258000027706368,23.76738374,90.37651749,Ward No. 27,027,Shere Bangla Nagar Thana,80,Shere Bangla Nagar (Part)*,706,368,4107,17541,9981,7560,0,শেরে বাংলা নগর থানা
+976,8,Shere Bangla Nagar,শেরে বাংলা নগর,,3026258000027706368,23.76738374,90.37651749,Ward No. 27,027,Shere Bangla Nagar Thana,80,Shere Bangla Nagar (Part)*,706,368,4107,17541,9981,7560,0,শেরে বাংলা নগর থানা
 977,8,Agargaon New Colony,,,3026258000028408048,23.77917251,90.37691884,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,048,277,1101,563,538,0,শেরে বাংলা নগর থানা
 978,8,Karigari Shikkha Board Staff Quarter,,,3026258000028408208,23.77818657,90.37737188,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,208,30,134,66,68,0,শেরে বাংলা নগর থানা
 979,8,Pashchim Agargaon,,,3026258000028408308,23.77850684,90.36967887,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,308,5726,22111,12263,9848,0,শেরে বাংলা নগর থানা
@@ -1129,9 +1129,9 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1128,8,Post Office Purba Badda,,,3026250400037075264,23.77730465,90.42866037,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,264,1499,5600,3036,2564,0,বাড্ডা থানা
 1129,8,Purba Badda Kabarsthan Road (Nama Para),,,3026250400037075316,23.77530729,90.43742924,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,316,1759,6454,3353,3101,0,বাড্ডা থানা
 1130,8,Purba Badda Sonakatara,,,3026250400037075208,23.77349194,90.43414207,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,208,4436,17016,9052,7964,0,বাড্ডা থানা
-1131,8,Rupnagar (Nama Para),,,3026250400037075348,23.77887082,90.43583618,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,348,2062,7623,4136,3487,0,বাড্ডা থানা
+1131,8,Rupnagar (Nama Para),রূপনগর,,3026250400037075348,23.77887082,90.43583618,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,348,2062,7623,4136,3487,0,বাড্ডা থানা
 1132,8,Sekandar Bag,,,3026250400037075711,23.77929355,90.4320136,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,711,1412,6048,3732,2316,0,বাড্ডা থানা
-1133,8,Tekpara (Baratek Part-2),,,3026250400037075748,23.78181654,90.43505372,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,748,2145,7467,4188,3279,0,বাড্ডা থানা
+1133,8,Tekpara (Baratek Part-2),টেকপাড়া,,3026250400037075748,23.78181654,90.43505372,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,748,2145,7467,4188,3279,0,বাড্ডা থানা
 1134,8,Tekpara (Part),টেকপাড়া,,3026250400037075324,23.76953387,90.42722287,Ward No. 37,037,Badda Thana,04,Badda (Part)*,075,324,1060,3612,1907,1705,0,বাড্ডা থানা
 1135,8,Abdullabag,,,3026250400038713041,23.78861601,90.43171464,Ward No. 38,038,Badda Thana,04,Sutibhola (Part)*,713,041,3485,12215,6662,5553,0,বাড্ডা থানা
 1136,8,Adarshanagar,আদর্শনগর,,3026250400038075043,23.78082375,90.42930263,Ward No. 38,038,Badda Thana,04,Badda (Part)*,075,043,5143,18368,10590,7778,0,বাড্ডা থানা
@@ -1222,13 +1222,13 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1221,8,Chamurkhan,,,3026259600044113048,23.87271064,90.45173707,Ward No. 44,044,Uttarkhan Thana,96,Chamurkhan*,113,048,1467,5782,3011,2771,0,উত্তরখান থানা
 1222,8,Chhota Palashia,ছোট পলাশিয়া,,3026259600044114048,23.86562207,90.46463736,Ward No. 44,044,Uttarkhan Thana,96,Chhota Palashia*,114,048,109,384,200,184,0,উত্তরখান থানা
 1223,8,Dobadia,,,3026259600044771096,23.8644414,90.44308731,Ward No. 44,044,Uttarkhan Thana,96,Uttarkhan (Part)*,771,096,2319,8796,4773,4023,0,উত্তরখান থানা
-1224,8,Kanchkura,,,3026259600044404208,23.86361181,90.4556977,Ward No. 44,044,Uttarkhan Thana,96,Kanchkura*,404,208,1144,4573,2401,2172,0,উত্তরখান থানা
+1224,8,Kanchkura,কাঁচকুড়া,,3026259600044404208,23.86361181,90.4556977,Ward No. 44,044,Uttarkhan Thana,96,Kanchkura*,404,208,1144,4573,2401,2172,0,উত্তরখান থানা
 1225,8,Karimerbag,,,3026259600044771228,23.86039188,90.45086663,Ward No. 44,044,Uttarkhan Thana,96,Uttarkhan (Part)*,771,228,181,741,399,342,0,উত্তরখান থানা
 1226,8,Poradia,পোড়াদিয়া,,3026259600044771328,23.86498283,90.45915056,Ward No. 44,044,Uttarkhan Thana,96,Uttarkhan (Part)*,771,328,221,870,449,421,0,উত্তরখান থানা
 1227,8,Ratuti,,,3026259600044771376,23.85607641,90.46519394,Ward No. 44,044,Uttarkhan Thana,96,Uttarkhan (Part)*,771,376,120,463,239,224,0,উত্তরখান থানা
 1228,8,Snanghata,স্নানঘাটা,,3026259600044697368,23.87375788,90.46323139,Ward No. 44,044,Uttarkhan Thana,96,Snanghata*,697,368,106,384,194,190,0,উত্তরখান থানা
 1229,8,Dargahpara,দরগাহপাড়া,,3026259600045771088,23.87563263,90.43041075,Ward No. 45,045,Uttarkhan Thana,96,Uttarkhan (Part)*,771,088,7932,30011,15615,14396,0,উত্তরখান থানা
-1230,8,Uttarkhan,,,3026259600045771428,23.86907977,90.43465678,Ward No. 45,045,Uttarkhan Thana,96,Uttarkhan (Part)*,771,428,5680,20249,10472,9777,0,উত্তরখান থানা
+1230,8,Uttarkhan,উত্তরখান,,3026259600045771428,23.86907977,90.43465678,Ward No. 45,045,Uttarkhan Thana,96,Uttarkhan (Part)*,771,428,5680,20249,10472,9777,0,উত্তরখান থানা
 1231,8,Baburpara,বাবুরপাড়া,,3026259600046771028,23.88232828,90.41647061,Ward No. 46,046,Uttarkhan Thana,96,Uttarkhan (Part)*,771,028,553,1878,1010,868,0,উত্তরখান থানা
 1232,8,Barabag,,,3026259600046771036,23.88274617,90.42284621,Ward No. 46,046,Uttarkhan Thana,96,Uttarkhan (Part)*,771,036,1646,5963,3078,2885,0,উত্তরখান থানা
 1233,8,Baratak,,,3026259600046771070,23.89254869,90.45136121,Ward No. 46,046,Uttarkhan Thana,96,Uttarkhan (Part)*,771,070,121,445,220,225,0,উত্তরখান থানা
@@ -1258,7 +1258,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1257,8,Halan,,,3026251000048152148,23.85053837,90.42891346,Ward No. 48 (Part),048,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,148,6275,22748,12009,10738,1,দক্ষিণখান থানা
 1258,8,Khilkhet Barua,খিলক্ষেত বড়ুয়া,,3026253700048077385,23.841485,90.44756261,Ward No. 48 (Part),048,Khilkhet Thana,37,Barua*,077,385,4187,14331,7558,6773,0,খিলক্ষেত থানা
 1259,8,Sonarkhola,,,3026251000048152368,23.85810472,90.4367104,Ward No. 48 (Part),048,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,368,7431,27855,14632,13222,1,দক্ষিণখান থানা
-1260,8,Ashkona,,,3026251000049152064,23.8521668,90.41845357,Ward No. 49,049,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,064,8697,33014,17974,15040,0,দক্ষিণখান থানা
+1260,8,Ashkona,আশকোনা,,3026251000049152064,23.8521668,90.41845357,Ward No. 49,049,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,064,8697,33014,17974,15040,0,দক্ষিণখান থানা
 1261,8,Gawair Part-1,,,3026251000049152261,23.85699845,90.41589343,Ward No. 49,049,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,261,7464,28325,15426,12899,0,দক্ষিণখান থানা
 1262,8,Gawair Part-2,,,3026251000049152262,23.86152696,90.41639586,Ward No. 49,049,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,262,3838,14357,7704,6653,0,দক্ষিণখান থানা
 1263,8,Kaolar,,,3026251000049152208,23.84447808,90.42374258,Ward No. 49,049,Dakkhinkhan Thana,10,Dakkhinkhan (Part)*,152,208,8053,31674,17065,14609,0,দক্ষিণখান থানা
@@ -1448,7 +1448,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1447,7,Modhubazar Part,,,3026202800014707502,23.74551957,90.36885359,Ward No. 14,014,Hazaribag Thana,28,Shibpur*,707,502,1366,4986,2843,2143,0,হাজারীবাগ থানা
 1448,7,Sanatangar,,,3026202800014150368,23.73859003,90.36499133,Ward No. 14,014,Hazaribag Thana,28,Dakkhin Sonatengar (Part)*,150,368,2546,9724,5272,4452,0,হাজারীবাগ থানা
 1449,7,Sanatangar,,,3026202800014785368,23.73864098,90.36262114,Ward No. 14,014,Hazaribag Thana,28,Uttar Sonatengar (Part)*,785,368,2506,9405,5521,3883,1,হাজারীবাগ থানা
-1450,7,Shikari Tola,,,3026202800014710368,23.73389268,90.36401064,Ward No. 14,014,Hazaribag Thana,28,Shikari Tola*,710,368,454,1624,881,743,0,হাজারীবাগ থানা
+1450,7,Shikari Tola,শিকারীটোলা,,3026202800014710368,23.73389268,90.36401064,Ward No. 14,014,Hazaribag Thana,28,Shikari Tola*,710,368,454,1624,881,743,0,হাজারীবাগ থানা
 1451,7,Sultanganj (Part),সুলতানগঞ্জ,,3026202800014707368,23.74222641,90.36125104,Ward No. 14,014,Hazaribag Thana,28,Shibpur*,707,368,4345,16692,8463,8229,0,হাজারীবাগ থানা
 1452,7,Tallabag Moneshwar,,,3026202800014707742,23.74008727,90.36815468,Ward No. 14,014,Hazaribag Thana,28,Shibpur*,707,742,803,3079,1701,1378,0,হাজারীবাগ থানা
 1453,7,15. No Staff Quarter,,,3026201600015149005,23.74332124,90.369383,Ward No. 15,015,Dhanmondi Thana,16,Dhanmondi*,149,005,187,553,286,267,0,ধানমন্ডি থানা
@@ -1783,7 +1783,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1782,7,Ahsanullah Road(Nababbari),,,3026204000037149049,23.70908542,90.40607619,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,049,597,2246,1614,632,0,কোতোয়ালী থানা
 1783,7,Gl Garth Lane,,,3026204000037149128,23.70774301,90.40795792,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,128,34,221,138,83,0,কোতোয়ালী থানা
 1784,7,Hawkers Market,,,3026204000037149164,23.70621666,90.41045331,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,164,21,97,97,0,0,কোতোয়ালী থানা
-1785,7,Jagannath University,,,3026204000037149372,23.70841991,90.41054392,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,372,62,270,167,103,0,কোতোয়ালী থানা
+1785,7,Jagannath University,জগন্নাথ বিশ্ববিদ্যালয়,,3026204000037149372,23.70841991,90.41054392,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,372,62,270,167,103,0,কোতোয়ালী থানা
 1786,7,Kabiraj Lane,কবিরাজ লেন,,3026204000037149228,23.70954674,90.40873376,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,228,165,649,404,245,0,কোতোয়ালী থানা
 1787,7,Kumartuli Lane,,,3026204000037149252,23.70946688,90.40704503,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,252,89,339,181,158,0,কোতোয়ালী থানা
 1788,7,North Brook Hall Road,,,3026204000037149316,23.70765789,90.4118043,Ward No. 37,037,Kotwali Thana,40,Dhaka (Part)*,149,316,130,957,774,183,0,কোতোয়ালী থানা
@@ -1936,9 +1936,9 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1935,7,Nabinchandra Goswami Road,,,3026207600047707268,23.69494705,90.42240009,Ward No. 47,047,Shyampur Thana,76,Sutrapur (Part)*,707,268,561,2323,1353,970,0,শ্যামপুর থানা
 1936,7,Postagola Shashan Ghat,,,3026207600047371308,23.69225534,90.42593884,Ward No. 47,047,Shyampur Thana,76,Jurain (Part)*,371,308,1533,6753,3546,3207,0,শ্যামপুর থানা
 1937,7,Dakkhin Sayedabad,,,3026202900048376076,23.71194914,90.42764551,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,076,1677,6490,3863,2627,0,যাত্রাবাড়ী থানা
-1938,7,Sayedabad,,,3026202900048301368,23.71526002,90.42760345,Ward No. 48,048,Jatrabari Thana,29,Hasanpur*,301,368,619,2136,1257,878,1,যাত্রাবাড়ী থানা
-1939,7,Uttar Jatrabari-1,,,3026202900048376416,23.71296227,90.43837145,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,416,5838,24294,13526,10768,0,যাত্রাবাড়ী থানা
-1940,7,Uttar Jatrabari-2,,,3026202900048376424,23.7123956,90.43304112,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,424,6493,24242,14081,10161,0,যাত্রাবাড়ী থানা
+1938,7,Sayedabad,সায়েদাবাদ,,3026202900048301368,23.71526002,90.42760345,Ward No. 48,048,Jatrabari Thana,29,Hasanpur*,301,368,619,2136,1257,878,1,যাত্রাবাড়ী থানা
+1939,7,Uttar Jatrabari-1,উত্তর যাত্রাবাড়ি ((অংশ)),,3026202900048376416,23.71296227,90.43837145,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,416,5838,24294,13526,10768,0,যাত্রাবাড়ী থানা
+1940,7,Uttar Jatrabari-2,উত্তর যাত্রাবাড়ি ((অংশ)),,3026202900048376424,23.7123956,90.43304112,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,424,6493,24242,14081,10161,0,যাত্রাবাড়ী থানা
 1941,7,Uttar Sayedabad,,,3026202900048376432,23.71329363,90.42964227,Ward No. 48,048,Jatrabari Thana,29,Jatrabari (Part)*,376,432,1786,5870,3362,2508,0,যাত্রাবাড়ী থানা
 1942,7,Brahmanchiran,,,3026202900049075028,23.71819467,90.43113481,Ward No. 49,049,Jatrabari Thana,29,Brahmanchiran (Part)*,075,028,2529,7417,4027,3390,0,যাত্রাবাড়ী থানা
 1943,7,Dakkhin Golapbag,দক্ষিণ চাঁচড়া গোলাপবাগ,,3026202900049075068,23.71876665,90.42829625,Ward No. 49,049,Jatrabari Thana,29,Brahmanchiran (Part)*,075,068,1329,4340,2270,2070,0,যাত্রাবাড়ী থানা
@@ -2090,7 +2090,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 2089,7,Uttar Kajla,উত্তর কাজলা,,3026202900063488488,23.72088145,90.44427329,Ward No. 63,063,Jatrabari Thana,29,Matuail (Part)*,488,488,856,3573,1969,1604,0,যাত্রাবাড়ী থানা
 2090,7,Dharmik Para,,,3026201200064152068,23.7238656,90.46798815,Ward No. 64 (Part),064,Demra Thana,12,Dharmik Para*,152,068,861,3514,1924,1590,0,ডেমরা থানা
 2091,7,Katherpul,,,3026202900064600409,23.71409027,90.46405766,Ward No. 64 (Part),064,Jatrabari Thana,29,Para Dagar(Part)*,600,409,1420,5104,2714,2390,0,যাত্রাবাড়ী থানা
-2092,7,Konapara (Matuail),,,3026202900064600428,23.71896976,90.46361581,Ward No. 64 (Part),064,Jatrabari Thana,29,Para Dagar(Part)*,600,428,2488,9803,5307,4496,0,যাত্রাবাড়ী থানা
+2092,7,Konapara (Matuail),কোনাপাড়া,,3026202900064600428,23.71896976,90.46361581,Ward No. 64 (Part),064,Jatrabari Thana,29,Para Dagar(Part)*,600,428,2488,9803,5307,4496,0,যাত্রাবাড়ী থানা
 2093,7,Momenbag (Matuail),,,3026202900064600502,23.71095989,90.4661984,Ward No. 64 (Part),064,Jatrabari Thana,29,Para Dagar(Part)*,600,502,2403,9724,5098,4625,1,যাত্রাবাড়ী থানা
 2094,7,Para Dagar Bansherpur,,,3026201200064600555,23.71610872,90.47727169,Ward No. 64 (Part),064,Demra Thana,12,Para Dagair*,600,555,2119,8169,4175,3994,0,ডেমরা থানা
 2095,7,Para Dagar Part 1,,,3026201200064600594,23.71445155,90.47171154,Ward No. 64 (Part),064,Demra Thana,12,Para Dagair*,600,594,5319,20918,10690,10228,0,ডেমরা থানা
@@ -2167,10 +2167,10 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 2166,7,Manikdia Chairmanbari,,,3026206800073149256,23.74135783,90.46294507,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,256,99,428,214,214,0,সবুজবাগ থানা
 2167,7,Nandipara Bazar,নন্দীপাড়া বাজার,,3026206800073149485,23.74426466,90.44354002,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,485,25,79,47,32,0,সবুজবাগ থানা
 2168,7,Nayabag,নয়াবাগ,,3026206800073149268,23.73984473,90.44577867,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,268,851,3233,1710,1523,0,সবুজবাগ থানা
-2169,7,Pashchimpara (Purbo Nandipara),,,3026206800073149308,23.74127486,90.44443241,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,308,731,2821,1565,1256,0,সবুজবাগ থানা
+2169,7,Pashchimpara (Purbo Nandipara),পশ্চিমপাড়া,,3026206800073149308,23.74127486,90.44443241,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,308,731,2821,1565,1256,0,সবুজবাগ থানা
 2170,7,Proshantibag,,,3026206800073149387,23.73667727,90.44341307,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,387,95,338,182,156,0,সবুজবাগ থানা
 2171,7,Shahibag,,,3026206800073149368,23.73878545,90.45096098,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,368,1302,5200,2678,2522,0,সবুজবাগ থানা
-2172,7,Uttar Manikdia,,,3026206800073149408,23.7375574,90.46093455,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,408,300,1150,584,566,0,সবুজবাগ থানা
+2172,7,Uttar Manikdia,উত্তর মানিকদিয়া,,3026206800073149408,23.7375574,90.46093455,Ward No. 73,073,Sabujbag Thana,68,Dakkhingaon*,149,408,300,1150,584,566,0,সবুজবাগ থানা
 2173,7,Bank Colony,ব্যাংক কলোনি,,3026206800074523028,23.74488148,90.45705753,Ward No. 74 (Part),074,Sabujbag Thana,68,Nandipara (Part)*,523,028,719,2827,1432,1395,0,সবুজবাগ থানা
 2174,7,Dakkhin Banasree,,,3026203600074523205,23.75753891,90.44586129,Ward No. 74 (Part),074,Khilgaon Thana,36,Nandipara (Part)*,523,205,1070,3798,2027,1771,0,খিলগাঁও থানা
 2175,7,Imambag,,,3026206800074523315,,,Ward No. 74 (Part),074,Sabujbag Thana,68,Nandipara (Part)*,523,315,17,67,33,34,0,সবুজবাগ থানা
@@ -2835,8 +2835,8 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 2834,2,Anjuman Road,,,4047332100005149008,22.87092172,89.52237701,Ward No. 05,005,Daulatpur Thana,21,Daulatpur*,149,008,436,1465,708,757,0,দৌলতপুর থানা
 2835,2,Daulatkhan Road,দৌলতখাঁ রোড,,4047332100005149068,22.87239392,89.52283376,Ward No. 05,005,Daulatpur Thana,21,Daulatpur*,149,068,190,684,337,347,0,দৌলতপুর থানা
 2836,2,Daulatpur Bazar,দৌলতপুর বাজার,,4047332100005149076,22.87133029,89.52597166,Ward No. 05,005,Daulatpur Thana,21,Daulatpur*,149,076,85,320,203,117,0,দৌলতপুর থানা
-2837,2,Pashchim Pabla,,,4047332100005597308,22.86612714,89.52225058,Ward No. 05,005,Daulatpur Thana,21,Pabla (Part)*,597,308,1757,6579,3410,3169,0,দৌলতপুর থানা
-2838,2,Uttar Pabla,,,4047332100005597408,22.86900411,89.52281585,Ward No. 05,005,Daulatpur Thana,21,Pabla (Part)*,597,408,1342,4941,2479,2461,1,দৌলতপুর থানা
+2837,2,Pashchim Pabla,পশ্চিম বিল পাবলা,,4047332100005597308,22.86612714,89.52225058,Ward No. 05,005,Daulatpur Thana,21,Pabla (Part)*,597,308,1757,6579,3410,3169,0,দৌলতপুর থানা
+2838,2,Uttar Pabla,উত্তর বিল পাবলা,,4047332100005597408,22.86900411,89.52281585,Ward No. 05,005,Daulatpur Thana,21,Pabla (Part)*,597,408,1342,4941,2479,2461,1,দৌলতপুর থানা
 2839,2,Dakkhin Pabla,,,4047332100006597068,22.86166238,89.52496967,Ward No. 06,006,Daulatpur Thana,21,Pabla (Part)*,597,068,3322,12927,6539,6387,1,দৌলতপুর থানা
 2840,2,Dakkhin Purba Pabla,,,4047332100006597076,22.86039641,89.52976476,Ward No. 06,006,Daulatpur Thana,21,Pabla (Part)*,597,076,666,2414,1248,1166,0,দৌলতপুর থানা
 2841,2,Daulatpur Bl College,,,4047332100006597084,22.86631101,89.52967972,Ward No. 06,006,Daulatpur Thana,21,Pabla (Part)*,597,084,405,2093,1142,949,2,দৌলতপুর থানা
@@ -3250,7 +3250,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 3249,12,Akua Dakkhinpara,আকুয়া দক্ষিণপাড়া,,4561405200027033013,24.74716314,90.39312763,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,013,495,1991,969,1022,0,কোতোয়ালী থানা
 3250,12,Akua Jubli Colony,,,4561405200027033014,24.74718959,90.39461647,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,014,434,1803,882,921,0,কোতোয়ালী থানা
 3251,12,Akua Moralpara,আকুয়া মোড়লপাড়া,,4561405200027033010,24.7380585,90.39720828,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,010,2332,10117,5100,5017,0,কোতোয়ালী থানা
-3252,12,Akua Moralpara (Dargapara Memberbari Mor),,,4561405200027033011,24.73771897,90.39309397,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,011,517,2230,1098,1132,0,কোতোয়ালী থানা
+3252,12,Akua Moralpara (Dargapara Memberbari Mor),আকুয়া মোড়লপাড়া,,4561405200027033011,24.73771897,90.39309397,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,011,517,2230,1098,1132,0,কোতোয়ালী থানা
 3253,12,Akua Purba Noyapara,আকুয়া পূর্ব নোয়াপাড়া,,4561405200027033012,24.74377305,90.40195694,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,012,632,2376,1158,1218,0,কোতোয়ালী থানা
 3254,12,Islami Academi (Firoj Laibary Mor),,,4561405200027033228,24.74718711,90.39354349,Ward No. 27,027,Mymensingh Sadar Thana,52,Akua (Part)*,033,228,97,420,231,189,0,কোতোয়ালী থানা
 3255,12,Akanda Road,,,4561405200028033009,24.74808989,90.39001808,Ward No. 28,028,Mymensingh Sadar Thana,52,Akua (Part)*,033,009,163,683,329,354,0,কোতোয়ালী থানা
@@ -3438,7 +3438,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 3437,3,Pachanipara,,,5081669000017075316,24.40210107,88.62678966,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,316,124,483,242,241,0,শাহমখদুম থানা
 3438,3,Raypara,রায়পাড়া,,5081669000017075348,24.40589932,88.61248116,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,348,926,4043,1849,2194,0,শাহমখদুম থানা
 3439,3,Road Naodapara,রোড নওদাপাড়া,,5081669000017075356,24.4031273,88.60730854,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,356,605,2069,1025,1044,0,শাহমখদুম থানা
-3440,3,Sheikh Para,,,5081669000017075368,24.40201862,88.61822627,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,368,414,1571,814,754,3,শাহমখদুম থানা
+3440,3,Sheikh Para,শেখপাড়া,,5081669000017075368,24.40201862,88.61822627,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,368,414,1571,814,754,3,শাহমখদুম থানা
 3441,3,Uttar Naodapara,উত্তর নওদাপাড়া,,5081669000017075408,24.41106273,88.59831289,Ward No. 17,017,Shah Makhdum Thana,90,Bara Banagram (Part)*,075,408,1181,5096,2768,2328,0,শাহমখদুম থানা
 3442,3,Ahammadnagar,আহম্মদনগর,,5081662200018595008,24.38790649,88.60765357,Ward No. 18 (Part),018,Boalia Thana,22,Paba*,595,008,186,688,324,364,0,বোয়ালিয়া থানা
 3443,3,Asam Colony,,,5081662400018114008,24.38180678,88.61245153,Ward No. 18 (Part),018,Chandrima Thana,24,Chhota Bangram (Part)*,114,008,1509,5592,2800,2785,7,চন্দ্রিমা থানা
@@ -3764,7 +3764,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 3763,10,Munsipara,মুন্সীপাড়া,,5585754400018658272,25.74995686,89.24368008,Ward No. 18,018,Kotwali Thana,44,Radhaballabh (Part)*,658,272,1638,6406,3032,3371,3,কোতোয়ালী থানা
 3764,10,Satgara Mistripara,সাতগাড়া মিস্ত্রিপাড়া,,5585754400018704376,25.74620682,89.2367467,Ward No. 18,018,Kotwali Thana,44,Satgara (Part)*,704,376,1586,6457,2984,3473,0,কোতোয়ালী থানা
 3765,10,Bhagi,ভগী,,5585754400019085036,25.77328578,89.23776052,Ward No. 19,019,Kotwali Thana,44,Bhagi (Part)*,085,036,33,144,65,79,0,কোতোয়ালী থানা
-3766,10,Chikli,,,5585754400019085048,25.76941587,89.2379152,Ward No. 19,019,Kotwali Thana,44,Bhagi (Part)*,085,048,1548,5961,2752,3209,0,কোতোয়ালী থানা
+3766,10,Chikli,চিকলি,,5585754400019085048,25.76941587,89.2379152,Ward No. 19,019,Kotwali Thana,44,Bhagi (Part)*,085,048,1548,5961,2752,3209,0,কোতোয়ালী থানা
 3767,10,Dhap Chikli Bhata,,,5585754400019169068,25.77225167,89.23968858,Ward No. 19,019,Kotwali Thana,44,Dhap (Part)*,169,068,190,685,313,372,0,কোতোয়ালী থানা
 3768,10,Dhap Staff Quarter,ধাপ স্টাফ কোয়ার্টার,,5585754400019085076,25.76301787,89.2375868,Ward No. 19,019,Kotwali Thana,44,Bhagi (Part)*,085,076,135,462,219,243,0,কোতোয়ালী থানা
 3769,10,Engineerpara,,,5585754400019085088,25.76264838,89.24038596,Ward No. 19,019,Kotwali Thana,44,Bhagi (Part)*,085,088,509,1944,1062,882,0,কোতোয়ালী থানা
@@ -4222,7 +4222,7 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 4221,4,Lakripara,লাকড়িপাড়া,,7091506800020694228,24.89600694,91.88908793,Ward No. 20,020,Shahparan Thana,68,Sadipur 1st Khanda (Part)*,694,228,453,1670,815,855,0,শাহপরাণ থানা
 4222,4,Madanibag,,,7091506800020694248,24.90128583,91.8972849,Ward No. 20,020,Shahparan Thana,68,Sadipur 1st Khanda (Part)*,694,248,43,227,109,118,0,শাহপরাণ থানা
 4223,4,Majumdarpara,মজুমদারপাড়া,,7091506800020659248,24.89980891,91.88894932,Ward No. 20,020,Shahparan Thana,68,Raynagar (Part)*,659,248,724,3084,1564,1520,0,শাহপরাণ থানা
-4224,4,Nath Para,,,7091506800020659268,24.90090435,91.8943956,Ward No. 20,020,Shahparan Thana,68,Raynagar (Part)*,659,268,34,158,74,84,0,শাহপরাণ থানা
+4224,4,Nath Para,নাথপাড়া,,7091506800020659268,24.90090435,91.8943956,Ward No. 20,020,Shahparan Thana,68,Raynagar (Part)*,659,268,34,158,74,84,0,শাহপরাণ থানা
 4225,4,Raynagar,রায়নগর,,7091506800020659348,24.89779306,91.88900208,Ward No. 20,020,Shahparan Thana,68,Raynagar (Part)*,659,348,62,213,114,99,0,শাহপরাণ থানা
 4226,4,Sadipur,সাদিপুর,,7091506800020694368,24.89823281,91.89623346,Ward No. 20,020,Shahparan Thana,68,Sadipur 1st Khanda (Part)*,694,368,692,3136,1544,1592,0,শাহপরাণ থানা
 4227,4,Senpara,সেনপাড়া,,7091506800020659368,24.89739268,91.89214215,Ward No. 20,020,Shahparan Thana,68,Raynagar (Part)*,659,368,373,1687,835,852,0,শাহপরাণ থানা
