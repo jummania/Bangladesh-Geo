@@ -1975,7 +1975,7 @@ id,division_id,district_id,upazila_id,thana_id,union_id,name_bn,name_en,parent_l
 2134,4,33,,,,,Ten Domed Mosque,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,,,,,local_parent_table_centroid,district_centroid
 2135,4,33,,,,,Adina Arch. Mound,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,,,,,local_parent_table_centroid,district_centroid
 2136,4,5,,,,,Memorial Sculpture of Poet Michael Madhusudan Dutta,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,,,,,local_parent_table_centroid,district_centroid
-2137,4,5,,,,,Bharat Bhayna,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,22.8497734,89.3464279,,,overture_places,exact_place
+2137,4,5,,,,ভরত ভায়না,Bharat Bhayna,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,22.8497734,89.3464279,,,overture_places,exact_place
 2138,4,5,,,,,Hammam Khana at Mirzanagar Nabab Bari,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,,,,,local_parent_table_centroid,district_centroid
 2139,4,5,,,,,Sheikpur Jami Mosque,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,,,,,local_parent_table_centroid,district_centroid
 2140,4,5,,,,,Chanchra Siva Temple,district,https://archaeology.gov.bd/pages/static-pages/6922e09f933eb65569e27e3e,True,"[""archaeology.gov.bd""]",,,,23.1444874,89.204155,,,overture_places,exact_place

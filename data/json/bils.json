@@ -1110,7 +1110,7 @@
  },
  {
   "id": 66,
-  "name_bn": null,
+  "name_bn": "আনুলিয়া বিল",
   "name_en": "Anulia Beel",
   "division_ids": [
    3
@@ -1179,7 +1179,7 @@
  },
  {
   "id": 70,
-  "name_bn": null,
+  "name_bn": "আড়ালিয়া বিল",
   "name_en": "Aralia Beel",
   "division_ids": [
    1
@@ -1403,7 +1403,7 @@
  },
  {
   "id": 83,
-  "name_bn": null,
+  "name_bn": "আটলা বিল",
   "name_en": "Atla Beel",
   "division_ids": [
    8
@@ -1454,7 +1454,7 @@
  },
  {
   "id": 86,
-  "name_bn": null,
+  "name_bn": "আত্রাইল বিল",
   "name_en": "Atrail Beel",
   "division_ids": [
    1
@@ -1863,7 +1863,7 @@
  },
  {
   "id": 110,
-  "name_bn": null,
+  "name_bn": "বগা বিল",
   "name_en": "Baga Beel",
   "division_ids": [
    1
@@ -2071,7 +2071,7 @@
  },
  {
   "id": 122,
-  "name_bn": null,
+  "name_bn": "বাঘা বিল",
   "name_en": "Bagha Beel",
   "division_ids": [
    6
@@ -2141,7 +2141,7 @@
  },
  {
   "id": 126,
-  "name_bn": null,
+  "name_bn": "বাঘিল বিল",
   "name_en": "Baghil Beel",
   "division_ids": [
    1
@@ -2193,7 +2193,7 @@
  },
  {
   "id": 129,
-  "name_bn": null,
+  "name_bn": "বাঘুয়া বিল",
   "name_en": "Baghua Beel",
   "division_ids": [
    6
@@ -3247,7 +3247,7 @@
  },
  {
   "id": 190,
-  "name_bn": null,
+  "name_bn": "বালাপাড়া বিল",
   "name_en": "Balapara Beel",
   "division_ids": [
    7
@@ -3350,7 +3350,7 @@
  },
  {
   "id": 196,
-  "name_bn": null,
+  "name_bn": "বালিয়া বিল",
   "name_en": "Balia Beel",
   "division_ids": [
    8
@@ -3367,7 +3367,7 @@
  },
  {
   "id": 197,
-  "name_bn": null,
+  "name_bn": "বালিয়া বিল",
   "name_en": "Balia Beel",
   "division_ids": [
    1
@@ -3384,7 +3384,7 @@
  },
  {
   "id": 198,
-  "name_bn": null,
+  "name_bn": "বালিয়াডাঙ্গা বিল",
   "name_en": "Baliadanga Beel",
   "division_ids": [
    3
@@ -4519,7 +4519,7 @@
  },
  {
   "id": 264,
-  "name_bn": null,
+  "name_bn": "বাওন বিল",
   "name_en": "Baon Beel",
   "division_ids": [
    6
@@ -4706,7 +4706,7 @@
  },
  {
   "id": 275,
-  "name_bn": null,
+  "name_bn": "বারা বিল",
   "name_en": "Bara Beel",
   "division_ids": [
    8
@@ -4797,7 +4797,7 @@
  },
  {
   "id": 280,
-  "name_bn": null,
+  "name_bn": "বড়া বিল",
   "name_en": "Bara Beel",
   "division_ids": [
    1
@@ -4959,7 +4959,7 @@
  },
  {
   "id": 289,
-  "name_bn": null,
+  "name_bn": "বড়বিলা বিল",
   "name_en": "Bara Bila Beel",
   "division_ids": [
    8
@@ -4976,7 +4976,7 @@
  },
  {
   "id": 290,
-  "name_bn": null,
+  "name_bn": "বড়বিলা বিল",
   "name_en": "Bara Bila Beel",
   "division_ids": [
    3
@@ -5012,7 +5012,7 @@
  },
  {
   "id": 292,
-  "name_bn": null,
+  "name_bn": "বড় চাতল বিল",
   "name_en": "Bara Chatal Beel",
   "division_ids": [
    6
@@ -5114,7 +5114,7 @@
  },
  {
   "id": 298,
-  "name_bn": null,
+  "name_bn": "বড়গোপ বিল",
   "name_en": "Bara Gop Beel",
   "division_ids": [
    6
@@ -5354,7 +5354,7 @@
  },
  {
   "id": 312,
-  "name_bn": null,
+  "name_bn": "বড়বাড়ি বিল",
   "name_en": "Barabari Beel",
   "division_ids": [
    7
@@ -5439,7 +5439,7 @@
  },
  {
   "id": 317,
-  "name_bn": null,
+  "name_bn": "বড়চর বিল",
   "name_en": "Barachar Beel",
   "division_ids": [
    6
@@ -5575,7 +5575,7 @@
  },
  {
   "id": 325,
-  "name_bn": null,
+  "name_bn": "বড়দিয়া বিল",
   "name_en": "Baradia Beel",
   "division_ids": [
    1
@@ -5780,7 +5780,7 @@
  },
  {
   "id": 337,
-  "name_bn": null,
+  "name_bn": "বরাইদ বিল",
   "name_en": "Baraid Beel",
   "division_ids": [
    1
@@ -5797,7 +5797,7 @@
  },
  {
   "id": 338,
-  "name_bn": null,
+  "name_bn": "বড়াইদহ বিল",
   "name_en": "Baraidaha Beel",
   "division_ids": [
    3
@@ -6108,7 +6108,7 @@
  },
  {
   "id": 356,
-  "name_bn": null,
+  "name_bn": "বড় টিয়াবাড়ি বিল",
   "name_en": "Baratiabari Beel",
   "division_ids": [
    1
@@ -6433,7 +6433,7 @@
  },
  {
   "id": 375,
-  "name_bn": null,
+  "name_bn": "বর্মা বিল",
   "name_en": "Barma Beel",
   "division_ids": [
    1
@@ -6468,7 +6468,7 @@
  },
  {
   "id": 377,
-  "name_bn": null,
+  "name_bn": "বর্ণী বিল",
   "name_en": "Barni Beel",
   "division_ids": [
    1
@@ -6554,7 +6554,7 @@
  },
  {
   "id": 382,
-  "name_bn": null,
+  "name_bn": "চর বারুকা বিল",
   "name_en": "Baruka Beel",
   "division_ids": [
    6
@@ -6571,7 +6571,7 @@
  },
  {
   "id": 383,
-  "name_bn": null,
+  "name_bn": "ভরুল্লা বিল",
   "name_en": "Barulla Beel",
   "division_ids": [
    1
@@ -6640,7 +6640,7 @@
  },
  {
   "id": 387,
-  "name_bn": null,
+  "name_bn": "বসন্তপুর বিল",
   "name_en": "Basantapur Beel",
   "division_ids": [
    3
@@ -6935,7 +6935,7 @@
  },
  {
   "id": 404,
-  "name_bn": null,
+  "name_bn": "বাটুয়া বিল",
   "name_en": "Batua Beel",
   "division_ids": [
    1
@@ -7054,7 +7054,7 @@
  },
  {
   "id": 411,
-  "name_bn": null,
+  "name_bn": "বাউসী বিল",
   "name_en": "Bausi Beel",
   "division_ids": [
    6
@@ -7876,7 +7876,7 @@
  },
  {
   "id": 459,
-  "name_bn": null,
+  "name_bn": "বেতমারী বিল",
   "name_en": "Betmari Beel",
   "division_ids": [
    8
@@ -8252,7 +8252,7 @@
  },
  {
   "id": 481,
-  "name_bn": null,
+  "name_bn": "ভরা বিল",
   "name_en": "Bhara Beel",
   "division_ids": [
    1
@@ -8371,7 +8371,7 @@
  },
  {
   "id": 488,
-  "name_bn": null,
+  "name_bn": "ভরুয়া বিল",
   "name_en": "Bharua Beel",
   "division_ids": [
    1
@@ -8439,7 +8439,7 @@
  },
  {
   "id": 492,
-  "name_bn": null,
+  "name_bn": "ভাটিয়া বিল",
   "name_en": "Bhatia Beel",
   "division_ids": [
    1
@@ -8712,7 +8712,7 @@
  },
  {
   "id": 508,
-  "name_bn": null,
+  "name_bn": "চর ভেরভেরী বিল",
   "name_en": "Bherbheri Beel",
   "division_ids": [
    7
@@ -9224,7 +9224,7 @@
  },
  {
   "id": 538,
-  "name_bn": null,
+  "name_bn": "বিরবিরিয়া বিল",
   "name_en": "Birbiria Beel",
   "division_ids": [
    7
@@ -9397,7 +9397,7 @@
  },
  {
   "id": 548,
-  "name_bn": null,
+  "name_bn": "বোয়ালী বিল",
   "name_en": "Boali Beel",
   "division_ids": [
    1
@@ -9414,7 +9414,7 @@
  },
  {
   "id": 549,
-  "name_bn": null,
+  "name_bn": "বোয়ালী বিল",
   "name_en": "Boali Beel",
   "division_ids": [
    8
@@ -9431,7 +9431,7 @@
  },
  {
   "id": 550,
-  "name_bn": null,
+  "name_bn": "বোয়ালিয়া বিল",
   "name_en": "Boalia Beel",
   "division_ids": [
    4
@@ -9465,7 +9465,7 @@
  },
  {
   "id": 552,
-  "name_bn": null,
+  "name_bn": "বোয়ালিয়া বিল",
   "name_en": "Boalia Beel",
   "division_ids": [
    3
@@ -9550,7 +9550,7 @@
  },
  {
   "id": 557,
-  "name_bn": null,
+  "name_bn": "বোকা বিল",
   "name_en": "Boka Beel",
   "division_ids": [
    8
@@ -10334,7 +10334,7 @@
  },
  {
   "id": 603,
-  "name_bn": null,
+  "name_bn": "চৈতা বিল",
   "name_en": "Chaita Beel",
   "division_ids": [
    8
@@ -10386,7 +10386,7 @@
  },
  {
   "id": 606,
-  "name_bn": null,
+  "name_bn": "চৈত্রকোল বিল",
   "name_en": "Chaitrakol Beel",
   "division_ids": [
    7
@@ -10542,7 +10542,7 @@
  },
  {
   "id": 615,
-  "name_bn": null,
+  "name_bn": "চকচকিয়া বিল",
   "name_en": "Chakchakia Beel",
   "division_ids": [
    7
@@ -10748,7 +10748,7 @@
  },
  {
   "id": 627,
-  "name_bn": null,
+  "name_bn": "চালুনিয়া বিল",
   "name_en": "Chalunia Beel",
   "division_ids": [
    7
@@ -10850,7 +10850,7 @@
  },
  {
   "id": 633,
-  "name_bn": null,
+  "name_bn": "চান্দা বিল",
   "name_en": "Chanda Beel",
   "division_ids": [
    1
@@ -10936,7 +10936,7 @@
  },
  {
   "id": 638,
-  "name_bn": null,
+  "name_bn": "চান্দামারী বিল",
   "name_en": "Chandamari Beel",
   "division_ids": [
    7
@@ -11040,7 +11040,7 @@
  },
  {
   "id": 644,
-  "name_bn": null,
+  "name_bn": "চণ্ডীপুর বিল",
   "name_en": "Chandipur Beel",
   "division_ids": [
    7
@@ -11295,7 +11295,7 @@
  },
  {
   "id": 659,
-  "name_bn": null,
+  "name_bn": "চওড়া বিল",
   "name_en": "Chaora Beel",
   "division_ids": [
    7
@@ -11401,7 +11401,7 @@
  },
  {
   "id": 665,
-  "name_bn": null,
+  "name_bn": "চাপড়া বিল",
   "name_en": "Chapra Beel",
   "division_ids": [
    3
@@ -11419,7 +11419,7 @@
  },
  {
   "id": 666,
-  "name_bn": null,
+  "name_bn": "চাপরা বিল",
   "name_en": "Chapra Beel",
   "division_ids": [
    6
@@ -11521,7 +11521,7 @@
  },
  {
   "id": 672,
-  "name_bn": null,
+  "name_bn": "চাপড়ী বিল",
   "name_en": "Chapri Beel",
   "division_ids": [
    3
@@ -11759,7 +11759,7 @@
  },
  {
   "id": 686,
-  "name_bn": null,
+  "name_bn": "চরিয়া বিল",
   "name_en": "Charia Beel",
   "division_ids": [
    6
@@ -11947,7 +11947,7 @@
  },
  {
   "id": 697,
-  "name_bn": null,
+  "name_bn": "চাতল বিল",
   "name_en": "Chatal Beel",
   "division_ids": [
    6
@@ -12070,7 +12070,7 @@
  },
  {
   "id": 704,
-  "name_bn": null,
+  "name_bn": "চাতল বিল",
   "name_en": "Chatal Beel",
   "division_ids": [
    8
@@ -12224,7 +12224,7 @@
  },
  {
   "id": 713,
-  "name_bn": null,
+  "name_bn": "চতরা বিল",
   "name_en": "Chatra Beel",
   "division_ids": [
    7
@@ -12241,7 +12241,7 @@
  },
  {
   "id": 714,
-  "name_bn": null,
+  "name_bn": "চাতরা বিল",
   "name_en": "Chatra Beel",
   "division_ids": [
    3
@@ -12689,7 +12689,7 @@
  },
  {
   "id": 740,
-  "name_bn": null,
+  "name_bn": "ছালিয়া বিল",
   "name_en": "Chhalia Beel",
   "division_ids": [
    6
@@ -13353,7 +13353,7 @@
  },
  {
   "id": 779,
-  "name_bn": null,
+  "name_bn": "চিলাউড়া বিল",
   "name_en": "Chilaura Beel",
   "division_ids": [
    6
@@ -13370,7 +13370,7 @@
  },
  {
   "id": 780,
-  "name_bn": null,
+  "name_bn": "চিনাদী বিল",
   "name_en": "Chinadi Beel",
   "division_ids": [
    1
@@ -13969,7 +13969,7 @@
  },
  {
   "id": 815,
-  "name_bn": null,
+  "name_bn": "ডাবরা বিল",
   "name_en": "Dabra Beel",
   "division_ids": [
    7
@@ -14037,7 +14037,7 @@
  },
  {
   "id": 819,
-  "name_bn": null,
+  "name_bn": "দগড়বাড়ি বিল",
   "name_en": "Dagarbari Beel",
   "division_ids": [
    7
@@ -14088,7 +14088,7 @@
  },
  {
   "id": 822,
-  "name_bn": null,
+  "name_bn": "দৈলং বিল",
   "name_en": "Dailang Beel",
   "division_ids": [
    1,
@@ -14229,7 +14229,7 @@
  },
  {
   "id": 830,
-  "name_bn": null,
+  "name_bn": "দলদলিয়া বিল",
   "name_en": "Daldalia Beel",
   "division_ids": [
    7
@@ -14401,7 +14401,7 @@
  },
  {
   "id": 840,
-  "name_bn": null,
+  "name_bn": "দামছড়া বিল",
   "name_en": "Dam Chhara Beel",
   "division_ids": [
    7
@@ -14435,7 +14435,7 @@
  },
  {
   "id": 842,
-  "name_bn": null,
+  "name_bn": "দামাইল বিল",
   "name_en": "Damail Beel",
   "division_ids": [
    7
@@ -15193,7 +15193,7 @@
  },
  {
   "id": 886,
-  "name_bn": null,
+  "name_bn": "ধলা বিল",
   "name_en": "Dhala Beel",
   "division_ids": [
    8
@@ -15212,7 +15212,7 @@
  },
  {
   "id": 887,
-  "name_bn": null,
+  "name_bn": "ধলা বিল",
   "name_en": "Dhala Beel",
   "division_ids": [
    8
@@ -15399,7 +15399,7 @@
  },
  {
   "id": 898,
-  "name_bn": null,
+  "name_bn": "ধলি বিল",
   "name_en": "Dhali Beel",
   "division_ids": [
    8
@@ -15416,7 +15416,7 @@
  },
  {
   "id": 899,
-  "name_bn": null,
+  "name_bn": "চর ধলি বিল",
   "name_en": "Dhali Beel",
   "division_ids": [
    1
@@ -15569,7 +15569,7 @@
  },
  {
   "id": 908,
-  "name_bn": null,
+  "name_bn": "ধামুর বিল",
   "name_en": "Dhamur Beel",
   "division_ids": [
    7
@@ -15620,7 +15620,7 @@
  },
  {
   "id": 911,
-  "name_bn": null,
+  "name_bn": "ধানগড়া বিল",
   "name_en": "Dhangara Beel",
   "division_ids": [
    1
@@ -15808,7 +15808,7 @@
  },
  {
   "id": 922,
-  "name_bn": null,
+  "name_bn": "ধারা বিল",
   "name_en": "Dhara Beel",
   "division_ids": [
    6,
@@ -15865,7 +15865,7 @@
  },
  {
   "id": 925,
-  "name_bn": null,
+  "name_bn": "ধারাম বিল",
   "name_en": "Dharam Beel",
   "division_ids": [
    8
@@ -15882,7 +15882,7 @@
  },
  {
   "id": 926,
-  "name_bn": null,
+  "name_bn": "ধরকা বিল",
   "name_en": "Dharka Beel",
   "division_ids": [
    7
@@ -16393,7 +16393,7 @@
  },
  {
   "id": 956,
-  "name_bn": null,
+  "name_bn": "দিয়াডাঙ্গা বিল",
   "name_en": "Diadanga Beel",
   "division_ids": [
    7
@@ -16546,7 +16546,7 @@
  },
  {
   "id": 965,
-  "name_bn": null,
+  "name_bn": "দিঘা বিল",
   "name_en": "Digha Beel",
   "division_ids": [
    8
@@ -17270,7 +17270,7 @@
  },
  {
   "id": 1007,
-  "name_bn": null,
+  "name_bn": "দোণ্ডরা বিল",
   "name_en": "Dondara Beel",
   "division_ids": [
    7
@@ -17407,7 +17407,7 @@
  },
  {
   "id": 1015,
-  "name_bn": null,
+  "name_bn": "দুবাগ বিল",
   "name_en": "Dubag Beel",
   "division_ids": [
    6
@@ -17441,7 +17441,7 @@
  },
  {
   "id": 1017,
-  "name_bn": null,
+  "name_bn": "ডুবাইল বিল",
   "name_en": "Dubail Beel",
   "division_ids": [
    8
@@ -17458,7 +17458,7 @@
  },
  {
   "id": 1018,
-  "name_bn": null,
+  "name_bn": "ডুবাইল বিল",
   "name_en": "Dubail Beel",
   "division_ids": [
    1
@@ -17903,7 +17903,7 @@
  },
  {
   "id": 1044,
-  "name_bn": null,
+  "name_bn": "ধুলিয়া বিল",
   "name_en": "Dulia Beel",
   "division_ids": [
    8
@@ -17989,7 +17989,7 @@
  },
  {
   "id": 1049,
-  "name_bn": null,
+  "name_bn": "দুল্লী বিল",
   "name_en": "Dulli Beel",
   "division_ids": [
    1
@@ -18159,7 +18159,7 @@
  },
  {
   "id": 1059,
-  "name_bn": null,
+  "name_bn": "ডুরামারী বিল",
   "name_en": "Duramari Beel",
   "division_ids": [
    7
@@ -18227,7 +18227,7 @@
  },
  {
   "id": 1063,
-  "name_bn": null,
+  "name_bn": "ডুরিয়া বিল",
   "name_en": "Duria Beel",
   "division_ids": [
    1
@@ -18363,7 +18363,7 @@
  },
  {
   "id": 1071,
-  "name_bn": null,
+  "name_bn": "এলাঙ্গী বিল",
   "name_en": "Elangi Beel",
   "division_ids": [
    4
@@ -18415,7 +18415,7 @@
  },
  {
   "id": 1074,
-  "name_bn": null,
+  "name_bn": "এড়ল বিল",
   "name_en": "Eral Beel",
   "division_ids": [
    4
@@ -18637,7 +18637,7 @@
  },
  {
   "id": 1087,
-  "name_bn": null,
+  "name_bn": "ফুলকি বিল",
   "name_en": "Fulki Beel",
   "division_ids": [
    1
@@ -18688,7 +18688,7 @@
  },
  {
   "id": 1090,
-  "name_bn": null,
+  "name_bn": "গাবরোল বিল",
   "name_en": "Gabrol Beel",
   "division_ids": [
    7
@@ -18912,7 +18912,7 @@
  },
  {
   "id": 1103,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gajaria Beel",
   "division_ids": [
    3
@@ -19771,7 +19771,7 @@
  },
  {
   "id": 1153,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    8
@@ -19789,7 +19789,7 @@
  },
  {
   "id": 1154,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    3
@@ -19806,7 +19806,7 @@
  },
  {
   "id": 1155,
-  "name_bn": null,
+  "name_bn": "চর গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    3
@@ -19823,7 +19823,7 @@
  },
  {
   "id": 1156,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    1
@@ -19840,7 +19840,7 @@
  },
  {
   "id": 1157,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    1
@@ -19858,7 +19858,7 @@
  },
  {
   "id": 1158,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    1
@@ -19892,7 +19892,7 @@
  },
  {
   "id": 1160,
-  "name_bn": null,
+  "name_bn": "গজারিয়া বিল",
   "name_en": "Gazaria Beel",
   "division_ids": [
    7
@@ -20198,7 +20198,7 @@
  },
  {
   "id": 1178,
-  "name_bn": null,
+  "name_bn": "ঘোড়াইল বিল",
   "name_en": "Ghorail Beel",
   "division_ids": [
    8
@@ -20405,7 +20405,7 @@
  },
  {
   "id": 1190,
-  "name_bn": null,
+  "name_bn": "গোয়াকারা বিল",
   "name_en": "Goakara Beel",
   "division_ids": [
    6
@@ -20899,7 +20899,7 @@
  },
  {
   "id": 1219,
-  "name_bn": null,
+  "name_bn": "গোপালহাটি বিল",
   "name_en": "Gopalhati Beel",
   "division_ids": [
    3
@@ -20916,7 +20916,7 @@
  },
  {
   "id": 1220,
-  "name_bn": null,
+  "name_bn": "গোপালপুর বিল",
   "name_en": "Gopalpur Beel",
   "division_ids": [
    7
@@ -21039,7 +21039,7 @@
  },
  {
   "id": 1227,
-  "name_bn": null,
+  "name_bn": "গোয়াইন বিল",
   "name_en": "Gowain Beel",
   "division_ids": [
    6
@@ -22152,7 +22152,7 @@
  },
  {
   "id": 1292,
-  "name_bn": null,
+  "name_bn": "হাড়িয়া বিল",
   "name_en": "Haria Beel",
   "division_ids": [
    6
@@ -22237,7 +22237,7 @@
  },
  {
   "id": 1297,
-  "name_bn": null,
+  "name_bn": "হরিরামপুর বিল",
   "name_en": "Harirampur Beel",
   "division_ids": [
    4
@@ -22441,7 +22441,7 @@
  },
  {
   "id": 1309,
-  "name_bn": null,
+  "name_bn": "হাসিল বিল",
   "name_en": "Hasil Beel",
   "division_ids": [
    1
@@ -22765,7 +22765,7 @@
  },
  {
   "id": 1328,
-  "name_bn": null,
+  "name_bn": "হেলেঞ্চা বিল",
   "name_en": "Helencha Beel",
   "division_ids": [
    7
@@ -22886,7 +22886,7 @@
  },
  {
   "id": 1335,
-  "name_bn": null,
+  "name_bn": "হিজলা বিল",
   "name_en": "Hijla Beel",
   "division_ids": [
    6
@@ -22903,7 +22903,7 @@
  },
  {
   "id": 1336,
-  "name_bn": null,
+  "name_bn": "হিজলী বিল",
   "name_en": "Hijli Beel",
   "division_ids": [
    1
@@ -23588,7 +23588,7 @@
  },
  {
   "id": 1376,
-  "name_bn": null,
+  "name_bn": "ইছাকুড়ি বিল",
   "name_en": "Ichhakuri Beel",
   "division_ids": [
    7
@@ -23811,7 +23811,7 @@
  },
  {
   "id": 1389,
-  "name_bn": null,
+  "name_bn": "ইসলাবাড়ি বিল",
   "name_en": "Islabari Beel",
   "division_ids": [
    3
@@ -23913,7 +23913,7 @@
  },
  {
   "id": 1395,
-  "name_bn": null,
+  "name_bn": "জবই বিল",
   "name_en": "Jabai Beel",
   "division_ids": [
    3
@@ -23947,7 +23947,7 @@
  },
  {
   "id": 1397,
-  "name_bn": null,
+  "name_bn": "যদুনাথপুর বিল",
   "name_en": "Jadunathpur Beel",
   "division_ids": [
    4
@@ -24221,7 +24221,7 @@
  },
  {
   "id": 1413,
-  "name_bn": null,
+  "name_bn": "জনগাঁও বিল",
   "name_en": "Jangaon Beel",
   "division_ids": [
    7
@@ -24615,7 +24615,7 @@
  },
  {
   "id": 1436,
-  "name_bn": null,
+  "name_bn": "ঝাওয়াইল বিল",
   "name_en": "Jhawail Beel",
   "division_ids": [
    8
@@ -24957,7 +24957,7 @@
  },
  {
   "id": 1456,
-  "name_bn": null,
+  "name_bn": "জোকা বিল",
   "name_en": "Joka Beel",
   "division_ids": [
    8
@@ -24991,7 +24991,7 @@
  },
  {
   "id": 1458,
-  "name_bn": null,
+  "name_bn": "জোনা বিল",
   "name_en": "Jona Beel",
   "division_ids": [
    1
@@ -25522,7 +25522,7 @@
  },
  {
   "id": 1489,
-  "name_bn": null,
+  "name_bn": "কাচ্ না বিল",
   "name_en": "Kachna Beel",
   "division_ids": [
    7
@@ -25540,7 +25540,7 @@
  },
  {
   "id": 1490,
-  "name_bn": null,
+  "name_bn": "কচুয়া বিল",
   "name_en": "Kachua Beel",
   "division_ids": [
    4
@@ -25574,7 +25574,7 @@
  },
  {
   "id": 1492,
-  "name_bn": null,
+  "name_bn": "কচুয়া বিল",
   "name_en": "Kachua Beel",
   "division_ids": [
    3
@@ -25608,7 +25608,7 @@
  },
  {
   "id": 1494,
-  "name_bn": null,
+  "name_bn": "কচুরি বিল",
   "name_en": "Kachuri Beel",
   "division_ids": [
    8
@@ -25625,7 +25625,7 @@
  },
  {
   "id": 1495,
-  "name_bn": null,
+  "name_bn": "কাদাই বাদলা বিল",
   "name_en": "Kadai Badla Beel",
   "division_ids": [
    3
@@ -25660,7 +25660,7 @@
  },
  {
   "id": 1497,
-  "name_bn": null,
+  "name_bn": "কদমতলা বিল",
   "name_en": "Kadamtala Beel",
   "division_ids": [
    4
@@ -25694,7 +25694,7 @@
  },
  {
   "id": 1499,
-  "name_bn": null,
+  "name_bn": "কাদিরপুর বিল",
   "name_en": "Kadirpur Beel",
   "division_ids": [
    8
@@ -25813,7 +25813,7 @@
  },
  {
   "id": 1506,
-  "name_bn": null,
+  "name_bn": "কৈয়া বিল",
   "name_en": "Kaia Beel",
   "division_ids": [
    6
@@ -25847,7 +25847,7 @@
  },
  {
   "id": 1508,
-  "name_bn": null,
+  "name_bn": "কাইচাইল বিল",
   "name_en": "Kaichail Beel",
   "division_ids": [
    1
@@ -26104,7 +26104,7 @@
  },
  {
   "id": 1523,
-  "name_bn": null,
+  "name_bn": "চর কৈয়া (অংশ) বিল",
   "name_en": "Kaiya Beel",
   "division_ids": [
    8
@@ -26155,7 +26155,7 @@
  },
  {
   "id": 1526,
-  "name_bn": null,
+  "name_bn": "কাজাউড়া বিল",
   "name_en": "Kajaura Beel",
   "division_ids": [
    6
@@ -26223,7 +26223,7 @@
  },
  {
   "id": 1530,
-  "name_bn": null,
+  "name_bn": "কাজুলী বিল",
   "name_en": "Kajuli Beel",
   "division_ids": [
    4
@@ -26500,7 +26500,7 @@
  },
  {
   "id": 1546,
-  "name_bn": null,
+  "name_bn": "কলসদহ বিল",
   "name_en": "Kalasdaha Beel",
   "division_ids": [
    3
@@ -26704,7 +26704,7 @@
  },
  {
   "id": 1558,
-  "name_bn": null,
+  "name_bn": "কালিয়াদহ বিল",
   "name_en": "Kaliadaha Beel",
   "division_ids": [
    1
@@ -26806,7 +26806,7 @@
  },
  {
   "id": 1564,
-  "name_bn": null,
+  "name_bn": "কালিদাসপুর বিল",
   "name_en": "Kalidaspur Beel",
   "division_ids": [
    4
@@ -26840,7 +26840,7 @@
  },
  {
   "id": 1566,
-  "name_bn": null,
+  "name_bn": "কালিগ্রাম বিল",
   "name_en": "Kaligram Beel",
   "division_ids": [
    3
@@ -27171,7 +27171,7 @@
  },
  {
   "id": 1585,
-  "name_bn": null,
+  "name_bn": "কামার বায়সা বিল",
   "name_en": "Kamarbaisa Beel",
   "division_ids": [
    4
@@ -27222,7 +27222,7 @@
  },
  {
   "id": 1588,
-  "name_bn": null,
+  "name_bn": "কামারিয়া বিল",
   "name_en": "Kamaria Beel",
   "division_ids": [
    8
@@ -27822,7 +27822,7 @@
  },
  {
   "id": 1623,
-  "name_bn": null,
+  "name_bn": "কাপনা বিল",
   "name_en": "Kapna Beel",
   "division_ids": [
    6
@@ -27907,7 +27907,7 @@
  },
  {
   "id": 1628,
-  "name_bn": null,
+  "name_bn": "করটিয়াপাড়া বিল",
   "name_en": "Karatia Para Beel",
   "division_ids": [
    1
@@ -28061,7 +28061,7 @@
  },
  {
   "id": 1637,
-  "name_bn": null,
+  "name_bn": "করণা বিল",
   "name_en": "Karna Beel",
   "division_ids": [
    7
@@ -28316,7 +28316,7 @@
  },
  {
   "id": 1652,
-  "name_bn": null,
+  "name_bn": "কাটাখালী বিল",
   "name_en": "Katakhali Beel",
   "division_ids": [
    1
@@ -28452,7 +28452,7 @@
  },
  {
   "id": 1660,
-  "name_bn": null,
+  "name_bn": "কাথলী বিল",
   "name_en": "Kathali Beel",
   "division_ids": [
    4
@@ -29071,7 +29071,7 @@
  },
  {
   "id": 1696,
-  "name_bn": null,
+  "name_bn": "কেন্দ্রী বিল",
   "name_en": "Kendri Beel",
   "division_ids": [
    6
@@ -29756,7 +29756,7 @@
  },
  {
   "id": 1736,
-  "name_bn": null,
+  "name_bn": "খারছাইল বিল",
   "name_en": "Kharchail Beel",
   "division_ids": [
    8
@@ -29790,7 +29790,7 @@
  },
  {
   "id": 1738,
-  "name_bn": null,
+  "name_bn": "খড়িয়া বিল",
   "name_en": "Kharia Nadi Beel",
   "division_ids": [
    6
@@ -29807,7 +29807,7 @@
  },
  {
   "id": 1739,
-  "name_bn": null,
+  "name_bn": "খড়িঞ্চা বিল",
   "name_en": "Kharincha Beel",
   "division_ids": [
    4
@@ -29926,7 +29926,7 @@
  },
  {
   "id": 1746,
-  "name_bn": null,
+  "name_bn": "খয়রা বিল",
   "name_en": "Khayra Beel",
   "division_ids": [
    3
@@ -30898,7 +30898,7 @@
  },
  {
   "id": 1803,
-  "name_bn": null,
+  "name_bn": "কুলা বিল",
   "name_en": "Kula Beel",
   "division_ids": [
    3
@@ -31087,7 +31087,7 @@
  },
  {
   "id": 1814,
-  "name_bn": null,
+  "name_bn": "কুমারগাড়ি বিল",
   "name_en": "Kumargari Beel",
   "division_ids": [
    7
@@ -31121,7 +31121,7 @@
  },
  {
   "id": 1816,
-  "name_bn": null,
+  "name_bn": "কুমারিয়া বিল",
   "name_en": "Kumaria Beel",
   "division_ids": [
    6
@@ -31257,7 +31257,7 @@
  },
  {
   "id": 1824,
-  "name_bn": null,
+  "name_bn": "কুমরী বিল",
   "name_en": "Kumri Beel",
   "division_ids": [
    1
@@ -31546,7 +31546,7 @@
  },
  {
   "id": 1841,
-  "name_bn": null,
+  "name_bn": "কুড়িবাড়ি বিল",
   "name_en": "Kuribari Beel",
   "division_ids": [
    1
@@ -32149,7 +32149,7 @@
  },
  {
   "id": 1876,
-  "name_bn": null,
+  "name_bn": "লাউখালী বিল",
   "name_en": "Laukhali Beel",
   "division_ids": [
    4
@@ -32421,7 +32421,7 @@
  },
  {
   "id": 1892,
-  "name_bn": null,
+  "name_bn": "লুটাই বিল",
   "name_en": "Lutai Beel",
   "division_ids": [
    1
@@ -32591,7 +32591,7 @@
  },
  {
   "id": 1902,
-  "name_bn": null,
+  "name_bn": "মদন বিল",
   "name_en": "Madan Beel",
   "division_ids": [
    1
@@ -32985,7 +32985,7 @@
  },
  {
   "id": 1925,
-  "name_bn": null,
+  "name_bn": "মহিচরণ বিল",
   "name_en": "Mahicharan Beel",
   "division_ids": [
    3
@@ -33395,7 +33395,7 @@
  },
  {
   "id": 1949,
-  "name_bn": null,
+  "name_bn": "মাখল বিল",
   "name_en": "Makhal Beel",
   "division_ids": [
    8
@@ -33671,7 +33671,7 @@
  },
  {
   "id": 1965,
-  "name_bn": null,
+  "name_bn": "মান্দা বিল",
   "name_en": "Manda Beel",
   "division_ids": [
    3
@@ -33705,7 +33705,7 @@
  },
  {
   "id": 1967,
-  "name_bn": null,
+  "name_bn": "মান্দারুয়া বিল",
   "name_en": "Mandarua Beel",
   "division_ids": [
    8
@@ -33909,7 +33909,7 @@
  },
  {
   "id": 1979,
-  "name_bn": null,
+  "name_bn": "মাওড়া বিল",
   "name_en": "Maora Beel",
   "division_ids": [
    1
@@ -34204,7 +34204,7 @@
  },
  {
   "id": 1996,
-  "name_bn": null,
+  "name_bn": "মর্জাত বাঁওড়",
   "name_en": "Marjat Baor",
   "division_ids": [
    4
@@ -35063,7 +35063,7 @@
  },
  {
   "id": 2046,
-  "name_bn": null,
+  "name_bn": "মীর কুমুল্লী বিল",
   "name_en": "Mir Kumulli Beel",
   "division_ids": [
    1
@@ -35818,7 +35818,7 @@
  },
  {
   "id": 2090,
-  "name_bn": null,
+  "name_bn": "নাগদহ বিল",
   "name_en": "Nagdaha Beel",
   "division_ids": [
    7
@@ -35887,7 +35887,7 @@
  },
  {
   "id": 2094,
-  "name_bn": null,
+  "name_bn": "নাগুরা বিল",
   "name_en": "Nagura Beel",
   "division_ids": [
    6
@@ -35972,7 +35972,7 @@
  },
  {
   "id": 2099,
-  "name_bn": null,
+  "name_bn": "নাইন্দা বিল",
   "name_en": "Nainda Beel",
   "division_ids": [
    6
@@ -36040,7 +36040,7 @@
  },
  {
   "id": 2103,
-  "name_bn": null,
+  "name_bn": "নকলা বিল",
   "name_en": "Nakla Beel",
   "division_ids": [
    8
@@ -36125,7 +36125,7 @@
  },
  {
   "id": 2108,
-  "name_bn": null,
+  "name_bn": "নলবাড়ি বিল",
   "name_en": "Nalbari Beel",
   "division_ids": [
    7
@@ -36279,7 +36279,7 @@
  },
  {
   "id": 2117,
-  "name_bn": null,
+  "name_bn": "নালী বিল",
   "name_en": "Nali Beel",
   "division_ids": [
    1
@@ -36466,7 +36466,7 @@
  },
  {
   "id": 2128,
-  "name_bn": null,
+  "name_bn": "নলুয়া বিল",
   "name_en": "Nalua Beel",
   "division_ids": [
    1
@@ -36483,7 +36483,7 @@
  },
  {
   "id": 2129,
-  "name_bn": null,
+  "name_bn": "নলুয়া বিল",
   "name_en": "Nalua Beel",
   "division_ids": [
    1
@@ -36639,7 +36639,7 @@
  },
  {
   "id": 2138,
-  "name_bn": null,
+  "name_bn": "চর নান্দিনা বিল",
   "name_en": "Nandina Beel",
   "division_ids": [
    3
@@ -36810,7 +36810,7 @@
  },
  {
   "id": 2148,
-  "name_bn": null,
+  "name_bn": "নারায়ণপুর বিল",
   "name_en": "Narayanpur Beel",
   "division_ids": [
    3
@@ -36861,7 +36861,7 @@
  },
  {
   "id": 2151,
-  "name_bn": null,
+  "name_bn": "নারকিলা বিল",
   "name_en": "Narkila Beel",
   "division_ids": [
    6
@@ -36963,7 +36963,7 @@
  },
  {
   "id": 2157,
-  "name_bn": null,
+  "name_bn": "নাসিরাবাদ বিল",
   "name_en": "Nasirabad Beel",
   "division_ids": [
    7
@@ -36980,7 +36980,7 @@
  },
  {
   "id": 2158,
-  "name_bn": null,
+  "name_bn": "নাথুর বিল",
   "name_en": "Nathur Beel",
   "division_ids": [
    4
@@ -37066,7 +37066,7 @@
  },
  {
   "id": 2163,
-  "name_bn": null,
+  "name_bn": "নাউতারা বিল",
   "name_en": "Nautara Beel",
   "division_ids": [
    7
@@ -37374,7 +37374,7 @@
  },
  {
   "id": 2181,
-  "name_bn": null,
+  "name_bn": "নেয়ানপুর বিল",
   "name_en": "Neyanpur Beel",
   "division_ids": [
    7
@@ -37459,7 +37459,7 @@
  },
  {
   "id": 2186,
-  "name_bn": null,
+  "name_bn": "নিখরিয়া বিল",
   "name_en": "Nikharia Beel",
   "division_ids": [
    1
@@ -37493,7 +37493,7 @@
  },
  {
   "id": 2188,
-  "name_bn": null,
+  "name_bn": "নিকলা বিল",
   "name_en": "Nikla Beel",
   "division_ids": [
    1
@@ -37629,7 +37629,7 @@
  },
  {
   "id": 2196,
-  "name_bn": null,
+  "name_bn": "নিরাইল বিল",
   "name_en": "Nirail Beel",
   "division_ids": [
    1
@@ -37714,7 +37714,7 @@
  },
  {
   "id": 2201,
-  "name_bn": null,
+  "name_bn": "নোয়াদিয়া দিগর বিল",
   "name_en": "Noadia Digar Beel",
   "division_ids": [
    8
@@ -37833,7 +37833,7 @@
  },
  {
   "id": 2208,
-  "name_bn": null,
+  "name_bn": "নূরইল বিল",
   "name_en": "Nurail Beel",
   "division_ids": [
    3
@@ -37918,7 +37918,7 @@
  },
  {
   "id": 2213,
-  "name_bn": null,
+  "name_bn": "পাবিজুড়ী বিল",
   "name_en": "Pabijuri Beel",
   "division_ids": [
    6
@@ -38003,7 +38003,7 @@
  },
  {
   "id": 2218,
-  "name_bn": null,
+  "name_bn": "পচা বস্তা বিল",
   "name_en": "Pachabasta Beel",
   "division_ids": [
    7
@@ -38313,7 +38313,7 @@
  },
  {
   "id": 2236,
-  "name_bn": null,
+  "name_bn": "পাগলা বিল",
   "name_en": "Pagla Beel",
   "division_ids": [
    8
@@ -38332,7 +38332,7 @@
  },
  {
   "id": 2237,
-  "name_bn": null,
+  "name_bn": "পাগলী বিল",
   "name_en": "Pagli Beel",
   "division_ids": [
    8
@@ -38403,7 +38403,7 @@
  },
  {
   "id": 2241,
-  "name_bn": null,
+  "name_bn": "পাইকডাঙ্গা বিল",
   "name_en": "Paikdanga Beel",
   "division_ids": [
    7
@@ -38692,7 +38692,7 @@
  },
  {
   "id": 2258,
-  "name_bn": null,
+  "name_bn": "পকুয়া বিল",
   "name_en": "Pakua Beel",
   "division_ids": [
    6
@@ -38709,7 +38709,7 @@
  },
  {
   "id": 2259,
-  "name_bn": null,
+  "name_bn": "পাকুরিয়া বিল",
   "name_en": "Pakuria Beel",
   "division_ids": [
    1
@@ -38778,7 +38778,7 @@
  },
  {
   "id": 2263,
-  "name_bn": null,
+  "name_bn": "পালিমা বিল",
   "name_en": "Palima Beel",
   "division_ids": [
    1
@@ -38965,7 +38965,7 @@
  },
  {
   "id": 2274,
-  "name_bn": null,
+  "name_bn": "পাঁচুয়া বিল",
   "name_en": "Panchua Beel",
   "division_ids": [
    1
@@ -39067,7 +39067,7 @@
  },
  {
   "id": 2280,
-  "name_bn": null,
+  "name_bn": "পানিচাপড়া বিল",
   "name_en": "Panichapra Beel",
   "division_ids": [
    6
@@ -39288,7 +39288,7 @@
  },
  {
   "id": 2293,
-  "name_bn": null,
+  "name_bn": "চর পারেঙ্গা বিল",
   "name_en": "Parenga Beel",
   "division_ids": [
    2
@@ -39634,7 +39634,7 @@
  },
  {
   "id": 2313,
-  "name_bn": null,
+  "name_bn": "পৌলী বিল",
   "name_en": "Pauli Beel",
   "division_ids": [
    1
@@ -39685,7 +39685,7 @@
  },
  {
   "id": 2316,
-  "name_bn": null,
+  "name_bn": "পায়রাডাঙ্গা বিল",
   "name_en": "Payradanga Beel",
   "division_ids": [
    7
@@ -39926,7 +39926,7 @@
  },
  {
   "id": 2330,
-  "name_bn": null,
+  "name_bn": "ফলিয়া বিল",
   "name_en": "Phalia Beel",
   "division_ids": [
    7
@@ -40492,7 +40492,7 @@
  },
  {
   "id": 2363,
-  "name_bn": null,
+  "name_bn": "পুবাইল বিল",
   "name_en": "Pubail Beel",
   "division_ids": [
    1
@@ -40543,7 +40543,7 @@
  },
  {
   "id": 2366,
-  "name_bn": null,
+  "name_bn": "পুগলই বিল",
   "name_en": "Puglai Beel",
   "division_ids": [
    8
@@ -40816,7 +40816,7 @@
  },
  {
   "id": 2382,
-  "name_bn": null,
+  "name_bn": "পুড়াখালী বিল",
   "name_en": "Purakhali Beel",
   "division_ids": [
    4
@@ -40850,7 +40850,7 @@
  },
  {
   "id": 2384,
-  "name_bn": null,
+  "name_bn": "পুরানহাটি বিল",
   "name_en": "Puranhati Beel",
   "division_ids": [
    1
@@ -40986,7 +40986,7 @@
  },
  {
   "id": 2392,
-  "name_bn": null,
+  "name_bn": "পুটিয়া বিল",
   "name_en": "Putia Beel",
   "division_ids": [
    8
@@ -41038,7 +41038,7 @@
  },
  {
   "id": 2395,
-  "name_bn": null,
+  "name_bn": "পুটিমারী বিল",
   "name_en": "Putimari Beel",
   "division_ids": [
    7
@@ -41072,7 +41072,7 @@
  },
  {
   "id": 2397,
-  "name_bn": null,
+  "name_bn": "পুটকা বিল",
   "name_en": "Putka Beel",
   "division_ids": [
    6
@@ -41483,7 +41483,7 @@
  },
  {
   "id": 2421,
-  "name_bn": null,
+  "name_bn": "রাঙ্গামাটি বিল",
   "name_en": "Rangamati Beel",
   "division_ids": [
    6
@@ -41517,7 +41517,7 @@
  },
  {
   "id": 2423,
-  "name_bn": null,
+  "name_bn": "রঙ্গিয়া বিল",
   "name_en": "Rangia Beel",
   "division_ids": [
    6
@@ -41602,7 +41602,7 @@
  },
  {
   "id": 2428,
-  "name_bn": null,
+  "name_bn": "রাওনা বিল",
   "name_en": "Raona Beel",
   "division_ids": [
    8
@@ -41756,7 +41756,7 @@
  },
  {
   "id": 2437,
-  "name_bn": null,
+  "name_bn": "রতিয়া বিল",
   "name_en": "Ratia Beel",
   "division_ids": [
    7
@@ -42971,7 +42971,7 @@
  },
  {
   "id": 2508,
-  "name_bn": null,
+  "name_bn": "সৈয়দপুর বিল",
   "name_en": "Saidpur Beel",
   "division_ids": [
    8
@@ -43398,7 +43398,7 @@
  },
  {
   "id": 2533,
-  "name_bn": null,
+  "name_bn": "সলুয়া বিল",
   "name_en": "Salua Beel",
   "division_ids": [
    1
@@ -44168,7 +44168,7 @@
  },
  {
   "id": 2578,
-  "name_bn": null,
+  "name_bn": "শাকপালা বিল",
   "name_en": "Shakpala Beel",
   "division_ids": [
    7
@@ -44202,7 +44202,7 @@
  },
  {
   "id": 2580,
-  "name_bn": null,
+  "name_bn": "শালদীঘা বিল",
   "name_en": "Shaldigha Beel",
   "division_ids": [
    6
@@ -44304,7 +44304,7 @@
  },
  {
   "id": 2586,
-  "name_bn": null,
+  "name_bn": "ষাটবাড়িয়া বিল",
   "name_en": "Shatbaria Beel",
   "division_ids": [
    2
@@ -44338,7 +44338,7 @@
  },
  {
   "id": 2588,
-  "name_bn": null,
+  "name_bn": "সেরুডাঙ্গা বিল",
   "name_en": "Sherudanga Beel",
   "division_ids": [
    7
@@ -44389,7 +44389,7 @@
  },
  {
   "id": 2591,
-  "name_bn": null,
+  "name_bn": "শিবনগর বিল",
   "name_en": "Shibnagar Beel",
   "division_ids": [
    3
@@ -44457,7 +44457,7 @@
  },
  {
   "id": 2595,
-  "name_bn": null,
+  "name_bn": "সিংদহ বিল",
   "name_en": "Shingdaha Beel",
   "division_ids": [
    8
@@ -44681,7 +44681,7 @@
  },
  {
   "id": 2608,
-  "name_bn": null,
+  "name_bn": "শিকারী বিল",
   "name_en": "Sikari Beel",
   "division_ids": [
    3
@@ -44749,7 +44749,7 @@
  },
  {
   "id": 2612,
-  "name_bn": null,
+  "name_bn": "সিলিমপুর বিল",
   "name_en": "Silimpur Beel",
   "division_ids": [
    4
@@ -44851,7 +44851,7 @@
  },
  {
   "id": 2618,
-  "name_bn": null,
+  "name_bn": "সিঙ্গা বিল",
   "name_en": "Singa Beel",
   "division_ids": [
    1
@@ -45691,7 +45691,7 @@
  },
  {
   "id": 2667,
-  "name_bn": null,
+  "name_bn": "সোনামূখী বিল",
   "name_en": "Sonamukhi Beel",
   "division_ids": [
    8
@@ -46427,7 +46427,7 @@
  },
  {
   "id": 2710,
-  "name_bn": null,
+  "name_bn": "টাকিমারী বিল",
   "name_en": "Takimari Beel",
   "division_ids": [
    8
@@ -46530,7 +46530,7 @@
  },
  {
   "id": 2716,
-  "name_bn": null,
+  "name_bn": "তালতলা বিল",
   "name_en": "Taltala Beel",
   "division_ids": [
    8
@@ -46721,7 +46721,7 @@
  },
  {
   "id": 2727,
-  "name_bn": null,
+  "name_bn": "তারদহ বিল",
   "name_en": "Tardaha Beel",
   "division_ids": [
    7
@@ -46807,7 +46807,7 @@
  },
  {
   "id": 2732,
-  "name_bn": null,
+  "name_bn": "তেগাড়া বিল",
   "name_en": "Tegara Beel",
   "division_ids": [
    3
@@ -46894,7 +46894,7 @@
  },
  {
   "id": 2737,
-  "name_bn": null,
+  "name_bn": "তেলিয়ান বিল",
   "name_en": "Telian Beel",
   "division_ids": [
    7
@@ -46911,7 +46911,7 @@
  },
  {
   "id": 2738,
-  "name_bn": null,
+  "name_bn": "তেলিয়ানী বিল",
   "name_en": "Teliani Beel",
   "division_ids": [
    7
@@ -46962,7 +46962,7 @@
  },
  {
   "id": 2741,
-  "name_bn": null,
+  "name_bn": "টেংরা বিল",
   "name_en": "Tengra Beel",
   "division_ids": [
    6
@@ -47032,7 +47032,7 @@
  },
  {
   "id": 2745,
-  "name_bn": null,
+  "name_bn": "চর টেপারকুঠি বিল",
   "name_en": "Teparkuthi Beel",
   "division_ids": [
    7
@@ -47083,7 +47083,7 @@
  },
  {
   "id": 2748,
-  "name_bn": null,
+  "name_bn": "তেরাইল বিল",
   "name_en": "Terail Beel",
   "division_ids": [
    4
@@ -47596,7 +47596,7 @@
  },
  {
   "id": 2778,
-  "name_bn": null,
+  "name_bn": "উগদল বিল",
   "name_en": "Udgal Beel",
   "division_ids": [
    6
@@ -47784,7 +47784,7 @@
  },
  {
   "id": 2789,
-  "name_bn": null,
+  "name_bn": "উজলপুর বিল",
   "name_en": "Ujalpur Beel",
   "division_ids": [
    4
@@ -48297,7 +48297,7 @@
  },
  {
   "id": 2819,
-  "name_bn": null,
+  "name_bn": "উথরাইল বিল",
   "name_en": "Uthrail Beel",
   "division_ids": [
    3
