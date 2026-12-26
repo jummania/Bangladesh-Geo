@@ -884,8 +884,8 @@ module.exports=async(req,res)=>{
       ?`${cfg.pluralEn} (${cfg.pluralBn})${parentHint?' — '+parentHint:''} — Bangladesh Geo`
       :`${cfg.pluralBn} (${cfg.pluralEn})${parentHint?' — '+parentHint:''} — Bangladesh Geo`;
     const desc=isEn()
-      ?`${sentence.replace(/:$/,'')}. The complete list with Bengali and English names and sources is given here.`
-      :`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ সম্পূর্ণ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
+      ?`${sentence.replace(/:$/,'')}. The list with Bengali and English names and sources is given here.`
+      :`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
     const pg=pageInfo(q,total);
     const filterParams={};for(const f of ['division_id','district_id','upazila_id','union_id','city_corporation_id','municipality_id','postcode','postcode_id','parent_river_id'])if(q[f]!==undefined)filterParams[f]=q[f];
     const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
