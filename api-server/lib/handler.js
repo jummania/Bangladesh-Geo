@@ -13,6 +13,7 @@ const TABLES={
  'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
+ 'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode','postcode_id','type']},
  'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
@@ -209,7 +210,7 @@ function send(res,code,obj){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','height_m']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','height_m']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
@@ -237,6 +238,7 @@ function sortValue(table,row,key){
   case 'ward':return row.ward||null;
   case 'thana':return row.thana_bn||row.thana_en||null;
   case 'type':return row.type_bn||(Array.isArray(row.type)?row.type.join(', '):row.type)||null;
+  case 'status':return row.status||null;
   case 'location':return row.location_text||null;
   case 'postcode':return row.postcode?Number(row.postcode):null;
   case 'area_ha':return row.area_ha!=null?Number(row.area_ha):null;
@@ -294,7 +296,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:326,'municipality-areas':10846,'special-units':12,'mass-graves':3048,postcodes:1349,thanas:638,'tourist-places':2175,rivers:1415,haors:313,bils:2844,islands:110,chars:83,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:169}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:326,'municipality-areas':10846,'special-units':12,'mass-graves':3040,postcodes:1349,thanas:638,'post-offices':9788,'tourist-places':2017,rivers:1415,haors:313,bils:2844,islands:109,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:169}});
  }
 
  if(parts[0]==='analysis'){

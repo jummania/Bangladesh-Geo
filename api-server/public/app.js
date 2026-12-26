@@ -21,7 +21,7 @@ const REPO_URL = "https://github.com/jummania/Bangladesh-Geo";
 const PAGE = 10; // matches API default perPage (min 5, max 100)
 
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"বধ্যভূমি ও গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", riversTab:"নদী", haorsTab:"হাওর", bilsTab:"বিল", islandsTab:"দ্বীপ", charsTab:"চর", hillsTab:"পাহাড়", waterfallsTab:"ঝরনা", forestsTab:"বন ও জাতীয় উদ্যান", railwayStationsTab:"রেলস্টেশন", airportsTab:"বিমানবন্দর", portsTab:"বন্দর", universitiesTab:"বিশ্ববিদ্যালয়", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
+  bn: { title:"বাংলাদেশ জিও", browse:"ব্রাউজ", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"বধ্যভূমি ও গণকবর", postcodesTab:"পোস্টকোড", thanasTab:"থানা", postOfficesTab:"পোস্ট অফিস", touristTab:"ভ্রমণের জায়গা", riversTab:"নদী", haorsTab:"হাওর", bilsTab:"বিল", islandsTab:"দ্বীপ", charsTab:"চর", hillsTab:"পাহাড়", waterfallsTab:"ঝরনা", forestsTab:"বন ও জাতীয় উদ্যান", railwayStationsTab:"রেলস্টেশন", airportsTab:"বিমানবন্দর", portsTab:"বন্দর", universitiesTab:"বিশ্ববিদ্যালয়", touristTitle:"ভ্রমণের জায়গা", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: 1000",
     eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
     heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য।",
     searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:",
@@ -29,15 +29,15 @@ const I18N = {
     footer:"তথ্যসূত্র",
     divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
     "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
-    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"বধ্যভূমি ও গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", "tourist-places":"ভ্রমণের জায়গা", rivers:"নদী", haors:"হাওর", bils:"বিল", islands:"দ্বীপ", chars:"চর", hills:"পাহাড়", waterfalls:"ঝরনা", forests:"বন ও জাতীয় উদ্যান", "railway-stations":"রেলস্টেশন", airports:"বিমানবন্দর", ports:"বন্দর", universities:"বিশ্ববিদ্যালয়",
+    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"বধ্যভূমি ও গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", "post-offices":"পোস্ট অফিস", "tourist-places":"ভ্রমণের জায়গা", rivers:"নদী", haors:"হাওর", bils:"বিল", islands:"দ্বীপ", chars:"চর", hills:"পাহাড়", waterfalls:"ঝরনা", forests:"বন ও জাতীয় উদ্যান", "railway-stations":"রেলস্টেশন", airports:"বিমানবন্দর", ports:"বন্দর", universities:"বিশ্ববিদ্যালয়",
     population:"জনসংখ্যা", households:"খানা", male:"পুরুষ", female:"নারী", hijra:"হিজড়া",
     formed:"গঠিত", formedYear:"গঠিত বছর", bbs:"BBS কোড", location:"অবস্থান", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
     results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
-    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"বধ্যভূমি ও গণকবর", river:"নদী", haor:"হাওর", bil:"বিল", island:"দ্বীপ", char:"চর", hill:"পাহাড়", waterfall:"ঝরনা", forest:"বন ও জাতীয় উদ্যান", railwayStation:"রেলস্টেশন", airport:"বিমানবন্দর", port:"বন্দর", university:"বিশ্ববিদ্যালয়", establishedYear:"প্রতিষ্ঠিত", touristPlace:"ভ্রমণের জায়গা", postcode:"পোস্টকোড", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য", lengthKm:"দৈর্ঘ্য (কিমি)", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ" },
-  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Killing Field & Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", touristTab:"Tourist Place", riversTab:"Rivers", haorsTab:"Haors", bilsTab:"Bils", islandsTab:"Islands", charsTab:"Chars", hillsTab:"Hills", waterfallsTab:"Waterfalls", forestsTab:"Forests & National Parks", railwayStationsTab:"Railway Stations", airportsTab:"Airports", portsTab:"Ports", universitiesTab:"Universities", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
+    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"বধ্যভূমি ও গণকবর", river:"নদী", haor:"হাওর", bil:"বিল", island:"দ্বীপ", char:"চর", hill:"পাহাড়", waterfall:"ঝরনা", forest:"বন ও জাতীয় উদ্যান", railwayStation:"রেলস্টেশন", airport:"বিমানবন্দর", port:"বন্দর", university:"বিশ্ববিদ্যালয়", establishedYear:"প্রতিষ্ঠিত", touristPlace:"ভ্রমণের জায়গা", postcode:"পোস্টকোড", postOffice:"পোস্ট অফিস", status:"অবস্থা", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য", lengthKm:"দৈর্ঘ্য (কিমি)", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ" },
+  en: { title:"Bangladesh Geo", browse:"Browse", city:"City Corporation", municipality:"Municipality", massgraves:"Killing Field & Mass Grave", postcodesTab:"Postcode", thanasTab:"Thana", postOfficesTab:"Post Office", touristTab:"Tourist Place", riversTab:"Rivers", haorsTab:"Haors", bilsTab:"Bils", islandsTab:"Islands", charsTab:"Chars", hillsTab:"Hills", waterfallsTab:"Waterfalls", forestsTab:"Forests & National Parks", railwayStationsTab:"Railway Stations", airportsTab:"Airports", portsTab:"Ports", universitiesTab:"Universities", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
     searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:",
@@ -45,24 +45,24 @@ const I18N = {
     footer:"Sources",
     divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
     "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
-    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Killing Fields & Mass Graves", postcodes:"Postcodes", thanas:"Thanas", "tourist-places":"Tourist Places", rivers:"Rivers", haors:"Haors", bils:"Bils", islands:"Islands", chars:"Chars", hills:"Hills", waterfalls:"Waterfalls", forests:"Forests & National Parks", "railway-stations":"Railway Stations", airports:"Airports", ports:"Ports", universities:"Universities",
+    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Killing Fields & Mass Graves", postcodes:"Postcodes", thanas:"Thanas", "post-offices":"Post Offices", "tourist-places":"Tourist Places", rivers:"Rivers", haors:"Haors", bils:"Bils", islands:"Islands", chars:"Chars", hills:"Hills", waterfalls:"Waterfalls", forests:"Forests & National Parks", "railway-stations":"Railway Stations", airports:"Airports", ports:"Ports", universities:"Universities",
     population:"Population", households:"Households", male:"Male", female:"Female", hijra:"Hijra",
     formed:"Formed", formedYear:"Formed year", bbs:"BBS code", location:"Location", map:"View on map", osm:"OpenStreetMap",
     results:"results", total:"Total", showing:"Showing", loading:"Loading…",
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
     source:"Source", website:"Website", govSite:"Government website of this union", allDivisions:"All divisions", allCity:"All city corporations",
-    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Killing Field & Mass Grave", river:"River", haor:"Haor", bil:"Bil", island:"Island", char:"Char", hill:"Hill", waterfall:"Waterfall", forest:"Forest & National Park", railwayStation:"Railway Station", airport:"Airport", port:"Port", university:"University", establishedYear:"Established", touristPlace:"Tourist Place", postcode:"Postcode", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates", name:"Name", info:"Info", lengthKm:"Length (km)", areaHa:"Area (hectares)", heightM:"Height (m)", sourceMouth:"Source mouth", outfallMouth:"Outfall mouth" }
+    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Killing Field & Mass Grave", river:"River", haor:"Haor", bil:"Bil", island:"Island", char:"Char", hill:"Hill", waterfall:"Waterfall", forest:"Forest & National Park", railwayStation:"Railway Station", airport:"Airport", port:"Port", university:"University", establishedYear:"Established", touristPlace:"Tourist Place", postcode:"Postcode", postOffice:"Post Office", status:"Status", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates", name:"Name", info:"Info", lengthKm:"Length (km)", areaHa:"Area (hectares)", heightM:"Height (m)", sourceMouth:"Source mouth", outfallMouth:"Outfall mouth" }
 };
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
-const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas"];
-const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", special:"special-units" };
+const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","forests","railway-stations","airports","ports","universities"];
+const TAB_TABLE = { browse:"divisions", city:"city-corporations", municipality:"municipalities", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", special:"special-units" };
 const TABLE_TAB = { divisions:"browse", districts:"browse", upazilas:"browse", unions:"browse", villages:"browse",
   "city-corporations":"city", "city-areas":"city", municipalities:"municipality", "municipality-areas":"municipality",
-  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "tourist-places":"tourist", rivers:"rivers" };
+  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
-const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, tourist: PAGE, rivers: PAGE, haors: PAGE, bils: PAGE, islands: PAGE, chars: PAGE, hills: PAGE, waterfalls: PAGE, forests: PAGE, "railway-stations": PAGE, airports: PAGE, ports: PAGE, universities: PAGE, special: PAGE };
+const shown = { browse: PAGE, city: PAGE, municipality: PAGE, massgraves: PAGE, postcodes: PAGE, thanas: PAGE, "post-offices": PAGE, tourist: PAGE, rivers: PAGE, haors: PAGE, bils: PAGE, islands: PAGE, chars: PAGE, hills: PAGE, waterfalls: PAGE, forests: PAGE, "railway-stations": PAGE, airports: PAGE, ports: PAGE, universities: PAGE, special: PAGE };
 function routeURL(){
   let path = "/";
   if(currentSearch && !routeTable) path = "/search";
@@ -176,6 +176,8 @@ const divisionCol = ["division", r => parentCell("divisions", "divisions", r.div
 const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza), "mauza"];
 const wardCol = ["ward", r => textCell(r.ward), "ward"];
 const typeCol = ["type", r => textCell(typeLabel(r)), "type"];
+const STATUS_BN = {proposed:"প্রস্তাবিত", closed:"বন্ধ", suspended:"স্থগিত", vanished:"হারিয়ে গেছে (নিমজ্জিত)", existing:"চালু"};
+const statusCol = ["status", r => textCell(r.status ? (lang === "en" ? r.status : (STATUS_BN[r.status] || r.status)) : "—"), "status"];
 const TABLE_COLS = {
   divisions: [formedCol],
   districts: [divisionCol, formedCol],
@@ -192,6 +194,7 @@ const TABLE_COLS = {
   "mass-graves": [typeCol, ["location", r => textCell(r.location_text), "location"], mauzaCol, upazilaCol, districtCol],
   postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
   thanas: [typeCol, upazilaCol, districtCol],
+  "post-offices": [["postcode", r => textCell(r.postcode), "postcode"], typeCol, upazilaCol, districtCol],
   "tourist-places": [districtCol, divisionCol],
   rivers: [["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
   haors: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
@@ -201,13 +204,13 @@ const TABLE_COLS = {
   hills: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
   waterfalls: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
   forests: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  "railway-stations": [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"]],
+  "railway-stations": [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"], statusCol],
   airports: [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"]],
-  ports: [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"]],
+  ports: [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"], statusCol],
   universities: [["establishedYear", r => textCell(r.established_year != null ? bnNum(r.established_year) : "—"), "established_year"]],
 };
 // Tables with no population/households of their own get no such columns.
-const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "tourist-places", "rivers", "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests", "railway-stations", "airports", "ports", "universities"]);
+const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "post-offices", "tourist-places", "rivers", "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests", "railway-stations", "airports", "ports", "universities"]);
 function cardHTML(table, r, clickableLabel) {
   const pop = r.population != null ? r.population : r.population_total;
   const hh = r.households != null ? r.households : r.households_total;
@@ -509,7 +512,7 @@ async function fetchOne(table, id) {
 const SINGULAR = { divisions:"division", districts:"district", upazilas:"upazila", unions:"union",
   villages:"village", "city-corporations":"cityCorporation", "city-areas":"cityArea",
   municipalities:"municipality", "municipality-areas":"municipalityArea",
-  "special-units":"specialUnit", "mass-graves":"massGrave", postcodes:"postcode", thanas:"thana", rivers:"river", haors:"haor", bils:"bil", islands:"island", chars:"char", hills:"hill", waterfalls:"waterfall", forests:"forest", "railway-stations":"railwayStation", airports:"airport", ports:"port", universities:"university", "tourist-places":"touristPlace" };
+  "special-units":"specialUnit", "mass-graves":"massGrave", postcodes:"postcode", thanas:"thana", "post-offices":"postOffice", rivers:"river", haors:"haor", bils:"bil", islands:"island", chars:"char", hills:"hill", waterfalls:"waterfall", forests:"forest", "railway-stations":"railwayStation", airports:"airport", ports:"port", universities:"university", "tourist-places":"touristPlace" };
 async function parentChain(table, r) {
   // Returns nodes from the record itself up to division: [{table,id,record,label}]
   const nodes = [{ table, id: r.id, record: r }];

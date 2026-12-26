@@ -40,18 +40,28 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `villages` | গ্রাম | 90,049 | union |
 | `city_corporations` | সিটি কর্পোরেশন | 12 | district, division |
 | `city_areas` | সিটি এলাকা | 4,307 | city corporation |
-| `municipalities` | পৌরসভা | 327 | district, upazila |
+| `municipalities` | পৌরসভা | 326 | district, upazila |
 | `municipality_areas` | পৌর এলাকা | 10,846 | municipality |
 | `thanas` | থানা | 638 | district, upazila |
 | `postcodes` | পোস্টকোড | 1,349 | division, district, upazila |
-| `mass_graves` | গণকবর | 2,768 | district, upazila, village |
+| `mass_graves` | বধ্যভূমি ও গণকবর | 3,040 | district, upazila, village |
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
-| `tourist_places` | ভ্রমণের জায়গা | 2,027 | union, thana, upazila, district, division |
+| `tourist_places` | ভ্রমণের জায়গা | 2,017 | union, thana, upazila, district, division |
 | `rivers` | নদী | 1,415 | parent river (`parent_river_id`, distributary relation) |
-| `haors` | হাওর | 309 | division, district, upazila (junction tables) |
+| `haors` | হাওর | 313 | division, district, upazila (junction tables) |
 | `river_divisions` / `river_districts` / `river_upazilas` | নদী junction | — | river ↔ division/district/upazila |
 | `haor_divisions` / `haor_districts` / `haor_upazilas` | হাওর junction | — | haor ↔ division/district/upazila |
-| `post_offices` | পোস্ট অফিস | 9,788 | thana, district, division |
+| `bils` | বিল | 2,844 | division, district, upazila (junction tables) |
+| `islands` | দ্বীপ | 109 | division, district, upazila (junction tables) |
+| `chars` | চর | 81 | division, district, upazila (junction tables) |
+| `hills` | পাহাড় | 35 | division, district, upazila (junction tables) |
+| `waterfalls` | ঝরনা | 40 | division, district, upazila (junction tables) |
+| `forests` | বন ও জাতীয় উদ্যান | 53 | division, district, upazila (junction tables) |
+| `railway_stations` | রেলস্টেশন | 542 | division, district, upazila (junction tables); `status: proposed` on 10 not yet operating |
+| `airports` | বিমানবন্দর | 15 | division, district, upazila (junction tables) |
+| `ports` | বন্দর | 84 | division, district, upazila (junction tables); `status: closed`/`suspended` where applicable |
+| `universities` | বিশ্ববিদ্যালয় | 169 | division, district, upazila (junction tables) |
+| `post_offices` | পোস্ট অফিস | 9,788 | thana, upazila, district, division, postcode |
 
 Files are organised as follows:
 
