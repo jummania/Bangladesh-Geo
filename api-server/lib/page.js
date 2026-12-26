@@ -79,9 +79,12 @@ function parents(table,row){
    // Smallest parent first (Jumman, 2026-12-26): village/city area ->
    // union/thana -> upazila -> district -> division.
    if(row.village_id)add('villages',byId('villages',row.village_id));
+   if(row.municipality_area_id)add('municipality-areas',byId('municipality-areas',row.municipality_area_id));
    if(row.city_area_id)add('city-areas',byId('city-areas',row.city_area_id));
    if(row.union_id)add('unions',byId('unions',row.union_id));
+   if(row.municipality_id)add('municipalities',byId('municipalities',row.municipality_id));
    if(row.thana_id)add('thanas',byId('thanas',row.thana_id));
+   if(row.city_corporation_id)add('city-corporations',byId('city-corporations',row.city_corporation_id));
    const uid=(row.upazila_ids||[])[0],did=(row.district_ids||[])[0],vid=(row.division_ids||[])[0];
    if(uid)add('upazilas',byId('upazilas',uid));
    if(did)add('districts',byId('districts',did));
@@ -122,7 +125,7 @@ const SOURCES={
  hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
  waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
  forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়ার রেলস্টেশনের তালিকা অনুযায়ী ৫৪২টি; এর মধ্যে ১০টি প্রস্তাবিত (অবস্থা কলামে চিহ্নিত, এখনো চালু নয়)। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
+ 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়ার রেলস্টেশনের তালিকা অনুযায়ী ৫৭১টি (বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে); এর মধ্যে প্রস্তাবিত/বন্ধগুলো অবস্থা কলামে চিহ্নিত। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
  airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, বাকিগুলো সীমিত/নির্মাণাধীন।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
@@ -141,7 +144,7 @@ const SOURCES_EN={
  hills:'Note: no official complete hill list exists; this follows Bengali Wikipedia peak list and categories. Heights are GPS-based; officially recognised highest is Tazing Dong (Bijoy), by GPS Saka Haphong is highest.',
  waterfalls:'Note: no official complete waterfall list exists; this follows the Bengali Wikipedia waterfall category with verified locations.',
  forests:'Note: terrestrial protected forests — 19 national parks, 19 wildlife sanctuaries, 10 ecoparks, 2 safari parks, 3 others; per Forest Department declarations (Wikipedia list). Marine protected areas and dolphin sanctuaries are not included.',
- 'railway-stations':'Note: 542 stations per Bengali Wikipedia list; 10 of them are proposed (marked in the status column, not yet operating). No official complete list is published.',
+ 'railway-stations':'Note: 571 stations per Bengali Wikipedia and RailTrack BD lists; proposed/closed ones are marked (marked in the status column, not yet operating). No official complete list is published.',
  airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, rest limited/under construction.',
  ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
@@ -223,7 +226,7 @@ function describeParts(table,row,chain){
   return [first,facts.length?facts.join(', ')+'.':''];
  }
  let first=`${nm(row)} একটি ${cfg.bn}`;
- if(chain.length)first+=`, যা ${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
+ const loc=row.location_text_bn?locative(row.location_text_bn+' এলাকা')+', ':''; if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
  first+='।';
  const agg=row.population==null?rowTotals(table,row):null;
  const pop=row.population!=null?row:agg;
@@ -252,7 +255,7 @@ function describeHtml(table,row,chain){
   return `<p class="detail-sentence">${first}</p>`;
  }
  let first=`${esc(nm(row))} একটি ${cfg.bn}`;
- if(chain.length)first+=`, যা ${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
+ const loc=row.location_text_bn?esc(locative(row.location_text_bn+' এলাকা'))+', ':''; if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
  first+='।';
  return `<p class="detail-sentence">${first}</p>`;
 }
@@ -448,7 +451,23 @@ function detailFacts(table,row,extraCounts){
  add('মৌজা',row.mauza_en||row.mouza);add('মৌজা কোড',row.mauza_code);
  add('গ্রাম কোড',row.village_code);
  add('BBS কোড',row.bbs_code);
- add('অবস্থান (বিবরণ)',row.location_text);
+ add('অবস্থান (বিবরণ)',row.location_text||row.location_text_bn);
+ add('ঠিকানা',row.address_bn);
+ add('রেললাইন',isEn()?(row.line_en||row.line_bn):row.line_bn);
+ add('স্টেশন কোড',row.station_code);
+ if(row.train_count!=null)add('ট্রেন চলাচল',isEn()?bnNum(row.train_count)+' trains':bnNum(row.train_count)+'টি ট্রেন');
+ add('আগের স্টেশন',row.previous_station);add('পরের স্টেশন',row.next_station);
+ if(row.opened_year)add('চালু',isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে');
+ if(row.platforms!=null)add('প্ল্যাটফর্ম',bnNum(row.platforms));
+ if(row.parking!=null)add('পার্কিং',row.parking?L('আছে','Yes'):L('নেই','No'));
+ if(row.bicycle!=null)add('সাইকেল সুবিধা',row.bicycle?L('আছে','Yes'):L('নেই','No'));
+ if(row.disabled_access!=null)add('প্রতিবন্ধী প্রবেশাধিকার',row.disabled_access?L('আছে','Yes'):L('নেই','No'));
+ add('IATA কোড',row.iata);add('ICAO কোড',row.icao);add('পরিচালক',row.operator_en);
+ if(row.runway)add('রানওয়ে',typeof row.runway==='string'?row.runway:JSON.stringify(row.runway));
+ if(row.elevation_m!=null)add('উচ্চতা (সমুদ্রপৃষ্ঠ)',bnNum(row.elevation_m)+' m');
+ add('ঘোষণার তারিখ',row.declared_date);add('কর্তৃপক্ষ',row.authority);
+ if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/rivers/${id}">${esc(isEn()?(x.name_en||x.name_bn):x.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ add('অবস্থা',row.status_bn);
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
  if(!row.district_id)add('জেলা (সূত্র অনুযায়ী)',row.district_name_source);
@@ -457,7 +476,7 @@ function detailFacts(table,row,extraCounts){
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  let html='';
  if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
- if(row.description)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(row.description)}</p>`;
+ const desc=isEn()?(row.description_en||row.description||row.description_bn):(row.description_bn||row.description||row.description_en); if(desc)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(desc)}</p>`;
  if(row.source_url)html+=`<p><a href="${esc(row.source_url)}" target="_blank" rel="noopener">${L('মূল সূত্র','Original source')}</a></p>`;
  if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">${L('উইকিপিডিয়ায় পড়ুন','Read on Wikipedia')}</a></p>`;
  return html;
@@ -559,7 +578,7 @@ function pagerHtml(basePath,params,pg,pageParam){
 // fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…).
 const TYPE_BN={mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',
  torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',
- forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন'};
+ forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',cbhe:'সিবিএইচই'};
 const typeLabel=row=>isEn()
  ?((Array.isArray(row.type)?row.type.map(t=>String(t).replace(/_/g,' ')).join(', ')
    :(row.type?String(row.type).replace(/_/g,' '):null))||null)
@@ -580,7 +599,7 @@ const nearestParentLabel=table=>table==='rivers'
 function nearestParentCell(table,r){
  const many=(t,ids)=>(ids||[]).map(id=>placeCell(t,id)).filter(Boolean).join(', ')||null;
  if(table==='divisions')return null;
- return placeCell('villages',r.village_id)||placeCell('city-areas',r.city_area_id)||placeCell('unions',r.union_id)
+ return placeCell('villages',r.village_id)||placeCell('municipality-areas',r.municipality_area_id)||placeCell('city-areas',r.city_area_id)||placeCell('unions',r.union_id)
   ||placeCell('thanas',r.thana_id)||placeCell('municipalities',r.municipality_id)
   ||placeCell('city-corporations',r.city_corporation_id)
   ||placeCell('rivers',r.parent_river_id)
@@ -592,7 +611,7 @@ function nearestParentName(table,r){
  const name=(t,id)=>{const x=id!=null?byId(t,id):null;return x?(x.name_bn||x.name_en):null;};
  const many=(t,ids)=>(ids||[]).map(id=>name(t,id)).filter(Boolean).join(', ')||null;
  if(table==='divisions')return null;
- return name('villages',r.village_id)||name('city-areas',r.city_area_id)||name('unions',r.union_id)
+ return name('villages',r.village_id)||name('municipality-areas',r.municipality_area_id)||name('city-areas',r.city_area_id)||name('unions',r.union_id)
   ||name('thanas',r.thana_id)||name('municipalities',r.municipality_id)
   ||name('city-corporations',r.city_corporation_id)
   ||name('rivers',r.parent_river_id)
@@ -648,9 +667,9 @@ const TABLE_COLS={
  hills:[['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
  waterfalls:[['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
  forests:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- 'railway-stations':[['ধরন',r=>textCell(r.type!=null?bnNum(r.type):'—'),'type'],statusCol],
- airports:[['ধরন',r=>textCell(r.type!=null?bnNum(r.type):'—'),'type']],
- ports:[['ধরন',r=>textCell(r.type!=null?bnNum(r.type):'—'),'type'],statusCol],
+ 'railway-stations':[typeCol,['স্টেশন কোড',r=>textCell(r.station_code),'type'],statusCol],
+ airports:[typeCol,['IATA',r=>textCell(r.iata),'type']],
+ ports:[typeCol,statusCol],
  universities:[['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnNum(r.established_year):'—'),'established_year']],
  rivers:[['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
 };
@@ -951,10 +970,10 @@ module.exports=async(req,res)=>{
         division_id:['districts','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
         district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
         upazila_id:['unions','municipalities','thanas','postcodes','post-offices','mass-graves','special-units','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
-        union_id:['villages','mass-graves','tourist-places','universities'],
-        village_id:['mass-graves','tourist-places','universities'],
-        city_area_id:['tourist-places','mass-graves','universities'],
-        thana_id:['tourist-places','post-offices','mass-graves','universities'],
+        union_id:['villages','mass-graves','tourist-places','universities','railway-stations','airports','ports','post-offices','postcodes'],
+        village_id:['mass-graves','tourist-places','universities','railway-stations','post-offices','postcodes'],
+        city_area_id:['tourist-places','mass-graves','universities','railway-stations','airports','post-offices','postcodes'],
+        thana_id:['tourist-places','post-offices','mass-graves','universities','railway-stations','airports','ports','postcodes'],
         postcode_id:['post-offices'],
         city_corporation_id:['city-areas','mass-graves'],
         municipality_id:['municipality-areas'],

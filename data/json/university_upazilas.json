@@ -1,472 +1,472 @@
 [
  {
   "id": 1,
-  "upazila_id": 365,
-  "university_id": 3
+  "university_id": 3,
+  "upazila_id": 365
  },
  {
   "id": 2,
-  "upazila_id": 45,
-  "university_id": 5
+  "university_id": 5,
+  "upazila_id": 45
  },
  {
   "id": 3,
-  "upazila_id": 59,
-  "university_id": 6
+  "university_id": 6,
+  "upazila_id": 59
  },
  {
   "id": 4,
-  "upazila_id": 148,
-  "university_id": 7
+  "university_id": 7,
+  "upazila_id": 148
  },
  {
   "id": 5,
-  "upazila_id": 77,
-  "university_id": 8
+  "university_id": 8,
+  "upazila_id": 77
  },
  {
   "id": 6,
-  "upazila_id": 185,
-  "university_id": 11
+  "university_id": 11,
+  "upazila_id": 185
  },
  {
   "id": 7,
-  "upazila_id": 8,
-  "university_id": 13
+  "university_id": 13,
+  "upazila_id": 8
  },
  {
   "id": 8,
-  "upazila_id": 371,
-  "university_id": 14
+  "university_id": 14,
+  "upazila_id": 371
  },
  {
   "id": 9,
-  "upazila_id": 460,
-  "university_id": 15
+  "university_id": 15,
+  "upazila_id": 460
  },
  {
   "id": 10,
-  "upazila_id": 343,
-  "university_id": 17
+  "university_id": 17,
+  "upazila_id": 343
  },
  {
   "id": 11,
-  "upazila_id": 185,
-  "university_id": 18
+  "university_id": 18,
+  "upazila_id": 185
  },
  {
   "id": 12,
-  "upazila_id": 472,
-  "university_id": 23
+  "university_id": 23,
+  "upazila_id": 472
  },
  {
   "id": 13,
-  "upazila_id": 98,
-  "university_id": 24
+  "university_id": 24,
+  "upazila_id": 98
  },
  {
   "id": 14,
-  "upazila_id": 367,
-  "university_id": 25
+  "university_id": 25,
+  "upazila_id": 367
  },
  {
   "id": 15,
-  "upazila_id": 77,
-  "university_id": 26
+  "university_id": 26,
+  "upazila_id": 77
  },
  {
   "id": 16,
-  "upazila_id": 354,
-  "university_id": 27
+  "university_id": 27,
+  "upazila_id": 354
  },
  {
   "id": 17,
-  "upazila_id": 345,
-  "university_id": 29
+  "university_id": 29,
+  "upazila_id": 345
  },
  {
   "id": 18,
-  "upazila_id": 369,
-  "university_id": 30
+  "university_id": 30,
+  "upazila_id": 369
  },
  {
   "id": 19,
-  "upazila_id": 376,
-  "university_id": 32
+  "university_id": 32,
+  "upazila_id": 376
  },
  {
   "id": 20,
-  "upazila_id": 114,
-  "university_id": 33
+  "university_id": 33,
+  "upazila_id": 114
  },
  {
   "id": 21,
-  "upazila_id": 51,
-  "university_id": 34
+  "university_id": 34,
+  "upazila_id": 51
  },
  {
   "id": 22,
-  "upazila_id": 14,
-  "university_id": 35
+  "university_id": 35,
+  "upazila_id": 14
  },
  {
   "id": 23,
-  "upazila_id": 51,
-  "university_id": 36
+  "university_id": 36,
+  "upazila_id": 51
  },
  {
   "id": 24,
-  "upazila_id": 170,
-  "university_id": 37
+  "university_id": 37,
+  "upazila_id": 170
  },
  {
   "id": 25,
-  "upazila_id": 29,
-  "university_id": 38
+  "university_id": 38,
+  "upazila_id": 29
  },
  {
   "id": 26,
-  "upazila_id": 323,
-  "university_id": 40
+  "university_id": 40,
+  "upazila_id": 323
  },
  {
   "id": 27,
-  "upazila_id": 470,
-  "university_id": 41
+  "university_id": 41,
+  "upazila_id": 470
  },
  {
   "id": 28,
-  "upazila_id": 186,
-  "university_id": 42
+  "university_id": 42,
+  "upazila_id": 186
  },
  {
   "id": 29,
-  "upazila_id": 433,
-  "university_id": 43
+  "university_id": 43,
+  "upazila_id": 433
  },
  {
   "id": 30,
-  "upazila_id": 454,
-  "university_id": 44
+  "university_id": 44,
+  "upazila_id": 454
  },
  {
   "id": 31,
-  "upazila_id": 400,
-  "university_id": 45
+  "university_id": 45,
+  "upazila_id": 400
  },
  {
   "id": 32,
-  "upazila_id": 420,
-  "university_id": 46
+  "university_id": 46,
+  "upazila_id": 420
  },
  {
   "id": 33,
-  "upazila_id": 377,
-  "university_id": 48
+  "university_id": 48,
+  "upazila_id": 377
  },
  {
   "id": 34,
-  "upazila_id": 403,
-  "university_id": 49
+  "university_id": 49,
+  "upazila_id": 403
  },
  {
   "id": 35,
-  "upazila_id": 500,
-  "university_id": 49
+  "university_id": 49,
+  "upazila_id": 500
  },
  {
   "id": 36,
-  "upazila_id": 481,
-  "university_id": 50
+  "university_id": 50,
+  "upazila_id": 481
  },
  {
   "id": 37,
-  "upazila_id": 389,
-  "university_id": 51
+  "university_id": 51,
+  "upazila_id": 389
  },
  {
   "id": 38,
-  "upazila_id": 430,
-  "university_id": 52
+  "university_id": 52,
+  "upazila_id": 430
  },
  {
   "id": 39,
-  "upazila_id": 394,
-  "university_id": 53
+  "university_id": 53,
+  "upazila_id": 394
  },
  {
   "id": 40,
-  "upazila_id": 461,
-  "university_id": 53
+  "university_id": 53,
+  "upazila_id": 461
  },
  {
   "id": 41,
-  "upazila_id": 341,
-  "university_id": 54
+  "university_id": 54,
+  "upazila_id": 341
  },
  {
   "id": 42,
-  "upazila_id": 438,
-  "university_id": 55
+  "university_id": 55,
+  "upazila_id": 438
  },
  {
   "id": 43,
-  "upazila_id": 406,
-  "university_id": 56
+  "university_id": 56,
+  "upazila_id": 406
  },
  {
   "id": 44,
-  "upazila_id": 385,
-  "university_id": 57
+  "university_id": 57,
+  "upazila_id": 385
  },
  {
   "id": 45,
-  "upazila_id": 124,
-  "university_id": 59
+  "university_id": 59,
+  "upazila_id": 124
  },
  {
   "id": 46,
-  "upazila_id": 51,
-  "university_id": 68
+  "university_id": 68,
+  "upazila_id": 51
  },
  {
   "id": 47,
-  "upazila_id": 59,
-  "university_id": 69
+  "university_id": 69,
+  "upazila_id": 59
  },
  {
   "id": 48,
-  "upazila_id": 59,
-  "university_id": 71
+  "university_id": 71,
+  "upazila_id": 59
  },
  {
   "id": 49,
-  "upazila_id": 44,
-  "university_id": 75
+  "university_id": 75,
+  "upazila_id": 44
  },
  {
   "id": 50,
-  "upazila_id": 124,
-  "university_id": 80
+  "university_id": 80,
+  "upazila_id": 124
  },
  {
   "id": 51,
-  "upazila_id": 59,
-  "university_id": 83
+  "university_id": 83,
+  "upazila_id": 59
  },
  {
   "id": 52,
-  "upazila_id": 59,
-  "university_id": 84
+  "university_id": 84,
+  "upazila_id": 59
  },
  {
   "id": 53,
-  "upazila_id": 214,
-  "university_id": 85
+  "university_id": 85,
+  "upazila_id": 214
  },
  {
   "id": 54,
-  "upazila_id": 470,
-  "university_id": 87
+  "university_id": 87,
+  "upazila_id": 470
  },
  {
   "id": 55,
-  "upazila_id": 214,
-  "university_id": 92
+  "university_id": 92,
+  "upazila_id": 214
  },
  {
   "id": 56,
-  "upazila_id": 59,
-  "university_id": 95
+  "university_id": 95,
+  "upazila_id": 59
  },
  {
   "id": 57,
-  "upazila_id": 77,
-  "university_id": 96
+  "university_id": 96,
+  "upazila_id": 77
  },
  {
   "id": 58,
-  "upazila_id": 59,
-  "university_id": 104
+  "university_id": 104,
+  "upazila_id": 59
  },
  {
   "id": 59,
-  "upazila_id": 472,
-  "university_id": 113
+  "university_id": 113,
+  "upazila_id": 472
  },
  {
   "id": 60,
-  "upazila_id": 402,
-  "university_id": 114
+  "university_id": 114,
+  "upazila_id": 402
  },
  {
   "id": 61,
-  "upazila_id": 391,
-  "university_id": 120
+  "university_id": 120,
+  "upazila_id": 391
  },
  {
   "id": 62,
-  "upazila_id": 208,
-  "university_id": 121
+  "university_id": 121,
+  "upazila_id": 208
  },
  {
   "id": 63,
-  "upazila_id": 377,
-  "university_id": 122
+  "university_id": 122,
+  "upazila_id": 377
  },
  {
   "id": 64,
-  "upazila_id": 63,
-  "university_id": 127
+  "university_id": 127,
+  "upazila_id": 63
  },
  {
   "id": 65,
-  "upazila_id": 219,
-  "university_id": 128
+  "university_id": 128,
+  "upazila_id": 219
  },
  {
   "id": 66,
-  "upazila_id": 168,
-  "university_id": 129
+  "university_id": 129,
+  "upazila_id": 168
  },
  {
   "id": 67,
-  "upazila_id": 255,
-  "university_id": 131
+  "university_id": 131,
+  "upazila_id": 255
  },
  {
   "id": 68,
-  "upazila_id": 413,
-  "university_id": 132
+  "university_id": 132,
+  "upazila_id": 413
  },
  {
   "id": 69,
-  "upazila_id": 185,
-  "university_id": 134
+  "university_id": 134,
+  "upazila_id": 185
  },
  {
   "id": 70,
-  "upazila_id": 410,
-  "university_id": 137
+  "university_id": 137,
+  "upazila_id": 410
  },
  {
   "id": 71,
-  "upazila_id": 385,
-  "university_id": 138
+  "university_id": 138,
+  "upazila_id": 385
  },
  {
   "id": 72,
-  "upazila_id": 82,
-  "university_id": 139
+  "university_id": 139,
+  "upazila_id": 82
  },
  {
   "id": 73,
-  "upazila_id": 471,
-  "university_id": 141
+  "university_id": 141,
+  "upazila_id": 471
  },
  {
   "id": 74,
-  "upazila_id": 408,
-  "university_id": 142
+  "university_id": 142,
+  "upazila_id": 408
  },
  {
   "id": 75,
-  "upazila_id": 34,
-  "university_id": 143
+  "university_id": 143,
+  "upazila_id": 34
  },
  {
   "id": 76,
-  "upazila_id": 472,
-  "university_id": 144
+  "university_id": 144,
+  "upazila_id": 472
  },
  {
   "id": 77,
-  "upazila_id": 114,
-  "university_id": 146
+  "university_id": 146,
+  "upazila_id": 114
  },
  {
   "id": 78,
-  "upazila_id": 207,
-  "university_id": 147
+  "university_id": 147,
+  "upazila_id": 207
  },
  {
   "id": 79,
-  "upazila_id": 148,
-  "university_id": 148
+  "university_id": 148,
+  "upazila_id": 148
  },
  {
   "id": 80,
-  "upazila_id": 114,
-  "university_id": 154
+  "university_id": 154,
+  "upazila_id": 114
  },
  {
   "id": 81,
-  "upazila_id": 114,
-  "university_id": 157
+  "university_id": 157,
+  "upazila_id": 114
  },
  {
   "id": 82,
-  "upazila_id": 399,
-  "university_id": 158
+  "university_id": 158,
+  "upazila_id": 399
  },
  {
   "id": 83,
-  "upazila_id": 372,
-  "university_id": 161
+  "university_id": 161,
+  "upazila_id": 372
  },
  {
   "id": 84,
-  "upazila_id": 77,
-  "university_id": 162
+  "university_id": 162,
+  "upazila_id": 77
  },
  {
   "id": 85,
-  "upazila_id": 142,
-  "university_id": 163
+  "university_id": 163,
+  "upazila_id": 142
  },
  {
   "id": 86,
-  "upazila_id": 193,
-  "university_id": 164
+  "university_id": 164,
+  "upazila_id": 193
  },
  {
   "id": 87,
-  "upazila_id": 59,
-  "university_id": 165
+  "university_id": 165,
+  "upazila_id": 59
  },
  {
   "id": 88,
-  "upazila_id": 148,
-  "university_id": 166
+  "university_id": 166,
+  "upazila_id": 148
  },
  {
   "id": 89,
-  "upazila_id": 185,
-  "university_id": 168
+  "university_id": 168,
+  "upazila_id": 185
  },
  {
   "id": 90,
-  "upazila_id": 185,
-  "university_id": 170
+  "university_id": 170,
+  "upazila_id": 185
  },
  {
   "id": 91,
-  "upazila_id": 185,
-  "university_id": 171
+  "university_id": 171,
+  "upazila_id": 185
  },
  {
   "id": 92,
-  "upazila_id": 385,
-  "university_id": 174
+  "university_id": 174,
+  "upazila_id": 385
  },
  {
   "id": 93,
-  "upazila_id": 345,
-  "university_id": 178
+  "university_id": 178,
+  "upazila_id": 345
  },
  {
   "id": 94,
-  "upazila_id": 147,
-  "university_id": 179
+  "university_id": 179,
+  "upazila_id": 147
  }
 ]

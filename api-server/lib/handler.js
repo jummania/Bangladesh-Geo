@@ -14,7 +14,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
  'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode','postcode_id','type']},
- 'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id','village_id','city_area_id']},
+ 'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id','village_id','city_area_id','municipality_id','municipality_area_id']},
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
  bils:{file:'bils',filters:['district_ids','division_ids','upazila_ids']},
@@ -26,19 +26,20 @@ const TABLES={
  'hill-upazilas':{file:'hill_upazilas',filters:['hill_id','upazila_id']},
  waterfalls:{file:'waterfalls',filters:['district_ids','division_ids','upazila_ids']},
  forests:{file:'forests',filters:['district_ids','division_ids','upazila_ids']},
- 'railway-stations':{file:'railway_stations',filters:['district_ids','division_ids','upazila_ids']},
+ 'railway-stations':{file:'railway_stations',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','village_id','city_area_id','municipality_id','municipality_area_id','city_corporation_id','station_code']},
  'railway-station-divisions':{file:'railway_station_divisions',filters:['railway_station_id','division_id']},
  'railway-station-districts':{file:'railway_station_districts',filters:['railway_station_id','district_id']},
  'railway-station-upazilas':{file:'railway_station_upazilas',filters:['railway_station_id','upazila_id']},
- airports:{file:'airports',filters:['district_ids','division_ids','upazila_ids']},
+ airports:{file:'airports',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','city_area_id','municipality_id']},
  'airport-divisions':{file:'airport_divisions',filters:['airport_id','division_id']},
  'airport-districts':{file:'airport_districts',filters:['airport_id','district_id']},
  'airport-upazilas':{file:'airport_upazilas',filters:['airport_id','upazila_id']},
- ports:{file:'ports',filters:['district_ids','division_ids','upazila_ids']},
+ ports:{file:'ports',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','municipality_id','type']},
+ 'port-rivers':{file:'port_rivers',filters:['port_id','river_id']},
  'port-divisions':{file:'port_divisions',filters:['port_id','division_id']},
  'port-districts':{file:'port_districts',filters:['port_id','district_id']},
  'port-upazilas':{file:'port_upazilas',filters:['port_id','upazila_id']},
- universities:{file:'universities',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','city_area_id','village_id']},
+ universities:{file:'universities',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','city_area_id','village_id','municipality_id','municipality_area_id']},
  'universitie-divisions':{file:'university_divisions',filters:['university_id','division_id']},
  'universitie-districts':{file:'university_districts',filters:['university_id','district_id']},
  'universitie-upazilas':{file:'university_upazilas',filters:['university_id','upazila_id']},
@@ -172,7 +173,7 @@ function enrich(table,row,full){
  // always be derived; a big parent alone hides the smaller ones.
  const np=nearestParent(table,out);
  if(np)out.nearest_parent=np;
- if(table==='tourist-places'&&!full)delete out.description;
+ if(!full){delete out.description;delete out.description_bn;delete out.description_en;}
  if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
  return out;
 }
@@ -184,7 +185,7 @@ function nearestParent(table,row){
      name_bn:list.map(x=>x.name_bn||x.name_en).join(', '),
      name_en:list.map(x=>x.name_en||x.name_bn).join(', ')}:null;};
  if(table==='divisions')return null;
- return one('villages',row.village_id)||one('city-areas',row.city_area_id)||one('unions',row.union_id)
+ return one('villages',row.village_id)||one('municipality-areas',row.municipality_area_id)||one('city-areas',row.city_area_id)||one('unions',row.union_id)
   ||one('thanas',row.thana_id)||one('municipalities',row.municipality_id)
   ||one('city-corporations',row.city_corporation_id)
   ||one('rivers',row.parent_river_id)
@@ -297,7 +298,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3030,postcodes:1349,thanas:639,'post-offices':9788,'tourist-places':2012,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:181}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3030,postcodes:1349,thanas:639,'post-offices':9788,'tourist-places':2012,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181}});
  }
 
  if(parts[0]==='analysis'){

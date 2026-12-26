@@ -207,9 +207,9 @@ const TABLE_COLS = {
   hills: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
   waterfalls: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
   forests: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  "railway-stations": [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"], statusCol],
-  airports: [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"]],
-  ports: [["type", r => textCell(r.type != null ? bnNum(r.type) : "—"), "type"], statusCol],
+  "railway-stations": [typeCol, statusCol],
+  airports: [typeCol],
+  ports: [typeCol, statusCol],
   universities: [["establishedYear", r => textCell(r.established_year != null ? bnNum(r.established_year) : "—"), "established_year"]],
 };
 // Tables with no population/households of their own get no such columns.
