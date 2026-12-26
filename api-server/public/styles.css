@@ -243,8 +243,8 @@ a.tab,a.chip{text-decoration:none;display:inline-block}
 /* Main outer card removed entirely (Jumman, 2026-12-26): no wrapper background/padding/shadow; inner table cards remain. */
 /* Each table/list in its own card (Jumman, 2026-12-26): title, sentence,
    search (first card), meta, table and pager all inside the card. */
-.table-card{background:#fff;border:1.5px solid #cfe3d6;border-radius:14px;
-  padding:18px 18px 8px;margin:22px 0;box-shadow:0 1px 4px rgba(0,106,78,.08)}
+.table-card{background:#fff;border:2px solid var(--green);border-radius:14px;
+  padding:18px 18px 8px;margin:22px 0;box-shadow:0 4px 16px rgba(0,106,78,.18)}
 .seo-prerender .table-card h2{margin:0 0 6px}
 .seo-prerender .table-card h3{margin:0 0 8px}
 .table-card>p{margin:4px 0 10px}
