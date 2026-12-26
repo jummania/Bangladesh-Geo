@@ -57,7 +57,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `hills` | পাহাড় | 35 | division, district, upazila (junction tables) |
 | `waterfalls` | ঝরনা | 40 | division, district, upazila (junction tables) |
 | `forests` | বন ও জাতীয় উদ্যান | 53 | division, district, upazila (junction tables) |
-| `railway_stations` | রেলস্টেশন | 542 | division, district, upazila (junction tables); `status: proposed` on 10 not yet operating |
+| `railway_stations` | রেলস্টেশন | 571 | division, district, upazila (junction tables); `status: proposed` on 10 not yet operating |
 | `airports` | বিমানবন্দর | 15 | division, district, upazila (junction tables) |
 | `ports` | বন্দর | 84 | division, district, upazila (junction tables); `status: closed`/`suspended` where applicable |
 | `universities` | বিশ্ববিদ্যালয় | 181 | division, district, upazila (junction tables) |
