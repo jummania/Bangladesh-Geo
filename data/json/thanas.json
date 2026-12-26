@@ -633,7 +633,7 @@
   "upazila_id": null,
   "name_bn": "জয়দেবপুর থানা",
   "name_en": "Joydebpur Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "জয়দেবপুর থানা",
   "parent_matched": true
  },
@@ -644,7 +644,7 @@
   "upazila_id": null,
   "name_bn": "টঙ্গী পূর্ব থানা",
   "name_en": "Tongi Purba Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "টঙ্গী পূর্ব থানা",
   "parent_matched": true
  },
@@ -655,7 +655,7 @@
   "upazila_id": null,
   "name_bn": "টঙ্গী পশ্চিম থানা",
   "name_en": "Tongi Pashchim Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "টঙ্গী পশ্চিম থানা",
   "parent_matched": true
  },
@@ -666,7 +666,7 @@
   "upazila_id": null,
   "name_bn": "কোনাবাড়ী থানা",
   "name_en": "Konabari Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "কোনাবাড়ী থানা",
   "parent_matched": true
  },
@@ -677,7 +677,7 @@
   "upazila_id": null,
   "name_bn": "বাসন থানা",
   "name_en": "Basan Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "বাসন থানা",
   "parent_matched": true
  },
@@ -688,7 +688,7 @@
   "upazila_id": null,
   "name_bn": "গাছা থানা",
   "name_en": "Gachha Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "গাছা থানা",
   "parent_matched": true
  },
@@ -699,7 +699,7 @@
   "upazila_id": null,
   "name_bn": "পূবাইল থানা",
   "name_en": "Pubail Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "পূবাইল থানা",
   "parent_matched": true
  },
@@ -710,7 +710,7 @@
   "upazila_id": null,
   "name_bn": "কাশিমপুর থানা",
   "name_en": "Kashimpur Thana",
-  "type_bn": "মেট্রোপলিটন",
+  "type_bn": "মেট্রোপলিটন থানা",
   "wiki_title": "কাশিমপুর থানা",
   "parent_matched": true
  },
@@ -721,7 +721,7 @@
   "upazila_id": 16,
   "name_bn": "কাপাসিয়া থানা",
   "name_en": "Kapasia Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কাপাসিয়া থানা",
   "parent_matched": true
  },
@@ -732,7 +732,7 @@
   "upazila_id": 186,
   "name_bn": "কালিয়াকৈর থানা",
   "name_en": "Kaliakair Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কালিয়াকৈর থানা",
   "parent_matched": true
  },
@@ -743,7 +743,7 @@
   "upazila_id": 187,
   "name_bn": "কালীগঞ্জ থানা",
   "name_en": "Kaliganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কালীগঞ্জ থানা, গাজীপুর",
   "parent_matched": true
  },
@@ -754,7 +754,7 @@
   "upazila_id": 188,
   "name_bn": "শ্রীপুর থানা",
   "name_en": "Sreepur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শ্রীপুর থানা, গাজীপুর",
   "parent_matched": true
  },
@@ -765,7 +765,7 @@
   "upazila_id": 385,
   "name_bn": "নারায়ণগঞ্জ সদর থানা",
   "name_en": "Narayanganj Sadar Model Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নারায়ণগঞ্জ সদর মডেল থানা",
   "parent_matched": true
  },
@@ -776,7 +776,7 @@
   "upazila_id": 457,
   "name_bn": "বন্দর থানা",
   "name_en": "Bandar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বন্দর থানা, নারায়ণগঞ্জ",
   "parent_matched": true
  },
@@ -787,7 +787,7 @@
   "upazila_id": 214,
   "name_bn": "রূপগঞ্জ থানা",
   "name_en": "Rupganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রূপগঞ্জ থানা, নারায়ণগঞ্জ",
   "parent_matched": true
  },
@@ -798,7 +798,7 @@
   "upazila_id": 212,
   "name_bn": "আড়াইহাজার থানা",
   "name_en": "Araihazar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "আড়াইহাজার থানা",
   "parent_matched": true
  },
@@ -809,7 +809,7 @@
   "upazila_id": null,
   "name_bn": "ফতুল্লা থানা",
   "name_en": "Fatullah Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ফতুল্লা থানা",
   "parent_matched": true
  },
@@ -820,7 +820,7 @@
   "upazila_id": null,
   "name_bn": "সিদ্ধিরগঞ্জ থানা",
   "name_en": "Siddhirganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সিদ্ধিরগঞ্জ থানা",
   "parent_matched": true
  },
@@ -831,7 +831,7 @@
   "upazila_id": 213,
   "name_bn": "সোনারগাঁও থানা",
   "name_en": "Sonargaon Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সোনারগাঁও থানা",
   "parent_matched": true
  },
@@ -842,7 +842,7 @@
   "upazila_id": 376,
   "name_bn": "গোপালগঞ্জ সদর থানা",
   "name_en": "Gopalganj Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গোপালগঞ্জ সদর থানা",
   "parent_matched": true
  },
@@ -853,7 +853,7 @@
   "upazila_id": 458,
   "name_bn": "টুঙ্গিপাড়া থানা",
   "name_en": "Tungipara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "টুঙ্গিপাড়া থানা, গোপালগঞ্জ",
   "parent_matched": true
  },
@@ -864,7 +864,7 @@
   "upazila_id": 190,
   "name_bn": "কোটালীপাড়া থানা",
   "name_en": "Kotalipara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কোটালীপাড়া থানা",
   "parent_matched": true
  },
@@ -875,7 +875,7 @@
   "upazila_id": 17,
   "name_bn": "মুকসুদপুর থানা",
   "name_en": "Muksudpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মুকসুদপুর থানা",
   "parent_matched": true
  },
@@ -886,7 +886,7 @@
   "upazila_id": 189,
   "name_bn": "কাশিয়ানী থানা",
   "name_en": "Kashiani Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কাশিয়ানী থানা",
   "parent_matched": true
  },
@@ -897,7 +897,7 @@
   "upazila_id": 382,
   "name_bn": "মানিকগঞ্জ সদর থানা",
   "name_en": "Manikganj Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মানিকগঞ্জ থানা",
   "parent_matched": true
  },
@@ -908,7 +908,7 @@
   "upazila_id": 207,
   "name_bn": "সিংগাইর থানা",
   "name_en": "Singiar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সিংগাইর থানা",
   "parent_matched": true
  },
@@ -919,7 +919,7 @@
   "upazila_id": 383,
   "name_bn": "সাটুরিয়া থানা",
   "name_en": "Saturia Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সাটুরিয়া থানা",
   "parent_matched": true
  },
@@ -930,7 +930,7 @@
   "upazila_id": 205,
   "name_bn": "হরিরামপুর থানা",
   "name_en": "Harirampur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "হরিরামপুর থানা",
   "parent_matched": true
  },
@@ -941,7 +941,7 @@
   "upazila_id": 204,
   "name_bn": "ঘিওর থানা",
   "name_en": "Gior Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ঘিওর থানা",
   "parent_matched": true
  },
@@ -952,7 +952,7 @@
   "upazila_id": 203,
   "name_bn": "দৌলতপুর থানা",
   "name_en": "Daulatpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দৌলতপুর থানা, মানিকগঞ্জ",
   "parent_matched": true
  },
@@ -963,7 +963,7 @@
   "upazila_id": 206,
   "name_bn": "শিবালয় থানা",
   "name_en": "Shibaloy Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শিবালয় থানা",
   "parent_matched": true
  },
@@ -974,7 +974,7 @@
   "upazila_id": 384,
   "name_bn": "মুন্সীগঞ্জ সদর থানা",
   "name_en": "Munshiganj Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মুন্সীগঞ্জ থানা",
   "parent_matched": true
  },
@@ -985,7 +985,7 @@
   "upazila_id": 208,
   "name_bn": "গজারিয়া থানা",
   "name_en": "Gajaria Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গজারিয়া থানা",
   "parent_matched": true
  },
@@ -996,7 +996,7 @@
   "upazila_id": 210,
   "name_bn": "শ্রীনগর থানা",
   "name_en": "Sreenagar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শ্রীনগর থানা",
   "parent_matched": true
  },
@@ -1007,7 +1007,7 @@
   "upazila_id": 18,
   "name_bn": "লৌহজং থানা",
   "name_en": "Louhajanj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "লৌহজং থানা",
   "parent_matched": true
  },
@@ -1018,7 +1018,7 @@
   "upazila_id": 211,
   "name_bn": "টংগীবাড়ী থানা",
   "name_en": "Tongibari Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "টংগীবাড়ী থানা",
   "parent_matched": true
  },
@@ -1029,7 +1029,7 @@
   "upazila_id": 209,
   "name_bn": "সিরাজদিখান থানা",
   "name_en": "Sirajdikhan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সিরাজদিখান থানা",
   "parent_matched": true
  },
@@ -1040,7 +1040,7 @@
   "upazila_id": null,
   "name_bn": "পদ্মা সেতু উত্তর থানা",
   "name_en": "Padma Setu Uttar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পদ্মা সেতু উত্তর থানা",
   "parent_matched": true
  },
@@ -1051,7 +1051,7 @@
   "upazila_id": 371,
   "name_bn": "টাঙ্গাইল সদর থানা",
   "name_en": "Tangail Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "টাঙ্গাইল মডেল থানা",
   "parent_matched": true
  },
@@ -1062,7 +1062,7 @@
   "upazila_id": 158,
   "name_bn": "সখিপুর থানা",
   "name_en": "Sakhipur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সখিপুর থানা, টাঙ্গাইল",
   "parent_matched": true
  },
@@ -1073,7 +1073,7 @@
   "upazila_id": 156,
   "name_bn": "মধুপুর থানা",
   "name_en": "Madhupur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মধুপুর থানা",
   "parent_matched": true
  },
@@ -1084,7 +1084,7 @@
   "upazila_id": 12,
   "name_bn": "মির্জাপুর থানা",
   "name_en": "Mirzapur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মির্জাপুর থানা",
   "parent_matched": true
  },
@@ -1095,7 +1095,7 @@
   "upazila_id": 155,
   "name_bn": "কালিহাতী থানা",
   "name_en": "Kalihati Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কালিহাতী থানা",
   "parent_matched": true
  },
@@ -1106,7 +1106,7 @@
   "upazila_id": 153,
   "name_bn": "ঘাটাইল থানা",
   "name_en": "Ghatail Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ঘাটাইল থানা",
   "parent_matched": true
  },
@@ -1117,7 +1117,7 @@
   "upazila_id": 150,
   "name_bn": "বাসাইল থানা",
   "name_en": "Basail Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বাসাইল থানা",
   "parent_matched": true
  },
@@ -1128,7 +1128,7 @@
   "upazila_id": 154,
   "name_bn": "গোপালপুর থানা",
   "name_en": "Gopalpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গোপালপুর থানা",
   "parent_matched": true
  },
@@ -1139,7 +1139,7 @@
   "upazila_id": 151,
   "name_bn": "ভূঞাপুর থানা",
   "name_en": "Bhuapur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভূঞাপুর থানা",
   "parent_matched": true
  },
@@ -1150,7 +1150,7 @@
   "upazila_id": 157,
   "name_bn": "নাগরপুর থানা",
   "name_en": "Nagarpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নাগরপুর থানা",
   "parent_matched": true
  },
@@ -1161,7 +1161,7 @@
   "upazila_id": 152,
   "name_bn": "দেলদুয়ার থানা",
   "name_en": "Delduar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দেলদুয়ার থানা",
   "parent_matched": true
  },
@@ -1172,7 +1172,7 @@
   "upazila_id": 479,
   "name_bn": "ধনবাড়ী থানা",
   "name_en": "Dhanbari Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ধনবাড়ী থানা",
   "parent_matched": true
  },
@@ -1183,7 +1183,7 @@
   "upazila_id": null,
   "name_bn": "যমুনা সেতু পূর্ব থানা",
   "name_en": "Jamuna Setu Purba Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "যমুনা সেতু পূর্ব থানা",
   "parent_matched": true
  },
@@ -1194,7 +1194,7 @@
   "upazila_id": 377,
   "name_bn": "কিশোরগঞ্জ সদর থানা",
   "name_en": "Kishoreganj Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কিশোরগঞ্জ থানা, কিশোরগঞ্জ",
   "parent_matched": true
  },
@@ -1205,7 +1205,7 @@
   "upazila_id": 194,
   "name_bn": "হোসেনপুর থানা",
   "name_en": "Hossainpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "হোসেনপুর থানা",
   "parent_matched": true
  },
@@ -1216,7 +1216,7 @@
   "upazila_id": 200,
   "name_bn": "পাকুন্দিয়া থানা",
   "name_en": "Pakundia Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পাকুন্দিয়া থানা",
   "parent_matched": true
  },
@@ -1227,7 +1227,7 @@
   "upazila_id": 197,
   "name_bn": "কটিয়াদী থানা",
   "name_en": "Katiadi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কটিয়াদী থানা",
   "parent_matched": true
  },
@@ -1238,7 +1238,7 @@
   "upazila_id": 196,
   "name_bn": "করিমগঞ্জ থানা",
   "name_en": "Karimgonj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "করিমগঞ্জ থানা",
   "parent_matched": true
  },
@@ -1249,7 +1249,7 @@
   "upazila_id": 201,
   "name_bn": "তাড়াইল থানা",
   "name_en": "Tarail Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "তাড়াইল থানা",
   "parent_matched": true
  },
@@ -1260,7 +1260,7 @@
   "upazila_id": 199,
   "name_bn": "নিকলী থানা",
   "name_en": "Nikli Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নিকলী থানা",
   "parent_matched": true
  },
@@ -1271,7 +1271,7 @@
   "upazila_id": 195,
   "name_bn": "ইটনা থানা",
   "name_en": "Itna Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ইটনা থানা",
   "parent_matched": true
  },
@@ -1282,7 +1282,7 @@
   "upazila_id": 198,
   "name_bn": "মিঠামইন থানা",
   "name_en": "Mithamoin Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মিঠামইন থানা",
   "parent_matched": true
  },
@@ -1293,7 +1293,7 @@
   "upazila_id": 191,
   "name_bn": "অষ্টগ্রাম থানা",
   "name_en": "Austagram Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "অষ্টগ্রাম থানা",
   "parent_matched": true
  },
@@ -1304,7 +1304,7 @@
   "upazila_id": 192,
   "name_bn": "বাজিতপুর থানা",
   "name_en": "Bajitpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বাজিতপুর থানা",
   "parent_matched": true
  },
@@ -1315,7 +1315,7 @@
   "upazila_id": 378,
   "name_bn": "কুলিয়ারচর থানা",
   "name_en": "Kuliarchar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কুলিয়ারচর থানা",
   "parent_matched": true
  },
@@ -1326,7 +1326,7 @@
   "upazila_id": 193,
   "name_bn": "ভৈরব থানা",
   "name_en": "Bhairab Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভৈরব থানা",
   "parent_matched": true
  },
@@ -1337,7 +1337,7 @@
   "upazila_id": 386,
   "name_bn": "নরসিংদী সদর থানা",
   "name_en": "Narsingdi Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নরসিংদী সদর থানা",
   "parent_matched": true
  },
@@ -1348,7 +1348,7 @@
   "upazila_id": null,
   "name_bn": "মাধবদী থানা",
   "name_en": "Madhabdi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মাধবদী থানা",
   "parent_matched": true
  },
@@ -1359,7 +1359,7 @@
   "upazila_id": 20,
   "name_bn": "পলাশ থানা",
   "name_en": "Palash Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পলাশ থানা",
   "parent_matched": true
  },
@@ -1370,7 +1370,7 @@
   "upazila_id": 216,
   "name_bn": "শিবপুর থানা",
   "name_en": "Shibpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শিবপুর মডেল থানা",
   "parent_matched": true
  },
@@ -1381,7 +1381,7 @@
   "upazila_id": 19,
   "name_bn": "মনোহরদী থানা",
   "name_en": "Monohardi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মনোহরদী থানা",
   "parent_matched": true
  },
@@ -1392,7 +1392,7 @@
   "upazila_id": 215,
   "name_bn": "বেলাবো থানা",
   "name_en": "Belabo Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বেলাবো থানা",
   "parent_matched": true
  },
@@ -1403,7 +1403,7 @@
   "upazila_id": 21,
   "name_bn": "রায়পুরা থানা",
   "name_en": "Raipura Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রায়পুরা থানা",
   "parent_matched": true
  },
@@ -1414,7 +1414,7 @@
   "upazila_id": null,
   "name_bn": "কোতোয়ালী থানা",
   "name_en": "Kotwali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কোতোয়ালী থানা, ফরিদপুর",
   "parent_matched": true
  },
@@ -1425,7 +1425,7 @@
   "upazila_id": 80,
   "name_bn": "বোয়ালমারী থানা",
   "name_en": "Boalmari Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বোয়ালমারী থানা",
   "parent_matched": true
  },
@@ -1436,7 +1436,7 @@
   "upazila_id": 355,
   "name_bn": "আলফাডাঙ্গা থানা",
   "name_en": "Alfadanga Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "আলফাডাঙ্গা থানা",
   "parent_matched": true
  },
@@ -1447,7 +1447,7 @@
   "upazila_id": 83,
   "name_bn": "মধুখালী থানা",
   "name_en": "Madhukhali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মধুখালী থানা",
   "parent_matched": true
  },
@@ -1458,7 +1458,7 @@
   "upazila_id": 356,
   "name_bn": "নগরকান্দা থানা",
   "name_en": "Nagarkanda Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নগরকান্দা থানা",
   "parent_matched": true
  },
@@ -1469,7 +1469,7 @@
   "upazila_id": 477,
   "name_bn": "সালথা থানা",
   "name_en": "Saltha Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সালথা থানা",
   "parent_matched": true
  },
@@ -1480,7 +1480,7 @@
   "upazila_id": 79,
   "name_bn": "ভাঙ্গা থানা",
   "name_en": "Bhanga Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভাঙ্গা থানা",
   "parent_matched": true
  },
@@ -1491,7 +1491,7 @@
   "upazila_id": 357,
   "name_bn": "সদরপুর থানা",
   "name_en": "Sadarpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সদরপুর থানা",
   "parent_matched": true
  },
@@ -1502,7 +1502,7 @@
   "upazila_id": 81,
   "name_bn": "চরভদ্রাসন থানা",
   "name_en": "Charbhadrasan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "চরভদ্রাসন থানা",
   "parent_matched": true
  },
@@ -1513,7 +1513,7 @@
   "upazila_id": 218,
   "name_bn": "রাজবাড়ী সদর থানা",
   "name_en": "Rajbari Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রাজবাড়ী সদর থানা",
   "parent_matched": true
  },
@@ -1524,7 +1524,7 @@
   "upazila_id": 217,
   "name_bn": "বালিয়াকান্দি থানা",
   "name_en": "Baliakandi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বালিয়াকান্দি থানা",
   "parent_matched": true
  },
@@ -1535,7 +1535,7 @@
   "upazila_id": 388,
   "name_bn": "পাংশা থানা",
   "name_en": "Pangsa Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পাংশা থানা",
   "parent_matched": true
  },
@@ -1546,7 +1546,7 @@
   "upazila_id": 482,
   "name_bn": "কালুখালী থানা",
   "name_en": "Kalukhali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কালুখালী থানা",
   "parent_matched": true
  },
@@ -1557,7 +1557,7 @@
   "upazila_id": null,
   "name_bn": "গোয়ালন্দ ঘাট থানা",
   "name_en": "Goalanda Ghat Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গোয়ালন্দ ঘাট থানা",
   "parent_matched": true
  },
@@ -1568,7 +1568,7 @@
   "upazila_id": 380,
   "name_bn": "মাদারীপুর সদর থানা",
   "name_en": "Madaripur Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মাদারীপুর সদর থানা",
   "parent_matched": true
  },
@@ -1579,7 +1579,7 @@
   "upazila_id": 493,
   "name_bn": "ডাসার থানা",
   "name_en": "Dasar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ডাসার থানা",
   "parent_matched": true
  },
@@ -1590,7 +1590,7 @@
   "upazila_id": 202,
   "name_bn": "শিবচর থানা",
   "name_en": "Shibchar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শিবচর থানা",
   "parent_matched": true
  },
@@ -1601,7 +1601,7 @@
   "upazila_id": 379,
   "name_bn": "কালকিনি থানা",
   "name_en": "Kalkini Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কালকিনি থানা",
   "parent_matched": true
  },
@@ -1612,7 +1612,7 @@
   "upazila_id": 381,
   "name_bn": "রাজৈর থানা",
   "name_en": "Rajoir Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রাজৈর থানা",
   "parent_matched": true
  },
@@ -1623,7 +1623,7 @@
   "upazila_id": null,
   "name_bn": "পালং মডেল থানা",
   "name_en": "Palang Model Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পালং মডেল থানা",
   "parent_matched": true
  },
@@ -1634,7 +1634,7 @@
   "upazila_id": 390,
   "name_bn": "জাজিরা থানা",
   "name_en": "Zajira Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "জাজিরা থানা",
   "parent_matched": true
  },
@@ -1645,7 +1645,7 @@
   "upazila_id": 220,
   "name_bn": "গোসাইরহাট থানা",
   "name_en": "Gosairhat Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গোসাইরহাট থানা",
   "parent_matched": true
  },
@@ -1656,7 +1656,7 @@
   "upazila_id": 22,
   "name_bn": "ডামুড্যা থানা",
   "name_en": "Damudya Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ডামুড্যা থানা",
   "parent_matched": true
  },
@@ -1667,7 +1667,7 @@
   "upazila_id": 219,
   "name_bn": "ভেদরগঞ্জ থানা",
   "name_en": "Bhedarganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভেদরগঞ্জ থানা",
   "parent_matched": true
  },
@@ -1678,7 +1678,7 @@
   "upazila_id": 221,
   "name_bn": "নড়িয়া থানা",
   "name_en": "Naria Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নড়িয়া থানা",
   "parent_matched": true
  },
@@ -1689,7 +1689,7 @@
   "upazila_id": null,
   "name_bn": "সখিপুর থানা",
   "name_en": "Shakhipur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সখিপুর থানা, শরীয়তপুর",
   "parent_matched": true
  },
@@ -1700,7 +1700,7 @@
   "upazila_id": null,
   "name_bn": "পদ্মা সেতু দক্ষিণ থানা",
   "name_en": "Padma Setu Dakshin Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পদ্মা সেতু দক্ষিণ থানা",
   "parent_matched": true
  },
@@ -6056,7 +6056,7 @@
   "upazila_id": 109,
   "name_bn": "আগৈলঝাড়া থানা",
   "name_en": "Agailjhara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "আগৈলঝাড়া থানা",
   "parent_matched": true
  },
@@ -6067,7 +6067,7 @@
   "upazila_id": 117,
   "name_bn": "উজিরপুর থানা",
   "name_en": "Wazirpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "উজিরপুর থানা",
   "parent_matched": true
  },
@@ -6078,7 +6078,7 @@
   "upazila_id": null,
   "name_bn": "কাজিরহাট থানা",
   "name_en": "Kazirhat Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কাজিরহাট থানা",
   "parent_matched": true
  },
@@ -6089,7 +6089,7 @@
   "upazila_id": 10,
   "name_bn": "গৌরনদী থানা",
   "name_en": "Gournadi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গৌরনদী থানা",
   "parent_matched": true
  },
@@ -6100,7 +6100,7 @@
   "upazila_id": 111,
   "name_bn": "বাকেরগঞ্জ থানা",
   "name_en": "Bakerganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বাকেরগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6111,7 +6111,7 @@
   "upazila_id": 112,
   "name_bn": "বানারীপাড়া থানা",
   "name_en": "Banaripara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বানারীপাড়া থানা",
   "parent_matched": true
  },
@@ -6122,7 +6122,7 @@
   "upazila_id": 110,
   "name_bn": "বাবুগঞ্জ থানা",
   "name_en": "Babuganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বাবুগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6133,7 +6133,7 @@
   "upazila_id": 116,
   "name_bn": "মুলাদী থানা",
   "name_en": "Muladi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মুলাদী থানা",
   "parent_matched": true
  },
@@ -6144,7 +6144,7 @@
   "upazila_id": 115,
   "name_bn": "মেহেন্দিগঞ্জ থানা",
   "name_en": "Mehendiganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মেহেন্দিগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6155,7 +6155,7 @@
   "upazila_id": 113,
   "name_bn": "হিজলা থানা",
   "name_en": "Hizla Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "হিজলা থানা",
   "parent_matched": true
  },
@@ -6166,7 +6166,7 @@
   "upazila_id": 163,
   "name_bn": "পটুয়াখালী সদর থানা",
   "name_en": "Patuakhali Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পটুয়াখালী সদর থানা",
   "parent_matched": true
  },
@@ -6177,7 +6177,7 @@
   "upazila_id": 161,
   "name_bn": "কলাপাড়া থানা",
   "name_en": "Kalapara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কলাপাড়া থানা",
   "parent_matched": true
  },
@@ -6188,7 +6188,7 @@
   "upazila_id": 164,
   "name_bn": "গলাচিপা থানা",
   "name_en": "Galachipa Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গলাচিপা থানা",
   "parent_matched": true
  },
@@ -6199,7 +6199,7 @@
   "upazila_id": 160,
   "name_bn": "দশমিনা থানা",
   "name_en": "Dashmina Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দশমিনা থানা",
   "parent_matched": true
  },
@@ -6210,7 +6210,7 @@
   "upazila_id": 460,
   "name_bn": "দুমকি থানা",
   "name_en": "Dumki Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দুমকি থানা",
   "parent_matched": true
  },
@@ -6221,7 +6221,7 @@
   "upazila_id": 159,
   "name_bn": "বাউফল থানা",
   "name_en": "Bauphal Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বাউফল থানা",
   "parent_matched": true
  },
@@ -6232,7 +6232,7 @@
   "upazila_id": null,
   "name_bn": "মহিপুর থানা",
   "name_en": "Mahipur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মহিপুর থানা",
   "parent_matched": true
  },
@@ -6243,7 +6243,7 @@
   "upazila_id": 162,
   "name_bn": "মির্জাগঞ্জ থানা",
   "name_en": "Mirzaganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মির্জাগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6254,7 +6254,7 @@
   "upazila_id": 484,
   "name_bn": "রাঙ্গাবালী থানা",
   "name_en": "Rangabali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রাঙ্গাবালী থানা",
   "parent_matched": true
  },
@@ -6265,7 +6265,7 @@
   "upazila_id": 441,
   "name_bn": "ভোলা সদর থানা",
   "name_en": "Bhola Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভোলা সদর থানা",
   "parent_matched": true
  },
@@ -6276,7 +6276,7 @@
   "upazila_id": 40,
   "name_bn": "চরফ্যাশন থানা",
   "name_en": "Charfesson Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "চরফ্যাশন থানা",
   "parent_matched": true
  },
@@ -6287,7 +6287,7 @@
   "upazila_id": 335,
   "name_bn": "তজুমদ্দিন থানা",
   "name_en": "Tazumuddin Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "তজুমদ্দিন থানা",
   "parent_matched": true
  },
@@ -6298,7 +6298,7 @@
   "upazila_id": null,
   "name_bn": "দক্ষিণ আইচা থানা",
   "name_en": "Dakshin Aicha Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দক্ষিণ আইচা থানা",
   "parent_matched": true
  },
@@ -6309,7 +6309,7 @@
   "upazila_id": null,
   "name_bn": "দুলারহাট থানা",
   "name_en": "Dularhat Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দুলারহাট থানা",
   "parent_matched": true
  },
@@ -6320,7 +6320,7 @@
   "upazila_id": 332,
   "name_bn": "দৌলতখান থানা",
   "name_en": "Doulatkhan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দৌলতখান থানা",
   "parent_matched": true
  },
@@ -6331,7 +6331,7 @@
   "upazila_id": 331,
   "name_bn": "বোরহানউদ্দিন থানা",
   "name_en": "Borhanuddin Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বোরহানউদ্দিন থানা",
   "parent_matched": true
  },
@@ -6342,7 +6342,7 @@
   "upazila_id": 334,
   "name_bn": "মনপুরা থানা",
   "name_en": "Monpura Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মনপুরা থানা",
   "parent_matched": true
  },
@@ -6353,7 +6353,7 @@
   "upazila_id": 333,
   "name_bn": "লালমোহন থানা",
   "name_en": "Lalmohan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "লালমোহন থানা",
   "parent_matched": true
  },
@@ -6364,7 +6364,7 @@
   "upazila_id": null,
   "name_bn": "শশীভূষণ থানা",
   "name_en": "Shashibhushan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শশীভূষণ থানা",
   "parent_matched": true
  },
@@ -6375,7 +6375,7 @@
   "upazila_id": 440,
   "name_bn": "বরগুনা সদর থানা",
   "name_en": "Barguna Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বরগুনা সদর থানা",
   "parent_matched": true
  },
@@ -6386,7 +6386,7 @@
   "upazila_id": 39,
   "name_bn": "আমতলী থানা",
   "name_en": "Amtali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "আমতলী থানা",
   "parent_matched": true
  },
@@ -6397,7 +6397,7 @@
   "upazila_id": 486,
   "name_bn": "তালতলী থানা",
   "name_en": "Taltali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "তালতলী থানা",
   "parent_matched": true
  },
@@ -6408,7 +6408,7 @@
   "upazila_id": 330,
   "name_bn": "পাথরঘাটা থানা",
   "name_en": "Pathorghata Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পাথরঘাটা থানা",
   "parent_matched": true
  },
@@ -6419,7 +6419,7 @@
   "upazila_id": 328,
   "name_bn": "বামনা থানা",
   "name_en": "Bamna Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বামনা থানা",
   "parent_matched": true
  },
@@ -6430,7 +6430,7 @@
   "upazila_id": 329,
   "name_bn": "বেতাগী থানা",
   "name_en": "Betagi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বেতাগী থানা",
   "parent_matched": true
  },
@@ -6441,7 +6441,7 @@
   "upazila_id": 341,
   "name_bn": "পিরোজপুর সদর থানা",
   "name_en": "Pirojpur Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পিরোজপুর সদর থানা",
   "parent_matched": true
  },
@@ -6452,7 +6452,7 @@
   "upazila_id": 339,
   "name_bn": "কাউখালী থানা",
   "name_en": "Kawkhali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কাউখালী থানা, পিরোজপুর",
   "parent_matched": true
  },
@@ -6463,7 +6463,7 @@
   "upazila_id": 467,
   "name_bn": "জিয়ানগর থানা",
   "name_en": "Zianagar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "জিয়ানগর থানা",
   "parent_matched": true
  },
@@ -6474,7 +6474,7 @@
   "upazila_id": 340,
   "name_bn": "নাজিরপুর থানা",
   "name_en": "Nazirpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নাজিরপুর থানা",
   "parent_matched": true
  },
@@ -6485,7 +6485,7 @@
   "upazila_id": 342,
   "name_bn": "নেছারাবাদ থানা",
   "name_en": "Nesarabad Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নেছারাবাদ থানা",
   "parent_matched": true
  },
@@ -6496,7 +6496,7 @@
   "upazila_id": 338,
   "name_bn": "ভান্ডারিয়া থানা",
   "name_en": "Bhandaria Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভান্ডারিয়া থানা",
   "parent_matched": true
  },
@@ -6507,7 +6507,7 @@
   "upazila_id": 41,
   "name_bn": "মঠবাড়িয়া থানা",
   "name_en": "Mathbaria Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মঠবাড়িয়া থানা",
   "parent_matched": true
  },
@@ -6518,7 +6518,7 @@
   "upazila_id": 442,
   "name_bn": "ঝালকাঠি সদর থানা",
   "name_en": "Jhalakathi Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ঝালকাঠি সদর থানা",
   "parent_matched": true
  },
@@ -6529,7 +6529,7 @@
   "upazila_id": 453,
   "name_bn": "কাঠালিয়া থানা",
   "name_en": "Kathalia Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কাঠালিয়া থানা",
   "parent_matched": true
  },
@@ -6540,7 +6540,7 @@
   "upazila_id": 336,
   "name_bn": "নলছিটি থানা",
   "name_en": "Nalchity Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নলছিটি থানা",
   "parent_matched": true
  },
@@ -6551,7 +6551,7 @@
   "upazila_id": 337,
   "name_bn": "রাজাপুর থানা",
   "name_en": "Rajapur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রাজাপুর থানা",
   "parent_matched": true
  },
@@ -6562,7 +6562,7 @@
   "upazila_id": null,
   "name_bn": "কোতোয়ালী থানা",
   "name_en": "Kotwali Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কোতোয়ালী থানা, ময়মনসিংহ",
   "parent_matched": true
  },
@@ -6573,7 +6573,7 @@
   "upazila_id": 94,
   "name_bn": "ঈশ্বরগঞ্জ থানা",
   "name_en": "Iswarganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ঈশ্বরগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6584,7 +6584,7 @@
   "upazila_id": 92,
   "name_bn": "গফরগাঁও থানা",
   "name_en": "Gafargaon Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গফরগাঁও থানা",
   "parent_matched": true
  },
@@ -6595,7 +6595,7 @@
   "upazila_id": 9,
   "name_bn": "গৌরীপুর থানা",
   "name_en": "Gouripur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "গৌরীপুর থানা",
   "parent_matched": true
  },
@@ -6606,7 +6606,7 @@
   "upazila_id": 485,
   "name_bn": "তারাকান্দা থানা",
   "name_en": "Tarakanda Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "তারাকান্দা থানা",
   "parent_matched": true
  },
@@ -6617,7 +6617,7 @@
   "upazila_id": 98,
   "name_bn": "ত্রিশাল থানা",
   "name_en": "Trishal Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ত্রিশাল থানা",
   "parent_matched": true
  },
@@ -6628,7 +6628,7 @@
   "upazila_id": 90,
   "name_bn": "ধোবাউড়া থানা",
   "name_en": "Dhobaura Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ধোবাউড়া থানা",
   "parent_matched": true
  },
@@ -6638,8 +6638,8 @@
   "district_id": 9,
   "upazila_id": 497,
   "name_bn": "দক্ষিণ গফরগাঁও থানা",
-  "name_en": "South Gafargaon upazila Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "name_en": "South Gafargaon Thana",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দক্ষিণ গফরগাঁও থানা",
   "parent_matched": true
  },
@@ -6650,7 +6650,7 @@
   "upazila_id": 96,
   "name_bn": "নান্দাইল থানা",
   "name_en": "Nandail Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নান্দাইল থানা",
   "parent_matched": true
  },
@@ -6661,7 +6661,7 @@
   "upazila_id": 97,
   "name_bn": "ফুলপুর থানা",
   "name_en": "Phulpur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ফুলপুর থানা",
   "parent_matched": true
  },
@@ -6672,7 +6672,7 @@
   "upazila_id": 91,
   "name_bn": "ফুলবাড়িয়া থানা",
   "name_en": "Fulbaria Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ফুলবাড়িয়া থানা",
   "parent_matched": true
  },
@@ -6683,7 +6683,7 @@
   "upazila_id": 89,
   "name_bn": "ভালুকা থানা",
   "name_en": "Bhaluka Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ভালুকা থানা",
   "parent_matched": true
  },
@@ -6694,7 +6694,7 @@
   "upazila_id": 95,
   "name_bn": "মুক্তাগাছা থানা",
   "name_en": "Muktagacha Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মুক্তাগাছা থানা",
   "parent_matched": true
  },
@@ -6705,7 +6705,7 @@
   "upazila_id": 93,
   "name_bn": "হালুয়াঘাট থানা",
   "name_en": "Haluaghat Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "হালুয়াঘাট থানা",
   "parent_matched": true
  },
@@ -6716,7 +6716,7 @@
   "upazila_id": 168,
   "name_bn": "জামালপুর সদর থানা",
   "name_en": "Jamalpur Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "জামালপুর সদর থানা",
   "parent_matched": true
  },
@@ -6727,7 +6727,7 @@
   "upazila_id": 171,
   "name_bn": "সরিষাবাড়ী থানা",
   "name_en": "Sarishabari Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "সরিষাবাড়ী থানা",
   "parent_matched": true
  },
@@ -6738,7 +6738,7 @@
   "upazila_id": 167,
   "name_bn": "ইসলামপুর থানা",
   "name_en": "Islampur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ইসলামপুর থানা",
   "parent_matched": true
  },
@@ -6749,7 +6749,7 @@
   "upazila_id": 166,
   "name_bn": "দেওয়ানগঞ্জ থানা",
   "name_en": "Dewangonj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দেওয়ানগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6760,7 +6760,7 @@
   "upazila_id": 165,
   "name_bn": "বকশীগঞ্জ থানা",
   "name_en": "Bokshiganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বকশীগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6771,7 +6771,7 @@
   "upazila_id": 169,
   "name_bn": "মাদারগঞ্জ থানা",
   "name_en": "Madarganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মাদারগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6782,7 +6782,7 @@
   "upazila_id": 170,
   "name_bn": "মেলান্দহ থানা",
   "name_en": "Melandah Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মেলান্দহ থানা",
   "parent_matched": true
  },
@@ -6793,7 +6793,7 @@
   "upazila_id": 323,
   "name_bn": "নেত্রকোণা সদর থানা",
   "name_en": "Netrokona Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নেত্রকোণা সদর থানা",
   "parent_matched": true
  },
@@ -6804,7 +6804,7 @@
   "upazila_id": 317,
   "name_bn": "আটপাড়া থানা",
   "name_en": "Atpara Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "আটপাড়া থানা",
   "parent_matched": true
  },
@@ -6815,7 +6815,7 @@
   "upazila_id": 320,
   "name_bn": "কলমাকান্দা থানা",
   "name_en": "Kalmakanda Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কলমাকান্দা থানা",
   "parent_matched": true
  },
@@ -6826,7 +6826,7 @@
   "upazila_id": 321,
   "name_bn": "কেন্দুয়া থানা",
   "name_en": "Kendua Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কেন্দুয়া থানা",
   "parent_matched": true
  },
@@ -6837,7 +6837,7 @@
   "upazila_id": 319,
   "name_bn": "খালিয়াজুড়ি থানা",
   "name_en": "Khaliajuri Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "খালিয়াজুড়ি থানা",
   "parent_matched": true
  },
@@ -6848,7 +6848,7 @@
   "upazila_id": 36,
   "name_bn": "দুর্গাপুর থানা",
   "name_en": "Durgapur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "দুর্গাপুর থানা, নেত্রকোণা",
   "parent_matched": true
  },
@@ -6859,7 +6859,7 @@
   "upazila_id": 324,
   "name_bn": "পূর্বধলা থানা",
   "name_en": "Purbadhala Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "পূর্বধলা থানা",
   "parent_matched": true
  },
@@ -6870,7 +6870,7 @@
   "upazila_id": 318,
   "name_bn": "বারহাট্টা থানা",
   "name_en": "Barhatta Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "বারহাট্টা থানা",
   "parent_matched": true
  },
@@ -6881,7 +6881,7 @@
   "upazila_id": 322,
   "name_bn": "মদন থানা",
   "name_en": "Madan Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মদন থানা",
   "parent_matched": true
  },
@@ -6892,7 +6892,7 @@
   "upazila_id": 37,
   "name_bn": "মোহনগঞ্জ থানা",
   "name_en": "Mohongonj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "মোহনগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6903,7 +6903,7 @@
   "upazila_id": 439,
   "name_bn": "শেরপুর সদর থানা",
   "name_en": "Sherpur Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শেরপুর সদর থানা",
   "parent_matched": true
  },
@@ -6914,7 +6914,7 @@
   "upazila_id": 327,
   "name_bn": "নালিতাবাড়ী থানা",
   "name_en": "Nalitabari Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নালিতাবাড়ী থানা",
   "parent_matched": true
  },
@@ -6925,7 +6925,7 @@
   "upazila_id": 326,
   "name_bn": "নকলা থানা",
   "name_en": "Nokla Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "নকলা থানা",
   "parent_matched": true
  },
@@ -6936,7 +6936,7 @@
   "upazila_id": 325,
   "name_bn": "ঝিনাইগাতী থানা",
   "name_en": "Jhenaigati Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "ঝিনাইগাতী থানা",
   "parent_matched": true
  },
@@ -6947,7 +6947,7 @@
   "upazila_id": 38,
   "name_bn": "শ্রীবরদী থানা",
   "name_en": "Sreebordi Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "শ্রীবরদী থানা",
   "parent_matched": true
  },
@@ -6958,7 +6958,7 @@
   "upazila_id": 403,
   "name_bn": "লক্ষ্মীপুর সদর থানা",
   "name_en": "Lakshmipur Sadar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "লক্ষ্মীপুর সদর থানা",
   "parent_matched": true
  },
@@ -6969,7 +6969,7 @@
   "upazila_id": 500,
   "name_bn": "চন্দ্রগঞ্জ থানা",
   "name_en": "Chandraganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "চন্দ্রগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6980,7 +6980,7 @@
   "upazila_id": 266,
   "name_bn": "রামগঞ্জ থানা",
   "name_en": "Ramganj Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রামগঞ্জ থানা",
   "parent_matched": true
  },
@@ -6991,7 +6991,7 @@
   "upazila_id": 480,
   "name_bn": "কমলনগর থানা",
   "name_en": "Kamalnagar Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "কমলনগর থানা",
   "parent_matched": true
  },
@@ -7002,7 +7002,7 @@
   "upazila_id": 267,
   "name_bn": "রামগতি থানা",
   "name_en": "Ramgati Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রামগতি থানা",
   "parent_matched": true
  },
@@ -7013,7 +7013,7 @@
   "upazila_id": 265,
   "name_bn": "রায়পুর থানা",
   "name_en": "Raipur Thana",
-  "type_bn": "নন-মেট্রোপলিটন",
+  "type_bn": "নন-মেট্রোপলিটন থানা",
   "wiki_title": "রায়পুর থানা",
   "parent_matched": true
  }

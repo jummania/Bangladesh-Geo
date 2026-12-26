@@ -1,7 +1,7 @@
 id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1,5,Anwara Union,আনোয়ারা ইউনিয়ন,,109,22.21674052,91.90124278,anwaraup.chattogram.gov.bd
 2,5,Barumchara Union,বরুমচড়া ইউনিয়ন,,170,22.18263371,91.88163338,barumcharaup.chattogram.gov.bd
-3,5,Raypur Union,Raipur Union,,680,22.16021447,91.83252454,raipurup.chattogram.gov.bd
+3,5,Raypur Union,,,680,22.16021447,91.83252454,raipurup.chattogram.gov.bd
 4,5,Bairag Union,বৈরাগ ইউনিয়ন,,143,22.22917756,91.84057741,boiragup.chattogram.gov.bd
 5,5,Barakhain Union,বারখাইন ইউনিয়ন,,152,22.19542298,91.90075551,baroakhanup.chattogram.gov.bd
 6,5,Barashat Union,বারশত ইউনিয়ন,,161,22.19857171,91.83622934,barasatup.chattogram.gov.bd
@@ -34,7 +34,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 33,43,Shakpura Union,শাকপুরা ইউনিয়ন,,718,22.34886015,91.92018426,sakpuraup.chattogram.gov.bd
 34,43,Sreepur Kharandwip Union,শ্রীপুর-খরণ্দ্বীপ ইউনিয়ন,,727,22.40523506,91.97125228,sreepurkharandwipup.chattogram.gov.bd
 35,44,Bailtali Union,বৈলতলী ইউনিয়ন,,142,22.15559517,92.00808417,bailtaliup.chattogram.gov.bd
-36,44,Satbaria Union,Satbaria Union,,711,22.17613482,92.02662034,satbariaup.chattogram.gov.bd
+36,44,Satbaria Union,,,711,22.17613482,92.02662034,satbariaup.chattogram.gov.bd
 37,44,Barkal Union,বরকল ইউনিয়ন,,160,22.20595503,91.97296778,barkalup.chattogram.gov.bd
 38,44,Barama Union,বরমা ইউনিয়ন,,151,22.18106648,91.97699837,baramaup.chattogram.gov.bd
 39,44,Dhopachhari Union,ধোপাছড়ী ইউনিয়ন,,211,22.2338687,92.12294273,dhopachhariup.chattogram.gov.bd
@@ -45,7 +45,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 44,1,Paindang Union,পাইনদং ইউনিয়ন,,618,22.72952034,91.7823903,paindongup.chattogram.gov.bd
 45,1,Kanchannagar Union,কাঞ্চনগর ইউনিয়ন,,448,22.73730391,91.85154431,kanchannagorup.chattogram.gov.bd
 46,1,Abdullapur Union,আবদুল্লাপুর ইউনিয়ন,,109,22.56893965,91.86910369,abdullapurup.chattogram.gov.bd
-47,1,Dharmapur Union,Dharmapur Union,,230,22.61240624,91.88654567,dharmapurup.chattogram.gov.bd
+47,1,Dharmapur Union,,,230,22.61240624,91.88654567,dharmapurup.chattogram.gov.bd
 48,1,Baktapur Union,বক্তপুর ইউনিয়ন,,152,22.61185333,91.85787079,bokhtapurup.chattogram.gov.bd
 49,1,Jafatnagar Union,জাফতনগর ইউনিয়ন,,414,22.57893526,91.85256134,jafathagarup.chattogram.gov.bd
 50,1,Lelang Union,লেলাং ইউনিয়ন,,483,22.67098314,91.84459378,lelangup.chattogram.gov.bd
@@ -53,7 +53,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 52,1,Rosanggiri Union,রোসাংগিরী ইউনিয়ন,,685,22.62385893,91.82302243,roshangiriup.chattogram.gov.bd
 53,1,Samitirhat Union,সমিতির হাট ইউনিয়ন,,719,22.59309826,91.83145531,samitirhatup.chattogram.gov.bd
 54,45,Burishchar Union,বুড়িশ্চর ইউনিয়ন,,142,22.41610002,91.86999257,burischarup.chattogram.gov.bd
-55,45,Fatepur Union,Fatehpur Union,,288,22.47744135,91.80435061,fatehpurup.chattogram.gov.bd
+55,45,Fatepur Union,,,288,22.47744135,91.80435061,fatehpurup.chattogram.gov.bd
 56,45,Chhipatali Union,ছিপাতলী ইউনিয়ন,,176,22.53725619,91.83000253,chipataliup.chattogram.gov.bd
 57,45,Chikandandi Union,চিকনদন্ডী ইউনিয়ন,,185,22.44295689,91.82803321,chikandandiup.chattogram.gov.bd
 58,45,Dakkhin Madarsha Union,দক্ষিন মাদার্শা ইউনিয়ন,,211,22.43737231,91.85105547,southmadarshaup.chattogram.gov.bd
@@ -129,8 +129,8 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 128,343,Urkirchar Union,উড়কিরচর ইউনিয়ন,,782,22.44443166,91.87670151,urkircharup.chattogram.gov.bd
 129,343,Pashchim Guzara Union,পশ্চিম গুজরা ইউনিয়ন,,622,22.47220652,91.89614615,paschimgujraup.chattogram.gov.bd
 130,344,Amanulla Union,আমানউল্যা ইউনিয়ন,,109,22.55242276,91.44970308,amanullahup.chattogram.gov.bd
-131,344,Azimpur Union,Azimpur Union,,118,22.45456312,91.43795774,azimpurup.chattogram.gov.bd
-132,344,Santoshpur Union,Santoshpur Union,,715,22.56893528,91.47176992,santoshpurup.chattogram.gov.bd
+131,344,Azimpur Union,,,118,22.45456312,91.43795774,azimpurup.chattogram.gov.bd
+132,344,Santoshpur Union,,,715,22.56893528,91.47176992,santoshpurup.chattogram.gov.bd
 133,344,Bauria Union,বাউরিয়া ইউনিয়ন,,144,22.52680228,91.49887536,bauriaup.chattogram.gov.bd
 134,344,Gachhua Union,গাছুয়া ইউনিয়ন,,311,22.54759236,91.4863166,gachhuaup.chattogram.gov.bd
 135,344,Haramia Union,হারামিয়া ইউনিয়ন,,345,22.50376404,91.49760133,haramiaup.chattogram.gov.bd
@@ -513,8 +513,8 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 512,2,Uttar Kushiara Union,উত্তর কুশিয়ারা ইউনিয়ন,,781,24.72964091,91.92080696,uttarkushiaraup.sylhet.gov.bd
 513,2,Uttar Fenchuganj Union,উত্তর ফেঞ্চুগঞ্জ ইউনিয়ন,,772,24.71594077,91.97149698,uttarfenchuganjup.sylhet.gov.bd
 514,73,Paschim Amura Union,পশ্চিম আমুরা ইউনিয়ন,,612,24.84664134,92.06506348,westamuraup.sylhet.gov.bd
-515,73,Golapganj Union,Golapganj Union,,312,24.87903636,92.046484,golapganjup.sylhet.gov.bd
-516,73,Fulbari Union,Fulbari Union,,278,24.84775148,91.95177177,fulbariup.sylhet.gov.bd
+515,73,Golapganj Union,,,312,24.87903636,92.046484,golapganjup.sylhet.gov.bd
+516,73,Fulbari Union,,,278,24.84775148,91.95177177,fulbariup.sylhet.gov.bd
 517,73,Bagha Union,বাঘা ইউনিয়ন,,142,24.88122718,91.99345942,baghaup.sylhet.gov.bd
 518,73,Bhadeshwar Union,ভাদেশ্বর ইউনিয়ন,,151,24.75989058,92.02200638,bhadeshwarup.sylhet.gov.bd
 519,73,Budhbari Bazar Union,বুধবারীবাজার ইউনিয়ন,,160,24.82667105,92.08609163,budhbaribazarup.sylhet.gov.bd
@@ -527,9 +527,9 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 526,74,Doubari Union,ডৌবাড়ী ইউনিয়ন,,209,25.03655942,91.99119938,daubariup.sylhet.gov.bd
 527,74,Fatepur Union,ফতেপুর ইউনিয়ন,,276,24.99091443,91.95716842,fothepurup.sylhet.gov.bd
 528,74,Purba Alirgaon Union,পূর্ব আলীরগাঁও ইউনিয়ন,,645,25.08269899,92.07177446,
-529,74,Maddho Jaflong Union,পূর্ব জাফলং ইউনিয়ন,,511,25.14322239,92.00096185,purbajaflongup.sylhet.gov.bd
+529,74,Purba Jaflong Union,পূর্ব জাফলং ইউনিয়ন,,511,25.14322239,92.00096185,purbajaflongup.sylhet.gov.bd
 530,74,Pashchim Alirgaon Union,পশ্চিম আলীরগাঁও ইউনিয়ন,,612,25.08193755,92.02404422,
-531,74,Gowainghat Sadar Union,পশ্চিম জাফলং ইউনিয়ন,,315,25.12105915,91.96179802,paschimjaflongup.sylhet.gov.bd
+531,74,Pashchim Jaflong Union,পশ্চিম জাফলং ইউনিয়ন,,315,25.12105915,91.96179802,paschimjaflongup.sylhet.gov.bd
 532,74,Lengura Union,লেঙ্গুড়া ইউনিয়ন,,475,25.07926275,91.94623074,lenguraup.sylhet.gov.bd
 533,74,Nandirgaon Union,নন্দিরগাঁও ইউনিয়ন,,542,25.01162952,91.87224494,nandirgaonup.sylhet.gov.bd
 534,74,Rustampur Union,রুস্তমপুর ইউনিয়ন,,677,25.11295443,91.8980269,rustampurup.sylhet.gov.bd
@@ -605,7 +605,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 604,81,Char Jhaukanda Union,চর ঝাউকান্দা ইউনিয়ন,,193,23.57676288,90.06152197,charjahukandaup.faridpur.gov.bd
 605,81,Char Bhadrasan Union,চর ভদ্রাসন ইউনিয়ন,,175,23.56461085,89.99284425,charbhadrasanup.faridpur.gov.bd
 606,81,Gazirtek Union,গাজীরটেক ইউনিয়ন,,310,23.56941738,89.93524653,charjahukandaup.faridpur.gov.bd
-607,82,Chandpur Union,Chandpur Union,,176,23.49430807,89.72705464,chandpurup.faridpur.gov.bd
+607,82,Chandpur Union,,,176,23.49430807,89.72705464,chandpurup.faridpur.gov.bd
 608,82,Aliabad Union,আলিয়াবাদ ইউনিয়ন,,109,23.57802764,89.88560958,aliabadup.faridpur.gov.bd
 609,82,Ambikapur Union,অম্বিকাপুর ইউনিয়ন,,118,23.63274132,89.81603842,ambikapurup.faridpur.gov.bd
 610,82,Char Madhabdia Union,চরমাধবদিয়া ইউনিয়ন,,177,23.67648869,89.8062575,charmadbdiaup.faridpur.gov.bd
@@ -717,8 +717,8 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 716,363,Boaldar Union,বোয়ালদার ইউনিয়ন,,143,25.30898049,89.03787709,boalderup.dinajpur.gov.bd
 717,363,Khatta Madhabpara Union,খট্টামাধবপাড়া ইউনিয়ন,,441,25.32256415,88.99481514,khattamadobparaup.dinajpur.gov.bd
 718,364,Dabar Union,ডাবোর ইউনিয়ন,,208,25.84854957,88.53434795,daborup.dinajpur.gov.bd
-719,364,Ramchandrapur Union,Ramchandrapur Union,,672,25.76659632,88.62173993,ramchandrapurup.dinajpur.gov.bd
-720,364,Mukundapur Union,Mukundapur Union,,506,25.80545492,88.62091207,mukundapurup.dinajpur.gov.bd
+719,364,Ramchandrapur Union,,,672,25.76659632,88.62173993,ramchandrapurup.dinajpur.gov.bd
+720,364,Mukundapur Union,,,506,25.80545492,88.62091207,mukundapurup.dinajpur.gov.bd
 721,364,Rasulpur Union,রসুলপুর ইউনিয়ন,,681,25.82218838,88.56693253,rasulpurup.dinajpur.gov.bd
 722,364,Sundarpur Union,সুন্দরপুর ইউনিয়ন,,707,25.79117369,88.68552391,sundarpurup.dinajpur.gov.bd
 723,364,Targaon Union,তারগাঁও ইউনিয়ন,,741,25.78318999,88.54690019,targaoup.dinajpur.gov.bd
@@ -747,8 +747,8 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 746,88,Maminpur Union,মোমিনপুর ইউনিয়ন,,510,25.63213841,88.83704927,mominpurup.dinajpur.gov.bd
 747,88,Mostafapur Union,মোস্তফাপুর ইউনিয়ন,,528,25.55093216,88.85392749,mostofapurup.dinajpur.gov.bd
 748,88,Palashbari Union,পলাশবাড়ী ইউনিয়ন,,612,25.62191386,88.95719369,polashbariup4.dinajpur.gov.bd
-749,8,Sundarban Union,Sundorbon Union,,735,25.74158473,88.70327762,sundorbonup.dinajpur.gov.bd
-750,8,Auliapur Union,Auliapur Union,,118,25.57353463,88.62995742,auliapurup.dinajpur.gov.bd
+749,8,Sundarban Union,,,735,25.74158473,88.70327762,sundorbonup.dinajpur.gov.bd
+750,8,Auliapur Union,,,118,25.57353463,88.62995742,auliapurup.dinajpur.gov.bd
 751,8,Askarpur Union,আস্করপুর ইউনিয়ন,,109,25.52898053,88.61899044,askorpurup.dinajpur.gov.bd
 752,8,Chehelgazi Union,চেহেলগাজী ইউনিয়ন,,177,25.68233161,88.65423992,chealgaziup.dinajpur.gov.bd
 753,8,Fazilpur Union,ফাজিলপুর ইউনিয়ন,,277,25.69877992,88.7039379,fazilpurup.dinajpur.gov.bd
@@ -789,20 +789,20 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 788,91,Radhakanai Union,রাধাকানাই ইউনিয়ন,,681,24.58906054,90.31044115,radhakanaiup.mymensingh.gov.bd
 789,91,Rangamatia Union,রাঙ্গামাটিয়া ইউনিয়ন,,690,24.55638411,90.19737524,rangamatiaup.mymensingh.gov.bd
 790,92,Barabaria Union,বারবারিয়া ইউনিয়ন,,142,24.50551341,90.50462102,barobariaup.mymensingh.gov.bd
-791,92,Rasulpur Union,Rasulpur Union,,689,24.50958352,90.46972716,rasulpurup.mymensingh.gov.bd
+791,92,Rasulpur Union,,,689,24.50958352,90.46972716,rasulpurup.mymensingh.gov.bd
 792,92,Char Algi Union,চরআলগী ইউনিয়ন,,176,24.48354503,90.55431906,charalgiup.mymensingh.gov.bd
-793,92,Datter Bazar Union,দত্তেরবাজার ইউনিয়ন,,210,24.34210604,90.58746249,dotterbazarup.mymensingh.gov.bd
+793,497,Datter Bazar Union,দত্তেরবাজার ইউনিয়ন,,210,24.34210604,90.58746249,dotterbazarup.mymensingh.gov.bd
 794,92,Gafargaon Union,গফরগাঁও ইউনিয়ন,,310,24.42151422,90.56159062,gafargaonup.mymensingh.gov.bd
 795,92,Jashara Union,যশরা ইউনিয়ন,,410,24.47183041,90.48588691,josoraup.mymensingh.gov.bd
-796,92,Langair Union,লংগাইর ইউনিয়ন,,477,24.37411543,90.55378155,longairup.mymensingh.gov.bd
-797,92,Mashakhali Union,মশাখালী ইউনিয়ন,,511,24.39159159,90.51108909,moshakhaliup.mymensingh.gov.bd
-798,92,Niguari Union,নিগুয়ারী ইউনিয়ন,,545,24.28045276,90.57070724,niguariup.mymensingh.gov.bd
-799,92,Paithal Union,পাইথল ইউনিয়ন,,612,24.33301909,90.51984879,paitholup.mymensingh.gov.bd
-800,92,Panchbag Union,পাঁচবাগ ইউনিয়ন,,621,24.41249765,90.62025634,panchbaghup.mymensingh.gov.bd
+796,497,Langair Union,লংগাইর ইউনিয়ন,,477,24.37411543,90.55378155,longairup.mymensingh.gov.bd
+797,497,Mashakhali Union,মশাখালী ইউনিয়ন,,511,24.39159159,90.51108909,moshakhaliup.mymensingh.gov.bd
+798,497,Niguari Union,নিগুয়ারী ইউনিয়ন,,545,24.28045276,90.57070724,niguariup.mymensingh.gov.bd
+799,497,Paithal Union,পাইথল ইউনিয়ন,,612,24.33301909,90.51984879,paitholup.mymensingh.gov.bd
+800,497,Panchbag Union,পাঁচবাগ ইউনিয়ন,,621,24.41249765,90.62025634,panchbaghup.mymensingh.gov.bd
 801,92,Raona Union,রাওনা ইউনিয়ন,,680,24.43414246,90.50105263,raonaup.mymensingh.gov.bd
 802,92,Saltia Union,সালটিয়া ইউনিয়ন,,715,24.45813579,90.53408713,saltiaup.mymensingh.gov.bd
-803,92,Tangab Union,টাংগাব ইউনিয়ন,,479,24.29418094,90.61155536,tangaboup.mymensingh.gov.bd
-804,92,Usthi Union,উস্থি ইউনিয়ন,,783,24.39107133,90.596689,usthiup.mymensingh.gov.bd
+803,497,Tangab Union,টাংগাব ইউনিয়ন,,479,24.29418094,90.61155536,tangaboup.mymensingh.gov.bd
+804,497,Usthi Union,উস্থি ইউনিয়ন,,783,24.39107133,90.596689,usthiup.mymensingh.gov.bd
 805,9,Gouripur Union,গৌরীপুর ইউনিয়ন,,311,24.77404877,90.57282409,gouripurup.mymensingh.gov.bd
 806,9,Douhakhala Union,ডৌহাখলা ইউনিয়ন,,211,24.72159544,90.51783784,douhakholaup.mymensingh.gov.bd
 807,9,Achintyapur Union,অচিন্তপুর ইউনিয়ন,,109,24.7627446,90.64113942,achintapurup.mymensingh.gov.bd
@@ -870,7 +870,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 869,96,Rajganti Union,রাজগাতী ইউনিয়ন,,679,24.55946642,90.78612262,rajgatiup.mymensingh.gov.bd
 870,96,Sherpur Union,শেরপুর ইউনিয়ন,,713,24.53119263,90.64259181,sherpurup.mymensingh.gov.bd
 871,96,Singrail Union,সিংরইল ইউনিয়ন,,722,24.5133735,90.72259189,singroilup.mymensingh.gov.bd
-872,97,Balia Union,Balia Union,,142,24.98285965,90.43958279,baliaup.mymensingh.gov.bd
+872,97,Balia Union,,,142,24.98285965,90.43958279,baliaup.mymensingh.gov.bd
 873,97,Bhaitkandi Union,ভাইটকান্দি ইউনিয়ন,,160,24.93049713,90.30240497,vaitkandiup.mymensingh.gov.bd
 874,97,Baola Union,বওলা ইউনিয়ন,,151,24.98199364,90.49317497,baolaup.mymensingh.gov.bd
 875,97,Payari Union,পয়ারী ইউনিয়ন,,609,24.93089367,90.34435431,payariup.mymensingh.gov.bd
@@ -989,7 +989,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 988,104,Barapara Union,বারপাড়া ইউনিয়ন,,160,23.52561567,90.76954105,baroparaup2.comilla.gov.bd
 989,104,Sundalpur Union,সুন্দলপুর ইউনিয়ন,,717,23.50988048,90.75239287,sundolpurup.comilla.gov.bd
 990,105,Bara Shalghar Union,বড়শালঘর ইউনিয়ন,,142,23.68418519,91.04171088,boroshalghorup.comilla.gov.bd
-991,105,Mohanpur Union,Mohanpur Union,,513,23.53189224,91.0261513,mohanpurup.comilla.gov.bd
+991,105,Mohanpur Union,,,513,23.53189224,91.0261513,mohanpurup.comilla.gov.bd
 992,105,Yusufpur Union,ইউসুফপুর ইউনিয়ন,,915,23.66434067,91.02910776,yousufpurup.comilla.gov.bd
 993,105,Barkamta Union,বরকামতা ইউনিয়ন,,151,23.50267183,91.01933836,barkamtaup.comilla.gov.bd
 994,105,Dhamti Union,ধামতী ইউনিয়ন,,220,23.53778439,90.96558122,dhamptiup.comilla.gov.bd
@@ -1234,7 +1234,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1233,122,Bijbag Union,বিজবাগ ইউনিয়ন,,143,22.91981831,91.23923394,bejbaghup.noakhali.gov.bd
 1234,122,Dumuria Union,ডুমুরুয়া ইউনিয়ন,,211,23.04345855,91.23339544,dumuruaup.noakhali.gov.bd
 1235,122,Arjuntala Union,অর্জুনতলা ইউনিয়ন,,109,23.00840759,91.20170219,arjuntalaup.noakhali.gov.bd
-1236,122,Mohammadpur Union,Mohammadpurup7 Union,,512,22.9495685,91.24230668,mohammadpurup7.noakhali.gov.bd
+1236,122,Mohammadpur Union,,,512,22.9495685,91.24230668,mohammadpurup7.noakhali.gov.bd
 1237,122,Chhatarpaiya Union,ছাতারপাইয়া ইউনিয়ন,,177,23.05886085,91.15103363,chhatarpaiaup.noakhali.gov.bd
 1238,122,Kabilpur Union,কাবিলপুর ইউনিয়ন,,443,22.96764592,91.20797816,kabilpurup.noakhali.gov.bd
 1239,122,Kadra Union,কাদরা ইউনিয়ন,,452,23.00699139,91.250081,kadraup.noakhali.gov.bd
@@ -1747,7 +1747,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1746,162,Mirzaganj Union,মির্জাগঞ্জ ইউনিয়ন,,526,22.39179684,90.25725639,mirzaganjup.patuakhali.gov.bd
 1747,162,Amragachhia Union,আমড়াগাছিয়া ইউনিয়ন,,109,22.39879941,90.22249794,amragachiaup.patuakhali.gov.bd
 1748,163,Moukoron Union,মৌকরণ ইউনিয়ন,,554,,,
-1749,163,ভুরিয়া ইউনিয়ন,ভুরিয়া ইউনিয়ন,,,,,
+1749,163,Bhuria Union,ভুরিয়া ইউনিয়ন,,,,,
 1750,163,Auliapur Union,আউলিয়াপুর ইউনিয়ন,,109,22.28492536,90.34939682,auliapurup.patuakhali.gov.bd
 1751,163,Badarpur Union,বদরপুর ইউনিয়ন,,143,22.39141327,90.3199641,badarpurup.patuakhali.gov.bd
 1752,163,Chhota Bighai Union,ছোট বিঘাই ইউনিয়ন,,178,22.32572539,90.24038375,chotobighaiup.patuakhali.gov.bd
@@ -1755,12 +1755,12 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1754,163,Jainkathi Union,জৈনকাঠী ইউনিয়ন,,411,22.32863886,90.37060412,jainkathiup.patuakhali.gov.bd
 1755,163,Bara Bighai Union,বড় বিঘাই ইউনিয়ন,,152,22.27180264,90.23491196,borobighaiup.patuakhali.gov.bd
 1756,163,Kalikapur Union,কালিকাপুর ইউনিয়ন,,445,22.33028128,90.32882748,kalikapurup.patuakhali.gov.bd
-1757,163,Bhuria Union,কমলাপুর ইউনিয়ন,,156,22.36296967,90.41279554,kamalapurup.patuakhali.gov.bd
+1757,163,Kamalapur Union,কমলাপুর ইউনিয়ন,,156,22.36296967,90.41279554,kamalapurup.patuakhali.gov.bd
 1758,163,Lohalia Union,লোহালিয়া ইউনিয়ন,,489,22.37941332,90.38964677,lohaliaup.patuakhali.gov.bd
 1759,163,Laukathi Union,লাউকাঠী ইউনিয়ন,,480,22.38981462,90.35281105,laukathiup.patuakhali.gov.bd
 1760,163,Madarbunia Union,মাদারবুনিয়া ইউনিয়ন,,515,22.32207385,90.29192572,madarbuniaup.patuakhali.gov.bd
 1761,163,Marichbunia Union,মরিচবুনিয়া ইউনিয়ন,,524,22.27807397,90.29126056,marichbuniaup.patuakhali.gov.bd
-1762,484,মৌডুবী ইউনিয়ন,মৌডুবী ইউনিয়ন,,511,,,
+1762,484,Moudubi Union,মৌডুবী ইউনিয়ন,,511,,,
 1763,484,Bara Baishdia Union,বড়বাইশদিয়া ইউনিয়ন,,142,21.94296458,90.35799109,barobaisdiaup.patuakhali.gov.bd
 1764,484,Chalitabunia Union,চালিতাবুনিয়া ইউনিয়ন,,176,22.02697148,90.36411374,chalitabuniaup.patuakhali.gov.bd
 1765,484,Char Montaj Union,চরমোন্তাজ ইউনিয়ন,,185,21.92493952,90.55430113,charmontaz.patuakhali.gov.bd
@@ -1973,10 +1973,10 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1972,185,Bhawalgar Union,ভাওয়াল গড় ইউনিয়ন,,151,24.12988602,90.42505006,bhawalgarhup.gazipur.gov.bd
 1973,185,Mirzapur Union,মির্জাপুর ইউনিয়ন,,508,24.09498469,90.36584133,mirzapurup.gazipur.gov.bd
 1974,186,Ataba Union,আটাবহ ইউনিয়ন,,109,24.02744767,90.20249965,atabahaup.gazipur.gov.bd
-1975,186,Boali Union,Boali Union,,143,24.12437573,90.30105633,boaliup.gazipur.gov.bd
+1975,186,Boali Union,,,143,24.12437573,90.30105633,boaliup.gazipur.gov.bd
 1976,186,Chapair Union,চাপাইর ইউনিয়ন,,177,24.12552924,90.24098829,chapairup.gazipur.gov.bd
 1977,186,Dhaljora Union,ঢালজোড়া ইউনিয়ন,,211,24.03221487,90.16814162,dhalioraup.gazipur.gov.bd
-1978,186,Fulbaria Union,Fulbaria Union,,278,24.1873577,90.2998598,fulbariaup.gazipur.gov.bd
+1978,186,Fulbaria Union,,,278,24.1873577,90.2998598,fulbariaup.gazipur.gov.bd
 1979,186,Madhyapara Union,মধ্যপাড়া ইউনিয়ন,,510,24.08375868,90.30943719,madhyapara.gazipur.gov.bd
 1980,186,Mouchak Union,মৌচাক ইউনিয়ন,,519,24.049077,90.27902574,mouchakup.gazipur.gov.bd
 1981,186,Sreefaltali Union,শ্রীফলতলী ইউনিয়ন,,710,24.06412644,90.20755311,srifaltaliup.gazipur.gov.bd
@@ -1984,9 +1984,9 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 1983,16,Sanmania Union,সনমানিয়া ইউনিয়ন,,710,24.10942183,90.65771567,sonmaniaup.gazipur.gov.bd
 1984,16,Barishaba Union,বারিষাব ইউনিয়ন,,142,24.19063889,90.64574714,barishabaup.gazipur.gov.bd
 1985,16,Chandpur Union,চাঁদপুর ইউনিয়ন,,176,24.05349964,90.54110979,chandpur.gazipur.gov.bd
-1986,16,Durgapur Union,Durgapur Union,,210,24.0695991,90.61235956,durgapurup.gazipur.gov.bd
+1986,16,Durgapur Union,,,210,24.0695991,90.61235956,durgapurup.gazipur.gov.bd
 1987,16,Ghagatia Union,ঘাগটিয়া ইউনিয়ন,,310,24.15183758,90.67071518,ghagotiaup.gazipur.gov.bd
-1988,16,Kapasia Union,Kapasia Union,,443,24.10609715,90.56190499,kapasiaup.gazipur.gov.bd
+1988,16,Kapasia Union,,,443,24.10609715,90.56190499,kapasiaup.gazipur.gov.bd
 1989,16,Karihata Union,কড়িহাতা ইউনিয়ন,,452,24.13668544,90.62021971,karihataup.gazipur.gov.bd
 1990,16,Rayed Union,রায়েদ ইউনিয়ন,,676,24.19949987,90.57484331,rayedup.gazipur.gov.bd
 1991,16,Singhasree Union,সিংহশ্রী ইউনিয়ন,,719,24.24462236,90.56498653,sinhasreeup.gazipur.gov.bd
@@ -2402,7 +2402,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2401,385,Kutubpur Union,কুতুবপুর ইউনিয়ন,,453,23.66741957,90.47423967,kutubpurup.narayanganj.gov.bd
 2402,214,Bhulta Union,ভূলতা ইউনিয়ন,,151,23.78956317,90.5512985,bhultaup.narayanganj.gov.bd
 2403,214,Bholaba Union,ভোলাব ইউনিয়ন,,142,23.86901622,90.59113773,bholoboup.narayanganj.gov.bd
-2404,214,Daudpur Union,Daudpur Union,,210,23.86999907,90.54071225,daudpurup.narayanganj.gov.bd
+2404,214,Daudpur Union,,,210,23.86999907,90.54071225,daudpurup.narayanganj.gov.bd
 2405,214,Golakandail Union,গোলাকান্দাইল ইউনিয়ন,,310,23.78980661,90.57501103,golakandailup.narayanganj.gov.bd
 2406,214,Kayetpara Union,কায়েতপাড়া ইউনিয়ন,,443,23.77075242,90.49645146,kayetparaup.narayanganj.gov.bd
 2407,214,Murapara Union,মুড়াপাড়া ইউনিয়ন,,510,23.78039294,90.53244263,muraparaup.narayanganj.gov.bd
@@ -2478,7 +2478,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2477,216,Chakradha Union,চক্রধা ইউনিয়ন,,177,24.06959182,90.74037373,chakradhaup.narsingdi.gov.bd
 2478,216,Dulalpur Union,দুলালপুর ইউনিয়ন,,211,24.05795846,90.67532987,dulalpurup.narsingdi.gov.bd
 2479,216,Joshar Union,যোশর ইউনিয়ন,,410,24.0096269,90.80923252,josharup.narsingdi.gov.bd
-2480,216,Joynagar Union,Joynagar Union,,419,24.06987504,90.80149863,joynagarup.narsingdi.gov.bd
+2480,216,Joynagar Union,,,419,24.06987504,90.80149863,joynagarup.narsingdi.gov.bd
 2481,216,Machhimpur Union,মাছিমপুর ইউনিয়ন,,511,24.03957598,90.70792236,masimpurup.narsingdi.gov.bd
 2482,216,Putia Union,পুটিয়া ইউনিয়ন,,611,23.97113496,90.72332661,putiaup.narsingdi.gov.bd
 2483,216,Sadharchar Union,সাধারচর ইউনিয়ন,,711,24.01089953,90.69619338,sadharcharup.narsingdi.gov.bd
@@ -2649,7 +2649,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2648,228,Khontakata Union,খোন্তাকাটা ইউনিয়ন,,440,22.33566067,89.84391496,khontakataup.bagerhat.gov.bd
 2649,229,Shatgambuj Union,ষাটগুম্বজ ইউনিয়ন,,712,22.66953331,89.73173983,shaitgombojup.bagerhat.gov.bd
 2650,229,Bemarta Union,বেমরতা ইউনিয়ন,,151,22.63471467,89.81782624,bamortaup.bagerhat.gov.bd
-2651,229,Rakhalgachhi Union,Rakhalgachi Union,,678,22.70474944,89.67827861,rakhalgachiup.bagerhat.gov.bd
+2651,229,Rakhalgachhi Union,,,678,22.70474944,89.67827861,rakhalgachiup.bagerhat.gov.bd
 2652,229,Bishnupur Union,বিষ্ণুপুর ইউনিয়ন,,160,22.7304756,89.81201096,bishnapurup.bagerhat.gov.bd
 2653,229,Jatrapur Union,যাত্রাপুর ইউনিয়ন,,411,22.71987273,89.73781891,jatharapurup.bagerhat.gov.bd
 2654,229,Khanpur Union,খানপুর ইউনিয়ন,,454,22.68241093,89.66319322,khanpurup.bagerhat.gov.bd
@@ -2775,7 +2775,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2774,238,Palashbaria Union,পলাশবাড়ীয়া ইউনিয়ন,,610,23.34594143,89.57987265,palashbariaup.magura.gov.bd
 2775,238,Rajapur Union,রাজাপুর ইউনিয়ন,,677,23.37628484,89.52776328,rajapurup.magura.gov.bd
 2776,239,Arpara Union,আড়পাড়া ইউনিয়ন,,109,23.36370539,89.38248895,arparaup.magura.gov.bd
-2777,239,Gangarampur Union,Gongarampur Union,,310,23.28158794,89.44505464,gongarampurup.magura.gov.bd
+2777,239,Gangarampur Union,,,310,23.28158794,89.44505464,gongarampurup.magura.gov.bd
 2778,239,Bunagati Union,বুনাগাতী ইউনিয়ন,,143,23.321945,89.4276284,bunagatiup.magura.gov.bd
 2779,239,Dhaneshwargati Union,ধনেশ্বরগাতী ইউনিয়ন,,210,23.40716162,89.28088969,dhaneshwargatiup.magura.gov.bd
 2780,239,Shalikha Union,শালিখা ইউনিয়ন,,707,23.30671588,89.39293645,shalikhaup.magura.gov.bd
@@ -2797,7 +2797,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2796,188,Prahladpur Union,প্রহলাদপুর ইউনিয়ন,,609,24.04704562,90.46706568,prahladpurup.gazipur.gov.bd
 2797,188,Rajabari Union,রাজাবাড়ী ইউনিয়ন,,676,24.11012989,90.48329425,rajabariup.gazipur.gov.bd
 2798,188,Telhati Union,তেলিহাটী ইউনিয়ন,,743,24.25748211,90.43218499,telihatiup.gazipur.gov.bd
-2799,393,Raypur Union,Raipur Union,,675,23.81490829,88.80724592,raipurup.meherpur.gov.bd
+2799,393,Raypur Union,,,675,23.81490829,88.80724592,raipurup.meherpur.gov.bd
 2800,393,Bamandi Union,বামন্দী ইউনিয়ন,,142,23.89364558,88.79409076,bamondiup.meherpur.gov.bd
 2801,393,Dhankhola Union,ধানখোলা ইউনিয়ন,,209,23.77457168,88.7541257,dhankollaup.meherpur.gov.bd
 2802,393,Kathuli Union,কাথুলী ইউনিয়ন,,441,23.86525002,88.68615298,kathuli.meherpur.gov.bd
@@ -2814,7 +2814,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2813,394,Amjhupi Union,আমঝুপি ইউনিয়ন,,118,23.75289309,88.68574783,amjhupi.meherpur.gov.bd
 2814,394,Buripota Union,বুড়িপোতা ইউনিয়ন,,144,23.76940012,88.59681759,buripotaup.meherpur.gov.bd
 2815,394,Kutubpur Union,কতুবপুর ইউনিয়ন,,442,23.83670169,88.63921226,kutubpurup.meherpur.gov.bd
-2816,394,Baradi Union,পিরোজপুর ইউনিয়ন,,131,23.72679009,88.74813159,pirojpurup.meherpur.gov.bd
+2816,394,Pirojpur Union,পিরোজপুর ইউনিয়ন,,131,23.72679009,88.74813159,pirojpurup.meherpur.gov.bd
 2817,395,Baranal Iliasabad Union,বড়নাল-ইলিয়াছাবাদ ইউনিয়ন,,160,22.98738533,89.64407153,boronaleliasabadup.narail.gov.bd
 2818,395,Chanchuri Union,চাচুড়ী ইউনিয়ন,,178,23.08308597,89.56091879,chacuriup.narail.gov.bd
 2819,395,Babra Hachla Union,বাবরা-হাচলা ইউনিয়ন,,151,23.05787893,89.61296748,babrahaslaup.narail.gov.bd
@@ -2829,7 +2829,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2828,395,Peraly Union,পেড়লী ইউনিয়ন,,631,23.01682986,89.54040668,peroliup.narail.gov.bd
 2829,395,Purulia Union,পুরুলিয়া ইউনিয়ন,,640,23.03934072,89.57360842,puruliaup.narail.gov.bd
 2830,395,Salamabad Union,সালামাবাদ ইউনিয়ন,,716,23.03837031,89.65950082,salamabadup.narail.gov.bd
-2831,396,Dighalia Union,Digholiaup1 Union,,208,23.11675526,89.63324811,digholiaup1.narail.gov.bd
+2831,396,Dighalia Union,,,208,23.11675526,89.63324811,digholiaup1.narail.gov.bd
 2832,396,Itna Union,ইতনা ইউনিয়ন,,374,23.15910047,89.72585911,itnaup.narail.gov.bd
 2833,396,Joypur Union,জয়পুর ইউনিয়ন,,408,23.22121626,89.64993816,joypurup.narail.gov.bd
 2834,396,Kashipur Union,কাশিপুর ইউনিয়ন,,442,23.18917706,89.60747256,kashipurup.narail.gov.bd
@@ -2919,7 +2919,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 2918,245,Tentulia Union,তেতুলিয়া ইউনিয়ন,,755,22.79827785,89.23172164,tentuliaup5.satkhira.gov.bd
 2919,245,Sarulia Union,সরুলিয়া ইউনিয়ন,,712,22.76693425,89.15865035,saruliaup3.satkhira.gov.bd
 2920,245,Dhandia Union,ধানদিয়া ইউনিয়ন,,208,22.80695871,89.12245812,dhandiaup1.satkhira.gov.bd
-2921,245,Magura Union,Maguraup8 Union,,512,22.72011424,89.22661587,maguraup8.satkhira.gov.bd
+2921,245,Magura Union,,,512,22.72011424,89.22661587,maguraup8.satkhira.gov.bd
 2922,245,Islamkati Union,ইসলামকাটি ইউনিয়ন,,374,22.75303066,89.22241076,islamkatiup7.satkhira.gov.bd
 2923,245,Jalalpur Union,জালালপুর ইউনিয়ন,,408,22.69902494,89.26108046,jalalpurup11.satkhira.gov.bd
 2924,245,Khalilnagar Union,খলিলনগর ইউনিয়ন,,442,22.73822515,89.29419638,khalilnagarup12.satkhira.gov.bd
@@ -3210,7 +3210,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3209,402,Panchgachhia Union,পাঁচগাছিয়া ইউনিয়ন,,614,23.0171826,91.34834427,panchgachiaup.feni.gov.bd
 3210,402,Kazirbag Union,কাজিরবাগ ইউনিয়ন,,454,23.03362385,91.42615288,kazirbagup.feni.gov.bd
 3211,402,Baligaon Union,বালিগাঁও ইউনিয়ন,,142,22.96801043,91.37731992,baligaonup.feni.gov.bd
-3212,402,Fazilpur Union,Fazilpur Union,,287,22.96368764,91.49033276,fazilpurup.feni.gov.bd
+3212,402,Fazilpur Union,,,287,22.96368764,91.49033276,fazilpurup.feni.gov.bd
 3213,402,Dhalia Union,ধলিয়া ইউনিয়ন,,210,22.94235116,91.40900062,dholiaup.feni.gov.bd
 3214,402,Dharmapur Union,ধর্মপুর ইউনিয়ন,,219,23.05171473,91.38209638,dhormapurup.feni.gov.bd
 3215,402,Farhadnagar Union,ফরহাদনগর ইউনিয়ন,,278,22.9278961,91.48614177,forhadnogorup.feni.gov.bd
@@ -3225,7 +3225,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3224,466,Darbarpur Union,দরবারপুর ইউনিয়ন,,210,23.11615816,91.44204898,dorbarpurup.feni.gov.bd
 3225,466,Fulgazi Union,ফুলগাজী ইউনিয়ন,,277,23.15376526,91.42214878,fulgaziup.feni.gov.bd
 3226,466,Munsirhat Union,মুন্সিরহাট ইউনিয়ন,,510,23.11311995,91.41289796,munshirhatup.feni.gov.bd
-3227,263,Chithalia Union,Ctholia Union,,176,23.19589108,91.40535995,ctholiaup.feni.gov.bd
+3227,263,Chithalia Union,,,176,23.19589108,91.40535995,ctholiaup.feni.gov.bd
 3228,263,Box Mahmud Union,বক্সমাহমুদ ইউনিয়ন,,142,23.17096026,91.46961926,boxmahmmudup.feni.gov.bd
 3229,263,Mirzanagar Union,মির্জানগর ইউনিয়ন,,507,23.24132305,91.42035223,mizanagarup.feni.gov.bd
 3230,264,Char Darbesh Union,চরদরবেশ ইউনিয়ন,,186,22.85241508,91.35182875,chardorbeshup.feni.gov.bd
@@ -3268,7 +3268,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3267,265,Keroa Union,কেরোয়া ইউনিয়ন,,444,23.04906736,90.80746215,keoraup.lakshmipur.gov.bd
 3268,265,Raipur Union,রায়পুর ইউনিয়ন,,676,23.04138478,90.73767175,raipurup.lakshmipur.gov.bd
 3269,265,Sonapur Union,সোনাপুর ইউনিয়ন,,710,23.00392843,90.76805537,sonapurup.lakshmipur.gov.bd
-3270,266,Chandipur Union,Chandipur Union,,178,23.07696909,90.81622016,chandipurup.lakshmipur.gov.bd
+3270,266,Chandipur Union,,,178,23.07696909,90.81622016,chandipurup.lakshmipur.gov.bd
 3271,266,Bhadur Union,ভাদুর ইউনিয়ন,,142,23.10235907,90.88766787,bhadurup.lakshmipur.gov.bd
 3272,266,Bhatra Union,ভাটরা ইউনিয়ন,,151,23.12583221,90.93380239,bhatraup.lakshmipur.gov.bd
 3273,266,Bholakot Union,ভোলাকোট ইউনিয়ন,,160,23.10100614,90.91608686,bholakotup.lakshmipur.gov.bd
@@ -3722,7 +3722,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3721,456,Sharifpur Union,শরীফপুর ইউনিয়ন,,714,24.366245,91.96808312,sharifpurup.moulvibazar.gov.bd
 3722,456,Tilagaon Union,টিলাগাঁও ইউনিয়ন,,748,24.45095846,91.95178058,tilagaonup.moulvibazar.gov.bd
 3723,421,Akhailkura Union,আখাইলকুড়া ইউনিয়ন,,109,24.55623818,91.74146878,akhailkuraup.moulvibazar.gov.bd
-3724,421,Mostafapur Union,Mostafapur Union,,522,24.46873516,91.74545967,mostafapurup.moulvibazar.gov.bd
+3724,421,Mostafapur Union,,,522,24.46873516,91.74545967,mostafapurup.moulvibazar.gov.bd
 3725,421,Amtail Union,আমতৈল ইউনিয়ন,,118,24.48066336,91.69788485,amtailup.moulvibazar.gov.bd
 3726,421,Chandnighat Union,চাঁদনীঘাট ইউনিয়ন,,177,24.49486012,91.77559369,chadnighatup.moulvibazar.gov.bd
 3727,421,Ekatuna Union,একাটুনা ইউনিয়ন,,244,24.51772611,91.78400739,ekatunaup.moulvibazar.gov.bd
@@ -3777,14 +3777,14 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3776,33,Rafinagar Union,রফিনগর ইউনিয়ন,,676,24.8315971,91.22151332,rafinagarup.sunamganj.gov.bd
 3777,33,Rajanagar Union,রাজানগর ইউনিয়ন,,685,24.82181178,91.31460817,rajanagarup.sunamganj.gov.bd
 3778,33,Taral Union,তাড়ল ইউনিয়ন,,744,24.7453655,91.36964158,taralup.sunamganj.gov.bd
-3779,292,Rajapur Union,সুখাইড় রাজাপুর দক্ষিণ ইউনিয়ন,,676,24.89612535,91.10938124,sukhairrajapursouthup.sunamganj.gov.bd
-3780,292,Sukhair Union,সুখাইড় রাজাপুর উত্তর ইউনিয়ন,,719,24.94952024,91.14042833,sukhairrajapurnorthup.sunamganj.gov.bd
-3781,292,Chamardani Union,চামরদানী ইউনিয়ন,,175,,,chamordaniup.sunamganj.gov.bd
-3782,292,Uttar Bangshikunda Union,বংশীকুন্ডা উত্তর ইউনিয়ন,,778,,,bongshikundanorthup.sunamganj.gov.bd
-3783,292,Dakkhin Bangshikunda Union,বংশীকুন্ডা দক্ষিণ ইউনিয়ন,,209,,,bongshikundasouthup.sunamganj.gov.bd
+3779,292,Sukhair Rajapur Dakshin Union,সুখাইড় রাজাপুর দক্ষিণ ইউনিয়ন,,676,24.89612535,91.10938124,sukhairrajapursouthup.sunamganj.gov.bd
+3780,292,Sukhair Rajapur Uttar Union,সুখাইড় রাজাপুর উত্তর ইউনিয়ন,,719,24.94952024,91.14042833,sukhairrajapurnorthup.sunamganj.gov.bd
+3781,495,Chamardani Union,চামরদানী ইউনিয়ন,,175,,,chamordaniup.sunamganj.gov.bd
+3782,495,Uttar Bangshikunda Union,বংশীকুন্ডা উত্তর ইউনিয়ন,,778,,,bongshikundanorthup.sunamganj.gov.bd
+3783,495,Dakkhin Bangshikunda Union,বংশীকুন্ডা দক্ষিণ ইউনিয়ন,,209,,,bongshikundasouthup.sunamganj.gov.bd
 3784,292,Dharmapasha Union,ধর্মপাশা সদর ইউনিয়ন,,218,24.91563432,91.03508547,dharmapashasadarup.sunamganj.gov.bd
 3785,292,Joysree Union,জয়শ্রী ইউনিয়ন,,409,24.97954494,91.08123423,joyasreeup.sunamganj.gov.bd
-3786,292,Madhyanagar Union,মধ্যনগর ইউনিয়ন,,509,,,madhyanagarup.sunamganj.gov.bd
+3786,495,Madhyanagar Union,মধ্যনগর ইউনিয়ন,,509,,,madhyanagarup.sunamganj.gov.bd
 3787,292,Paikurati Union,পাইকুরাটী ইউনিয়ন,,609,24.98110907,90.98353048,paikuratiup.sunamganj.gov.bd
 3788,292,Selbarash Union,সেলবরষ ইউনিয়ন,,710,24.93307273,90.99471193,selbarashup.sunamganj.gov.bd
 3789,451,Narsingpur Union,নরসিংপুর ইউনিয়ন,,544,25.09755921,91.644847,norsingpurup.sunamganj.gov.bd
@@ -3845,7 +3845,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3844,425,Kanchipara Union,কঞ্চিপাড়া ইউনিয়ন,,443,25.3182548,89.60339684,kanchiparaup.gaibandha.gov.bd
 3845,425,Udakhali Union,উদাখালী ইউনিয়ন,,774,25.27050706,89.5838243,udakhaliup.gaibandha.gov.bd
 3846,425,Uria Union,উড়িয়া ইউনিয়ন,,783,25.26539135,89.62115346,uriaup.gaibandha.gov.bd
-3847,426,Ramchandrapur Union,Ramchandrapur Union,,681,25.29317919,89.49803839,ramchandrapurup.gaibandha.gov.bd
+3847,426,Ramchandrapur Union,,,681,25.29317919,89.49803839,ramchandrapurup.gaibandha.gov.bd
 3848,426,Badiakhali Union,বাদিয়াখালী ইউনিয়ন,,142,25.25184682,89.54059549,badiakhaliup.gaibandha.gov.bd
 3849,426,Ballamjhar Union,বল্লমঝাড় ইউনিয়ন,,151,25.33993086,89.49711079,ballamjharup.gaibandha.gov.bd
 3850,426,Boali Union,বোয়ালী ইউনিয়ন,,160,25.29797236,89.55084264,boaliup.gaibandha.gov.bd
@@ -3933,7 +3933,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3932,299,Kodalkati Union,কোদালকাটি ইউনিয়ন,,439,25.49009153,89.76835194,kodalkatiup.kurigram.gov.bd
 3933,299,Mohanganj Union,মোহনগঞ্জ ইউনিয়ন,,506,25.41089741,89.74753217,mohongonjup.kurigram.gov.bd
 3934,300,Ashtamirchar Union,অষ্টমীর চর ইউনিয়ন,,109,25.53269019,89.75015833,austomircharup.kurigram.gov.bd
-3935,300,Chilmari Union,Chilmari Union,,176,25.52316709,89.70977621,chilmariup.kurigram.gov.bd
+3935,300,Chilmari Union,,,176,25.52316709,89.70977621,chilmariup.kurigram.gov.bd
 3936,300,Nayarhat Union,নয়ারহাট ইউনিয়ন,,540,25.60521246,89.73767973,nayarhatup.kurigram.gov.bd
 3937,300,Ramna Union,রমনা ইউনিয়ন,,673,25.55716834,89.66462039,ramnaup.kurigram.gov.bd
 3938,300,Raniganj Union,রাণীগঞ্জ ইউনিয়ন,,682,25.63470197,89.68467669,ranigonjup.kurigram.gov.bd
@@ -3946,7 +3946,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 3945,301,Shimulbari Union,শিমুলবাড়ী ইউনিয়ন,,708,25.95692915,89.52827826,shimulbariup.kurigram.gov.bd
 3946,430,Panchgachhi Union,পাঁচগাছি ইউনিয়ন,,611,25.80736715,89.70267523,panchgachiup.kurigram.gov.bd
 3947,430,Belgachha Union,বেলগাছা ইউনিয়ন,,142,25.79520627,89.61754024,belgachaup.kurigram.gov.bd
-3948,430,Jatrapur Union,Jatrapur Union,,410,25.8093186,89.75087896,jatrapurup.kurigram.gov.bd
+3948,430,Jatrapur Union,,,410,25.8093186,89.75087896,jatrapurup.kurigram.gov.bd
 3949,430,Bhogdanga Union,ভোগডাঙ্গা ইউনিয়ন,,151,25.87151097,89.68276646,bhogdangaup.kurigram.gov.bd
 3950,430,Ghogadaha Union,ঘোগাদহ ইউনিয়ন,,309,25.84765073,89.72042864,ghogadahaup.kurigram.gov.bd
 3951,430,Halokhana Union,হলোখানা ইউনিয়ন,,343,25.86056472,89.62625551,holokhanaup.kurigram.gov.bd
@@ -4163,7 +4163,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4162,437,Magura Union,মাগুড়া ইউনিয়ন,,512,26.29219952,88.50342677,maguraup.panchagarh.gov.bd
 4163,437,Panchagarh Union,পঞ্চগড় সদর ইউনিয়ন,,612,26.38121895,88.56697268,panchagarhsadarup.panchagarh.gov.bd
 4164,437,Satmera Union,সাতমেরা ইউনিয়ন,,712,26.43936858,88.53686051,satmaraup.panchagarh.gov.bd
-4165,312,Tentulia Union,Tentulia Union,,741,26.50545592,88.36078395,tentuliaup.panchagarh.gov.bd
+4165,312,Tentulia Union,,,741,26.50545592,88.36078395,tentuliaup.panchagarh.gov.bd
 4166,312,Banglabandha Union,বাংলাবান্ধা ইউনিয়ন,,142,26.59786932,88.40151168,banglabandhaup.panchagarh.gov.bd
 4167,312,Bhajanpur Union,ভজনপুর ইউনিয়ন,,151,26.49847547,88.47363797,bhojoanpurup.panchagarh.gov.bd
 4168,312,Debnagar Union,দেবনগর ইউনিয়ন,,211,26.46074161,88.50777644,debnagarup.panchagarh.gov.bd
@@ -4186,8 +4186,8 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4185,314,Haripur Union,হরিপুর ইউনিয়ন,,345,25.8117648,88.14367673,haripurup.thakurgaon.gov.bd
 4186,315,Kosha Raniganj Union,কোষারাণীগঞ্জ ইউনিয়ন,,453,25.90308855,88.3997116,kosharaniganjup.thakurgaon.gov.bd
 4187,315,Syedpur Union,সৈয়দপুর ইউনিয়ন,,720,25.88954927,88.45218699,saidpurup.thakurgaon.gov.bd
-4188,315,Hajipur Union,Hajipur Union,,343,25.83471848,88.29541053,hajipurup.thakurgaon.gov.bd
-4189,315,Daulatpur Union,Daulatpur Union,,210,25.82113288,88.36218255,daulatpurup.thakurgaon.gov.bd
+4188,315,Hajipur Union,,,343,25.83471848,88.29541053,hajipurup.thakurgaon.gov.bd
+4189,315,Daulatpur Union,,,210,25.82113288,88.36218255,daulatpurup.thakurgaon.gov.bd
 4190,315,Pirganj Union,পীরগঞ্জ ইউনিয়ন,,611,25.87351042,88.3506543,pirganjup.thakurgaon.gov.bd
 4191,315,Bairchuna Union,বৈরচুনা ইউনিয়ন,,142,25.70746303,88.39997435,bairchunaup.thakurgaon.gov.bd
 4192,315,Bhomradaha Union,ভোমরাদহ ইউনিয়ন,,151,25.92276811,88.34894063,bhomradahaup.thakurgaon.gov.bd
@@ -4289,7 +4289,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4288,322,Tiasree Union,তিয়শ্রী ইউনিয়ন,,743,24.66326394,90.95659807,teosreeup.netrokona.gov.bd
 4289,37,Baratali Baniahari Union,বড়তলী বানিহারী ইউনিয়ন,,151,24.87603363,91.03159768,borotolibanihariup.netrokona.gov.bd
 4290,37,Bara Kashia Birampur Union,বড়কাশিয়া বিরামপুর ইউনিয়ন,,142,24.86227738,90.98094999,borokashiabirampurup.netrokona.gov.bd
-4291,37,Tetulia Union,Tetulia Union,,742,24.86730108,91.07942658,tetuliaup.netrokona.gov.bd
+4291,37,Tetulia Union,,,742,24.86730108,91.07942658,tetuliaup.netrokona.gov.bd
 4292,37,Gaglajur Union,গাগলাজুর ইউনিয়ন,,309,24.81519035,91.08560324,gaglajurup.netrokona.gov.bd
 4293,37,Maghan Shiadhar Union,মাঘান সিয়াদার ইউনিয়ন,,508,24.8303868,91.00110507,maghansiadarup.netrokona.gov.bd
 4294,37,Samaj Sahildeo Union,সমাজ সহিলদেও ইউনিয়ন,,707,24.80574551,90.9531091,somajsohildeoup.netrokona.gov.bd
@@ -4337,7 +4337,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4336,327,Jogania Union,যোগনীয়া ইউনিয়ন,,407,25.04613931,90.17158927,juganiyaup.sherpur.gov.bd
 4337,327,Poragaon Union,পোড়াগাও ইউনিয়ন,,612,25.19311008,90.16112611,puragauup.sherpur.gov.bd
 4338,327,Kakarkandi Union,কাকরকান্দি ইউনিয়ন,,441,25.13760261,90.23760353,kakorkandhiup.sherpur.gov.bd
-4339,327,Rajnagar Union,Rajnogor Union,,679,25.11397509,90.11682171,rajnogorup.sherpur.gov.bd
+4339,327,Rajnagar Union,,,679,25.11397509,90.11682171,rajnogorup.sherpur.gov.bd
 4340,327,Baghber Union,বাঘবেড় ইউনিয়ন,,142,25.11099021,90.17016466,bagberup.sherpur.gov.bd
 4341,327,Kalaspar Union,কলসপাড় ইউনিয়ন,,450,25.07050258,90.12772197,koloshparup.sherpur.gov.bd
 4342,327,Nalitabari Union,নালিতাবাড়ী ইউনিয়ন,,543,25.10517654,90.21974181,nalitabariup.sherpur.gov.bd
@@ -4460,7 +4460,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4459,335,Chanchra Union,চাচঁড়া ইউনিয়ন,,176,22.35509742,90.83880772,chanchraup.bhola.gov.bd
 4460,335,Sonapur Union,সোনাপুর ইউনিয়ন,,715,22.47008375,90.85163054,sonapurup.bhola.gov.bd
 4461,335,Shambhupur Union,শম্ভুপুর ইউনিয়ন,,706,22.40475551,90.79926131,shambupurup.bhola.gov.bd
-4462,40,Ahammadpur Union,নুরাবাদ ইউনিয়ন,,132,22.15459552,90.65037781,nurabadup.bhola.gov.bd
+4462,40,Nurabad Union,নুরাবাদ ইউনিয়ন,,132,22.15459552,90.65037781,nurabadup.bhola.gov.bd
 4463,40,Ahmedpur Union,আহম্মদপুর ইউনিয়ন,,,,,
 4464,40,Nilkamal Union,নীলকমল ইউনিয়ন,,553,22.21777001,90.65831354,nilkomolup.bhola.gov.bd
 4465,40,Hazariganj Union,হাজারীগঞ্জ ইউনিয়ন,,351,22.08240719,90.78505563,hazarigonjup.bhola.gov.bd
@@ -4564,7 +4564,7 @@ id,upazila_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,subdomain
 4563,467,Chandipur Union,চন্ডিপুর,,176,22.41484079,89.9027893,baliparaup.pirojpur.gov.bd
 4564,467,Balipara Union,বালিপাড়া ইউনিয়ন,,142,22.44020649,89.93959977,baliparaup.pirojpur.gov.bd
 4565,467,Parerhat Union,পাড়েরহাট ইউনিয়ন,,605,22.51859521,89.96324102,parerhatup.pirojpur.gov.bd
-4566,467,Indurkani Union,পত্তাশি ইউনিয়ন,,378,22.47375634,89.96013071,pattashiup.pirojpur.gov.bd
+4566,467,Pattashi Union,পত্তাশি ইউনিয়ন,,378,22.47375634,89.96013071,pattashiup.pirojpur.gov.bd
 4567,40,Omarpur Union,,,568,22.23883461,90.77376495,
 4568,463,Narayanpur Union,,,541,23.34713532,90.78629158,
 4569,44,Dohazari Union,,,220,,,
