@@ -1,0 +1,317 @@
+[
+ {
+  "id": 1,
+  "port_id": 1,
+  "river_id": 113
+ },
+ {
+  "id": 2,
+  "port_id": 2,
+  "river_id": 712
+ },
+ {
+  "id": 3,
+  "port_id": 2,
+  "river_id": 1146
+ },
+ {
+  "id": 4,
+  "port_id": 3,
+  "river_id": 1176
+ },
+ {
+  "id": 5,
+  "port_id": 20,
+  "river_id": 675
+ },
+ {
+  "id": 6,
+  "port_id": 29,
+  "river_id": 934
+ },
+ {
+  "id": 7,
+  "port_id": 30,
+  "river_id": 934
+ },
+ {
+  "id": 8,
+  "port_id": 31,
+  "river_id": 202
+ },
+ {
+  "id": 9,
+  "port_id": 32,
+  "river_id": 1253
+ },
+ {
+  "id": 10,
+  "port_id": 33,
+  "river_id": 1137
+ },
+ {
+  "id": 11,
+  "port_id": 34,
+  "river_id": 1004
+ },
+ {
+  "id": 12,
+  "port_id": 35,
+  "river_id": 542
+ },
+ {
+  "id": 13,
+  "port_id": 37,
+  "river_id": 1136
+ },
+ {
+  "id": 14,
+  "port_id": 38,
+  "river_id": 971
+ },
+ {
+  "id": 15,
+  "port_id": 39,
+  "river_id": 807
+ },
+ {
+  "id": 16,
+  "port_id": 40,
+  "river_id": 707
+ },
+ {
+  "id": 17,
+  "port_id": 41,
+  "river_id": 707
+ },
+ {
+  "id": 18,
+  "port_id": 42,
+  "river_id": 971
+ },
+ {
+  "id": 19,
+  "port_id": 43,
+  "river_id": 1136
+ },
+ {
+  "id": 20,
+  "port_id": 45,
+  "river_id": 609
+ },
+ {
+  "id": 21,
+  "port_id": 45,
+  "river_id": 934
+ },
+ {
+  "id": 22,
+  "port_id": 45,
+  "river_id": 1253
+ },
+ {
+  "id": 23,
+  "port_id": 46,
+  "river_id": 1004
+ },
+ {
+  "id": 24,
+  "port_id": 47,
+  "river_id": 252
+ },
+ {
+  "id": 25,
+  "port_id": 48,
+  "river_id": 707
+ },
+ {
+  "id": 26,
+  "port_id": 49,
+  "river_id": 1337
+ },
+ {
+  "id": 27,
+  "port_id": 50,
+  "river_id": 1136
+ },
+ {
+  "id": 28,
+  "port_id": 51,
+  "river_id": 838
+ },
+ {
+  "id": 29,
+  "port_id": 52,
+  "river_id": 707
+ },
+ {
+  "id": 30,
+  "port_id": 53,
+  "river_id": 1253
+ },
+ {
+  "id": 31,
+  "port_id": 54,
+  "river_id": 707
+ },
+ {
+  "id": 32,
+  "port_id": 55,
+  "river_id": 675
+ },
+ {
+  "id": 33,
+  "port_id": 56,
+  "river_id": 726
+ },
+ {
+  "id": 34,
+  "port_id": 57,
+  "river_id": 971
+ },
+ {
+  "id": 35,
+  "port_id": 58,
+  "river_id": 1137
+ },
+ {
+  "id": 36,
+  "port_id": 59,
+  "river_id": 1337
+ },
+ {
+  "id": 37,
+  "port_id": 60,
+  "river_id": 277
+ },
+ {
+  "id": 38,
+  "port_id": 61,
+  "river_id": 971
+ },
+ {
+  "id": 39,
+  "port_id": 63,
+  "river_id": 226
+ },
+ {
+  "id": 40,
+  "port_id": 64,
+  "river_id": 1147
+ },
+ {
+  "id": 41,
+  "port_id": 65,
+  "river_id": 277
+ },
+ {
+  "id": 42,
+  "port_id": 66,
+  "river_id": 708
+ },
+ {
+  "id": 43,
+  "port_id": 67,
+  "river_id": 277
+ },
+ {
+  "id": 44,
+  "port_id": 67,
+  "river_id": 1082
+ },
+ {
+  "id": 45,
+  "port_id": 68,
+  "river_id": 1136
+ },
+ {
+  "id": 46,
+  "port_id": 69,
+  "river_id": 277
+ },
+ {
+  "id": 47,
+  "port_id": 70,
+  "river_id": 277
+ },
+ {
+  "id": 48,
+  "port_id": 71,
+  "river_id": 75
+ },
+ {
+  "id": 49,
+  "port_id": 71,
+  "river_id": 1137
+ },
+ {
+  "id": 50,
+  "port_id": 72,
+  "river_id": 971
+ },
+ {
+  "id": 51,
+  "port_id": 73,
+  "river_id": 596
+ },
+ {
+  "id": 52,
+  "port_id": 74,
+  "river_id": 66
+ },
+ {
+  "id": 53,
+  "port_id": 75,
+  "river_id": 542
+ },
+ {
+  "id": 54,
+  "port_id": 76,
+  "river_id": 794
+ },
+ {
+  "id": 55,
+  "port_id": 76,
+  "river_id": 435
+ },
+ {
+  "id": 56,
+  "port_id": 77,
+  "river_id": 441
+ },
+ {
+  "id": 57,
+  "port_id": 78,
+  "river_id": 1137
+ },
+ {
+  "id": 58,
+  "port_id": 79,
+  "river_id": 1136
+ },
+ {
+  "id": 59,
+  "port_id": 79,
+  "river_id": 1139
+ },
+ {
+  "id": 60,
+  "port_id": 80,
+  "river_id": 606
+ },
+ {
+  "id": 61,
+  "port_id": 82,
+  "river_id": 1137
+ },
+ {
+  "id": 62,
+  "port_id": 83,
+  "river_id": 971
+ },
+ {
+  "id": 63,
+  "port_id": 84,
+  "river_id": 971
+ }
+]

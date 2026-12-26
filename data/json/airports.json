@@ -12,7 +12,33 @@
   ],
   "upazila_ids": [],
   "iata": "DAC",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর en:Hazrat Shahjalal International Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGHS",
+  "latitude": 23.84277778,
+  "longitude": 90.40055556,
+  "opened_year": 1980,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "কুর্মিটোলা",
+  "location_text_en": "Kurmitola",
+  "thana_id": 47,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর (পুরানো নাম: জিয়া আন্তর্জাতিক বিমানবন্দর) (আইএটিএ: DAC, আইসিএও: VGHS) রাজধানী ঢাকার কুর্মিটোলা-য় অবস্থিত বাংলাদেশের প্রধান এবং সবচেয়ে বড় আন্তর্জাতিক বিমানবন্দর। এটি ১৯৮০ সালে এর কার্যক্রম শুরু করার পরে, পূর্বের বাংলাদেশের একমাত্র আন্তর্জাতিক বিমানবন্দর ছিল তেজগাঁও বিমানবন্দর থেকে এর কার্যক্রম স্থানান্তর করা হয়। এটি বিমান বাংলাদেশ এয়ারলাইন্স, এয়ার অ্যাস্ট্রা, ইউএস-বাংলা এয়ারলাইন্স সহ বাংলাদেশের সকল এয়ার লাইন্সগুলোর হোম বেস।",
+  "description_en": "Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌‌জালাল আন্তর্জাতিক বিমানবন্দর, ঢাকা, romanized: Hôjôrôt Śāhjālāl Āntôrjātik Bimānbôndôr; IATA: DAC, ICAO: VGHS, formerly VGZR) is the primary international airport serving Dhaka, the capital of Bangladesh. It is the country's largest and busiest airport and is situated in Kurmitola, 17 km (11 mi) from the city centre, in northern Dhaka. The airport also serves as a base for the Bangladesh Air Force, named BAF Base Bir Uttom A. K. Khandker. With an area of 802 hectares (1,981 acres), the airport is owned and operated by Civil Aviation Authority of Bangladesh (CAAB).",
+  "runway": {
+   "designation": "14/32",
+   "length_m": 3505,
+   "length_ft": 11500,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 8,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%AF%E0%A6%B0%E0%A6%A4_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Hazrat_Shahjalal_International_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 2,
@@ -27,7 +53,33 @@
   ],
   "upazila_ids": [],
   "iata": "CGP",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:শাহ্ আমানত আন্তর্জাতিক বিমানবন্দর en:Shah Amanat International Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGEG",
+  "latitude": 22.24972222,
+  "longitude": 91.81333333,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "পতেঙ্গা",
+  "location_text_en": "Patenga",
+  "thana_id": 163,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "শাহ আমানত আন্তর্জাতিক বিমানবন্দর (পূর্বের নাম এম এ হান্নান আন্তর্জাতিক বিমান বন্দর) চট্টগ্রামে অবস্থিত বাংলাদেশের দ্বিতীয় বৃহত্তম বিমানবন্দর। বাংলাদেশের প্রায় ২১ শতাংশ যাত্রী এই বিমানবন্দর ব্যবহার করে। বাংলাদেশ বিমানবাহিনী এটিকে বিএএফ জহুরুল হক ঘাঁটির অংশ হিসেবে ব্যবহার করে থাকে। পূর্বে বিমানবন্দরটি আওয়ামী লীগের রাজনীতিবিদ এম. এ. হান্নানের নামে এই বিমানবন্দরের নাম এমএ হান্নান আন্তর্জাতিক বিমানবন্দর নামকরণ করা হয়েছিল। ২০০৫ সালের ২ এপ্রিল বাংলাদেশ সরকার এটিকে ১৮ শতাব্দীর দরবেশ শাহ আমানতের নামানুকরণ করে। বিমানবন্দরটি বার্ষিক ১৫ লক্ষ যাত্রী ও ৬ হাজার টন কার্গো মালামাল বহন করতে সক্ষম।",
+  "description_en": "Shah Amanat International Airport (IATA: CGP, ICAO: VGEG) (Bengali: শাহ আমানত আন্তর্জাতিক বিমানবন্দর, romanized: Shah Amanôt Antôrjatik Bimanbôndôr) is an international airport serving Bangladesh's southeastern port city of Chattogram. Operated and maintained by the Civil Aviation Authority of Bangladesh, it is the second-largest international airport in Bangladesh after Hazrat Shahjalal International Airport in Dhaka, Bangladesh. A part of the airport belongs to the Bangladesh Air Force as BAF Zahurul Haq Base. It was formerly known as MA Hannan International Airport, named after Awami League politician M. A.",
+  "runway": {
+   "designation": "05/23",
+   "length_m": 2940,
+   "length_ft": 9646,
+   "surface": "Concrete/asphalt",
+   "planned": false
+  },
+  "elevation_m": 4,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%8D_%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Shah_Amanat_International_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 3,
@@ -40,9 +92,37 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   77
+  ],
   "iata": "ZYL",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:ওসমানী আন্তর্জাতিক বিমানবন্দর en:Osmani International Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGSY",
+  "latitude": 24.96333333,
+  "longitude": 91.86694444,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "বড়শালা",
+  "location_text_en": "Barshala",
+  "thana_id": 436,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "ওসমানী আন্তর্জাতিক বিমানবন্দর (আইএটিএ: ZYL, আইসিএও: VGSY) বাংলাদেশের একটি অন্যতম প্রধান এবং তৃতীয় বৃহত্তম আন্তর্জাতিক বিমানবন্দর। এটি দেশের উত্তর-পূর্ব কোণের বিভাগীয় শহর সিলেটে অবস্থিত। এটি মূল সিলেট শহর হতে উত্তর-পূর্ব দিকে ৫ মাইল (৮ কি.মি.) দূরে বড়শাল এলাকায় অবস্থিত। বিমানবন্দরটি বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ দ্বারা পরিচালিত হয় ও বাংলাদেশের জাতীয় এয়ারলাইন বিমান বাংলাদেশ এয়ারলাইন্স-এর জন্যও ব্যবহৃত হয়। বেসরকারি বিমান সংস্থা নভোএয়ার, এয়ার অ্যাস্ট্রা এবং ইউএস-বাংলা এয়ারলাইন্স সিলেট থেকে ঢাকায় অভ্যন্তরীণ ফ্লাইট পরিচালনা করে। বিমানবন্দর ব্যবহার করা যাত্রীদের অধিকাংশই প্রবাসী বাংলাদেশী এবং যুক্তরাজ্য বসবাস করা সিলেট বিভাগ-এর লোকজনের বংশধর।",
+  "description_en": "Osmani International Airport, Sylhet (IATA: ZYL, ICAO: VGSY), is the third largest airport in Bangladesh after Dhaka and Chittagong. The airport is operated by the Civil Aviation Authority and is served by Biman Bangladesh Airlines. Private airlines Novoair and US-Bangla Airlines operate domestic flights to Dhaka.",
+  "runway": {
+   "designation": "11/29",
+   "length_m": 3120,
+   "length_ft": 10236,
+   "surface": "Asphalt/Concrete",
+   "planned": false
+  },
+  "elevation_m": 15,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Osmani_International_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 4,
@@ -55,9 +135,37 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   255
+  ],
   "iata": "CXB",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:কক্সবাজার আন্তর্জাতিক বিমানবন্দর en:Cox's Bazar Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGCB",
+  "latitude": 21.45194444,
+  "longitude": 91.96388889,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "কক্সবাজার শহর",
+  "location_text_en": "Cox's Bazar city",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "কক্সবাজার আন্তর্জাতিক বিমানবন্দর (আইএটিএ: CXB, আইসিএও: VGCB) হলো কক্সবাজার শহরে অবস্থিত বাংলাদেশের একটি আন্তর্জাতিক বিমান বন্দর। কক্সবাজারে রয়েছে বিশ্বের দীর্ঘতম অবিচ্ছিন্ন প্রাকৃতিক বালুময় সমুদ্র সৈকত যা কক্সবাজার শহর থেকে বদরমোকাম পর্যন্ত একটানা ১২০ কি.মি. পর্যন্ত বিস্তৃত, যা একটি পর্যটক আকর্ষণের বিষয় এবং এই কারণেই দেখা যায় এই বিমানবন্দরের বেশিরভাগ যাত্রীই স্থানীয় অথবা বিদেশী পর্যটক। এছাড়া এই বিমানবন্দর কিছু এয়ার কার্গো পরিচালিত হয় যা মূলত চিংড়ি পোনা পরিবহন করে। বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়ের সিদ্ধান্ত অনুযায়ী, ২০২৬ সালের অক্টোবর মাসে কক্সবাজার আন্তর্জাতিক বিমানবন্দরটি আনুষ্ঠানিকভাবে আন্তর্জাতিক বিমানবন্দর হিসেবে উদ্বোধন করার পরিকল্পনা রয়েছে।",
+  "description_en": "Cox's Bazar Airport (IATA: CXB, ICAO: VGCB) is an airport in Cox's Bazar, Bangladesh. The airport serves the residents of Cox's Bazar as well as tourists to the region. It became the country's fourth international airport on 13 October 2025, before its \"international\" status has been stripped on 24 October.",
+  "runway": {
+   "designation": "17/35",
+   "length_m": 3200,
+   "length_ft": 10700,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 4,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Cox%27s_Bazar_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 5,
@@ -70,9 +178,37 @@
   "district_ids": [
    4
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   63
+  ],
   "iata": "RJH",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:শাহ মখদুম বিমানবন্দর en:Shah Makhdum Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGRJ",
+  "latitude": 24.43694444,
+  "longitude": 88.61638889,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority, Bangladesh",
+  "location_text_bn": "নওহাটা",
+  "location_text_en": "Nowhata",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "শাহ মখদুম বিমানবন্দর (আইএটিএ: RJH, আইসিএও: VGRJ) হল বাংলাদেশের রাজশাহীতে অবস্থিত একটি আভ্যন্তরীন বিমান বন্দর রাজশাহী হল রাজশাহী বিভাগ এর প্রধান শহর। ২০১৫ সালের এপ্রিল মাসে বিমান বাংলাদেশ ৪ বছর পর আবার চালু করে।",
+  "description_en": "Shah Makhdum Airport, Rajshahi (IATA: RJH, ICAO: VGRJ) is a domestic airport serving Rajshahi, the principal city of the Rajshahi Division in Bangladesh. The airport‌ is located at Nowhata, about 10 kilometers north from city center of Rajshahi and named after Sufi saint Shah Makhdum Ruposh. The airport also serves as a base for two flying training academies.",
+  "runway": {
+   "designation": "17/35",
+   "length_m": 1829,
+   "length_ft": 6000,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 16.8,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%BE%E0%A6%B9_%E0%A6%AE%E0%A6%96%E0%A6%A6%E0%A7%81%E0%A6%AE_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Shah_Makhdum_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 6,
@@ -85,9 +221,37 @@
   "district_ids": [
    5
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   354
+  ],
   "iata": "JSR",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:যশোর বিমানবন্দর en:Jashore Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGJR",
+  "latitude": 23.18361111,
+  "longitude": 89.16083333,
+  "opened_year": 1951,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "আরবপুর",
+  "location_text_en": "Arabpur",
+  "thana_id": null,
+  "union_id": 437,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "যশোর বিমানবন্দর (আইএটিএ: JSR, আইসিএও: VGJR) হলো বাংলাদেশের যশোর শহরে অবস্থিত একটি বিমানবন্দর। বিমানবন্দরটি বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ দ্বারা পরিচালিত এবং রক্ষণাবেক্ষণ করা হয়। বাংলাদেশ বিমান বাহিনী এ বিমানবন্দরটিকে বাংলাদেশ বিমান বাহিনী ঘাঁটি বীরশ্রেষ্ঠ মতিউর রহমান, যশোর এর অংশ হিসাবে এবং বাংলাদেশ বিমান বাহিনী একাডেমীর প্রশিক্ষণকেন্দ্র হিসাবে ব্যবহার করে। বর্তমানে এই বিমানবন্দর ব্যবহার করে ঢাকাসহ চট্টগ্রাম ও কক্সবাজার অভ্যন্তরীণ যাতায়াত করা যায়। যশোর বিমান বন্দর ব্যবহার করে বিমান বাংলাদেশ এয়ারলাইন্স, নভোএয়ার ও ইউএস-বাংলা এয়ারলাইন্স এর মতো আন্তর্জাতিক বিমান সংস্থাসমূহ।",
+  "description_en": "Jashore Airport (IATA: JSR, ICAO: VGJR) is a domestic airport in Jashore, Bangladesh that is operated and maintained by the Civil Aviation Authority. It is also used by the Bangladesh Air Force as part of BAF Matiur Rahman Base and training airfield for the Bangladesh Air Force Academy. Currently, it has seven daily flights to Dhaka and a weekly flight to Cox's Bazar. It is the only operational airport of the Khulna Division and the fifth busiest airport of Bangladesh. The airport is located 6 km west of downtown Jashore.",
+  "runway": {
+   "designation": "16/34",
+   "length_m": 2438,
+   "length_ft": 8000,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": null,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Jashore_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 7,
@@ -100,9 +264,37 @@
   "district_ids": [
    56
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   34
+  ],
   "iata": "SPD",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:সৈয়দপুর বিমানবন্দর en:Saidpur Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGSD",
+  "latitude": 25.75916667,
+  "longitude": 88.90861111,
+  "opened_year": 1979,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "সৈয়দপুর",
+  "location_text_en": "Saidpur",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "সৈয়দপুর বিমানবন্দর,নীলফামারী (আইএটিএ: SPD, আইসিএও: VGSD) রংপুর বিভাগের অধীনে নীলফামারী জেলার সৈয়দপুর, বাংলাদেশে অবস্থিত একটি বিমানবন্দর। উত্তরব‌ঙ্গের অর্থনী‌তি ও যোগা‌যো‌গের অন্যতম হা‌তিয়ার।",
+  "description_en": "Saidpur Airport (Bengali: সৈয়দপুর বিমানবন্দর, romanized: Soiyodpur bimanbondor) (IATA: SPD, ICAO: VGSD) is a domestic airport located in Saidpur, Nilphamari District, Rangpur Division, Bangladesh. The airport is operated by the Civil Aviation Authority, Bangladesh. Biman Bangladesh Airlines, Novoair, Air Astra and US-Bangla Airlines all operate flights to Dhaka. Saidpur is a city of Nilphamari district in Rangpur Division, and Saidpur Airport is one of the northernmost airports in the country. It started its journey as a domestic airport in 1979, and now handles roughly 30 flights daily on the Dhaka-Saidpur-Dhaka route.",
+  "runway": {
+   "designation": "16/34",
+   "length_m": 1829,
+   "length_ft": 6000,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 38,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%88%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Saidpur_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 8,
@@ -115,9 +307,37 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   117
+  ],
   "iata": "BZL",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:বরিশাল বিমানবন্দর en:Barishal Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGBR",
+  "latitude": 22.80111111,
+  "longitude": 90.30111111,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "রহমতপুর, উজিরপুর",
+  "location_text_en": "Rahmatpur, Wazirpur",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "বরিশাল বিমানবন্দর (আইএটিএ: BZL, আইসিএও: VGBR) দক্ষিণের শহর বরিশালে অবস্থিত বাংলাদেশের একটি অভ্যন্তরীন বিমানবন্দর। বর্তমানে ইউএস বাংলা আর বিমান এয়ারলাইন্স এখানে ফ্লাইট পরিচালনা করে।",
+  "description_en": "Barishal Airport (IATA: BZL, ICAO: VGBR) is a domestic airport in Bangladesh serving the southern city of Barisal as well as Barisal Division. The airport is located 12 km north of Barisal city centre alongside the Dhaka - Barishal Highway.",
+  "runway": {
+   "designation": "17/35",
+   "length_m": 1827,
+   "length_ft": 5995,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": null,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Barishal_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 9,
@@ -132,7 +352,33 @@
   ],
   "upazila_ids": [],
   "iata": null,
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:তেজগাঁও বিমানবন্দর en:Tejgaon Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGTJ",
+  "latitude": 23.77861111,
+  "longitude": 90.3825,
+  "opened_year": null,
+  "operator_en": "Bangladesh Air Force",
+  "location_text_bn": "তেজগাঁও",
+  "location_text_en": "Tejgaon",
+  "thana_id": 34,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "তেজগাঁও বিমানবন্দর বাংলাদেশের রাজধানী ঢাকার মিরপুর ও তেজগাও এলাকার মধ্যবর্তী স্থানে অবস্থিত।বর্তমানে তেজগাঁও বিমানবন্দরে বাণিজ্যিক উড়োজাহাজ ওঠানামা করে না। কিন্তু সরকারিভাবে এটি এখনও বিমানবন্দর। ১৯৮১ সালে হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দর চালু হওয়ার আগ পর্যন্ত এটি দেশের প্রধান বিমানবন্দর হিসেবে ব্যবহৃত হয়ে আসছিল। এটি এখন বাংলাদেশ বিমান বাহিনীর একটি সামরিক ঘাঁটি। এই ঘাঁটির নাম বিএএফ ঘাঁটি বাশার। বিমান বাহিনীর হেলিকপ্টার ও সামরিক বিমান উঠানামাসহ প্রশিক্ষণ এই ঘাঁটিতে হয়ে থাকে। বাংলাদেশ বিমান বাহিনীর পাশাপাশি, বাংলাদেশ সেনাবাহিনীও এই সামরিক ঘাঁটিটি ব্যবহার করে থাকে।",
+  "description_en": "BAF Base Bashar (ICAO: VGTJ), also known as Tejgaon Airport, is a military air base of Bangladesh Air Force in Dhaka, Bangladesh. Bangladesh Army also uses this military base. It is also the National Parade Square of Bangladesh. It served as the country's sole international airport prior to the construction of Hazrat Shahjalal International Airport in 1980.",
+  "runway": {
+   "designation": "17/35",
+   "length_m": 2839,
+   "length_ft": 9315,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 7,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A7%87%E0%A6%9C%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Tejgaon_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 10,
@@ -145,9 +391,37 @@
   "district_ids": [
    13
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   124
+  ],
   "iata": null,
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:বগুড়া বিমানবন্দর en:Bogra Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGBG",
+  "latitude": 24.86677778,
+  "longitude": 89.31652778,
+  "opened_year": null,
+  "operator_en": "Bangladesh Air Force",
+  "location_text_bn": "এরুলিয়া",
+  "location_text_en": "Erulia",
+  "thana_id": null,
+  "union_id": 1286,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "বাংলাদেশ আন্তর্জাতিক বিমানবন্দর, বগুড়া (আইসিএও: VGBG) বগুড়া শহরের ৭ কি.মি. (৪.৩ মাইল) উত্তর-পশ্চিমে অবস্থিত একটি সর্বসাধারণ বিমানবন্দর। এটি বগুড়া সদর উপজেলার এরুলিয়া ইউনিয়নে অবস্থিত। এই বিমানবন্দরটি ২০০০ সালে চালু হবার কথা থাকলেও এখন পর্যন্ত চালু হয়নি।",
+  "description_en": "BAF Station Bogura (ICAO: VGBG) is a Bangladeshi Air Force base but planned for public use airport 7 kilometres (4.3 mi) northwest of Bogra, in northern Bangladesh. It is operated by the Bangladesh Air Force. As of July 2015, no scheduled passenger flights serve the airport, but civil air operations are allowed with prior approval. In March, 2025 Chairman of Civil Aviation Authority of Bangladesh and Chief of Air staff of Bangladesh Air Force paid a visit to this airport and spoke for reopening this airport for civil use in July 2026.",
+  "runway": {
+   "designation": "12/30",
+   "length_m": 1525,
+   "length_ft": 5000,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 20,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%97%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Bogra_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 11,
@@ -160,9 +434,37 @@
   "district_ids": [
    51
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   290
+  ],
   "iata": "ZHM",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:শমশেরনগর বিমানবন্দর en:Shamshernagar Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGSH",
+  "latitude": 24.39825,
+  "longitude": 91.91694444,
+  "opened_year": null,
+  "operator_en": "Bangladesh Air Force",
+  "location_text_bn": "শমশেরনগর",
+  "location_text_en": "Shamshernagar",
+  "thana_id": null,
+  "union_id": 3709,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "বিএএফ স্টেশন শমশেরনগর বা বিএএফ স্টেশন মৌলভীবাজার (আইএটিএ: ZHM, আইসিএও: VGSH) যা শমশেরনগর বিমানবন্দর নামেও পরিচিত। এটি সিলেট বিভাগের মৌলভীবাজার জেলার কমলগঞ্জ উপজেলার শমশেরনগর ইউনিয়নে অবস্থিত। বিমানবন্দর থেকে জেলা সদরের দূরত্ব ১৭ কিলোমিটার (১১ মাইল) দূরে আর উপজেলা সদরের দূরত্ব প্রায় ৭ কিলোমিটার। বর্তমানে বিমানবন্দরে কোনো যাত্রীবাহী বিমান এখানে না চললেও বেসামরিক বিমান কার্যক্রমের অনুমতি আছে।",
+  "description_en": "BAF Station Shamshernagar or BAF Station Moulvibazar (IATA: ZHM, ICAO: VGSH) is a one of nine Bangladeshi Air Force bases and a former public airport located 17 kilometres (11 mi) southeast of the town of Moulvibazar, Bangladesh. It is the only airport in Sylhet Division other than the Osmani International Airport. Due to the short length of the runway it is restricted to STOL aircraft. As of July 2015, no scheduled passenger flights serve the airport, but civil air operations are allowed with prior approval. During WWII, Shamshernagar was a major hub for flights “Over the Hump” from what was then British India to China.",
+  "runway": {
+   "designation": "17/35",
+   "length_m": 1585,
+   "length_ft": 5200,
+   "surface": "Concrete",
+   "planned": false
+  },
+  "elevation_m": 18,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A6%AE%E0%A6%B6%E0%A7%87%E0%A6%B0%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Shamshernagar_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 12,
@@ -177,7 +479,33 @@
   ],
   "upazila_ids": [],
   "iata": "IRD",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:ঈশ্বরদী বিমানবন্দর en:Ishwardi Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGIS",
+  "latitude": 24.15319722,
+  "longitude": 89.04862222,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "ঈশ্বরদী–লালপুর সংযোগস্থল",
+  "location_text_en": "Ishwardi-Lalpur junction",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "ঈশ্বরদী বিমানবন্দর (আইএটিএ: IRD, আইসিএও: VGIS) বাংলাদেশের একটি বিমানবন্দর। বিমানবন্দরটি পাবনা জেলার ঈশ্বরদী উপজেলা ও নাটোরের লালপুর উপজেলার সংযোগস্থলে অবস্থিত। বিমান বাংলাদেশ এয়ারলাইন্স ১৯৯৬ সাল পর্যন্ত নিয়মিত এই বিমানবন্দরে নিয়মিত ফ্লাইট পরিচালনা করতো। ১৮ নভেম্বর ২০১৩ তারিখে ইউনাইটেড এয়ারওয়েজ এই বিমানবন্দর থেকে বিমান পরিচালনা শুরু করে। প্রায় ১৭ বছর পরে বাণিজ্যিক বিমান চলাচল শুরু হলেও তা ২০১৪ সালের মাঝামাঝি সময় পরে বন্ধ করে দেয়া হয়।",
+  "description_en": "Ishwardi Airport (IATA: IRD, ICAO: VGIS) is a domestic airport located in Lalpur Upazila in Natore District, Biman Bangladesh Airlines operated regular flights from here to Dhaka until 1996. On 18 November 2013, United Airways resumed flights to Dhaka, thus commercial services resumed after 17 years, but flights to the airport were suspended in mid-2014.",
+  "runway": {
+   "designation": null,
+   "length_m": null,
+   "length_ft": 4700,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": null,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%A6%E0%A7%80_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Ishwardi_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 13,
@@ -190,9 +518,37 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   471
+  ],
   "iata": "CLA",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:কুমিল্লা বিমানবন্দর en:Comilla Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGCM",
+  "latitude": 23.43680556,
+  "longitude": 91.18986111,
+  "opened_year": null,
+  "operator_en": null,
+  "location_text_bn": "নেওরা-ধুলিপাড়া সংলগ্ন",
+  "location_text_en": "near Newra-Dhulipara, Cumilla",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "কুমিল্লা বিমানবন্দর (আইএটিএ: CLA, আইসিএও: VGCM) বাংলাদেশের কুমিল্লা জেলায় অবস্থিত একটি বিমানবন্দর। বিমানবন্দরটি কুমিল্লার উত্তর-পশ্চিমে; মূল শহর থেকে ৩.৩ কি.মি. দূরে গড়ে উঠেছে। বিমানবন্দরটি ৭৭ একর জায়গা নিয়ে অবস্থিত। বর্তমানে এখানে বাংলাদশ সেনাবাহিনীর একটি ঘাঁটি অবস্থিত রয়েছে। বর্তমানে এই বিমানবন্দরটি জনসেবা কার্যক্রমে ব্যবহৃত নয় এবং পরিত্যক্ত অবস্থায় রয়েছে।",
+  "description_en": "Comilla Airport (IATA: CLA, ICAO: VGCM) is an unused airport located near the city of Cumilla, in eastern Bangladesh.",
+  "runway": {
+   "designation": "16/34",
+   "length_m": 1030,
+   "length_ft": 3380,
+   "surface": "Asphalt",
+   "planned": false
+  },
+  "elevation_m": 8,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Comilla_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 14,
@@ -205,9 +561,37 @@
   "district_ids": [
    58
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   438
+  ],
   "iata": "TKR",
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:ঠাকুরগাঁও বিমানবন্দর en:Thakurgaon Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": "VGSG",
+  "latitude": 26.01641667,
+  "longitude": 88.40166667,
+  "opened_year": 1940,
+  "operator_en": null,
+  "location_text_bn": "শিবগঞ্জ / মাদারগঞ্জ",
+  "location_text_en": "Shibganj / Madarganj",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "ঠাকুরগাঁও বিমানবন্দর বাংলাদেশের ঠাকুরগাঁও জেলার মাদারগঞ্জে অবস্থিত একটি বিমানবন্দর। এটি সরকারি ও সামরিক কাজে ব্যবহৃত হয়।",
+  "description_en": "Thakurgaon Airport (IATA: TKR, ICAO: VGSG) was a public and military STOL airport located near Shibganj of Thakurgaon district in northwestern Bangladesh. The airport was established in 1940 on 550 acres. This airstrip was heavily damaged by the Indian Air Force during the Indo-Pakistan War of 1965. The airport was renovated in 1977, and some commercial flights operated there for few years. Due to a lack of interest and a decreasing number of passengers, it went out of operation and was abandoned in 1980. No scheduled flights are available for this airport.",
+  "runway": {
+   "designation": "09/27",
+   "length_m": 1743,
+   "length_ft": 5720,
+   "surface": "Grass",
+   "planned": false
+  },
+  "elevation_m": 54,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%A0%E0%A6%BE%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Thakurgaon_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  },
  {
   "id": 15,
@@ -220,8 +604,36 @@
   "district_ids": [
    33
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   227
+  ],
   "iata": null,
-  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA) ; Wikipedia API extracts/infobox bn:খান জাহান আলী বিমানবন্দর en:Khan Jahan Ali Airport (fetched 2026-12-26); parent audit airports_proposed.json",
+  "icao": null,
+  "latitude": 22.647,
+  "longitude": 89.644,
+  "opened_year": null,
+  "operator_en": "Civil Aviation Authority of Bangladesh",
+  "location_text_bn": "ফয়লা, রামপাল",
+  "location_text_en": "Foyla, Rampal",
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "description_bn": "খান জাহান আলী বিমানবন্দর একটি প্রস্তাবিত বিমানবন্দর. যা প্রধানত খুলনা- বাগেরহাট শহরের উড়ালপথের পরিসেবা বৃদ্ধির লক্ষ্যে নির্মিত হচ্ছে। ১৯৯৬ সালে বিমানবন্দরের জন্য খুলনা নিকটবর্তী বাগেরহাট জেলার রামপাল উপজেলার ফয়লা এলাকায় জমি অধিগ্রহণ করা হয়। কিন্তু ২০১৯ সাল থেকে বিমানবন্দরটির কাজ বন্ধ রয়েছে।",
+  "description_en": "Khan Jahan Ali Airport is a planned airport in Bagerhat, Bangladesh. As it is very close to Khulna, it was planned to mainly serve the Khulna city. It is uncertain if the project will be completed as no work has been done since the beginning of the project in 1996, when, following the acquisition of the land and filling of the earth, funds ran out. The as-of-yet incomplete airfield will consist of a small terminal, two connecting taxiways and a north–south oriented runway with turntables at either ends so aircraft can backtrack down it.",
+  "runway": {
+   "designation": null,
+   "length_m": null,
+   "length_ft": 4922,
+   "surface": "Grass",
+   "planned": true
+  },
+  "elevation_m": null,
+  "wikipedia_bn_url": "https://bn.wikipedia.org/wiki/%E0%A6%96%E0%A6%BE%E0%A6%A8_%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8_%E0%A6%86%E0%A6%B2%E0%A7%80_%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+  "wikipedia_en_url": "https://en.wikipedia.org/wiki/Khan_Jahan_Ali_Airport",
+  "municipality_area_id": null,
+  "village_id": null,
+  "city_corporation_id": null
  }
 ]

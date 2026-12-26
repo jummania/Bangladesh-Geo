@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "id": 1,
+  "airport_id": 3,
+  "upazila_id": 77
+ },
+ {
+  "id": 2,
+  "airport_id": 4,
+  "upazila_id": 255
+ },
+ {
+  "id": 3,
+  "airport_id": 5,
+  "upazila_id": 63
+ },
+ {
+  "id": 4,
+  "airport_id": 6,
+  "upazila_id": 354
+ },
+ {
+  "id": 5,
+  "airport_id": 7,
+  "upazila_id": 34
+ },
+ {
+  "id": 6,
+  "airport_id": 8,
+  "upazila_id": 117
+ },
+ {
+  "id": 7,
+  "airport_id": 10,
+  "upazila_id": 124
+ },
+ {
+  "id": 8,
+  "airport_id": 11,
+  "upazila_id": 290
+ },
+ {
+  "id": 9,
+  "airport_id": 13,
+  "upazila_id": 471
+ },
+ {
+  "id": 10,
+  "airport_id": 14,
+  "upazila_id": 438
+ },
+ {
+  "id": 11,
+  "airport_id": 15,
+  "upazila_id": 227
+ }
+]
