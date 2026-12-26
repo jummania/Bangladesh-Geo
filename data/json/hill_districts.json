@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "hill_id": 1,
+  "district_id": 20
+ },
+ {
+  "id": 2,
+  "hill_id": 2,
+  "district_id": 20
+ },
+ {
+  "id": 3,
+  "hill_id": 3,
+  "district_id": 22
+ },
+ {
+  "id": 4,
+  "hill_id": 4,
+  "district_id": 20
+ },
+ {
+  "id": 5,
+  "hill_id": 5,
+  "district_id": 20
+ },
+ {
+  "id": 6,
+  "hill_id": 6,
+  "district_id": 22
+ },
+ {
+  "id": 7,
+  "hill_id": 7,
+  "district_id": 20
+ },
+ {
+  "id": 8,
+  "hill_id": 8,
+  "district_id": 22
+ },
+ {
+  "id": 9,
+  "hill_id": 9,
+  "district_id": 22
+ },
+ {
+  "id": 10,
+  "hill_id": 10,
+  "district_id": 20
+ },
+ {
+  "id": 11,
+  "hill_id": 11,
+  "district_id": 20
+ },
+ {
+  "id": 12,
+  "hill_id": 12,
+  "district_id": 20
+ },
+ {
+  "id": 13,
+  "hill_id": 13,
+  "district_id": 20
+ },
+ {
+  "id": 14,
+  "hill_id": 14,
+  "district_id": 20
+ },
+ {
+  "id": 15,
+  "hill_id": 15,
+  "district_id": 20
+ },
+ {
+  "id": 16,
+  "hill_id": 16,
+  "district_id": 20
+ },
+ {
+  "id": 17,
+  "hill_id": 17,
+  "district_id": 20
+ },
+ {
+  "id": 18,
+  "hill_id": 18,
+  "district_id": 20
+ },
+ {
+  "id": 19,
+  "hill_id": 19,
+  "district_id": 20
+ },
+ {
+  "id": 20,
+  "hill_id": 20,
+  "district_id": 22
+ },
+ {
+  "id": 21,
+  "hill_id": 21,
+  "district_id": 51
+ },
+ {
+  "id": 22,
+  "hill_id": 22,
+  "district_id": 51
+ },
+ {
+  "id": 23,
+  "hill_id": 23,
+  "district_id": 60
+ },
+ {
+  "id": 24,
+  "hill_id": 23,
+  "district_id": 59
+ },
+ {
+  "id": 25,
+  "hill_id": 24,
+  "district_id": 59
+ },
+ {
+  "id": 26,
+  "hill_id": 25,
+  "district_id": 1
+ },
+ {
+  "id": 27,
+  "hill_id": 26,
+  "district_id": 1
+ },
+ {
+  "id": 28,
+  "hill_id": 27,
+  "district_id": 1
+ },
+ {
+  "id": 29,
+  "hill_id": 28,
+  "district_id": 1
+ },
+ {
+  "id": 30,
+  "hill_id": 29,
+  "district_id": 21
+ },
+ {
+  "id": 31,
+  "hill_id": 30,
+  "district_id": 20
+ },
+ {
+  "id": 32,
+  "hill_id": 31,
+  "district_id": 10
+ },
+ {
+  "id": 33,
+  "hill_id": 32,
+  "district_id": 21
+ },
+ {
+  "id": 34,
+  "hill_id": 33,
+  "district_id": 20
+ },
+ {
+  "id": 35,
+  "hill_id": 34,
+  "district_id": 20
+ },
+ {
+  "id": 36,
+  "hill_id": 35,
+  "district_id": 21
+ }
+]

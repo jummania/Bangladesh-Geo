@@ -1,0 +1,630 @@
+[
+ {
+  "id": 1,
+  "name_bn": "আদুরী ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: আদুরী ঝর্ণা"
+ },
+ {
+  "id": 2,
+  "name_bn": "আমিয়াখুম জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   448
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: আমিয়াখুম জলপ্রপাত"
+ },
+ {
+  "id": 3,
+  "name_bn": "ঋজুক জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   447
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: ঋজুক জলপ্রপাত"
+ },
+ {
+  "id": 4,
+  "name_bn": "কমলক ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: কমলক ঝর্ণা"
+ },
+ {
+  "id": 5,
+  "name_bn": "কুলুমছড়া",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: কুলুমছড়া"
+ },
+ {
+  "id": 6,
+  "name_bn": "খৈয়াছড়া ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: খৈয়াছড়া ঝর্ণা"
+ },
+ {
+  "id": 7,
+  "name_bn": "ঘাগড়া তৈমা ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [
+   14
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: ঘাগড়া তৈমা ঝর্ণা"
+ },
+ {
+  "id": 8,
+  "name_bn": "চিংড়ি ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1,
+   20
+  ],
+  "upazila_ids": [
+   447
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: চিংড়ি ঝর্ণা"
+ },
+ {
+  "id": 9,
+  "name_bn": "জাদিপাই ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   447
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: জাদিপাই ঝর্ণা"
+ },
+ {
+  "id": 10,
+  "name_bn": "জিংসিয়াম সাইতার জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   447
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: জিংসিয়াম সাইতার জলপ্রপাত"
+ },
+ {
+  "id": 11,
+  "name_bn": "ঝরঝরি ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: ঝরঝরি ঝর্ণা"
+ },
+ {
+  "id": 12,
+  "name_bn": "তিনাপ সাইতার জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: তিনাপ সাইতার জলপ্রপাত"
+ },
+ {
+  "id": 13,
+  "name_bn": "তুয়ারি মাইরাং ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   373
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: তুয়ারি মাইরাং ঝর্ণা"
+ },
+ {
+  "id": 14,
+  "name_bn": "তৈছামা ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   373
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: তৈছামা ঝর্ণা"
+ },
+ {
+  "id": 15,
+  "name_bn": "তৈদুছড়া ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   373
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: তৈদুছড়া ঝর্ণা"
+ },
+ {
+  "id": 16,
+  "name_bn": "তৈলাফাং ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   175
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: তৈলাফাং ঝর্ণা"
+ },
+ {
+  "id": 17,
+  "name_bn": "ত্লাবং ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: ত্লাবং ঝর্ণা"
+ },
+ {
+  "id": 18,
+  "name_bn": "দামতুয়া ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: দামতুয়া ঝর্ণা"
+ },
+ {
+  "id": 19,
+  "name_bn": "ধুপপানি ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [
+   184
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: ধুপপানি ঝর্ণা"
+ },
+ {
+  "id": 20,
+  "name_bn": "নাপিত্তাছড়া ট্রেইল",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: নাপিত্তাছড়া ট্রেইল"
+ },
+ {
+  "id": 21,
+  "name_bn": "নাফাখুম জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   448
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: নাফাখুম জলপ্রপাত"
+ },
+ {
+  "id": 22,
+  "name_bn": "পরিকুণ্ড ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: পরিকুণ্ড ঝর্ণা"
+ },
+ {
+  "id": 23,
+  "name_bn": "বাকলাই ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   448
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: বাকলাই ঝর্ণা"
+ },
+ {
+  "id": 24,
+  "name_bn": "মরা ঝরনা",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   75
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: মরা ঝরনা"
+ },
+ {
+  "id": 25,
+  "name_bn": "মাধবকুণ্ড জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: মাধবকুণ্ড জলপ্রপাত"
+ },
+ {
+  "id": 26,
+  "name_bn": "মুপ্পোছড়া ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [
+   184
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: মুপ্পোছড়া ঝর্ণা"
+ },
+ {
+  "id": 27,
+  "name_bn": "রিছাং ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   175
+  ],
+  "height_m": 30.5,
+  "source": "বাংলা উইকিপিডিয়া: রিছাং ঝর্ণা"
+ },
+ {
+  "id": 28,
+  "name_bn": "লুং ফের ভা সাইতার জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: লুং ফের ভা সাইতার জলপ্রপাত"
+ },
+ {
+  "id": 29,
+  "name_bn": "লোভাছড়া",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   76
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: লোভাছড়া"
+ },
+ {
+  "id": 30,
+  "name_bn": "শুভলং ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1,
+   22
+  ],
+  "upazila_ids": [
+   178,
+   179,
+   489
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: শুভলং ঝর্ণা"
+ },
+ {
+  "id": 31,
+  "name_bn": "সংগ্রামপুঞ্জি জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: সংগ্রামপুঞ্জি জলপ্রপাত"
+ },
+ {
+  "id": 32,
+  "name_bn": "সহস্রধারা-১ ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: সহস্রধারা-১ ঝর্ণা"
+ },
+ {
+  "id": 33,
+  "name_bn": "সিকাম তৈসা ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [
+   177
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: সিকাম তৈসা ঝর্ণা"
+ },
+ {
+  "id": 34,
+  "name_bn": "সুপ্তধারা ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: সুপ্তধারা ঝর্ণা"
+ },
+ {
+  "id": 35,
+  "name_bn": "হাজাছড়া ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: হাজাছড়া ঝর্ণা"
+ },
+ {
+  "id": 36,
+  "name_bn": "হাম হাম জলপ্রপাত",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   290
+  ],
+  "height_m": 49.4,
+  "source": "বাংলা উইকিপিডিয়া: হাম হাম জলপ্রপাত"
+ },
+ {
+  "id": 37,
+  "name_bn": "হিমছড়ি ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   255
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: হিমছড়ি ঝর্ণা"
+ },
+ {
+  "id": 38,
+  "name_bn": "রূপসী ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: বাংলাদেশের জলপ্রপাতের তালিকা"
+ },
+ {
+  "id": 39,
+  "name_bn": "উদোতয় ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   372
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: বাংলাদেশের জলপ্রপাতের তালিকা"
+ },
+ {
+  "id": 40,
+  "name_bn": "দেবী রুমা ঝর্ণা",
+  "name_en": null,
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [
+   445
+  ],
+  "height_m": null,
+  "source": "বাংলা উইকিপিডিয়া: বাংলাদেশের জলপ্রপাতের তালিকা"
+ }
+]
