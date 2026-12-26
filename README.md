@@ -46,6 +46,8 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `postcodes` | পোস্টকোড | 1,349 | division, district, upazila |
 | `mass_graves` | গণকবর | 2,768 | district, upazila, village |
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
+| `tourist_places` | ভ্রমণের জায়গা | 2,027 | union, thana, upazila, district, division |
+| `rivers` | নদী | 1,415 | parent river (`parent_river_id`, distributary relation) |
 
 Files are organised as follows:
 
@@ -119,6 +121,8 @@ The website URL structure mirrors the API: removing `/api` from an API URL opens
 | `GET /api/postcodes?postcode=` | Post offices and postcodes |
 | `GET /api/mass-graves?district_id=` | Documented 1971 mass graves |
 | `GET /api/special-units` | Cantonments and reserved forests |
+| `GET /api/tourist-places?district_id=` | Tourist places |
+| `GET /api/rivers?parent_river_id=` | Rivers; `parent_river_id` lists the distributaries (শাখা নদী) of a parent river |
 | `GET /api/<table>/<id>` | A single row by id |
 | `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
 

@@ -14,7 +14,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
  'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
- rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
+ rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids','parent_river_id']},
 };
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
@@ -112,6 +112,8 @@ function enrich(table,row,full){
  if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
    if(out.district_id==null)out.district_id=cc.district_id;
    if(out.division_id==null)out.division_id=cc.division_id;}
+ const pr=row.parent_river_id?parents('rivers')[row.parent_river_id]:null;
+ if(pr){out.parent_river_bn=pr.name_bn;out.parent_river_en=pr.name_en;}
  const th=row.thana_id?parents('thanas')[row.thana_id]:null;
  if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
@@ -141,7 +143,7 @@ function send(res,code,obj){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth']);
+ 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth','parent_river']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
@@ -174,6 +176,7 @@ function sortValue(table,row,key){
   case 'length_km':return row.length_km!=null?Number(row.length_km):null;
   case 'source_mouth':return row.source_mouth||null;
   case 'outfall_mouth':return row.outfall_mouth||null;
+  case 'parent_river':return place('rivers',row.parent_river_id);
   default:return null;
  }
 }
