@@ -130,6 +130,7 @@ The website URL structure mirrors the API: removing `/api` from an API URL opens
 | `GET /api/haors?district_ids=` | Haors |
 | `GET /api/river-districts?river_id=` | River–district junction (also river-divisions, river-upazilas, haor-divisions, haor-districts, haor-upazilas) |
 | `GET /api/post-offices?district_id=` | Post offices with postcodes |
+| `GET /api/post-offices?postcode_id=` | Post offices under one postcode (parent: `postcodes.id`) |
 | `GET /api/<table>/<id>` | A single row by id |
 | `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
 
