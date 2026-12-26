@@ -1,0 +1,246 @@
+# Sources and update runbook
+
+How each Bangladesh Geo dataset was built and how to refresh it. Follow this file source by source: open the link, compare count and names, verify changes, then update JSON data, API bundle, UI and sitemap in the same change. Never invent names, coordinates or parents; uncertain values stay null. After any main-table change, rebuild junction tables. Footer last-updated date is a single constant; update it when data changes.
+
+Government source first: for country-wide lists the government source is the primary credit and update source wherever one exists; non-government sources are credited as supporting only, honestly. Where a government list exists but was not the base used, the update step names it as the future base.
+
+Licence: code Apache 2.0 (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`), credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/
+
+Public summary: https://geo.jummania.com/sources (preview: /sources on preview-plain).
+
+## Divisions, Districts, Upazilas — বিভাগ, জেলা, উপজেলা
+
+- Tables / rows: `divisions` 8, `districts` 64, `upazilas` 503
+- Source: Government websites (division/district/upazila portals, gov.bd) + BBS Census 2022 (2022)
+- সূত্র: সরকারি ওয়েবসাইট (বিভাগ/জেলা/উপজেলা পোর্টাল, gov.bd) + BBS জনশুমারি ২০২২ (২০২২)
+- Link: [BBS Census 2022](https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220)
+- Taken: Names (BN/EN), formed year, location, website
+- Method: Collected from government portals; population verified as census Excel sums
+- Known limits: New district/upazila must be added on gazette
+- Update step: Check NICAR/gazette for new units; re-sum population on new census
+- হালনাগাদ: NICAR/গেজেটে নতুন বিভাগ-জেলা-উপজেলা ঘোষণা দেখা; census এলে জনসংখ্যা নতুন করে যোগ করা
+
+## Unions, Villages — ইউনিয়ন, গ্রাম
+
+- Tables / rows: `unions` 4,582, `villages` 90,049
+- Source: BBS Census 2022 Excel (64 districts) + BBS Geocode PDF 2017 + BBS GIS/ArcGIS (2022 / 2017)
+- সূত্র: BBS জনশুমারি ২০২২ Excel (৬৪ জেলা) + BBS জিওকোড PDF ২০১৭ + BBS GIS/ArcGIS (২০২২ / ২০১৭)
+- Link: [BBS Census 2022](https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220)
+- Link: [BBS Geocode](https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d)
+- Link: [gis.gov.bd](https://gis.gov.bd/geoportal-map)
+- Taken: English name, code, households, population (Excel); Bengali name (geocode PDF); lat/long (GIS)
+- Method: Excel is base list; Bengali names matched by parent; location from GIS centroid
+- Known limits: Some villages still lack Bengali name; geocode is 2017, some codes changed
+- Update step: Download new census Excel and geocode PDFs from BBS pages; all three are one official list, not independent corroboration
+- হালনাগাদ: BBS পৃষ্ঠা থেকে নতুন census Excel ও জিওকোড PDF নামানো; তিনটাই একই সরকারি তালিকার রূপ, আলাদা corroboration নয়
+
+## City Corporations, City Areas, Municipalities, Municipality Areas, Special Units — সিটি কর্পোরেশন, সিটি এলাকা, পৌরসভা, পৌর এলাকা, বিশেষ ইউনিট
+
+- Tables / rows: `city-corporations` 13, `city-areas` 4,517, `municipalities` 325, `municipality-areas` 10,636, `special-units` 12
+- Source: BBS Census 2022 Excel + gazette (Bogura City Corporation 2026) (2022 / 2026)
+- সূত্র: BBS জনশুমারি ২০২২ Excel + গেজেট (বগুড়া সিটি কর্পোরেশন ২০২৬) (২০২২ / ২০২৬)
+- Link: [BBS Census 2022](https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220)
+- Taken: Name, ward/area, households, population, location
+- Method: From Excel matched by parent; new city corporation moved from municipality per gazette
+- Known limits: Mokamtola and Jaintapur municipalities (NICAR 2026) not yet added, ward data missing
+- Update step: Check NICAR/gazette for new city corporations/municipalities; add when ward list found
+- হালনাগাদ: NICAR/গেজেটে নতুন সিটি কর্পোরেশন-পৌরসভা দেখা; এলাকা/ওয়ার্ডের তালিকা পেলে যোগ করা
+
+## Thanas — থানা
+
+- Tables / rows: `thanas` 639
+- Source: NICAR approvals for new thanas (government); base list supporting Bengali Wikipedia — no published official complete list found (2026). Future base: Ministry of Home Affairs / Bangladesh Police official thana list when found
+- সূত্র: NICAR অনুমোদন (সরকারি); মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া — সরকারি পূর্ণাঙ্গ তালিকা পাওয়া যায়নি (২০২৬)
+- Link: [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE)
+- Taken: Name, district, upazila (metro thanas have no upazila)
+- Method: From list matched by parent; new thana verified from official approval
+- Known limits: Total disputed (639 vs claimed 640), unverified; metro thanas lack city corporation parent
+- Update step: Compare Wikipedia list with NICAR approvals; add newly declared thanas
+- হালনাগাদ: উইকিপিডিয়া তালিকা ও NICAR অনুমোদন মিলিয়ে দেখা; নতুন থানা ঘোষণা হলে যোগ করা
+
+## Postcodes — পোস্টকোড
+
+- Tables / rows: `postcodes` 1,404
+- Source: Bangladesh Post postcode pages (bdpost.gov.bd) cross-checked with ekdak.com, the digital service platform of Bangladesh Post Office (Government of Bangladesh); initial list origin ifahimreza/bangladesh-geojson (GitHub, no licence stated) — history only, verification/update source is the official platform
+- সূত্র: বাংলাদেশ ডাক বিভাগের পোস্টকোড পাতা (bdpost.gov.bd) ও ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম একডাক (ekdak.com) তালিকার সঙ্গে যাচাই; প্রাথমিক তালিকা ifahimreza/bangladesh-geojson (GitHub, licence বলা নেই) — শুধু ইতিহাস, যাচাই/হালনাগাদের সূত্র সরকারি প্ল্যাটফর্ম
+- Link: [bdpost.gov.bd](https://bdpost.gov.bd/pages/static-pages/6922e109933eb65569e29c2e), [ekdak.com](https://ekdak.com/thikana/postcode/), [GeoNames](https://www.geonames.org/), [GitHub repository](https://github.com/ifahimreza/bangladesh-geojson)
+- Taken: Postcode, post office name, district-upazila, approximate latitude/longitude from GeoNames postal codes (CC BY 4.0, https://www.geonames.org/ — credit required), validated against parent district/upazila centroid (<=25 km, Bangladesh bounds, known-wrong excluded); outliers stay null. Filled 1,128/1,404 on 2026-12-27; 186 outliers null, 90 new ekdak codes have no GeoNames point
+- Method: From list matched by parent; division errors corrected
+- Known limits: 59 of our codes absent in ekdak (3 confirmed on bdpost page), 90 ekdak 4-digit codes not in ours, ekdak anomalies 20001/20002; bdpost district pages old (e.g. Rangpur 2018); ekdak.com is the government digital service platform of Bangladesh Post Office (confirmed by Jumman 2026-12-27)
+- Update step: Diff bdpost.gov.bd district postcode pages + ekdak list; change/add codes only after official-page verification, per code
+- হালনাগাদ: bdpost.gov.bd জেলাওয়ারী পাতা ও ekdak তালিকা ধরে diff; সরকারি পাতায় যাচাই ছাড়া কোড বদল/যোগ নয়
+
+## Post Offices — পোস্ট অফিস
+
+- Tables / rows: `post-offices` 9,788
+- Source: ekdak.com — digital service platform of Bangladesh Post Office, Government of Bangladesh (government website), post office list 9,788 (2026)
+- সূত্র: একডাক (ekdak.com) — গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম (সরকারি ওয়েবসাইট), পোস্ট অফিস তালিকা ৯,৭৮৮টি (২০২৬)
+- Link: [ekdak.com](https://ekdak.com/thikana/postcode/)
+- Taken: English name, type (GPO/HO/SO/TSO/UPO/EDSO/EDBO), postcode, thana-district
+- Method: From ekdak API; Bengali names from verified sources and own names, rest null
+- Known limits: ekdak has no Bengali names; exact location missing for most
+- Update step: Re-fetch ekdak list and diff counts; look for verifiable Bengali name source
+- হালনাগাদ: ekdak তালিকা আবার নিয়ে সংখ্যা-diff দেখা; বাংলা নামের নতুন যাচাইযোগ্য সূত্র খোঁজা
+
+## Killing Fields & Mass Graves — বধ্যভূমি ও গণকবর
+
+- Tables / rows: `mass-graves` 3,030
+- Source: Ministry of Liberation War Affairs list (PDF) — government primary; supporting Songramer Notebook (—)
+- সূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের তালিকা (PDF) — সরকারি মূল; সহায়ক সংগ্রামের নোটবুক (—)
+- Link: [সংগ্রামের নোটবুক](https://songramernotebook.com/killing-fields)
+- Taken: Name, type, description, location
+- Method: Two lists merged, duplicates removed; smallest parent available
+- Known limits: Exact location almost none; duplicate candidates remain; no English names
+- Update step: Check new Songramer Notebook posts and ministry list; verify duplicate pairs
+- হালনাগাদ: সংগ্রামের নোটবুকের নতুন post ও মন্ত্রণালয়ের নতুন তালিকা দেখা; duplicate জোড়া যাচাই করা
+
+## Tourist Places — ভ্রমণের জায়গা
+
+- Tables / rows: `tourist-places` 2,340
+- Source: Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — government primary; supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24, TravelerBD (2026)
+- সূত্র: VromonGuide, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24, বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), TravelerBD (২০২৬)
+- Link: [vromonguide.com](https://vromonguide.com/)
+- Link: [parjatan.gov.bd](https://parjatan.gov.bd/)
+- Link: [travelerbd.com](https://travelerbd.com/places)
+- Link: [beautifulbangladesh.gov.bd](https://beautifulbangladesh.gov.bd/)
+- Taken: Name, description (Wikipedia preferred), smallest parent, location where verified
+- Method: All lists merged, duplicates removed; no row without a specific place
+- Known limits: Many parents still district-only; location not for all; duplicate candidates remain
+- Update step: Re-check parjatan.gov.bd division pages and VromonGuide; add new places with specific parent after verification
+- হালনাগাদ: parjatan.gov.bd-র বিভাগওয়ারী আকর্ষণ পৃষ্ঠা ও VromonGuide আবার দেখা; নতুন জায়গা নির্দিষ্ট parent-সহ যাচাই করে যোগ করা
+
+## Rivers — নদী
+
+- Tables / rows: `rivers` 1,415
+- Source: Official List of Rivers of Bangladesh, 1 Boishakh 1432 (Ministries of Water Resources and Shipping, BWDB, National River Conservation Commission) + BWDB/CEGIS draft report April 2024 (1432 BS / 2024)
+- সূত্র: সরকারি "বাংলাদেশের নদ-নদীর তালিকা" ১লা বৈশাখ ১৪৩২ (পানি সম্পদ ও নৌপরিবহন মন্ত্রণালয়, BWDB, জাতীয় নদী রক্ষা কমিশন) + BWDB/CEGIS খসড়া প্রতিবেদন এপ্রিল ২০২৪ (১৪৩২ বঙ্গাব্দ / ২০২৪)
+- Link: none verified in project reports — search the named source, verify, then add the URL here.
+- Taken: Name, length, source-mouth, flowing districts-upazilas, parent river
+- Method: Official PDF is base; Wikipedia supporting; mismatches checked visually
+- Known limits: Official source says list is not final; English names not invented
+- Update step: When ministry/BWDB publishes a new list, diff count and names from the PDF
+- হালনাগাদ: মন্ত্রণালয়/BWDB-র নতুন তালিকা প্রকাশ হলে PDF নিয়ে সংখ্যা ও নাম diff করা
+
+## Haors — হাওর
+
+- Tables / rows: `haors` 313
+- Source: Department of Fisheries haor table + DBHWD Master Plan Annexure 2 (2025 (updated 23 June) / 2016)
+- সূত্র: মৎস্য অধিদপ্তর "হাওড় সংক্রান্ত তথ্য" ছক + DBHWD Master Plan Annexure 2 (২০২৫ (হালনাগাদ ২৩ জুন) / ২০১৬)
+- Link: [fisheries.gov.bd](https://fisheries.gov.bd/pages/static-pages/6922df4a933eb65569e21132)
+- Link: [DBHWD Annexure 2 PDF](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/3a6ad7abdeb24865b3abadacd469c854.pdf)
+- Taken: Bengali name, upazila-union, area (hectare)
+- Method: Fisheries segments merged into one haor; 5 verified from Master Plan added
+- Known limits: Official counts differ (313 vs Master Plan 373); rest under verification
+- Update step: Re-check fisheries.gov.bd table; verify existence of remaining Master Plan haors
+- হালনাগাদ: fisheries.gov.bd-র ছক আবার দেখা; Master Plan-এর বাকি হাওর অস্তিত্ব যাচাই করে যোগ করা
+
+## Bils — বিল
+
+- Tables / rows: `bils` 2,844
+- Source: DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD data) — government primary; supporting Wikipedia and Adar Bepari, 19 verified (2016)
+- সূত্র: DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD তথ্য) + উইকিপিডিয়া ও আদার ব্যাপারী (২০১৬)
+- Link: [DBHWD Annexure 4 PDF](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/30232900a2ef493ea90cc5c8aff4fc46.pdf)
+- Taken: English name, upazila-district, area (hectare)
+- Method: Upazila segments merged into one bil; 19 verified added; Bengali names matched from own names
+- Known limits: Not all bils of the country (about 6,300 in haor region alone); most lack Bengali name
+- Update step: Diff new DBHWD/WARPO annexure PDF when published; look for Bengali name source
+- হালনাগাদ: DBHWD/WARPO-র নতুন Annexure এলে PDF diff করা; বাংলা নামের সূত্র খোঁজা
+
+## Islands, Chars — দ্বীপ, চর
+
+- Tables / rows: `islands` 108, `chars` 81
+- Source: PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars — government primary; supporting Bengali Wikipedia verified additions (2002)
+- সূত্র: PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars + বাংলা উইকিপিডিয়া (২০০২)
+- Link: [WARPO Inventory PDF](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-warpo/2024/12/08bd9cc64dd4460e9b774e21514a1607.PDF)
+- Taken: Name, district, type, area where given
+- Method: Inventory is base; verified Wikipedia additions; vanished island marked
+- Known limits: Old, coastal only; changes with erosion-accretion; inland river chars absent
+- Update step: Look for new WARPO/ICZM inventory; update vanished/new chars after verification
+- হালনাগাদ: WARPO/ICZM-এর নতুন inventory খোঁজা; বিলীন/নতুন চরের খবর যাচাই করে হালনাগাদ
+
+## Hills, Waterfalls — পাহাড়, ঝরনা
+
+- Tables / rows: `hills` 35, `waterfalls` 40
+- Source: Bengali Wikipedia peak list and hill/waterfall categories — supporting only, no official complete list found (2026). Future base: Survey of Bangladesh / Geological Survey official list when found
+- সূত্র: বাংলা উইকিপিডিয়া — পর্বতের তালিকা ও পাহাড়/জলপ্রপাত বিষয়শ্রেণী (২০২৬)
+- Link: none verified in project reports — search the named source, verify, then add the URL here.
+- Taken: Name, height where sourced, upazila-district
+- Method: List and category articles merged; names without location not added
+- Known limits: No official complete list; highest peak differs official vs GPS
+- Update step: Check Wikipedia categories for new articles; add after location verification
+- হালনাগাদ: উইকিপিডিয়া বিষয়শ্রেণীতে নতুন article দেখা; অবস্থান যাচাই করে যোগ করা
+
+## Forests & National Parks — বন ও জাতীয় উদ্যান
+
+- Tables / rows: `forests` 53
+- Source: Forest Department declarations — government primary; list compiled with supporting Wikipedia protected areas lists (BN and EN) (2026)
+- সূত্র: বন অধিদপ্তরের ঘোষণা অনুযায়ী উইকিপিডিয়া সংরক্ষিত এলাকার তালিকা (বাংলা ও ইংরেজি) (২০২৬)
+- Link: none verified in project reports — search the named source, verify, then add the URL here.
+- Taken: Name, type, area, declaration year, district-upazila
+- Method: Both language lists merged; terrestrial forests only
+- Known limits: Marine protected areas and dolphin sanctuaries excluded; no complete reserved forest list found
+- Update step: Diff Forest Department (bforest.gov.bd) new declarations and Wikipedia list
+- হালনাগাদ: বন অধিদপ্তর (bforest.gov.bd) নতুন ঘোষণা ও উইকিপিডিয়া তালিকা diff করা
+
+## Railway Stations — রেলস্টেশন
+
+- Tables / rows: `railway-stations` 571
+- Source: Bangladesh Railway app.rail.bd (train counts) and railway.gov.bd — government; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
+- সূত্র: বাংলা উইকিপিডিয়া রেলওয়ে স্টেশনের তালিকা + RailTrack BD + app.rail.bd (২০২৬)
+- Link: [RailTrack BD](https://railtrack.pickedbd.com/stations)
+- Link: [app.rail.bd](https://app.rail.bd/stations)
+- Link: [railway.gov.bd](https://railway.gov.bd/)
+- Taken: Name, district-upazila, line, adjacent stations, opened year, train count
+- Method: Closed/proposed excluded; Bangladeshi missing from RailTrack added, Indian excluded
+- Known limits: No official complete list published; some locations/codes conflict
+- Update step: Re-diff Wikipedia list and RailTrack; check new line/station declarations
+- হালনাগাদ: উইকিপিডিয়া তালিকা ও RailTrack আবার diff করা; নতুন লাইন/স্টেশন ঘোষণা দেখা
+
+## Airports — বিমানবন্দর
+
+- Tables / rows: `airports` 15
+- Source: Civil Aviation Authority of Bangladesh (CAAB) — government base list; supporting Wikipedia for details (2026)
+- সূত্র: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) + উইকিপিডিয়া (২০২৬)
+- Link: [CAAB airports](https://new.caab.gov.bd/airportsf.html)
+- Taken: Name, type/status, runway, operator, location
+- Method: CAAB list is base; details verified from Wikipedia
+- Known limits: Cox's Bazar international status changed, recheck needed; closed/military airfields excluded
+- Update step: Re-check CAAB page; verify new airport/status gazettes
+- হালনাগাদ: CAAB পৃষ্ঠা আবার দেখা; নতুন বিমানবন্দর/মর্যাদা বদলের গেজেট যাচাই করা
+
+## Ports — বন্দর
+
+- Tables / rows: `ports` 84
+- Source: Sea port authorities, Bangladesh Land Port Authority (BLPA) Budget 2025-26, BIWTA river port list (2025-26 / 2026)
+- সূত্র: সমুদ্রবন্দর কর্তৃপক্ষসমূহ, বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ (BLPA) বাজেট ২০২৫-২৬, BIWTA নদীবন্দর তালিকা (২০২৫-২৬ / ২০২৬)
+- Link: none verified in project reports — search the named source, verify, then add the URL here.
+- Taken: Name, type, status, river, smallest parent
+- Method: Authority lists merged; port-river relation in separate junction
+- Known limits: Declared does not mean operational; status changes over time; location missing for most
+- Update step: Diff new BLPA budget and BIWTA SRO lists; re-verify status (operational/closed/BOT)
+- হালনাগাদ: BLPA বাজেট ও BIWTA SRO নতুন হলে তালিকা diff করা; অবস্থা (চালু/বন্ধ/BOT) আবার যাচাই করা
+
+## Universities — বিশ্ববিদ্যালয়
+
+- Tables / rows: `universities` 181
+- Source: University Grants Commission (UGC) lists — public, private, international, CBHE (2026)
+- সূত্র: বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) তালিকা — সরকারি, বেসরকারি, আন্তর্জাতিক, CBHE (২০২৬)
+- Link: [UGC universities](https://www.ugc.gov.bd/universities)
+- Link: [UGC public universities](https://www.ugc.gov.bd/universities/public-universities)
+- Taken: Name (BN/EN), type, smallest parent from address, location
+- Method: UGC list is base; institutions not in UGC removed
+- Known limits: Some universities lack permanent campus/address; location not for all
+- Update step: Re-check UGC counts for all four types; add new approvals
+- হালনাগাদ: UGC পৃষ্ঠার চার ধরনের সংখ্যা আবার মিলিয়ে দেখা; নতুন অনুমোদন যোগ করা
+
+## Relation (junction) tables — Relation (junction) তালিকা
+
+- Tables / rows: 36 junction tables (river/haor/bil/island/char/hill/waterfall/forest/port/airport/railway-station/university × division/district/upazila, plus `port_rivers`)
+- Source: Derived from the main tables above — no separate source (—)
+- সূত্র: উপরের মূল তালিকা থেকেই তৈরি — আলাদা সূত্র নেই (—)
+- Link: none verified in project reports — search the named source, verify, then add the URL here.
+- Taken: Which divisions-districts-upazilas each river/haor/bil/island/char/hill/waterfall/forest/port/airport/station/university flows through or sits in; which river each port is on
+- Method: Generated by program from main row parent data; not hand-written
+- Known limits: If a main table changes without junction rebuild, relations go stale
+- Update step: After any main table update, rebuild junctions + API/UI/sitemap in the same change
+- হালনাগাদ: যেকোনো মূল তালিকা হালনাগাদের পর junction rebuild + API/UI/sitemap একই change-এ
