@@ -1,0 +1,8219 @@
+[
+ {
+  "id": 1,
+  "name_bn": "কুমারখালী রেলওয়ে স্টেশন",
+  "name_en": "Kumarkhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   147
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 2,
+  "name_bn": "কুষ্টিয়া রেলওয়ে স্টেশন",
+  "name_en": "Kushtia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 3,
+  "name_bn": "কুষ্টিয়া কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Kushtia Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 4,
+  "name_bn": "খোকসা রেলওয়ে স্টেশন",
+  "name_en": "Khoksa railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   4
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 5,
+  "name_bn": "চড়াইকল রেলওয়ে স্টেশন",
+  "name_en": "Choraikal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 6,
+  "name_bn": "জগতি রেলওয়ে স্টেশন",
+  "name_en": "Jagati railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 7,
+  "name_bn": "পোড়াদহ জংশন রেলওয়ে স্টেশন",
+  "name_en": "Poradah Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   149
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 8,
+  "name_bn": "ভেড়ামারা রেলওয়ে স্টেশন",
+  "name_en": "Bheramara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 9,
+  "name_bn": "মিরপুর রেলওয়ে স্টেশন",
+  "name_en": "Mirpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   149
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 10,
+  "name_bn": "হালসা রেলওয়ে স্টেশন",
+  "name_en": "Halsha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   149
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 11,
+  "name_bn": "আড়ংঘাটা রেলওয়ে স্টেশন",
+  "name_en": "Arongghata Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 12,
+  "name_bn": "খুলনা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Khulna Junction Rail Station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 13,
+  "name_bn": "খুলনা রেলওয়ে স্টেশন",
+  "name_en": "Khulna railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 14,
+  "name_bn": "দৌলতপুর কলেজ রেলওয়ে স্টেশন",
+  "name_en": "Daulatpur College railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 15,
+  "name_bn": "দৌলতপুর রেলওয়ে স্টেশন",
+  "name_en": "Daulatpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 16,
+  "name_bn": "ফুলতলা রেলওয়ে স্টেশন",
+  "name_en": "Phultola railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [
+   142
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 17,
+  "name_bn": "বেজেরডাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Bejerdanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 18,
+  "name_bn": "মোহম্মদ নগর রেলওয়ে স্টেশন",
+  "name_en": "Mohammad Nagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 19,
+  "name_bn": "আনসারবাড়িয়া রেলওয়ে স্টেশন",
+  "name_en": "Ansarbaria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 20,
+  "name_bn": "আলমডাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Alamdanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [
+   23
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 21,
+  "name_bn": "উথলী রেলওয়ে স্টেশন",
+  "name_en": "Uthali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 22,
+  "name_bn": "গাইদঘাট রেলওয়ে স্টেশন",
+  "name_en": "Gaidghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 23,
+  "name_bn": "চুয়াডাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Chuadanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 24,
+  "name_bn": "জয়রামপুর রেলওয়ে স্টেশন",
+  "name_en": "Joyrampur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 25,
+  "name_bn": "দর্শনা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Darshana junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 26,
+  "name_bn": "দর্শনা রেলওয়ে স্টেশন",
+  "name_en": "Darshana railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [
+   230
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 27,
+  "name_bn": "দর্শনা হল্ট রেলওয়ে স্টেশন",
+  "name_en": "Darshana Halt railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [
+   230
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 28,
+  "name_bn": "মমিনপুর রেলওয়ে স্টেশন",
+  "name_en": "Mominpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 29,
+  "name_bn": "মুন্সীগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Munshiganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 30,
+  "name_bn": "কোটচাঁদপুর রেলওয়ে স্টেশন",
+  "name_en": "Kotchandpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [
+   234
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 31,
+  "name_bn": "ঘীঘাটি রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 32,
+  "name_bn": "ঝিনাইদহ রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 33,
+  "name_bn": "দুলাল মুন্দিয়া রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 34,
+  "name_bn": "প্রসন্ননগর রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 35,
+  "name_bn": "বারোবাজার রেলওয়ে স্টেশন",
+  "name_en": "Barobazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 36,
+  "name_bn": "বিষয়খালী রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 37,
+  "name_bn": "মোবারকগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Mobarakganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 38,
+  "name_bn": "শিবনগর জংশন রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 39,
+  "name_bn": "সাফদারপুর রেলওয়ে স্টেশন",
+  "name_en": "Safdarpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 40,
+  "name_bn": "সুন্দরপুর রেলওয়ে স্টেশন",
+  "name_en": "Sundarpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   35
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 41,
+  "name_bn": "নড়াইল রেলওয়ে স্টেশন",
+  "name_en": "Narail railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   38
+  ],
+  "upazila_ids": [
+   397
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 42,
+  "name_bn": "লোহাগড়া রেলওয়ে স্টেশন",
+  "name_en": "Lohagara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   38
+  ],
+  "upazila_ids": [
+   396
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 43,
+  "name_bn": "কাটাখালী রেলওয়ে স্টেশন",
+  "name_en": "Katakhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 44,
+  "name_bn": "চুলকাটি বাজার রেলওয়ে স্টেশন",
+  "name_en": "Chulkati  Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 45,
+  "name_bn": "দিগরাজ রেলওয়ে স্টেশন",
+  "name_en": "Digraj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 46,
+  "name_bn": "ভাগা রেলওয়ে স্টেশন",
+  "name_en": "Bhaga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 47,
+  "name_bn": "মোংলা রেলওয়ে স্টেশন",
+  "name_en": "Mongla railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [
+   226
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 48,
+  "name_bn": "গদখালী রেলওয়ে স্টেশন",
+  "name_en": "Gadkhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 49,
+  "name_bn": "চেঙ্গুটিয়া রেলওয়ে স্টেশন",
+  "name_en": "Chengutia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 50,
+  "name_bn": "জামদিয়া রেলওয়ে স্টেশন",
+  "name_en": "Jamdia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [
+   65
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 51,
+  "name_bn": "ঝিকরগাছা রেলওয়ে স্টেশন",
+  "name_en": "Jhikargacha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [
+   67
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 52,
+  "name_bn": "ধোপাখোলা রেলওয়ে স্টেশন",
+  "name_en": "Dhopakhola railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 53,
+  "name_bn": "নওয়াপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Noapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 54,
+  "name_bn": "নাভারন রেলওয়ে স্টেশন",
+  "name_en": "Nabharan railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 55,
+  "name_bn": "পদ্মবিলা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Padmabila Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [
+   354
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 56,
+  "name_bn": "বেনাপোল রেলওয়ে স্টেশন",
+  "name_en": "Benapole railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 57,
+  "name_bn": "মেহেরুল্লানগর রেলওয়ে স্টেশন",
+  "name_en": "Meherullanagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 58,
+  "name_bn": "যশোর ক্যান্টনমেন্ট রেলওয়ে স্টেশন",
+  "name_en": "Jashore Cantonment railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 59,
+  "name_bn": "যশোর জংশন রেলওয়ে স্টেশন",
+  "name_en": "Jashore Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 60,
+  "name_bn": "রূপদিয়া রেলওয়ে স্টেশন",
+  "name_en": "Rupdia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 61,
+  "name_bn": "সিঙ্গিয়া জংশন রেলওয়ে স্টেশন",
+  "name_en": "Singia Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 62,
+  "name_bn": "কক্সবাজার রেলওয়ে স্টেশন",
+  "name_en": "Cox's Bazar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 63,
+  "name_bn": "রামু রেলওয়ে স্টেশন",
+  "name_en": "Ramu railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   258
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 64,
+  "name_bn": "ইসলামাবাদ রেলওয়ে স্টেশন",
+  "name_en": "Islamabad railway station (Bangladesh)",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   494
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 65,
+  "name_bn": "ডুলাহাজারা রেলওয়ে স্টেশন",
+  "name_en": "Dulahazra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   254
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 66,
+  "name_bn": "চকরিয়া রেলওয়ে স্টেশন",
+  "name_en": "Chakaria Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   254
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 67,
+  "name_bn": "হারবাং রেলওয়ে স্টেশন",
+  "name_en": "Harbang railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   254
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 68,
+  "name_bn": "আলীশহর রেলওয়ে স্টেশন",
+  "name_en": "Alishwar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   490
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 69,
+  "name_bn": "কুমিল্লা রেলওয়ে স্টেশন",
+  "name_en": "Cumilla railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 70,
+  "name_bn": "খিলা রেলওয়ে স্টেশন",
+  "name_en": "Khila railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   473
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 71,
+  "name_bn": "গুণবতী রেলওয়ে স্টেশন",
+  "name_en": "Gunabati Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   103
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 72,
+  "name_bn": "দৌলতগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Daulatganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   106
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 73,
+  "name_bn": "নাওটি রেলওয়ে স্টেশন",
+  "name_en": "Naoti railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   106
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 74,
+  "name_bn": "নাঙ্গলকোট রেলওয়ে স্টেশন",
+  "name_en": "Nangolkot railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   108
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 75,
+  "name_bn": "নাথেরপেটুয়া রেলওয়ে স্টেশন",
+  "name_en": "Natherpetua railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   473
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 76,
+  "name_bn": "বিপুলাসার রেলওয়ে স্টেশন",
+  "name_en": "Bipulashar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   473
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 77,
+  "name_bn": "ময়নামতি রেলওয়ে স্টেশন",
+  "name_en": "Mainamati railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   472
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 78,
+  "name_bn": "রাজাপুর রেলওয়ে স্টেশন",
+  "name_en": "Rajapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   101
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 79,
+  "name_bn": "লাকসাম জংশন রেলওয়ে স্টেশন",
+  "name_en": "Laksam Railway Junction",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   106
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 80,
+  "name_bn": "লালমাই রেলওয়ে স্টেশন",
+  "name_en": "Lalmai railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   490
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 81,
+  "name_bn": "সদর রসুলপুর রেলওয়ে স্টেশন",
+  "name_en": "Sadar Rasulpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   471
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 82,
+  "name_bn": "হাসানপুর রেলওয়ে স্টেশন",
+  "name_en": "Hasanpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   108
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 83,
+  "name_bn": "এসআরভি রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 84,
+  "name_bn": "কাটিরহাট রেলওয়ে স্টেশন",
+  "name_en": "Katirhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 85,
+  "name_bn": "কাঞ্চননগর রেলওয়ে স্টেশন",
+  "name_en": "Kanchannagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   44
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 86,
+  "name_bn": "কুমিরা রেলওয়ে স্টেশন",
+  "name_en": "Kumira railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 87,
+  "name_bn": "কৈবল্যধাম রেলওয়ে স্টেশন",
+  "name_en": "Kaibollo Dham Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 88,
+  "name_bn": "ক্রিকেট স্টেডিয়াম রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 89,
+  "name_bn": "খরনা রেলওয়ে স্টেশন",
+  "name_en": "Kharana railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   48
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 90,
+  "name_bn": "খানমোহনা রেলওয়ে স্টেশন",
+  "name_en": "Khanmohona railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   48
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 91,
+  "name_bn": "খানহাট রেলওয়ে স্টেশন",
+  "name_en": "Khanhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   44
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 92,
+  "name_bn": "গোমদণ্ডী রেলওয়ে স্টেশন",
+  "name_en": "Gomdondi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   43
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 93,
+  "name_bn": "চক্রশালা রেলওয়ে স্টেশন",
+  "name_en": "Chakrasala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   48
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 94,
+  "name_bn": "চট্টগ্রাম ক্যান্টনমেন্ট রেলওয়ে স্টেশন",
+  "name_en": "Chittagong Cantonment railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 95,
+  "name_bn": "চট্টগ্রাম জংশন রেলওয়ে স্টেশন",
+  "name_en": "Chittagong Junction Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 96,
+  "name_bn": "চট্টগ্রাম পলিটেকনিক রেলওয়ে স্টেশন",
+  "name_en": "Chattogram Polytechnic Railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 97,
+  "name_bn": "চট্টগ্রাম বন্দর রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 98,
+  "name_bn": "চট্টগ্রাম বিশ্ববিদ্যালয় রেলওয়ে স্টেশন",
+  "name_en": "Chattogram University railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 99,
+  "name_bn": "চট্টগ্রাম রেলওয়ে স্টেশন",
+  "name_en": "Chattogram Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 100,
+  "name_bn": "চারিয়া মাদ্রাসা রেলওয়ে স্টেশন",
+  "name_en": "Charia Madrasa railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 101,
+  "name_bn": "চিনকী আস্তানা রেলওয়ে স্টেশন",
+  "name_en": "Chinki Astana Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 102,
+  "name_bn": "চৌধুরীহাট রেলওয়ে স্টেশন",
+  "name_en": "Chowdhury Hat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 103,
+  "name_bn": "জান আলীর হাট রেলওয়ে স্টেশন",
+  "name_en": "Janalihat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 104,
+  "name_bn": "জোবরা রেলওয়ে স্টেশন",
+  "name_en": "Jobra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 105,
+  "name_bn": "ঝাউতলা রেলওয়ে স্টেশন",
+  "name_en": "Jhautala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 106,
+  "name_bn": "দোহাজারী রেলওয়ে স্টেশন",
+  "name_en": "Dohazari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   44
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 107,
+  "name_bn": "ধলঘাট রেলওয়ে স্টেশন",
+  "name_en": "Dhalghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   48
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 108,
+  "name_bn": "নাজিরহাট রেলওয়ে স্টেশন",
+  "name_en": "Nazirhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 109,
+  "name_bn": "নিজামপুর কলেজ রেলওয়ে স্টেশন",
+  "name_en": "Nizampur College railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 110,
+  "name_bn": "পটিয়া রেলওয়ে স্টেশন",
+  "name_en": "Patia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   48
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 111,
+  "name_bn": "পাহাড়তলী রেলওয়ে স্টেশন",
+  "name_en": "Pahartali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 112,
+  "name_bn": "পোর্ট মার্কেট রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 113,
+  "name_bn": "ফতেয়াবাদ জংশন রেলওয়ে স্টেশন",
+  "name_en": "Fateyabad Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 114,
+  "name_bn": "ফৌজদারহাট রেলওয়ে স্টেশন",
+  "name_en": "Fouzdarhat Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 115,
+  "name_bn": "বাড়বকুণ্ড রেলওয়ে স্টেশন",
+  "name_en": "Barabkunda railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 116,
+  "name_bn": "বারতাকিয়া রেলওয়ে স্টেশন",
+  "name_en": "Bartakia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 117,
+  "name_bn": "বারৈয়াঢালা রেলওয়ে স্টেশন",
+  "name_en": "Baroiyadhala Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 118,
+  "name_bn": "বেঙ্গুরা রেলওয়ে স্টেশন",
+  "name_en": "Bengura railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   43
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 119,
+  "name_bn": "ভাটিয়ারী রেলওয়ে স্টেশন",
+  "name_en": "Vatiari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 120,
+  "name_bn": "মহিলা পলিটেকনিক রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 121,
+  "name_bn": "মাস্তাননগর রেলওয়ে স্টেশন",
+  "name_en": "Mastan Nagar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 122,
+  "name_bn": "মীরসরাই রেলওয়ে স্টেশন",
+  "name_en": "Mirsarai railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   47
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 123,
+  "name_bn": "লোহাগাড়া রেলওয়ে স্টেশন",
+  "name_en": "Lohagara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   46
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 124,
+  "name_bn": "ষোলশহর জংশন রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 125,
+  "name_bn": "সরকারহাট রেলওয়ে স্টেশন",
+  "name_en": "Sarkarhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 126,
+  "name_bn": "সল্টগোলা রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 127,
+  "name_bn": "সাগরিকা রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 128,
+  "name_bn": "সাতকানিয়া রেলওয়ে স্টেশন",
+  "name_en": "Satkania Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   50
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 129,
+  "name_bn": "সীতাকুণ্ড রেলওয়ে স্টেশন",
+  "name_en": "Sitakunda railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   51
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 130,
+  "name_bn": "হাটহাজারী রেলওয়ে স্টেশন",
+  "name_en": "Hathazari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   45
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 131,
+  "name_bn": "হালিশহর রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 132,
+  "name_bn": "হাশিমপুর রেলওয়ে স্টেশন",
+  "name_en": "Hashimpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   44
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 133,
+  "name_bn": "ওয়ারুক রেলওয়ে স্টেশন",
+  "name_en": "Wouruk railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   253
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 134,
+  "name_bn": "চাঁদপুর কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Chandpur Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   400
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 135,
+  "name_bn": "চাঁদপুর রেলওয়ে স্টেশন",
+  "name_en": "Chandpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   400
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 136,
+  "name_bn": "চিতোষী রোড রেলওয়ে স্টেশন",
+  "name_en": "Chitoshi Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   253
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 137,
+  "name_bn": "বলাখাল রেলওয়ে স্টেশন",
+  "name_en": "Balakhal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   251
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 138,
+  "name_bn": "মধুরোড রেলওয়ে স্টেশন",
+  "name_en": "Modhu Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   400
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 139,
+  "name_bn": "মেহের রেলওয়ে স্টেশন",
+  "name_en": "Meher railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   253
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 140,
+  "name_bn": "মৈশাদী হল্ট রেলওয়ে স্টেশন",
+  "name_en": "Moishadi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   400
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 141,
+  "name_bn": "শাহরাস্তি রেলওয়ে স্টেশন",
+  "name_en": "Shahrasti Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   253
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 142,
+  "name_bn": "হাজীগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Haziganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [
+   251
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 143,
+  "name_bn": "চৌমুহনী রেলওয়ে স্টেশন",
+  "name_en": "Chowmuhani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   118
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 144,
+  "name_bn": "নোয়াখালী রেলওয়ে স্টেশন",
+  "name_en": "Noakhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   367
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 145,
+  "name_bn": "বজরা রেলওয়ে স্টেশন",
+  "name_en": "Bozra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   474
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 146,
+  "name_bn": "মাইজদী কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Maijdi Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   367
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 147,
+  "name_bn": "মাইজদী রেলওয়ে স্টেশন",
+  "name_en": "Maijdee railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   367
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 148,
+  "name_bn": "সোনাইমুড়ি রেলওয়ে স্টেশন",
+  "name_en": "Sonaimuri railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 149,
+  "name_bn": "হরিনারায়ণপুর রেলওয়ে স্টেশন",
+  "name_en": "Harinarayanpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   367
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 150,
+  "name_bn": "কালিদহ রেলওয়ে স্টেশন",
+  "name_en": "Kalidaha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   402
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 151,
+  "name_bn": "ফাজিলপুর রেলওয়ে স্টেশন",
+  "name_en": "Fazilpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   402
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 152,
+  "name_bn": "ফেনী জংশন রেলওয়ে স্টেশন",
+  "name_en": "Feni railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   402
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 153,
+  "name_bn": "মুহুরীগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Muhuriganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   261
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 154,
+  "name_bn": "শর্শদি রেলওয়ে স্টেশন",
+  "name_en": "Sharshadi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   402
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 155,
+  "name_bn": "আখাউড়া জংশন রেলওয়ে স্টেশন",
+  "name_en": "Akhaura railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   246
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 156,
+  "name_bn": "আজমপুর রেলওয়ে স্টেশন",
+  "name_en": "Ajampur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   246
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 157,
+  "name_bn": "আশুগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Ashuganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   462
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 158,
+  "name_bn": "ইমামবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Imambari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   248
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 159,
+  "name_bn": "কসবা রেলওয়ে স্টেশন",
+  "name_en": "Kasba railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   248
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 160,
+  "name_bn": "গঙ্গাসাগর রেলওয়ে স্টেশন",
+  "name_en": "Gangasagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   246
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 161,
+  "name_bn": "তালশহর রেলওয়ে স্টেশন",
+  "name_en": "Talshahar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   462
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 162,
+  "name_bn": "পাঘাচং রেলওয়ে স্টেশন",
+  "name_en": "Paghachang railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   399
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 163,
+  "name_bn": "ব্রাহ্মণবাড়িয়া রেলওয়ে স্টেশন",
+  "name_en": "Brahmanbaria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   399
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 164,
+  "name_bn": "ভাতশালা রেলওয়ে স্টেশন",
+  "name_en": "Bhatshala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   399
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 165,
+  "name_bn": "মন্দবাগ রেলওয়ে স্টেশন",
+  "name_en": "Mandabag railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   248
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 166,
+  "name_bn": "মেরাসানি রেলওয়ে স্টেশন",
+  "name_en": "Merasani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   483
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 167,
+  "name_bn": "মুকুন্দপুর রেলওয়ে স্টেশন",
+  "name_en": "Mukundpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   483
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 168,
+  "name_bn": "শশীদল রেলওয়ে স্টেশন",
+  "name_en": "Sashidal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 169,
+  "name_bn": "সালদানদী রেলওয়ে স্টেশন",
+  "name_en": "Saldanadi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 170,
+  "name_bn": "সিঙ্গারবিল রেলওয়ে স্টেশন",
+  "name_en": "Singerbill railway station",
+  "type": "railway_station",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   483
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 171,
+  "name_bn": "অম্বিকাপুর রেলওয়ে স্টেশন",
+  "name_en": "Ambikapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 172,
+  "name_bn": "আমিরাবাদ রেলওয়ে স্টেশন",
+  "name_en": "Amirabad railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 173,
+  "name_bn": "পুখুরিয়া রেলওয়ে স্টেশন",
+  "name_en": "Pukuria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   79
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 174,
+  "name_bn": "ফরিদপুর কলেজ রেলওয়ে স্টেশন",
+  "name_en": "Faridpur College railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 175,
+  "name_bn": "ফরিদপুর রেলওয়ে স্টেশন",
+  "name_en": "Faridpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 176,
+  "name_bn": "বাখুন্ডা রেলওয়ে স্টেশন",
+  "name_en": "Bakhunda railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 177,
+  "name_bn": "মধুখালী রেলওয়ে স্টেশন",
+  "name_en": "Madhukhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   83
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 178,
+  "name_bn": "কামারখালী ঘাট রেলওয়ে স্টেশন",
+  "name_en": "Kamarkhali Ghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মাণ"
+ },
+ {
+  "id": 179,
+  "name_bn": "বোয়ালমারী রেলওয়ে স্টেশন",
+  "name_en": "Boalmari Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   80
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 180,
+  "name_bn": "কাটাগড় রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   80
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 181,
+  "name_bn": "বনমালীপুর রেলওয়ে স্টেশন",
+  "name_en": "Bonomalipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   80
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 182,
+  "name_bn": "ঘোড়াখালী রেলওয়ে স্টেশন",
+  "name_en": "Ghorakhali Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 183,
+  "name_bn": "সাতৈর রেলওয়ে স্টেশন",
+  "name_en": "Shatoir Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 184,
+  "name_bn": "ভাঙ্গা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Bhanga Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   79
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 185,
+  "name_bn": "ভাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Bhanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   79
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 186,
+  "name_bn": "নগরকান্দা রেলওয়ে স্টেশন",
+  "name_en": "Nagarkanda railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   356
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 187,
+  "name_bn": "তালমা রেলওয়ে স্টেশন",
+  "name_en": "Talma railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [
+   356
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 188,
+  "name_bn": "রাজবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Rajbari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 189,
+  "name_bn": "পাংশা রেলওয়ে স্টেশন",
+  "name_en": "Pangsha Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [
+   388
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 190,
+  "name_bn": "গোয়ালন্দ ঘাট রেলওয়ে স্টেশন",
+  "name_en": "Goalanda Ghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 191,
+  "name_bn": "কালুখালী জংশন রেলওয়ে স্টেশন",
+  "name_en": "Kalukhali Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [
+   482
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 192,
+  "name_bn": "আড়কান্দি রেলওয়ে স্টেশন",
+  "name_en": "Arkandi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 193,
+  "name_bn": "খানখানাপুর রেলওয়ে স্টেশন",
+  "name_en": "Khankhanapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 194,
+  "name_bn": "গোয়ালন্দ বাজার রেলওয়ে স্টেশন",
+  "name_en": "Goalanda Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [
+   387
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 195,
+  "name_bn": "পাচুরিয়া জংশন রেলওয়ে স্টেশন",
+  "name_en": "Pachuria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 196,
+  "name_bn": "বসন্তপুর রেলওয়ে স্টেশন",
+  "name_en": "Basantapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 197,
+  "name_bn": "বহরপুর রেলওয়ে স্টেশন",
+  "name_en": "Baharpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 198,
+  "name_bn": "নলিয়াগ্রাম রেলওয়ে স্টেশন",
+  "name_en": "Naliagram railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [
+   217
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 199,
+  "name_bn": "বেলগাছি রেলওয়ে স্টেশন",
+  "name_en": "Belgachhi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 200,
+  "name_bn": "মাছপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Machpara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [
+   388
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 201,
+  "name_bn": "রামদিয়া রেলওয়ে স্টেশন",
+  "name_en": "Ramdia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 202,
+  "name_bn": "সূর্যনগর রেলওয়ে স্টেশন",
+  "name_en": "Suryanagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 203,
+  "name_bn": "কাশিয়ানী জংশন রেলওয়ে স্টেশন",
+  "name_en": "Kashiani Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [
+   189
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 204,
+  "name_bn": "ব্যাসপুর রেলওয়ে স্টেশন",
+  "name_en": "Bashpur Halt railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 205,
+  "name_bn": "ভাটিয়াপাড়া ঘাট রেলওয়ে স্টেশন",
+  "name_en": "Bhatiapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 206,
+  "name_bn": "মহেশপুর রেলওয়ে স্টেশন",
+  "name_en": "Maheshpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [
+   189
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 207,
+  "name_bn": "মুকসুদপুর রেলওয়ে স্টেশন",
+  "name_en": "Muksudpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [
+   17
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 208,
+  "name_bn": "চাপতা রেলওয়ে স্টেশন",
+  "name_en": "Chapta railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 209,
+  "name_bn": "গোপালগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Gopalganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 210,
+  "name_bn": "গোবরা রেলওয়ে স্টেশন",
+  "name_en": "Gobra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 211,
+  "name_bn": "চন্দ্রদিঘলিয়া রেলওয়ে স্টেশন",
+  "name_en": "Chandradighlia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 212,
+  "name_bn": "ছোট বাহিরবাগ রেলওয়ে স্টেশন",
+  "name_en": "Chhoto Bahirabagh railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 213,
+  "name_bn": "খাটরা রেলওয়ে স্টেশন",
+  "name_en": "Khatra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   24
+  ],
+  "upazila_ids": [
+   376
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 214,
+  "name_bn": "পদ্মা রেলওয়ে স্টেশন",
+  "name_en": "Padma railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   26
+  ],
+  "upazila_ids": [
+   202
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 215,
+  "name_bn": "শিবচর রেলওয়ে স্টেশন",
+  "name_en": "Shibchar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   26
+  ],
+  "upazila_ids": [
+   202
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 216,
+  "name_bn": "কমলাপুর রেলওয়ে স্টেশন",
+  "name_en": "Kamalapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 217,
+  "name_bn": "কেরানীগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Keraniganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [
+   57
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 218,
+  "name_bn": "গেন্ডারিয়া রেলওয়ে স্টেশন",
+  "name_en": "Gandaria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 219,
+  "name_bn": "ঢাকা ক্যান্টনমেন্ট রেলওয়ে স্টেশন",
+  "name_en": "Dhaka Cantonment railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 220,
+  "name_bn": "ঢাকা বিমানবন্দর রেলওয়ে স্টেশন",
+  "name_en": "Airport railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 221,
+  "name_bn": "তেজগাঁও রেলওয়ে স্টেশন",
+  "name_en": "Tejgaon railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 222,
+  "name_bn": "বনানী রেলওয়ে স্টেশন",
+  "name_en": "Banani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 223,
+  "name_bn": "শ্যামপুর বড়ইতলা রেলওয়ে স্টেশন",
+  "name_en": "Shyampur Baraitala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 224,
+  "name_bn": "নিমতলা রেলওয়ে স্টেশন",
+  "name_en": "Nimtala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [
+   209
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 225,
+  "name_bn": "মাওয়া রেলওয়ে স্টেশন",
+  "name_en": "Mawa railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [
+   18
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 226,
+  "name_bn": "শ্রীনগর রেলওয়ে স্টেশন",
+  "name_en": "Sreenagar railway station, Munshiganj",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [
+   210
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 227,
+  "name_bn": "চাষাঢ়া রেলওয়ে স্টেশন",
+  "name_en": "Chashara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [
+   385
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 228,
+  "name_bn": "নারায়ণগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Narayanganj rail station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 229,
+  "name_bn": "পাগলা রেলওয়ে স্টেশন",
+  "name_en": "Pagla railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [
+   385
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 230,
+  "name_bn": "ফতুল্লা রেলওয়ে স্টেশন",
+  "name_en": "Fatulla railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [
+   385
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 231,
+  "name_bn": "আড়িখোলা রেলওয়ে স্টেশন",
+  "name_en": "Arikhola Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   187
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 232,
+  "name_bn": "ইজ্জতপুর রেলওয়ে স্টেশন",
+  "name_en": "Ijjotpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   188
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 233,
+  "name_bn": "কাওরাইদ রেলওয়ে স্টেশন",
+  "name_en": "Kaoraid railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   188
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 234,
+  "name_bn": "জয়দেবপুর জংশন রেলওয়ে স্টেশন",
+  "name_en": "Joydebpur Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   185
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 235,
+  "name_bn": "টঙ্গী জংশন রেলওয়ে স্টেশন",
+  "name_en": "Tongi Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 236,
+  "name_bn": "ধীরাশ্রম রেলওয়ে স্টেশন",
+  "name_en": "Dhirashram railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 237,
+  "name_bn": "পুবাইল রেলওয়ে স্টেশন",
+  "name_en": "Pubail railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 238,
+  "name_bn": "কালিয়াকৈর হাই–টেক সিটি রেলওয়ে স্টেশন",
+  "name_en": "Kaliakair railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   186
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 239,
+  "name_bn": "ভাওয়াল গাজীপুর রেলওয়ে স্টেশন",
+  "name_en": "Bhawal Gazipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   185
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 240,
+  "name_bn": "মৌচাক রেলওয়ে স্টেশন",
+  "name_en": "Mauchak railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 241,
+  "name_bn": "রাজেন্দ্রপুর রেলওয়ে স্টেশন",
+  "name_en": "Rajendrapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   188
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 242,
+  "name_bn": "শ্রীপুর রেলওয়ে স্টেশন",
+  "name_en": "Sripur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   188
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 243,
+  "name_bn": "সাত খামাইর রেলওয়ে স্টেশন",
+  "name_en": "Satkhamair railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   188
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 244,
+  "name_bn": "আমিরগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Amirganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 245,
+  "name_bn": "খানাবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Khanabari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 246,
+  "name_bn": "ঘোড়াশাল ফ্ল্যাগ রেলওয়ে স্টেশন",
+  "name_en": "Ghorashal Flag railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   20
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 247,
+  "name_bn": "ঘোড়াশাল রেলওয়ে স্টেশন",
+  "name_en": "Ghorashal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   20
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 248,
+  "name_bn": "জিনারদী রেলওয়ে স্টেশন",
+  "name_en": "Jinardi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   20
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 249,
+  "name_bn": "দৌলতকান্দি রেলওয়ে স্টেশন",
+  "name_en": "Daulatkandi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 250,
+  "name_bn": "নরসিংদী রেলওয়ে স্টেশন",
+  "name_en": "Narsingdi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   386
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 251,
+  "name_bn": "মেথিকান্দা রেলওয়ে স্টেশন",
+  "name_en": "Methikanda railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 252,
+  "name_bn": "শ্রীনিধি রেলওয়ে স্টেশন",
+  "name_en": "Srinidhi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 253,
+  "name_bn": "হাটুভাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Hatubhanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [
+   21
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 254,
+  "name_bn": "করটিয়া রেলওয়ে স্টেশন",
+  "name_en": "Korotia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 255,
+  "name_bn": "টাঙ্গাইল রেলওয়ে স্টেশন",
+  "name_en": "Tangail railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [
+   371
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 256,
+  "name_bn": "ইব্রাহিমাবাদ রেলওয়ে স্টেশন",
+  "name_en": "Ibrahimabad Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [
+   151
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 257,
+  "name_bn": "ভূঞাপুর রেলওয়ে স্টেশন",
+  "name_en": "Bhuiyapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [
+   151
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 258,
+  "name_bn": "মহেড়া রেলওয়ে স্টেশন",
+  "name_en": "Mohera railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 259,
+  "name_bn": "মির্জাপুর রেলওয়ে স্টেশন",
+  "name_en": "Mirzapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [
+   12
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 260,
+  "name_bn": "হেমনগর রেলওয়ে স্টেশন",
+  "name_en": "Hemnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 261,
+  "name_bn": "কালিকাপ্রসাদ রেলওয়ে স্টেশন",
+  "name_en": "Kalikaproshad Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   193
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 262,
+  "name_bn": "কিশোরগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Kishoreganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 263,
+  "name_bn": "কুলিয়ারচর রেলওয়ে স্টেশন",
+  "name_en": "Kuliarchar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   378
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 264,
+  "name_bn": "গচিহাটা রেলওয়ে স্টেশন",
+  "name_en": "Gachihata railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   197
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 265,
+  "name_bn": "ছয়সূতি রেলওয়ে স্টেশন",
+  "name_en": "Choyshuti Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   378
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 266,
+  "name_bn": "নীলগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Nilganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   377
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 267,
+  "name_bn": "বাজিতপুর রেলওয়ে স্টেশন",
+  "name_en": "Bajitpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   192
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 268,
+  "name_bn": "ভৈরব বাজার জংশন রেলওয়ে স্টেশন",
+  "name_en": "Bhairab Bazar Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   193
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 269,
+  "name_bn": "মানিকখালী রেলওয়ে স্টেশন",
+  "name_en": "Manikkhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   197
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 270,
+  "name_bn": "যশোদলপুর রেলওয়ে স্টেশন",
+  "name_en": "Joshodolpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   377
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 271,
+  "name_bn": "সরারচর রেলওয়ে স্টেশন",
+  "name_en": "Sararchar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   192
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 272,
+  "name_bn": "হালিমপুর মকসুদ রেলওয়ে স্টেশন",
+  "name_en": "Halimpur-Maksud railway station",
+  "type": "railway_station",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   25
+  ],
+  "upazila_ids": [
+   192
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 273,
+  "name_bn": "ইসলামপুর বাজার রেলওয়ে স্টেশন",
+  "name_en": "Islampurbazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   167
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 274,
+  "name_bn": "জগন্নাথগঞ্জ বাজার রেলওয়ে স্টেশন",
+  "name_en": "Jagannathganj bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 275,
+  "name_bn": "কেন্দুয়া বাজার রেলওয়ে স্টেশন",
+  "name_en": "Kendua Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 276,
+  "name_bn": "জগন্নাথগঞ্জ ঘাট রেলওয়ে স্টেশন",
+  "name_en": "Jagannathganj Ghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   171
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 277,
+  "name_bn": "জাফরশাহী রেলওয়ে স্টেশন",
+  "name_en": "Jaforshahi Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 278,
+  "name_bn": "জামালপুর কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Jamalpur Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 279,
+  "name_bn": "জামালপুর টাউন জংশন রেলওয়ে স্টেশন",
+  "name_en": "Jamalpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 280,
+  "name_bn": "তারাকান্দি রেলওয়ে স্টেশন",
+  "name_en": "Tarakandi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 281,
+  "name_bn": "দুরমুঠ রেলওয়ে স্টেশন",
+  "name_en": "Durmut railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   170
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 282,
+  "name_bn": "দেওয়ানগঞ্জ বাজার রেলওয়ে স্টেশন",
+  "name_en": "Dewanganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   166
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 283,
+  "name_bn": "নরুন্দি রেলওয়ে স্টেশন",
+  "name_en": "Narundi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   168
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 284,
+  "name_bn": "নান্দিনা রেলওয়ে স্টেশন",
+  "name_en": "Nandina railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 285,
+  "name_bn": "পিয়ারপুর রেলওয়ে স্টেশন",
+  "name_en": "Piyarpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   168
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 286,
+  "name_bn": "বয়ড়া রেলওয়ে স্টেশন",
+  "name_en": "Boira railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   171
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 287,
+  "name_bn": "বাউসী রেলওয়ে স্টেশন",
+  "name_en": "Bausi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 288,
+  "name_bn": "বাহাদুরাবাদ ঘাট রেলওয়ে স্টেশন",
+  "name_en": "Bahadurabad Ghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   166
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 289,
+  "name_bn": "মেলান্দহ বাজার রেলওয়ে স্টেশন",
+  "name_en": "Melandaha Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   170
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 290,
+  "name_bn": "মোশারফগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Mosharofganj Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   167
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 291,
+  "name_bn": "শহীদ নগর রেলওয়ে স্টেশন",
+  "name_en": "Shahid nagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 292,
+  "name_bn": "সরিষাবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Sarishabari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   171
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 293,
+  "name_bn": "অতিতপুর রেলওয়ে স্টেশন",
+  "name_en": "Otitpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   318
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 294,
+  "name_bn": "চল্লিশানগর রেলওয়ে স্টেশন",
+  "name_en": "Challisha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   323
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 295,
+  "name_bn": "জারিয়া ঝাঞ্জাইল রেলওয়ে স্টেশন",
+  "name_en": "Jaria Jhanjail railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   324
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 296,
+  "name_bn": "জালশুকা রেলওয়ে স্টেশন",
+  "name_en": "Jalsuka railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   324
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 297,
+  "name_bn": "ঠাকুরকোণা রেলওয়ে স্টেশন",
+  "name_en": "Thakurakona railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   323
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 298,
+  "name_bn": "নেত্রকোণা কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Netrokona Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   323
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 299,
+  "name_bn": "নেত্রকোণা রেলওয়ে স্টেশন",
+  "name_en": "Netrokona railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   323
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 300,
+  "name_bn": "পূর্বধলা রেলওয়ে স্টেশন",
+  "name_en": "Purbadhala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   324
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 301,
+  "name_bn": "বাংলা রেলওয়ে স্টেশন",
+  "name_en": "Bangla Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   323
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 302,
+  "name_bn": "বারহাট্টা রেলওয়ে স্টেশন",
+  "name_en": "Barhatta Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   318
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 303,
+  "name_bn": "মোহনগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Mohanganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   37
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 304,
+  "name_bn": "হিরণপুর রেলওয়ে স্টেশন",
+  "name_en": "Hironpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [
+   324
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 305,
+  "name_bn": "আউলিয়ানগর রেলওয়ে স্টেশন",
+  "name_en": "Aulianagar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   98
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 306,
+  "name_bn": "আঠারবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Atharabari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   94
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 307,
+  "name_bn": "আহমদবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Ahammadbari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   98
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 308,
+  "name_bn": "ঈশ্বরগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Ishwarganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   94
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 309,
+  "name_bn": "কৃষি বিশ্ববিদ্যালয় রেলওয়ে স্টেশন",
+  "name_en": "Agriculture University Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 310,
+  "name_bn": "গফরগাঁও রেলওয়ে স্টেশন",
+  "name_en": "Gafargaon railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   92
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 311,
+  "name_bn": "গৌরীপুর জংশন রেলওয়ে স্টেশন",
+  "name_en": "Gauripur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   9
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 312,
+  "name_bn": "ধলা রেলওয়ে স্টেশন",
+  "name_en": "Dhola Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   98
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 313,
+  "name_bn": "নান্দাইল রোড রেলওয়ে স্টেশন",
+  "name_en": "Nandail Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   96
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 314,
+  "name_bn": "নিমতলী বাজার রেলওয়ে স্টেশন",
+  "name_en": "Nimtali Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 315,
+  "name_bn": "ফাতেমানগর রেলওয়ে স্টেশন",
+  "name_en": "Fatemanagar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   98
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 316,
+  "name_bn": "বাইগনবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Baigonbari Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 317,
+  "name_bn": "বিদ্যাগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Biddyaganj Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 318,
+  "name_bn": "বিষকা রেলওয়ে স্টেশন",
+  "name_en": "Biska railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   485
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 319,
+  "name_bn": "বোকাইনগর রেলওয়ে স্টেশন",
+  "name_en": "Bokainagar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   9
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 320,
+  "name_bn": "ময়মনসিংহ জংশন রেলওয়ে স্টেশন",
+  "name_en": "Mymensingh Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 321,
+  "name_bn": "ময়মনসিংহ রোড রেলওয়ে স্টেশন",
+  "name_en": "Mymensingh Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 322,
+  "name_bn": "মশাখালী রেলওয়ে স্টেশন",
+  "name_en": "Mashakhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   92
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 323,
+  "name_bn": "মশিউরনগর রেলওয়ে স্টেশন",
+  "name_en": "Moshiurnagar Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 324,
+  "name_bn": "মুসুলী রেলওয়ে স্টেশন",
+  "name_en": "Mushuli Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   96
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 325,
+  "name_bn": "শম্ভুগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Shambuganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 326,
+  "name_bn": "শ্যামগঞ্জ জংশন রেলওয়ে স্টেশন",
+  "name_en": "Shamganj Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   9
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 327,
+  "name_bn": "সুতিয়াখালী রেলওয়ে স্টেশন",
+  "name_en": "Shutiyakhali Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   365
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 328,
+  "name_bn": "সোহাগী রেলওয়ে স্টেশন",
+  "name_en": "Shohagi Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   94
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 329,
+  "name_bn": "চিলাহাটি রেলওয়ে স্টেশন",
+  "name_en": "Chilahati railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 330,
+  "name_bn": "মির্জাগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Mirzaganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [
+   435
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 331,
+  "name_bn": "ডোমার রেলওয়ে স্টেশন",
+  "name_en": "Domar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [
+   435
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 332,
+  "name_bn": "তরণীবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Toronibari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 333,
+  "name_bn": "নীলফামারী রেলওয়ে স্টেশন",
+  "name_en": "Nilphamari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 334,
+  "name_bn": "নীলফামারী কলেজ রেলওয়ে স্টেশন",
+  "name_en": "Nilphamari College railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 335,
+  "name_bn": "দারোয়ানী রেলওয়ে স্টেশন",
+  "name_en": "Darwani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 336,
+  "name_bn": "খয়রাতনগর রেলওয়ে স্টেশন",
+  "name_en": "Khayratnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 337,
+  "name_bn": "সৈয়দপুর রেলওয়ে স্টেশন",
+  "name_en": "Syedpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [
+   34
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 338,
+  "name_bn": "উলিপুর রেলওয়ে স্টেশন",
+  "name_en": "Ulipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [
+   432
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 339,
+  "name_bn": "কুড়িগ্রাম রেলওয়ে স্টেশন",
+  "name_en": "Kurigram railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 340,
+  "name_bn": "টগরাই হাট রেলওয়ে স্টেশন",
+  "name_en": "Tograihat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 341,
+  "name_bn": "পাঁচপীর রেলওয়ে স্টেশন",
+  "name_en": "Pachpir railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 342,
+  "name_bn": "বালাবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Balabari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 343,
+  "name_bn": "রমনা বাজার রেলওয়ে স্টেশন",
+  "name_en": "Ramna Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [
+   300
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 344,
+  "name_bn": "রাজারহাট রেলওয়ে স্টেশন",
+  "name_en": "Rajarhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [
+   302
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 345,
+  "name_bn": "সিঙ্গের ডাবরি হাট রেলওয়ে স্টেশন",
+  "name_en": "Singardabarihat Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 346,
+  "name_bn": "আনন্দবাজার রেলওয়ে স্টেশন",
+  "name_en": "Anondobazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 347,
+  "name_bn": "কাঞ্চিপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Kanchipara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 348,
+  "name_bn": "কামারপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Kamarpara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 349,
+  "name_bn": "কুপতলা রেলওয়ে স্টেশন",
+  "name_en": "Kuptala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 350,
+  "name_bn": "গাইবান্ধা রেলওয়ে স্টেশন",
+  "name_en": "Gaibandha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 351,
+  "name_bn": "তিস্তামুখঘাট রেলওয়ে স্টেশন",
+  "name_en": "Tistamukhghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 352,
+  "name_bn": "ত্রিমোহনী রেলওয়ে স্টেশন",
+  "name_en": "Trimohoni Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 353,
+  "name_bn": "নলডাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Naldanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 354,
+  "name_bn": "ফুলছড়ি রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [
+   425
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 355,
+  "name_bn": "বাদিয়াখালী রেলওয়ে স্টেশন",
+  "name_en": "Badiakhali Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 356,
+  "name_bn": "বামনডাঙ্গা রেলওয়ে স্টেশন",
+  "name_en": "Bamandanga railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 357,
+  "name_bn": "বালাসিঘাট রেলওয়ে স্টেশন",
+  "name_en": "Balashi Ghat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 358,
+  "name_bn": "বোনারপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Bonarpara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 359,
+  "name_bn": "ভরতখালী রেলওয়ে স্টেশন",
+  "name_en": "Bharotkhali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 360,
+  "name_bn": "মহিমাগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Mahimaganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 361,
+  "name_bn": "শালমারা হল্ট রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 362,
+  "name_bn": "হাসানগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Hasanganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   53
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 363,
+  "name_bn": "আখানগর রেলওয়ে স্টেশন",
+  "name_en": "Akhanagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 364,
+  "name_bn": "ঠাকুরগাঁও রোড রেলওয়ে স্টেশন",
+  "name_en": "Thakurgaon Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 365,
+  "name_bn": "পীরগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Pirganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [
+   315
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 366,
+  "name_bn": "ভোমরাদহ রেলওয়ে স্টেশন",
+  "name_en": "Bhomradaha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 367,
+  "name_bn": "রুহিয়া রেলওয়ে স্টেশন",
+  "name_en": "Ruhia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [
+   502
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 368,
+  "name_bn": "শিবগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Shibganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 369,
+  "name_bn": "কাউগাঁ রেলওয়ে স্টেশন",
+  "name_en": "Kaugao railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   360
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 370,
+  "name_bn": "কাঞ্চন জংশন রেলওয়ে স্টেশন",
+  "name_en": "Kanchan Junction Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   8
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 371,
+  "name_bn": "খোলাহাটি রেলওয়ে স্টেশন",
+  "name_en": "Kholahati railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   88
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 372,
+  "name_bn": "চিরিরবন্দর রেলওয়ে স্টেশন",
+  "name_en": "Chirirbandar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   360
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 373,
+  "name_bn": "ডাঙ্গাপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Dangapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 374,
+  "name_bn": "দিনাজপুর রেলওয়ে স্টেশন",
+  "name_en": "Dinajpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   8
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 375,
+  "name_bn": "পার্বতীপুর জংশন রেলওয়ে স্টেশন",
+  "name_en": "Parbatipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   88
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 376,
+  "name_bn": "ফুলবাড়ী রেলওয়ে স্টেশন",
+  "name_en": "Phulbari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   361
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 377,
+  "name_bn": "বাজনাহার রেলওয়ে স্টেশন",
+  "name_en": "Bajnahar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   358
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 378,
+  "name_bn": "বিরল রেলওয়ে স্টেশন",
+  "name_en": "Biral railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   358
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 379,
+  "name_bn": "বিরামপুর রেলওয়ে স্টেশন",
+  "name_en": "Birampur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   84
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 380,
+  "name_bn": "বেলাইচন্ডি রেলওয়ে স্টেশন",
+  "name_en": "Belaichandi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 381,
+  "name_bn": "ভবানীপুর রেলওয়ে স্টেশন",
+  "name_en": "Bhowanipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   88
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 382,
+  "name_bn": "মঙ্গলপুর রেলওয়ে স্টেশন",
+  "name_en": "Mangolpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   8
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 383,
+  "name_bn": "মন্মথপুর রেলওয়ে স্টেশন",
+  "name_en": "Monmothpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   88
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 384,
+  "name_bn": "মোল্লাপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Mollapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 385,
+  "name_bn": "সুলতানপুর স্কুল রেলওয়ে স্টেশন",
+  "name_en": "Sultanpur School railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 386,
+  "name_bn": "সেতাবগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Setabgonj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   359
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 387,
+  "name_bn": "হিলি রেলওয়ে স্টেশন",
+  "name_en": "Hili Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   363
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 388,
+  "name_bn": "কিসমত রেলওয়ে স্টেশন",
+  "name_en": "Qismat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [
+   310
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 389,
+  "name_bn": "নয়নিবুরুজ রেলওয়ে স্টেশন",
+  "name_en": "Nayaniburuz railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [
+   437
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 390,
+  "name_bn": "পঞ্চগড় রেলওয়ে স্টেশন",
+  "name_en": "Panchagarh railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 391,
+  "name_bn": "জগদল রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 392,
+  "name_bn": "ভজনপুর রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 393,
+  "name_bn": "তেঁতুলিয়া রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [
+   312
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 394,
+  "name_bn": "তিরনইহাট রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 395,
+  "name_bn": "অন্নদানগর রেলওয়ে স্টেশন",
+  "name_en": "Annadanagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 396,
+  "name_bn": "আওলিয়াগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Awliaganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 397,
+  "name_bn": "কাউনিয়া জংশন রেলওয়ে স্টেশন",
+  "name_en": "Kaunia Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [
+   53
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 398,
+  "name_bn": "চৌধুরাণী রেলওয়ে স্টেশন",
+  "name_en": "Chowdhurani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 399,
+  "name_bn": "পীরগাছা রেলওয়ে স্টেশন",
+  "name_en": "Pirgacha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [
+   54
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 400,
+  "name_bn": "বদরগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Badarganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [
+   52
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 401,
+  "name_bn": "মীরবাগ রেলওয়ে স্টেশন",
+  "name_en": "Mirbagh Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 402,
+  "name_bn": "রংপুর রেলওয়ে স্টেশন",
+  "name_en": "Rangpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 403,
+  "name_bn": "শ্যামপুর রেলওয়ে স্টেশন",
+  "name_en": "Shyampur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 404,
+  "name_bn": "আদিতমারী রেলওয়ে স্টেশন",
+  "name_en": "Aditmari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   304
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 405,
+  "name_bn": "আলাউদ্দিননগর রেলওয়ে স্টেশন",
+  "name_en": "Alauddinnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 406,
+  "name_bn": "কাকিনা রেলওয়ে স্টেশন",
+  "name_en": "Kakina railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 407,
+  "name_bn": "তিস্তা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Tista Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 408,
+  "name_bn": "তুষভাণ্ডার রেলওয়ে স্টেশন",
+  "name_en": "Tushbhandar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 409,
+  "name_bn": "নামুরিরহাট রেলওয়ে স্টেশন",
+  "name_en": "Namurirhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   304
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 410,
+  "name_bn": "পাটগ্রাম রেলওয়ে স্টেশন",
+  "name_en": "Patgram railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   434
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 411,
+  "name_bn": "বড়খাতা রেলওয়ে স্টেশন",
+  "name_en": "Barakhata railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 412,
+  "name_bn": "বাউরা রেলওয়ে স্টেশন",
+  "name_en": "Baura railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 413,
+  "name_bn": "বুড়িমারী রেলওয়ে স্টেশন",
+  "name_en": "Burimari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   433
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 414,
+  "name_bn": "ভোটমারি রেলওয়ে স্টেশন",
+  "name_en": "Bhotemari railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 415,
+  "name_bn": "মহেন্দ্রনগর রেলওয়ে স্টেশন",
+  "name_en": "Mahendranagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 416,
+  "name_bn": "রইসবাগ রেলওয়ে স্টেশন",
+  "name_en": "Roishbag Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 417,
+  "name_bn": "লালমনিরহাট রেলওয়ে স্টেশন",
+  "name_en": "Lalmonirhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 418,
+  "name_bn": "শহীদ বোরহাননগর রেলওয়ে স্টেশন",
+  "name_en": "Shahid Borhan Nagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 419,
+  "name_bn": "হাতীবান্ধা রেলওয়ে স্টেশন",
+  "name_en": "Hatibandha Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   305
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 420,
+  "name_bn": "আমনুরা জংশন রেলওয়ে স্টেশন",
+  "name_en": "Amanura railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 421,
+  "name_bn": "আমনুরা বাইপাস রেলওয়ে স্টেশন",
+  "name_en": "Amnura bypass railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 422,
+  "name_bn": "গোলাবাড়ী রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 423,
+  "name_bn": "চাঁপাইনবাবগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Chapai Nawabganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 424,
+  "name_bn": "নাচোল রেলওয়ে স্টেশন",
+  "name_en": "Nachole railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [
+   412
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 425,
+  "name_bn": "নিজামপুর রেলওয়ে স্টেশন",
+  "name_en": "Nizampur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 426,
+  "name_bn": "রহনপুর রেলওয়ে স্টেশন",
+  "name_en": "Rohanpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 427,
+  "name_bn": "আক্কেলপুর রেলওয়ে স্টেশন",
+  "name_en": "Akkelpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [
+   268
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 428,
+  "name_bn": "জয়পুরহাট রেলওয়ে স্টেশন",
+  "name_en": "Joypurhat Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 429,
+  "name_bn": "জাফরপুর রেলওয়ে স্টেশন",
+  "name_en": "Jafarpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [
+   268
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 430,
+  "name_bn": "জামালগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Jamalganj Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 431,
+  "name_bn": "পাঁচবিবি রেলওয়ে স্টেশন",
+  "name_en": "Panchbibi Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [
+   27
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 432,
+  "name_bn": "বাগজানা রেলওয়ে স্টেশন",
+  "name_en": "Bagjana Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   45
+  ],
+  "upazila_ids": [
+   27
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 433,
+  "name_bn": "আত্রাই রেলওয়ে স্টেশন",
+  "name_en": "Atrai railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   270
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 434,
+  "name_bn": "আহসানগঞ্জ রেলওয়ে স্টেশন",
+  "name_en": "Ahsanganj railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   270
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 435,
+  "name_bn": "রাণীনগর রেলওয়ে স্টেশন",
+  "name_en": "Raninagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   275
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 436,
+  "name_bn": "সাহাগোলা রেলওয়ে স্টেশন",
+  "name_en": "Shahagola railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 437,
+  "name_bn": "আজিমনগর রেলওয়ে স্টেশন",
+  "name_en": "Azimnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   278
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 438,
+  "name_bn": "আব্দুলপুর জংশন রেলওয়ে স্টেশন",
+  "name_en": "Abdulpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   278
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 439,
+  "name_bn": "ইয়াছিনপুর রেলওয়ে স্টেশন",
+  "name_en": "Yeasinpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   408
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 440,
+  "name_bn": "ঈশ্বরদী বাইপাস রেলওয়ে স্টেশন",
+  "name_en": "Ishwardi Bypass railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   278
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 441,
+  "name_bn": "নলডাঙ্গার হাট রেলওয়ে স্টেশন",
+  "name_en": "Naldanga Hat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 442,
+  "name_bn": "নাটোর রেলওয়ে স্টেশন",
+  "name_en": "Natore railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 443,
+  "name_bn": "বাসুদেবপুর রেলওয়ে স্টেশন",
+  "name_en": "Basudebpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 444,
+  "name_bn": "মাঝগ্রাম জংশন রেলওয়ে স্টেশন",
+  "name_en": "Majhgram Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   278
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 445,
+  "name_bn": "মাধনগর রেলওয়ে স্টেশন",
+  "name_en": "Madhnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 446,
+  "name_bn": "মালঞ্চি রেলওয়ে স্টেশন",
+  "name_en": "Malanchi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [
+   408
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 447,
+  "name_bn": "লোকমানপুর রেলওয়ে স্টেশন",
+  "name_en": "Lokmanpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   47
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 448,
+  "name_bn": "ঈশ্বরদী জংশন রেলওয়ে স্টেশন",
+  "name_en": "Iswardi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [
+   136
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 449,
+  "name_bn": "কাশিনাথপুর রেলওয়ে স্টেশন",
+  "name_en": "Kashinathapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 450,
+  "name_bn": "গফুরাবাদ রেলওয়ে স্টেশন",
+  "name_en": "Gafurabad railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 451,
+  "name_bn": "গুয়াখড়া রেলওয়ে স্টেশন",
+  "name_en": "Guakhara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [
+   11
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 452,
+  "name_bn": "চাটমোহর রেলওয়ে স্টেশন",
+  "name_en": "Chatmahar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [
+   11
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 453,
+  "name_bn": "চিনাখড়া রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 454,
+  "name_bn": "টেবুনিয়া রেলওয়ে স্টেশন",
+  "name_en": "Tebunia railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 455,
+  "name_bn": "ঢালারচর রেলওয়ে স্টেশন",
+  "name_en": "Dhalarchar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 456,
+  "name_bn": "তাঁতিবন্দ রেলওয়ে স্টেশন",
+  "name_en": "Tatibondo railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 457,
+  "name_bn": "দাশুড়িয়া রেলওয়ে স্টেশন",
+  "name_en": "Dashuria railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 458,
+  "name_bn": "দিলপাশার রেলওয়ে স্টেশন",
+  "name_en": "Dilpashar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 459,
+  "name_bn": "দুবলিয়া রেলওয়ে স্টেশন",
+  "name_en": "Dublia Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 460,
+  "name_bn": "পাকশী রেলওয়ে স্টেশন",
+  "name_en": "Pakshi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 461,
+  "name_bn": "পাবনা রেলওয়ে স্টেশন",
+  "name_en": "Pabna railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 462,
+  "name_bn": "বড়ালব্রীজ রেলওয়ে স্টেশন",
+  "name_en": "Baral Bridge railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 463,
+  "name_bn": "বাঁধেরহাট রেলওয়ে স্টেশন",
+  "name_en": "Badher hat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 464,
+  "name_bn": "ভাঙ্গুড়া রেলওয়ে স্টেশন",
+  "name_en": "Bhangura Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [
+   3
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 465,
+  "name_bn": "মুলাডুলি রেলওয়ে স্টেশন",
+  "name_en": "Muladuli railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [
+   136
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 466,
+  "name_bn": "রুপপুর রেলওয়ে স্টেশন",
+  "name_en": "Rooppur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "শুরু হতে যাচ্ছে"
+ },
+ {
+  "id": 467,
+  "name_bn": "রাঘবপুর রেলওয়ে স্টেশন",
+  "name_en": "Raghobpur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 468,
+  "name_bn": "শরৎনগর রেলওয়ে স্টেশন",
+  "name_en": "Sharatnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 469,
+  "name_bn": "আদমদিঘী রেলওয়ে স্টেশন",
+  "name_en": "Adamdighi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   123
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 470,
+  "name_bn": "আলতাফনগর রেলওয়ে স্টেশন",
+  "name_en": "Altafnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 471,
+  "name_bn": "কাহালু রেলওয়ে স্টেশন",
+  "name_en": "Kahalu railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   128
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 472,
+  "name_bn": "গাবতলী রেলওয়ে স্টেশন",
+  "name_en": "Gabtali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   127
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 473,
+  "name_bn": "ছাতিয়ান গ্রাম রেলওয়ে স্টেশন",
+  "name_en": "Chatiyangram railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 474,
+  "name_bn": "তালোড়া রেলওয়ে স্টেশন",
+  "name_en": "Talora railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 475,
+  "name_bn": "নসরতপুর রেলওয়ে স্টেশন",
+  "name_en": "Nasratpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 476,
+  "name_bn": "পাঁচপীর মাজার রেলওয়ে স্টেশন",
+  "name_en": "Pachpir mazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 477,
+  "name_bn": "বগুড়া রেলওয়ে স্টেশন",
+  "name_en": "Bogra railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 478,
+  "name_bn": "ভেলুরপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Velurpara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 479,
+  "name_bn": "সান্তাহার গুডস রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 480,
+  "name_bn": "সান্তাহার জংশন রেলওয়ে স্টেশন",
+  "name_en": "Santahar Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   123
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 481,
+  "name_bn": "সুখানপুকুর রেলওয়ে স্টেশন",
+  "name_en": "Sukhanpukur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 482,
+  "name_bn": "সৈয়দ আহমেদ কলেজ রেলওয়ে স্টেশন",
+  "name_en": "Syed Ahmed College Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 483,
+  "name_bn": "সোনাতলা রেলওয়ে স্টেশন",
+  "name_en": "Sonatola railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   368
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 484,
+  "name_bn": "হেলালিয়ার হাট রেলওয়ে স্টেশন",
+  "name_en": "Helaliarhat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 485,
+  "name_bn": "আড়ানী রেলওয়ে স্টেশন",
+  "name_en": "Arani railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   60
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 486,
+  "name_bn": "কাকনহাট রেলওয়ে স্টেশন",
+  "name_en": "Kakon Haat railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 487,
+  "name_bn": "গোদাগাড়ী ঘাট রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 488,
+  "name_bn": "গোদাগাড়ী রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   351
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 489,
+  "name_bn": "চব্বিশনগর রেলওয়ে স্টেশন",
+  "name_en": "Chobbishnogor Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   351
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 490,
+  "name_bn": "ডিগ্রাম রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 491,
+  "name_bn": "নন্দনগাছি রেলওয়ে স্টেশন",
+  "name_en": "Nandangachi railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   61
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 492,
+  "name_bn": "বেলপুকুর রেলওয়ে স্টেশন",
+  "name_en": "Belpukur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 493,
+  "name_bn": "রাজশাহী কোর্ট রেলওয়ে স্টেশন",
+  "name_en": "Rajshahi Court railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 494,
+  "name_bn": "রাজশাহী বিশ্ববিদ্যালয় রেলওয়ে স্টেশন",
+  "name_en": "Rajshahi University railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 495,
+  "name_bn": "রাজশাহী রেলওয়ে স্টেশন",
+  "name_en": "Rajshahi Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 496,
+  "name_bn": "ললিতনগর রেলওয়ে স্টেশন",
+  "name_en": "Lalitnagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 497,
+  "name_bn": "সরদহ রোড রেলওয়ে স্টেশন",
+  "name_en": "Sardah Road railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   61
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 498,
+  "name_bn": "সিতলাই রেলওয়ে স্টেশন",
+  "name_en": "Sitlai railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 499,
+  "name_bn": "হরিয়ান রেলওয়ে স্টেশন",
+  "name_en": "Harian railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [
+   63
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 500,
+  "name_bn": "বীরকুটশা রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 501,
+  "name_bn": "উল্লাপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Ullapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [
+   283
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 502,
+  "name_bn": "কালিয়া হরিপুর রেলওয়ে স্টেশন",
+  "name_en": "Kalia Horipur Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 503,
+  "name_bn": "জামতৈল জংশন রেলওয়ে স্টেশন",
+  "name_en": "Jamtail railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 504,
+  "name_bn": "সয়দাবাদ রেলওয়ে স্টেশন",
+  "name_en": "Syedabad Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 505,
+  "name_bn": "লাহিড়ী মোহনপুর রেলওয়ে স্টেশন",
+  "name_en": "Lahiri Mohanpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 506,
+  "name_bn": "সদানন্দপুর রেলওয়ে স্টেশন",
+  "name_en": "Shadanandapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 507,
+  "name_bn": "সলপ রেলওয়ে স্টেশন",
+  "name_en": "Salop railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 508,
+  "name_bn": "সিরাজগঞ্জ বাজার রেলওয়ে স্টেশন",
+  "name_en": "Sirajganj Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 509,
+  "name_bn": "সিরাজগঞ্জ রায়পুর রেলওয়ে স্টেশন",
+  "name_en": "Sirajganj Raipur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 510,
+  "name_bn": "সিলেট রেলওয়ে স্টেশন",
+  "name_en": "Sylhet Railway Station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   470
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 511,
+  "name_bn": "মোগলাবাজার রেলওয়ে স্টেশন",
+  "name_en": "Mogla Bazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   470
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 512,
+  "name_bn": "মাইজগাঁও রেলওয়ে স্টেশন",
+  "name_en": "Maijgaon railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   2
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 513,
+  "name_bn": "বরমচাল রেলওয়ে স্টেশন",
+  "name_en": "Baramchal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   456
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 514,
+  "name_bn": "কুলাউড়া জংশন রেলওয়ে স্টেশন",
+  "name_en": "Kulaura Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   456
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 515,
+  "name_bn": "জুড়ী রেলওয়ে স্টেশন",
+  "name_en": "Juri railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   476
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 516,
+  "name_bn": "ধামাই রেলওয়ে স্টেশন",
+  "name_en": "Dhamai railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   476
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 517,
+  "name_bn": "দক্ষিণভাগ রেলওয়ে স্টেশন",
+  "name_en": "Dakshinbhag railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   476
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 518,
+  "name_bn": "কাঁঠালতলী রেলওয়ে স্টেশন",
+  "name_en": "Kathaltali railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 519,
+  "name_bn": "বড়লেখা রেলওয়ে স্টেশন",
+  "name_en": "Barlekha railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 520,
+  "name_bn": "মুড়াউল রেলওয়ে স্টেশন",
+  "name_en": "Muraul railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 521,
+  "name_bn": "শাহবাজপুর রেলওয়ে স্টেশন",
+  "name_en": "Shahbazpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "পুনঃনির্মানধীন"
+ },
+ {
+  "id": 522,
+  "name_bn": "লংলা রেলওয়ে স্টেশন",
+  "name_en": "Langla railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   456
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "আন্তঃনগর চালু নাই"
+ },
+ {
+  "id": 523,
+  "name_bn": "টিলাগাঁও রেলওয়ে স্টেশন",
+  "name_en": "Tilagaon railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   456
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "আন্তঃনগর চালু নাই"
+ },
+ {
+  "id": 524,
+  "name_bn": "মনু রেলওয়ে স্টেশন",
+  "name_en": "Manu railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   456
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "আন্তঃনগর চালু নাই"
+ },
+ {
+  "id": 525,
+  "name_bn": "শমশেরনগর রেলওয়ে স্টেশন",
+  "name_en": "Shamshernagar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   290
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 526,
+  "name_bn": "ভানুগাছ রেলওয়ে স্টেশন",
+  "name_en": "Bhanugach railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   290
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 527,
+  "name_bn": "শ্রীমঙ্গল রেলওয়ে স্টেশন",
+  "name_en": "Sreemangal railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   31
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 528,
+  "name_bn": "সাতগাঁও রেলওয়ে স্টেশন",
+  "name_en": "Satgaon railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   31
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা",
+  "status_note_bn": "আন্তঃনগর চালু নাই"
+ },
+ {
+  "id": 529,
+  "name_bn": "ইটাখোলা রেলওয়ে স্টেশন",
+  "name_en": "Itakhola railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 530,
+  "name_bn": "কাশিমনগর রেলওয়ে স্টেশন",
+  "name_en": null,
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 531,
+  "name_bn": "ছাতিয়াইন রেলওয়ে স্টেশন",
+  "name_en": "Chhatian railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 532,
+  "name_bn": "তেলিয়াপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Teliapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 533,
+  "name_bn": "নোয়াপাড়া রেলওয়ে স্টেশন",
+  "name_en": "Nowapara railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 534,
+  "name_bn": "মনতলা রেলওয়ে স্টেশন",
+  "name_en": "Mantala railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 535,
+  "name_bn": "রশিদপুর রেলওয়ে স্টেশন",
+  "name_en": "Rashidpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   419
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 536,
+  "name_bn": "লস্করপুর রেলওয়ে স্টেশন",
+  "name_en": "Laskarpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   419
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 537,
+  "name_bn": "শাহজিবাজার রেলওয়ে স্টেশন",
+  "name_en": "Shahjibazar railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 538,
+  "name_bn": "শাহপুর রেলওয়ে স্টেশন",
+  "name_en": "Shahapur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 539,
+  "name_bn": "শায়েস্তাগঞ্জ জংশন রেলওয়ে স্টেশন",
+  "name_en": "Shaistaganj Junction railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   491
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 540,
+  "name_bn": "সাটিয়াজুড়ি রেলওয়ে স্টেশন",
+  "name_en": "Satiajuri railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   419
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 541,
+  "name_bn": "সুতাং রেলওয়ে স্টেশন",
+  "name_en": "Sutang railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ },
+ {
+  "id": 542,
+  "name_bn": "হরষপুর রেলওয়ে স্টেশন",
+  "name_en": "Harashpur railway station",
+  "type": "railway_station",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   287
+  ],
+  "source": "bn.wikipedia.org/wiki/বাংলাদেশের_রেলওয়ে_স্টেশনের_তালিকা"
+ }
+]

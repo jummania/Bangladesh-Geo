@@ -1,0 +1,85 @@
+id,name_bn,name_en,type,division_ids,district_ids,upazila_ids,source
+1,চট্টগ্রাম বন্দর,Chattogram Port,sea,2,1,,National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational
+2,মোংলা বন্দর,Mongla Port,sea,4,33,226,National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational
+3,পায়রা বন্দর,Payra Port,sea,5,18,,National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational
+4,মাতারবাড়ি বন্দর,Matarbari Port,sea,2,42,257,"National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; deep-sea port under construction, not yet operational (bn wiki: partially opened, first ship 2023-04-25)"
+5,বেনাপোল স্থলবন্দর,Benapole Land Port,land,4,5,70,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+6,বুড়িমারী স্থলবন্দর,Burimari Land Port,land,7,55,434,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+7,আখাউড়া স্থলবন্দর,Akhaura Land Port,land,2,40,246,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+8,ভোমরা স্থলবন্দর,Bhomra Land Port,land,4,39,398,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+9,তামাবিল স্থলবন্দর,Tamabil Land Port,land,6,6,74,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+10,সোনাহাট স্থলবন্দর,Sonahat Land Port,land,7,54,298,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+11,নাকুগাঁও স্থলবন্দর,Nakugaon Land Port,land,8,60,327,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+12,গোবরাকুড়া-কড়ইতলী স্থলবন্দর,Gobrakura-Koroitali Land Port,land,8,9,93,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+13,বিলোনিয়া স্থলবন্দর,Belonia Land Port,land,2,43,263,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+14,শেওলা স্থলবন্দর,Sheola Land Port,land,6,6,71,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+15,ধানুয়া-কামালপুর স্থলবন্দর,Dhanua-Kamalpur Land Port,land,8,19,165,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)
+16,ভোলাগঞ্জ স্থলবন্দর,Bholaganj Land Port,land,6,6,7,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA) from 2025-12-25 per BLPA Nov 2026 summary
+17,সোনামসজিদ স্থলবন্দর,Sonamasjid Land Port,land,3,48,28,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)
+18,হিলি স্থলবন্দর,Hili Land Port,land,7,8,363,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)
+19,বাংলাবান্ধা স্থলবন্দর,Banglabandha Land Port,land,7,57,312,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)
+20,টেকনাফ স্থলবন্দর,Teknaf Land Port,land,2,42,259,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT); only Myanmar-border land port
+21,বিবিরবাজার স্থলবন্দর,Bibirbazar Land Port,land,2,10,471,Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)
+22,রামগড় স্থলবন্দর,Ramgarh Land Port,land,2,21,176,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, awaiting activation (Economic Review 2025); counted operational in some 2026 lists - uncertain"
+23,বাল্লা স্থলবন্দর,Balla Land Port,land,6,50,285,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared 2016, operations suspended (2025 govt decision)"
+24,বিরল স্থলবন্দর,Birol Land Port,land,7,8,358,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, not operational (rail interchange only)"
+25,দর্শনা স্থলবন্দর,Darshana Land Port,land,4,34,230,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, not operational as land port (rail/customs active)"
+26,চিলাহাটি স্থলবন্দর,Chilahati Land Port,land,7,56,435,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+27,দৌলতগঞ্জ স্থলবন্দর,Daulatganj Land Port,land,4,34,231,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+28,তেগামুখ স্থলবন্দর,Tegamukh Land Port,land,2,22,178,"Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+29,ঢাকা নদীবন্দর,Dhaka River Port,river,1,3,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+30,পানগাঁও বন্দর,Pangaon Port,river,1,3,57,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; inland container terminal (CPA); inclusion in BIWTA declared list uncertain"
+31,বরিশাল নদীবন্দর,Barishal River Port,river,5,11,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+32,নারায়ণগঞ্জ নদীবন্দর,Narayanganj River Port,river,1,29,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+33,চাঁদপুর নদীবন্দর,Chandpur River Port,river,2,41,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+34,খুলনা নদীবন্দর,Khulna River Port,river,4,15,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+35,টঙ্গী নদীবন্দর,Tongi River Port,river,1,23,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+36,পটুয়াখালী নদীবন্দর,Patuakhali River Port,river,5,18,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+37,আশুগঞ্জ-ভৈরববাজার নদীবন্দর,Ashuganj-Bhairab Bazar River Port,river,"1,2","40,25",462,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+38,আরিচা নদীবন্দর,Aricha River Port,river,1,27,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+39,বাঘাবাড়ী নদীবন্দর,Baghabari River Port,river,3,49,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+40,দৌলতদিয়া নদীবন্দর,Daulatdia River Port,river,1,31,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+41,মাওয়া নদীবন্দর,Mawa River Port,river,1,28,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+42,নগরবাড়ী-কাজীরহাট নদীবন্দর,Nagarbari-Kazirhat River Port,river,3,14,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+43,নরসিংদী নদীবন্দর,Narsingdi River Port,river,1,30,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+44,ভোলা নদীবন্দর,Bhola River Port,river,5,62,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+45,মীরকাদিম নদীবন্দর,Mirkadim River Port,river,1,28,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+46,নওয়াপাড়া নদীবন্দর,Noapara River Port,river,4,5,353,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+47,বরগুনা নদীবন্দর,Barguna River Port,river,5,61,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+48,চরজানাজাত নদীবন্দর,Charjanajat River Port,river,1,"26,32",,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; district differs by source (Madaripur/Shariatpur) - both kept"
+49,ছাতক নদীবন্দর,Chhatak River Port,river,6,52,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+50,মেঘনাঘাট নদীবন্দর,Meghnaghat River Port,river,1,29,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+51,কক্সবাজার (কস্তরাঘাট) নদীবন্দর,Cox's Bazar (Kasturaghat) River Port,river,2,42,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+52,ফরিদপুর নদীবন্দর,Faridpur River Port,river,1,7,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+53,ঘোড়াশাল নদীবন্দর,Ghorashal River Port,river,1,30,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+54,শিমুলিয়া নদীবন্দর,Shimulia River Port,river,1,28,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+55,টেকনাফ নদীবন্দর,Teknaf River Port,river,2,42,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+56,টেকেরঘাট নদীবন্দর,Tekerhat River Port,river,6,52,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+57,চিলমারী নদীবন্দর,Chilmari River Port,river,7,54,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+58,মজু চৌধুরীরহাট নদীবন্দর,Moju Chowdhury Hat River Port,river,2,44,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+59,সুনামগঞ্জ নদীবন্দর,Sunamganj River Port,river,6,52,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+60,রূপপুর নদীবন্দর,Ruppur River Port,river,3,14,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+61,মেঘাইঘাট-নাটুয়াপাড়া নদীবন্দর,Meghaighat-Natuapara River Port,river,3,49,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+62,মীরসরাই-রাসমনি নদীবন্দর,Mirsarai-Rasmoni River Port,river,2,1,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+63,বালাগঞ্জ নদীবন্দর,Balaganj River Port,river,6,6,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+64,মংলা-ঘষিয়াখালী নদীবন্দর,Mongla-Ghosiakhali River Port,river,4,33,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+65,রাজশাহী নদীবন্দর,Rajshahi River Port,river,3,4,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+66,নরসিংহপুর (আলুবাজার) নদীবন্দর,Narsingpur (Alubazar) River Port,river,"1,2","32,41",,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; districts from pbinf BIWTA-list transcription only - uncertain"
+67,সুলতানগঞ্জ (গোদাগাড়ী) নদীবন্দর,Sultanganj (Godagari) River Port,river,3,4,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+68,বাঞ্ছারামপুর (কড়ইকান্দি) নদীবন্দর,Bancharampur (Koroikandi) River Port,river,2,40,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+69,নাজিরগঞ্জ নদীবন্দর,Nazirganj River Port,river,3,14,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+70,ধাওয়াপাড়া (জৌকুড়া) নদীবন্দর,Dhawapara (Joukura) River Port,river,1,31,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+71,ইলিশা নদীবন্দর,Ilisha River Port,river,5,62,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+72,রৌমারী-রাজীবপুর নদীবন্দর,Rowmari-Rajibpur River Port,river,7,54,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+73,মোহনগঞ্জ (গাগলাজুর) নদীবন্দর,Mohanganj (Gaglajur) River Port,river,8,59,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+74,বসন্তপুর নদীবন্দর,Basantapur River Port,river,4,39,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+75,গাজীপুর নদীবন্দর,Gazipur River Port,river,1,23,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+76,কোম্পানীগঞ্জ-সোনাগাজী নদীবন্দর,Companiganj-Sonagazi River Port,river,2,"12,43",,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+77,গোসাইরহাট-পট্টি নদীবন্দর,Gosairhat-Patti River Port,river,1,32,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+78,চরফ্যাশন (বেতুয়া) নদীবন্দর,Char Fasson (Betua) River Port,river,5,62,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+79,দাউদকান্দি-বাউশিয়া নদীবন্দর,Daudkandi-Baushia River Port,river,"1,2","10,28",,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+80,ভোলাগঞ্জ নদীবন্দর,Bholaganj River Port,river,6,6,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+81,সন্দ্বীপ নদীবন্দর,Sandwip River Port,river,2,1,,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+82,হাতিয়া উপকূলীয় নদীবন্দর,Hatiya Coastal River Port,river,2,12,121,"bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; bn list names it Chairman Ghat; declared coastal river port 2025 (Channel i), Nalchira ghat"
+83,সারিয়াকান্দি নদীবন্দর,Sariakandi River Port,river,3,13,130,SRO 8 Jul 2026 (bdnews24/TBS); total river ports 56
+84,ধুনট নদীবন্দর,Dhunat River Port,river,3,13,125,SRO 8 Jul 2026 (bdnews24/TBS); total river ports 56

@@ -1,0 +1,1542 @@
+[
+ {
+  "id": 1,
+  "railway_station_id": 1,
+  "upazila_id": 147
+ },
+ {
+  "id": 2,
+  "railway_station_id": 4,
+  "upazila_id": 4
+ },
+ {
+  "id": 3,
+  "railway_station_id": 7,
+  "upazila_id": 149
+ },
+ {
+  "id": 4,
+  "railway_station_id": 9,
+  "upazila_id": 149
+ },
+ {
+  "id": 5,
+  "railway_station_id": 10,
+  "upazila_id": 149
+ },
+ {
+  "id": 6,
+  "railway_station_id": 16,
+  "upazila_id": 142
+ },
+ {
+  "id": 7,
+  "railway_station_id": 20,
+  "upazila_id": 23
+ },
+ {
+  "id": 8,
+  "railway_station_id": 26,
+  "upazila_id": 230
+ },
+ {
+  "id": 9,
+  "railway_station_id": 27,
+  "upazila_id": 230
+ },
+ {
+  "id": 10,
+  "railway_station_id": 30,
+  "upazila_id": 234
+ },
+ {
+  "id": 11,
+  "railway_station_id": 41,
+  "upazila_id": 397
+ },
+ {
+  "id": 12,
+  "railway_station_id": 42,
+  "upazila_id": 396
+ },
+ {
+  "id": 13,
+  "railway_station_id": 47,
+  "upazila_id": 226
+ },
+ {
+  "id": 14,
+  "railway_station_id": 50,
+  "upazila_id": 65
+ },
+ {
+  "id": 15,
+  "railway_station_id": 51,
+  "upazila_id": 67
+ },
+ {
+  "id": 16,
+  "railway_station_id": 55,
+  "upazila_id": 354
+ },
+ {
+  "id": 17,
+  "railway_station_id": 63,
+  "upazila_id": 258
+ },
+ {
+  "id": 18,
+  "railway_station_id": 64,
+  "upazila_id": 494
+ },
+ {
+  "id": 19,
+  "railway_station_id": 65,
+  "upazila_id": 254
+ },
+ {
+  "id": 20,
+  "railway_station_id": 66,
+  "upazila_id": 254
+ },
+ {
+  "id": 21,
+  "railway_station_id": 67,
+  "upazila_id": 254
+ },
+ {
+  "id": 22,
+  "railway_station_id": 68,
+  "upazila_id": 490
+ },
+ {
+  "id": 23,
+  "railway_station_id": 70,
+  "upazila_id": 473
+ },
+ {
+  "id": 24,
+  "railway_station_id": 71,
+  "upazila_id": 103
+ },
+ {
+  "id": 25,
+  "railway_station_id": 72,
+  "upazila_id": 106
+ },
+ {
+  "id": 26,
+  "railway_station_id": 73,
+  "upazila_id": 106
+ },
+ {
+  "id": 27,
+  "railway_station_id": 74,
+  "upazila_id": 108
+ },
+ {
+  "id": 28,
+  "railway_station_id": 75,
+  "upazila_id": 473
+ },
+ {
+  "id": 29,
+  "railway_station_id": 76,
+  "upazila_id": 473
+ },
+ {
+  "id": 30,
+  "railway_station_id": 77,
+  "upazila_id": 472
+ },
+ {
+  "id": 31,
+  "railway_station_id": 78,
+  "upazila_id": 101
+ },
+ {
+  "id": 32,
+  "railway_station_id": 79,
+  "upazila_id": 106
+ },
+ {
+  "id": 33,
+  "railway_station_id": 80,
+  "upazila_id": 490
+ },
+ {
+  "id": 34,
+  "railway_station_id": 81,
+  "upazila_id": 471
+ },
+ {
+  "id": 35,
+  "railway_station_id": 82,
+  "upazila_id": 108
+ },
+ {
+  "id": 36,
+  "railway_station_id": 84,
+  "upazila_id": 45
+ },
+ {
+  "id": 37,
+  "railway_station_id": 85,
+  "upazila_id": 44
+ },
+ {
+  "id": 38,
+  "railway_station_id": 86,
+  "upazila_id": 51
+ },
+ {
+  "id": 39,
+  "railway_station_id": 89,
+  "upazila_id": 48
+ },
+ {
+  "id": 40,
+  "railway_station_id": 90,
+  "upazila_id": 48
+ },
+ {
+  "id": 41,
+  "railway_station_id": 91,
+  "upazila_id": 44
+ },
+ {
+  "id": 42,
+  "railway_station_id": 92,
+  "upazila_id": 43
+ },
+ {
+  "id": 43,
+  "railway_station_id": 93,
+  "upazila_id": 48
+ },
+ {
+  "id": 44,
+  "railway_station_id": 98,
+  "upazila_id": 45
+ },
+ {
+  "id": 45,
+  "railway_station_id": 100,
+  "upazila_id": 45
+ },
+ {
+  "id": 46,
+  "railway_station_id": 101,
+  "upazila_id": 47
+ },
+ {
+  "id": 47,
+  "railway_station_id": 102,
+  "upazila_id": 45
+ },
+ {
+  "id": 48,
+  "railway_station_id": 104,
+  "upazila_id": 45
+ },
+ {
+  "id": 49,
+  "railway_station_id": 106,
+  "upazila_id": 44
+ },
+ {
+  "id": 50,
+  "railway_station_id": 107,
+  "upazila_id": 48
+ },
+ {
+  "id": 51,
+  "railway_station_id": 108,
+  "upazila_id": 45
+ },
+ {
+  "id": 52,
+  "railway_station_id": 109,
+  "upazila_id": 47
+ },
+ {
+  "id": 53,
+  "railway_station_id": 110,
+  "upazila_id": 48
+ },
+ {
+  "id": 54,
+  "railway_station_id": 113,
+  "upazila_id": 45
+ },
+ {
+  "id": 55,
+  "railway_station_id": 114,
+  "upazila_id": 51
+ },
+ {
+  "id": 56,
+  "railway_station_id": 115,
+  "upazila_id": 51
+ },
+ {
+  "id": 57,
+  "railway_station_id": 116,
+  "upazila_id": 47
+ },
+ {
+  "id": 58,
+  "railway_station_id": 117,
+  "upazila_id": 51
+ },
+ {
+  "id": 59,
+  "railway_station_id": 118,
+  "upazila_id": 43
+ },
+ {
+  "id": 60,
+  "railway_station_id": 119,
+  "upazila_id": 51
+ },
+ {
+  "id": 61,
+  "railway_station_id": 121,
+  "upazila_id": 47
+ },
+ {
+  "id": 62,
+  "railway_station_id": 122,
+  "upazila_id": 47
+ },
+ {
+  "id": 63,
+  "railway_station_id": 123,
+  "upazila_id": 46
+ },
+ {
+  "id": 64,
+  "railway_station_id": 125,
+  "upazila_id": 45
+ },
+ {
+  "id": 65,
+  "railway_station_id": 128,
+  "upazila_id": 50
+ },
+ {
+  "id": 66,
+  "railway_station_id": 129,
+  "upazila_id": 51
+ },
+ {
+  "id": 67,
+  "railway_station_id": 130,
+  "upazila_id": 45
+ },
+ {
+  "id": 68,
+  "railway_station_id": 132,
+  "upazila_id": 44
+ },
+ {
+  "id": 69,
+  "railway_station_id": 133,
+  "upazila_id": 253
+ },
+ {
+  "id": 70,
+  "railway_station_id": 134,
+  "upazila_id": 400
+ },
+ {
+  "id": 71,
+  "railway_station_id": 135,
+  "upazila_id": 400
+ },
+ {
+  "id": 72,
+  "railway_station_id": 136,
+  "upazila_id": 253
+ },
+ {
+  "id": 73,
+  "railway_station_id": 137,
+  "upazila_id": 251
+ },
+ {
+  "id": 74,
+  "railway_station_id": 138,
+  "upazila_id": 400
+ },
+ {
+  "id": 75,
+  "railway_station_id": 139,
+  "upazila_id": 253
+ },
+ {
+  "id": 76,
+  "railway_station_id": 140,
+  "upazila_id": 400
+ },
+ {
+  "id": 77,
+  "railway_station_id": 141,
+  "upazila_id": 253
+ },
+ {
+  "id": 78,
+  "railway_station_id": 142,
+  "upazila_id": 251
+ },
+ {
+  "id": 79,
+  "railway_station_id": 143,
+  "upazila_id": 118
+ },
+ {
+  "id": 80,
+  "railway_station_id": 144,
+  "upazila_id": 367
+ },
+ {
+  "id": 81,
+  "railway_station_id": 145,
+  "upazila_id": 474
+ },
+ {
+  "id": 82,
+  "railway_station_id": 146,
+  "upazila_id": 367
+ },
+ {
+  "id": 83,
+  "railway_station_id": 147,
+  "upazila_id": 367
+ },
+ {
+  "id": 84,
+  "railway_station_id": 149,
+  "upazila_id": 367
+ },
+ {
+  "id": 85,
+  "railway_station_id": 150,
+  "upazila_id": 402
+ },
+ {
+  "id": 86,
+  "railway_station_id": 151,
+  "upazila_id": 402
+ },
+ {
+  "id": 87,
+  "railway_station_id": 152,
+  "upazila_id": 402
+ },
+ {
+  "id": 88,
+  "railway_station_id": 153,
+  "upazila_id": 261
+ },
+ {
+  "id": 89,
+  "railway_station_id": 154,
+  "upazila_id": 402
+ },
+ {
+  "id": 90,
+  "railway_station_id": 155,
+  "upazila_id": 246
+ },
+ {
+  "id": 91,
+  "railway_station_id": 156,
+  "upazila_id": 246
+ },
+ {
+  "id": 92,
+  "railway_station_id": 157,
+  "upazila_id": 462
+ },
+ {
+  "id": 93,
+  "railway_station_id": 158,
+  "upazila_id": 248
+ },
+ {
+  "id": 94,
+  "railway_station_id": 159,
+  "upazila_id": 248
+ },
+ {
+  "id": 95,
+  "railway_station_id": 160,
+  "upazila_id": 246
+ },
+ {
+  "id": 96,
+  "railway_station_id": 161,
+  "upazila_id": 462
+ },
+ {
+  "id": 97,
+  "railway_station_id": 162,
+  "upazila_id": 399
+ },
+ {
+  "id": 98,
+  "railway_station_id": 163,
+  "upazila_id": 399
+ },
+ {
+  "id": 99,
+  "railway_station_id": 164,
+  "upazila_id": 399
+ },
+ {
+  "id": 100,
+  "railway_station_id": 165,
+  "upazila_id": 248
+ },
+ {
+  "id": 101,
+  "railway_station_id": 166,
+  "upazila_id": 483
+ },
+ {
+  "id": 102,
+  "railway_station_id": 167,
+  "upazila_id": 483
+ },
+ {
+  "id": 103,
+  "railway_station_id": 170,
+  "upazila_id": 483
+ },
+ {
+  "id": 104,
+  "railway_station_id": 173,
+  "upazila_id": 79
+ },
+ {
+  "id": 105,
+  "railway_station_id": 177,
+  "upazila_id": 83
+ },
+ {
+  "id": 106,
+  "railway_station_id": 179,
+  "upazila_id": 80
+ },
+ {
+  "id": 107,
+  "railway_station_id": 180,
+  "upazila_id": 80
+ },
+ {
+  "id": 108,
+  "railway_station_id": 181,
+  "upazila_id": 80
+ },
+ {
+  "id": 109,
+  "railway_station_id": 184,
+  "upazila_id": 79
+ },
+ {
+  "id": 110,
+  "railway_station_id": 185,
+  "upazila_id": 79
+ },
+ {
+  "id": 111,
+  "railway_station_id": 186,
+  "upazila_id": 356
+ },
+ {
+  "id": 112,
+  "railway_station_id": 187,
+  "upazila_id": 356
+ },
+ {
+  "id": 113,
+  "railway_station_id": 189,
+  "upazila_id": 388
+ },
+ {
+  "id": 114,
+  "railway_station_id": 191,
+  "upazila_id": 482
+ },
+ {
+  "id": 115,
+  "railway_station_id": 194,
+  "upazila_id": 387
+ },
+ {
+  "id": 116,
+  "railway_station_id": 198,
+  "upazila_id": 217
+ },
+ {
+  "id": 117,
+  "railway_station_id": 200,
+  "upazila_id": 388
+ },
+ {
+  "id": 118,
+  "railway_station_id": 203,
+  "upazila_id": 189
+ },
+ {
+  "id": 119,
+  "railway_station_id": 206,
+  "upazila_id": 189
+ },
+ {
+  "id": 120,
+  "railway_station_id": 207,
+  "upazila_id": 17
+ },
+ {
+  "id": 121,
+  "railway_station_id": 213,
+  "upazila_id": 376
+ },
+ {
+  "id": 122,
+  "railway_station_id": 214,
+  "upazila_id": 202
+ },
+ {
+  "id": 123,
+  "railway_station_id": 215,
+  "upazila_id": 202
+ },
+ {
+  "id": 124,
+  "railway_station_id": 217,
+  "upazila_id": 57
+ },
+ {
+  "id": 125,
+  "railway_station_id": 224,
+  "upazila_id": 209
+ },
+ {
+  "id": 126,
+  "railway_station_id": 225,
+  "upazila_id": 18
+ },
+ {
+  "id": 127,
+  "railway_station_id": 226,
+  "upazila_id": 210
+ },
+ {
+  "id": 128,
+  "railway_station_id": 227,
+  "upazila_id": 385
+ },
+ {
+  "id": 129,
+  "railway_station_id": 229,
+  "upazila_id": 385
+ },
+ {
+  "id": 130,
+  "railway_station_id": 230,
+  "upazila_id": 385
+ },
+ {
+  "id": 131,
+  "railway_station_id": 231,
+  "upazila_id": 187
+ },
+ {
+  "id": 132,
+  "railway_station_id": 232,
+  "upazila_id": 188
+ },
+ {
+  "id": 133,
+  "railway_station_id": 233,
+  "upazila_id": 188
+ },
+ {
+  "id": 134,
+  "railway_station_id": 234,
+  "upazila_id": 185
+ },
+ {
+  "id": 135,
+  "railway_station_id": 238,
+  "upazila_id": 186
+ },
+ {
+  "id": 136,
+  "railway_station_id": 239,
+  "upazila_id": 185
+ },
+ {
+  "id": 137,
+  "railway_station_id": 241,
+  "upazila_id": 188
+ },
+ {
+  "id": 138,
+  "railway_station_id": 242,
+  "upazila_id": 188
+ },
+ {
+  "id": 139,
+  "railway_station_id": 243,
+  "upazila_id": 188
+ },
+ {
+  "id": 140,
+  "railway_station_id": 244,
+  "upazila_id": 21
+ },
+ {
+  "id": 141,
+  "railway_station_id": 245,
+  "upazila_id": 21
+ },
+ {
+  "id": 142,
+  "railway_station_id": 246,
+  "upazila_id": 20
+ },
+ {
+  "id": 143,
+  "railway_station_id": 247,
+  "upazila_id": 20
+ },
+ {
+  "id": 144,
+  "railway_station_id": 248,
+  "upazila_id": 20
+ },
+ {
+  "id": 145,
+  "railway_station_id": 249,
+  "upazila_id": 21
+ },
+ {
+  "id": 146,
+  "railway_station_id": 250,
+  "upazila_id": 386
+ },
+ {
+  "id": 147,
+  "railway_station_id": 251,
+  "upazila_id": 21
+ },
+ {
+  "id": 148,
+  "railway_station_id": 252,
+  "upazila_id": 21
+ },
+ {
+  "id": 149,
+  "railway_station_id": 253,
+  "upazila_id": 21
+ },
+ {
+  "id": 150,
+  "railway_station_id": 255,
+  "upazila_id": 371
+ },
+ {
+  "id": 151,
+  "railway_station_id": 256,
+  "upazila_id": 151
+ },
+ {
+  "id": 152,
+  "railway_station_id": 257,
+  "upazila_id": 151
+ },
+ {
+  "id": 153,
+  "railway_station_id": 259,
+  "upazila_id": 12
+ },
+ {
+  "id": 154,
+  "railway_station_id": 261,
+  "upazila_id": 193
+ },
+ {
+  "id": 155,
+  "railway_station_id": 263,
+  "upazila_id": 378
+ },
+ {
+  "id": 156,
+  "railway_station_id": 264,
+  "upazila_id": 197
+ },
+ {
+  "id": 157,
+  "railway_station_id": 265,
+  "upazila_id": 378
+ },
+ {
+  "id": 158,
+  "railway_station_id": 266,
+  "upazila_id": 377
+ },
+ {
+  "id": 159,
+  "railway_station_id": 267,
+  "upazila_id": 192
+ },
+ {
+  "id": 160,
+  "railway_station_id": 268,
+  "upazila_id": 193
+ },
+ {
+  "id": 161,
+  "railway_station_id": 269,
+  "upazila_id": 197
+ },
+ {
+  "id": 162,
+  "railway_station_id": 270,
+  "upazila_id": 377
+ },
+ {
+  "id": 163,
+  "railway_station_id": 271,
+  "upazila_id": 192
+ },
+ {
+  "id": 164,
+  "railway_station_id": 272,
+  "upazila_id": 192
+ },
+ {
+  "id": 165,
+  "railway_station_id": 273,
+  "upazila_id": 167
+ },
+ {
+  "id": 166,
+  "railway_station_id": 276,
+  "upazila_id": 171
+ },
+ {
+  "id": 167,
+  "railway_station_id": 281,
+  "upazila_id": 170
+ },
+ {
+  "id": 168,
+  "railway_station_id": 282,
+  "upazila_id": 166
+ },
+ {
+  "id": 169,
+  "railway_station_id": 283,
+  "upazila_id": 168
+ },
+ {
+  "id": 170,
+  "railway_station_id": 285,
+  "upazila_id": 168
+ },
+ {
+  "id": 171,
+  "railway_station_id": 286,
+  "upazila_id": 171
+ },
+ {
+  "id": 172,
+  "railway_station_id": 288,
+  "upazila_id": 166
+ },
+ {
+  "id": 173,
+  "railway_station_id": 289,
+  "upazila_id": 170
+ },
+ {
+  "id": 174,
+  "railway_station_id": 290,
+  "upazila_id": 167
+ },
+ {
+  "id": 175,
+  "railway_station_id": 292,
+  "upazila_id": 171
+ },
+ {
+  "id": 176,
+  "railway_station_id": 293,
+  "upazila_id": 318
+ },
+ {
+  "id": 177,
+  "railway_station_id": 294,
+  "upazila_id": 323
+ },
+ {
+  "id": 178,
+  "railway_station_id": 295,
+  "upazila_id": 324
+ },
+ {
+  "id": 179,
+  "railway_station_id": 296,
+  "upazila_id": 324
+ },
+ {
+  "id": 180,
+  "railway_station_id": 297,
+  "upazila_id": 323
+ },
+ {
+  "id": 181,
+  "railway_station_id": 298,
+  "upazila_id": 323
+ },
+ {
+  "id": 182,
+  "railway_station_id": 299,
+  "upazila_id": 323
+ },
+ {
+  "id": 183,
+  "railway_station_id": 300,
+  "upazila_id": 324
+ },
+ {
+  "id": 184,
+  "railway_station_id": 301,
+  "upazila_id": 323
+ },
+ {
+  "id": 185,
+  "railway_station_id": 302,
+  "upazila_id": 318
+ },
+ {
+  "id": 186,
+  "railway_station_id": 303,
+  "upazila_id": 37
+ },
+ {
+  "id": 187,
+  "railway_station_id": 304,
+  "upazila_id": 324
+ },
+ {
+  "id": 188,
+  "railway_station_id": 305,
+  "upazila_id": 98
+ },
+ {
+  "id": 189,
+  "railway_station_id": 306,
+  "upazila_id": 94
+ },
+ {
+  "id": 190,
+  "railway_station_id": 307,
+  "upazila_id": 98
+ },
+ {
+  "id": 191,
+  "railway_station_id": 308,
+  "upazila_id": 94
+ },
+ {
+  "id": 192,
+  "railway_station_id": 309,
+  "upazila_id": 365
+ },
+ {
+  "id": 193,
+  "railway_station_id": 310,
+  "upazila_id": 92
+ },
+ {
+  "id": 194,
+  "railway_station_id": 311,
+  "upazila_id": 9
+ },
+ {
+  "id": 195,
+  "railway_station_id": 312,
+  "upazila_id": 98
+ },
+ {
+  "id": 196,
+  "railway_station_id": 313,
+  "upazila_id": 96
+ },
+ {
+  "id": 197,
+  "railway_station_id": 314,
+  "upazila_id": 365
+ },
+ {
+  "id": 198,
+  "railway_station_id": 315,
+  "upazila_id": 98
+ },
+ {
+  "id": 199,
+  "railway_station_id": 316,
+  "upazila_id": 365
+ },
+ {
+  "id": 200,
+  "railway_station_id": 317,
+  "upazila_id": 365
+ },
+ {
+  "id": 201,
+  "railway_station_id": 318,
+  "upazila_id": 485
+ },
+ {
+  "id": 202,
+  "railway_station_id": 319,
+  "upazila_id": 9
+ },
+ {
+  "id": 203,
+  "railway_station_id": 320,
+  "upazila_id": 365
+ },
+ {
+  "id": 204,
+  "railway_station_id": 321,
+  "upazila_id": 365
+ },
+ {
+  "id": 205,
+  "railway_station_id": 322,
+  "upazila_id": 92
+ },
+ {
+  "id": 206,
+  "railway_station_id": 324,
+  "upazila_id": 96
+ },
+ {
+  "id": 207,
+  "railway_station_id": 325,
+  "upazila_id": 365
+ },
+ {
+  "id": 208,
+  "railway_station_id": 326,
+  "upazila_id": 9
+ },
+ {
+  "id": 209,
+  "railway_station_id": 327,
+  "upazila_id": 365
+ },
+ {
+  "id": 210,
+  "railway_station_id": 328,
+  "upazila_id": 94
+ },
+ {
+  "id": 211,
+  "railway_station_id": 330,
+  "upazila_id": 435
+ },
+ {
+  "id": 212,
+  "railway_station_id": 331,
+  "upazila_id": 435
+ },
+ {
+  "id": 213,
+  "railway_station_id": 337,
+  "upazila_id": 34
+ },
+ {
+  "id": 214,
+  "railway_station_id": 338,
+  "upazila_id": 432
+ },
+ {
+  "id": 215,
+  "railway_station_id": 343,
+  "upazila_id": 300
+ },
+ {
+  "id": 216,
+  "railway_station_id": 344,
+  "upazila_id": 302
+ },
+ {
+  "id": 217,
+  "railway_station_id": 354,
+  "upazila_id": 425
+ },
+ {
+  "id": 218,
+  "railway_station_id": 365,
+  "upazila_id": 315
+ },
+ {
+  "id": 219,
+  "railway_station_id": 367,
+  "upazila_id": 502
+ },
+ {
+  "id": 220,
+  "railway_station_id": 369,
+  "upazila_id": 360
+ },
+ {
+  "id": 221,
+  "railway_station_id": 370,
+  "upazila_id": 8
+ },
+ {
+  "id": 222,
+  "railway_station_id": 371,
+  "upazila_id": 88
+ },
+ {
+  "id": 223,
+  "railway_station_id": 372,
+  "upazila_id": 360
+ },
+ {
+  "id": 224,
+  "railway_station_id": 374,
+  "upazila_id": 8
+ },
+ {
+  "id": 225,
+  "railway_station_id": 375,
+  "upazila_id": 88
+ },
+ {
+  "id": 226,
+  "railway_station_id": 376,
+  "upazila_id": 361
+ },
+ {
+  "id": 227,
+  "railway_station_id": 377,
+  "upazila_id": 358
+ },
+ {
+  "id": 228,
+  "railway_station_id": 378,
+  "upazila_id": 358
+ },
+ {
+  "id": 229,
+  "railway_station_id": 379,
+  "upazila_id": 84
+ },
+ {
+  "id": 230,
+  "railway_station_id": 381,
+  "upazila_id": 88
+ },
+ {
+  "id": 231,
+  "railway_station_id": 382,
+  "upazila_id": 8
+ },
+ {
+  "id": 232,
+  "railway_station_id": 383,
+  "upazila_id": 88
+ },
+ {
+  "id": 233,
+  "railway_station_id": 386,
+  "upazila_id": 359
+ },
+ {
+  "id": 234,
+  "railway_station_id": 387,
+  "upazila_id": 363
+ },
+ {
+  "id": 235,
+  "railway_station_id": 388,
+  "upazila_id": 310
+ },
+ {
+  "id": 236,
+  "railway_station_id": 389,
+  "upazila_id": 437
+ },
+ {
+  "id": 237,
+  "railway_station_id": 393,
+  "upazila_id": 312
+ },
+ {
+  "id": 238,
+  "railway_station_id": 397,
+  "upazila_id": 53
+ },
+ {
+  "id": 239,
+  "railway_station_id": 399,
+  "upazila_id": 54
+ },
+ {
+  "id": 240,
+  "railway_station_id": 400,
+  "upazila_id": 52
+ },
+ {
+  "id": 241,
+  "railway_station_id": 404,
+  "upazila_id": 304
+ },
+ {
+  "id": 242,
+  "railway_station_id": 409,
+  "upazila_id": 304
+ },
+ {
+  "id": 243,
+  "railway_station_id": 410,
+  "upazila_id": 434
+ },
+ {
+  "id": 244,
+  "railway_station_id": 413,
+  "upazila_id": 433
+ },
+ {
+  "id": 245,
+  "railway_station_id": 419,
+  "upazila_id": 305
+ },
+ {
+  "id": 246,
+  "railway_station_id": 424,
+  "upazila_id": 412
+ },
+ {
+  "id": 247,
+  "railway_station_id": 427,
+  "upazila_id": 268
+ },
+ {
+  "id": 248,
+  "railway_station_id": 429,
+  "upazila_id": 268
+ },
+ {
+  "id": 249,
+  "railway_station_id": 431,
+  "upazila_id": 27
+ },
+ {
+  "id": 250,
+  "railway_station_id": 432,
+  "upazila_id": 27
+ },
+ {
+  "id": 251,
+  "railway_station_id": 433,
+  "upazila_id": 270
+ },
+ {
+  "id": 252,
+  "railway_station_id": 434,
+  "upazila_id": 270
+ },
+ {
+  "id": 253,
+  "railway_station_id": 435,
+  "upazila_id": 275
+ },
+ {
+  "id": 254,
+  "railway_station_id": 437,
+  "upazila_id": 278
+ },
+ {
+  "id": 255,
+  "railway_station_id": 438,
+  "upazila_id": 278
+ },
+ {
+  "id": 256,
+  "railway_station_id": 439,
+  "upazila_id": 408
+ },
+ {
+  "id": 257,
+  "railway_station_id": 440,
+  "upazila_id": 278
+ },
+ {
+  "id": 258,
+  "railway_station_id": 444,
+  "upazila_id": 278
+ },
+ {
+  "id": 259,
+  "railway_station_id": 446,
+  "upazila_id": 408
+ },
+ {
+  "id": 260,
+  "railway_station_id": 448,
+  "upazila_id": 136
+ },
+ {
+  "id": 261,
+  "railway_station_id": 451,
+  "upazila_id": 11
+ },
+ {
+  "id": 262,
+  "railway_station_id": 452,
+  "upazila_id": 11
+ },
+ {
+  "id": 263,
+  "railway_station_id": 464,
+  "upazila_id": 3
+ },
+ {
+  "id": 264,
+  "railway_station_id": 465,
+  "upazila_id": 136
+ },
+ {
+  "id": 265,
+  "railway_station_id": 469,
+  "upazila_id": 123
+ },
+ {
+  "id": 266,
+  "railway_station_id": 471,
+  "upazila_id": 128
+ },
+ {
+  "id": 267,
+  "railway_station_id": 472,
+  "upazila_id": 127
+ },
+ {
+  "id": 268,
+  "railway_station_id": 480,
+  "upazila_id": 123
+ },
+ {
+  "id": 269,
+  "railway_station_id": 483,
+  "upazila_id": 368
+ },
+ {
+  "id": 270,
+  "railway_station_id": 485,
+  "upazila_id": 60
+ },
+ {
+  "id": 271,
+  "railway_station_id": 488,
+  "upazila_id": 351
+ },
+ {
+  "id": 272,
+  "railway_station_id": 489,
+  "upazila_id": 351
+ },
+ {
+  "id": 273,
+  "railway_station_id": 491,
+  "upazila_id": 61
+ },
+ {
+  "id": 274,
+  "railway_station_id": 497,
+  "upazila_id": 61
+ },
+ {
+  "id": 275,
+  "railway_station_id": 499,
+  "upazila_id": 63
+ },
+ {
+  "id": 276,
+  "railway_station_id": 501,
+  "upazila_id": 283
+ },
+ {
+  "id": 277,
+  "railway_station_id": 510,
+  "upazila_id": 470
+ },
+ {
+  "id": 278,
+  "railway_station_id": 511,
+  "upazila_id": 470
+ },
+ {
+  "id": 279,
+  "railway_station_id": 512,
+  "upazila_id": 2
+ },
+ {
+  "id": 280,
+  "railway_station_id": 513,
+  "upazila_id": 456
+ },
+ {
+  "id": 281,
+  "railway_station_id": 514,
+  "upazila_id": 456
+ },
+ {
+  "id": 282,
+  "railway_station_id": 515,
+  "upazila_id": 476
+ },
+ {
+  "id": 283,
+  "railway_station_id": 516,
+  "upazila_id": 476
+ },
+ {
+  "id": 284,
+  "railway_station_id": 517,
+  "upazila_id": 476
+ },
+ {
+  "id": 285,
+  "railway_station_id": 518,
+  "upazila_id": 289
+ },
+ {
+  "id": 286,
+  "railway_station_id": 519,
+  "upazila_id": 289
+ },
+ {
+  "id": 287,
+  "railway_station_id": 521,
+  "upazila_id": 289
+ },
+ {
+  "id": 288,
+  "railway_station_id": 522,
+  "upazila_id": 456
+ },
+ {
+  "id": 289,
+  "railway_station_id": 523,
+  "upazila_id": 456
+ },
+ {
+  "id": 290,
+  "railway_station_id": 524,
+  "upazila_id": 456
+ },
+ {
+  "id": 291,
+  "railway_station_id": 525,
+  "upazila_id": 290
+ },
+ {
+  "id": 292,
+  "railway_station_id": 526,
+  "upazila_id": 290
+ },
+ {
+  "id": 293,
+  "railway_station_id": 527,
+  "upazila_id": 31
+ },
+ {
+  "id": 294,
+  "railway_station_id": 528,
+  "upazila_id": 31
+ },
+ {
+  "id": 295,
+  "railway_station_id": 529,
+  "upazila_id": 287
+ },
+ {
+  "id": 296,
+  "railway_station_id": 530,
+  "upazila_id": 287
+ },
+ {
+  "id": 297,
+  "railway_station_id": 531,
+  "upazila_id": 287
+ },
+ {
+  "id": 298,
+  "railway_station_id": 532,
+  "upazila_id": 287
+ },
+ {
+  "id": 299,
+  "railway_station_id": 533,
+  "upazila_id": 287
+ },
+ {
+  "id": 300,
+  "railway_station_id": 534,
+  "upazila_id": 287
+ },
+ {
+  "id": 301,
+  "railway_station_id": 535,
+  "upazila_id": 419
+ },
+ {
+  "id": 302,
+  "railway_station_id": 536,
+  "upazila_id": 419
+ },
+ {
+  "id": 303,
+  "railway_station_id": 537,
+  "upazila_id": 287
+ },
+ {
+  "id": 304,
+  "railway_station_id": 538,
+  "upazila_id": 287
+ },
+ {
+  "id": 305,
+  "railway_station_id": 539,
+  "upazila_id": 491
+ },
+ {
+  "id": 306,
+  "railway_station_id": 540,
+  "upazila_id": 419
+ },
+ {
+  "id": 307,
+  "railway_station_id": 541,
+  "upazila_id": 287
+ },
+ {
+  "id": 308,
+  "railway_station_id": 542,
+  "upazila_id": 287
+ }
+]

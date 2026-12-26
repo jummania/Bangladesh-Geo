@@ -1,0 +1,77 @@
+[
+ {
+  "id": 1,
+  "airport_id": 1,
+  "division_id": 1
+ },
+ {
+  "id": 2,
+  "airport_id": 2,
+  "division_id": 2
+ },
+ {
+  "id": 3,
+  "airport_id": 3,
+  "division_id": 6
+ },
+ {
+  "id": 4,
+  "airport_id": 4,
+  "division_id": 2
+ },
+ {
+  "id": 5,
+  "airport_id": 5,
+  "division_id": 3
+ },
+ {
+  "id": 6,
+  "airport_id": 6,
+  "division_id": 4
+ },
+ {
+  "id": 7,
+  "airport_id": 7,
+  "division_id": 7
+ },
+ {
+  "id": 8,
+  "airport_id": 8,
+  "division_id": 5
+ },
+ {
+  "id": 9,
+  "airport_id": 9,
+  "division_id": 1
+ },
+ {
+  "id": 10,
+  "airport_id": 10,
+  "division_id": 3
+ },
+ {
+  "id": 11,
+  "airport_id": 11,
+  "division_id": 6
+ },
+ {
+  "id": 12,
+  "airport_id": 12,
+  "division_id": 3
+ },
+ {
+  "id": 13,
+  "airport_id": 13,
+  "division_id": 2
+ },
+ {
+  "id": 14,
+  "airport_id": 14,
+  "division_id": 7
+ },
+ {
+  "id": 15,
+  "airport_id": 15,
+  "division_id": 4
+ }
+]

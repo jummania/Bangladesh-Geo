@@ -1,0 +1,227 @@
+[
+ {
+  "id": 1,
+  "name_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর",
+  "name_en": "Hazrat Shahjalal International Airport",
+  "type": "international",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "iata": "DAC",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 2,
+  "name_bn": "শাহ আমানত আন্তর্জাতিক বিমানবন্দর",
+  "name_en": "Shah Amanat International Airport",
+  "type": "international",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "iata": "CGP",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 3,
+  "name_bn": "ওসমানী আন্তর্জাতিক বিমানবন্দর",
+  "name_en": "Osmani International Airport",
+  "type": "international",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "iata": "ZYL",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 4,
+  "name_bn": "কক্সবাজার বিমানবন্দর",
+  "name_en": "Cox's Bazar Airport",
+  "type": "domestic",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "iata": "CXB",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 5,
+  "name_bn": "শাহ মখদুম বিমানবন্দর",
+  "name_en": "Shah Makhdum Airport",
+  "type": "domestic",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "iata": "RJH",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 6,
+  "name_bn": "যশোর বিমানবন্দর",
+  "name_en": "Jashore Airport",
+  "type": "domestic",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [],
+  "iata": "JSR",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 7,
+  "name_bn": "সৈয়দপুর বিমানবন্দর",
+  "name_en": "Saidpur Airport",
+  "type": "domestic",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [],
+  "iata": "SPD",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 8,
+  "name_bn": "বরিশাল বিমানবন্দর",
+  "name_en": "Barishal Airport",
+  "type": "domestic",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   11
+  ],
+  "upazila_ids": [],
+  "iata": "BZL",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 9,
+  "name_bn": "তেজগাঁও বিমানবন্দর",
+  "name_en": "Tejgaon Airport",
+  "type": "domestic_prior_approval",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "iata": null,
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 10,
+  "name_bn": "বগুড়া বিমানবন্দর",
+  "name_en": "Bogura Airport",
+  "type": "domestic_prior_approval",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [],
+  "iata": null,
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 11,
+  "name_bn": "শমশেরনগর বিমানবন্দর",
+  "name_en": "Shamshernagar Airport",
+  "type": "domestic_prior_approval",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [],
+  "iata": "ZHM",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 12,
+  "name_bn": "ঈশ্বরদী বিমানবন্দর",
+  "name_en": "Ishwardi Airport",
+  "type": "domestic_no_service",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "iata": "IRD",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 13,
+  "name_bn": "কুমিল্লা বিমানবন্দর",
+  "name_en": "Cumilla Airport",
+  "type": "domestic_no_service",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [],
+  "iata": "CLA",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 14,
+  "name_bn": "ঠাকুরগাঁও বিমানবন্দর",
+  "name_en": "Thakurgaon Airport",
+  "type": "domestic_no_service",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   58
+  ],
+  "upazila_ids": [],
+  "iata": "TKR",
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ },
+ {
+  "id": 15,
+  "name_bn": "খান জাহান আলী বিমানবন্দর",
+  "name_en": "Khan Jahan Ali Airport",
+  "type": "under_construction",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "iata": null,
+  "source": "CAAB https://new.caab.gov.bd/airportsf.html ; en.wikipedia List of airports in Bangladesh; bn.wikipedia বাংলাদেশের বিমানবন্দরের তালিকা (name_bn/IATA)"
+ }
+]

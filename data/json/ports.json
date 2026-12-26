@@ -1,0 +1,1250 @@
+[
+ {
+  "id": 1,
+  "name_bn": "চট্টগ্রাম বন্দর",
+  "name_en": "Chattogram Port",
+  "type": "sea",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational"
+ },
+ {
+  "id": 2,
+  "name_bn": "মোংলা বন্দর",
+  "name_en": "Mongla Port",
+  "type": "sea",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [
+   226
+  ],
+  "source": "National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational"
+ },
+ {
+  "id": 3,
+  "name_bn": "পায়রা বন্দর",
+  "name_en": "Payra Port",
+  "type": "sea",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   18
+  ],
+  "upazila_ids": [],
+  "source": "National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; operational"
+ },
+ {
+  "id": 4,
+  "name_bn": "মাতারবাড়ি বন্দর",
+  "name_en": "Matarbari Port",
+  "type": "sea",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   257
+  ],
+  "source": "National Port Strategy 2026 (Ministry of Shipping); bn/en Wikipedia List of ports in Bangladesh; deep-sea port under construction, not yet operational (bn wiki: partially opened, first ship 2023-04-25)"
+ },
+ {
+  "id": 5,
+  "name_bn": "বেনাপোল স্থলবন্দর",
+  "name_en": "Benapole Land Port",
+  "type": "land",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [
+   70
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 6,
+  "name_bn": "বুড়িমারী স্থলবন্দর",
+  "name_en": "Burimari Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   55
+  ],
+  "upazila_ids": [
+   434
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 7,
+  "name_bn": "আখাউড়া স্থলবন্দর",
+  "name_en": "Akhaura Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [
+   246
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 8,
+  "name_bn": "ভোমরা স্থলবন্দর",
+  "name_en": "Bhomra Land Port",
+  "type": "land",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   39
+  ],
+  "upazila_ids": [
+   398
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 9,
+  "name_bn": "তামাবিল স্থলবন্দর",
+  "name_en": "Tamabil Land Port",
+  "type": "land",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   74
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 10,
+  "name_bn": "সোনাহাট স্থলবন্দর",
+  "name_en": "Sonahat Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [
+   298
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 11,
+  "name_bn": "নাকুগাঁও স্থলবন্দর",
+  "name_en": "Nakugaon Land Port",
+  "type": "land",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   60
+  ],
+  "upazila_ids": [
+   327
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 12,
+  "name_bn": "গোবরাকুড়া-কড়ইতলী স্থলবন্দর",
+  "name_en": "Gobrakura-Koroitali Land Port",
+  "type": "land",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   93
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 13,
+  "name_bn": "বিলোনিয়া স্থলবন্দর",
+  "name_en": "Belonia Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   43
+  ],
+  "upazila_ids": [
+   263
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 14,
+  "name_bn": "শেওলা স্থলবন্দর",
+  "name_en": "Sheola Land Port",
+  "type": "land",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   71
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 15,
+  "name_bn": "ধানুয়া-কামালপুর স্থলবন্দর",
+  "name_en": "Dhanua-Kamalpur Land Port",
+  "type": "land",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   19
+  ],
+  "upazila_ids": [
+   165
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA)"
+ },
+ {
+  "id": 16,
+  "name_bn": "ভোলাগঞ্জ স্থলবন্দর",
+  "name_en": "Bholaganj Land Port",
+  "type": "land",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [
+   7
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BLPA) from 2025-12-25 per BLPA Nov 2026 summary"
+ },
+ {
+  "id": 17,
+  "name_bn": "সোনামসজিদ স্থলবন্দর",
+  "name_en": "Sonamasjid Land Port",
+  "type": "land",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   48
+  ],
+  "upazila_ids": [
+   28
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)"
+ },
+ {
+  "id": 18,
+  "name_bn": "হিলি স্থলবন্দর",
+  "name_en": "Hili Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   363
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)"
+ },
+ {
+  "id": 19,
+  "name_bn": "বাংলাবান্ধা স্থলবন্দর",
+  "name_en": "Banglabandha Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   57
+  ],
+  "upazila_ids": [
+   312
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)"
+ },
+ {
+  "id": 20,
+  "name_bn": "টেকনাফ স্থলবন্দর",
+  "name_en": "Teknaf Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   259
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT); only Myanmar-border land port"
+ },
+ {
+  "id": 21,
+  "name_bn": "বিবিরবাজার স্থলবন্দর",
+  "name_en": "Bibirbazar Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   10
+  ],
+  "upazila_ids": [
+   471
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; operational (BOT)"
+ },
+ {
+  "id": 22,
+  "name_bn": "রামগড় স্থলবন্দর",
+  "name_en": "Ramgarh Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   21
+  ],
+  "upazila_ids": [
+   176
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, awaiting activation (Economic Review 2025); counted operational in some 2026 lists - uncertain"
+ },
+ {
+  "id": 23,
+  "name_bn": "বাল্লা স্থলবন্দর",
+  "name_en": "Balla Land Port",
+  "type": "land",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   285
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared 2016, operations suspended (2025 govt decision)"
+ },
+ {
+  "id": 24,
+  "name_bn": "বিরল স্থলবন্দর",
+  "name_en": "Birol Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   358
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, not operational (rail interchange only)"
+ },
+ {
+  "id": 25,
+  "name_bn": "দর্শনা স্থলবন্দর",
+  "name_en": "Darshana Land Port",
+  "type": "land",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [
+   230
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, not operational as land port (rail/customs active)"
+ },
+ {
+  "id": 26,
+  "name_bn": "চিলাহাটি স্থলবন্দর",
+  "name_en": "Chilahati Land Port",
+  "type": "land",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   56
+  ],
+  "upazila_ids": [
+   435
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+ },
+ {
+  "id": 27,
+  "name_bn": "দৌলতগঞ্জ স্থলবন্দর",
+  "name_en": "Daulatganj Land Port",
+  "type": "land",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   34
+  ],
+  "upazila_ids": [
+   231
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+ },
+ {
+  "id": 28,
+  "name_bn": "তেগামুখ স্থলবন্দর",
+  "name_en": "Tegamukh Land Port",
+  "type": "land",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [
+   178
+  ],
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+ },
+ {
+  "id": 29,
+  "name_bn": "ঢাকা নদীবন্দর",
+  "name_en": "Dhaka River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 30,
+  "name_bn": "পানগাঁও বন্দর",
+  "name_en": "Pangaon Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [
+   57
+  ],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; inland container terminal (CPA); inclusion in BIWTA declared list uncertain"
+ },
+ {
+  "id": 31,
+  "name_bn": "বরিশাল নদীবন্দর",
+  "name_en": "Barishal River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   11
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 32,
+  "name_bn": "নারায়ণগঞ্জ নদীবন্দর",
+  "name_en": "Narayanganj River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 33,
+  "name_bn": "চাঁদপুর নদীবন্দর",
+  "name_en": "Chandpur River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   41
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 34,
+  "name_bn": "খুলনা নদীবন্দর",
+  "name_en": "Khulna River Port",
+  "type": "river",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 35,
+  "name_bn": "টঙ্গী নদীবন্দর",
+  "name_en": "Tongi River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 36,
+  "name_bn": "পটুয়াখালী নদীবন্দর",
+  "name_en": "Patuakhali River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   18
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 37,
+  "name_bn": "আশুগঞ্জ-ভৈরববাজার নদীবন্দর",
+  "name_en": "Ashuganj-Bhairab Bazar River Port",
+  "type": "river",
+  "division_ids": [
+   1,
+   2
+  ],
+  "district_ids": [
+   40,
+   25
+  ],
+  "upazila_ids": [
+   462
+  ],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 38,
+  "name_bn": "আরিচা নদীবন্দর",
+  "name_en": "Aricha River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   27
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 39,
+  "name_bn": "বাঘাবাড়ী নদীবন্দর",
+  "name_en": "Baghabari River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 40,
+  "name_bn": "দৌলতদিয়া নদীবন্দর",
+  "name_en": "Daulatdia River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 41,
+  "name_bn": "মাওয়া নদীবন্দর",
+  "name_en": "Mawa River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 42,
+  "name_bn": "নগরবাড়ী-কাজীরহাট নদীবন্দর",
+  "name_en": "Nagarbari-Kazirhat River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 43,
+  "name_bn": "নরসিংদী নদীবন্দর",
+  "name_en": "Narsingdi River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 44,
+  "name_bn": "ভোলা নদীবন্দর",
+  "name_en": "Bhola River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   62
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 45,
+  "name_bn": "মীরকাদিম নদীবন্দর",
+  "name_en": "Mirkadim River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 46,
+  "name_bn": "নওয়াপাড়া নদীবন্দর",
+  "name_en": "Noapara River Port",
+  "type": "river",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   5
+  ],
+  "upazila_ids": [
+   353
+  ],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 47,
+  "name_bn": "বরগুনা নদীবন্দর",
+  "name_en": "Barguna River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   61
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 48,
+  "name_bn": "চরজানাজাত নদীবন্দর",
+  "name_en": "Charjanajat River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   26,
+   32
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; district differs by source (Madaripur/Shariatpur) - both kept"
+ },
+ {
+  "id": 49,
+  "name_bn": "ছাতক নদীবন্দর",
+  "name_en": "Chhatak River Port",
+  "type": "river",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 50,
+  "name_bn": "মেঘনাঘাট নদীবন্দর",
+  "name_en": "Meghnaghat River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 51,
+  "name_bn": "কক্সবাজার (কস্তরাঘাট) নদীবন্দর",
+  "name_en": "Cox's Bazar (Kasturaghat) River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 52,
+  "name_bn": "ফরিদপুর নদীবন্দর",
+  "name_en": "Faridpur River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   7
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 53,
+  "name_bn": "ঘোড়াশাল নদীবন্দর",
+  "name_en": "Ghorashal River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   30
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 54,
+  "name_bn": "শিমুলিয়া নদীবন্দর",
+  "name_en": "Shimulia River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   28
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 55,
+  "name_bn": "টেকনাফ নদীবন্দর",
+  "name_en": "Teknaf River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 56,
+  "name_bn": "টেকেরঘাট নদীবন্দর",
+  "name_en": "Tekerhat River Port",
+  "type": "river",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 57,
+  "name_bn": "চিলমারী নদীবন্দর",
+  "name_en": "Chilmari River Port",
+  "type": "river",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 58,
+  "name_bn": "মজু চৌধুরীরহাট নদীবন্দর",
+  "name_en": "Moju Chowdhury Hat River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   44
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 59,
+  "name_bn": "সুনামগঞ্জ নদীবন্দর",
+  "name_en": "Sunamganj River Port",
+  "type": "river",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 60,
+  "name_bn": "রূপপুর নদীবন্দর",
+  "name_en": "Ruppur River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 61,
+  "name_bn": "মেঘাইঘাট-নাটুয়াপাড়া নদীবন্দর",
+  "name_en": "Meghaighat-Natuapara River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 62,
+  "name_bn": "মীরসরাই-রাসমনি নদীবন্দর",
+  "name_en": "Mirsarai-Rasmoni River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 63,
+  "name_bn": "বালাগঞ্জ নদীবন্দর",
+  "name_en": "Balaganj River Port",
+  "type": "river",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 64,
+  "name_bn": "মংলা-ঘষিয়াখালী নদীবন্দর",
+  "name_en": "Mongla-Ghosiakhali River Port",
+  "type": "river",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 65,
+  "name_bn": "রাজশাহী নদীবন্দর",
+  "name_en": "Rajshahi River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 66,
+  "name_bn": "নরসিংহপুর (আলুবাজার) নদীবন্দর",
+  "name_en": "Narsingpur (Alubazar) River Port",
+  "type": "river",
+  "division_ids": [
+   1,
+   2
+  ],
+  "district_ids": [
+   32,
+   41
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; districts from pbinf BIWTA-list transcription only - uncertain"
+ },
+ {
+  "id": 67,
+  "name_bn": "সুলতানগঞ্জ (গোদাগাড়ী) নদীবন্দর",
+  "name_en": "Sultanganj (Godagari) River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 68,
+  "name_bn": "বাঞ্ছারামপুর (কড়ইকান্দি) নদীবন্দর",
+  "name_en": "Bancharampur (Koroikandi) River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   40
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 69,
+  "name_bn": "নাজিরগঞ্জ নদীবন্দর",
+  "name_en": "Nazirganj River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   14
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 70,
+  "name_bn": "ধাওয়াপাড়া (জৌকুড়া) নদীবন্দর",
+  "name_en": "Dhawapara (Joukura) River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   31
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 71,
+  "name_bn": "ইলিশা নদীবন্দর",
+  "name_en": "Ilisha River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   62
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 72,
+  "name_bn": "রৌমারী-রাজীবপুর নদীবন্দর",
+  "name_en": "Rowmari-Rajibpur River Port",
+  "type": "river",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   54
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 73,
+  "name_bn": "মোহনগঞ্জ (গাগলাজুর) নদীবন্দর",
+  "name_en": "Mohanganj (Gaglajur) River Port",
+  "type": "river",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   59
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 74,
+  "name_bn": "বসন্তপুর নদীবন্দর",
+  "name_en": "Basantapur River Port",
+  "type": "river",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   39
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 75,
+  "name_bn": "গাজীপুর নদীবন্দর",
+  "name_en": "Gazipur River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 76,
+  "name_bn": "কোম্পানীগঞ্জ-সোনাগাজী নদীবন্দর",
+  "name_en": "Companiganj-Sonagazi River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12,
+   43
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 77,
+  "name_bn": "গোসাইরহাট-পট্টি নদীবন্দর",
+  "name_en": "Gosairhat-Patti River Port",
+  "type": "river",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   32
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 78,
+  "name_bn": "চরফ্যাশন (বেতুয়া) নদীবন্দর",
+  "name_en": "Char Fasson (Betua) River Port",
+  "type": "river",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   62
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 79,
+  "name_bn": "দাউদকান্দি-বাউশিয়া নদীবন্দর",
+  "name_en": "Daudkandi-Baushia River Port",
+  "type": "river",
+  "division_ids": [
+   1,
+   2
+  ],
+  "district_ids": [
+   10,
+   28
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 80,
+  "name_bn": "ভোলাগঞ্জ নদীবন্দর",
+  "name_en": "Bholaganj River Port",
+  "type": "river",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 81,
+  "name_bn": "সন্দ্বীপ নদীবন্দর",
+  "name_en": "Sandwip River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table"
+ },
+ {
+  "id": 82,
+  "name_bn": "হাতিয়া উপকূলীয় নদীবন্দর",
+  "name_en": "Hatiya Coastal River Port",
+  "type": "river",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [
+   121
+  ],
+  "source": "bn Wikipedia বাংলাদেশের বন্দরের তালিকা (river list, Jul 2026 count); BIWTA gazette dates via iqbir.com table; bn list names it Chairman Ghat; declared coastal river port 2025 (Channel i), Nalchira ghat"
+ },
+ {
+  "id": 83,
+  "name_bn": "সারিয়াকান্দি নদীবন্দর",
+  "name_en": "Sariakandi River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   130
+  ],
+  "source": "SRO 8 Jul 2026 (bdnews24/TBS); total river ports 56"
+ },
+ {
+  "id": 84,
+  "name_bn": "ধুনট নদীবন্দর",
+  "name_en": "Dhunat River Port",
+  "type": "river",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   13
+  ],
+  "upazila_ids": [
+   125
+  ],
+  "source": "SRO 8 Jul 2026 (bdnews24/TBS); total river ports 56"
+ }
+]

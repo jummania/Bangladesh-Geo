@@ -1,0 +1,162 @@
+[
+ {
+  "id": 1,
+  "port_id": 2,
+  "upazila_id": 226
+ },
+ {
+  "id": 2,
+  "port_id": 4,
+  "upazila_id": 257
+ },
+ {
+  "id": 3,
+  "port_id": 5,
+  "upazila_id": 70
+ },
+ {
+  "id": 4,
+  "port_id": 6,
+  "upazila_id": 434
+ },
+ {
+  "id": 5,
+  "port_id": 7,
+  "upazila_id": 246
+ },
+ {
+  "id": 6,
+  "port_id": 8,
+  "upazila_id": 398
+ },
+ {
+  "id": 7,
+  "port_id": 9,
+  "upazila_id": 74
+ },
+ {
+  "id": 8,
+  "port_id": 10,
+  "upazila_id": 298
+ },
+ {
+  "id": 9,
+  "port_id": 11,
+  "upazila_id": 327
+ },
+ {
+  "id": 10,
+  "port_id": 12,
+  "upazila_id": 93
+ },
+ {
+  "id": 11,
+  "port_id": 13,
+  "upazila_id": 263
+ },
+ {
+  "id": 12,
+  "port_id": 14,
+  "upazila_id": 71
+ },
+ {
+  "id": 13,
+  "port_id": 15,
+  "upazila_id": 165
+ },
+ {
+  "id": 14,
+  "port_id": 16,
+  "upazila_id": 7
+ },
+ {
+  "id": 15,
+  "port_id": 17,
+  "upazila_id": 28
+ },
+ {
+  "id": 16,
+  "port_id": 18,
+  "upazila_id": 363
+ },
+ {
+  "id": 17,
+  "port_id": 19,
+  "upazila_id": 312
+ },
+ {
+  "id": 18,
+  "port_id": 20,
+  "upazila_id": 259
+ },
+ {
+  "id": 19,
+  "port_id": 21,
+  "upazila_id": 471
+ },
+ {
+  "id": 20,
+  "port_id": 22,
+  "upazila_id": 176
+ },
+ {
+  "id": 21,
+  "port_id": 23,
+  "upazila_id": 285
+ },
+ {
+  "id": 22,
+  "port_id": 24,
+  "upazila_id": 358
+ },
+ {
+  "id": 23,
+  "port_id": 25,
+  "upazila_id": 230
+ },
+ {
+  "id": 24,
+  "port_id": 26,
+  "upazila_id": 435
+ },
+ {
+  "id": 25,
+  "port_id": 27,
+  "upazila_id": 231
+ },
+ {
+  "id": 26,
+  "port_id": 28,
+  "upazila_id": 178
+ },
+ {
+  "id": 27,
+  "port_id": 30,
+  "upazila_id": 57
+ },
+ {
+  "id": 28,
+  "port_id": 37,
+  "upazila_id": 462
+ },
+ {
+  "id": 29,
+  "port_id": 46,
+  "upazila_id": 353
+ },
+ {
+  "id": 30,
+  "port_id": 82,
+  "upazila_id": 121
+ },
+ {
+  "id": 31,
+  "port_id": 83,
+  "upazila_id": 130
+ },
+ {
+  "id": 32,
+  "port_id": 84,
+  "upazila_id": 125
+ }
+]
