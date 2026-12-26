@@ -2,6 +2,17 @@
 // UI URL mirrors API: /villages/8191 here, /api/villages/8191 for JSON.
 const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require('crypto');
 const SITE='https://geo.jummania.com';
+// Data last-updated date (Jumman, 2026-12-26): shown as plain text in the
+// footer so time-sensitive statuses (e.g. a port under construction) are
+// not misleading later. Update this ONE constant when data changes;
+// never render today's date automatically. shell.html/app.js carry the
+// same text as fallback/JS-toggle mirror — keep them in sync.
+const DATA_UPDATED='2026-12-26';
+const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
+ const bnM=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
+ const enM=['January','February','March','April','May','June','July','August','September','October','November','December'];
+ const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
+ return isEn()?`Last updated: ${d} ${enM[m-1]} ${y}`:`সর্বশেষ হালনাগাদ: ${bn(d)} ${bnM[m-1]} ${bn(y)}`;};
 const TABLES={
  divisions:{file:'divisions',bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
  districts:{file:'districts',bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
@@ -406,7 +417,7 @@ function analysisHtml(q){
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts,chain){
  const items=[];
- const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
+ const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','অবস্থার অর্থ':'What this means','ধরনের অর্থ':'What this means','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
  const fmtVal=v=>{ // never raw JSON/object/array/boolean in UI facts
    if(Array.isArray(v))return v.map(fmtVal).filter(Boolean).join(', ');
    if(typeof v==='boolean')return v?L('হ্যাঁ','Yes'):L('না','No');
@@ -463,6 +474,35 @@ function detailFacts(table,row,extraCounts,chain){
  if(table==='rivers'&&row.parent_river_id)addHtml('মূল নদী',placeCell('rivers',row.parent_river_id));
  const STATUS_TXT={vanished:L('হারিয়ে গেছে (নিমজ্জিত)','Vanished (submerged)'),proposed:L('প্রস্তাবিত','Proposed'),closed:L('বন্ধ','Closed'),suspended:L('স্থগিত','Suspended'),declared:L('ঘোষিত','Declared'),operational:L('চালু','Operational'),operational_bot:L('চালু (BOT)','Operational (BOT)'),declared_not_operational:L('ঘোষিত, চালু হয়নি','Declared, not operational'),declared_awaiting_activation:L('ঘোষিত, চালুর অপেক্ষায়','Declared, awaiting activation'),declared_reconstruction:L('ঘোষিত (পুনর্গঠনাধীন)','Declared (under reconstruction)'),declared_closed_awaiting_reopening:L('ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়','Declared, closed — awaiting reopening'),under_construction:L('নির্মাণাধীন','Under construction')};
  if(row.status&&row.status!=='existing'&&!row.status_bn)add('অবস্থা',STATUS_TXT[row.status]||String(row.status).replace(/_/g,' '));
+ // Plain-language meaning of status terms (Jumman, 2026-12-26: what does
+ // চালু (BOT) / ঘোষিত mean?). Plain 'declared' river ports are gazette-
+ // declared and may operate, so only declared_not_operational says
+ // "not yet operational" — never mislabel an operating river port.
+ const STATUS_MEANING={
+  operational_bot:L('BOT (Build-Operate-Transfer): বেসরকারি প্রতিষ্ঠান নির্মাণ ও পরিচালনা করে, মেয়াদ শেষে সরকারের কাছে হস্তান্তর করে।','BOT (Build-Operate-Transfer): a private operator builds and runs it, then hands it over to the government when the term ends.'),
+  declared:L('সরকারি প্রজ্ঞাপনে বন্দর হিসেবে ঘোষিত।','Declared as a port by government notification.'),
+  declared_not_operational:L('সরকার ঘোষণা করেছে, কিন্তু এখনো চালু হয়নি।','Declared by the government, but not yet operational.'),
+  declared_awaiting_activation:L('সরকার ঘোষণা করেছে, চালু হওয়ার অপেক্ষায় আছে।','Declared by the government, awaiting activation.'),
+  declared_reconstruction:L('ঘোষিত বন্দর, পুনর্গঠনের কাজ চলছে।','A declared port, currently under reconstruction.'),
+  declared_closed_awaiting_reopening:L('ঘোষিত বন্দর, এখন বন্ধ — পুনরায় চালুর অপেক্ষায়।','A declared port, currently closed and awaiting reopening.'),
+  under_construction:L('নির্মাণকাজ চলছে, এখনো পুরোপুরি চালু হয়নি।','Construction is ongoing; not yet fully operational.'),
+  closed:L('বন্ধ করে দেওয়া হয়েছে।','Has been closed.'),
+  suspended:L('কার্যক্রম স্থগিত আছে।','Operations are suspended.')};
+ if(row.status&&STATUS_MEANING[row.status])add('অবস্থার অর্থ',STATUS_MEANING[row.status]);
+ // Abbreviation/type meanings swept across tables (detail only).
+ const TYPE_MEANING={
+  cbhe:L('CBHE (Cross-Border Higher Education): বিদেশি বিশ্ববিদ্যালয়ের বাংলাদেশ ক্যাম্পাস।','CBHE (Cross-Border Higher Education): Bangladesh campus of a foreign university.'),
+  domestic_prior_approval:L('অভ্যন্তরীণ বিমানবন্দর; ব্যবহারে পূর্বানুমতি লাগে।','Domestic airport; prior approval is required for use.'),
+  domestic_no_service:L('অভ্যন্তরীণ বিমানবন্দর; বর্তমানে নিয়মিত সেবা নেই।','Domestic airport; no regular service at present.'),
+  GPO:L('GPO (General Post Office): প্রধান ডাকঘর।','GPO: General Post Office.'),
+  HO:L('HO (Head Post Office): প্রধান ডাকঘর (জেলা পর্যায়ের)।','HO: Head Post Office.'),
+  SO:L('SO (Sub Office): উপ-ডাকঘর।','SO: Sub Office.'),
+  TSO:L('TSO (Town Sub Office): শহরের উপ-ডাকঘর।','TSO: Town Sub Office.'),
+  UPO:L('UPO (Upazila Post Office): উপজেলা ডাকঘর।','UPO: Upazila Post Office.'),
+  EDSO:L('EDSO (Extra Departmental Sub Office): অতিরিক্ত বিভাগীয় উপ-ডাকঘর।','EDSO: Extra Departmental Sub Office.'),
+  EDBO:L('EDBO (Extra Departmental Branch Office): অতিরিক্ত বিভাগীয় শাখা ডাকঘর।','EDBO: Extra Departmental Branch Office.')};
+ if(typeof row.type==='string'&&TYPE_MEANING[row.type])add('ধরনের অর্থ',TYPE_MEANING[row.type]);
+ if(table==='airports'&&row.type==='under_construction')add('ধরনের অর্থ',STATUS_MEANING.under_construction);
  const chainIds=t=>new Set((chain||[]).filter(p=>p.table===t).map(p=>p.row.id));
  const extraDistricts=(row.district_ids||[]).filter(id=>!chainIds('districts').has(id));
  if(extraDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',extraDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
@@ -594,6 +634,8 @@ function render(meta,prerender,status){
  if(meta.jsonld)html=html.replace('</head>',
    `<script type="application/ld+json">${JSON.stringify(meta.jsonld).replace(/</g,'\\u003c')}</script>\n</head>`);
  html=html.replace(/<!--home-table-start-->[\s\S]*?<!--home-table-end-->/,'');
+ html=html.replace(/<p class="last-updated"[^>]*>[^<]*<\/p>/,
+   `<p class="last-updated" data-i18n="lastUpdated">${esc(lastUpdatedText())}</p>`);
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
