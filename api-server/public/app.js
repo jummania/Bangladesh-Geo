@@ -151,6 +151,19 @@ const namedCell = (table, id, bn, en) => {
   const label = lang === "bn" ? (bn || en) : (en || bn);
   return id != null && label ? placeLink(table, id, label) : null;
 };
+const nearestParentCell = r => {
+  const np = r.nearest_parent;
+  if (np) {
+    const label = lang === "bn" ? (np.name_bn || np.name_en) : (np.name_en || np.name_bn);
+    if (np.id != null) return placeLink(np.table, np.id, label);
+    return textCell(label);
+  }
+  return parentCell("unions", "unions", r.union_id)
+    || parentCell("thanas", "thanas", r.thana_id)
+    || parentCell("upazilas", "upazilas", r.upazila_id)
+    || parentCell("districts", "districts", r.district_id)
+    || parentCell("divisions", "divisions", r.division_id);
+};
 const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null, "formed_year"];
 const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en), "upazila"];
 const districtCol = ["district", r => parentCell("districts", "districts", r.district_id), "district"];
@@ -201,6 +214,7 @@ function cardHTML(table, r, clickableLabel) {
         + `<td>${esc(r.name_en || "—")}</td>`
       : `<td><a href="/${table}/${r.id}">${esc(r.name_en || "—")}</a></td>`
         + `<td>${esc(r.name_bn || "—")}</td>`)
+    + `<td>${nearestParentCell(r) || "—"}</td>`
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
         + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
@@ -238,6 +252,7 @@ function tableWrap(rows, withSource=true, start=1, table=null) {
     + `<th scope="col">#</th>` + (lang === "bn"
       ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
       : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
+    + sortTh(lang === "bn" ? "নিকটতম প্যারেন্ট" : "Nearest parent", "nearest_parent")
     + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
     + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;

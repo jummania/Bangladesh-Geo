@@ -550,10 +550,36 @@ const typeLabel=row=>isEn()
 const placeCell=(table,id)=>{const r=byId(table,id);
  return r?`<a href="/${table}/${r.id}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
+// Nearest parent column (Jumman, 2026-12-26): visible in EVERY table,
+// always the closest known parent (union/thana/upazila before district).
+function nearestParentCell(table,r){
+ const many=(t,ids)=>(ids||[]).map(id=>placeCell(t,id)).filter(Boolean).join(', ')||null;
+ if(table==='divisions')return null;
+ return placeCell('villages',r.village_id)||placeCell('unions',r.union_id)
+  ||placeCell('thanas',r.thana_id)||placeCell('municipalities',r.municipality_id)
+  ||placeCell('city-corporations',r.city_corporation_id)
+  ||placeCell('rivers',r.parent_river_id)
+  ||many('upazilas',r.upazila_ids)||placeCell('upazilas',r.upazila_id)
+  ||many('districts',r.district_ids)||placeCell('districts',r.district_id)
+  ||many('divisions',r.division_ids)||placeCell('divisions',r.division_id);
+}
+function nearestParentName(table,r){
+ const name=(t,id)=>{const x=id!=null?byId(t,id):null;return x?(x.name_bn||x.name_en):null;};
+ const many=(t,ids)=>(ids||[]).map(id=>name(t,id)).filter(Boolean).join(', ')||null;
+ if(table==='divisions')return null;
+ return name('villages',r.village_id)||name('unions',r.union_id)
+  ||name('thanas',r.thana_id)||name('municipalities',r.municipality_id)
+  ||name('city-corporations',r.city_corporation_id)
+  ||name('rivers',r.parent_river_id)
+  ||many('upazilas',r.upazila_ids)||name('upazilas',r.upazila_id)
+  ||many('districts',r.district_ids)||name('districts',r.district_id)
+  ||many('divisions',r.division_ids)||name('divisions',r.division_id);
+}
 // Resolve ancestor ids through the parent chain (village -> union -> …).
 function parentIds(row){
- let union_id=row.union_id,upazila_id=row.upazila_id,
-     district_id=row.district_id,division_id=row.division_id;
+ let union_id=row.union_id,upazila_id=row.upazila_id||(row.upazila_ids||[])[0],
+     district_id=row.district_id||(row.district_ids||[])[0],
+     division_id=row.division_id||(row.division_ids||[])[0];
  if(union_id&&!upazila_id){const u=byId('unions',union_id);if(u)upazila_id=u.upazila_id;}
  if(row.municipality_id&&!upazila_id){const m=byId('municipalities',row.municipality_id);
    if(m){upazila_id=m.upazila_id;district_id=district_id||m.district_id;}}
@@ -673,6 +699,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
         +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
+   +`<td>${nearestParentCell(table,r)||'—'}</td>`
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
@@ -694,6 +721,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
   +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
                               :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
+  +th(L('নিকটতম প্যারেন্ট','Nearest parent'),'nearest_parent')
   +(NO_POP.has(table)?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
   +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode'}[label]||label):label,key)).join('')
   +`</tr></thead>`
