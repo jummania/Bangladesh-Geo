@@ -85,14 +85,14 @@ const SOURCES={
  thanas:'তথ্যসূত্র: বাংলা উইকিপিডিয়ার বাংলাদেশের থানার তালিকা।',
  'mass-graves':'তথ্যসূত্র: সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের বধ্যভূমি ও গণকবরের তালিকা।',
  'tourist-places':'তথ্যসূত্র: VromonGuide, Unseen Bangladesh, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24-এর তালিকা মিলিয়ে।',
- rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা বাংলাদেশ পানি উন্নয়ন বোর্ডের (পাউবো) ৪০৫ নদীর তালিকা অনুযায়ী (২০১১ সালের তালিকা, bwdb.gov.bd-তে প্রকাশিত)। ২০২৫ সালে সরকার ১,৪১৫ নদীর নতুন তালিকা প্রকাশ করেছে; সেই মূল তালিকা পেলে এখানে হালনাগাদ করা হবে।',
+ rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
 };
 const SOURCES_EN={
  postcodes:'Source: ifahimreza/bangladesh-geojson postcode list.',
  thanas:'Source: Bangla Wikipedia list of thanas of Bangladesh.',
  'mass-graves':'Source: Songramer Notebook and Ministry of Liberation War Affairs list of killing fields and mass graves.',
  'tourist-places':'Source: VromonGuide, Unseen Bangladesh, Department of Archaeology, Bengali Wikipedia, Wikivoyage and Goofly24 lists merged.',
- rivers:'Note: this list follows the Bangladesh Water Development Board (BWDB) list of 405 rivers (2011 list, published on bwdb.gov.bd). In 2025 the government published a new list of 1,415 rivers; this will be updated when that original list is obtained.',
+ rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
 };
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
  :(SOURCES[t]||'তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।');
@@ -379,9 +379,12 @@ function detailFacts(table,row,extraCounts){
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));
  if(!isEn())add('ধরন',row.type_bn);
- if(row.bwdb_zone_bn)add('বাপাউবো জোন',isEn()?(row.bwdb_zone_en||row.bwdb_zone_bn):row.bwdb_zone_bn);
- if(row.border_river!=null)add('সীমান্ত নদী',row.border_river?L('হ্যাঁ','Yes'):L('না','No'));
- if(row.flow)add('প্রবাহ',row.flow==='perennial'?L('বারোমাসি','Perennial'):L('মৌসুমী','Seasonal'));
+ if(row.length_km!=null)add('দৈর্ঘ্য',isEn()?bnNum(row.length_km)+' km':bnNum(row.length_km)+' কিলোমিটার');
+ if(row.source_mouth)add('উৎস মুখ',row.source_mouth);
+ if(row.outfall_mouth)add('পতিত মুখ',row.outfall_mouth);
+ if(row.local_name)add('স্থানীয় নাম',row.local_name);
+ if(Array.isArray(row.district_ids)&&row.district_ids.length){const ds=load('districts');addHtml('প্রবাহিত জেলা',row.district_ids.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ if(Array.isArray(row.upazila_ids)&&row.upazila_ids.length){const us=load('upazilas');addHtml('প্রবাহিত উপজেলা',row.upazila_ids.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="/upazilas/${id}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
  add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
  add('মৌজা',row.mauza_en||row.mouza);add('মৌজা কোড',row.mauza_code);
@@ -442,7 +445,7 @@ function render(meta,prerender,status){
    html=html.replace(/<p class="footer-links">[\s\S]*?<\/p>/,
      '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/postcodes?lang=en">Postcode</a> · <a href="/mass-graves?lang=en">Killing Field & Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
    html=html.replace('<a href="/sources" data-i18n="footer">','<a href="/sources?lang=en" data-i18n="footer">');
-   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['3,048','Killing Field & Mass Grave'],['1,349','Postcode'],['638','Thana'],['2,027','Tourist Place']];
+   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['3,048','Killing Field & Mass Grave'],['1,349','Postcode'],['638','Thana'],['2,175','Tourist Place']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats" aria-live="polite">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -537,7 +540,7 @@ const TABLE_COLS={
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
  'tourist-places':[['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
- rivers:[['বাপাউবো জোন',r=>textCell(isEn()?(r.bwdb_zone_en||r.bwdb_zone_bn):r.bwdb_zone_bn),'bwdb_zone'],['সীমান্ত নদী',r=>textCell(r.border_river?L('হ্যাঁ','Yes'):L('না','No')),'border_river'],['প্রবাহ',r=>textCell(r.flow==='perennial'?L('বারোমাসি','Perennial'):L('মৌসুমী','Seasonal')),'flow']],
+ rivers:[['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
 };
 // Tables with no population/households of their own get no such columns.
 const NO_POP=new Set(['mass-graves','postcodes','thanas','tourist-places','rivers']);
@@ -546,7 +549,7 @@ const NO_POP=new Set(['mass-graves','postcodes','thanas','tourist-places','river
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','location','postcode','bwdb_zone','border_river','flow']);
+ 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth']);
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';
  const sort=params&&SORT_KEYS.has(params[sp])?params[sp]:null;
@@ -661,7 +664,7 @@ const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্য
 <li><strong>বাংলা উইকিপিডিয়া — থানার তালিকা</strong><br><strong>৬৩৮টি</strong> থানার নাম ও জেলা এখান থেকে নেওয়া হয়েছে।<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">বাংলাদেশের থানার তালিকা</a></li>
 <li><strong>ifahimreza/bangladesh-geojson — পোস্টকোড</strong><br><strong>১,৩৪৯টি</strong> পোস্টকোড ও পোস্ট অফিসের নাম এখান থেকে নেওয়া হয়েছে।<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয় — বধ্যভূমি ও গণকবর</strong><br><strong>৩,০৪৮টি</strong> বধ্যভূমি ও গণকবরের নাম, বিবরণ ও অবস্থান এই দুই সূত্র থেকে নেওয়া হয়েছে।<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">সংগ্রামের নোটবুক</a></li>
-<li><strong>VromonGuide — ভ্রমণের জায়গা</strong><br>VromonGuide (৮৫৪টি), Unseen Bangladesh-এর ৬৪ জেলার তালিকা (১১৮টি), উইকিভ্রমণের জেলাওয়ারী তালিকা (৯৩২টি, ৬০ জেলা), Goofly24-এর ৬৪ জেলার তালিকা, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত প্রত্নস্থল (২৩৩টি) ও বাংলা উইকিপিডিয়ার উল্লেখযোগ্য স্থান মিলিয়ে, duplicate বাদ দিয়ে মোট <strong>২,০২৭টি</strong>।<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
+<li><strong>VromonGuide — ভ্রমণের জায়গা</strong><br>VromonGuide (৮৫৪টি), Unseen Bangladesh-এর ৬৪ জেলার তালিকা (১১৮টি), উইকিভ্রমণের জেলাওয়ারী তালিকা (৯৩২টি, ৬০ জেলা), Goofly24-এর ৬৪ জেলার তালিকা, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত প্রত্নস্থল (২৩৩টি) ও বাংলা উইকিপিডিয়ার উল্লেখযোগ্য স্থান মিলিয়ে, duplicate বাদ দিয়ে মোট <strong>২,১৭৫টি</strong>।<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
 <li><strong>Jummania-র নিজস্ব সংগ্রহ</strong><br>বিভাগ, জেলা, উপজেলা ও ইউনিয়নের মূল কাঠামো, গঠনের বছর, ওয়েবসাইটের ঠিকানা এবং অবস্থান Jummania-র হাতে তৈরি ডাটাবেজ থেকে এসেছে।</li>
 </ol>
 <p>কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।</p></section>`;
@@ -676,7 +679,7 @@ const SOURCES_PAGE_EN=`<section class="seo-prerender sources-page"><h2>Sources</
 <li><strong>Bangla Wikipedia — list of thanas</strong><br>Names and districts of <strong>638</strong> thanas were taken from here.<br><a href="https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE" target="_blank" rel="noopener">List of thanas of Bangladesh</a></li>
 <li><strong>ifahimreza/bangladesh-geojson — postcodes</strong><br><strong>1,349</strong> postcodes and post office names were taken from here.<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>Songramer Notebook and Ministry of Liberation War Affairs — killing fields and mass graves</strong><br>Names, descriptions and locations of <strong>3,048</strong> killing fields and mass graves were taken from these two sources.<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">Songramer Notebook</a></li>
-<li><strong>VromonGuide — tourist places</strong><br>VromonGuide (854), Unseen Bangladesh 64-district list (118), Wikivoyage district list (932, 60 districts), Goofly24 64-district list, Department of Archaeology protected sites (233) and Bengali Wikipedia notable places merged and deduplicated, for <strong>2,027</strong> total.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
+<li><strong>VromonGuide — tourist places</strong><br>VromonGuide (854), Unseen Bangladesh 64-district list (118), Wikivoyage district list (932, 60 districts), Goofly24 64-district list, Department of Archaeology protected sites (233) and Bengali Wikipedia notable places merged and deduplicated, for <strong>2,175</strong> total.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
 <li><strong>Jummania's own collection</strong><br>The main structure of divisions, districts, upazilas and unions, formed years, website addresses and locations came from Jummania's hand-made database.</li>
 </ol>
 <p>If you find an error in any data, let us know in the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> and it will be verified and corrected.</p></section>`;
