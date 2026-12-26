@@ -91,7 +91,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "গুলিয়াখালী সমুদ্র সৈকত বাংলাদেশের চট্টগ্রামের সীতাকুণ্ড উপজেলায় নদীর মোহনায় অবস্থিত। এটি মুরাদপুর সৈকত নামেও পরিচিত। সমুদ্রসৈকতটিকে পর্যটন সংরক্ষিত এলাকা ঘোষণা করেছে সরকার। উপকূলীয় সংরক্ষিত বনাঞ্চলের ২৫৯ দশমিক ১০ একর জায়গা এই ঘোষণার আওতায় থাকবে।"
  },
@@ -655,7 +656,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বাঁশখালী ইকোপার্ক বাংলাদেশের চট্টগ্রাম জেলার বাশঁখালী উপজেলায় অবস্থিত একটি প্রাকৃতিক ইকোপার্ক। প্রকৃতির নৈসর্গিক সৌন্দর্যমন্ডিত উঁচু-নিচু পাহাড়, লেকের স্বচ্ছ পানি, বনাঞ্চল ও বঙ্গোপসাগরের বিস্তৃত তটরেখা নিয়ে গঠিত হয়েছে ইকোপার্কটি।"
  },
@@ -672,7 +674,8 @@
   "source_url": "https://vromonguide.com/place/sonaichhari-trail-chittagong",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "চট্টগ্রামের বারৈয়াঢালা অভয়ারণ্যের অন্তর্ভুক্ত মীরসরাইয়ের হাদি ফকিরহাট বাজার সংলগ্ন সোনাইছড়ি ট্রেইল (Sonaichhari Trail) ডে ট্রিপের জন্য…"
  },
@@ -785,7 +788,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বায়েজিদ বোস্তামীর মাজার চট্টগ্রামের নাসিরাবাদের একটি পাহাড়ের উপরে অবস্থিত। ইরানের বিখ্যাত সুফি বায়েজিদ বোস্তামীর নামে গড়ে উঠা এই মাজার চট্টগ্রামের ধর্মপ্রাণ মানুষের পাশাপাশি চট্টগ্রামে আসা দেশী বিদেশী পর্যটকদের জন্যও একটি অত্যন্ত আকর্ষণীয় স্থান। বেশ কিছু মানুষের ধারণা যে এখানেই বায়েজিদ বোস্তামীর কবর অবস্থিত এবং তাঁরা এই বিশ্বাস থেকেই তার কবর জিয়ারত করতে যান। কিন্তু আসলে তা সত্য নয়। তাঁর কব"
  },
@@ -920,7 +924,7 @@
   "id": 51,
   "division_id": 2,
   "district_id": 1,
-  "upazila_id": null,
+  "upazila_id": 51,
   "thana_id": 180,
   "union_id": null,
   "name_bn": "সীতাকুণ্ড ইকো পার্ক",
@@ -929,7 +933,8 @@
   "source_url": "https://vromonguide.com/place/sitakunda-eco-park",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "সীতাকুণ্ড ইকো পার্ক (Sitakunda Eco Park) চট্টগ্রাম শহর থেকে মাত্র ৩৫ কিলোমিটার দূরে অবস্থিত। যা বর্তমানে…"
  },
@@ -1000,7 +1005,8 @@
   "source_url": "https://vromonguide.com/place/jahapur-zamidar-bari-comilla",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "কালের বিবর্তনে জমিদারী প্রথার বিলুপ্তি ঘটলেও কুমিল্লা জেলার মুরাদনগরে অবস্থিত জাহাপুর জমিদার বাড়ি (Jahapur Zamidar Bari)…"
  },
@@ -1019,7 +1025,8 @@
   "sources": [
    "vromonguide",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "ইটাখোলা মুড়া বাংলাদেশের কুমিল্লা জেলার ময়নামতি অঞ্চলে অবস্থিত একটি প্রত্নতাত্ত্বিক সৌধস্থল। এটি কুমিল্লা সদর উপজেলার হতে পশ্চিম দিকে ৮ কিমি দূরে কোটবাড়ি সড়কের ওপারে রূপবান মুড়ার উল্টোদিকে অবস্থিত। এই প্রত্নস্থান পাহাড়ের গায়ের তিনটি স্তরে বিদ্যমান। প্রাচীনকাল থেকেই এই স্থানটি ইট পোড়ানোর খনি হিসেবে ব্যবহৃত হয়ে আসছে। এজন্যই এর এরকম নামকরণ করা হয়েছে।"
  },
@@ -1042,24 +1049,6 @@
   "description": "কুমিল্লা জেলার কোটবাড়ির জামমূড়ায় লালমাই পাহাড়ের ১২ একর জায়গা নিয়ে ডাইনোসর পার্ক নির্মাণ করা হয়েছে। সমতল…"
  },
  {
-  "id": 58,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বাংলাদেশ পল্লী উন্নয়ন একাডেমী",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://vromonguide.com/place/bangladesh-academy-for-rural-development-bard-comilla",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide",
-   "bn.wikipedia"
-  ],
-  "description": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি বা বার্ড, বাংলাদেশের পল্লী উন্নয়ন ও সমবায় বিভাগের অধীনস্থ একটি স্বায়ত্বশাসিত প্রতিষ্ঠান। ১৯৫৯ সালে প্রতিষ্ঠিত এ প্রতিষ্ঠানটি পল্লী উন্নয়নের ক্ষেত্রে প্রশিক্ষণ, গবেষণা ও প্রায়োগিক গবেষণার মাধ্যমে পল্লী অঞ্চলের মানুষের আর্থ-সামাজিক উন্নয়ন তথা পল্লীর দারিদ্র্য বিমোচনে নিরলস সহায়তা করে যাচ্ছে। প্রতিষ্ঠানটি কুমিল্লা শহর থেকে ১০ কিলোমিটার পশ্চিমে কোটবাড়ীতে অবস্থিত।"
- },
- {
   "id": 59,
   "division_id": 2,
   "district_id": 10,
@@ -1074,7 +1063,8 @@
   "sources": [
    "vromonguide",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "রূপবান মুড়া বাংলাদেশের কুমিল্লা জেলার কোটবাড়িতে অবস্থিত একটি প্রত্নত্ত্বাতিক স্থান।"
  },
@@ -1223,7 +1213,9 @@
   "sources": [
    "vromonguide",
    "unseenbangladesh",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "ময়নামতি ওয়ার সিমেট্রি বাংলাদেশের কুমিল্লা জেলায় অবস্থিত একটি কমনওয়েলথ যুদ্ধ সমাধিস্থল। ১৯৪১-১৯৪৫ সালে বার্মায় সংঘটিত যুদ্ধে যে ৪৫০০০ কমনওয়েলথ সৈনিক নিহত হন, তাদের স্মৃতি রক্ষার্থে মিয়ানমার (তৎকালীন বার্মা), আসাম, এবং বাংলাদেশে ৯টি রণ সমাধিক্ষেত্র তৈরি করা হয়েছে। বাংলাদেশে দুটি কমনওয়েলথ রণ সমাধিক্ষেত্র আছে, যার অপরটি চট্টগ্রামে অবস্থিত, চট্টগ্রাম ওয়ার সিমেট্রি। প্রতিবছর প্রচুর দর্শনার্থী "
  },
@@ -1312,7 +1304,8 @@
   "source_url": "https://vromonguide.com/place/birshrestho-ruhul-amin-memorial-museum-noakhali",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "১৯৭১ সালের মহান মুক্তিযুদ্ধে শহীদ সাতজন বীরশ্রেষ্ঠের মধ্যে মোঃ রুহুল আমিন অন্যতম। ২০০৮ সালের ২০ জুলাই…"
  },
@@ -1330,7 +1323,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "১৯৩৪ সালে জামালপুর মহকুমা কংগ্রেসের সম্পাদক নাসির উদ্দিন সরকার (অধুনা বাংলাদেশে) মেলান্দহ উপজেলায় গড়ে তোলেন গান্ধী আশ্রমটি। মেলান্দহ উপজেলা সদর থেকে প্রায় ১৫ কিলোমিটার দূরে ঝিনাই নদীর তীরে ঝাউগড়া ইউনিয়নের কাপাসহাটিয়া গ্রামে আশ্রমটি অবস্থিত। গান্ধীভক্ত কমরেড নাসির উদ্দিন সরকার এ আশ্রমে গ্রামের মানুষকে স্বদেশি চেতনায় উজ্জীবিত করে চরকায় সুতা তৈরি, হস্তশিল্প প্রশিক্ষণ, লেখাপড়া ও শরীরচর্চা কার"
  },
@@ -1921,7 +1915,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "মারায়ন তং বাংলাদেশের বান্দরবান জেলার আলীকদম থানায় অবস্থিত একটি পাহাড় ও পর্যটন আকর্ষণ স্থল। সমুদ্রপৃষ্ঠ থেকে পাহাড়টির উচ্চতা প্রায় ১৬৪০-১৬৬০ফুট। এটি মাতাই হিল,মেরাই তং জাদি, মারায়ং তং, মেরাইথং সহ বিভিন্ন নামে পরিচিত"
  },
@@ -2183,13 +2178,14 @@
   "upazila_id": null,
   "thana_id": null,
   "union_id": null,
-  "name_bn": "হর্টিকালচার হ্যারিটেজ পার্ক",
+  "name_bn": "হর্টিকালচার হেরিটেজ পার্ক",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://vromonguide.com/place/horticulture-heritage-park",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "পাহাড়ী সৌন্দর্যের শহর খাগড়াছড়ি জেলার জিরো পয়েন্ট থেকে ৩ কিলোমিটার দূরে খাগড়াছড়ি পার্বত্য জেলা পরিষদের তত্ত্বাবধানে…"
  },
@@ -2225,7 +2221,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "তৈদুছড়া ঝর্ণা বাংলাদেশের খাগড়াছড়ি জেলার দীঘিনালা উপজেলায় অবস্থিত। ত্রিপুরা ভাষায় তৈদু মানে হল পানির দরজা এবং ছড়া মানে ঝর্ণা।"
  },
@@ -2278,27 +2275,10 @@
   "source_url": "https://vromonguide.com/place/newzeland-para-khagrachari",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
-  ],
-  "description": "খাগড়াছড়ি জেলা সদর হতে মাত্র দেড় কিলোমিটার দূরে অবস্থিত পানখাইয়া পাড়া এবং পেরাছড়ার কিছু অংশ দেখতে…"
- },
- {
-  "id": 127,
-  "division_id": 2,
-  "district_id": 21,
-  "upazila_id": 175,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রিসাং ঝর্ণা",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://vromonguide.com/place/risang-waterfall-khagrachari",
-  "parent_matched": true,
-  "sources": [
    "vromonguide",
    "goofly24"
   ],
-  "description": "খাগড়াছড়ি জেলার মাটিরাঙ্গা উপজেলার সাপমারা গ্রামে অপূর্ব সুন্দর রিসাং ঝর্ণার অবস্থান। স্থানীয়দের কাছে রিসাং ঝর্ণা (Risang…"
+  "description": "খাগড়াছড়ি জেলা সদর হতে মাত্র দেড় কিলোমিটার দূরে অবস্থিত পানখাইয়া পাড়া এবং পেরাছড়ার কিছু অংশ দেখতে…"
  },
  {
   "id": 128,
@@ -2604,7 +2584,8 @@
   "source_url": "https://vromonguide.com/place/munshi-abdur-rauf-monument",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রাঙ্গামাটি জেলার নানিয়ারচরের বুড়িঘাটে কাপ্তাই লেকের ছোট্ট এক দ্বীপে চিরনিদ্রায় শায়িত আছেন বাঙ্গালির অন্যতম এক বীর…"
  },
@@ -2676,7 +2657,8 @@
   "source_url": "https://vromonguide.com/place/aronnak-holiday-resort",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রাঙ্গামাটি জেলার সেনানিবাস এলাকায় মনোরম প্রাকৃতিক পরিবেশে নির্মিত পারিবারিক বিনোদন কেন্দ্রের নাম আরণ্যক হলিডে রিসোর্ট (Aronnak…"
  },
@@ -2752,7 +2734,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "কুল্লাপাথর শহীদ স্মৃতিসৌধ বা শুধু কুল্লাপাথর বা কোল্লাপাথর বাংলাদেশের ব্রাহ্মণবাড়িয়া জেলার কসবা উপজেলায় অবস্থিত বাংলাদেশের স্বাধীনতা যুদ্ধে শহীদ মুক্তিযোদ্ধাদের একটি সমাধিস্থল। একটি ছোট টিলার উপরে এই সমাধিস্থল অবস্থিত। কসবা বাংলাদেশের একটি সীমান্তবর্তী উপজেলা যা মুক্তিযুদ্ধের সময় ২ নম্বর সেক্টরের আওতায় ছিল এবং এর পাশের ভারতের আগরতলা, যেখানে মুক্তিযুদ্ধের সময় মুক্তিযোদ্ধা প্রশিক্ষণ ক্যাম্প স্"
  },
@@ -2930,23 +2913,6 @@
   "description": "চাঁদপুর জেলার শাহরাস্তি উপজেলার শ্রীপুর গ্রামে ইসলাম ধর্ম প্রচারক হযরত শাহরাস্তির মাজার (Hazrat Shahrasti Mazar) অবস্থিত।…"
  },
  {
-  "id": 163,
-  "division_id": 2,
-  "district_id": 41,
-  "upazila_id": 26,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "লোহাগড়া মঠ",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://vromonguide.com/place/lohagarh-moth-chandpur",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide"
-  ],
-  "description": "চাঁদপুর জেলার ফরিদগঞ্জ উপজেলার চান্দ্রা বাজার থেকে দেড় কিলোমিটার দূরে অবস্থিত লোহাগড়া মঠ (Lohagarh Moth) একটি…"
- },
- {
   "id": 164,
   "division_id": 2,
   "district_id": 41,
@@ -2996,7 +2962,8 @@
   "source_url": "https://vromonguide.com/place/hajigonj-boro-masjid",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "চাঁদপুর জেলার হাজীগঞ্জে অবস্থিত শৈল্পিক কারুকার্যময় হাজীগঞ্জ ঐতিহাসিক বড় মসজিদটি আয়তনের দিক দিয়ে উপমহাদেশের সর্ববৃহৎ মসজিদগুলোর…"
  },
@@ -3534,7 +3501,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "goofly24"
+   "goofly24",
+   "bn.wikivoyage"
   ],
   "description": "ফেনী জেলা থেকে ২৪ কিলোমিটার দূরে চম্পকনগরে শমসের গাজীর দীঘি (Shamsher Gazi Pond) অবস্থিত। নবাব সিরাজদৌল্লার…"
  },
@@ -3568,7 +3536,8 @@
   "source_url": "https://vromonguide.com/place/shamser-gazir-bansher-kella-resort-feni",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ফেনী জেলার ছাগলনাইয়া উপজেলায় ভারত সীমান্তের কাছে গ্রাম বাংলার লোক সংস্কৃতির বিভিন্ন উপকরণের সমন্বয়ে শমসের গাজীর…"
  },
@@ -3623,7 +3592,8 @@
   "source_url": "https://vromonguide.com/place/abdus-salam-memorial-museum",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ভাষা শহীদ আব্দুস সালাম ২৭ নভেম্বর ১৯২৫ সালে ফেনী (Feni) জেলার লক্ষণপুর গ্রামে জন্ম গ্রহণ করেন।…"
  },
@@ -3697,7 +3667,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "লক্ষ্মীপুর জেলার কমলনগরের হাজিরহাটের কাছে কমরেড তোয়াহা স্মৃতিসৌধ (Comrade Toaha Smriti Soudho) অবস্থিত। কমলনগর অতীতে কমলনগর…"
  },
@@ -3825,7 +3796,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "দালাল বাজার জমিদার বাড়ি বাংলাদেশের লক্ষ্মীপুর জেলার লক্ষ্মীপুর সদর উপজেলার দালাল বাজার নামক স্থানে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -3894,7 +3866,8 @@
   "source_url": "https://vromonguide.com/place/devi-chowdhuryan-palace-rangpur",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রংপুর জেলার পীরগাছা উপজেলা কার্যালয় ও পীরগাছা রেলওয়ে ষ্টেশনের কাছে দেবী চৌধুরাণীর রাজবাড়ি (Devi Chowdhuryan Palace)…"
  },
@@ -3947,7 +3920,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "বিভাগীয় শহর রংপুরের গঙ্গাচড়া উপজেলার খলেয়া গুঞ্জিপুর এলাকার প্রায় ১০০ একর জায়গা জুড়ে ২০০১ সালে স্থাপিত…"
  },
@@ -4003,7 +3977,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "সুরা মসজিদ, সুরম্য মসজিদ বা শুজা মসজিদ বাংলাদেশের রংপুর বিভাগের অবস্থিত একটি প্রাচীন মসজিদ। এটি দিনাজপুর জেলার ঘোড়াঘাট উপজেলার অন্তর্গত একটি প্রাচীন মসজিদ। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ্তর এর তালিকাভুক্ত একটি প্রত্নতাত্ত্বিক স্থাপনা। এই মসজিদে গ্রানাইটসহ নানা মূল্যবান পাথরের অস্তিত্ব পাওয়া যায়।"
  },
@@ -4038,7 +4013,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "দিনাজপুর রাজবাড়ি বাংলাদেশের রংপুর বিভাগের দিনাজপুর জেলার সদর উত্তর-পূর্ব দিকে অবস্থিত। 'রাজবাড়ী' গ্রামের সন্নিকটে এই স্থানটি “রাজ বাটিকা” নামে বিশেষভাবে পরিচিত। উল্লেখ্য যে, প্রাচীন এই রাজ বাড়িটির নামেই গ্রামের নামকরণ হয়েছে। এটি দিনাজপুর কেন্দ্রীয় বাসটার্মিনাল এর পূর্বে অবস্থিত।"
  },
@@ -4169,7 +4145,8 @@
   "source_url": "https://vromonguide.com/place/sks-inn-resort-gaibandha",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "গাইবান্ধা জেলা সদরের রাধাকৃষ্ণপুরে অবস্থিত একটি আধুনিক রিসোর্টের নাম এসকেএস ইন (SKS Inn)। শহর থেকে মাত্র…"
  },
@@ -4225,7 +4202,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বালাসীঘাট বাংলাদেশের গাইবান্ধা জেলার ফুলছড়ি উপজেলায় অবস্থিত একটি নৌবন্দর ও দর্শনীয় স্থান। যমুনা নদীর পারে অবস্থিত এই ঘাটটি রেলওয়ের লোড-আনলোড স্টেশন হিসেবেও ব্যবহার করা হয়। এই ঘাট বা নৌবন্দরের মাধ্যমে দেশের বিভিন্ন স্থানসহ বিদেশেও পণ্য পরিবহন করা হয়। ব্রিটিশ শাসনামলে ব্রিটিশরা ফুলছড়ি ঘাটকে তাদের বিভিন্ন পণ্য আনানেওয়ার কাজে ব্যবহার করতেন। ১৯৯০ সালের পর যমুনা নদীর নাব্যতা সঙ্কটের কারণে ফেরি স"
  },
@@ -4316,7 +4294,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "কুড়িগ্রামের উলিপুর উপজেলার ধরনীবাড়ী ইউনিয়নে উলিপুর মুন্সিবাড়ীর (Ulipur Munshi Bari) অবস্থান। উলিপুর বাজার থেকে মাত্র ২…"
  },
@@ -4363,15 +4342,17 @@
   "district_id": 54,
   "upazila_id": 431,
   "thana_id": null,
-  "union_id": null,
-  "name_bn": "ভেতরবন্দ জমিদার বাড়ি",
+  "union_id": 3957,
+  "name_bn": "ভিতরবন্দ জমিদার বাড়ি",
   "name_en": null,
-  "parent_level": "upazila",
+  "parent_level": "union",
   "source_url": "https://vromonguide.com/place/bhetarbandh-zamindar-bari",
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "ভিতরবন্দ জমিদার বাড়ি বাংলাদেশ এর কুড়িগ্রাম জেলার নাগেশ্বরী উপজেলার ভিতরবন্দ ইউনিয়নের ভিতরবন্দ গ্রামে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -4409,7 +4390,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "নাওডাঙ্গা জমিদার বাড়ি বাংলাদেশ এর কুড়িগ্রাম জেলার ফুলবাড়ী উপজেলার নাওডাঙ্গা ইউনিয়নে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -4426,7 +4408,8 @@
   "source_url": "https://vromonguide.com/place/nidaria-mosjid-lalmonirhat",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "লালমনিরহাট সদর উপজেলাধীন পঞ্চগ্রাম ইউনিয়নের বড়বাড়িতে প্রায় ৩০০ বছরের প্রাচীন মুসলিম স্থাপত্য নিদর্শন নিদাড়িয়া মসজিদ (Nidaria…"
  },
@@ -4444,7 +4427,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "তুষভান্ডার জমিদার বাড়ি বাংলাদেশের রংপুর বিভাগের লালমনিরহাট জেলার অন্তর্গত কালীগঞ্জ উপজেলার এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -4482,7 +4466,9 @@
   "sources": [
    "vromonguide",
    "unseenbangladesh",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "তিনবিঘা করিডোর হল বাংলাদেশ–ভারত সীমান্তে একটি স্বতন্ত্র ভূমি যা ভারতের মালিকানাধীন তিন বিঘা জায়গার মধ্যে অবস্থিত। ২০১২ সালের সেপ্টেম্বরে বাংলাদেশের দহগ্রাম-আঙ্গরাপোতা ছিটমহলে যাতায়াতের সুবিধার্থে এটি বাংলাদেশকে ইজারার মাধ্যমে দেওয়া হয়। এটি ভারতের পশ্চিমবঙ্গের কোচবিহার জেলার মেখলিগঞ্জ মহকুমা ও বাংলাদেশের লালমনিরহাট জেলার পাটগ্রাম উপজেলার সীমান্তে অবস্থিত।"
  },
@@ -4714,7 +4700,8 @@
   "source_url": "https://vromonguide.com/place/tetulia-zila-parishad-dak-bungalow",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "পঞ্চগড় জেলার তেঁতুলিয়া উপজেলা থেকে ২১ কিলোমিটার দূরে ভারতের সীমান্তবর্তী মহানন্দা নদীর তীর ঘেঁষে ঐতিহাসিক তেঁতুলিয়া…"
  },
@@ -4950,7 +4937,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "হরিপুর জমিদার বাড়ি বা হরিপুর রাজবাড়ি বাংলাদেশের ঠাকুরগাঁও জেলার হরিপুর উপজেলার কেন্দ্রস্থলে অবস্থিত। এই রাজবাড়ি হরিপুরের জমিদারদের দ্বারা প্রতিষ্ঠিত। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ্তর এর তালিকাভুক্ত একটি প্রত্নতাত্ত্বিক স্থাপনা। ৩ একর ২৭ শতক জমির উপর এই জমিদার বাড়িটি এবং জমিদারি পরিচালনার জন্য কাচারী, ধর্মীয় উৎসবের জন্য বিভিন্ন উপাসনলয়, বিনোদনের জন্য নাচমহল, নাগমহল, অন্দরমহল ও অন্ধকূপ ইত্যা"
  },
@@ -4967,7 +4955,8 @@
   "source_url": "https://vromonguide.com/place/surjapuri-mango-tree-thakurgaon",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ঠাকুরগাঁও জেলার বালিয়াডাঙ্গী উপজেলার হরিণ মারি সীমান্তের মন্ডু মালা গ্রামে এমন ব্যতিক্রমী এক প্রাচীন আম গাছ…"
  },
@@ -5022,7 +5011,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "রাজা টংকনাথের রাজবাড়ি ১৯০০ খ্রিষ্টাব্দের প্রথম দিকে মালদুয়ার পরগণার অন্তর্গত ছিলো । যা বর্তমানে বাংলাদেশের ঠাকুরগাঁও সদর উপজেলা হতে ৪০ কিলোমিটার দূরে রাণীশংকৈল উপজেলায় অবস্থিত।"
  },
@@ -5063,7 +5053,8 @@
    "vromonguide",
    "unseenbangladesh",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "আহসান মঞ্জিল পুরান ঢাকার ইসলামপুরের কুমারটুলী এলাকায় বুড়িগঙ্গা নদীর তীরে অবস্থিত। এটি পূর্বে ছিল ঢাকার নবাবদের আবাসিক প্রাসাদ ও জমিদারীর সদর কাচারি। বর্তমানে এটি জাদুঘর হিসাবে ব্যবহৃত হচ্ছে। এর প্রতিষ্ঠাতা নওয়াব আবদুল গনি। তিনি তার পুত্র খাজা আহসানুল্লাহ-র নামানুসারে এর নামকরণ করেন।১৮৫৯ খ্রিষ্টাব্দে আহসান মঞ্জিলের নির্মাণ কাজ শুরু হয়ে ১৮৭২ খ্রিষ্টাব্দে সমাপ্ত হয়। ১৯০৬ খ্রিষ্টাব্দে এখানে এক অন"
  },
@@ -5491,7 +5482,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "বড় কাটরা ঢাকায় চকবাজারের দক্ষিণে অবস্থিত মুঘল আমলের একটি সরাইখানা। সম্রাট শাহজাহানের পুত্র শাহ সুজার নির্দেশে ১৬৪৪ থেকে ১৬৪৬ খ্রিস্টাব্দে দিওয়ান (প্রধান রাজস্ব কর্মকর্তা) মীর আবুল কাসিম দ্বারা বুড়িগঙ্গা নদীর তীরে এই ইমারতটি নির্মাণ করা হয়। তিনি মীর-ই-ইমারত নামে পরিচিত ছিলেন। প্রথমে এতে শাহ সুজার বসবাস করার কথা থাকলেও পরে এটি মুসাফিরখানা হিসাবে ব্যবহৃত হয়। বর্তমানে এটি জামিয়া হোসাইনিয়া আশরা"
  },
@@ -5509,7 +5501,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "তামান্না ওয়ার্ল্ড ফ্যামিলি পার্ক রাজধানী ঢাকার মিরপুর ১ নম্বরের চটবাড়ি এলাকায় বেড়িবাঁধ সড়কের পাশে অবস্থিত। প্রায় এক একর জায়গাজুড়ে গড়ে তোলা হয়েছে এই পারিবারিক বিনোদন কেন্দ্র (Tamanna World Family Park)। এটি তামান্না পার্ক নামে বেশি পরিচিত।"
  },
@@ -5598,7 +5591,8 @@
   "source_url": "https://vromonguide.com/place/aladins-park-dhaka",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রাজধানী ঢাকার ধামরাই উপজেলার সিতি এলাকায় অবস্থিত আলাদীন’স পার্ক (Aladin’s Park) একটি জনপ্রিয় পারিবারিক বিনোদন কেন্দ্র।…"
  },
@@ -6731,7 +6725,8 @@
   "source_url": "https://vromonguide.com/place/nagarpur-zamidar-bari-tangail",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ঊনবিংশ শতাব্দীতে টাঙ্গাইলের নাগরপুর উপজেলায় জমিদার যদুনাথ চৌধুরী কারুকার্যমণ্ডিত নাগরপুর জমিদার বাড়ী (Nagarpur Zamidar Bari) প্রতিষ্ঠা…"
  },
@@ -7038,18 +7033,19 @@
   "id": 387,
   "division_id": 1,
   "district_id": 17,
-  "upazila_id": null,
+  "upazila_id": 12,
   "thana_id": null,
   "union_id": null,
-  "name_bn": "মহেরা জমিদার বাড়ি",
+  "name_bn": "মহেড়া জমিদার বাড়ি",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "upazila",
   "source_url": "https://vromonguide.com/place/mohera-jamindar-bari",
   "parent_matched": true,
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "unseenbangladesh"
   ],
   "description": "মহেরা জমিদার বাড়ি হচ্ছে বাংলাদেশের টাঙ্গাইল জেলার মির্জাপুরে অবস্থিত কয়েকটি ঐতিহাসিক স্থাপনার মধ্যে একটি। ১৮৯০ সাল নাগাদ কলকাতার কালিচরণ সাহা ও আনন্দ সাহা এই এলাকায় আসেন ও তাঁদের জমিদারি প্রতিষ্ঠা করেন।"
  },
@@ -7243,7 +7239,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "বলিয়াদী জমিদার বাড়ি কালিয়াকৈর উপজেলায় অবস্থিত প্রাচীনতম জমিদার বাড়ী এবং বাংলাদেশের অন্যতম প্রত্নতাত্ত্বিক স্থাপনার মধ্যে একটি ।"
  },
@@ -7325,13 +7322,14 @@
   "upazila_id": 187,
   "thana_id": null,
   "union_id": 4050,
-  "name_bn": "সেইন্ট নিকোলাস চার্চ",
+  "name_bn": "সেন্ট নিকোলাস চার্চ",
   "name_en": null,
   "parent_level": "union",
   "source_url": "https://vromonguide.com/place/st-nicholas-church-gazipur",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage"
   ],
   "description": "গাজীপুরের কালীগঞ্জ উপজেলার নাগরী ইউনিয়নে খ্রিষ্টান ধর্মাবলম্বীদের পবিত্র স্থান সেইন্ট নিকোলাস চার্চ (St. Nicolas church) অবস্থিত।…"
  },
@@ -7370,7 +7368,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "ভাওয়াল রাজবাড়ী অবিভক্ত ভারতবর্ষের বাংলা প্রদেশের ভাওয়াল রাজ্য, বর্তমানে বাংলাদেশের গাজীপুর জেলায় অবস্থিত একটি রাজবাড়ী। এই রাজবাড়ীর আওতায় ভাওয়াল এস্টেট প্রায় ৫৭৯ বর্গমাইল (১,৫০০ বর্গকিলোমিটার) এলাকা জুড়ে ছিল যেখানে প্রায় ৫ লাখ প্রজা বাস করতো। ভাওয়ালের জমিদার বংশের রাজকুমার রমেন্দ্রনারায়ণ রায় ও আরো দুই ভাই মিলে এই জমিদারীর দেখাশোনা করতেন। ১৯৫০-এর পূর্ববঙ্গীয় রাষ্ট্রীয় অধিগ্রহণ ও প্রজ"
  },
@@ -7604,7 +7603,8 @@
   "source_url": "https://vromonguide.com/place/girish-chandra-sens-house",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "গোপালগঞ্জ জেলার ভাটিয়াপাড়ায় মধুমতি নদীর তীরে ঐতিহাসিক গিরিশ চন্দ্র সেনের জমিদার বাড়ি (Zamindar Girish Chandra Sen’s…"
  },
@@ -7679,7 +7679,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "গোপালগঞ্জ জেলার আড়পাড়া গ্রামে বিল রুট ক্যানেল খালের কাছে আড়পাড়া মুন্সীবাড়ি (Arpara Munsi Bari) অবস্থিত। প্রায়…"
  },
@@ -7768,7 +7769,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "কিশোরগঞ্জ জেলার ঐতিহাসিক দর্শনীয় স্থানগুলোর মধ্যে প্রায় সাড়ে চারশত বছরের পুরনো দিল্লির আখড়া (Dhillir Akhra) অন্যতম।…"
  },
@@ -7929,7 +7931,8 @@
   "source_url": "https://vromonguide.com/place/satyajit-rays-fathers-home",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "কিশোরগঞ্জ জেলার কটিয়াদী উপজেলা থেকে মাত্র ৭ কিলোমিটার দূরে মসুয়া গ্রামে অস্কার বিজয়ী চলচ্চিত্রকার সত্যজিৎ রায়ের…"
  },
@@ -7940,7 +7943,7 @@
   "upazila_id": 196,
   "thana_id": null,
   "union_id": 2108,
-  "name_bn": "জঙ্গলবাড়ি দূর্গ",
+  "name_bn": "জঙ্গলবাড়ি দুর্গ",
   "name_en": null,
   "parent_level": "union",
   "source_url": "https://vromonguide.com/place/jangalbari-fort",
@@ -7967,7 +7970,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "এগারসিন্দুর দুর্গ বা এগারসিন্ধুর দুর্গ ছিল মধ্যযুগের বাংলার একটি দুর্গ। বর্তমান বাংলাদেশের কিশোরগঞ্জ জেলার পাকুন্দিয়া উপজেলা সদর থেকে প্রায় আট কিলোমিটার দূরে এগারসিন্দুর গ্রামে অবস্থিত। বারো ভুঁইয়াদের নেতা ঈসা খান মুঘলদের বিরুদ্ধে লড়াইয়ে এই দুর্গ ব্যবহার করেছিলেন। বর্তমানে এই দুর্গের অস্তিত্ব নেই। এগারসিন্দুরে দুর্গের পাশে রয়েছে বেবুথ রাজার দিঘি, সাদী মসজিদ, শাহ মাহমুদ মসজিদ। দুর্গটি ঈশা খাঁ"
  },
@@ -7985,7 +7989,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "goofly24"
+   "goofly24",
+   "bn.wikivoyage"
   ],
   "description": "কবি চন্দ্রাবতী বাংলা ভাষার প্রথম মহিলা কবি হিসাবে স্বীকৃত। চন্দ্রাবতী ১৫৫০ সালে জন্মগ্রহণ করেন। বাবা দ্বিজবংশী…"
  },
@@ -8329,7 +8334,8 @@
    "vromonguide",
    "unseenbangladesh",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বালিয়াটি প্রাসাদ বাংলাদেশের ঢাকা বিভাগের অন্তর্গত মানিকগঞ্জ জেলার সদর থেকে আনুমানিক আট কিলোমিটার পশ্চিমে এবং ঢাকা জেলা সদর থেকে পয়ত্রিশ কিলোমিটার দূরে সাটুরিয়া উপজেলার বালিয়াটি গ্রামে অবস্থিত। এটি বাংলাদেশের ১৯ শতকে নির্মিত অন্যতম প্রাসাদ। একে বালিয়াটি জমিদার বাড়ি বা বালিয়াটি প্রাসাদ বলেও ডাকা হয়। মোট সাতটি স্থাপনা নিয়ে এই জমিদার বাড়িটি অবস্থিত। এই বালিয়াটি জমিদার বাড়ি বা প্রাসাদটির সব"
  },
@@ -8545,7 +8551,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "স্যার জগদীশ চন্দ্র বসুর বাড়ি মুন্সীগঞ্জ জেলার শ্রীনগর উপজেলায় অবস্থিত বাংলাদেশের অন্যতম একটি প্রত্নতাত্ত্বিক নিদর্শন। এটি প্রখ্যাত বাঙালি উদ্ভিদবিজ্ঞানী স্যার জগদীশ চন্দ্র বসুর পৈতৃক বাড়ি। এটি শ্রীনগর উপজেলার রাঢ়ীখাল গ্রামে অবস্থিত। ঢাকা থেকে এর দূরত্ব প্রায় ৩৫ কিলোমিটার।"
  },
@@ -8620,7 +8627,8 @@
    "unseenbangladesh",
    "bn.wikivoyage",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "ইদ্রাকপুর কেল্লা অথবা ইদ্রাকপুর দুর্গ মুন্সীগঞ্জ জেলার মুন্সীগঞ্জ শহরে অবস্থিত একটি মোঘল স্থাপত্য। সম্ভবত বাংলার সুবাদার ইসলাম ইসলাম খাঁ অথবা মীর জুমলা ষোলশ শতকের দিকে জাহাঙ্গীর নগর (বর্তমান ঢাকা) কে পর্তুগিজ ও মগ জলদস্যু থেকে রক্ষা করতে‌ কিছু স্থানে তিনটি জল দুর্গ তৈরি করে তার মধ্যে এটি একটি, মুন্সীগঞ্জ জেলা সদরের ইছামতি নদীর পশ্চিম তীরে ইদ্রাকপুর নামক স্থানে এই দুর্গটি নির্মাণ করেন। দুর্গটি নারা"
  },
@@ -8761,7 +8769,8 @@
   "sources": [
    "vromonguide",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "হাজীগঞ্জ দুর্গ মুঘল আমলে নির্মিত একটি জল দুর্গ। এটি বাংলাদেশের নারায়ণগঞ্জ জেলার হাজীগঞ্জ এলাকায় শীতলক্ষ্যা নদীর পশ্চিম তীরে অবস্থিত। এটি খিজিরপুর দুর্গ নামেও পরিচিত। জাহাঙ্গীর নগর (বর্তমান ঢাকা) কে রক্ষা করতে ষোলশ শতকের দিকে কিছু স্থানে তিনটি জল দুর্গ গড়ে তোলা হয়েছিল তারই একটি এই হাজীগঞ্জ দুর্গ| সম্ভবত মুঘল সুবাদার ইসলাম খাঁ অথবা মীর জুমলা কর্তৃক ঢাকায় মুঘল রাজধানী স্থাপনের অব্যবহিত পরে নদীপথ"
  },
@@ -8854,7 +8863,8 @@
    "vromonguide",
    "bn.wikivoyage",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "সোনাকান্দা দুর্গ মুঘল আমলে নির্মিত একটি জল দুর্গ। এটি ১৬৫০ সালের দিকে তৎকালীন বাংলার সুবাদার মীর জুমলা কর্তৃক নির্মিত হয়েছিল বলে ধারণা করা হয়। এটি নারায়ণগঞ্জে জেলার বন্দর উপজেলায় শীতলক্ষা নদীর পূর্বতীরে অবস্থিত। ষোলশ শতকের দিকে জাহাঙ্গীর নগর (বর্তমান ঢাকা) কে বহিঃ শত্রুর হাত থেকে রক্ষা করতে কিছু স্থানে তিনটি জল দুর্গ নির্মাণ করা হয়েছিল এবং তার‌ই একটি এই সোনাকান্দা দুর্গ।"
  },
@@ -8984,7 +8994,8 @@
    "vromonguide",
    "goofly24",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "গোয়ালদীর গায়েবী মসজিদ বাংলাদেশের সোনারগাঁও এ অবস্থিত একটি প্রাচীন মসজিদ। সুলতান আলাউদ্দীন হোসেন শাহের আমলে মোল্লা হিজাবর খান ১৫১৯ খ্রিষ্টাব্দে এটি নির্মাণ করেন।"
  },
@@ -9165,7 +9176,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "নরসিংদী জেলার শিবপুর উপজেলার বাগাঘ ইউনিয়নের কুন্দেরপাড়ায় লালমাটির শহর সোনাইমুড়ি টেক (Sonaimuri Tek) অবস্থিত । লাল…"
  },
@@ -9240,7 +9252,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "লক্ষণ সাহার জমিদার বাড়ি বাংলাদেশ এর নরসিংদী জেলার পলাশ উপজেলার ডাংগা নামক এলাকায় অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি। যা স্থানীয়দের কাছে উকিল বাড়ি নামে বেশ পরিচিত।"
  },
@@ -9314,7 +9327,8 @@
   "source_url": "https://vromonguide.com/place/rajbari-government-high-school",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রাজবাড়ী সরকারি উচ্চ বিদ্যালয়ের লাল ভবনের বয়স প্রায় দেড়শত বছর। প্রাচীন ঐতিহাসিক এই লাল ভবনটি রাজবাড়ী…"
  },
@@ -9333,7 +9347,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বাংলাদেশের রাজবাড়ী জেলার বালিয়াকান্দি উপজেলার নবাবপুর ইউনিয়নের পদমদী গ্রামে অবস্থিত। ২০০১ সালের ১৯ এপ্রিল তৎকালীন প্রধানমন্ত্রী শেখ হাসিনা এর ভিত্তিপ্রস্তর স্থাপন করেন। স্মৃতিকেন্দ্রের তত্ত্বাবধানের জন্য বাংলা একাডেমী একজন সহকারী পরিচালকসহ ৫ জন কর্মচারী নিয়োগ করে।"
  },
@@ -9353,23 +9368,6 @@
    "vromonguide"
   ],
   "description": "রাজবাড়ী জেলার নবাবপুর ইউনিয়নের রাজধরপুর গ্রামের পাশে কল্যাণ দীঘি (Kalyan Dhigi) অবস্থিত। বর্তমানে বিশালাকারের দীঘিটি সমতল…"
- },
- {
-  "id": 515,
-  "division_id": 1,
-  "district_id": 31,
-  "upazila_id": 217,
-  "thana_id": null,
-  "union_id": 2488,
-  "name_bn": "জোড় বাংলা মন্দির",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://vromonguide.com/place/jor-bangla-mandir",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide"
-  ],
-  "description": "রাজবাড়ী জেলার বালিয়াকান্দি উপজেলার জামালপুর ইউনিয়নের নলিয়া গ্রামে পাশাপাশি দুইটি মন্দির অবস্থিত। আর এই মন্দিরকেই জোড়…"
  },
  {
   "id": 516,
@@ -9401,7 +9399,8 @@
   "source_url": "https://vromonguide.com/place/burir-hat-jame-masjid-shariatpur",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage"
   ],
   "description": "শরীয়তপুর জেলার ভেদরগঞ্জ উপজেলায় অবস্থিত বুড়ির হাট জামে মসজিদ (Burir Hat Jame Masjid) বাংলাদেশের ইসলামী স্থাপত্যকলার…"
  },
@@ -9459,7 +9458,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "goofly24"
+   "goofly24",
+   "bn.wikivoyage"
   ],
   "description": "প্রায় ছয়শত বছরের প্রাচীন ধানুকা মনসা বাড়ি (Dhanuka Manasha Bari) শরীয়তপুর জেলার প্রবীণ ব্যক্তিবর্গের কাছে ময়ুর…"
  },
@@ -9655,7 +9655,8 @@
   "source_url": "https://vromonguide.com/place/rajshahi-central-zoo",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage"
   ],
   "description": "পদ্মার তীর ঘেঁষা এক সময়ের রেসকোর্স ময়দানের ৩২.৭৬ একর জায়গা জুড়ে রাজশাহী কেন্দ্রীয় উদ্যান ও চিড়িয়াখানা…"
  },
@@ -9728,7 +9729,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "পুঠিয়া রাজবাড়ী বা পাঁচআনি জমিদারবাড়ী মহারানী হেমন্তকুমারী দেবীর বাসভবন ছিল। বাংলার প্রত্নতাত্ত্বিক ঐতিহ্যের মধ্যে রাজশাহীর পুঠিয়া রাজবাড়ী অন্যতম। ১৮৯৫ সালে মহারানী হেমন্তকুমারী দেবী আকর্ষনীয় ইন্দো ইউরোপীয় স্থাপত্যরীতিতে আয়তাকার দ্বিতল বর্তমান রাজবাড়ীটি নির্মাণ করেন।"
  },
@@ -10034,7 +10036,8 @@
   "source_url": "https://vromonguide.com/place/tarash-rajbari-pabna",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "পাবনা জেলা শহরের প্রাণকেন্দ্রে অবস্থিত বনমালী রায় বাহাদুরের তাড়াশ রাজবাড়ী (Tarash Rajbari) এই অঞ্চলের সবচেয়ে পুরাতন…"
  },
@@ -10062,7 +10065,7 @@
   "upazila_id": 136,
   "thana_id": null,
   "union_id": null,
-  "name_bn": "হার্ডিঞ্জ ব্রীজ",
+  "name_bn": "হার্ডিঞ্জ ব্রিজ",
   "name_en": null,
   "parent_level": "upazila",
   "source_url": "https://vromonguide.com/place/hardinge-bridge",
@@ -10070,7 +10073,9 @@
   "sources": [
    "vromonguide",
    "unseenbangladesh",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "হার্ডিঞ্জ ব্রিজ বাংলাদেশের পাবনা জেলার ঈশ্বরদী উপজেলার পাকশী থেকে কুষ্টিয়া জেলার ভেড়ামারা উপজেলা পর্যন্ত যুক্তকারী একটি রেলসেতু। এটি বাংলাদেশের সবচেয়ে দীর্ঘ রেলসেতু হিসেবে পরিচিত। পাবনা জেলার পাকশী রেলস্টেশনের দক্ষিণে পদ্মা নদীর উপর এই সেতুটি অবস্থিত। এই সেতুর নির্মাণকাল ১৯০৯-১৯১৫। তৎকালীন ভাইসরয় লর্ড হার্ডিঞ্জের নাম অনুসারে এই সেতুর নামকরণ করা হয়। হার্ডিঞ্জ ব্রিজের দৈর্ঘ্য ১,৭৯৮.৩২ মিটার বা "
  },
@@ -10093,24 +10098,6 @@
    "bn.wikipedia"
   ],
   "description": "পাগলা দেওয়ান বধ্যভূমি জয়পুরহাট সদর উপজেলার চকবরকত ইউনিয়নে সংঘটিত গনহত্যার অন্যতম নিদর্শন। ১৯৭১ সালে বাংলাদেশ পাকিস্তান মুক্তিযুদ্ধ চলাকালীন প্রায় দশ হাজার নিরিহ বাঙ্গালীকে নির্মমভাবে হত্যা করে গন কবর দেওয়া হয়েছে এই পাগলা দেওয়ান বধ্যভূমিতে।"
- },
- {
-  "id": 556,
-  "division_id": 3,
-  "district_id": 45,
-  "upazila_id": 27,
-  "thana_id": null,
-  "union_id": 3318,
-  "name_bn": "লকমা রাজবাড়ি",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://vromonguide.com/place/lakma-palace-joypurhat",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide",
-   "unseenbangladesh"
-  ],
-  "description": "জয়পুরহাট জেলার পাঁচবিবি উপজেলার ভারত সীমান্তবর্তী পশ্চিম কড়িয়া গ্রামে অবস্থিত লকমা রাজবাড়ি (Lakma Palace / Lakma…"
  },
  {
   "id": 557,
@@ -10144,7 +10131,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "নান্দাইল দিঘি জয়পুরহাট জেলার অবস্থিত একটি ঐতিহাসিক দিঘী। এটি জয়পুরহাট জেলার সবচেয়ে বড় দিঘী।"
  },
@@ -10253,24 +10241,6 @@
    "vromonguide"
   ],
   "description": "নওগাঁ জেলার আত্রাই উপজেলায় পতিসর গ্রামে নাগর নদীর তীরে অবস্থিত রবি ঠাকুরের কুঠিবাড়ী (Rabindra Kachari Bari)…"
- },
- {
-  "id": 565,
-  "division_id": 3,
-  "district_id": 46,
-  "upazila_id": 406,
-  "thana_id": null,
-  "union_id": 3372,
-  "name_bn": "বলিহার রাজবাড়ি",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://vromonguide.com/place/balihar-rajbari-naogaon",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide",
-   "goofly24"
-  ],
-  "description": "নওগাঁ জেলা শহর থেকে ১৪ কিলোমিটার দূরে বলিহার ইউনিয়নে প্রাচীন বলিহার রাজবাড়ি (Balihar Rajbari) অবস্থিত। সম্রাট…"
  },
  {
   "id": 566,
@@ -10582,7 +10552,8 @@
   "source_url": "https://vromonguide.com/place/naoda-buruz-chapainawabganj",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "চাঁপাইনবাবগঞ্জ থেকে ২৮ কিলোমিটার দূরে গোমস্তাপুর উপজেলার রহনপুরে প্রাচীন ইতিহাস সমৃদ্ধ নওদা বুরুজ (Naoda Buruz) অবস্থিত।…"
  },
@@ -10778,7 +10749,8 @@
   "sources": [
    "vromonguide",
    "unseenbangladesh",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "রবীন্দ্র কাচারী বাড়ি বাংলাদেশের সিরাজগঞ্জ জেলার শাহজাদপুর উপজেলায় অবস্থিত, রবীন্দ্রনাথ ঠাকুরের পৈত্রিক জমিদার বাড়ি ছিল। ১৮৪২ সালে রবীন্দ্রনাথ ঠাকুরের দাদা প্রিন্স দ্বারকানাথ ঠাকুর ইংরেজদের কাছ থেকে প্রথম বাড়ীটি কিনেছিলেন। এটি একটি দোতলা ভবন। রবীন্দ্রনাথ ঠাকুর ১৮৯০ সালের দিকে প্রথম শাহজাদপুর এই কুঠিবাড়িতে আসেন এবং এখানেই রচনা করেছেন তার অনেক বিখ্যাত সাহিত্যকর্ম। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ"
  },
@@ -10816,7 +10788,8 @@
   "source_url": "https://vromonguide.com/place/jamuna-eco-park",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "সিরাজগঞ্জ জেলার একমাত্র বিনোদন কেন্দ্রের নাম বঙ্গবন্ধু যমুনা ইকোপার্ক (Bangabandhu Jamuna Eco Park)। বন বিভাগ বঙ্গবন্ধু…"
  },
@@ -10960,7 +10933,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "১৬৪৯ সালে যশোরের ফৌজদার নিযুক্ত হন মীর্জা সফসিকান। তিনি ছিলেন বাংলার সুবেদার শাহ সুজা শ্যালক পুত্র।…"
  },
@@ -11032,7 +11006,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "যশোর জেলা শহর থেকে মাত্র ৩ কিলোমিটার দূরত্বে বাহাদুরপুর উচ্চ বিদ্যালয়ের কাছে সুন্দর ও নিরিবিলি পরিবেশে…"
  },
@@ -11226,7 +11201,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "হিরণ পয়েন্ট হল বাংলাদেশের দক্ষিণাঞ্চলে অবস্থিত পৃথিবীর সর্ববৃহৎ লোনা পানির বন সুন্দরবনের দক্ষিণাংশের একটি সংরক্ষিত অভয়ারণ্য। এর আরেক নাম নীলকমল। প্রমত্তা কুঙ্গা নদীর পশ্চিম তীরে, খুলনা রেঞ্জে এর অবস্থান। হিরণ পয়েন্ট, ইউনেস্কো ঘোষিত অন্যতম একটি বিশ্ব ঐতিহ্য।"
  },
@@ -11393,7 +11369,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "ঝাউদিয়া শাহী মসজিদ কুষ্টিয়া জেলায় অবস্থিত বাংলাদেশের অন্যতম একটি প্রত্নতাত্ত্বিক নির্দশন। জেলা সদরের ঝাউদিয়া ইউনিয়নের ঝাউদিয়া গ্রামে অবস্থিত বলে গ্রামের নাম অনুসারে এই মসজিদটির নাম রাখা হয়েছে ঝাউদিয়া শাহী মসজিদ। মসজিদটি নির্মাণে ইট, পাথর, বালি ও চিনামাটি ব্যবহার করা হয়েছে। প্রতি শুক্রবারে এখানে দূর-দূরান্ত থেকে মানুষ ধর্মীয় মনবাসনা পূরনের উদ্দেশ্যে আসে। এই জন্য প্রতি শুক্রবারে এখানে কর্ত"
  },
@@ -11430,7 +11407,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "মীর মোশাররফ হোসেনের বাস্তুভিটা কুষ্টিয়া জেলার অন্যতম একটি দর্শনীয় স্থান, যা কুষ্টিয়া জেলার বিখ্যাত কবি মীর মোশাররফ হোসেনের নিজের বসতবাড়িকে নির্দেশ করে। এই বাড়িটি কুষ্টিয়া জেলার কুমারখালী উপজেলার লাহিনীপাড়ায় অবস্থিত। বর্তমানে এই বাস্তভিটা সরকারি অধিদপ্তরের আওতাধীন প্রতিস্থান। ২০০৮ সালে স্থানীয় সরকার বিভাগের অর্থায়নে ৫৪ লক্ষ টাকা ব্যয়ে একটি লাইব্রেরী ও অডিটরিয়াম নির্মাণ করা হয়েছে।"
  },
@@ -11520,7 +11498,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "archaeology.gov.bd"
+   "archaeology.gov.bd",
+   "bn.wikivoyage"
   ],
   "description": "বাগেরহাট সদর উপজেলায় ষাট গম্বুজ মসজিদ থেকে ৮০০ মিটার পশ্চিমে ঘোড়া দীঘির পাড়ে অবস্থিত বিবি বেগনী…"
  },
@@ -11577,7 +11556,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "রণবিজয়পুর মসজিদ বাংলাদেশের এক গম্বুজ বিশিষ্ট মসজিদের মধ্যে সর্ববৃহৎ মসজিদ। এটি বাগেরহাট জেলার সদর উপজেলায় অবস্থিত। এটি বাংলাদেশের একটি প্রত্নতাত্ত্বিক স্থাপনা"
  },
@@ -11596,7 +11576,9 @@
   "sources": [
    "vromonguide",
    "archaeology.gov.bd",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "কোদলা মঠ বা অযোধ্যা মঠ বাংলাদেশের বাগেরহাট জেলায় অবস্থিত একটি মঠ। এই প্রত্নতাত্ত্বিক অবকাঠামোটি আনুমানিক সপ্তদশ শতাব্দীতে তৈরি করা হয়েছিলো বলে ধারণা করা হয়। এ মঠের নাম কোদলা মঠ হলেও স্থানীয়ভাবে অযোধ্যা মঠ নামেও পরিচিত। স্থানীয় ভাবে, বই পুস্তক ও বিভিন্ন লেখা প্রকাশনায় অযোধ্যার মঠ বা কোদলার মঠ দুটি নামই দেখা যায়।"
  },
@@ -11709,7 +11691,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "মোংলা বন্দর বাংলাদেশ এর তৃতীয় বৃহত্তম শহর ও শিল্পনগরী খুলনা এর দক্ষিণ পূর্বে অবস্থিত একটি সমুদ্র বন্দর। এটি বাংলাদেশের ২য় বৃহত্তম এবং ২য় ব্যস্ততম সমুদ্র বন্দর। এটি পশুর নদীর তীরে অবস্থিত। বন্দরটি ১৯৫০ সালের ১ ডিসেম্বর প্রতিষ্ঠিত হয়। এই বন্দরের আদি নাম চালনা বন্দর। এটি প্রথমে খুলনার চালনাতে প্রতিষ্ঠিত হয়। পরবর্তীতে বন্দরের জন্য প্রয়োজনীয় ভৌগোলিক অবস্থান গত সুবিধার কারণে চালনা থেকে কিছুদুর সা"
  },
@@ -11748,7 +11731,8 @@
   "sources": [
    "vromonguide",
    "unseenbangladesh",
-   "archaeology.gov.bd"
+   "archaeology.gov.bd",
+   "bn.wikivoyage"
   ],
   "description": "খান জাহান আলীর মাজার (Khan Jahan Ali Mazar) দেখতে হলে খুলনা বিভাগের বাগেরহাট জেলায় যেতে হবে।…"
  },
@@ -11915,7 +11899,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "ঠাকুরপুর জামে মসজিদ হাজার বছরের ঐতিহ্য চুয়াডাঙ্গা জেলার আলমডাঙ্গা উপজেলার আইলহাঁস ইউনিয়ানধীন ঘোলদাড়ী জামে মসজিদ। মসজিদটি তৎকালীন বৃহত্তর কুষ্টিয়া (কুষ্টিয়া-চুয়াডাঙ্গা-মেহেরপুর) জেলার প্রথম স্থাপিত জামে মসজিদ হিসেবে পরিচিত। এই মসজিদটি ঘোলদাড়ী বাজার থেকে প্রায় ১ কিঃ মিঃ দক্ষিণ পূর্ব দিকে অবস্থিত।"
  },
@@ -11932,7 +11917,8 @@
   "source_url": "https://vromonguide.com/place/gazi-kalu-champabati-mazar-jhenaidah",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage"
   ],
   "description": "ঝিনাইদহ জেলার কালীগঞ্জ উপজেলার ঐতিহাসিক বারোবাজারে গাজী কালু চম্পাবতী মাজার শরীফ (Gazi Kalu Champabati Mazar) অবস্থিত।…"
  },
@@ -12046,7 +12032,9 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "শৈলকুপা জমিদার বাড়ি বাংলাদেশের ঝিনাইদহ জেলার শৈলকুপা উপজেলার আবাইপুর গ্রামে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি, যা একসময় \"শিকদার স্ট্রিট\" নামে পরিচিত ছিল।"
  },
@@ -12063,7 +12051,8 @@
   "source_url": "https://vromonguide.com/place/big-banian-tree-in-asia-jhenaidah",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ঝিনাইদহ জেলার কালীগঞ্জ উপজেলার বেথুলি গ্রামের মল্লিকপুরে ৫২টি বিভিন্ন আকারের বটগাছের রুপে প্রায় ১১ একর জায়গা…"
  },
@@ -12081,7 +12070,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "ঢোল সমুদ্র দীঘি ঝিনাইদহ জেলার একটি ঐতিহাসিক স্থান। এটি ঝিনাইদহ সদর উপজেলার পাগলা কানাই ইউনিয়নে অবস্থিত।"
  },
@@ -12099,7 +12089,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "ঝিনাইদহ জেলার কালীগঞ্জ উপজেলার নলডাঙ্গা গ্রামে নলডাঙ্গা রাজবাড়ি রিসোর্ট (Naldanga Rajbari Resort) অবস্থিত। মোগল সম্রাট আকবরের…"
  },
@@ -12154,7 +12145,8 @@
   "source_url": "https://vromonguide.com/place/johan-dream-valley-park",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "জোহান ড্রীম ভ্যালী পার্ক এন্ড রিসোর্ট (Johan Dream Valley Park and Resort) ঝিনাইদহের বিপুল জনপ্রিয় একটি…"
  },
@@ -12207,7 +12199,9 @@
   "source_url": "https://vromonguide.com/place/mokarram-ali-shah-dargah-magura",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "মাগুরা জেলার ইছাখাদা গ্রামে হযরত পীর মোকররম আলী শাহ (র:) দরগাহ (Mokarram Ali Shah (R) Dargah)…"
  },
@@ -12444,7 +12438,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "নীহাররঞ্জন গুপ্তের বাড়ি বাংলাদেশের নড়াইল জেলায় অবস্থিত বাংলাদেশের একটি প্রত্নতাত্ত্বিক নিদর্শন। এটি বাঙালি ঔপন্যাসিক নীহাররঞ্জন গুপ্তের পৈতৃক বাড়ি। লোহাগড়া উপজেলা থেকে বাড়িটির দূরত্ব ১০ কিলোমিটার। ২০০৩ সালে বাসভবনটিকে বাংলাদেশ সরকার কর্তৃক সংরক্ষিত পুরাকীর্তি হিসেবে ঘোষণা করা হয়।"
  },
@@ -12592,7 +12587,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "unseenbangladesh"
+   "unseenbangladesh",
+   "goofly24"
   ],
   "description": "খুলনার সাতক্ষীরা রেঞ্জের অধীনে সুন্দরবনের পশ্চিম অংশে অবস্থিত কলাগাছিয়া ইকো ট্যুরিজম পার্ক (Kalagachia Eco Tourism Park)…"
  },
@@ -12616,23 +12612,6 @@
   "description": "যশোরেশ্বরী কালী মন্দির বাংলাদেশের সাতক্ষীরা জেলার একটি বিখ্যাত মন্দির। এ শক্তিপীঠটি সাতক্ষীরার শ্যামনগর উপজেলার ঈশ্বরীপুর গ্রামে অবস্থিত। যশোরেশ্বরী নামের অর্থ \"যশোরের দেবী\"। হিন্দু ভক্তদের জন্য এটি একটি পবিত্র তীর্থস্থান।"
  },
  {
-  "id": 694,
-  "division_id": 4,
-  "district_id": 39,
-  "upazila_id": 245,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তেঁতুলিয়া জামে মসজিদ",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://vromonguide.com/place/tentulia-jame-masjid-satkhira",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide"
-  ],
-  "description": "সাতক্ষীরা জেলার তালা উপজেলা সদর থেকে ৩ কিলোমিটার দূরে তেঁতুলিয়া গ্রামে ১৮শ শতকের মুসলিম স্থাপত্যের অনন্য…"
- },
- {
   "id": 695,
   "division_id": 4,
   "district_id": 39,
@@ -12646,7 +12625,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "মান্দারবাড়িয়া সমুদ্র সৈকত (Mandarbaria Sea Beach) সাতক্ষীরা জেলায় অবস্থিত বঙ্গোপসাগরের এক নয়নাভিরাম বেলাভূমি। হাড়িয়াভাঙ্গা নদীর তীরের…"
  },
@@ -12795,7 +12775,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "archaeology.gov.bd"
+   "archaeology.gov.bd",
+   "goofly24"
   ],
   "description": "৩৬০ আউলিয়ার সিলেট নগরী ‘পূন্যভূমি’ হিসাবে খ্যাত। সিলেটের মাটিতে যেসব পীর, দরবেশ শায়িত আছেন এদের মধ্যে…"
  },
@@ -12900,7 +12881,8 @@
   "source_url": "https://vromonguide.com/place/manipuri-rajbari-sylhet",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "bn.wikivoyage"
   ],
   "description": "সিলেট শহরের মির্জাজাঙ্গালে উনবিংশ শতাব্দীতে মণিপুরী রাজবাড়ি (Manipuri Rajbari) স্থাপিত হয়। প্রাচীন স্থাপত্য কীর্তির অন্যতম নিদর্শন…"
  },
@@ -13024,7 +13006,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "লাক্কাতুরা চা বাগান সিলেট শহরের উপকণ্ঠে বিমানবন্দর সড়কে চৌকিদেকিতে মনোলোভা একটি চা বাগান । এটি বাংলাদেশের অন্যতম বৃহত্তম চা বাগান। বিশাল এই চা বাগানটি থেকে প্রতিবছর ৫ লক্ষ কেজি চা উৎপাদিত হয়। এর পাশেই বাংলাদেশ তথা উপমহাদেশের বৃহত্তম এবং সর্বপ্রথম প্রতিষ্ঠিত চা বাগান মালনীছড়া চা বাগান অবস্থিত।"
  },
@@ -13083,7 +13066,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "জিতু মিয়ার বাড়ি হল সিলেটের জায়গীরদার খান বাহাদুর আবু নছর মোহাম্মদ এহিয়া ওরফে জিতু মিয়ার আবাসস্থল। এটি সিলেটের অন্যতম প্রধান দর্শনীয় স্থাপনা।"
  },
@@ -13102,7 +13086,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "আলী আমজদের ঘড়ি (আলী আমজাদের ঘড়ি নামেও পরিচিত) বাংলাদেশের সিলেট শহরে অবস্থিত ঊনবিংশ শতকের একটি স্থাপনা, যা মূলত একটি বিরাটাকায় ঘড়ি, একটি ঘরের চূড়ায় স্থাপিত। সুরমা নদীর তীর ঘেঁষে সিলেট সদর উপজেলায় অবস্থিত এই ঘড়ির ডায়ামিটার আড়াই ফুট এবং ঘড়ির কাঁটা দুই ফুট লম্বা। যখন ঘড়ির অবাধ প্রচলন ছিল না, সেসময় অর্থাৎ ১৮৭৪ খ্রিষ্টাব্দে সিলেট মহানগরীর প্রবেশদ্বার (উত্তর সুরমা) কীন ব্রিজের ডানপার্শ্বে সু"
  },
@@ -13120,7 +13105,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "পান্থমাই ঝর্ণা ভারতের মেঘালয় রাজ্যে অবস্থিত। ঝর্ণাটি বড়হিল ঝর্ণা নামেও পরিচিত।"
  },
@@ -13284,7 +13270,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "হাকালুকি হাওর (সিলেটি: ꠀꠇꠣꠟꠥꠇꠤ ꠀꠅꠞ) বাংলাদেশের সর্ববৃহৎ হাওর। এটি এশিয়ার অন্যতম বৃহত্তম মিঠাপানির জলাভূমি। এর আয়তন ১৮,১১৫ হেক্টর, তন্মধ্যে শুধুমাত্র বিলের আয়তন ৪,৪০০ হেক্টর। এটি মৌলভীবাজার জেলার বড়লেখা (৪০%), কুলাউড়া (৩০%), এবং সিলেট জেলার় ফেঞ্চুগঞ্জ (১৫%), গোলাপগঞ্জ (১০%) এবং বিয়ানীবাজার (৫%) জুড়ে বিস্তৃত। ভূতাত্ত্বিকভাবে এর অবস্থান, উত্তরে ভারতের মেঘালয় পাহাড় এবং পূর্বে ত্রিপুরা পাহাড়"
  },
@@ -13322,7 +13309,8 @@
    "vromonguide",
    "unseenbangladesh",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বিছনাকান্দি বাংলাদেশের সিলেট জেলার গোয়াইনঘাট উপজেলার একটি দর্শনীয় স্থান। সাম্প্রতিক বছরগুলোতে এখানকার নদী দেখতে পর্যটকদের উপচে পড়া ভিড় লক্ষ্য করা যাচ্ছে।"
  },
@@ -13358,7 +13346,8 @@
   "source_url": "https://vromonguide.com/place/rema-kalenga-reserved-forest",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "সিলেট বিভাগের হবিগঞ্জ জেলার চুনারুঘাট উপজেলায় অবস্থিত রেমা-কালেঙ্গা অভয়ারণ্য (Rema Kalenga Reserved Forest) বাংলাদেশের দ্বিতীয় বৃহত্তম…"
  },
@@ -13430,7 +13419,8 @@
   "source_url": "https://vromonguide.com/place/greenland-park-habiganj",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "হবিগঞ্জ জেলার চুনারুঘাট উপজেলার রানীগাঁও ইউনিয়নে অবস্থিত সবুজে মোড়া দৃষ্টিনন্দন গ্রীনল্যান্ড পার্ক (Greenland Park) একটি জনপ্রিয়…"
  },
@@ -13447,7 +13437,8 @@
   "source_url": "https://vromonguide.com/place/the-palace-luxury-resort",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "হবিগঞ্জের বাহুবল উপজেলার পুটিজুরী পাহাড়ে ৫ তারকা মানের দ্যা প্যালেস রিসোর্ট (The Palace Luxury Resort) অবস্থিত।…"
  },
@@ -13538,7 +13529,7 @@
   "upazila_id": 289,
   "thana_id": null,
   "union_id": null,
-  "name_bn": "মাধবকুন্ড জলপ্রপাত",
+  "name_bn": "মাধবকুণ্ড জলপ্রপাত",
   "name_en": null,
   "parent_level": "upazila",
   "source_url": "https://vromonguide.com/place/madhabkunda-waterfall",
@@ -13546,7 +13537,9 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "unseenbangladesh",
+   "goofly24"
   ],
   "description": "মাধবকুণ্ড জলপ্রপাত মৌলভীবাজার জেলার বড়লেখা উপজেলায় অবস্থিত।"
  },
@@ -13710,23 +13703,6 @@
   "description": "পাথারিয়া পাহাড় মৌলভীবাজার জেলার বড়লেখা উপজেলায় অবস্থিত, যার পূর্ব নাম \"আদম আইল\"। এই পাহাড়ের উপর থেকে পতিত পানিতেই সৃষ্টি হয়েছে মাধবকুণ্ড জলপ্রপাত।"
  },
  {
-  "id": 755,
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": 289,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "পরিকুন্ড জলপ্রপাত",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://vromonguide.com/place/parikunda-waterfall-moulvibazar",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide"
-  ],
-  "description": "মৌলভীবাজার জেলার বড়লেখা উপজেলায় অবস্থিত পরিকুন্ড জলপ্রপাত (Parikunda Waterfall) অনেকের কাছেই অপরিচিত একটি নাম। অনন্য সুন্দর…"
- },
- {
   "id": 756,
   "division_id": 6,
   "district_id": 51,
@@ -13794,7 +13770,8 @@
   "source_url": "https://vromonguide.com/place/monipuri-village-moulvibazar",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "বাংলাদেশের বিভিন্ন অঞ্চলে অসংখ্য উপজাতীয় নৃ-গোষ্ঠী ছড়িয়ে ছিটিয়ে রয়েছে। তেমনি মৌলভীবাজার শহর থেকে প্রায় ২৭ কিলোমিটার…"
  },
@@ -13848,7 +13825,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "হাকালুকি হাওর (সিলেটি: ꠀꠇꠣꠟꠥꠇꠤ ꠀꠅꠞ) বাংলাদেশের সর্ববৃহৎ হাওর। এটি এশিয়ার অন্যতম বৃহত্তম মিঠাপানির জলাভূমি। এর আয়তন ১৮,১১৫ হেক্টর, তন্মধ্যে শুধুমাত্র বিলের আয়তন ৪,৪০০ হেক্টর। এটি মৌলভীবাজার জেলার বড়লেখা (৪০%), কুলাউড়া (৩০%), এবং সিলেট জেলার় ফেঞ্চুগঞ্জ (১৫%), গোলাপগঞ্জ (১০%) এবং বিয়ানীবাজার (৫%) জুড়ে বিস্তৃত। ভূতাত্ত্বিকভাবে এর অবস্থান, উত্তরে ভারতের মেঘালয় পাহাড় এবং পূর্বে ত্রিপুরা পাহাড়"
  },
@@ -13866,7 +13844,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "goofly24"
+   "goofly24",
+   "bn.wikivoyage"
   ],
   "description": "গ্র্যান্ড সুলতান টি রিসোর্ট এন্ড গলফ একটি পাঁচ তারকা মানের রিসোর্ট। সিলেট বিভাগের প্রথম পাঁচ তারকা…"
  },
@@ -13942,7 +13921,8 @@
   "source_url": "https://vromonguide.com/place/narayantala-sunamganj",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "সুনামগঞ্জ জেলার শহর থেকে ১২ কিলোমিটার দূরে ভারত-বাংলাদেশ সীমান্তে নারায়ণতলা (Narayantala) অবস্থিত। ভারতের মেঘালয় রাজ্যের খাসিয়া…"
  },
@@ -14071,7 +14051,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "রামগোপালপুর জমিদার বাড়ি বাংলাদেশের ময়মনসিংহ জেলার গৌরীপুর উপজেলায় অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -14106,7 +14087,8 @@
   "source_url": "https://vromonguide.com/place/atharabari-zamidar-bari-mymensingh",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "ময়মনসিংহ জেলার অন্যতম সমৃদ্ধ জনপদ ঈশ্বরগঞ্জ উপজেলার আঠারবাড়ী গ্রামে প্রায় আড়াই শত বছর পুরাতন দৃষ্টিনন্দন আঠারবাড়ী…"
  },
@@ -14128,23 +14110,6 @@
    "goofly24"
   ],
   "description": "সবুজে ঢাকা শান্ত নিরিবিলি স্থান হিসাবে দেশজুড়ে ছড়িয়ে আছে ময়মনসিংহ জেলায় অবস্থিত বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের সুনাম।…"
- },
- {
-  "id": 778,
-  "division_id": 8,
-  "district_id": 9,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "শিল্পাচার্য জয়নুল আবেদীন সংগ্রহশালা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://vromonguide.com/place/zainul-abedin-museum-mymensingh",
-  "parent_matched": true,
-  "sources": [
-   "vromonguide"
-  ],
-  "description": "শিল্পাচার্য জয়নুল আবেদীনের জন্মস্থান ময়মনসিংহ জেলা শহরের সাহেব কোয়ার্টার এলাকায় ব্রহ্মপুত্র নদের তীরে তাঁর কালজয়ী চিত্রকর্ম…"
  },
  {
   "id": 779,
@@ -14328,7 +14293,8 @@
   "source_url": "https://vromonguide.com/place/maloncho-jame-mosque-jamalpur",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "জামালপুর জেলার মেলান্দহ উপজেলার মালঞ্চ শিশু ও চক্ষু হাসপাতালের কমপ্লেক্সে কারুকার্য মণ্ডিত দৃষ্টিনন্দন মালঞ্চ মসজিদ (Maloncho…"
  },
@@ -14567,7 +14533,8 @@
   "source_url": "https://vromonguide.com/place/bonorani-forest-resort-sherpur",
   "parent_matched": true,
   "sources": [
-   "vromonguide"
+   "vromonguide",
+   "goofly24"
   ],
   "description": "শেরপুর জেলার ঝিনাইগাতী উপজেলার গান্ধিগাঁওয়ে সীমান্তবর্তী গারো পাহাড়ে জঙ্গল ঘেরা অপরুপ প্রাকৃতিক পরিবেশে আধুনিক পর্যটন স্থাপনা…"
  },
@@ -14603,7 +14570,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": "শেরপুর জেলা সদরে অবস্থিত জমিদার সতেন্দ্র মোহন চৌধুরী ও জ্ঞানেন্দ্র মোহন চৌধুরীর বাড়িটি পৌনে তিন আনী…"
  },
@@ -14641,7 +14609,8 @@
   "sources": [
    "vromonguide",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "মাইসাহেবা জামে মসজিদ শেরপুর জেলার সবচেয়ে বড় মসজিদ। এটি শহরের কেন্দ্রস্থলে শেরপুর সরকারি কলেজের দক্ষিণ-পূর্ব পাশে মাইসাহেবা মসজিদ অবস্থিত।"
  },
@@ -14700,7 +14669,8 @@
    "vromonguide",
    "unseenbangladesh",
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "গজনী অবকাশ কেন্দ্র বাংলাদেশের শেরপুর জেলা শহরের ঝিনাইগাতী উপজেলার কাংশা ইউনিয়নের গারো পাহাড়ের পাদদেশে অবস্থিত। এর উত্তরে রয়েছে ভারতের মেঘালয় রাজ্য। গজনী অবকাশ কেন্দ্রটি প্রায় ৯০ একর এলাকা জুড়ে বিস্তৃত। শেরপুর জেলা প্রশাসনের উদ্যোগে ১৯৯৩ সালে এটি নির্মিত হয়। এটি বৃহত্তর ময়মনসিংহ ও উত্তরাঞ্চলের প্রধান এবং আকর্ষণীয় পর্যটন কেন্দ্র হিসেবে বিবেচিত হয়।[১] ওয়েব্যাক মেশিনে আর্কাইভকৃত ২৫ জুলাই ২০"
  },
@@ -15007,7 +14977,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "মজিদবাড়িয়া শাহী মসজিদ (আরবি: المسجد الشاهي مجيد باريا) বাংলাদেশের দক্ষিণাঞ্চলের পটুয়াখালী জেলার অংশ মির্জাগঞ্জ উপজেলার মজিদবাড়িয়া গ্রামে অবস্থিত একটি ১৫শ শতকের এক গম্বুজ বিশিষ্ট মসজিদ এবং প্রত্নতাত্ত্বিক স্থান। এটি বৃহত্তর বরিশাল অঞ্চলের প্রাচীনতম মসজিদ এবং প্রথম ইটের ভবন যা সুলতান রুকনুদ্দিন বারবক শাহের শাসনামলে নির্মিত হয়েছিল।"
  },
@@ -15062,7 +15033,8 @@
   "sources": [
    "vromonguide",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "bn.wikivoyage"
   ],
   "description": "পানি জাদুঘর বাংলাদেশের পটুয়াখালী জেলায় অবস্থিত যা ২৯ ডিসেম্বর ২০১৪ সালে অ্যাকশন এইড নামের একটি এনজিও স্থাপন করে। বাংলাদেশের মানুষের নদী-কেন্দ্রিক জীবন-জীবিকা ও সংস্কৃতি তুলে ধরাই এর উদ্দেশ্য।"
  },
@@ -15336,7 +15308,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "unseenbangladesh"
+   "unseenbangladesh",
+   "goofly24"
   ],
   "description": "ভোলা শহর থেকে প্রায় ১২০ কিলোমিটার দূরে, বঙ্গোপসাগরের কোল ঘেঁষে মেঘনা নদীর মোহনায় অবস্থিত চর কুকরি…"
  },
@@ -15448,7 +15421,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "unseenbangladesh"
+   "unseenbangladesh",
+   "goofly24"
   ],
   "description": "ঝালকাঠি, বরিশাল এবং পিরোজপুরের সিমান্তবর্তী এলাকায় গড়ে উঠেছে এশিয়া মহাদেশের বৃহত্তম পেয়ারা বাগান। ঝালকাঠী জেলা শহর…"
  },
@@ -15538,7 +15512,8 @@
   "parent_matched": true,
   "sources": [
    "vromonguide",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "রায়েরকাঠি জমিদার বাড়ি বাংলাদেশের পিরোজপুর জেলার পিরোজপুর সদর উপজেলার রায়েরকাঠি গ্রামে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -15574,23 +15549,6 @@
   "sources": [
    "unseenbangladesh",
    "archaeology.gov.bd"
-  ],
-  "description": null
- },
- {
-  "id": 857,
-  "division_id": 1,
-  "district_id": 17,
-  "upazila_id": 12,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মহেড়া জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://unseenbangladesh.com/blog/famous-places-64-districts-bangladesh",
-  "parent_matched": true,
-  "sources": [
-   "unseenbangladesh"
   ],
   "description": null
  },
@@ -15684,7 +15642,7 @@
   "id": 863,
   "division_id": 2,
   "district_id": 21,
-  "upazila_id": 374,
+  "upazila_id": 175,
   "thana_id": null,
   "union_id": null,
   "name_bn": "রিছাং ঝর্ণা",
@@ -15694,7 +15652,9 @@
   "parent_matched": true,
   "sources": [
    "unseenbangladesh",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide",
+   "goofly24"
   ],
   "description": "রিছাং ঝর্ণা (সাপ মারা রিসাং ঝর্ণা নামেও পরিচিত) খাগড়াছড়ি জেলায় মাটিরাঙ্গা উপজেলার সাপমারা গ্রামে অবস্থিত একটি পাহাড়ি ঝর্ণা। খাগড়াছড়ি শহর থেকে এর দূরত্ব প্রায় ১০ কি.মি.। এই ঝর্ণার উচ্চতা প্রায় ১০০ ফুট।"
  },
@@ -15712,7 +15672,8 @@
   "parent_matched": true,
   "sources": [
    "unseenbangladesh",
-   "archaeology.gov.bd"
+   "archaeology.gov.bd",
+   "goofly24"
   ],
   "description": null
  },
@@ -15750,25 +15711,6 @@
    "bn.wikivoyage"
   ],
   "description": null
- },
- {
-  "id": 867,
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": 289,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মাধবকুণ্ড জলপ্রপাত",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://unseenbangladesh.com/blog/famous-places-64-districts-bangladesh",
-  "parent_matched": true,
-  "sources": [
-   "unseenbangladesh",
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "মাধবকুণ্ড জলপ্রপাত মৌলভীবাজার জেলার বড়লেখা উপজেলায় অবস্থিত।"
  },
  {
   "id": 868,
@@ -16374,41 +16316,6 @@
   "description": null
  },
  {
-  "id": 903,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কোদালামঠ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 904,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "খান জাহান আলী (রঃ) এর মাজার",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 905,
   "division_id": 4,
   "district_id": 33,
@@ -16424,24 +16331,6 @@
    "bn.wikivoyage"
   ],
   "description": null
- },
- {
-  "id": 906,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মংলা বন্দর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "মোংলা বন্দর বাংলাদেশ এর তৃতীয় বৃহত্তম শহর ও শিল্পনগরী খুলনা এর দক্ষিণ পূর্বে অবস্থিত একটি সমুদ্র বন্দর। এটি বাংলাদেশের ২য় বৃহত্তম এবং ২য় ব্যস্ততম সমুদ্র বন্দর। এটি পশুর নদীর তীরে অবস্থিত। বন্দরটি ১৯৫০ সালের ১ ডিসেম্বর প্রতিষ্ঠিত হয়। এই বন্দরের আদি নাম চালনা বন্দর। এটি প্রথমে খুলনার চালনাতে প্রতিষ্ঠিত হয়। পরবর্তীতে বন্দরের জন্য প্রয়োজনীয় ভৌগোলিক অবস্থান গত সুবিধার কারণে চালনা থেকে কিছুদুর সা"
  },
  {
   "id": 907,
@@ -16560,7 +16449,8 @@
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "জিন্দাপীর মসজিদ বাংলাদেশের বাগেরহাট জেলায় অবস্থিত একটি পুরাকীর্তি। বাগেরহাট খান জাহান আলী মাজার এর পশ্চিম পাশ কিছুদূর এগিয়ে একটি রাস্তা নেমে গেছে যার পাশে এক গুম্বুজ বিশিষ্ট একটি মসজিদ যা জিন্দা পীরের মাজার নামে পরিচিত। জিন্দাপীরের মাজার ও মসজিদ একই প্রাচীর বেষ্টিত এলাকায় অবস্থিত।"
  },
@@ -16659,23 +16549,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "প্রফুল্ল ঘোষের বসতবাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 920,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বিবি বেগুনি মসজিদ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -17874,23 +17747,6 @@
   "description": null
  },
  {
-  "id": 990,
-  "division_id": 4,
-  "district_id": 16,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ঝাউদিয়ার শাহী মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 991,
   "division_id": 4,
   "district_id": 16,
@@ -17915,40 +17771,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "সাফিয়ট গ্রামের জঙ্গলী শাহের মাজার",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 993,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গাজীকালু চম্পাবতীর মাজার",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 994,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ঢোল সমুদ্রের দীঘি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -18043,24 +17865,6 @@
    "bn.wikipedia"
   ],
   "description": "হিন্দু মন্দির হল হিন্দুদের দেব-উপাসনার স্থান। ‘মন্দির’ বা ‘দেবালয়’ বলতে বোঝায় ‘দেবতার গৃহ’। মানুষ ও দেবতাকে একত্রে নিয়ে আসার জন্য হিন্দুধর্মের আদর্শ ও ধর্মবিশ্বাস-সংক্রান্ত প্রতীকগুলির দ্বারা অনুপ্রাণিত হয়ে নির্মিত ভবন বা স্থানকেই ‘মন্দির’ বলা হয়। জর্জ মিশেলের মতে, হিন্দু মন্দির এমন একটি আধ্যাত্মিক কেন্দ্র যেখানে মায়ার জগৎ থেকে মানুষ তীর্থযাত্রী বা পূণ্যার্থীর বেশে জ্ঞান ও সত্যের জগতের সন্ধা"
- },
- {
-  "id": 1000,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "শৈলকূপা জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1001,
@@ -18311,23 +18115,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "বিড়াট রাজার বাড়ী, (শ্রীপুর জমিদারবাড়ি)",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1016,
-  "division_id": 4,
-  "district_id": 36,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মোকাররম আলী (রহ.) দরগাহ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -19079,7 +18866,8 @@
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "কড়ৈতলী জমিদার বাড়ি বাংলাদেশের চট্টগ্রাম বিভাগের চাঁদপুর জেলার অন্তর্গত ফরিদগঞ্জ উপজেলার এক ঐতিহাসিক জমিদার বাড়ি।"
  },
@@ -19087,17 +18875,19 @@
   "id": 1060,
   "division_id": 2,
   "district_id": 41,
-  "upazila_id": null,
+  "upazila_id": 26,
   "thana_id": null,
   "union_id": null,
   "name_bn": "লোহাগড় মঠ",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "upazila",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide",
+   "goofly24"
   ],
   "description": "লোহাগড় মঠ হল বাংলাদেশের চাঁদপুর জেলায় অবস্থিত একমাত্র মঠ। প্রায় চার থেকে সাত শতাব্দী পুরাতন প্রাচীন এই মঠ চাঁদপুরের ফরিদগঞ্জ উপজেলার লোহাগড় গ্রামে ডাকাতিয়া নদীর পাশে অবস্থিত। যা লোহাগড় জমিদার বাড়ির জমিদাররা তৈরি করেছিলেন।"
  },
@@ -19222,23 +19012,6 @@
   "description": null
  },
  {
-  "id": 1068,
-  "division_id": 2,
-  "district_id": 43,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "শমসের গাজীর দিঘি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1069,
   "division_id": 2,
   "district_id": 43,
@@ -19271,24 +19044,6 @@
    "bn.wikivoyage"
   ],
   "description": null
- },
- {
-  "id": 1071,
-  "division_id": 2,
-  "district_id": 12,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গান্ধি আশ্রম",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "গান্ধী আশ্রম নোয়াখালী জেলায় অবস্থিত একটি জনহিতকর ও সমাজকল্যাণমূলক প্রতিষ্ঠান। ১৯৪৬ সালে জাতিগত সংঘাত পর মহাত্মা গান্ধী নোয়াখালী জেলা এর বেগমগঞ্জ উপজেলা ভ্রমণ করেন এরং ১৯৪৭ সালের ২৯ জানুয়ারি গান্ধী বর্তমানে সোনাইমুড়ি উপজেলার জয়াগ বাজার নামক স্থানে পরিদর্শনের জন্য গেলে, সেখানকার তৎকালীন জমিদার ব্যরিস্টার হেমন্ত কুমার ঘোষ তার সকল সম্পত্তি গান্ধীজির আদর্শ প্রচার এবং গান্ধীজির স্মৃতি সংরক্ষণের এক"
  },
  {
   "id": 1072,
@@ -19432,24 +19187,6 @@
    "bn.wikipedia"
   ],
   "description": "তিতা খাঁ মসজিদ বাংলাদেশের লক্ষ্মীপুরে অবস্থিত একটি প্রাচীন মসজিদ।"
- },
- {
-  "id": 1080,
-  "division_id": 2,
-  "district_id": 44,
-  "upazila_id": 403,
-  "thana_id": null,
-  "union_id": 3252,
-  "name_bn": "দালাল বাজার জমিদার বাড়ী",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "দালাল বাজার জমিদার বাড়ি বাংলাদেশের লক্ষ্মীপুর জেলার লক্ষ্মীপুর সদর উপজেলার দালাল বাজার নামক স্থানে অবস্থিত এক ঐতিহাসিক জমিদার বাড়ি।"
  },
  {
   "id": 1081,
@@ -20118,7 +19855,8 @@
   "sources": [
    "bn.wikivoyage",
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide"
   ],
   "description": "বাংলাদেশ পল্লী উন্নয়ন একাডেমি বা বার্ড, বাংলাদেশের পল্লী উন্নয়ন ও সমবায় বিভাগের অধীনস্থ একটি স্বায়ত্বশাসিত প্রতিষ্ঠান। ১৯৫৯ সালে প্রতিষ্ঠিত এ প্রতিষ্ঠানটি পল্লী উন্নয়নের ক্ষেত্রে প্রশিক্ষণ, গবেষণা ও প্রায়োগিক গবেষণার মাধ্যমে পল্লী অঞ্চলের মানুষের আর্থ-সামাজিক উন্নয়ন তথা পল্লীর দারিদ্র্য বিমোচনে নিরলস সহায়তা করে যাচ্ছে। প্রতিষ্ঠানটি কুমিল্লা শহর থেকে ১০ কিলোমিটার পশ্চিমে কোটবাড়ীতে অবস্থিত।"
  },
@@ -20138,24 +19876,6 @@
    "bn.wikivoyage"
   ],
   "description": null
- },
- {
-  "id": 1121,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": 101,
-  "thana_id": null,
-  "union_id": 928,
-  "name_bn": "ময়নামতি ওয়ার সেমেট্রি",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "ময়নামতি ওয়ার সিমেট্রি বাংলাদেশের কুমিল্লা জেলায় অবস্থিত একটি কমনওয়েলথ যুদ্ধ সমাধিস্থল। ১৯৪১-১৯৪৫ সালে বার্মায় সংঘটিত যুদ্ধে যে ৪৫০০০ কমনওয়েলথ সৈনিক নিহত হন, তাদের স্মৃতি রক্ষার্থে মিয়ানমার (তৎকালীন বার্মা), আসাম, এবং বাংলাদেশে ৯টি রণ সমাধিক্ষেত্র তৈরি করা হয়েছে। বাংলাদেশে দুটি কমনওয়েলথ রণ সমাধিক্ষেত্র আছে, যার অপরটি চট্টগ্রামে অবস্থিত, চট্টগ্রাম ওয়ার সিমেট্রি। প্রতিবছর প্রচুর দর্শনার্থী "
  },
  {
   "id": 1122,
@@ -20878,7 +20598,8 @@
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "বঙ্গবন্ধু স্মৃতি জাদুঘর ঢাকা শহরের ধানমন্ডিতে অবস্থিত শেখ মুজিবুর রহমানের স্মৃতি সংরক্ষণার্থে স্থাপিত একটি জাদুঘর ছিল। ১৯৭১ সালে বাংলাদেশের স্বাধীনতা যুদ্ধের প্রাক্-কালে বঙ্গবন্ধুর নেতৃত্বে এই স্থানে প্রথম আনুষ্ঠানিক ভাবে বাংলাদেশের জাতীয় পতাকা উত্তোলন করা হয়। ২০২৪ সালে সংঘটিত জুলাই গণঅভ্যুত্থান পরবর্তী সহিংসতায় এটি ব্যাপকভাবে ক্ষতিগ্রস্ত হয় এবং ২০২৫ সালে পুনরায় হামলা চালিয়ে এটি ভেঙে ফেলা হয"
  },
@@ -20899,24 +20620,6 @@
    "bn.wikipedia"
   ],
   "description": "জাতীয় স্টেডিয়াম, ঢাকা বাংলাদেশের রাজধানী ঢাকায় অবস্থিত বাংলাদেশের জাতীয় ও প্রধান স্টেডিয়াম। এটি ঢাকার মতিঝিল এলাকায় অবস্থিত। স্টেডিয়ামটি আগে ঢাকা স্টেডিয়াম নামে পরিচিত ছিল। ১৯৯৮ সালে বাংলাদেশের তৎকালীন সরকার স্টেডিয়ামটির নাম পরিবর্তন করে বঙ্গবন্ধু জাতীয় স্টেডিয়াম নামকরণ করে। ২০২৫ সালে বাংলাদেশের অন্তর্বর্তীকালীন সরকার স্টেডিয়ামটির নাম পরিবর্তন করে জাতীয় স্টেডিয়াম, ঢাকা নামকরণ করে। আগ"
- },
- {
-  "id": 1165,
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বড় কাটারা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "বড় কাটরা ঢাকায় চকবাজারের দক্ষিণে অবস্থিত মুঘল আমলের একটি সরাইখানা। সম্রাট শাহজাহানের পুত্র শাহ সুজার নির্দেশে ১৬৪৪ থেকে ১৬৪৬ খ্রিস্টাব্দে দিওয়ান (প্রধান রাজস্ব কর্মকর্তা) মীর আবুল কাসিম দ্বারা বুড়িগঙ্গা নদীর তীরে এই ইমারতটি নির্মাণ করা হয়। তিনি মীর-ই-ইমারত নামে পরিচিত ছিলেন। প্রথমে এতে শাহ সুজার বসবাস করার কথা থাকলেও পরে এটি মুসাফিরখানা হিসাবে ব্যবহৃত হয়। বর্তমানে এটি জামিয়া হোসাইনিয়া আশরা"
  },
  {
   "id": 1166,
@@ -21433,7 +21136,8 @@
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "goofly24"
   ],
   "description": "নদী গবেষণা ইনস্টিটিউট (আরআরআই বা বাংলায় নগই) হল বাংলাদেশের একটি গবেষণা প্রতিষ্ঠান যা প্রধানত বাংলাদেশের বন্যা নিয়ন্ত্রণ, নদীর নাব্যতারক্ষা ও পাললিকীকরণ, সেচব্যবস্থা এবং নদীর তীর সংরক্ষণ কাজে জরিপ পরিচালনা ও ব্যবস্থা গ্রহণের কাজ করে থাকে এবং এটি ফরিদপুরে অবস্থিত। এই জাতীয় প্রতিষ্ঠানটি গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের পানিসম্পদ মন্ত্রনালয়ের অধীন একটি সংবিধিবদ্ধ সংস্থা। নদী গবেষণা ইনস্টিটিউট তিনটি"
  },
@@ -21503,7 +21207,8 @@
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": null
  },
@@ -22055,23 +21760,6 @@
   "description": null
  },
  {
-  "id": 1232,
-  "division_id": 1,
-  "district_id": 23,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বলিয়াদী জমিদারবাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1233,
   "division_id": 1,
   "district_id": 23,
@@ -22130,23 +21818,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "ভাওয়াল কলেজ দীঘি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1237,
-  "division_id": 1,
-  "district_id": 23,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ভাওয়াল রাজবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -22334,23 +22005,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "কাউছি টিহর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1249,
-  "division_id": 1,
-  "district_id": 23,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সেন্ট নিকোলাস (চার্চ)",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -22634,41 +22288,6 @@
   "description": null
  },
  {
-  "id": 1266,
-  "division_id": 1,
-  "district_id": 25,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "এগারসিন্ধুর দুর্গ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "এগারসিন্দুর দুর্গ বা এগারসিন্ধুর দুর্গ ছিল মধ্যযুগের বাংলার একটি দুর্গ। বর্তমান বাংলাদেশের কিশোরগঞ্জ জেলার পাকুন্দিয়া উপজেলা সদর থেকে প্রায় আট কিলোমিটার দূরে এগারসিন্দুর গ্রামে অবস্থিত। বারো ভুঁইয়াদের নেতা ঈসা খান মুঘলদের বিরুদ্ধে লড়াইয়ে এই দুর্গ ব্যবহার করেছিলেন। বর্তমানে এই দুর্গের অস্তিত্ব নেই। এগারসিন্দুরে দুর্গের পাশে রয়েছে বেবুথ রাজার দিঘি, সাদী মসজিদ, শাহ মাহমুদ মসজিদ। দুর্গটি ঈশা খাঁ"
- },
- {
-  "id": 1267,
-  "division_id": 1,
-  "district_id": 25,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কবি চন্দ্রাবতীর শিবমন্দির",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1268,
   "division_id": 1,
   "district_id": 25,
@@ -22768,7 +22387,8 @@
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": null
  },
@@ -23491,23 +23111,6 @@
   "description": null
  },
  {
-  "id": 1316,
-  "division_id": 1,
-  "district_id": 29,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গোয়ালদী মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1317,
   "division_id": 1,
   "district_id": 29,
@@ -23951,7 +23554,8 @@
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": null
  },
@@ -24039,40 +23643,6 @@
   "sources": [
    "bn.wikivoyage",
    "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1348,
-  "division_id": 1,
-  "district_id": 32,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ধানুকার মনসাবাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1349,
-  "division_id": 1,
-  "district_id": 32,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বুড়ির হাটের মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
   ],
   "description": null
  },
@@ -24646,24 +24216,6 @@
   "description": null
  },
  {
-  "id": 1383,
-  "division_id": 5,
-  "district_id": 18,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "পানি যাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "পানি জাদুঘর বাংলাদেশের পটুয়াখালী জেলায় অবস্থিত যা ২৯ ডিসেম্বর ২০১৪ সালে অ্যাকশন এইড নামের একটি এনজিও স্থাপন করে। বাংলাদেশের মানুষের নদী-কেন্দ্রিক জীবন-জীবিকা ও সংস্কৃতি তুলে ধরাই এর উদ্দেশ্য।"
- },
- {
   "id": 1384,
   "division_id": 5,
   "district_id": 18,
@@ -24673,23 +24225,6 @@
   "name_bn": "ফতেরারচর",
   "name_en": null,
   "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1385,
-  "division_id": 5,
-  "district_id": 18,
-  "upazila_id": 162,
-  "thana_id": null,
-  "union_id": 1742,
-  "name_bn": "মজিদবাড়িয়া মসজিদ",
-  "name_en": null,
-  "parent_level": "union",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
@@ -25087,7 +24622,8 @@
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
-   "bn.wikivoyage"
+   "bn.wikivoyage",
+   "goofly24"
   ],
   "description": null
  },
@@ -25213,37 +24749,21 @@
   "description": null
  },
  {
-  "id": 1416,
-  "division_id": 8,
-  "district_id": 9,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রামগোপাল জমিদারবাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1417,
   "division_id": 8,
   "district_id": 9,
   "upazila_id": null,
   "thana_id": null,
   "union_id": null,
-  "name_bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা",
+  "name_bn": "শিল্পাচার্য জয়নুল আবেদীন সংগ্রহশালা",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide"
   ],
   "description": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা বাংলাদেশের ময়মনসিংহ শহরে অবস্থিত। এটি বাংলাদেশ জাতীয় জাদুঘর পরিচালিত একটি সংগ্রহশালা যেখানে বাংলাদেশের বিখ্যাত চিত্রশিল্পী শিল্পাচার্য জয়নুল আবেদিনের উল্লেখযোগ্য চিত্রকর্মসমূহ সংরক্ষিত আছে। শহরের উত্তর প্রান্তে পুরাতন ব্রহ্মপুত্র নদের তীরে এটি অবস্থিত।"
  },
@@ -25938,23 +25458,6 @@
   "description": null
  },
  {
-  "id": 1458,
-  "division_id": 7,
-  "district_id": 54,
-  "upazila_id": 431,
-  "thana_id": null,
-  "union_id": 3957,
-  "name_bn": "ভিতরবন্দ জমিদার বাড়ী",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1459,
   "division_id": 7,
   "district_id": 54,
@@ -26255,23 +25758,6 @@
   "description": "ঘাঘট নদী বা ঘাঘট নদ বাংলাদেশের উত্তর অংশে প্রবাহিত একটি নদী। এটি বাংলাদেশের রংপুর বিভাগ ও রাজশাহী বিভাগের নদী। নদীটির দৈর্ঘ্য ২৩৬ কিলোমিটার। এর পানিপ্রবাহমাত্রা অবস্থাভেদে ৫০ থেকে ২৫০০ কিউসেক।"
  },
  {
-  "id": 1476,
-  "division_id": 7,
-  "district_id": 55,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তিন বিঘা কড়িডোর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1477,
   "division_id": 7,
   "district_id": 55,
@@ -26442,7 +25928,9 @@
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide",
+   "goofly24"
   ],
   "description": "বলিহার রাজবাড়ী নওগাঁ সদর উপজেলায় অবস্থিত প্রাচীনতম রাজবাড়ী এবং বাংলাদেশের অন্যতম প্রত্নতাত্ত্বিক স্থাপনা।"
  },
@@ -26619,42 +26107,6 @@
    "bn.wikipedia"
   ],
   "description": "লালন শাহ সেতু বাংলাদেশের পদ্মা নদীর উপর নির্মিত একটি সেতু। কুষ্টিয়ার বিখ্যাত বাউল সম্রাট লালন শাহের নামে এই সেতুর নামকরন করা হয়েছে। সেতুটি হার্ডিঞ্জ ব্রিজের পাশেই অবস্থিত। সেতুটির পূর্ব পাশে ঈশ্বরদী উপজেলার পাকশী এবং পশ্চিম পাশে ভেড়ামারা উপজেলা অবস্থিত। সেতুটি তৈরীর ফলে কুষ্টিয়া, মেহেরপুর, চুয়াডাঙ্গা ঝিনাইদহ জেলার লোকেদের যোগাযোগ ব্যবস্থা সহজতর হয়েছে। এই সেতু যমুনা সেতু অনুরুপ বাংলাদেশের তৃত"
- },
- {
-  "id": 1497,
-  "division_id": 3,
-  "district_id": 14,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হার্ডিঞ্জ ব্রিজ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "হার্ডিঞ্জ ব্রিজ বাংলাদেশের পাবনা জেলার ঈশ্বরদী উপজেলার পাকশী থেকে কুষ্টিয়া জেলার ভেড়ামারা উপজেলা পর্যন্ত যুক্তকারী একটি রেলসেতু। এটি বাংলাদেশের সবচেয়ে দীর্ঘ রেলসেতু হিসেবে পরিচিত। পাবনা জেলার পাকশী রেলস্টেশনের দক্ষিণে পদ্মা নদীর উপর এই সেতুটি অবস্থিত। এই সেতুর নির্মাণকাল ১৯০৯-১৯১৫। তৎকালীন ভাইসরয় লর্ড হার্ডিঞ্জের নাম অনুসারে এই সেতুর নামকরণ করা হয়। হার্ডিঞ্জ ব্রিজের দৈর্ঘ্য ১,৭৯৮.৩২ মিটার বা "
- },
- {
-  "id": 1498,
-  "division_id": 3,
-  "district_id": 4,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রাজশাহী কেন্দ্রীয় চিড়িয়াখানা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
  },
  {
   "id": 1499,
@@ -27040,23 +26492,6 @@
   "description": null
  },
  {
-  "id": 1521,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "পান্তুমাই ঝর্ণা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
   "id": 1522,
   "division_id": 6,
   "district_id": 6,
@@ -27116,23 +26551,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "মনিপুরী জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
-  ],
-  "description": null
- },
- {
-  "id": 1526,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মনিপুরী রাজবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
@@ -27365,24 +26783,6 @@
    "bn.wikivoyage"
   ],
   "description": null
- },
- {
-  "id": 1540,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হাকালুকি হাওড়",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "হাকালুকি হাওর (সিলেটি: ꠀꠇꠣꠟꠥꠇꠤ ꠀꠅꠞ) বাংলাদেশের সর্ববৃহৎ হাওর। এটি এশিয়ার অন্যতম বৃহত্তম মিঠাপানির জলাভূমি। এর আয়তন ১৮,১১৫ হেক্টর, তন্মধ্যে শুধুমাত্র বিলের আয়তন ৪,৪০০ হেক্টর। এটি মৌলভীবাজার জেলার বড়লেখা (৪০%), কুলাউড়া (৩০%), এবং সিলেট জেলার় ফেঞ্চুগঞ্জ (১৫%), গোলাপগঞ্জ (১০%) এবং বিয়ানীবাজার (৫%) জুড়ে বিস্তৃত। ভূতাত্ত্বিকভাবে এর অবস্থান, উত্তরে ভারতের মেঘালয় পাহাড় এবং পূর্বে ত্রিপুরা পাহাড়"
  },
  {
   "id": 1541,
@@ -28178,24 +27578,6 @@
   "description": null
  },
  {
-  "id": 1587,
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হাকালুকি হাওড়",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage",
-   "bn.wikipedia"
-  ],
-  "description": "হাকালুকি হাওর (সিলেটি: ꠀꠇꠣꠟꠥꠇꠤ ꠀꠅꠞ) বাংলাদেশের সর্ববৃহৎ হাওর। এটি এশিয়ার অন্যতম বৃহত্তম মিঠাপানির জলাভূমি। এর আয়তন ১৮,১১৫ হেক্টর, তন্মধ্যে শুধুমাত্র বিলের আয়তন ৪,৪০০ হেক্টর। এটি মৌলভীবাজার জেলার বড়লেখা (৪০%), কুলাউড়া (৩০%), এবং সিলেট জেলার় ফেঞ্চুগঞ্জ (১৫%), গোলাপগঞ্জ (১০%) এবং বিয়ানীবাজার (৫%) জুড়ে বিস্তৃত। ভূতাত্ত্বিকভাবে এর অবস্থান, উত্তরে ভারতের মেঘালয় পাহাড় এবং পূর্বে ত্রিপুরা পাহাড়"
- },
- {
   "id": 1588,
   "division_id": 6,
   "district_id": 51,
@@ -28244,23 +27626,6 @@
   "sources": [
    "bn.wikivoyage",
    "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1591,
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গ্র‍্যান্ড সুলতান টি রিসোর্ট এন্ড গলফ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
-  "parent_matched": true,
-  "sources": [
-   "bn.wikivoyage"
   ],
   "description": null
  },
@@ -28557,57 +27922,6 @@
   "description": "বাংলাদেশের জাতীয় চিড়িয়াখানা (পূর্বনাম: ঢাকা চিড়িয়াখানা; মিরপুর চিড়িয়াখানা নামে অধিক পরিচিত) ঢাকার মিরপুরে অবস্থিত একটি চিড়িয়াখানা। এটি বাংলাদেশ সরকারের মৎস্য ও প্রাণিসম্পদ মন্ত্রণালয় এর অধীনস্থ একটি প্রতিষ্ঠান। ১৯৫০ সালে হাইকোর্ট চত্বরে জীবজন্তুর প্রদর্শনশালা হিসেবে প্রতিষ্ঠিত হয় চিড়িয়াখানাটি। পরবর্তীকালে ১৯৭৪ সালে বর্তমান অবস্থানে স্থানান্তরিত হয় এটি। চিড়িয়াখানাটি উদ্বোধন ও সর্বসা"
  },
  {
-  "id": 1609,
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আহছান মঞ্জিল",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1610,
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তামান্না ওয়াল্ড ফ্যামিলি পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1611,
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বঙ্গবন্ধু শেখ মুজিব স্মৃতি জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1612,
   "division_id": 1,
   "district_id": 3,
@@ -28615,23 +27929,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "জমিদার সাহেব বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1613,
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আলাদীন পার্ক",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -28778,40 +28075,6 @@
   "description": null
  },
  {
-  "id": 1622,
-  "division_id": 1,
-  "district_id": 30,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সোনাইমুড়ী টেক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1623,
-  "division_id": 1,
-  "district_id": 30,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "লক্ষ্মণ সাহার জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1624,
   "division_id": 1,
   "district_id": 32,
@@ -28836,40 +28099,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "বাহাদুল খলিলুর রহমান সিকদারের বাসস্থান",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1626,
-  "division_id": 1,
-  "district_id": 29,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হাজীগঞ্জ দূর্গ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1627,
-  "division_id": 1,
-  "district_id": 29,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সোনাকান্দা দূর্গ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29102,23 +28331,6 @@
   "description": null
  },
  {
-  "id": 1641,
-  "division_id": 1,
-  "district_id": 17,
-  "upazila_id": 157,
-  "thana_id": null,
-  "union_id": 1677,
-  "name_bn": "নাগরপুর চৌধুরী বাড়ি",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1642,
   "division_id": 1,
   "district_id": 17,
@@ -29151,58 +28363,6 @@
    "goofly24"
   ],
   "description": null
- },
- {
-  "id": 1644,
-  "division_id": 1,
-  "district_id": 25,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "দিল্লির আখডা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1645,
-  "division_id": 1,
-  "district_id": 25,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সত্যজিৎ রায়ের পৈত্রিক বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1646,
-  "division_id": 1,
-  "district_id": 25,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জঙ্গলবাড়ি দুর্গ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "জঙ্গলবাড়ি দুর্গ বাংলাদেশের কিশোরগঞ্জ জেলায় অবস্থিত ঈশা খাঁর স্মৃতিবাহী একটি স্থাপনা। মসনদে-আলা-বীর ঈশা খাঁ ছিলেন বাংলার বার ভূঁইয়াদের প্রধান। ঈশা খাঁর জঙ্গলবাড়ি প্রকৃতপক্ষে ঈশা খাঁর দ্বিতীয় রাজধানী ছিল। বর্তমানে এটি বাংলাদেশের প্রত্নতাত্ত্বিক অধিদপ্তর কর্তৃক তালিকাভুক্ত একটি প্রত্নতাত্ত্বিক স্থাপনা। কিশোরগঞ্জ জেলার করিমগঞ্জ উপজেলাধীন কাদিরজঙ্গল ইউনিয়নের জঙ্গলবাড়ি গ্রামে নরসুন্দা নদীর তীরে দ"
  },
  {
   "id": 1647,
@@ -29246,23 +28406,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "শেখ সাদী জামে মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1650,
-  "division_id": 1,
-  "district_id": 27,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বালিয়া জমিদার বাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29324,23 +28467,6 @@
   "description": null
  },
  {
-  "id": 1654,
-  "division_id": 1,
-  "district_id": 28,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জগদীশচন্দ্র বসুর স্মৃতি জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1655,
   "division_id": 1,
   "district_id": 28,
@@ -29348,57 +28474,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "পদ্ম রিসোর্টচ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1656,
-  "division_id": 1,
-  "district_id": 28,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ইন্দ্রকপুর কেল্লা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1657,
-  "division_id": 1,
-  "district_id": 31,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রাজবাড়ী সরকারি উচ্চ বিদ্যালয় লাল ভবন",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1658,
-  "division_id": 1,
-  "district_id": 31,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মীর মোশারফ হোসেন স্মৃতি কেন্দ্র",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29429,36 +28504,20 @@
   "id": 1660,
   "division_id": 1,
   "district_id": 31,
-  "upazila_id": null,
+  "upazila_id": 217,
   "thana_id": null,
-  "union_id": null,
-  "name_bn": "জোড়া বাংলা মন্দির",
+  "union_id": 2488,
+  "name_bn": "জোড় বাংলা মন্দির",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "union",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
   "parent_matched": true,
   "sources": [
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide"
   ],
   "description": "জোড়া বাংলা মন্দির মাদারীপুর জেলার সবচেয়ে প্রাচীন মন্দির। সতেরো শতাব্দীতে খালিয়া অঞ্চলের হিন্দু জমিদার রাজারাম রায় এই মন্দিরটি প্রতিষ্ঠা করেন। মন্দিরের সম্মুখভাগ রামায়ণ-মহাভারতের কাহিনী বর্ণিত বিভিন্ন টেরাকোটা দিয়ে নির্মিত।"
- },
- {
-  "id": 1661,
-  "division_id": 1,
-  "district_id": 31,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রথখোলা স্নানমঞ্চ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1662,
@@ -29486,23 +28545,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "রাজবাড়ী বৌদ্ধভূমি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1664,
-  "division_id": 1,
-  "district_id": 26,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আলগী কাজী বাড়ি মসজিদ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29589,40 +28631,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "মধুমতি বাউডা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1670,
-  "division_id": 1,
-  "district_id": 24,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জমিদার গিরিশচন্দ্রের বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1671,
-  "division_id": 1,
-  "district_id": 24,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আড়পাড়া মুন্সিবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29738,23 +28746,6 @@
   "description": "চৌধুরী বাড়ি বাংলাদেশের চাঁদপুর জেলার চাঁদপুর সদর উপজেলায় অবস্থিত একটি জমিদার বাড়ি। যা মূলত হরিপুর জমিদার বাড়ি। কিন্তু স্থানীয়দের কাছে চৌধুরী বাড়ি নামেই পরিচিত।"
  },
  {
-  "id": 1678,
-  "division_id": 1,
-  "district_id": 7,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফ স্মৃতি জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1679,
   "division_id": 1,
   "district_id": 7,
@@ -29796,23 +28787,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "গায়বি মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1682,
-  "division_id": 1,
-  "district_id": 7,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নথি গবেষণা ইনস্টিটিউট",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -29891,75 +28865,6 @@
   "description": null
  },
  {
-  "id": 1687,
-  "division_id": 2,
-  "district_id": 1,
-  "upazila_id": 51,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সীতাকুন্ড ইকোপার্ক",
-  "name_en": null,
-  "parent_level": "upazila",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1688,
-  "division_id": 2,
-  "district_id": 1,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গুলিয়াখালি সমুদ্র সৈকত",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "গুলিয়াখালী সমুদ্র সৈকত বাংলাদেশের চট্টগ্রামের সীতাকুণ্ড উপজেলায় নদীর মোহনায় অবস্থিত। এটি মুরাদপুর সৈকত নামেও পরিচিত। সমুদ্রসৈকতটিকে পর্যটন সংরক্ষিত এলাকা ঘোষণা করেছে সরকার। উপকূলীয় সংরক্ষিত বনাঞ্চলের ২৫৯ দশমিক ১০ একর জায়গা এই ঘোষণার আওতায় থাকবে।"
- },
- {
-  "id": 1689,
-  "division_id": 2,
-  "district_id": 1,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বাশখালী ইকোপার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1690,
-  "division_id": 2,
-  "district_id": 1,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সোনাইমুড়ি ট্রেইল",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1691,
   "division_id": 2,
   "district_id": 1,
@@ -29976,23 +28881,6 @@
    "bn.wikipedia"
   ],
   "description": "ঝরঝরি ঝর্ণা চট্টগ্রাম জেলার সীতাকুন্ড উপজেলায় অবস্থিত একটি জলপ্রপাত। এই ঝর্ণাটি চন্দ্রনাথ পাহাড়ের কাছাকাছি।"
- },
- {
-  "id": 1692,
-  "division_id": 2,
-  "district_id": 1,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বায়েজিদ বোস্তামির মাজার",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1693,
@@ -30117,40 +29005,6 @@
   "description": "সাবরাং ট্যুরিজম পার্ক একটি প্রস্তাবিত অর্থনৈতিক অঞ্চল যা বাংলাদেশের পর্যটননগরী কক্সবাজার শহরের অদূরে টেকনাফ উপজেলায় অবস্থিত একটি বিনোদন কেন্দ্র। এটি বাংলাদেশের বৃহত্তম বিনোদনমূলক পার্ক। বাংলাদেশ অর্থনৈতিক অঞ্চল কর্তৃপক্ষ (বেজা)র সারা দেশে ১০০টি বিশেষ অর্থনৈতিক অঞ্চল উন্নয়নের পরিকল্পনার একটি অংশ সাবরাং ট্যুরিজম পার্ক।"
  },
  {
-  "id": 1700,
-  "division_id": 2,
-  "district_id": 22,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বীরশ্রেষ্ঠ মুন্সী আব্দুর রউফের সমাধি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1701,
-  "division_id": 2,
-  "district_id": 22,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "অরণ্যক হলিডে রিসোর্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1702,
   "division_id": 2,
   "district_id": 22,
@@ -30271,57 +29125,6 @@
   "description": null
  },
  {
-  "id": 1709,
-  "division_id": 2,
-  "district_id": 21,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হর্টিকালচার হেরিটেজ পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1710,
-  "division_id": 2,
-  "district_id": 21,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তৈদছড়া ঝর্ণা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1711,
-  "division_id": 2,
-  "district_id": 21,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নিউজিল্যান্ড পাডা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1712,
   "division_id": 2,
   "district_id": 20,
@@ -30329,23 +29132,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "নীলগিরি -নীলাচল",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1713,
-  "division_id": 2,
-  "district_id": 20,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মারায়ন তাং",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -30407,23 +29193,6 @@
   "description": null
  },
  {
-  "id": 1717,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মায়নামতি ওয়ার সিমেট্রি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1718,
   "division_id": 2,
   "district_id": 10,
@@ -30433,57 +29202,6 @@
   "name_bn": "ময়নামতি রানির কুঠির",
   "name_en": null,
   "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1719,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "যাহাপুর জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1720,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ইটাখোলা মুডা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1721,
-  "division_id": 2,
-  "district_id": 10,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রূপবান মুডা",
-  "name_en": null,
-  "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
   "parent_matched": true,
   "sources": [
@@ -30738,23 +29456,6 @@
   "description": "ভাসানচর (পূর্বে ঠেঙ্গার চর নামে পরিচিত) বাংলাদেশের চট্টগ্রাম জেলার সন্দ্বীপ উপজেলার অন্তর্গত একটি দ্বীপ। এটি মেঘনা নদী ও বঙ্গোপসাগরের মোহনায় জেগে ওঠা একটি দ্বীপ, যা মূলত সন্দ্বীপের বিলীন হয়ে যাওয়া ন্যায়ামস্তি ইউনিয়নের ভূখণ্ডে গঠিত। দীর্ঘ সীমানা বিরোধের পর ২০২৬ সালের জানুয়ারিতে সরকার আনুষ্ঠানিকভাবে এটিকে সন্দ্বীপ উপজেলার অংশ হিসেবে ঘোষণা করে। মায়ানমার থেকে বাস্তুচ্যুত রোহিঙ্গাদের আশ্রয় প্রদ"
  },
  {
-  "id": 1736,
-  "division_id": 2,
-  "district_id": 12,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বীরশ্রেষ্ঠ রুহুল আমিন গ্রন্থগারও স্মৃতি জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1737,
   "division_id": 2,
   "district_id": 12,
@@ -30823,40 +29524,6 @@
   "description": null
  },
  {
-  "id": 1741,
-  "division_id": 2,
-  "district_id": 43,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "শমসের গাজীর বাঁশের কিল্লা রিসোর্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1742,
-  "division_id": 2,
-  "district_id": 43,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আব্দুস সালাম স্মৃতি জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1743,
   "division_id": 2,
   "district_id": 43,
@@ -30881,23 +29548,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "গোল্ডেন শিশু পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1745,
-  "division_id": 2,
-  "district_id": 40,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আরাফাইল মসজিদ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -30978,23 +29628,6 @@
   "description": null
  },
  {
-  "id": 1750,
-  "division_id": 2,
-  "district_id": 40,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কোল্লা পাথরনশহীদ স্মৃতিসৌধ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1751,
   "division_id": 2,
   "district_id": 40,
@@ -31019,40 +29652,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "জয় কুমার জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1753,
-  "division_id": 2,
-  "district_id": 41,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হাজিগঞ্জ ঐতিহাসিক বড় মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1754,
-  "division_id": 2,
-  "district_id": 41,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "লোহাগড়া মাঠ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -31150,23 +29749,6 @@
   "description": null
  },
  {
-  "id": 1760,
-  "division_id": 2,
-  "district_id": 41,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কড়ইতলী জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1761,
   "division_id": 2,
   "district_id": 41,
@@ -31191,23 +29773,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "মৎস্য জাদুঘর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1763,
-  "division_id": 2,
-  "district_id": 44,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কমরেড তোহা স্মৃতিসৌধ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -31329,23 +29894,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "মম ইন হোটেল এন্ড রিসোর্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1771,
-  "division_id": 3,
-  "district_id": 14,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তাড়াশ রাজবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -31631,23 +30179,6 @@
   "description": null
  },
  {
-  "id": 1788,
-  "division_id": 3,
-  "district_id": 48,
-  "upazila_id": 280,
-  "thana_id": null,
-  "union_id": 3491,
-  "name_bn": "রহনপুর নওদা বরুজ",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1789,
   "division_id": 3,
   "district_id": 48,
@@ -31739,37 +30270,21 @@
   "id": 1794,
   "division_id": 3,
   "district_id": 45,
-  "upazila_id": null,
+  "upazila_id": 27,
   "thana_id": null,
-  "union_id": null,
+  "union_id": 3318,
   "name_bn": "লকমা রাজবাড়ী",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "union",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
   "parent_matched": true,
   "sources": [
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide",
+   "unseenbangladesh"
   ],
   "description": "কড়িয়া লকমা দালান বাড়ি বাংলাদেশের রাজশাহী বিভাগে অবস্থিত একটি প্রাচীন স্থাপনা। এটি মূলত জয়পুরহাট জেলার পাঁচবিবি উপজেলায় অবস্থিত একটি প্রাচীন স্থাপনা। অনেকের মতে রাজা লক্ষ্মণসেন এর নির্মাতা। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ্তর এর তালিকাভুক্ত একটি প্রত্নতাত্ত্বিক স্থাপনা"
- },
- {
-  "id": 1795,
-  "division_id": 3,
-  "district_id": 45,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নান্দাইল দিঘি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "নান্দাইল দিঘি জয়পুরহাট জেলার অবস্থিত একটি ঐতিহাসিক দিঘী। এটি জয়পুরহাট জেলার সবচেয়ে বড় দিঘী।"
  },
  {
   "id": 1796,
@@ -31824,23 +30339,6 @@
   "description": "গারো পাহাড় ভারতের মেঘালয় রাজ্যের গারো-খাসিয়া পর্বতমালার একটি অংশ। এর কিছু অংশ ভারতের আসাম রাজ্য ও বাংলাদেশের শেরপুর জেলার নালিতাবাড়ী, ঝিনাইগাতী, শ্রীবরদী উপজেলায় অবস্থিত এটা বাংলাদেশের সব থেকে বড় পাহাড়। এছাড়া ময়মনসিংহ ও সুনামগঞ্জ এবং জামালপুর জেলায় এর কিছু অংশ আছে। গারো পাহাড় এর বিস্তৃতি প্রায় ৮০০০ বর্গ থেকে ৮১৬৭ বর্গ কিলোমিটার । গারো পাহাড়েই মেঘালয় রাজ্যের রাজধানী শিলং অবস্থিত। তবে "
  },
  {
-  "id": 1799,
-  "division_id": 8,
-  "district_id": 9,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আঠার বাড়ি জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1800,
   "division_id": 8,
   "district_id": 9,
@@ -31857,23 +30355,6 @@
    "bn.wikipedia"
   ],
   "description": "কাদিগড় জাতীয় উদ্যান বাংলাদেশের ময়মনসিংহ জেলার ভালুকা উপজেলায় বিস্তৃত একটি জাতীয় উদ্যান। ২০১০ সালের ২৪ অক্টোবর এটি প্রতিষ্ঠিত হয়। ৩৪৪.১৩ হেক্টর জমি নিয়ে এই জাতীয় উদ্যানটি গঠিত।"
- },
- {
-  "id": 1801,
-  "division_id": 8,
-  "district_id": 9,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "চীন মাটির টিলা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1802,
@@ -31928,74 +30409,6 @@
   "description": null
  },
  {
-  "id": 1805,
-  "division_id": 8,
-  "district_id": 60,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বনরানী ফরেষ্ট রিসোর্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1806,
-  "division_id": 8,
-  "district_id": 60,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "পৌনে তিন আনি জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1807,
-  "division_id": 8,
-  "district_id": 60,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মাই সাহেব জামে মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1808,
-  "division_id": 8,
-  "district_id": 60,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গজনি অবকাশ কেন্দ্র",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1809,
   "division_id": 8,
   "district_id": 60,
@@ -32020,23 +30433,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "নকলার ঐতিহাসিক বেড় শিমুল গাছ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1811,
-  "division_id": 8,
-  "district_id": 19,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মালঞ্চা মসজিদ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -32254,23 +30650,6 @@
   "description": "বরিশাল বিশ্ববিদ্যালয় বাংলাদেশের বরিশালে অবস্থিত একটি বিশ্ববিদ্যালয়। এটি দেশের ৩৩তম সরকারি বিশ্ববিদ্যালয়। ২০১১ সালের ২২ ফেব্রুয়ারি ভিত্তিপ্রস্তর স্থাপন ও ২০১২ সালের ২৪ জানুয়ারি শিক্ষা কার্যক্রম শুরু করে। বরিশাল বিশ্ববিদ্যালয় বরিশাল বিভাগে প্রতিষ্ঠিত প্রথম সাধারণ সরকারি বিশ্ববিদ্যালয়। প্রতিষ্ঠার সময় ২০১১-১২ শিক্ষাবর্ষে ৬টি বিষয়ে স্নাতক পর্যায়ের শিক্ষা কার্যক্রম দিয়ে যাত্রা শুরু করে। বর্তম"
  },
  {
-  "id": 1824,
-  "division_id": 5,
-  "district_id": 62,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "চর কুকরি মুখরি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1825,
   "division_id": 5,
   "district_id": 62,
@@ -32416,23 +30795,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "সোনারচর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1834,
-  "division_id": 5,
-  "district_id": 63,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ভাসমান পিয়ারা বাজার",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -32601,23 +30963,6 @@
   "description": "বাংলাদেশ-এর পটুয়াখালী জেলার কলাপাড়া উপজেলার ধানখালী ইউনিয়নে নির্মিত বিদ্যুৎ কেন্দ্রটি হলো পায়রা তাপ বিদ্যুৎ কেন্দ্র। বিদ্যুৎ কেন্দ্রটি যৌথভাবে চীনের চায়না মেশিনারিজ কোম্পানি এবং বাংলাদেশের নর্থ-ওয়েস্ট পাওয়ার জেনারেশন কোম্পানি লিমিটেড নির্মাণ করছে। আন্ধারমানিক নদীর তীরের ধানখালী গ্রামে ১ হাজার একর জমির উপর নির্মিত হয়েছে বিদ্যুৎ কেন্দ্রটি।"
  },
  {
-  "id": 1844,
-  "division_id": 5,
-  "district_id": 64,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রায়ের কাঠি জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1845,
   "division_id": 5,
   "district_id": 64,
@@ -32686,93 +31031,6 @@
   "description": null
  },
  {
-  "id": 1849,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বিছানাকান্দি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "বিছনাকান্দি বাংলাদেশের সিলেট জেলার গোয়াইনঘাট উপজেলার একটি দর্শনীয় স্থান। সাম্প্রতিক বছরগুলোতে এখানকার নদী দেখতে পর্যটকদের উপচে পড়া ভিড় লক্ষ্য করা যাচ্ছে।"
- },
- {
-  "id": 1850,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হযরত শাহজালাল রা মাজার",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1851,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "লাক্কাতুর চা বাগান",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1852,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জিতু মিয়ার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1853,
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "আলী আমজাদের ঘড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "আলী আমজদের ঘড়ি (আলী আমজাদের ঘড়ি নামেও পরিচিত) বাংলাদেশের সিলেট শহরে অবস্থিত ঊনবিংশ শতকের একটি স্থাপনা, যা মূলত একটি বিরাটাকায় ঘড়ি, একটি ঘরের চূড়ায় স্থাপিত। সুরমা নদীর তীর ঘেঁষে সিলেট সদর উপজেলায় অবস্থিত এই ঘড়ির ডায়ামিটার আড়াই ফুট এবং ঘড়ির কাঁটা দুই ফুট লম্বা। যখন ঘড়ির অবাধ প্রচলন ছিল না, সেসময় অর্থাৎ ১৮৭৪ খ্রিষ্টাব্দে সিলেট মহানগরীর প্রবেশদ্বার (উত্তর সুরমা) কীন ব্রিজের ডানপার্শ্বে সু"
- },
- {
   "id": 1854,
   "division_id": 6,
   "district_id": 6,
@@ -32780,57 +31038,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "পাম্হুনাই ঝর্ণা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1855,
-  "division_id": 6,
-  "district_id": 50,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রেমা কালঙ্গ অভয়ারণ্য",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1856,
-  "division_id": 6,
-  "district_id": 50,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গ্রিনল্যান্ড পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1857,
-  "division_id": 6,
-  "district_id": 50,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "দ্য প্যালেস লাক্সারি রিসোর্ট",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -32946,36 +31153,20 @@
   "id": 1864,
   "division_id": 6,
   "district_id": 51,
-  "upazila_id": null,
+  "upazila_id": 289,
   "thana_id": null,
   "union_id": null,
   "name_bn": "পরিকুণ্ড জলপ্রপাত",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "upazila",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
   "parent_matched": true,
   "sources": [
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide"
   ],
   "description": "পরিকুণ্ড জলপ্রপাত, বা পরিকুণ্ড ঝরনা হলো বাংলাদেশের মৌলভীবাজার জেলার একটি প্রাকৃতিক জলধারা যেটি স্থানীয় পাহাড় থেকে প্রায় ১৫০ ফুট নিচে পতিত হচ্ছে। এর সন্নিকটেই সুপরিচিত “মাধবকুণ্ড জলপ্রপাত” অবস্থিত।"
- },
- {
-  "id": 1865,
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মণিপুরি পল্লী",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1866,
@@ -32985,23 +31176,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "শিশু পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1867,
-  "division_id": 6,
-  "district_id": 52,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নারায়নতলা",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -33219,57 +31393,6 @@
   "description": "হাওলি জমিদার বাড়ি বাংলাদেশের সুনামগঞ্জ জেলায় অবস্থিত একটি প্রাচীন স্থাপনা। এটি ৯ম শতকে প্রাচীন লাউড় রাজ্যের রাজপ্রসাদ হিসাবে ব্যবহার করার জন্য রাজা বিজয় সিংহ কর্তৃক নির্মিত হয়।"
  },
  {
-  "id": 1880,
-  "division_id": 4,
-  "district_id": 15,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "হিরন পয়েন্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1881,
-  "division_id": 4,
-  "district_id": 5,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মির্জানগর হাম্মামখানা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1882,
-  "division_id": 4,
-  "district_id": 5,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জেস্ গার্ডেন পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1883,
   "division_id": 4,
   "district_id": 33,
@@ -33277,40 +31400,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "খাঞ্জালি দিঘি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1884,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রনিবিজয়পুর মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1885,
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জিন্দাপির মসজিদ",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -33354,23 +31443,6 @@
    "bn.wikipedia"
   ],
   "description": "পুটুনির দ্বীপ বাংলাদেশের খুলনা বিভাগের বাগেরহাট জেলার মংলা উপজেলার দুবলার চর থেকে ১০ কিলোমিটার দক্ষিণে বঙ্গোপসাগরের অবস্থিত একটি দ্বীপ। এটি খুলনা জেলার একটি নতুন পর্যটন আকর্ষণীয় স্থান।"
- },
- {
-  "id": 1888,
-  "division_id": 4,
-  "district_id": 36,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মোকারম আলী শাহ দরগাহ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1889,
@@ -33529,23 +31601,6 @@
   "description": null
  },
  {
-  "id": 1898,
-  "division_id": 4,
-  "district_id": 34,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "গোলদাড়ী শাহী মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1899,
   "division_id": 4,
   "district_id": 34,
@@ -33649,23 +31704,6 @@
   "description": "পরিমল থিয়েটার কুষ্টিয়ার একটি নাট্যমঞ্চ। এটি ১৯১২ সালের ১২ই জানুয়ারি কুষ্টিয়ায় প্রতিষ্ঠিত হয়। ১৯১২ সালে এখানে কাজী নজরুল ইসলামকে সংবর্ধনা দেয়া হয়েছিল। পরিমল থিয়েটারে কুষ্টিয়ার নাট্য ব্যক্তিরা অভিনয় করে খ্যাতি অর্জন করেছেন। তৎকালীন সময়ে পরিমল থিয়েটারের শিল্পীরা প্রায়ই কলকাতা যেয়ে আধুনিক নাটক দেখে অনুপ্রাণিত হতেন এবং মঞ্চে ঐ মানের নাটক মঞ্চায়নের চেষ্টা করতেন। এই গোষ্ঠীর নিজস্ব নাট্যকা"
  },
  {
-  "id": 1905,
-  "division_id": 4,
-  "district_id": 16,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মীর মশাররফ হোসেনের বাসত্মভিটা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1906,
   "division_id": 4,
   "district_id": 16,
@@ -33690,50 +31728,17 @@
   "upazila_id": 245,
   "thana_id": null,
   "union_id": 2918,
-  "name_bn": "তেতুলিয়া জামে মসজিদ",
+  "name_bn": "তেঁতুলিয়া জামে মসজিদ",
   "name_en": null,
   "parent_level": "union",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
   "parent_matched": true,
   "sources": [
    "goofly24",
-   "bn.wikipedia"
+   "bn.wikipedia",
+   "vromonguide"
   ],
   "description": "তেতুলিয়া জামে মসজিদ, খান বাহাদুর সালামতুল্লাহ মসজিদ এবং তেতুলিয়া শাহী মসজিদ নামেও পরিচিত, বাংলাদেশের সাতক্ষীরা জেলার তালা উপজেলার তেতুলিয়া গ্রামে অবস্থিত। খান বাহাদুর মৌলভী কাজী সালামাতুল্লাহ খান, তেতুলিয়ার জমিদার কাজী পরিবারের বংশধর এই মসজিদ প্রতিষ্ঠা করেন। তিনি “সালাম মঞ্জিল” (বর্তমানে ধ্বংসপ্রাপ্ত) নামে একটি জমিদার প্রাসাদেরও প্রতিষ্ঠাতা। ছয় গম্বুজ বিশিষ্ট্য এই মসজিদটি মুঘল স্থাপত্য নিদর্শ"
- },
- {
-  "id": 1908,
-  "division_id": 4,
-  "district_id": 39,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "কলাগাছি ইকো ট্যুরিজম পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1909,
-  "division_id": 4,
-  "district_id": 39,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মান্দারবাড়ি সমুদ্র সৈকত",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1910,
@@ -33890,23 +31895,6 @@
   "description": null
  },
  {
-  "id": 1919,
-  "division_id": 4,
-  "district_id": 38,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নেহাররঞ্জন গুপ্তের বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1920,
   "division_id": 4,
   "district_id": 38,
@@ -33976,57 +31964,6 @@
   "description": null
  },
  {
-  "id": 1924,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "জোহান ড্রিম ভ্যালি পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1925,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "মলি কপুরের বটগাছ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1926,
-  "division_id": 4,
-  "district_id": 35,
-  "upazila_id": 392,
-  "thana_id": null,
-  "union_id": 2717,
-  "name_bn": "নলডাঙ্গা রাজবাড়ী রিসোর্ট",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1927,
   "division_id": 4,
   "district_id": 35,
@@ -34034,40 +31971,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "লাল সাহের বিটা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1928,
-  "division_id": 7,
-  "district_id": 2,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "ভিন্ন জগৎ পার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1929,
-  "division_id": 7,
-  "district_id": 2,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "দেবী চৌধুরানী রাজবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -34149,23 +32052,6 @@
   "description": "কাঞ্চনজঙ্ঘা (নেপালি: कञ्चनजङ्घा /কঞ্চনজঙ্ঘা;) হিমালয় পর্বতমালার বঙ্গ হিমালয়ের অন্তর্গত একটি পর্বতশৃঙ্গ। এটি নেপালের দ্বিতীয় উচ্চতম পর্বতশৃঙ্গ, এবং ভারতের উচ্চতম পর্বতশৃঙ্গ, এবং এর উচ্চতা ৮,৫৮৬ মিটার। এটি ভারতের সিকিম রাজ্যের সঙ্গে নেপালের পূর্বাঞ্চলীয় সীমান্তে অবস্থিত। হিমালয় পৰ্বতের এই অংশটিকে কাঞ্চনজঙ্ঘা হিমালয় বলা হয়। এর পশ্চিমে তামূর নদী, উত্তরে লহনাক চু নদী এবং জংসং লা শৃঙ্গ, এবং পূর্ব"
  },
  {
-  "id": 1934,
-  "division_id": 7,
-  "district_id": 57,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তেতুলিয়া ডাকবাংলা",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1935,
   "division_id": 7,
   "district_id": 8,
@@ -34181,24 +32067,6 @@
    "goofly24"
   ],
   "description": null
- },
- {
-  "id": 1936,
-  "division_id": 7,
-  "district_id": 8,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "দিনাজপুর রাজবাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "দিনাজপুর রাজবাড়ি বাংলাদেশের রংপুর বিভাগের দিনাজপুর জেলার সদর উত্তর-পূর্ব দিকে অবস্থিত। 'রাজবাড়ী' গ্রামের সন্নিকটে এই স্থানটি “রাজ বাটিকা” নামে বিশেষভাবে পরিচিত। উল্লেখ্য যে, প্রাচীন এই রাজ বাড়িটির নামেই গ্রামের নামকরণ হয়েছে। এটি দিনাজপুর কেন্দ্রীয় বাসটার্মিনাল এর পূর্বে অবস্থিত।"
  },
  {
   "id": 1937,
@@ -34236,24 +32104,6 @@
   "description": null
  },
  {
-  "id": 1939,
-  "division_id": 7,
-  "district_id": 8,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "সূরা মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "সুরা মসজিদ, সুরম্য মসজিদ বা শুজা মসজিদ বাংলাদেশের রংপুর বিভাগের অবস্থিত একটি প্রাচীন মসজিদ। এটি দিনাজপুর জেলার ঘোড়াঘাট উপজেলার অন্তর্গত একটি প্রাচীন মসজিদ। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ্তর এর তালিকাভুক্ত একটি প্রত্নতাত্ত্বিক স্থাপনা। এই মসজিদে গ্রানাইটসহ নানা মূল্যবান পাথরের অস্তিত্ব পাওয়া যায়।"
- },
- {
   "id": 1940,
   "division_id": 7,
   "district_id": 8,
@@ -34289,57 +32139,6 @@
   "description": "ঘোড়াঘাট দুর্গ দিনাজপুর জেলার ঘোড়াঘাট উপজেলায় অবস্থিত বাংলাদেশের অন্যতম একটি প্রত্নতাত্ত্বিক নিদর্শন। প্রাচীন এ দুর্গে খননকার্য পরিচালনার সময় বহু ধর্মীয় ও অন্যান্য স্থাপনার সন্ধান পাওয়া যায় তবে এর মধ্যে কয়েকটি মসজিদের ধ্বংসাবশেষ ও ঢিবি ব্যতীত তেমন কিছু অবশিষ্ট নেই।"
  },
  {
-  "id": 1942,
-  "division_id": 7,
-  "district_id": 54,
-  "upazila_id": 432,
-  "thana_id": 531,
-  "union_id": null,
-  "name_bn": "উলিপুর মুন্সিবাড়ি",
-  "name_en": null,
-  "parent_level": "thana",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1943,
-  "division_id": 7,
-  "district_id": 54,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নওডাঙ্গা জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1944,
-  "division_id": 7,
-  "district_id": 54,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বেতর বন্ধ জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1945,
   "division_id": 7,
   "district_id": 54,
@@ -34356,40 +32155,6 @@
    "bn.wikipedia"
   ],
   "description": "চাটমোহর শাহী মসজিদ বাংলাদেশের একটি প্রাচীন মসজিদ। চাটমোহর উপজেলা হতে আনুমানিক ২০০ গজ দূরে অবস্থিত। এটি বাংলাদেশের একটি প্রত্নতাত্ত্বিক স্থান। এক সময়ে মসজিদটি ধ্বংসস্তুপে পরিণত হয়েছিল। ১৯৮০’র দশকে বাংলাদেশ প্রত্নতত্ত্ব অধিদপ্তর এটিকে সম্পূর্ণরূপে নির্মাণ করে। বর্তমানে এটি একটি সংরক্ষিত ইমারত। মসজিদটিতে তুঘরা লিপিতে উৎকীর্ণ একটি ফারসি শিলালিপি ছিলো। বর্তমানে শিলালিপিটি রাজশাহী বরেন্দ্র গবেষণা জাদু"
- },
- {
-  "id": 1946,
-  "division_id": 7,
-  "district_id": 53,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বালাসি ঘাট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1947,
-  "division_id": 7,
-  "district_id": 53,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "এস কেস ইন রিসোর্ট",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1948,
@@ -34461,57 +32226,6 @@
   "description": null
  },
  {
-  "id": 1952,
-  "division_id": 7,
-  "district_id": 55,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "নিদাডিয়া মসজিদ",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1953,
-  "division_id": 7,
-  "district_id": 55,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তিন বিঘা করিডর",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1954,
-  "division_id": 7,
-  "district_id": 55,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "তুষভান্ডর জমিদার বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
   "id": 1955,
   "division_id": 7,
   "district_id": 55,
@@ -34536,57 +32250,6 @@
   "thana_id": null,
   "union_id": null,
   "name_bn": "শালবন",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1957,
-  "division_id": 7,
-  "district_id": 58,
-  "upazila_id": 314,
-  "thana_id": null,
-  "union_id": 4185,
-  "name_bn": "হরিপুর রাজবাড়ী",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1958,
-  "division_id": 7,
-  "district_id": 58,
-  "upazila_id": 501,
-  "thana_id": null,
-  "union_id": 4219,
-  "name_bn": "বালিয়াডাঙ্গা সূর্য্যপূরী আমগাছ",
-  "name_en": null,
-  "parent_level": "union",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
- },
- {
-  "id": 1959,
-  "division_id": 7,
-  "district_id": 58,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রাজা টংনাথের রাজবাড়ি",
   "name_en": null,
   "parent_level": "district",
   "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
@@ -34632,24 +32295,6 @@
   "description": "শহীদ জিয়া শিশু পার্ক রাজশাহী শহরের একটি অন্যতম বিনোদন কেন্দ্র। রাজশাহী জেলা সদরের নওদাপাড়া বড় বনগ্রামে এই শিশু পার্কটি অবস্থিত।"
  },
  {
-  "id": 1962,
-  "division_id": 3,
-  "district_id": 4,
-  "upazila_id": 352,
-  "thana_id": 292,
-  "union_id": null,
-  "name_bn": "পুঠিয়া রাজবাড়ি",
-  "name_en": null,
-  "parent_level": "thana",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "পুঠিয়া রাজবাড়ী বা পাঁচআনি জমিদারবাড়ী মহারানী হেমন্তকুমারী দেবীর বাসভবন ছিল। বাংলার প্রত্নতাত্ত্বিক ঐতিহ্যের মধ্যে রাজশাহীর পুঠিয়া রাজবাড়ী অন্যতম। ১৮৯৫ সালে মহারানী হেমন্তকুমারী দেবী আকর্ষনীয় ইন্দো ইউরোপীয় স্থাপত্যরীতিতে আয়তাকার দ্বিতল বর্তমান রাজবাড়ীটি নির্মাণ করেন।"
- },
- {
   "id": 1963,
   "division_id": 3,
   "district_id": 4,
@@ -34666,41 +32311,6 @@
    "bn.wikipedia"
   ],
   "description": "বরেন্দ্র গবেষণা জাদুঘর রাজশাহী শহরে স্থাপিত বাংলাদেশের প্রথম জাদুঘর। এটি প্রত্ন সংগ্রহে সমৃদ্ধ। এই প্রত্ন সংগ্রহশালাটি ১৯১০ খ্রিষ্টাব্দে ব্যক্তিগত উদ্যোগে স্থাপিত হয়েছিল। বর্তমানে রাজশাহী বিশ্ববিদ্যালয় এটি পরিচালনা করে থাকে।"
- },
- {
-  "id": 1964,
-  "division_id": 3,
-  "district_id": 49,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "রবীন্দ্র কাচারী বাড়ি",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24",
-   "bn.wikipedia"
-  ],
-  "description": "রবীন্দ্র কাচারী বাড়ি বাংলাদেশের সিরাজগঞ্জ জেলার শাহজাদপুর উপজেলায় অবস্থিত, রবীন্দ্রনাথ ঠাকুরের পৈত্রিক জমিদার বাড়ি ছিল। ১৮৪২ সালে রবীন্দ্রনাথ ঠাকুরের দাদা প্রিন্স দ্বারকানাথ ঠাকুর ইংরেজদের কাছ থেকে প্রথম বাড়ীটি কিনেছিলেন। এটি একটি দোতলা ভবন। রবীন্দ্রনাথ ঠাকুর ১৮৯০ সালের দিকে প্রথম শাহজাদপুর এই কুঠিবাড়িতে আসেন এবং এখানেই রচনা করেছেন তার অনেক বিখ্যাত সাহিত্যকর্ম। এটি বাংলাদেশ প্রত্নতত্ত্ব অধিদপ"
- },
- {
-  "id": 1965,
-  "division_id": 3,
-  "district_id": 49,
-  "upazila_id": null,
-  "thana_id": null,
-  "union_id": null,
-  "name_bn": "বঙ্গবন্ধুর যমুনা ইকোপার্ক",
-  "name_en": null,
-  "parent_level": "district",
-  "source_url": "https://goofly24.com/৬৪-জেলা-দর্শনীয়-স্থান/",
-  "parent_matched": true,
-  "sources": [
-   "goofly24"
-  ],
-  "description": null
  },
  {
   "id": 1966,
