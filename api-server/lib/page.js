@@ -1162,6 +1162,11 @@ module.exports=async(req,res)=>{
       if(table==='rivers'){
         const kids=load('rivers').filter(r=>r.parent_river_id===row.id);
         if(kids.length)relData.unshift(['rivers',kids]);
+        // Ports on this river (port_rivers junction; Jumman, 2026-12-26:
+        // বন্দর এর মূল প্যারেন্ট তার নদী) — বন্দরসমূহ below শাখা নদীসমূহ,
+        // only when ports exist for this river.
+        const riverPorts=load('ports').filter(r=>Array.isArray(r.river_ids)&&r.river_ids.includes(row.id));
+        if(riverPorts.length)relData.push(['ports',riverPorts]);
       }
       for(const [t,rows] of relData)
         extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদী','Distributaries')
