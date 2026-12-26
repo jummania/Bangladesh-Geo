@@ -76,6 +76,12 @@ function parents(table,row){
  // Many-to-many rows (rivers, haors, bils, islands, chars, hills,
  // waterfalls): parent chain from first upazila/district/division.
  if(!row.upazila_id&&!row.district_id&&(row.upazila_ids||row.district_ids)){
+   // Smallest parent first (Jumman, 2026-12-26): village/city area ->
+   // union/thana -> upazila -> district -> division.
+   if(row.village_id)add('villages',byId('villages',row.village_id));
+   if(row.city_area_id)add('city-areas',byId('city-areas',row.city_area_id));
+   if(row.union_id)add('unions',byId('unions',row.union_id));
+   if(row.thana_id)add('thanas',byId('thanas',row.thana_id));
    const uid=(row.upazila_ids||[])[0],did=(row.district_ids||[])[0],vid=(row.division_ids||[])[0];
    if(uid)add('upazilas',byId('upazilas',uid));
    if(did)add('districts',byId('districts',did));
@@ -86,6 +92,7 @@ function parents(table,row){
  for(let i=0;i<8;i++){
    const r=cur.row;let next=null;
    if(r.village_id&&cur.table!=='villages')next=['villages',byId('villages',r.village_id)];
+   else if(r.city_area_id&&cur.table!=='city-areas')next=['city-areas',byId('city-areas',r.city_area_id)];
    else if(r.union_id&&cur.table!=='unions'&&!seen.has('unions:'+r.union_id))next=['unions',byId('unions',r.union_id)];
    else if(row.thana_id&&cur.table!=='thanas'&&!seen.has('thanas:'+row.thana_id)&&(cur.table==='unions'||cur.table===table))next=['thanas',byId('thanas',row.thana_id)];
    else if(r.city_corporation_id&&cur.table!=='city-corporations')next=['city-corporations',byId('city-corporations',r.city_corporation_id)];
@@ -562,7 +569,7 @@ const nearestParentLabel=table=>table==='rivers'
 function nearestParentCell(table,r){
  const many=(t,ids)=>(ids||[]).map(id=>placeCell(t,id)).filter(Boolean).join(', ')||null;
  if(table==='divisions')return null;
- return placeCell('villages',r.village_id)||placeCell('unions',r.union_id)
+ return placeCell('villages',r.village_id)||placeCell('city-areas',r.city_area_id)||placeCell('unions',r.union_id)
   ||placeCell('thanas',r.thana_id)||placeCell('municipalities',r.municipality_id)
   ||placeCell('city-corporations',r.city_corporation_id)
   ||placeCell('rivers',r.parent_river_id)
@@ -574,7 +581,7 @@ function nearestParentName(table,r){
  const name=(t,id)=>{const x=id!=null?byId(t,id):null;return x?(x.name_bn||x.name_en):null;};
  const many=(t,ids)=>(ids||[]).map(id=>name(t,id)).filter(Boolean).join(', ')||null;
  if(table==='divisions')return null;
- return name('villages',r.village_id)||name('unions',r.union_id)
+ return name('villages',r.village_id)||name('city-areas',r.city_area_id)||name('unions',r.union_id)
   ||name('thanas',r.thana_id)||name('municipalities',r.municipality_id)
   ||name('city-corporations',r.city_corporation_id)
   ||name('rivers',r.parent_river_id)
@@ -927,15 +934,16 @@ module.exports=async(req,res)=>{
       // villages, city corporations/areas, municipalities/areas, thanas,
       // postcodes, killing fields and mass graves, special units, tourist places.
       let relatedHtml='';const extraCounts=[];
-      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id'};
+      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id','city-areas':'city_area_id'};
       const fk=FK[table];
       const RELATED={
         division_id:['districts','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
         district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
         upazila_id:['unions','municipalities','thanas','postcodes','post-offices','mass-graves','special-units','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
-        union_id:['villages','mass-graves','tourist-places'],
-        village_id:['mass-graves'],
-        thana_id:['tourist-places','post-offices'],
+        union_id:['villages','mass-graves','tourist-places','universities'],
+        village_id:['mass-graves','tourist-places','universities'],
+        city_area_id:['tourist-places','mass-graves','universities'],
+        thana_id:['tourist-places','post-offices','mass-graves','universities'],
         postcode_id:['post-offices'],
         city_corporation_id:['city-areas','mass-graves'],
         municipality_id:['municipality-areas'],

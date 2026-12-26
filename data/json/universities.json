@@ -12,6 +12,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 21,
+  "union_id": null,
+  "city_area_id": 1565,
+  "village_id": null,
   "established_year": 1921,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -28,6 +31,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 289,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1953,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -42,8 +48,13 @@
   "district_ids": [
    9
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   365
+  ],
   "thana_id": 597,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1961,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -60,6 +71,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 3,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1962,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -77,7 +91,10 @@
   "upazila_ids": [
    45
   ],
-  "thana_id": null,
+  "thana_id": 174,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1966,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -95,7 +112,10 @@
   "upazila_ids": [
    59
   ],
-  "thana_id": null,
+  "thana_id": 51,
+  "union_id": 314,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1970,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -113,7 +133,10 @@
   "upazila_ids": [
    148
   ],
-  "thana_id": null,
+  "thana_id": 429,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1979,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -131,7 +154,10 @@
   "upazila_ids": [
    77
   ],
-  "thana_id": null,
+  "thana_id": 437,
+  "union_id": 557,
+  "city_area_id": null,
+  "village_id": 86557,
   "established_year": 1986,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -147,7 +173,10 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 369,
+  "union_id": null,
+  "city_area_id": 2959,
+  "village_id": null,
   "established_year": 1991,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -164,6 +193,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 21,
+  "union_id": null,
+  "city_area_id": 1565,
+  "village_id": null,
   "established_year": 1998,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -181,7 +213,10 @@
   "upazila_ids": [
    185
   ],
-  "thana_id": null,
+  "thana_id": 58,
+  "union_id": null,
+  "city_area_id": 2281,
+  "village_id": null,
   "established_year": 1998,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -198,6 +233,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 41,
+  "union_id": null,
+  "city_area_id": 660,
+  "village_id": null,
   "established_year": 1998,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -212,8 +250,13 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   8
+  ],
   "thana_id": 493,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1999,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -231,7 +274,10 @@
   "upazila_ids": [
    371
   ],
-  "thana_id": null,
+  "thana_id": 96,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1999,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -249,7 +295,10 @@
   "upazila_ids": [
    460
   ],
-  "thana_id": null,
+  "thana_id": 565,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2000,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -266,6 +315,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 37,
+  "union_id": null,
+  "city_area_id": 976,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -283,7 +335,10 @@
   "upazila_ids": [
    343
   ],
-  "thana_id": null,
+  "thana_id": 175,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -301,7 +356,10 @@
   "upazila_ids": [
    185
   ],
-  "thana_id": null,
+  "thana_id": 58,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -317,7 +375,10 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 366,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -334,6 +395,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 289,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -350,6 +414,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 1,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2005,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -365,7 +432,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 162,
+  "union_id": null,
+  "city_area_id": 356,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -380,8 +450,13 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   472
+  ],
   "thana_id": 190,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -399,7 +474,10 @@
   "upazila_ids": [
    98
   ],
-  "thana_id": null,
+  "thana_id": 602,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -417,7 +495,10 @@
   "upazila_ids": [
    367
   ],
-  "thana_id": null,
+  "thana_id": 213,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -432,8 +513,13 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   77
+  ],
+  "thana_id": 438,
+  "union_id": 4581,
+  "city_area_id": null,
+  "village_id": 86589,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -448,8 +534,13 @@
   "district_ids": [
    5
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   354
+  ],
   "thana_id": 380,
+  "union_id": 440,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2007,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -466,6 +557,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 26,
+  "union_id": null,
+  "city_area_id": 660,
+  "village_id": null,
   "established_year": 2008,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -480,8 +574,13 @@
   "district_ids": [
    2
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   345
+  ],
   "thana_id": 480,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2008,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -496,8 +595,13 @@
   "district_ids": [
    14
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   369
+  ],
   "thana_id": 312,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2008,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -514,6 +618,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 35,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2010,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -531,7 +638,10 @@
   "upazila_ids": [
    376
   ],
-  "thana_id": null,
+  "thana_id": 77,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2011,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -546,8 +656,13 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   114
+  ],
   "thana_id": 549,
+  "union_id": 1146,
+  "city_area_id": null,
+  "village_id": 4283,
   "established_year": 2011,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -565,7 +680,10 @@
   "upazila_ids": [
    51
   ],
-  "thana_id": null,
+  "thana_id": 180,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -580,8 +698,13 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   14
+  ],
   "thana_id": 234,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2014,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -596,8 +719,13 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   51
+  ],
+  "thana_id": 180,
+  "union_id": 168,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2016,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -615,7 +743,10 @@
   "upazila_ids": [
    170
   ],
-  "thana_id": null,
+  "thana_id": 617,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2017,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -633,7 +764,10 @@
   "upazila_ids": [
    29
   ],
-  "thana_id": null,
+  "thana_id": 332,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2017,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -650,6 +784,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 280,
+  "union_id": null,
+  "city_area_id": 3360,
+  "village_id": null,
   "established_year": 2017,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -667,7 +804,10 @@
   "upazila_ids": [
    323
   ],
-  "thana_id": null,
+  "thana_id": 618,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -682,8 +822,13 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   470
+  ],
+  "thana_id": 440,
+  "union_id": 506,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -701,7 +846,10 @@
   "upazila_ids": [
    186
   ],
-  "thana_id": null,
+  "thana_id": 67,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -719,7 +867,10 @@
   "upazila_ids": [
    433
   ],
-  "thana_id": null,
+  "thana_id": 524,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2019,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -734,8 +885,13 @@
   "district_ids": [
    15
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   454
+  ],
   "thana_id": 364,
+  "union_id": 1526,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2019,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -753,7 +909,10 @@
   "upazila_ids": [
    400
   ],
-  "thana_id": null,
+  "thana_id": 262,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -771,7 +930,10 @@
   "upazila_ids": [
    420
   ],
-  "thana_id": null,
+  "thana_id": 471,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -787,7 +949,10 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 368,
+  "union_id": null,
+  "city_area_id": 2988,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -805,7 +970,10 @@
   "upazila_ids": [
    377
   ],
-  "thana_id": null,
+  "thana_id": 109,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -821,9 +989,13 @@
    44
   ],
   "upazila_ids": [
-   403
+   403,
+   500
   ],
-  "thana_id": null,
+  "thana_id": 634,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -841,7 +1013,10 @@
   "upazila_ids": [
    481
   ],
-  "thana_id": null,
+  "thana_id": 464,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -859,7 +1034,10 @@
   "upazila_ids": [
    389
   ],
-  "thana_id": null,
+  "thana_id": 148,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2021,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -877,7 +1055,10 @@
   "upazila_ids": [
    430
   ],
-  "thana_id": null,
+  "thana_id": 529,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2022,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -893,9 +1074,13 @@
    37
   ],
   "upazila_ids": [
+   394,
    461
   ],
-  "thana_id": null,
+  "thana_id": 420,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2022,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -913,7 +1098,10 @@
   "upazila_ids": [
    341
   ],
-  "thana_id": null,
+  "thana_id": 586,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2022,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -931,7 +1119,10 @@
   "upazila_ids": [
    438
   ],
-  "thana_id": null,
+  "thana_id": 512,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2022,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -949,7 +1140,10 @@
   "upazila_ids": [
    406
   ],
-  "thana_id": null,
+  "thana_id": 335,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2023,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -967,7 +1161,10 @@
   "upazila_ids": [
    385
   ],
-  "thana_id": null,
+  "thana_id": 70,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2023,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -985,7 +1182,10 @@
   "upazila_ids": [
    398
   ],
-  "thana_id": null,
+  "thana_id": 402,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2023,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1003,7 +1203,10 @@
   "upazila_ids": [
    124
   ],
-  "thana_id": null,
+  "thana_id": 299,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2026,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1019,7 +1222,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 46,
+  "union_id": null,
+  "city_area_id": 648,
+  "village_id": null,
   "established_year": 1992,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1035,7 +1241,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 43,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1992,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1052,6 +1261,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1992,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1068,6 +1280,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1993,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1083,7 +1298,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 43,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1993,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1099,7 +1317,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 42,
+  "union_id": null,
+  "city_area_id": 859,
+  "village_id": null,
   "established_year": 1994,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1115,7 +1336,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 34,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1995,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1131,7 +1355,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 44,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1995,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1146,8 +1373,13 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   51
+  ],
+  "thana_id": 180,
+  "union_id": 165,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1995,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1162,8 +1394,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 57,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1179,7 +1416,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 44,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1194,8 +1434,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 51,
+  "union_id": 314,
+  "city_area_id": null,
+  "village_id": 20116,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1211,7 +1456,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 33,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1228,6 +1476,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1243,7 +1494,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 34,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1996,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1258,8 +1512,13 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   44
+  ],
+  "thana_id": 182,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1275,7 +1534,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 44,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1291,7 +1553,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 38,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1307,7 +1572,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 39,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1323,7 +1591,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 157,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1338,8 +1609,13 @@
   "district_ids": [
    13
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   124
+  ],
+  "thana_id": 299,
+  "union_id": 1288,
+  "city_area_id": null,
+  "village_id": 5595,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1355,7 +1631,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 165,
+  "union_id": null,
+  "city_area_id": 238,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1371,7 +1650,10 @@
    6
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 435,
+  "union_id": null,
+  "city_area_id": 4096,
+  "village_id": null,
   "established_year": 2001,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1386,8 +1668,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 51,
+  "union_id": 312,
+  "city_area_id": null,
+  "village_id": 19978,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1402,8 +1689,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 51,
+  "union_id": 312,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1418,8 +1710,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   214
+  ],
+  "thana_id": 72,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1436,6 +1733,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1450,8 +1750,13 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   470
+  ],
+  "thana_id": 440,
+  "union_id": 503,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1467,7 +1772,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 50,
+  "union_id": null,
+  "city_area_id": 1260,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1483,7 +1791,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 26,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1499,7 +1810,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 35,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1515,7 +1829,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 20,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1530,8 +1847,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   214
+  ],
+  "thana_id": 72,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1547,7 +1869,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 33,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2002,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1563,7 +1888,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 28,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1578,8 +1906,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 57,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1596,6 +1929,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1611,7 +1947,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 7,
+  "union_id": null,
+  "city_area_id": 2093,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1627,7 +1966,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 39,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1643,7 +1985,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 40,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1659,7 +2004,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 34,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1676,6 +2024,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1691,7 +2042,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 44,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1707,7 +2061,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 43,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1722,8 +2079,13 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 51,
+  "union_id": 308,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1739,7 +2101,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 48,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1756,6 +2121,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1772,6 +2140,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2003,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1787,7 +2158,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 48,
+  "union_id": null,
+  "city_area_id": 1281,
+  "village_id": null,
   "established_year": 2004,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1803,7 +2177,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 33,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2004,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1819,7 +2196,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 33,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1835,7 +2215,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 17,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1852,6 +2235,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2006,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1866,8 +2252,13 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   472
+  ],
+  "thana_id": 190,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2010,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1882,8 +2273,13 @@
   "district_ids": [
    43
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   402
+  ],
+  "thana_id": 217,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2010,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1899,7 +2295,10 @@
    49
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 325,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2010,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1916,6 +2315,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2010,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1931,7 +2333,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 48,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1947,7 +2352,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 26,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1963,7 +2371,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 31,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1978,8 +2389,13 @@
   "district_ids": [
    34
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   391
+  ],
+  "thana_id": 430,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -1994,8 +2410,13 @@
   "district_ids": [
    28
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   208
+  ],
+  "thana_id": 90,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2012,6 +2433,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2027,7 +2451,10 @@
    6
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 435,
+  "union_id": null,
+  "city_area_id": 4112,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2043,7 +2470,10 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 368,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2059,7 +2489,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 162,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2075,7 +2508,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 18,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2090,8 +2526,13 @@
   "district_ids": [
    4
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   63
+  ],
+  "thana_id": 285,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2108,6 +2549,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2012,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2122,8 +2566,13 @@
   "district_ids": [
    19
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   168
+  ],
+  "thana_id": 611,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2139,7 +2588,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 156,
+  "union_id": null,
+  "city_area_id": 410,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2154,8 +2606,13 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   255
+  ],
+  "thana_id": 223,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2170,8 +2627,13 @@
   "district_ids": [
    48
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   413
+  ],
+  "thana_id": 353,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2187,7 +2649,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 40,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2204,6 +2669,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2219,7 +2687,10 @@
    4
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 289,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2235,7 +2706,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 13,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2250,8 +2724,13 @@
   "district_ids": [
    47
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   410
+  ],
+  "thana_id": 346,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2266,8 +2745,13 @@
   "district_ids": [
    29
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   385
+  ],
+  "thana_id": 70,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2282,8 +2766,13 @@
   "district_ids": [
    7
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   82
+  ],
+  "thana_id": 129,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2013,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2300,6 +2789,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2014,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2314,8 +2806,13 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   471
+  ],
+  "thana_id": 189,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2330,8 +2827,13 @@
   "district_ids": [
    47
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   408
+  ],
+  "thana_id": 351,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2349,7 +2851,10 @@
   "upazila_ids": [
    34
   ],
-  "thana_id": null,
+  "thana_id": 511,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2364,8 +2869,13 @@
   "district_ids": [
    10
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   472
+  ],
+  "thana_id": 190,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2381,7 +2891,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 44,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2396,8 +2909,13 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   114
+  ],
+  "thana_id": 547,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2412,8 +2930,13 @@
   "district_ids": [
    27
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   207
+  ],
+  "thana_id": 83,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2428,8 +2951,13 @@
   "district_ids": [
    16
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   148
+  ],
+  "thana_id": 423,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2446,6 +2974,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2461,7 +2992,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 40,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2015,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2478,6 +3012,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2016,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2493,7 +3030,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 30,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2016,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2509,7 +3049,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 46,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2016,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2524,8 +3067,13 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   114
+  ],
+  "thana_id": 547,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2016,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2541,7 +3089,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 40,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2557,7 +3108,10 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 369,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2574,6 +3128,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2588,8 +3145,13 @@
   "district_ids": [
    40
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   399
+  ],
+  "thana_id": 270,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2606,6 +3168,9 @@
   ],
   "upazila_ids": [],
   "thana_id": 75,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2622,6 +3187,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2018,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2636,8 +3204,13 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   372
+  ],
+  "thana_id": 255,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2019,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2654,6 +3227,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2020,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2668,8 +3244,13 @@
   "district_ids": [
    15
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   142
+  ],
   "thana_id": null,
+  "union_id": 1513,
+  "city_area_id": null,
+  "village_id": 38229,
   "established_year": 2021,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2688,6 +3269,9 @@
    193
   ],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2021,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2704,6 +3288,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2023,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2720,6 +3307,9 @@
   ],
   "upazila_ids": [],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2023,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2735,7 +3325,10 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 48,
+  "union_id": null,
+  "city_area_id": 1291,
+  "village_id": null,
   "established_year": 2025,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2750,8 +3343,13 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   185
+  ],
   "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 1978,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
@@ -2767,7 +3365,10 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 156,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
   "established_year": 2008,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  }

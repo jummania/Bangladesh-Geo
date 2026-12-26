@@ -10,11 +10,11 @@ const TABLES={
  municipalities:{file:'municipalities',filters:['district_id','division_id','upazila_id']},
  'municipality-areas':{file:'municipality_areas',filters:['municipality_id']},
  'special-units':{file:'special_units',filters:['upazila_id']},
- 'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
+ 'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','thana_id','city_area_id','city_corporation_id']},
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
  'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode','postcode_id','type']},
- 'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
+ 'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id','village_id','city_area_id']},
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
  bils:{file:'bils',filters:['district_ids','division_ids','upazila_ids']},
@@ -38,7 +38,7 @@ const TABLES={
  'port-divisions':{file:'port_divisions',filters:['port_id','division_id']},
  'port-districts':{file:'port_districts',filters:['port_id','district_id']},
  'port-upazilas':{file:'port_upazilas',filters:['port_id','upazila_id']},
- universities:{file:'universities',filters:['district_ids','division_ids','upazila_ids']},
+ universities:{file:'universities',filters:['district_ids','division_ids','upazila_ids','thana_id','union_id','city_area_id','village_id']},
  'universitie-divisions':{file:'university_divisions',filters:['university_id','division_id']},
  'universitie-districts':{file:'university_districts',filters:['university_id','district_id']},
  'universitie-upazilas':{file:'university_upazilas',filters:['university_id','upazila_id']},
@@ -183,7 +183,7 @@ function nearestParent(table,row){
      name_bn:list.map(x=>x.name_bn||x.name_en).join(', '),
      name_en:list.map(x=>x.name_en||x.name_bn).join(', ')}:null;};
  if(table==='divisions')return null;
- return one('villages',row.village_id)||one('unions',row.union_id)
+ return one('villages',row.village_id)||one('city-areas',row.city_area_id)||one('unions',row.union_id)
   ||one('thanas',row.thana_id)||one('municipalities',row.municipality_id)
   ||one('city-corporations',row.city_corporation_id)
   ||one('rivers',row.parent_river_id)
