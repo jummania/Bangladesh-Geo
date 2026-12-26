@@ -508,5 +508,45 @@
   "id": 102,
   "island_id": 102,
   "division_id": 5
+ },
+ {
+  "id": 103,
+  "island_id": 103,
+  "division_id": 2
+ },
+ {
+  "id": 104,
+  "island_id": 104,
+  "division_id": 2
+ },
+ {
+  "id": 105,
+  "island_id": 105,
+  "division_id": 2
+ },
+ {
+  "id": 106,
+  "island_id": 106,
+  "division_id": 2
+ },
+ {
+  "id": 107,
+  "island_id": 107,
+  "division_id": 5
+ },
+ {
+  "id": 108,
+  "island_id": 108,
+  "division_id": 5
+ },
+ {
+  "id": 109,
+  "island_id": 109,
+  "division_id": 2
+ },
+ {
+  "id": 110,
+  "island_id": 110,
+  "division_id": 4
  }
 ]

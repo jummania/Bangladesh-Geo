@@ -11,7 +11,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 7351.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 2,
@@ -25,7 +26,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 100.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 3,
@@ -39,7 +41,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 23.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 4,
@@ -53,7 +56,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 32.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 5,
@@ -67,7 +71,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 9.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 6,
@@ -81,7 +86,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 295.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 7,
@@ -95,7 +101,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 428.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 8,
@@ -111,7 +118,8 @@
    344
   ],
   "area_ha": 5000.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 9,
@@ -127,7 +135,8 @@
    344
   ],
   "area_ha": 18100.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 10,
@@ -143,7 +152,8 @@
    344
   ],
   "area_ha": 23947.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 11,
@@ -159,7 +169,8 @@
    344
   ],
   "area_ha": 206.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 12,
@@ -173,7 +184,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 13,
@@ -187,7 +199,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 14,
@@ -201,7 +214,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 15,
@@ -215,7 +229,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 16,
@@ -229,7 +244,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 17,
@@ -245,7 +261,8 @@
    344
   ],
   "area_ha": 10527.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 18,
@@ -259,7 +276,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 19,
@@ -273,7 +291,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 20,
@@ -289,7 +308,8 @@
    254
   ],
   "area_ha": 2.24,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 21,
@@ -305,7 +325,8 @@
    256
   ],
   "area_ha": 16075.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 22,
@@ -319,7 +340,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 23,
@@ -333,7 +355,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 315.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 24,
@@ -347,7 +370,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 25,
@@ -364,7 +388,8 @@
    441
   ],
   "area_ha": 144062.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 26,
@@ -378,7 +403,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 338.2,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 27,
@@ -392,7 +418,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 28,
@@ -406,7 +433,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 29,
@@ -420,7 +448,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 500.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 30,
@@ -434,7 +463,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 31,
@@ -448,7 +478,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 2536.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 32,
@@ -462,7 +493,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 33,
@@ -476,7 +508,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 34,
@@ -490,7 +523,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 1800.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 35,
@@ -504,7 +538,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 36,
@@ -518,7 +553,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 357.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 37,
@@ -532,7 +568,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 1143.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 38,
@@ -546,7 +583,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 75.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 39,
@@ -562,7 +600,8 @@
    335
   ],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 40,
@@ -578,7 +617,8 @@
    335
   ],
   "area_ha": 3840.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 41,
@@ -592,7 +632,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 37319.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 42,
@@ -606,7 +647,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 269.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 43,
@@ -620,7 +662,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 44,
@@ -634,7 +677,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 45,
@@ -648,7 +692,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 5143.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 46,
@@ -662,7 +707,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 1800.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 47,
@@ -676,7 +722,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 48,
@@ -690,7 +737,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 49,
@@ -706,7 +754,8 @@
    441
   ],
   "area_ha": 730.77,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 50,
@@ -720,7 +769,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 945.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 51,
@@ -734,7 +784,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 52,
@@ -748,7 +799,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 504.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 53,
@@ -762,7 +814,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 54,
@@ -776,7 +829,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 5000.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 55,
@@ -790,7 +844,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 56,
@@ -804,7 +859,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 57,
@@ -818,7 +874,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 5814.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 58,
@@ -832,7 +889,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 59,
@@ -846,7 +904,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 60,
@@ -860,7 +919,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 61,
@@ -876,7 +936,8 @@
    121
   ],
   "area_ha": 37069.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 62,
@@ -892,7 +953,8 @@
    121
   ],
   "area_ha": 869.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 63,
@@ -906,7 +968,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 64,
@@ -920,7 +983,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 65,
@@ -934,7 +998,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 5510.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 66,
@@ -948,7 +1013,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 67,
@@ -962,7 +1028,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 68,
@@ -978,7 +1045,8 @@
    121
   ],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 69,
@@ -994,7 +1062,8 @@
    121
   ],
   "area_ha": 2700.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 70,
@@ -1008,7 +1077,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 71,
@@ -1022,7 +1092,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 18100.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 72,
@@ -1036,7 +1107,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 73,
@@ -1050,7 +1122,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 74,
@@ -1064,7 +1137,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 500.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 75,
@@ -1078,7 +1152,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 76,
@@ -1092,7 +1167,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 77,
@@ -1106,7 +1182,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 78,
@@ -1120,7 +1197,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 79,
@@ -1134,7 +1212,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 80,
@@ -1150,7 +1229,8 @@
    159
   ],
   "area_ha": 2897.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 81,
@@ -1164,7 +1244,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 951.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 82,
@@ -1181,7 +1262,8 @@
    484
   ],
   "area_ha": 727.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 83,
@@ -1198,7 +1280,8 @@
    484
   ],
   "area_ha": 6570.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 84,
@@ -1215,7 +1298,8 @@
    484
   ],
   "area_ha": 313.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 85,
@@ -1229,7 +1313,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 86,
@@ -1243,7 +1328,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 87,
@@ -1257,7 +1343,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 88,
@@ -1273,7 +1360,8 @@
    164
   ],
   "area_ha": 6786.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 89,
@@ -1289,7 +1377,8 @@
    164
   ],
   "area_ha": 536.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 90,
@@ -1305,11 +1394,12 @@
    164
   ],
   "area_ha": 814.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 91,
-  "name_bn": null,
+  "name_bn": "রাঙ্গাবালী",
   "name_en": "3 Rangabali",
   "division_ids": [
    5
@@ -1322,7 +1412,8 @@
    484
   ],
   "area_ha": 10868.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 92,
@@ -1336,7 +1427,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 2129.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 93,
@@ -1350,7 +1442,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 94,
@@ -1366,7 +1459,8 @@
    164
   ],
   "area_ha": 1337.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 95,
@@ -1382,7 +1476,8 @@
    164
   ],
   "area_ha": 1908.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 96,
@@ -1396,7 +1491,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 97,
@@ -1410,7 +1506,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 98,
@@ -1426,7 +1523,8 @@
    164
   ],
   "area_ha": 676.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 99,
@@ -1440,7 +1538,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 4272.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 100,
@@ -1454,7 +1553,8 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 101,
@@ -1468,7 +1568,8 @@
   ],
   "upazila_ids": [],
   "area_ha": 945.0,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
  },
  {
   "id": 102,
@@ -1482,6 +1583,141 @@
   ],
   "upazila_ids": [],
   "area_ha": null,
-  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)"
+  "source": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002)",
+  "status": "existing"
+ },
+ {
+  "id": 103,
+  "name_bn": "ছেঁড়া দ্বীপ",
+  "name_en": "Chhera Dwip",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ; sattacademy.com বাংলাদেশের দ্বীপসমূহ",
+  "status": "existing"
+ },
+ {
+  "id": 104,
+  "name_bn": "জালিয়ার দ্বীপ",
+  "name_en": "Jaliar Dwip",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   259
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ",
+  "status": "existing"
+ },
+ {
+  "id": 105,
+  "name_bn": "মাতারবাড়ী দ্বীপ",
+  "name_en": "Matarbari Island",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   257
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ",
+  "status": "existing"
+ },
+ {
+  "id": 106,
+  "name_bn": "শাহপরীর দ্বীপ",
+  "name_en": "Shah Porir Dwip",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   259
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ",
+  "status": "existing"
+ },
+ {
+  "id": 107,
+  "name_bn": "বিহঙ্গ দ্বীপ",
+  "name_en": "Bihanga Dwip",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   61
+  ],
+  "upazila_ids": [
+   330
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ",
+  "status": "existing"
+ },
+ {
+  "id": 108,
+  "name_bn": "ডাল চর",
+  "name_en": "Dal Char",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   62
+  ],
+  "upazila_ids": [
+   40
+  ],
+  "area_ha": null,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ",
+  "status": "existing"
+ },
+ {
+  "id": 109,
+  "name_bn": "চর বাকলিয়া",
+  "name_en": "Char Baklia",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   43
+  ],
+  "area_ha": 42.5,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ (জনবসতিহীন দ্বীপ subcategory)",
+  "status": "existing"
+ },
+ {
+  "id": 110,
+  "name_bn": "পূর্বাশা দ্বীপ",
+  "name_en": "Purbasha Dwip (South Talpatti)",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   39
+  ],
+  "upazila_ids": [
+   24
+  ],
+  "area_ha": 800,
+  "source": "bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ; sattacademy.com বাংলাদেশের দ্বীপসমূহ",
+  "status": "vanished"
  }
 ]

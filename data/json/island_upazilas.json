@@ -153,5 +153,40 @@
   "id": 31,
   "island_id": 98,
   "upazila_id": 164
+ },
+ {
+  "id": 32,
+  "island_id": 104,
+  "upazila_id": 259
+ },
+ {
+  "id": 33,
+  "island_id": 105,
+  "upazila_id": 257
+ },
+ {
+  "id": 34,
+  "island_id": 106,
+  "upazila_id": 259
+ },
+ {
+  "id": 35,
+  "island_id": 107,
+  "upazila_id": 330
+ },
+ {
+  "id": 36,
+  "island_id": 108,
+  "upazila_id": 40
+ },
+ {
+  "id": 37,
+  "island_id": 109,
+  "upazila_id": 43
+ },
+ {
+  "id": 38,
+  "island_id": 110,
+  "upazila_id": 24
  }
 ]

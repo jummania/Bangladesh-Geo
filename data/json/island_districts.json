@@ -508,5 +508,45 @@
   "id": 102,
   "island_id": 102,
   "district_id": 18
+ },
+ {
+  "id": 103,
+  "island_id": 103,
+  "district_id": 42
+ },
+ {
+  "id": 104,
+  "island_id": 104,
+  "district_id": 42
+ },
+ {
+  "id": 105,
+  "island_id": 105,
+  "district_id": 42
+ },
+ {
+  "id": 106,
+  "island_id": 106,
+  "district_id": 42
+ },
+ {
+  "id": 107,
+  "island_id": 107,
+  "district_id": 61
+ },
+ {
+  "id": 108,
+  "island_id": 108,
+  "district_id": 62
+ },
+ {
+  "id": 109,
+  "island_id": 109,
+  "district_id": 1
+ },
+ {
+  "id": 110,
+  "island_id": 110,
+  "district_id": 39
  }
 ]
