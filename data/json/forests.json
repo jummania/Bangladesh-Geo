@@ -1,0 +1,887 @@
+[
+ {
+  "id": 1,
+  "name_bn": "ভাওয়াল জাতীয় উদ্যান",
+  "name_en": "Bhawal National Park",
+  "type": "national_park",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "area_ha": 5022.29,
+  "established_year": 1982,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 2,
+  "name_bn": "মধুপুর জাতীয় উদ্যান",
+  "name_en": "Madhupur National Park",
+  "type": "national_park",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   17
+  ],
+  "upazila_ids": [
+   156
+  ],
+  "area_ha": 8436.13,
+  "established_year": 1982,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 3,
+  "name_bn": "রামসাগর জাতীয় উদ্যান",
+  "name_en": "Ramsagar National Park",
+  "type": "national_park",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "area_ha": 27.75,
+  "established_year": 2001,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 4,
+  "name_bn": "হিমছড়ি জাতীয় উদ্যান",
+  "name_en": "Himchari National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "area_ha": 1729.21,
+  "established_year": 1980,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 5,
+  "name_bn": "লাউয়াছড়া জাতীয় উদ্যান",
+  "name_en": "Lawachara National Park",
+  "type": "national_park",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [],
+  "area_ha": 1250.0,
+  "established_year": 1996,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 6,
+  "name_bn": "কাপ্তাই জাতীয় উদ্যান",
+  "name_en": "Kaptai National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [],
+  "area_ha": 5464.78,
+  "established_year": 1999,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 7,
+  "name_bn": "নিঝুম দ্বীপ জাতীয় উদ্যান",
+  "name_en": "Nijhum Dwip National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   12
+  ],
+  "upazila_ids": [],
+  "area_ha": 16352.23,
+  "established_year": 2001,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 8,
+  "name_bn": "মেধা কচ্ছপিয়া জাতীয় উদ্যান",
+  "name_en": "Medhakachhapia National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "area_ha": 395.92,
+  "established_year": 2004,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 9,
+  "name_bn": "সাতছড়ি জাতীয় উদ্যান",
+  "name_en": "Satchari National Park",
+  "type": "national_park",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [],
+  "area_ha": 242.91,
+  "established_year": 2005,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 10,
+  "name_bn": "খাদিমনগর জাতীয় উদ্যান",
+  "name_en": "Khadim Nagar National Park",
+  "type": "national_park",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "area_ha": 678.8,
+  "established_year": 2006,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 11,
+  "name_bn": "বারৈয়াঢালা জাতীয় উদ্যান",
+  "name_en": "Baroiyadhala National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "area_ha": 2933.61,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 12,
+  "name_bn": "কুয়াকাটা জাতীয় উদ্যান",
+  "name_en": "Kuakata National Park",
+  "type": "national_park",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   18
+  ],
+  "upazila_ids": [
+   161
+  ],
+  "area_ha": 1613.0,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 13,
+  "name_bn": "নবাবগঞ্জ জাতীয় উদ্যান",
+  "name_en": "Nawabganj National Park",
+  "type": "national_park",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   87
+  ],
+  "area_ha": 517.61,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 14,
+  "name_bn": "সিংড়া জাতীয় উদ্যান",
+  "name_en": "Singra National Park",
+  "type": "national_park",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "area_ha": 305.69,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 15,
+  "name_bn": "কাদিগড় জাতীয় উদ্যান",
+  "name_en": "Kadigarh National Park",
+  "type": "national_park",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   9
+  ],
+  "upazila_ids": [
+   89
+  ],
+  "area_ha": 344.13,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 16,
+  "name_bn": "আলতাদীঘি জাতীয় উদ্যান",
+  "name_en": "Altadighi National Park",
+  "type": "national_park",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   271
+  ],
+  "area_ha": 264.12,
+  "established_year": 2011,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 17,
+  "name_bn": "বীরগঞ্জ জাতীয় উদ্যান",
+  "name_en": "Birganj National Park",
+  "type": "national_park",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [
+   85
+  ],
+  "area_ha": 168.56,
+  "established_year": 2011,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 18,
+  "name_bn": "ইনানী জাতীয় উদ্যান",
+  "name_en": "Sheikh Jamal Inani National Park",
+  "type": "national_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "area_ha": 7085.16,
+  "established_year": 2019,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 19,
+  "name_bn": "ধর্মপুর জাতীয় উদ্যান",
+  "name_en": "Dharmapur National Park",
+  "type": "national_park",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   8
+  ],
+  "upazila_ids": [],
+  "area_ha": 704.7,
+  "established_year": 2021,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 20,
+  "name_bn": "রেমা–কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Rema-Kalenga Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   50
+  ],
+  "upazila_ids": [
+   285
+  ],
+  "area_ha": 1795.54,
+  "established_year": 1996,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 21,
+  "name_bn": "চর কুকরি-মুকরি বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Char Kukri-Mukri Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   62
+  ],
+  "upazila_ids": [],
+  "area_ha": 40.0,
+  "established_year": 1981,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 22,
+  "name_bn": "সুন্দরবন পূর্ব বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Sundarbans East Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "area_ha": 122920.9,
+  "established_year": 1996,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 23,
+  "name_bn": "সুন্দরবন পশ্চিম বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Sundarbans West Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   39
+  ],
+  "upazila_ids": [],
+  "area_ha": 119718.88,
+  "established_year": 1996,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 24,
+  "name_bn": "সুন্দরবন দক্ষিণ বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Sundarbans South Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   15
+  ],
+  "upazila_ids": [],
+  "area_ha": 75310.3,
+  "established_year": 1996,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 25,
+  "name_bn": "পাবলাখালী অভয়ারণ্য",
+  "name_en": "Pablakhali Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   22
+  ],
+  "upazila_ids": [],
+  "area_ha": 42069.37,
+  "established_year": 1983,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 26,
+  "name_bn": "চুনাতি বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Chunati Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "area_ha": 7763.97,
+  "established_year": 1986,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 27,
+  "name_bn": "ফাসিয়াখালি বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Fasiakhali Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   254
+  ],
+  "area_ha": 1302.42,
+  "established_year": 2007,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 28,
+  "name_bn": "দুধপুকুরিয়া-ধোপাছড়ি",
+  "name_en": "Dudpukuria-Dhopachari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "area_ha": 4716.57,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 29,
+  "name_bn": "হাজারিখিল বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Hazarikhil Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   1
+  ],
+  "area_ha": 1177.53,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 30,
+  "name_bn": "সাঙ্গু বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Sangu Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   20
+  ],
+  "upazila_ids": [],
+  "area_ha": 2331.98,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 31,
+  "name_bn": "টেকনাফ বন্যপ্রাণ অভয়ারণ্য",
+  "name_en": "Teknaf Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   259
+  ],
+  "area_ha": 11614.57,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 32,
+  "name_bn": "টেংরাগিরি বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Tengragiri Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   61
+  ],
+  "upazila_ids": [],
+  "area_ha": 4048.58,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 33,
+  "name_bn": "দুধমুখী বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Dudhmukhi Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "area_ha": 170.0,
+  "established_year": 2012,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 34,
+  "name_bn": "চাঁদপাই বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Chadpai Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "area_ha": 560.0,
+  "established_year": 2012,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 35,
+  "name_bn": "ঢাংমারী বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Dhangmari Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   33
+  ],
+  "upazila_ids": [],
+  "area_ha": 340.0,
+  "established_year": 2012,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 36,
+  "name_bn": "সোনারচর বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Sonarchar Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   18
+  ],
+  "upazila_ids": [],
+  "area_ha": 2026.48,
+  "established_year": 2011,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 37,
+  "name_bn": "পদ্মা সেতু বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Padma Bridge Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   26,
+   32,
+   28,
+   7
+  ],
+  "upazila_ids": [],
+  "area_ha": 11772.608,
+  "established_year": 2020,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 38,
+  "name_bn": "বাইশারী ব্যাংডেপা বন্যপ্রাণী অভয়ারণ্য",
+  "name_en": "Baishari Bangdepa Wildlife Sanctuary",
+  "type": "wildlife_sanctuary",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [],
+  "area_ha": 2233.055,
+  "established_year": 2023,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 39,
+  "name_bn": "রাতারগুল জলাবন",
+  "name_en": "Ratargul Swamp Forest",
+  "type": "other",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "area_ha": 204.25,
+  "established_year": 2015,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 40,
+  "name_bn": "আলতাদীঘি বিশেষ জীববৈচিত্র্য সংরক্ষণ এলাকা (নওগাঁ)",
+  "name_en": "Altadighi Water Based Special Biodiversity Conservation Area",
+  "type": "other",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   46
+  ],
+  "upazila_ids": [
+   271
+  ],
+  "area_ha": 17.33,
+  "established_year": 2016,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 41,
+  "name_bn": "গাজীপুর সাফারি পার্ক",
+  "name_en": "Gazipur Safari Park",
+  "type": "safari_park",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [],
+  "area_ha": 1493.93,
+  "established_year": 2013,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 42,
+  "name_bn": "ডুলাহাজারা সাফারি পার্ক",
+  "name_en": "Dulhazra Safari Park",
+  "type": "safari_park",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   42
+  ],
+  "upazila_ids": [
+   254
+  ],
+  "area_ha": 600.0,
+  "established_year": 1999,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 43,
+  "name_bn": "মাধবকুণ্ড ইকোপার্ক",
+  "name_en": "Madhabkunda Ecopark",
+  "type": "ecopark",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [
+   289
+  ],
+  "area_ha": 202.43,
+  "established_year": 2001,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 44,
+  "name_bn": "টিলাগড় ইকোপার্ক",
+  "name_en": "Tilagor Eco Park",
+  "type": "ecopark",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   6
+  ],
+  "upazila_ids": [],
+  "area_ha": 45.34,
+  "established_year": 2006,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 45,
+  "name_bn": "চরমুগুরিয়া ইকোপার্ক",
+  "name_en": "Charmuguria Eco-Park",
+  "type": "ecopark",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   26
+  ],
+  "upazila_ids": [],
+  "area_ha": 4.2,
+  "established_year": 2015,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 46,
+  "name_bn": "মধুটিলা ইকোপার্ক",
+  "name_en": "Madhutila Eco Park",
+  "type": "ecopark",
+  "division_ids": [
+   8
+  ],
+  "district_ids": [
+   60
+  ],
+  "upazila_ids": [
+   327
+  ],
+  "area_ha": 131.19,
+  "established_year": 2023,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 47,
+  "name_bn": "সীতাকুন্ড বোটানিক্যাল গার্ডেন",
+  "name_en": "Sitakunda Botanical Garden and Eco-Park",
+  "type": "ecopark",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "area_ha": 808.0,
+  "established_year": 1998,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 48,
+  "name_bn": "বাঁশখালী ইকোপার্ক",
+  "name_en": "Banshkhali Ecopark",
+  "type": "ecopark",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   42
+  ],
+  "area_ha": 1200.0,
+  "established_year": 2003,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 49,
+  "name_bn": "কুয়াকাটা ইকোপার্ক",
+  "name_en": "Kuakata Ecopark",
+  "type": "ecopark",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   18
+  ],
+  "upazila_ids": [
+   161
+  ],
+  "area_ha": 5661.0,
+  "established_year": 2005,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 50,
+  "name_bn": "বর্ষিজোড়া ইকোপার্ক",
+  "name_en": "Borshijora Ecopark",
+  "type": "ecopark",
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   51
+  ],
+  "upazila_ids": [],
+  "area_ha": 326.07,
+  "established_year": 2006,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 51,
+  "name_bn": "যমুনা সেতু পশ্চিম পাড় ইকোপার্ক",
+  "name_en": "Jamuna Bridge",
+  "type": "ecopark",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   49
+  ],
+  "upazila_ids": [],
+  "area_ha": 50.02,
+  "established_year": 2008,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 52,
+  "name_bn": "পিরোজপুর রিভারভিউ ইকোপার্ক",
+  "name_en": "Pirojpur Riverview Ecopark",
+  "type": "ecopark",
+  "division_ids": [
+   5
+  ],
+  "district_ids": [
+   64
+  ],
+  "upazila_ids": [],
+  "area_ha": 2.54,
+  "established_year": 2010,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ },
+ {
+  "id": 53,
+  "name_bn": "এভিয়ারী ও ইকো-পার্ক",
+  "name_en": "Sheikh Russel Aviary and Eco-Park",
+  "type": "other",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [
+   49
+  ],
+  "area_ha": 210.0,
+  "established_year": 2021,
+  "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
+ }
+]
