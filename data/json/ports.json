@@ -361,7 +361,8 @@
   "upazila_ids": [
    285
   ],
-  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared 2016, operations suspended (2025 govt decision)"
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared 2016, operations suspended (2025 govt decision)",
+  "status": "suspended"
  },
  {
   "id": 24,
@@ -409,7 +410,8 @@
   "upazila_ids": [
    435
   ],
-  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision",
+  "status": "closed"
  },
  {
   "id": 27,
@@ -425,7 +427,8 @@
   "upazila_ids": [
    231
   ],
-  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision",
+  "status": "closed"
  },
  {
   "id": 28,
@@ -441,7 +444,8 @@
   "upazila_ids": [
    178
   ],
-  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision"
+  "source": "Bangladesh Land Port Authority list in BLPA Budget 2025-26 (Ministry of Finance); Bangladesh Economic Review 2025; declared, closed by 2025 govt decision",
+  "status": "closed"
  },
  {
   "id": 29,
