@@ -151,6 +151,11 @@ const namedCell = (table, id, bn, en) => {
   const label = lang === "bn" ? (bn || en) : (en || bn);
   return id != null && label ? placeLink(table, id, label) : null;
 };
+// Header reads naturally — এলাকা (the area it sits in); rivers may show
+// their main river instead, so মূল নদী / এলাকা there. Matches page.js.
+const nearestParentLabel = table => table === "rivers"
+  ? (lang === "bn" ? "মূল নদী / এলাকা" : "Main river / area")
+  : (lang === "bn" ? "এলাকা" : "Area");
 const nearestParentCell = r => {
   const np = r.nearest_parent;
   if (np) {
@@ -252,7 +257,7 @@ function tableWrap(rows, withSource=true, start=1, table=null) {
     + `<th scope="col">#</th>` + (lang === "bn"
       ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (English)", "name_en")
       : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
-    + sortTh(lang === "bn" ? "নিকটতম প্যারেন্ট" : "Nearest parent", "nearest_parent")
+    + sortTh(nearestParentLabel(table), "nearest_parent")
     + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
     + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
     + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine() : ""}`;
