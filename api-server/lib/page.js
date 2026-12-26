@@ -125,7 +125,7 @@ const SOURCES={
  hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
  waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
  forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়ার রেলস্টেশনের তালিকা অনুযায়ী ৫৭১টি (বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে); এর মধ্যে প্রস্তাবিত/বন্ধগুলো অবস্থা কলামে চিহ্নিত। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
+ 'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়া ও RailTrack BD-র তালিকা মিলিয়ে ৫৭১টি; এর মধ্যে প্রস্তাবিত/বন্ধগুলো অবস্থা কলামে চিহ্নিত। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
  airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, বাকিগুলো সীমিত/নির্মাণাধীন।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
@@ -435,7 +435,7 @@ function detailFacts(table,row,extraCounts){
  const typeTxt=t=>isEn()?String(t).replace(/_/g,' '):(typeBn[t]||t);
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));
- if(!isEn())add('ধরন',row.type_bn);
+ if(!isEn()&&row.type_bn&&row.type_bn!==typeTxt(row.type))add('ধরন',row.type_bn);
  if(row.area_ha!=null)add('আয়তন',isEn()?bnNum(row.area_ha)+' hectares':bnNum(row.area_ha)+' হেক্টর');
  if(row.established_year)add('প্রতিষ্ঠিত',isEn()?String(row.established_year):bnYear(row.established_year)+' সালে');
  if(row.height_m!=null)add('উচ্চতা',isEn()?bnNum(row.height_m)+' m':bnNum(row.height_m)+' মিটার');
@@ -456,7 +456,7 @@ function detailFacts(table,row,extraCounts){
  add('রেললাইন',isEn()?(row.line_en||row.line_bn):row.line_bn);
  add('স্টেশন কোড',row.station_code);
  if(row.train_count!=null)add('ট্রেন চলাচল',isEn()?bnNum(row.train_count)+' trains':bnNum(row.train_count)+'টি ট্রেন');
- add('আগের স্টেশন',row.previous_station);add('পরের স্টেশন',row.next_station);
+ const stn=v=>v?(typeof v==='object'?v.name:v):null; add('আগের স্টেশন',stn(row.previous_station));add('পরের স্টেশন',stn(row.next_station));
  if(row.opened_year)add('চালু',isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে');
  if(row.platforms!=null)add('প্ল্যাটফর্ম',bnNum(row.platforms));
  if(row.parking!=null)add('পার্কিং',row.parking?L('আছে','Yes'):L('নেই','No'));
@@ -467,7 +467,7 @@ function detailFacts(table,row,extraCounts){
  if(row.elevation_m!=null)add('উচ্চতা (সমুদ্রপৃষ্ঠ)',bnNum(row.elevation_m)+' m');
  add('ঘোষণার তারিখ',row.declared_date);add('কর্তৃপক্ষ',row.authority);
  if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/rivers/${id}">${esc(isEn()?(x.name_en||x.name_bn):x.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
- add('অবস্থা',row.status_bn);
+ add('অবস্থা',row.status_bn||({declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared:'ঘোষিত',operational:'চালু'}[row.status]||null));
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
  if(!row.district_id)add('জেলা (সূত্র অনুযায়ী)',row.district_name_source);
