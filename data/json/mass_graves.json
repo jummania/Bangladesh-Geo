@@ -15620,38 +15620,6 @@
   "serial_source": null
  },
  {
-  "id": 522,
-  "name_bn": "নারায়ণগঞ্জের বিভিন্ন জায়গার বধ্যভূমি ও গণকবর",
-  "name_en": null,
-  "type": [
-   "genocide_site",
-   "torture_centre"
-  ],
-  "division_id": 1,
-  "district_id": 29,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": "নারায়ণগঞ্জ",
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "নারায়ণগঞ্জের বিভিন্ন জায়গার নির্যাতন ও গণহত্যা, নারায়ণগঞ্জ নারায়ণগঞ্জ শহর গোটা নয় মাস বাঙালি নির্যাতন আর হত্যাকেন্দ্রে পরিণত হয়। মাসদাইয়ের নরমেধজ্ঞের প্রত্যক্ষ সাক্ষী হিসেবে শহীদ জসিমুল হকের কন্যা শেলী নিলুফার জানান— পাকসেনারা আমার ঘরে ঢুকে খাটের ওপর লেপ, কাঁথা, বালিশ একত্র করে আগুন লাগিয়ে দিয়ে বের হয়ে যায়। আমি লুকিয়ে বাড়িতে ঢুকে আগুন নেভানোর চেষ্টা করি। […]",
-  "source_url": "https://songramernotebook.com/archives/484920",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 523,
   "name_bn": "নাটুদহ মাধ্যমিক বিদ্যালয় নির্যাতন কেন্দ্র ও গণকবর",
   "name_en": null,
@@ -21123,7 +21091,7 @@
  },
  {
   "id": 703,
-  "name_bn": "সুরিকোনা বধ্যভূমি",
+  "name_bn": "সুরিকোনা গণকবর",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -21451,37 +21419,6 @@
   "date": null,
   "description": "আদিত্যপুর গণহত্যা ১৯৭১ সালে ১৪ জুন বালাগঞ্জের আদিত্যপুরে পাকবাহিনী গণহত্যা চালায়। স্থানীয় মুক্তিযোদ্ধারা জানান, ১৯৭১ সালের ১৪ই জুন ৪টি সাঁজোয়া যান নিয়ে ২৫ -৩০ জন পাকিস্তানি সেনা আদিত্যপুর সরকারি প্রাথমিক বিদ্যালয় মাঠে আসে। আতঙ্কিত হয়ে ওঠে আদিত্যপুর গ্রামবাসী। পাকবাহিনীর দোসর আবদুল আহাদ চৌধুরী (ছাদ মিয়াঁ), মসরু মিয়াঁ সহ কয়েকজন গ্রামে এসে জানায় সবাইকে নিয়ে স্কুল […]",
   "source_url": "https://songramernotebook.com/archives/372389",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 714,
-  "name_bn": "বুরুঙ্গা বধ্যভূমি",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": 6,
-  "district_id": 6,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "বুরুঙ্গা গণহত্যা ১৯৭১ সালের ২৬ মে শান্তি কমিটি গঠনের জন্য বালাগঞ্জের বুরুঙ্গা উচ্চ বিদ্যালয়ে সভা আহবান করে পাকবাহিনীর দোসররা। ২৬ মে সকালে অনেকে মৃত্যু ভয় নিয়েও বিদ্যালয় মাঠে গিয়ে উপস্থিত হন। সকাল ৯টার দিকে রাজাকার আবদুল আহাদ (ছাদ মিয়া), ডা. আবদুল খালিকসহ পাকবাহিনীর ক্যাপ্টেন নূর উদ্দিনের নেতৃত্বে একদল পাকিস্তানি সেনা জীপে চড়ে বিদ্যালয়ে আসে। সকাল […]",
-  "source_url": "https://songramernotebook.com/archives/372388",
   "parent_matched": true,
   "parent_match_level": "district",
   "sources": [
@@ -21823,36 +21760,6 @@
   "date": null,
   "description": "কলারোয়ার শ্রীপতিপুর পাল পাড়া বধ্যভূমি একাত্তরের ২৮ এপ্রিল কলারোয়ার শ্রীপতিপুর পাল পাড়ায় প্রথম গণহত্যা চালানো হয়। এতে নিহত হন ৯ মুক্তিকামী মানুষ। এটি কলারোয়ায় অন্যতম বধ্যভূমি। সেদিন পাক সেনারা ব্রাশ ফায়ারে বৈদ্যনাথ পাল (৪৫), নিতাই পাল (৪০), গোপাল পাল (৪২), সতীশ পাল (৪৫), রামচন্দ্র পাল (৪০), বিমল পাল (৪২), রঞ্জন পাল (৪০), অনিল্পাল (৪৫), ও […]",
   "source_url": "https://songramernotebook.com/archives/372366",
-  "parent_matched": true,
-  "parent_match_level": "upazila",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 726,
-  "name_bn": "কলারোয়া বধ্যভূমি",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": 4,
-  "district_id": 39,
-  "upazila_id": 243,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "কলারোয়া উপজেলায় গণহত্যা কলারোয়ায় ৮/১০টি সম্মুখ যুদ্ধ ও পাক বাহিনীর এলোপাতাড়ি হামলায় অনেক মুক্তিযোদ্ধা ও মুক্তিকামী মানুষ শহীদ হন। বিভিন্ন সূত্র মতে, কলারোয়া উপজেলায় ৯টি গণকবরের অস্তিত্ব রয়েছে। সেগুলো হলো, শ্রীপতিপুরের পাল পাড়ায় (৯জন), কলারোয়া ফুটবল ময়দানের দক্ষিণে (৫জন), বালিয়াডাঙ্গা বাজারে (৭জন), ভাদিয়ালিতে (৪জন), গয়ড়া বাজারে (২জন) সোনাবাড়িয়া মঠমন্দির এলাকায় (৩জন), বামন খালি ঘোষ পাড়ায় […]",
-  "source_url": "https://songramernotebook.com/archives/372365",
   "parent_matched": true,
   "parent_match_level": "upazila",
   "sources": [
@@ -38569,36 +38476,6 @@
   "source_url": "https://songramernotebook.com/archives/29420",
   "parent_matched": false,
   "parent_match_level": "unmatched",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 1273,
-  "name_bn": "বগী বধ্যভূমি, বাগেরহাট",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": 4,
-  "district_id": 33,
-  "upazila_id": 228,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "village_name_source": null,
-  "date": "1971.10.21",
-  "description": "বগী গণহত্যা ২১ অক্টোবর ৩ কার্তিক বৃহস্পতিবার। বগী বন্দরের কাছে পাকবাহিনীর সঙ্গে সুন্দরবনের মুক্তিযোদ্ধাদের সংঘর্ষ বাধে। সেদিন ছিল রমজানের প্রথম দিন। একটি গানবোট থেকে বাগেরহাটের শরণখোলা উপজেলার গাবতলা স্লুইসগেটের কাছে নেমে পাকসেনারা ব্রাশফায়ার করতে করতে বগী গ্রামের দিকে অগ্রসর হয়। এ সময় মাঠে বীজতলার কাজ করছিলেন বগী গ্রামের হিঙ্গুল তালুকদার, আখতার তালুকদার, সোহরাব হোসেন দেলোয়ার […]",
-  "source_url": "https://songramernotebook.com/archives/9347",
-  "parent_matched": true,
-  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
