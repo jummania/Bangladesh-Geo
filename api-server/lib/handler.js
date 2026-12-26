@@ -15,7 +15,7 @@ const TABLES={
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
  'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode','postcode_id','type']},
  'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id','village_id','city_area_id','municipality_id','municipality_area_id']},
- rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
+ rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids','parent_river_id']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
  bils:{file:'bils',filters:['district_ids','division_ids','upazila_ids']},
  islands:{file:'islands',filters:['district_ids','division_ids','upazila_ids']},
@@ -162,6 +162,8 @@ function enrich(table,row,full){
  if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
    if(out.district_id==null)out.district_id=cc.district_id;
    if(out.division_id==null)out.division_id=cc.division_id;}
+ const pr=row.parent_river_id?parents('rivers')[row.parent_river_id]:null;
+ if(pr){out.parent_river_bn=pr.name_bn;out.parent_river_en=pr.name_en;}
  const th=row.thana_id?parents('thanas')[row.thana_id]:null;
  if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;

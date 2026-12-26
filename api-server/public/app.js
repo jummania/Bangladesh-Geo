@@ -36,7 +36,7 @@ const I18N = {
     none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
     open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
     source:"উৎস", website:"ওয়েবসাইট", govSite:"এই ইউনিয়নের গভার্নমেন্ট সাইট", allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
-    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"বধ্যভূমি ও গণকবর", river:"নদী", haor:"হাওর", bil:"বিল", island:"দ্বীপ", char:"চর", hill:"পাহাড়", waterfall:"ঝরনা", forest:"বন ও জাতীয় উদ্যান", railwayStation:"রেলস্টেশন", airport:"বিমানবন্দর", port:"বন্দর", university:"বিশ্ববিদ্যালয়", establishedYear:"প্রতিষ্ঠিত", touristPlace:"ভ্রমণের জায়গা", postcode:"পোস্টকোড", postOffice:"পোস্ট অফিস", status:"অবস্থা", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য", lengthKm:"দৈর্ঘ্য (কিমি)", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ" },
+    allMuni:"সব পৌরসভা", areas:"এলাকা", searchFor:"খোঁজা হয়েছে", parentChain:"প্যারেন্ট চেইন", details:"তথ্য", mapTitle:"মানচিত্র", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", village:"গ্রাম", cityCorporation:"সিটি কর্পোরেশন", cityArea:"সিটি এলাকা", municipality:"পৌরসভা", municipalityArea:"পৌর এলাকা", specialUnit:"বিশেষ ইউনিট", massGrave:"বধ্যভূমি ও গণকবর", river:"নদী", haor:"হাওর", bil:"বিল", island:"দ্বীপ", char:"চর", hill:"পাহাড়", waterfall:"ঝরনা", forest:"বন ও জাতীয় উদ্যান", railwayStation:"রেলস্টেশন", airport:"বিমানবন্দর", port:"বন্দর", university:"বিশ্ববিদ্যালয়", establishedYear:"প্রতিষ্ঠিত", touristPlace:"ভ্রমণের জায়গা", postcode:"পোস্টকোড", postOffice:"পোস্ট অফিস", status:"অবস্থা", id:"আইডি", type:"ধরন", date:"তারিখ", dag:"দাগ নং", khatian:"খতিয়ান নং", coordinates:"স্থানাঙ্ক", name:"নাম", info:"তথ্য", lengthKm:"দৈর্ঘ্য (কিমি)", parentRiver:"মূল নদী", flowingUpazilas:"প্রবাহিত উপজেলা", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ" },
   en: { title:"Bangladesh Geo", browse:"Division",adminGroup:"Administration",natureGroup:"Nature & Water",placesGroup:"Places & Services",analysisTab:"Analysis",specialTab:"Special Unit", city:"City Corporation", municipality:"Municipality", massgraves:"Killing Field & Mass Grave", postcodesTab:"Post Office & Postcode", thanasTab:"Thana", postOfficesTab:"Post Office", touristTab:"Tourist Place", riversTab:"Rivers", haorsTab:"Haors", bilsTab:"Bils", islandsTab:"Islands", charsTab:"Chars", hillsTab:"Hills", waterfallsTab:"Waterfalls", forestsTab:"Forests & National Parks", railwayStationsTab:"Railway Stations", airportsTab:"Airports", portsTab:"Ports", universitiesTab:"Universities", touristTitle:"Tourist Places", thanasTitle:"Thana (Police Station)", postcodesTitle:"Postcode", postcodePh:"Search post office, upazila or code… e.g. 1000",
     eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
     heroSub:"Division to village — complete administrative data with population, households and location.",
@@ -52,7 +52,7 @@ const I18N = {
     none:"Nothing found.", error:"Could not load data. Please try again.",
     open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
     source:"Source", website:"Website", govSite:"Government website of this union", allDivisions:"All divisions", allCity:"All city corporations",
-    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Killing Field & Mass Grave", river:"River", haor:"Haor", bil:"Bil", island:"Island", char:"Char", hill:"Hill", waterfall:"Waterfall", forest:"Forest & National Park", railwayStation:"Railway Station", airport:"Airport", port:"Port", university:"University", establishedYear:"Established", touristPlace:"Tourist Place", postcode:"Postcode", postOffice:"Post Office", status:"Status", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates", name:"Name", info:"Info", lengthKm:"Length (km)", areaHa:"Area (hectares)", heightM:"Height (m)", sourceMouth:"Source mouth", outfallMouth:"Outfall mouth" }
+    allMuni:"All municipalities", areas:"Areas", searchFor:"Results for", parentChain:"Parent chain", details:"Details", mapTitle:"Map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", village:"Village", cityCorporation:"City Corporation", cityArea:"City Area", municipality:"Municipality", municipalityArea:"Municipality Area", specialUnit:"Special Unit", massGrave:"Killing Field & Mass Grave", river:"River", haor:"Haor", bil:"Bil", island:"Island", char:"Char", hill:"Hill", waterfall:"Waterfall", forest:"Forest & National Park", railwayStation:"Railway Station", airport:"Airport", port:"Port", university:"University", establishedYear:"Established", touristPlace:"Tourist Place", postcode:"Postcode", postOffice:"Post Office", status:"Status", id:"ID", type:"Type", date:"Date", dag:"Dag no.", khatian:"Khatian no.", coordinates:"Coordinates", name:"Name", info:"Info", lengthKm:"Length (km)", parentRiver:"Parent River", flowingUpazilas:"Flowing Upazilas", areaHa:"Area (hectares)", heightM:"Height (m)", sourceMouth:"Source mouth", outfallMouth:"Outfall mouth" }
 };
 let lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", detailState = null, applyingURL = false;
@@ -177,15 +177,13 @@ const namedCell = (table, id, bn, en) => {
 // shows only a smaller parent with no column of its own. Matches page.js.
 const NO_AREA = new Set(["divisions", "districts", "upazilas", "unions", "villages",
   "city-corporations", "city-areas", "municipalities", "municipality-areas",
-  "special-units", "postcodes", "thanas", "post-offices"]);
+  "special-units", "postcodes", "thanas", "post-offices", "rivers"]);
 const showArea = table => !NO_AREA.has(table);
 const AREA_ONLY_TABLES = {
   "tourist-places": ["villages", "municipality-areas", "city-areas", "municipalities", "city-corporations"],
   "mass-graves": ["villages", "municipality-areas", "city-areas", "unions", "thanas", "municipalities", "city-corporations"],
 };
-const nearestParentLabel = table => table === "rivers"
-  ? (lang === "bn" ? "মূল নদী / এলাকা" : "Main river / area")
-  : (lang === "bn" ? "এলাকা" : "Area");
+const nearestParentLabel = table => (lang === "bn" ? "এলাকা" : "Area");
 const nearestParentCell = (r, table) => {
   const np = r.nearest_parent;
   const only = AREA_ONLY_TABLES[table];
@@ -231,7 +229,9 @@ const TABLE_COLS = {
     ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
   "tourist-places": [["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en), "union"],
     ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
-  rivers: [["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
+  rivers: [["parentRiver", r => namedCell("rivers", r.parent_river_id, r.parent_river_bn, r.parent_river_en), "parent_river"],
+    ["flowingUpazilas", r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"],
+    ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
   haors: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
   bils: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
   islands: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
