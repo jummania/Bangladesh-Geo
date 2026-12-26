@@ -17,12 +17,12 @@ const TABLES={
  postcodes:{file:'postcodes',bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
  thanas:{file:'thanas',bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
  'tourist-places':{file:'tourist_places',bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
- 'post-offices':{file:'post_offices',bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
  rivers:{file:'rivers',bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
+ haors:{file:'haors',bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
 };
 const TABLE_TAB={divisions:'browse',districts:'browse',upazilas:'browse',unions:'browse',villages:'browse',
  'city-corporations':'city','city-areas':'city',municipalities:'municipality','municipality-areas':'municipality',
- 'special-units':'special','mass-graves':'massgraves',postcodes:'postcodes',thanas:'thanas','tourist-places':'tourist',rivers:'rivers','post-offices':'postoffices'};
+ 'special-units':'special','mass-graves':'massgraves',postcodes:'postcodes',thanas:'thanas','tourist-places':'tourist',rivers:'rivers',haors:'haors'};
 const CHILDREN={ // table -> [childTable, foreignKey]
  divisions:['districts','division_id'],districts:['upazilas','district_id'],
  upazilas:['unions','upazila_id'],unions:['villages','union_id'],
@@ -86,7 +86,7 @@ const SOURCES={
  thanas:'তথ্যসূত্র: বাংলা উইকিপিডিয়ার বাংলাদেশের থানার তালিকা।',
  'mass-graves':'তথ্যসূত্র: সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের বধ্যভূমি ও গণকবরের তালিকা।',
  'tourist-places':'তথ্যসূত্র: VromonGuide, Unseen Bangladesh, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24-এর তালিকা মিলিয়ে।',
- 'post-offices':'তথ্যসূত্র: ekdak.com (ডাক বিভাগ) পোস্ট অফিস তালিকা।',
+ haors:'বিশেষ দ্রষ্টব্য: এই তালিকা মৎস্য অধিদপ্তরের "হাওড় সংক্রান্ত তথ্য" ছক অনুযায়ী (হালনাগাদ ২৩ জুন ২০২৫, fisheries.gov.bd), ৭ জেলার ৩০২টি হাওর। বাংলাদেশ হাওর ও জলাভূমি উন্নয়ন অধিদপ্তরের Master Plan (২০১২) অনুযায়ী হাওর ৩৭৩টি — দুই সরকারি তালিকার সংখ্যায় অমিল আছে।',
  rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
 };
 const SOURCES_EN={
@@ -94,7 +94,7 @@ const SOURCES_EN={
  thanas:'Source: Bangla Wikipedia list of thanas of Bangladesh.',
  'mass-graves':'Source: Songramer Notebook and Ministry of Liberation War Affairs list of killing fields and mass graves.',
  'tourist-places':'Source: VromonGuide, Unseen Bangladesh, Department of Archaeology, Bengali Wikipedia, Wikivoyage and Goofly24 lists merged.',
- 'post-offices':'Source: ekdak.com (Bangladesh Post Office) post office list.',
+ haors:'Note: this list follows the Department of Fisheries haor table (updated 23 June 2025, fisheries.gov.bd) — 302 haors in 7 districts. The Haor and Wetlands Development Department Master Plan (2012) counts 373 haors; the two official lists differ.',
  rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
 };
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
@@ -382,6 +382,7 @@ function detailFacts(table,row,extraCounts){
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));
  if(!isEn())add('ধরন',row.type_bn);
+ if(row.area_ha!=null)add('আয়তন',isEn()?bnNum(row.area_ha)+' hectares':bnNum(row.area_ha)+' হেক্টর');
  if(row.length_km!=null)add('দৈর্ঘ্য',isEn()?bnNum(row.length_km)+' km':bnNum(row.length_km)+' কিলোমিটার');
  if(row.source_mouth)add('উৎস মুখ',row.source_mouth);
  if(row.outfall_mouth)add('পতিত মুখ',row.outfall_mouth);
@@ -410,10 +411,10 @@ function detailFacts(table,row,extraCounts){
 const EN_LABELS={title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
  heroTitle:'Every village of Bangladesh, in one place',
  heroSub:'Division to village — complete administrative data with population, households and location.',
- search:'Search',try:'Try:',browse:'Division',city:'City Corporation',
+ search:'Search',try:'Try:',browse:'Browse',city:'City Corporation',
  municipality:'Municipality',massgraves:'Killing Field & Mass Grave',postcodesTab:'Postcode',
- thanasTab:'Thana',postofficesTab:'Post Office',touristTab:'Tourist Place',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
- postcodesTitle:'Postcode',postofficesTitle:'Post Offices',thanasTitle:'Thana (Police Station)',
+ thanasTab:'Thana',touristTab:'Tourist Place',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
+ postcodesTitle:'Postcode',thanasTitle:'Thana (Police Station)',
  'special-units':'Special Units',loadMore:'Load more',footer:'Sources'};
 const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
  filterPh:'Search this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
@@ -446,9 +447,9 @@ function render(meta,prerender,status){
      (m,a,n,h)=>`<a class="tab${a||''}" data-tab="${n}" href="${h}?lang=en"`);
    html=html.replace('<a class="brand" href="/" id="brandHome">','<a class="brand" href="/?lang=en" id="brandHome">');
    html=html.replace(/<p class="footer-links">[\s\S]*?<\/p>/,
-     '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/postcodes?lang=en">Postcode</a> · <a href="/mass-graves?lang=en">Killing Field & Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/post-offices?lang=en">Post Office</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
+     '<p class="footer-links"><a href="/divisions?lang=en">Division</a> · <a href="/districts?lang=en">District</a> · <a href="/upazilas?lang=en">Upazila</a> · <a href="/unions?lang=en">Union</a> · <a href="/villages?lang=en">Village</a> · <a href="/city-corporations?lang=en">City Corporation</a> · <a href="/municipalities?lang=en">Municipality</a> · <a href="/thanas?lang=en">Thana</a> · <a href="/postcodes?lang=en">Postcode</a> · <a href="/mass-graves?lang=en">Killing Field & Mass Grave</a> · <a href="/tourist-places?lang=en">Tourist Place</a> · <a href="/special-units?lang=en">Special Unit</a> · <a href="/sources?lang=en">Sources</a></p>');
    html=html.replace('<a href="/sources" data-i18n="footer">','<a href="/sources?lang=en" data-i18n="footer">');
-   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['3,048','Killing Field & Mass Grave'],['1,349','Postcode'],['638','Thana'],['2,175','Tourist Place'],['1,415','River'],['9,788','Post Office']];
+   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['12','City Corporation'],['327','Municipality'],['3,048','Killing Field & Mass Grave'],['1,349','Postcode'],['638','Thana'],['2,175','Tourist Place']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats" aria-live="polite">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -543,17 +544,17 @@ const TABLE_COLS={
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
  'tourist-places':[['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
- 'post-offices':[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol,['থানা',r=>placeCell('thanas',r.thana_id),'thana'],districtCol],
+ haors:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  rivers:[['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
 };
 // Tables with no population/households of their own get no such columns.
-const NO_POP=new Set(['mass-graves','postcodes','thanas','tourist-places','rivers','post-offices']);
+const NO_POP=new Set(['mass-graves','postcodes','thanas','tourist-places','rivers','haors']);
 // Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
 // pagination so JS on/off show the same order. Header click toggles
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth']);
+ 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth','area_ha']);
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';
  const sort=params&&SORT_KEYS.has(params[sp])?params[sp]:null;
@@ -669,7 +670,6 @@ const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্য
 <li><strong>ifahimreza/bangladesh-geojson — পোস্টকোড</strong><br><strong>১,৩৪৯টি</strong> পোস্টকোড ও পোস্ট অফিসের নাম এখান থেকে নেওয়া হয়েছে।<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয় — বধ্যভূমি ও গণকবর</strong><br><strong>৩,০৪৮টি</strong> বধ্যভূমি ও গণকবরের নাম, বিবরণ ও অবস্থান এই দুই সূত্র থেকে নেওয়া হয়েছে।<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">সংগ্রামের নোটবুক</a></li>
 <li><strong>VromonGuide — ভ্রমণের জায়গা</strong><br>VromonGuide (৮৫৪টি), Unseen Bangladesh-এর ৬৪ জেলার তালিকা (১১৮টি), উইকিভ্রমণের জেলাওয়ারী তালিকা (৯৩২টি, ৬০ জেলা), Goofly24-এর ৬৪ জেলার তালিকা, প্রত্নতত্ত্ব অধিদপ্তরের সংরক্ষিত প্রত্নস্থল (২৩৩টি) ও বাংলা উইকিপিডিয়ার উল্লেখযোগ্য স্থান মিলিয়ে, duplicate বাদ দিয়ে মোট <strong>২,১৭৫টি</strong>।<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
-<li><strong>ekdak.com — পোস্ট অফিস</strong><br>ডাক বিভাগের ekdak.com থেকে <strong>৯,৭৮৮টি</strong> পোস্ট অফিস, পোস্টকোড ও বিভাগ/জেলা/থানা parent নেওয়া হয়েছে।<br><a href="https://ekdak.com/thikana/postcode/" target="_blank" rel="noopener">ekdak.com</a></li>
 <li><strong>Jummania-র নিজস্ব সংগ্রহ</strong><br>বিভাগ, জেলা, উপজেলা ও ইউনিয়নের মূল কাঠামো, গঠনের বছর, ওয়েবসাইটের ঠিকানা এবং অবস্থান Jummania-র হাতে তৈরি ডাটাবেজ থেকে এসেছে।</li>
 </ol>
 <p>কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।</p></section>`;
@@ -685,7 +685,6 @@ const SOURCES_PAGE_EN=`<section class="seo-prerender sources-page"><h2>Sources</
 <li><strong>ifahimreza/bangladesh-geojson — postcodes</strong><br><strong>1,349</strong> postcodes and post office names were taken from here.<br><a href="https://github.com/ifahimreza/bangladesh-geojson" target="_blank" rel="noopener">GitHub repository</a></li>
 <li><strong>Songramer Notebook and Ministry of Liberation War Affairs — killing fields and mass graves</strong><br>Names, descriptions and locations of <strong>3,048</strong> killing fields and mass graves were taken from these two sources.<br><a href="https://songramernotebook.com/killing-fields" target="_blank" rel="noopener">Songramer Notebook</a></li>
 <li><strong>VromonGuide — tourist places</strong><br>VromonGuide (854), Unseen Bangladesh 64-district list (118), Wikivoyage district list (932, 60 districts), Goofly24 64-district list, Department of Archaeology protected sites (233) and Bengali Wikipedia notable places merged and deduplicated, for <strong>2,175</strong> total.<br><a href="https://vromonguide.com/" target="_blank" rel="noopener">vromonguide.com</a></li>
-<li><strong>ekdak.com — post offices</strong><br><strong>9,788</strong> post offices with postcodes and division/district/thana parents were taken from Bangladesh Post Office's ekdak.com.<br><a href="https://ekdak.com/thikana/postcode/" target="_blank" rel="noopener">ekdak.com</a></li>
 <li><strong>Jummania's own collection</strong><br>The main structure of divisions, districts, upazilas and unions, formed years, website addresses and locations came from Jummania's hand-made database.</li>
 </ol>
 <p>If you find an error in any data, let us know in the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> and it will be verified and corrected.</p></section>`;
@@ -838,12 +837,12 @@ module.exports=async(req,res)=>{
       const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id'};
       const fk=FK[table];
       const RELATED={
-        division_id:['districts','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places'],
-        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places'],
-        upazila_id:['unions','municipalities','thanas','postcodes','post-offices','mass-graves','special-units','tourist-places'],
+        division_id:['districts','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
+        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
+        upazila_id:['unions','municipalities','thanas','postcodes','mass-graves','special-units','tourist-places'],
         union_id:['villages','mass-graves','tourist-places'],
         village_id:['mass-graves'],
-        thana_id:['post-offices','tourist-places'],
+        thana_id:['tourist-places'],
         city_corporation_id:['city-areas','mass-graves'],
         municipality_id:['municipality-areas'],
         special_unit_id:['villages'],
