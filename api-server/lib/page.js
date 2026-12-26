@@ -320,10 +320,10 @@ function extremesHtml(){
   [L('সবচেয়ে বেশি গ্রামের ইউনিয়ন','Union with most villages'),link('unions',topUnion.d),bnNum(topUnion.n)],
   [L('সবচেয়ে বেশি বধ্যভূমি ও গণকবরের জেলা','District with most killing fields and mass graves'),link('districts',topGraves.d),bnNum(topGraves.graves)],
  ];
- return `<section class="table-card"><h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
+ return `<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
   +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('বিষয়','Item')}</th><th>${L('নাম','Name')}</th><th>${L('মান','Value')}</th></tr></thead><tbody>`
   +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')
-  +'</tbody></table></div></section>';
+  +'</tbody></table></div>';
 }
 function commonNamesHtml(){
  const counts={},districtsOf={};
@@ -336,10 +336,10 @@ function commonNamesHtml(){
    (districtsOf[name]=districtsOf[name]||new Set()).add(upaDist[unionUpa[v.union_id]]);
  }
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
- return `<section class="table-card"><h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
+ return `<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
   +`<div class="table-wrap"><table class="data-table"><thead><tr><th>#</th><th>${L('গ্রামের নাম','Village name')}</th><th>${L('কয়টা গ্রাম','Villages')}</th><th>${L('কয়টা জেলায়','Districts')}</th></tr></thead><tbody>`
   +top.map(([name,n],i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}">${esc(name)}</a></td><td>${bnNum(n)}</td><td>${bnNum(districtsOf[name].size)}</td></tr>`).join('')
-  +'</tbody></table></div></section>';
+  +'</tbody></table></div>';
 }
 function formedDecadeHtml(){
  const decades={};
@@ -347,10 +347,10 @@ function formedDecadeHtml(){
    const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{})[key]=((decades[d]||{})[key]||0)+1;}};
  add(load('districts'),'districts');add(load('upazilas'),'upazilas');add(load('unions'),'unions');
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
- return `<section class="table-card"><h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`
+ return `<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`
   +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('দশক','Decade')}</th><th>${L('জেলা','Districts')}</th><th>${L('উপজেলা','Upazilas')}</th><th>${L('ইউনিয়ন','Unions')}</th></tr></thead><tbody>`
   +rows.map(d=>`<tr><td>${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td>${bnNum(decades[d].districts||0)}</td><td>${bnNum(decades[d].upazilas||0)}</td><td>${bnNum(decades[d].unions||0)}</td></tr>`).join('')
-  +'</tbody></table></div></section>';
+  +'</tbody></table></div>';
 }
 const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ দ্রষ্টব্য:','Note:')}</strong> ${L('এই তথ্যগুলো আমাদের ডাটাবেজে থাকা তথ্য অনুযায়ী হিসাব করা।','These figures are calculated from the data in our database.')}</p>`;
 function analysisHtml(q){
@@ -364,10 +364,10 @@ function analysisHtml(q){
   ['postcodes','পোস্টকোড','Postcodes'],['tourist','ভ্রমণের জায়গা','Tourist places']];
  const distCols=divCols.filter(c=>c[0]!=='districts');
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
-   +`<section class="table-card"><h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
-   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')+`</section>`
-   +`<section class="table-card"><h3>${L('জেলার তুলনা','District comparison')}</h3>`
-   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')+`</section>`
+   +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions')
+   +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts')
    +extremesHtml()+commonNamesHtml()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
@@ -437,7 +437,7 @@ function detailFacts(table,row,extraCounts){
  if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  let html='';
- if(items.length)html+=`<section class="table-card facts-card"><h3>${L('বিস্তারিত তথ্য','Details')}</h3><div class="table-wrap"><table class="data-table facts-table"><tbody>`+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div></section>';
+ if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  if(row.description)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(row.description)}</p>`;
  if(row.source_url)html+=`<p><a href="${esc(row.source_url)}" target="_blank" rel="noopener">${L('মূল সূত্র','Original source')}</a></p>`;
  if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">${L('উইকিপিডিয়ায় পড়ুন','Read on Wikipedia')}</a></p>`;
@@ -718,13 +718,7 @@ function filterForm(action,param,value,hidden){
   +`<input type="search" name="${param}" value="${esc(value||'')}" placeholder="${L('এই পাতার সব টেবিলে খুঁজুন…','Search all tables on this page…')}" aria-label="${L('এই পাতার সব টেবিলে খুঁজুন','Search all tables on this page')}">`
   +`<button type="submit">${L('খুঁজুন','Search')}</button></form></div>`;
 }
-const TR=(name)=>`<!--table-region-start:${name||'main'}--><section class="table-card table-region" data-region="${name||'main'}">`,TRE='</section><!--table-region-end-->';
-// Card header meta: total/page/showing, always inside the table's own card.
-function metaHtml(total,pg){
- return isEn()
-  ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
-  :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`;
-}
+const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
 function itemListLd(table,rows,total,name,pg){
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
  const start=pg?pg.offset:0;
@@ -752,7 +746,7 @@ function combinedPostHtml(table,q,filterParams,sortParams){
  if(q[pp]&&q[pp]!=='1')params[pp]=q[pp];
  if(sortState(q,sp,op).sort){params[sp]=q[sp];params[op]=sortState(q,sp,op).order;}
  return TR('rel-'+other)+`<h3>${esc(isEn()?ocfg.pluralEn:ocfg.pluralBn)}</h3>`
-   +`<p>${listSentenceHtml(other,orows.length,null,null)}</p>`+metaHtml(orows.length,opg)
+   +`<p>${listSentenceHtml(other,orows.length,null,null)}</p>`
    +dataTable(other,orows,opg,'/'+table,params,{pageParam:pp,sortParam:sp,orderParam:op})+TRE;
 }
 const SOURCES_PAGE=`<section class="seo-prerender sources-page"><h2>তথ্যসূত্র</h2>
@@ -852,7 +846,7 @@ module.exports=async(req,res)=>{
         const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
         body+=TR('search-'+table)+`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`
-          +metaHtml(rows.length,gpg)+dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table})+TRE;
+                    +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table})+TRE;
       }
       body+=`<p>${esc(sourceLine('villages'))}</p>`;
     }
@@ -899,13 +893,14 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:2,name:isEn()?cfg.pluralEn:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
     out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
-      `<section class="seo-prerender">`
-      +TR()+`<h2>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
+      `<section class="seo-prerender"><h2>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h2><p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +filterForm('/'+table,'q',q.q,{...filterParams,...sortParams,
         ...Object.fromEntries(Object.entries(q).filter(([k])=>/^(sort_|order_)/.test(k))),
         ...(isEn()?{lang:'en'}:{})})
-      +metaHtml(total,pg)
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...Object.fromEntries(Object.entries(q).filter(([k])=>/^(page_|sort_|order_)/.test(k))),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}`
+      +(isEn()
+        ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
+        :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
+      +TR()+`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...Object.fromEntries(Object.entries(q).filter(([k])=>/^(page_|sort_|order_)/.test(k))),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}`
       +combinedPostHtml(table,q,filterParams,sortParams)
       +`<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
@@ -969,20 +964,15 @@ module.exports=async(req,res)=>{
         if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
         if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
       if(isEn())detailParams.lang='en';
-      let firstCard=true;
       for(const [t,rows0] of relData){const [pp,sp,op]=paramNames(t);
         const rows=sortRows(t,matchQ(rows0,q.q),{sort:q[sp],order:q[op]});
         const pg=pageInfo(q,rows.length,pp);
         const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         relatedHtml+=TR(region)
-          +(firstCard?filterForm(`/${table}/${row.id}`,'q',q.q,
-            Object.fromEntries(Object.entries(detailParams).filter(([k])=>!/^(page|touristPage|page_)/.test(k)))):'')
           +`<h3>${esc(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn)}</h3>`
           +`<p>${listSentenceHtml(t,rows.length,row,table)}</p>`
-          +metaHtml(rows.length,pg)
           +dataTable(t,rows,pg,`/${table}/${row.id}`,detailParams,{pageParam:pp,sortParam:sp,orderParam:op})
           +TRE;
-        firstCard=false;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));
       }
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
@@ -991,6 +981,8 @@ module.exports=async(req,res)=>{
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts)
         +detailMapPlaceholder(row,chain)
+        +(relData.length?filterForm(`/${table}/${row.id}`,'q',q.q,
+          Object.fromEntries(Object.entries(detailParams).filter(([k])=>!/^(page|touristPage|page_)/.test(k)))):'')
         +relatedHtml
         +`<p>${esc(sourceLine(table))}</p>`
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
@@ -1002,11 +994,9 @@ module.exports=async(req,res)=>{
       description:L('Bangladesh Geo — বাংলাদেশের ৮ বিভাগ, ৬৪ জেলা, ৫০৩ উপজেলা, ৪,৫৮২ ইউনিয়ন ও ৯০,০৪৯ গ্রামের উন্মুক্ত তথ্য।',
         'Bangladesh Geo — open data on 8 divisions, 64 districts, 503 upazilas, 4,582 unions and 90,049 villages of Bangladesh.'),
       canonical:SITE+'/'},
-      `<section class="seo-prerender">`
-      +TR()+`<h2>${L('বিভাগসমূহ','Divisions')}</h2><p>${listSentenceHtml('divisions',matchQ(load('divisions'),q.q).length,null,null)}</p>`
+      `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2><p>${listSentenceHtml('divisions',matchQ(load('divisions'),q.q).length,null,null)}</p>`
       +filterForm('/','q',q.q,{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})})
-      +metaHtml(matchQ(load('divisions'),q.q).length,pageInfo(q,matchQ(load('divisions'),q.q).length))
-      +dataTable('divisions',sortRows('divisions',matchQ(load('divisions'),q.q),q),pageInfo(q,matchQ(load('divisions'),q.q).length),'/',{...(q.q?{q:q.q}:{}),...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
+      +TR()+dataTable('divisions',sortRows('divisions',matchQ(load('divisions'),q.q),q),pageInfo(q,matchQ(load('divisions'),q.q).length),'/',{...(q.q?{q:q.q}:{}),...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.perPage?{perPage:q.perPage}:{})})
       +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
   }
  }catch(e){
