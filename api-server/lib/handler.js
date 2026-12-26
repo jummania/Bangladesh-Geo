@@ -296,7 +296,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:326,'municipality-areas':10846,'special-units':12,'mass-graves':3040,postcodes:1349,thanas:638,'post-offices':9788,'tourist-places':2017,rivers:1415,haors:313,bils:2844,islands:109,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:169}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:326,'municipality-areas':10846,'special-units':12,'mass-graves':3040,postcodes:1349,thanas:638,'post-offices':9788,'tourist-places':2017,rivers:1415,haors:313,bils:2844,islands:109,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':542,airports:15,ports:84,universities:181}});
  }
 
  if(parts[0]==='analysis'){

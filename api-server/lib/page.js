@@ -125,7 +125,7 @@ const SOURCES={
  'railway-stations':'বিশেষ দ্রষ্টব্য: বাংলা উইকিপিডিয়ার রেলস্টেশনের তালিকা অনুযায়ী ৫৪২টি; এর মধ্যে ১০টি প্রস্তাবিত (অবস্থা কলামে চিহ্নিত, এখনো চালু নয়)। সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই।',
  airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, বাকিগুলো সীমিত/নির্মাণাধীন।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
- universities:'বিশেষ দ্রষ্টব্য: সরকারি ৫৯, বেসরকারি ১০৮, আন্তর্জাতিক ২ — UGC-র হিসাবে বেসরকারি ১১৬ ও আন্তর্জাতিক ৩, তালিকায় কয়েকটি এখনো যোগ হয়নি।',
+ universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
  rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
 };
 const SOURCES_EN={
@@ -144,7 +144,7 @@ const SOURCES_EN={
  'railway-stations':'Note: 542 stations per Bengali Wikipedia list; 10 of them are proposed (marked in the status column, not yet operating). No official complete list is published.',
  airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, rest limited/under construction.',
  ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
- universities:'Note: 59 public, 108 private, 2 international — UGC counts 116 private and 3 international; a few are not yet in this list.',
+ universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
  rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
 };
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
@@ -427,7 +427,7 @@ function detailFacts(table,row,extraCounts){
  if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
  if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
    `${row.latitude}, ${row.longitude} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">${L('মানচিত্রে দেখুন','View on map')}</a>`);
- const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন'};
+ const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',cbhe:'সিবিএইচই',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন'};
  const typeTxt=t=>isEn()?String(t).replace(/_/g,' '):(typeBn[t]||t);
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));

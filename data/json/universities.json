@@ -221,25 +221,6 @@
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
  },
  {
-  "id": 12,
-  "name_bn": "মিলিটারি ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজি",
-  "name_en": "Military Institute of Science and Technology",
-  "type": "public",
-  "division_ids": [
-   1
-  ],
-  "district_ids": [
-   3
-  ],
-  "upazila_ids": [],
-  "thana_id": 41,
-  "union_id": null,
-  "city_area_id": 660,
-  "village_id": null,
-  "established_year": 1998,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
- },
- {
   "id": 13,
   "name_bn": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
   "name_en": "Hajee Mohammad Danesh Science & Technology University",
@@ -1162,27 +1143,6 @@
    385
   ],
   "thana_id": 70,
-  "union_id": null,
-  "city_area_id": null,
-  "village_id": null,
-  "established_year": 2023,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
- },
- {
-  "id": 58,
-  "name_bn": "সাতক্ষীরা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-  "name_en": "Satkhira University of Science and Technology",
-  "type": "public",
-  "division_ids": [
-   4
-  ],
-  "district_ids": [
-   39
-  ],
-  "upazila_ids": [
-   398
-  ],
-  "thana_id": 402,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
@@ -3387,5 +3347,277 @@
   "village_id": null,
   "established_year": 2008,
   "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+ },
+ {
+  "id": 170,
+  "name_bn": "জাতীয় বিশ্ববিদ্যালয়",
+  "name_en": "National University",
+  "type": "public",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   185
+  ],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 1992,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 52: Board Bazar, Gazipur-1704 (Gazipur Sadar)"
+ },
+ {
+  "id": 171,
+  "name_bn": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়",
+  "name_en": "Bangladesh Open University",
+  "type": "public",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   23
+  ],
+  "upazila_ids": [
+   185
+  ],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 1992,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 19: Board Bazar, Gazipur-1705 (Gazipur Sadar)"
+ },
+ {
+  "id": 172,
+  "name_bn": "ইসলামি আরবি বিশ্ববিদ্যালয়",
+  "name_en": "Islamic Arabic University",
+  "type": "public",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "thana_id": 33,
+  "union_id": null,
+  "city_area_id": 1057,
+  "village_id": null,
+  "established_year": 2013,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 131: West Dhanmondi, Basila, Mohammadpur, Dhaka-1207"
+ },
+ {
+  "id": 173,
+  "name_bn": "ঢাকা কেন্দ্রীয় বিশ্ববিদ্যালয়",
+  "name_en": "Dhaka Central University",
+  "type": "public",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2026,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 245; no permanent campus yet, seven government colleges in Dhaka - district is smallest verified parent"
+ },
+ {
+  "id": 174,
+  "name_bn": "রূপায়ণ এ.কে.এম. শামসুজ্জোহা বিশ্ববিদ্যালয়",
+  "name_en": "Rupayan A.K.M Shamsuzzoha University",
+  "type": "private",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   29
+  ],
+  "upazila_ids": [
+   385
+  ],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2016,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 177 (year 2016, campus blank); EIIN/UGC notices: Narayanganj Sadar (Fatullah)"
+ },
+ {
+  "id": 175,
+  "name_bn": "আহ্ছানিয়া মিশন বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+  "name_en": "Ahsania Mission University of Science and Technology",
+  "type": "private",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "thana_id": 289,
+  "union_id": null,
+  "city_area_id": 3507,
+  "village_id": null,
+  "established_year": 2018,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 187: 54/1-2 Mirzapur, Binodpur Bazar, Motihar, Rajshahi-6206"
+ },
+ {
+  "id": 176,
+  "name_bn": "শাহ মখদুম ম্যানেজমেন্ট বিশ্ববিদ্যালয়",
+  "name_en": "Shah Makhdum Management University, Rajshahi",
+  "type": "private",
+  "division_ids": [
+   3
+  ],
+  "district_ids": [
+   4
+  ],
+  "upazila_ids": [],
+  "thana_id": 289,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2018,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 190 (year 2018); campus 87/A Talaimari, Rajshahi (Motihar Thana)"
+ },
+ {
+  "id": 177,
+  "name_bn": "চট্টগ্রাম বিজিএমইএ ফ্যাশন ও প্রযুক্তি বিশ্ববিদ্যালয়",
+  "name_en": "Chattogram BGMEA University of Fashion and Technology",
+  "type": "private",
+  "division_ids": [
+   2
+  ],
+  "district_ids": [
+   1
+  ],
+  "upazila_ids": [],
+  "thana_id": 162,
+  "union_id": null,
+  "city_area_id": 351,
+  "village_id": null,
+  "established_year": 2022,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 224: BGMEA Building, Jhautola Road, South Khulsi, Chattogram"
+ },
+ {
+  "id": 178,
+  "name_bn": "তিস্তা বিশ্ববিদ্যালয়",
+  "name_en": "Teesta University, Rangpur",
+  "type": "private",
+  "division_ids": [
+   7
+  ],
+  "district_ids": [
+   2
+  ],
+  "upazila_ids": [
+   345
+  ],
+  "thana_id": 480,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2023,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 226; own site: Modern More, R.K. Road, Rangpur-5404 (Kotwali, Rangpur Sadar)"
+ },
+ {
+  "id": 179,
+  "name_bn": "জাস্টিস আবু জাফর সিদ্দিকী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
+  "name_en": "Justice Abu Zafar Siddiquie Science and Technology University, Kustia",
+  "type": "private",
+  "division_ids": [
+   4
+  ],
+  "district_ids": [
+   16
+  ],
+  "upazila_ids": [
+   147
+  ],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2024,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 233 (year 2024); own site: Kumarkhali, Kushtia-7010"
+ },
+ {
+  "id": 180,
+  "name_bn": "দি ইউনিভার্সিটি অব কুমিল্লা",
+  "name_en": "The University of Comilla",
+  "type": "private",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "thana_id": 45,
+  "union_id": null,
+  "city_area_id": 655,
+  "village_id": null,
+  "established_year": 1995,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 179: 9/B Polwel Carnation, Sector-8, Uttara, Dhaka-1230; own site year 1995"
+ },
+ {
+  "id": 181,
+  "name_bn": "আমেরিকা বাংলাদেশ ইউনিভার্সিটি",
+  "name_en": "America Bangladesh University",
+  "type": "private",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "thana_id": 39,
+  "union_id": null,
+  "city_area_id": 866,
+  "village_id": null,
+  "established_year": 2002,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 232 (blank); UGC-recognised campus 54/1 Progoti Sarani, Baridhara-Nadda, Dhaka-1212; established 2002"
+ },
+ {
+  "id": 182,
+  "name_bn": "দক্ষিণ এশীয় বিশ্ববিদ্যালয়",
+  "name_en": "South Asian University",
+  "type": "international",
+  "division_ids": [],
+  "district_ids": [],
+  "upazila_ids": [],
+  "thana_id": null,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2008,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 26: permanent campus New Delhi, India - no Bangladesh parent, left empty honestly"
+ },
+ {
+  "id": 183,
+  "name_bn": "ইউসিএসআই বিশ্ববিদ্যালয়, মালয়েশিয়া (বাংলাদেশ ক্যাম্পাস)",
+  "name_en": "UCSI University, Malaysia (Bangladesh Campus)",
+  "type": "cbhe",
+  "division_ids": [
+   1
+  ],
+  "district_ids": [
+   3
+  ],
+  "upazila_ids": [],
+  "thana_id": 40,
+  "union_id": null,
+  "city_area_id": null,
+  "village_id": null,
+  "established_year": 2022,
+  "source": "UGC ugc.gov.bd/universities (public 61, private 116, international 3, CBHE 1; fetched 2026-12-26); UGC detail 243 (year 2022); own site: 26 Kemal Ataturk Avenue, Banani, Dhaka-1213"
  }
 ]

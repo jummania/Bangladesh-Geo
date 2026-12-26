@@ -60,7 +60,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `railway_stations` | রেলস্টেশন | 542 | division, district, upazila (junction tables); `status: proposed` on 10 not yet operating |
 | `airports` | বিমানবন্দর | 15 | division, district, upazila (junction tables) |
 | `ports` | বন্দর | 84 | division, district, upazila (junction tables); `status: closed`/`suspended` where applicable |
-| `universities` | বিশ্ববিদ্যালয় | 169 | division, district, upazila (junction tables) |
+| `universities` | বিশ্ববিদ্যালয় | 181 | division, district, upazila (junction tables) |
 | `post_offices` | পোস্ট অফিস | 9,788 | thana, upazila, district, division, postcode |
 
 Files are organised as follows:
