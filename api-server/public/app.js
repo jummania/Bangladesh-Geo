@@ -180,7 +180,7 @@ const namedCell = (table, id, bn, en) => {
 // Matches page.js.
 const NO_AREA = new Set(["divisions", "districts", "upazilas", "unions", "villages",
   "city-corporations", "city-areas", "municipalities", "municipality-areas",
-  "special-units", "postcodes", "thanas", "post-offices", "rivers",
+  "special-units", "postcodes", "post-offices", "rivers",
   "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests"]);
 const showArea = table => !NO_AREA.has(table);
 const nearestParentLabel = table => (lang === "bn" ? "এলাকা" : "Area");
@@ -224,7 +224,7 @@ const TABLE_COLS = {
   "special-units": [typeCol, upazilaCol, districtCol],
   "mass-graves": [typeCol, districtCol],
   postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
-  thanas: [typeCol, upazilaCol, districtCol],
+  thanas: [typeCol, districtCol],
   "post-offices": [["postcode", r => textCell(r.postcode), "postcode"], typeCol,
     ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
   "tourist-places": [districtCol],
