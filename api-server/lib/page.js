@@ -67,6 +67,16 @@ function parents(table,row){
  const out=[];const seen=new Set();
  const add=(t,r)=>{if(r&&!seen.has(t+':'+r.id)){seen.add(t+':'+r.id);out.push({table:t,row:r});}};
  let cur={table,row};
+ // Many-to-many rows (rivers, haors, bils, islands, chars, hills,
+ // waterfalls): parent chain from first upazila/district/division.
+ if(!row.upazila_id&&!row.district_id&&(row.upazila_ids||row.district_ids)){
+   const uid=(row.upazila_ids||[])[0],did=(row.district_ids||[])[0],vid=(row.division_ids||[])[0];
+   if(uid)add('upazilas',byId('upazilas',uid));
+   if(did)add('districts',byId('districts',did));
+   else if(uid){const u=byId('upazilas',uid);if(u)add('districts',byId('districts',u.district_id));}
+   if(vid)add('divisions',byId('divisions',vid));
+   return out;
+ }
  for(let i=0;i<8;i++){
    const r=cur.row;let next=null;
    if(r.village_id&&cur.table!=='villages')next=['villages',byId('villages',r.village_id)];
