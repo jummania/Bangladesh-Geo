@@ -2018,7 +2018,9 @@
   "district_ids": [
    40
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   249
+  ],
   "area_ha": 2450.0,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
@@ -2033,7 +2035,9 @@
   "district_ids": [
    40
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   249
+  ],
   "area_ha": 900.0,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
@@ -5143,6 +5147,23 @@
    488
   ],
   "area_ha": 27.0,
+  "segments": 1,
+  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
+ },
+ {
+  "id": 303,
+  "name_bn": "লোভার হাওর",
+  "name_en": null,
+  "division_ids": [
+   6
+  ],
+  "district_ids": [
+   52
+  ],
+  "upazila_ids": [
+   295
+  ],
+  "area_ha": 3540,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
  },

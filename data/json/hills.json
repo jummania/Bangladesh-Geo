@@ -456,7 +456,9 @@
   "district_ids": [
    21
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   374
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: মায়ুং কপাল"
  },
@@ -535,7 +537,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   448
+  ],
   "height_m": 591.0,
   "source": "বাংলা উইকিপিডিয়া: নাফরাই তং"
  },
@@ -549,7 +553,9 @@
   "district_ids": [
    21
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   175
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: মাতাই হাকর"
  }

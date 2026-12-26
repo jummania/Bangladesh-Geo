@@ -10,7 +10,10 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   185,
+   188
+  ],
   "area_ha": 5022.29,
   "established_year": 1982,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -44,7 +47,9 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   8
+  ],
   "area_ha": 27.75,
   "established_year": 2001,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -60,7 +65,10 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   258,
+   255
+  ],
   "area_ha": 1729.21,
   "established_year": 1980,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -76,7 +84,9 @@
   "district_ids": [
    51
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   290
+  ],
   "area_ha": 1250.0,
   "established_year": 1996,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -92,7 +102,9 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   179
+  ],
   "area_ha": 5464.78,
   "established_year": 1999,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -108,7 +120,9 @@
   "district_ids": [
    12
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   121
+  ],
   "area_ha": 16352.23,
   "established_year": 2001,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -124,7 +138,9 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   254
+  ],
   "area_ha": 395.92,
   "established_year": 2004,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -140,7 +156,9 @@
   "district_ids": [
    50
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   285
+  ],
   "area_ha": 242.91,
   "established_year": 2005,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -156,7 +174,10 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   77,
+   74
+  ],
   "area_ha": 678.8,
   "established_year": 2006,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -172,7 +193,10 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   51,
+   47
+  ],
   "area_ha": 2933.61,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -224,7 +248,9 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   85
+  ],
   "area_ha": 305.69,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -294,7 +320,9 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   260
+  ],
   "area_ha": 7085.16,
   "established_year": 2019,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -310,7 +338,9 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   358
+  ],
   "area_ha": 704.7,
   "established_year": 2021,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -344,7 +374,9 @@
   "district_ids": [
    62
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   40
+  ],
   "area_ha": 40.0,
   "established_year": 1981,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -360,7 +392,9 @@
   "district_ids": [
    33
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   228
+  ],
   "area_ha": 122920.9,
   "established_year": 1996,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -376,7 +410,9 @@
   "district_ids": [
    39
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   24
+  ],
   "area_ha": 119718.88,
   "established_year": 1996,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -408,7 +444,10 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   177,
+   15
+  ],
   "area_ha": 42069.37,
   "established_year": 1983,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -422,9 +461,14 @@
    2
   ],
   "district_ids": [
-   1
+   1,
+   42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   42,
+   46,
+   254
+  ],
   "area_ha": 7763.97,
   "established_year": 1986,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -458,7 +502,10 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   49,
+   44
+  ],
   "area_ha": 4716.57,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -492,7 +539,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   448
+  ],
   "area_ha": 2331.98,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -526,7 +575,9 @@
   "district_ids": [
    61
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   486
+  ],
   "area_ha": 4048.58,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -542,7 +593,9 @@
   "district_ids": [
    33
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   228
+  ],
   "area_ha": 170.0,
   "established_year": 2012,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -558,7 +611,9 @@
   "district_ids": [
    33
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   226
+  ],
   "area_ha": 560.0,
   "established_year": 2012,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -590,7 +645,9 @@
   "district_ids": [
    18
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   484
+  ],
   "area_ha": 2026.48,
   "established_year": 2011,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -609,7 +666,12 @@
    28,
    7
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   390,
+   18,
+   202,
+   357
+  ],
   "area_ha": 11772.608,
   "established_year": 2020,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -625,7 +687,9 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   258
+  ],
   "area_ha": 2233.055,
   "established_year": 2023,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -641,7 +705,9 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   74
+  ],
   "area_ha": 204.25,
   "established_year": 2015,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -675,7 +741,10 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   188,
+   185
+  ],
   "area_ha": 1493.93,
   "established_year": 2013,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -727,7 +796,9 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   77
+  ],
   "area_ha": 45.34,
   "established_year": 2006,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -743,7 +814,9 @@
   "district_ids": [
    26
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   380
+  ],
   "area_ha": 4.2,
   "established_year": 2015,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -777,7 +850,9 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   51
+  ],
   "area_ha": 808.0,
   "established_year": 1998,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -829,7 +904,9 @@
   "district_ids": [
    51
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   421
+  ],
   "area_ha": 326.07,
   "established_year": 2006,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -845,7 +922,9 @@
   "district_ids": [
    49
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   418
+  ],
   "area_ha": 50.02,
   "established_year": 2008,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"
@@ -861,7 +940,9 @@
   "district_ids": [
    64
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   341
+  ],
   "area_ha": 2.54,
   "established_year": 2010,
   "source": "en.wikipedia List of protected areas of Bangladesh / bn.wikipedia বাংলাদেশের সংরক্ষিত এলাকার তালিকা (Forest Department declarations as cited there)"

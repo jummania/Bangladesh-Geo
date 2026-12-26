@@ -81,336 +81,351 @@
  },
  {
   "id": 17,
+  "char_id": 16,
+  "district_id": 61
+ },
+ {
+  "id": 18,
   "char_id": 17,
   "district_id": 32
  },
  {
-  "id": 18,
+  "id": 19,
   "char_id": 18,
   "district_id": 11
  },
  {
-  "id": 19,
+  "id": 20,
   "char_id": 19,
   "district_id": 11
  },
  {
-  "id": 20,
+  "id": 21,
   "char_id": 20,
   "district_id": 11
  },
  {
-  "id": 21,
+  "id": 22,
   "char_id": 21,
   "district_id": 11
  },
  {
-  "id": 22,
+  "id": 23,
   "char_id": 22,
   "district_id": 11
  },
  {
-  "id": 23,
+  "id": 24,
   "char_id": 23,
   "district_id": 11
  },
  {
-  "id": 24,
+  "id": 25,
   "char_id": 24,
   "district_id": 33
  },
  {
-  "id": 25,
+  "id": 26,
   "char_id": 25,
   "district_id": 33
  },
  {
-  "id": 26,
+  "id": 27,
   "char_id": 26,
   "district_id": 33
  },
  {
-  "id": 27,
+  "id": 28,
   "char_id": 27,
   "district_id": 33
  },
  {
-  "id": 28,
+  "id": 29,
   "char_id": 28,
   "district_id": 33
  },
  {
-  "id": 29,
+  "id": 30,
   "char_id": 29,
   "district_id": 33
  },
  {
-  "id": 30,
+  "id": 31,
   "char_id": 30,
   "district_id": 33
  },
  {
-  "id": 31,
+  "id": 32,
   "char_id": 31,
   "district_id": 33
  },
  {
-  "id": 32,
+  "id": 33,
   "char_id": 32,
   "district_id": 33
  },
  {
-  "id": 33,
+  "id": 34,
   "char_id": 33,
   "district_id": 33
  },
  {
-  "id": 34,
+  "id": 35,
   "char_id": 34,
   "district_id": 62
  },
  {
-  "id": 35,
+  "id": 36,
   "char_id": 35,
   "district_id": 62
  },
  {
-  "id": 36,
+  "id": 37,
   "char_id": 36,
   "district_id": 62
  },
  {
-  "id": 37,
+  "id": 38,
   "char_id": 37,
   "district_id": 62
  },
  {
-  "id": 38,
+  "id": 39,
   "char_id": 38,
   "district_id": 41
  },
  {
-  "id": 39,
+  "id": 40,
   "char_id": 39,
   "district_id": 41
  },
  {
-  "id": 40,
+  "id": 41,
   "char_id": 40,
   "district_id": 41
  },
  {
-  "id": 41,
+  "id": 42,
   "char_id": 41,
   "district_id": 41
  },
  {
-  "id": 42,
+  "id": 43,
   "char_id": 42,
   "district_id": 41
  },
  {
-  "id": 43,
+  "id": 44,
   "char_id": 43,
   "district_id": 41
  },
  {
-  "id": 44,
+  "id": 45,
   "char_id": 44,
   "district_id": 1
  },
  {
-  "id": 45,
+  "id": 46,
   "char_id": 45,
   "district_id": 42
  },
  {
-  "id": 46,
+  "id": 47,
   "char_id": 46,
   "district_id": 42
  },
  {
-  "id": 47,
+  "id": 48,
   "char_id": 47,
   "district_id": 42
  },
  {
-  "id": 48,
+  "id": 49,
   "char_id": 48,
   "district_id": 43
  },
  {
-  "id": 49,
+  "id": 50,
   "char_id": 49,
   "district_id": 15
  },
  {
-  "id": 50,
+  "id": 51,
   "char_id": 50,
   "district_id": 15
  },
  {
-  "id": 51,
+  "id": 52,
   "char_id": 51,
   "district_id": 15
  },
  {
-  "id": 52,
+  "id": 53,
   "char_id": 52,
   "district_id": 15
  },
  {
-  "id": 53,
+  "id": 54,
   "char_id": 53,
   "district_id": 15
  },
  {
-  "id": 54,
+  "id": 55,
   "char_id": 54,
   "district_id": 15
  },
  {
-  "id": 55,
+  "id": 56,
   "char_id": 55,
   "district_id": 15
  },
  {
-  "id": 56,
+  "id": 57,
   "char_id": 56,
   "district_id": 15
  },
  {
-  "id": 57,
+  "id": 58,
   "char_id": 57,
   "district_id": 15
  },
  {
-  "id": 58,
+  "id": 59,
   "char_id": 58,
   "district_id": 15
  },
  {
-  "id": 59,
+  "id": 60,
   "char_id": 59,
   "district_id": 15
  },
  {
-  "id": 60,
+  "id": 61,
   "char_id": 60,
   "district_id": 44
  },
  {
-  "id": 61,
+  "id": 62,
   "char_id": 61,
   "district_id": 44
  },
  {
-  "id": 62,
+  "id": 63,
   "char_id": 62,
   "district_id": 44
  },
  {
-  "id": 63,
+  "id": 64,
   "char_id": 63,
   "district_id": 44
  },
  {
-  "id": 64,
+  "id": 65,
   "char_id": 64,
   "district_id": 44
  },
  {
-  "id": 65,
+  "id": 66,
   "char_id": 65,
   "district_id": 44
  },
  {
-  "id": 66,
+  "id": 67,
   "char_id": 66,
   "district_id": 44
  },
  {
-  "id": 67,
+  "id": 68,
   "char_id": 67,
   "district_id": 12
  },
  {
-  "id": 68,
+  "id": 69,
   "char_id": 68,
   "district_id": 12
  },
  {
-  "id": 69,
+  "id": 70,
   "char_id": 69,
   "district_id": 12
  },
  {
-  "id": 70,
+  "id": 71,
   "char_id": 70,
   "district_id": 12
  },
  {
-  "id": 71,
+  "id": 72,
   "char_id": 71,
   "district_id": 12
  },
  {
-  "id": 72,
+  "id": 73,
   "char_id": 72,
   "district_id": 12
  },
  {
-  "id": 73,
+  "id": 74,
   "char_id": 73,
   "district_id": 12
  },
  {
-  "id": 74,
+  "id": 75,
+  "char_id": 73,
+  "district_id": 1
+ },
+ {
+  "id": 76,
+  "char_id": 73,
+  "district_id": 43
+ },
+ {
+  "id": 77,
   "char_id": 74,
   "district_id": 18
  },
  {
-  "id": 75,
+  "id": 78,
   "char_id": 75,
   "district_id": 18
  },
  {
-  "id": 76,
+  "id": 79,
   "char_id": 76,
   "district_id": 18
  },
  {
-  "id": 77,
+  "id": 80,
   "char_id": 77,
   "district_id": 18
  },
  {
-  "id": 78,
+  "id": 81,
   "char_id": 78,
   "district_id": 64
  },
  {
-  "id": 79,
+  "id": 82,
   "char_id": 79,
   "district_id": 39
  },
  {
-  "id": 80,
+  "id": 83,
   "char_id": 80,
   "district_id": 39
  },
  {
-  "id": 81,
+  "id": 84,
   "char_id": 81,
   "district_id": 32
  },
  {
-  "id": 82,
+  "id": 85,
   "char_id": 82,
   "district_id": 32
  },
  {
-  "id": 83,
+  "id": 86,
   "char_id": 83,
   "district_id": 32
  }

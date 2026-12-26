@@ -55,9 +55,12 @@
    2
   ],
   "district_ids": [
-   1
+   1,
+   22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   177
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: কমলক ঝর্ণা"
  },
@@ -71,7 +74,9 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   74
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: কুলুমছড়া"
  },
@@ -182,7 +187,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   446
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: তিনাপ সাইতার জলপ্রপাত"
  },
@@ -260,7 +267,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   447
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: ত্লাবং ঝর্ণা"
  },
@@ -274,7 +283,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   172
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: দামতুয়া ঝর্ণা"
  },
@@ -432,7 +443,9 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   447
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: লুং ফের ভা সাইতার জলপ্রপাত"
  },
@@ -481,7 +494,9 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   74
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: সংগ্রামপুঞ্জি জলপ্রপাত"
  },
@@ -543,7 +558,9 @@
   "district_ids": [
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   177
+  ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: হাজাছড়া ঝর্ণা"
  },
