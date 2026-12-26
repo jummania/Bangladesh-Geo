@@ -17,6 +17,14 @@ const TABLES={
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
  bils:{file:'bils',filters:['district_ids','division_ids','upazila_ids']},
+ islands:{file:'islands',filters:['district_ids','division_ids','upazila_ids']},
+ chars:{file:'chars',filters:['district_ids','division_ids','upazila_ids']},
+ 'island-divisions':{file:'island_divisions',filters:['island_id','division_id']},
+ 'island-districts':{file:'island_districts',filters:['island_id','district_id']},
+ 'island-upazilas':{file:'island_upazilas',filters:['island_id','upazila_id']},
+ 'char-divisions':{file:'char_divisions',filters:['char_id','division_id']},
+ 'char-districts':{file:'char_districts',filters:['char_id','district_id']},
+ 'char-upazilas':{file:'char_upazilas',filters:['char_id','upazila_id']},
  'bil-divisions':{file:'bil_divisions',filters:['bil_id','division_id']},
  'bil-districts':{file:'bil_districts',filters:['bil_id','district_id']},
  'bil-upazilas':{file:'bil_upazilas',filters:['bil_id','upazila_id']},
@@ -234,7 +242,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':3048,postcodes:1349,thanas:638,'tourist-places':2175,rivers:1415,haors:314,bils:2844}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':3048,postcodes:1349,thanas:638,'tourist-places':2175,rivers:1415,haors:314,bils:2844,islands:102,chars:83}});
  }
 
  if(parts[0]==='analysis'){
