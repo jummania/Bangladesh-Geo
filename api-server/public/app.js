@@ -173,22 +173,19 @@ const namedCell = (table, id, bn, en) => {
 // এলাকা column only when needed (Jumman, 2026-12-26): no এলাকা where the
 // table's own parent columns already cover the smallest parent
 // (fixed hierarchy, special-units, postcodes, thanas, post-offices — it
-// only repeated the neighbouring value). On tourist-places/mass-graves it
-// shows only a smaller parent with no column of its own. Matches page.js.
+// only repeated the neighbouring value). Where the parent level truly
+// varies (tourist-places, mass-graves, railway, airports, ports,
+// universities) এলাকা is the ONE dynamic smallest-parent column, with a
+// জেলা column beside it — no dash-heavy ইউনিয়ন/থানা/উপজেলা columns.
+// Matches page.js.
 const NO_AREA = new Set(["divisions", "districts", "upazilas", "unions", "villages",
   "city-corporations", "city-areas", "municipalities", "municipality-areas",
   "special-units", "postcodes", "thanas", "post-offices", "rivers",
   "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests"]);
 const showArea = table => !NO_AREA.has(table);
-const AREA_ONLY_TABLES = {
-  "tourist-places": ["villages", "municipality-areas", "city-areas", "municipalities", "city-corporations"],
-  "mass-graves": ["villages", "municipality-areas", "city-areas", "unions", "thanas", "municipalities", "city-corporations"],
-};
 const nearestParentLabel = table => (lang === "bn" ? "এলাকা" : "Area");
 const nearestParentCell = (r, table) => {
   const np = r.nearest_parent;
-  const only = AREA_ONLY_TABLES[table];
-  if (only && (!np || !only.includes(np.table))) return null; // already in a neighbouring column
   if (np) {
     const label = lang === "bn" ? (np.name_bn || np.name_en) : (np.name_en || np.name_bn);
     if (np.id != null) return placeLink(np.table, np.id, label);
@@ -225,13 +222,12 @@ const TABLE_COLS = {
   "municipality-areas": [wardCol, mauzaCol,
     ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en), "municipality"]],
   "special-units": [typeCol, upazilaCol, districtCol],
-  "mass-graves": [typeCol, ["location", r => textCell(r.location_text), "location"], mauzaCol, upazilaCol, districtCol],
+  "mass-graves": [typeCol, ["location", r => textCell(r.location_text), "location"], mauzaCol, districtCol],
   postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
   thanas: [typeCol, upazilaCol, districtCol],
   "post-offices": [["postcode", r => textCell(r.postcode), "postcode"], typeCol,
     ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
-  "tourist-places": [["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en), "union"],
-    ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
+  "tourist-places": [districtCol],
   rivers: [["parentRiver", r => namedCell("rivers", r.parent_river_id, r.parent_river_bn, r.parent_river_en), "parent_river"],
     ["flowingUpazilas", r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"],
     ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],

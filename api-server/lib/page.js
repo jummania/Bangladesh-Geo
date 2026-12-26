@@ -641,38 +641,19 @@ const textCell=v=>v?esc(v):null;
 // district-only rows), so the header is the exact level — প্রবাহিত উপজেলা
 // for haors/bils (detail convention), উপজেলা for the rest — plus a জেলা
 // column, so district-only rows are never mislabelled as upazila.
-// এলাকা stays only where the parent level truly varies row to row and is
-// the only parent column (railway, airports, ports, universities), and on
-// tourist-places /
-// mass-graves only for a smaller parent that has no column of its own
-// (village/city area/…), never repeating a neighbouring column's value.
+// এলাকা stays only where the parent level truly varies row to row
+// (railway, airports, ports, universities, tourist-places, mass-graves):
+// ONE dynamic এলাকা column with the smallest evidenced parent
+// (village/city area/municipality/union/thana/upazila/district) plus a
+// জেলা column. Separate ইউনিয়ন/থানা/উপজেলা columns beside it were
+// dash on most rows (tourist এলাকা dash 2,202/2,340 under plain115).
 const NO_AREA=new Set(['divisions','districts','upazilas','unions','villages',
  'city-corporations','city-areas','municipalities','municipality-areas',
  'special-units','postcodes','thanas','post-offices','rivers',
  'haors','bils','islands','chars','hills','waterfalls','forests']);
 const showArea=table=>!NO_AREA.has(table);
-const AREA_ONLY_TABLES={
- // tourist columns already show ইউনিয়ন/থানা/উপজেলা/জেলা
- 'tourist-places':['villages','municipality-areas','city-areas','municipalities','city-corporations'],
- // mass-graves columns already show উপজেলা/জেলা
- 'mass-graves':['villages','municipality-areas','city-areas','unions','thanas','municipalities','city-corporations'],
-};
-const AREA_ID_FIELD={villages:'village_id','municipality-areas':'municipality_area_id',
- 'city-areas':'city_area_id',unions:'union_id',thanas:'thana_id',
- municipalities:'municipality_id','city-corporations':'city_corporation_id'};
-function areaCell(table,r){
- const only=AREA_ONLY_TABLES[table];
- if(!only)return nearestParentCell(table,r);
- for(const t of only){const c=placeCell(t,r[AREA_ID_FIELD[t]]);if(c)return c;}
- return null;
-}
-function areaName(table,r){
- const only=AREA_ONLY_TABLES[table];
- if(!only)return nearestParentName(table,r);
- for(const t of only){const x=r[AREA_ID_FIELD[t]]!=null?byId(t,r[AREA_ID_FIELD[t]]):null;
-  if(x)return x.name_bn||x.name_en;}
- return null;
-}
+function areaCell(table,r){return nearestParentCell(table,r);}
+function areaName(table,r){return nearestParentName(table,r);}
 const nearestParentLabel=table=>L('এলাকা','Area');
 function nearestParentCell(table,r){
  const many=(t,ids)=>(ids||[]).map(id=>placeCell(t,id)).filter(Boolean).join(', ')||null;
@@ -736,11 +717,11 @@ const TABLE_COLS={
  'municipality-areas':[wardCol,mauzaCol,
    ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id),'municipality']],
  'special-units':[typeCol,upazilaCol,districtCol],
- 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text),'location'],mauzaCol,upazilaCol,districtCol],
+ 'mass-graves':[typeCol,['অবস্থান',r=>textCell(r.location_text),'location'],mauzaCol,districtCol],
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
  thanas:[typeCol,upazilaCol,districtCol],
  'post-offices':[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol,['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
- 'tourist-places':[['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
+ 'tourist-places':[districtCol],
  haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
