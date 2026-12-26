@@ -837,9 +837,9 @@ module.exports=async(req,res)=>{
       const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id'};
       const fk=FK[table];
       const RELATED={
-        division_id:['districts','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
-        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places'],
-        upazila_id:['unions','municipalities','thanas','postcodes','mass-graves','special-units','tourist-places'],
+        division_id:['districts','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places','rivers','haors'],
+        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','mass-graves','tourist-places','rivers','haors'],
+        upazila_id:['unions','municipalities','thanas','postcodes','mass-graves','special-units','tourist-places','rivers','haors'],
         union_id:['villages','mass-graves','tourist-places'],
         village_id:['mass-graves'],
         thana_id:['tourist-places'],
@@ -851,7 +851,7 @@ module.exports=async(req,res)=>{
       let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
       if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
       const relData=relTables
-        .map(t=>[t,load(TABLES[t].file).filter(r=>r[fk]===row.id)])
+        .map(t=>[t,load(TABLES[t].file).filter(r=>r[fk]===row.id||(Array.isArray(r[fk+'s'])&&r[fk+'s'].includes(row.id)))])
         .filter(([,rows])=>rows.length);
       for(const [t,rows] of relData)
         extraCounts.push([isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn,rows.length]);

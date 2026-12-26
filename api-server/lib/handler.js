@@ -16,6 +16,12 @@ const TABLES={
  'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids']},
  haors:{file:'haors',filters:['district_ids','division_ids','upazila_ids']},
+ 'river-divisions':{file:'river_divisions',filters:['river_id','division_id']},
+ 'river-districts':{file:'river_districts',filters:['river_id','district_id']},
+ 'river-upazilas':{file:'river_upazilas',filters:['river_id','upazila_id']},
+ 'haor-divisions':{file:'haor_divisions',filters:['haor_id','division_id']},
+ 'haor-districts':{file:'haor_districts',filters:['haor_id','district_id']},
+ 'haor-upazilas':{file:'haor_upazilas',filters:['haor_id','upazila_id']},
 };
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
