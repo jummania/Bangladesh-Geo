@@ -1,0 +1,14482 @@
+[
+ {
+  "id": 1,
+  "bil_id": 1,
+  "district_id": 51
+ },
+ {
+  "id": 2,
+  "bil_id": 2,
+  "district_id": 2
+ },
+ {
+  "id": 3,
+  "bil_id": 3,
+  "district_id": 59
+ },
+ {
+  "id": 4,
+  "bil_id": 4,
+  "district_id": 35
+ },
+ {
+  "id": 5,
+  "bil_id": 5,
+  "district_id": 2
+ },
+ {
+  "id": 6,
+  "bil_id": 6,
+  "district_id": 52
+ },
+ {
+  "id": 7,
+  "bil_id": 7,
+  "district_id": 52
+ },
+ {
+  "id": 8,
+  "bil_id": 8,
+  "district_id": 9
+ },
+ {
+  "id": 9,
+  "bil_id": 9,
+  "district_id": 52
+ },
+ {
+  "id": 10,
+  "bil_id": 10,
+  "district_id": 25
+ },
+ {
+  "id": 11,
+  "bil_id": 11,
+  "district_id": 59
+ },
+ {
+  "id": 12,
+  "bil_id": 12,
+  "district_id": 9
+ },
+ {
+  "id": 13,
+  "bil_id": 12,
+  "district_id": 59
+ },
+ {
+  "id": 14,
+  "bil_id": 13,
+  "district_id": 50
+ },
+ {
+  "id": 15,
+  "bil_id": 14,
+  "district_id": 52
+ },
+ {
+  "id": 16,
+  "bil_id": 15,
+  "district_id": 8
+ },
+ {
+  "id": 17,
+  "bil_id": 16,
+  "district_id": 59
+ },
+ {
+  "id": 18,
+  "bil_id": 17,
+  "district_id": 52
+ },
+ {
+  "id": 19,
+  "bil_id": 18,
+  "district_id": 52
+ },
+ {
+  "id": 20,
+  "bil_id": 19,
+  "district_id": 50
+ },
+ {
+  "id": 21,
+  "bil_id": 20,
+  "district_id": 46
+ },
+ {
+  "id": 22,
+  "bil_id": 21,
+  "district_id": 48
+ },
+ {
+  "id": 23,
+  "bil_id": 22,
+  "district_id": 59
+ },
+ {
+  "id": 24,
+  "bil_id": 23,
+  "district_id": 50
+ },
+ {
+  "id": 25,
+  "bil_id": 24,
+  "district_id": 17
+ },
+ {
+  "id": 26,
+  "bil_id": 25,
+  "district_id": 59
+ },
+ {
+  "id": 27,
+  "bil_id": 26,
+  "district_id": 50
+ },
+ {
+  "id": 28,
+  "bil_id": 27,
+  "district_id": 6
+ },
+ {
+  "id": 29,
+  "bil_id": 28,
+  "district_id": 17
+ },
+ {
+  "id": 30,
+  "bil_id": 29,
+  "district_id": 25
+ },
+ {
+  "id": 31,
+  "bil_id": 30,
+  "district_id": 19
+ },
+ {
+  "id": 32,
+  "bil_id": 31,
+  "district_id": 51
+ },
+ {
+  "id": 33,
+  "bil_id": 32,
+  "district_id": 51
+ },
+ {
+  "id": 34,
+  "bil_id": 33,
+  "district_id": 52
+ },
+ {
+  "id": 35,
+  "bil_id": 34,
+  "district_id": 25
+ },
+ {
+  "id": 36,
+  "bil_id": 35,
+  "district_id": 50
+ },
+ {
+  "id": 37,
+  "bil_id": 36,
+  "district_id": 59
+ },
+ {
+  "id": 38,
+  "bil_id": 37,
+  "district_id": 50
+ },
+ {
+  "id": 39,
+  "bil_id": 38,
+  "district_id": 6
+ },
+ {
+  "id": 40,
+  "bil_id": 39,
+  "district_id": 53
+ },
+ {
+  "id": 41,
+  "bil_id": 40,
+  "district_id": 59
+ },
+ {
+  "id": 42,
+  "bil_id": 41,
+  "district_id": 60
+ },
+ {
+  "id": 43,
+  "bil_id": 42,
+  "district_id": 9
+ },
+ {
+  "id": 44,
+  "bil_id": 43,
+  "district_id": 48
+ },
+ {
+  "id": 45,
+  "bil_id": 44,
+  "district_id": 25
+ },
+ {
+  "id": 46,
+  "bil_id": 45,
+  "district_id": 4
+ },
+ {
+  "id": 47,
+  "bil_id": 46,
+  "district_id": 52
+ },
+ {
+  "id": 48,
+  "bil_id": 47,
+  "district_id": 8
+ },
+ {
+  "id": 49,
+  "bil_id": 48,
+  "district_id": 50
+ },
+ {
+  "id": 50,
+  "bil_id": 49,
+  "district_id": 6
+ },
+ {
+  "id": 51,
+  "bil_id": 50,
+  "district_id": 6
+ },
+ {
+  "id": 52,
+  "bil_id": 51,
+  "district_id": 46
+ },
+ {
+  "id": 53,
+  "bil_id": 52,
+  "district_id": 19
+ },
+ {
+  "id": 54,
+  "bil_id": 53,
+  "district_id": 46
+ },
+ {
+  "id": 55,
+  "bil_id": 54,
+  "district_id": 50
+ },
+ {
+  "id": 56,
+  "bil_id": 55,
+  "district_id": 25
+ },
+ {
+  "id": 57,
+  "bil_id": 56,
+  "district_id": 2
+ },
+ {
+  "id": 58,
+  "bil_id": 57,
+  "district_id": 35
+ },
+ {
+  "id": 59,
+  "bil_id": 58,
+  "district_id": 52
+ },
+ {
+  "id": 60,
+  "bil_id": 59,
+  "district_id": 50
+ },
+ {
+  "id": 61,
+  "bil_id": 60,
+  "district_id": 59
+ },
+ {
+  "id": 62,
+  "bil_id": 61,
+  "district_id": 59
+ },
+ {
+  "id": 63,
+  "bil_id": 62,
+  "district_id": 48
+ },
+ {
+  "id": 64,
+  "bil_id": 63,
+  "district_id": 8
+ },
+ {
+  "id": 65,
+  "bil_id": 64,
+  "district_id": 54
+ },
+ {
+  "id": 66,
+  "bil_id": 65,
+  "district_id": 9
+ },
+ {
+  "id": 67,
+  "bil_id": 66,
+  "district_id": 4
+ },
+ {
+  "id": 68,
+  "bil_id": 67,
+  "district_id": 52
+ },
+ {
+  "id": 69,
+  "bil_id": 68,
+  "district_id": 50
+ },
+ {
+  "id": 70,
+  "bil_id": 69,
+  "district_id": 9
+ },
+ {
+  "id": 71,
+  "bil_id": 70,
+  "district_id": 17
+ },
+ {
+  "id": 72,
+  "bil_id": 71,
+  "district_id": 51
+ },
+ {
+  "id": 73,
+  "bil_id": 72,
+  "district_id": 9
+ },
+ {
+  "id": 74,
+  "bil_id": 73,
+  "district_id": 34
+ },
+ {
+  "id": 75,
+  "bil_id": 74,
+  "district_id": 52
+ },
+ {
+  "id": 76,
+  "bil_id": 74,
+  "district_id": 59
+ },
+ {
+  "id": 77,
+  "bil_id": 75,
+  "district_id": 52
+ },
+ {
+  "id": 78,
+  "bil_id": 76,
+  "district_id": 59
+ },
+ {
+  "id": 79,
+  "bil_id": 77,
+  "district_id": 59
+ },
+ {
+  "id": 80,
+  "bil_id": 78,
+  "district_id": 59
+ },
+ {
+  "id": 81,
+  "bil_id": 79,
+  "district_id": 59
+ },
+ {
+  "id": 82,
+  "bil_id": 80,
+  "district_id": 52
+ },
+ {
+  "id": 83,
+  "bil_id": 81,
+  "district_id": 24
+ },
+ {
+  "id": 84,
+  "bil_id": 82,
+  "district_id": 59
+ },
+ {
+  "id": 85,
+  "bil_id": 83,
+  "district_id": 59
+ },
+ {
+  "id": 86,
+  "bil_id": 84,
+  "district_id": 52
+ },
+ {
+  "id": 87,
+  "bil_id": 85,
+  "district_id": 59
+ },
+ {
+  "id": 88,
+  "bil_id": 86,
+  "district_id": 27
+ },
+ {
+  "id": 89,
+  "bil_id": 87,
+  "district_id": 2
+ },
+ {
+  "id": 90,
+  "bil_id": 88,
+  "district_id": 59
+ },
+ {
+  "id": 91,
+  "bil_id": 89,
+  "district_id": 17
+ },
+ {
+  "id": 92,
+  "bil_id": 90,
+  "district_id": 13
+ },
+ {
+  "id": 93,
+  "bil_id": 91,
+  "district_id": 60
+ },
+ {
+  "id": 94,
+  "bil_id": 92,
+  "district_id": 52
+ },
+ {
+  "id": 95,
+  "bil_id": 93,
+  "district_id": 51
+ },
+ {
+  "id": 96,
+  "bil_id": 94,
+  "district_id": 6
+ },
+ {
+  "id": 97,
+  "bil_id": 95,
+  "district_id": 53
+ },
+ {
+  "id": 98,
+  "bil_id": 96,
+  "district_id": 50
+ },
+ {
+  "id": 99,
+  "bil_id": 97,
+  "district_id": 60
+ },
+ {
+  "id": 100,
+  "bil_id": 98,
+  "district_id": 52
+ },
+ {
+  "id": 101,
+  "bil_id": 99,
+  "district_id": 25
+ },
+ {
+  "id": 102,
+  "bil_id": 100,
+  "district_id": 30
+ },
+ {
+  "id": 103,
+  "bil_id": 101,
+  "district_id": 9
+ },
+ {
+  "id": 104,
+  "bil_id": 102,
+  "district_id": 6
+ },
+ {
+  "id": 105,
+  "bil_id": 103,
+  "district_id": 50
+ },
+ {
+  "id": 106,
+  "bil_id": 104,
+  "district_id": 59
+ },
+ {
+  "id": 107,
+  "bil_id": 105,
+  "district_id": 25
+ },
+ {
+  "id": 108,
+  "bil_id": 106,
+  "district_id": 9
+ },
+ {
+  "id": 109,
+  "bil_id": 107,
+  "district_id": 50
+ },
+ {
+  "id": 110,
+  "bil_id": 108,
+  "district_id": 56
+ },
+ {
+  "id": 111,
+  "bil_id": 109,
+  "district_id": 6
+ },
+ {
+  "id": 112,
+  "bil_id": 110,
+  "district_id": 17
+ },
+ {
+  "id": 113,
+  "bil_id": 111,
+  "district_id": 52
+ },
+ {
+  "id": 114,
+  "bil_id": 112,
+  "district_id": 50
+ },
+ {
+  "id": 115,
+  "bil_id": 113,
+  "district_id": 9
+ },
+ {
+  "id": 116,
+  "bil_id": 114,
+  "district_id": 40
+ },
+ {
+  "id": 117,
+  "bil_id": 115,
+  "district_id": 52
+ },
+ {
+  "id": 118,
+  "bil_id": 116,
+  "district_id": 38
+ },
+ {
+  "id": 119,
+  "bil_id": 117,
+  "district_id": 6
+ },
+ {
+  "id": 120,
+  "bil_id": 118,
+  "district_id": 9
+ },
+ {
+  "id": 121,
+  "bil_id": 119,
+  "district_id": 25
+ },
+ {
+  "id": 122,
+  "bil_id": 120,
+  "district_id": 9
+ },
+ {
+  "id": 123,
+  "bil_id": 120,
+  "district_id": 25
+ },
+ {
+  "id": 124,
+  "bil_id": 121,
+  "district_id": 19
+ },
+ {
+  "id": 125,
+  "bil_id": 122,
+  "district_id": 6
+ },
+ {
+  "id": 126,
+  "bil_id": 123,
+  "district_id": 59
+ },
+ {
+  "id": 127,
+  "bil_id": 124,
+  "district_id": 51
+ },
+ {
+  "id": 128,
+  "bil_id": 125,
+  "district_id": 52
+ },
+ {
+  "id": 129,
+  "bil_id": 126,
+  "district_id": 3
+ },
+ {
+  "id": 130,
+  "bil_id": 127,
+  "district_id": 49
+ },
+ {
+  "id": 131,
+  "bil_id": 128,
+  "district_id": 50
+ },
+ {
+  "id": 132,
+  "bil_id": 129,
+  "district_id": 52
+ },
+ {
+  "id": 133,
+  "bil_id": 130,
+  "district_id": 50
+ },
+ {
+  "id": 134,
+  "bil_id": 131,
+  "district_id": 59
+ },
+ {
+  "id": 135,
+  "bil_id": 132,
+  "district_id": 60
+ },
+ {
+  "id": 136,
+  "bil_id": 133,
+  "district_id": 59
+ },
+ {
+  "id": 137,
+  "bil_id": 134,
+  "district_id": 2
+ },
+ {
+  "id": 138,
+  "bil_id": 135,
+  "district_id": 6
+ },
+ {
+  "id": 139,
+  "bil_id": 136,
+  "district_id": 59
+ },
+ {
+  "id": 140,
+  "bil_id": 137,
+  "district_id": 6
+ },
+ {
+  "id": 141,
+  "bil_id": 138,
+  "district_id": 57
+ },
+ {
+  "id": 142,
+  "bil_id": 139,
+  "district_id": 8
+ },
+ {
+  "id": 143,
+  "bil_id": 140,
+  "district_id": 56
+ },
+ {
+  "id": 144,
+  "bil_id": 141,
+  "district_id": 17
+ },
+ {
+  "id": 145,
+  "bil_id": 142,
+  "district_id": 52
+ },
+ {
+  "id": 146,
+  "bil_id": 143,
+  "district_id": 52
+ },
+ {
+  "id": 147,
+  "bil_id": 143,
+  "district_id": 59
+ },
+ {
+  "id": 148,
+  "bil_id": 144,
+  "district_id": 25
+ },
+ {
+  "id": 149,
+  "bil_id": 145,
+  "district_id": 51
+ },
+ {
+  "id": 150,
+  "bil_id": 146,
+  "district_id": 6
+ },
+ {
+  "id": 151,
+  "bil_id": 147,
+  "district_id": 52
+ },
+ {
+  "id": 152,
+  "bil_id": 148,
+  "district_id": 60
+ },
+ {
+  "id": 153,
+  "bil_id": 149,
+  "district_id": 52
+ },
+ {
+  "id": 154,
+  "bil_id": 150,
+  "district_id": 6
+ },
+ {
+  "id": 155,
+  "bil_id": 150,
+  "district_id": 51
+ },
+ {
+  "id": 156,
+  "bil_id": 151,
+  "district_id": 60
+ },
+ {
+  "id": 157,
+  "bil_id": 152,
+  "district_id": 59
+ },
+ {
+  "id": 158,
+  "bil_id": 153,
+  "district_id": 59
+ },
+ {
+  "id": 159,
+  "bil_id": 154,
+  "district_id": 52
+ },
+ {
+  "id": 160,
+  "bil_id": 154,
+  "district_id": 59
+ },
+ {
+  "id": 161,
+  "bil_id": 155,
+  "district_id": 3
+ },
+ {
+  "id": 162,
+  "bil_id": 156,
+  "district_id": 59
+ },
+ {
+  "id": 163,
+  "bil_id": 157,
+  "district_id": 52
+ },
+ {
+  "id": 164,
+  "bil_id": 158,
+  "district_id": 9
+ },
+ {
+  "id": 165,
+  "bil_id": 159,
+  "district_id": 59
+ },
+ {
+  "id": 166,
+  "bil_id": 160,
+  "district_id": 17
+ },
+ {
+  "id": 167,
+  "bil_id": 161,
+  "district_id": 13
+ },
+ {
+  "id": 168,
+  "bil_id": 162,
+  "district_id": 59
+ },
+ {
+  "id": 169,
+  "bil_id": 163,
+  "district_id": 19
+ },
+ {
+  "id": 170,
+  "bil_id": 164,
+  "district_id": 9
+ },
+ {
+  "id": 171,
+  "bil_id": 165,
+  "district_id": 14
+ },
+ {
+  "id": 172,
+  "bil_id": 166,
+  "district_id": 35
+ },
+ {
+  "id": 173,
+  "bil_id": 167,
+  "district_id": 6
+ },
+ {
+  "id": 174,
+  "bil_id": 168,
+  "district_id": 50
+ },
+ {
+  "id": 175,
+  "bil_id": 169,
+  "district_id": 19
+ },
+ {
+  "id": 176,
+  "bil_id": 170,
+  "district_id": 19
+ },
+ {
+  "id": 177,
+  "bil_id": 171,
+  "district_id": 19
+ },
+ {
+  "id": 178,
+  "bil_id": 172,
+  "district_id": 6
+ },
+ {
+  "id": 179,
+  "bil_id": 173,
+  "district_id": 52
+ },
+ {
+  "id": 180,
+  "bil_id": 174,
+  "district_id": 25
+ },
+ {
+  "id": 181,
+  "bil_id": 175,
+  "district_id": 59
+ },
+ {
+  "id": 182,
+  "bil_id": 176,
+  "district_id": 46
+ },
+ {
+  "id": 183,
+  "bil_id": 177,
+  "district_id": 14
+ },
+ {
+  "id": 184,
+  "bil_id": 178,
+  "district_id": 2
+ },
+ {
+  "id": 185,
+  "bil_id": 179,
+  "district_id": 50
+ },
+ {
+  "id": 186,
+  "bil_id": 180,
+  "district_id": 50
+ },
+ {
+  "id": 187,
+  "bil_id": 181,
+  "district_id": 59
+ },
+ {
+  "id": 188,
+  "bil_id": 182,
+  "district_id": 50
+ },
+ {
+  "id": 189,
+  "bil_id": 183,
+  "district_id": 50
+ },
+ {
+  "id": 190,
+  "bil_id": 184,
+  "district_id": 60
+ },
+ {
+  "id": 191,
+  "bil_id": 185,
+  "district_id": 52
+ },
+ {
+  "id": 192,
+  "bil_id": 185,
+  "district_id": 59
+ },
+ {
+  "id": 193,
+  "bil_id": 186,
+  "district_id": 6
+ },
+ {
+  "id": 194,
+  "bil_id": 187,
+  "district_id": 19
+ },
+ {
+  "id": 195,
+  "bil_id": 188,
+  "district_id": 59
+ },
+ {
+  "id": 196,
+  "bil_id": 189,
+  "district_id": 6
+ },
+ {
+  "id": 197,
+  "bil_id": 190,
+  "district_id": 8
+ },
+ {
+  "id": 198,
+  "bil_id": 191,
+  "district_id": 9
+ },
+ {
+  "id": 199,
+  "bil_id": 192,
+  "district_id": 25
+ },
+ {
+  "id": 200,
+  "bil_id": 193,
+  "district_id": 6
+ },
+ {
+  "id": 201,
+  "bil_id": 194,
+  "district_id": 25
+ },
+ {
+  "id": 202,
+  "bil_id": 195,
+  "district_id": 52
+ },
+ {
+  "id": 203,
+  "bil_id": 196,
+  "district_id": 19
+ },
+ {
+  "id": 204,
+  "bil_id": 197,
+  "district_id": 25
+ },
+ {
+  "id": 205,
+  "bil_id": 198,
+  "district_id": 13
+ },
+ {
+  "id": 206,
+  "bil_id": 199,
+  "district_id": 25
+ },
+ {
+  "id": 207,
+  "bil_id": 200,
+  "district_id": 51
+ },
+ {
+  "id": 208,
+  "bil_id": 201,
+  "district_id": 46
+ },
+ {
+  "id": 209,
+  "bil_id": 201,
+  "district_id": 48
+ },
+ {
+  "id": 210,
+  "bil_id": 202,
+  "district_id": 48
+ },
+ {
+  "id": 211,
+  "bil_id": 203,
+  "district_id": 51
+ },
+ {
+  "id": 212,
+  "bil_id": 204,
+  "district_id": 50
+ },
+ {
+  "id": 213,
+  "bil_id": 205,
+  "district_id": 9
+ },
+ {
+  "id": 214,
+  "bil_id": 206,
+  "district_id": 5
+ },
+ {
+  "id": 215,
+  "bil_id": 207,
+  "district_id": 25
+ },
+ {
+  "id": 216,
+  "bil_id": 208,
+  "district_id": 16
+ },
+ {
+  "id": 217,
+  "bil_id": 209,
+  "district_id": 50
+ },
+ {
+  "id": 218,
+  "bil_id": 210,
+  "district_id": 52
+ },
+ {
+  "id": 219,
+  "bil_id": 211,
+  "district_id": 35
+ },
+ {
+  "id": 220,
+  "bil_id": 212,
+  "district_id": 5
+ },
+ {
+  "id": 221,
+  "bil_id": 213,
+  "district_id": 40
+ },
+ {
+  "id": 222,
+  "bil_id": 214,
+  "district_id": 8
+ },
+ {
+  "id": 223,
+  "bil_id": 215,
+  "district_id": 52
+ },
+ {
+  "id": 224,
+  "bil_id": 216,
+  "district_id": 60
+ },
+ {
+  "id": 225,
+  "bil_id": 217,
+  "district_id": 58
+ },
+ {
+  "id": 226,
+  "bil_id": 218,
+  "district_id": 59
+ },
+ {
+  "id": 227,
+  "bil_id": 219,
+  "district_id": 19
+ },
+ {
+  "id": 228,
+  "bil_id": 220,
+  "district_id": 19
+ },
+ {
+  "id": 229,
+  "bil_id": 221,
+  "district_id": 53
+ },
+ {
+  "id": 230,
+  "bil_id": 222,
+  "district_id": 52
+ },
+ {
+  "id": 231,
+  "bil_id": 223,
+  "district_id": 50
+ },
+ {
+  "id": 232,
+  "bil_id": 224,
+  "district_id": 59
+ },
+ {
+  "id": 233,
+  "bil_id": 225,
+  "district_id": 52
+ },
+ {
+  "id": 234,
+  "bil_id": 226,
+  "district_id": 25
+ },
+ {
+  "id": 235,
+  "bil_id": 227,
+  "district_id": 50
+ },
+ {
+  "id": 236,
+  "bil_id": 228,
+  "district_id": 52
+ },
+ {
+  "id": 237,
+  "bil_id": 229,
+  "district_id": 50
+ },
+ {
+  "id": 238,
+  "bil_id": 230,
+  "district_id": 52
+ },
+ {
+  "id": 239,
+  "bil_id": 231,
+  "district_id": 6
+ },
+ {
+  "id": 240,
+  "bil_id": 232,
+  "district_id": 52
+ },
+ {
+  "id": 241,
+  "bil_id": 233,
+  "district_id": 59
+ },
+ {
+  "id": 242,
+  "bil_id": 234,
+  "district_id": 52
+ },
+ {
+  "id": 243,
+  "bil_id": 235,
+  "district_id": 60
+ },
+ {
+  "id": 244,
+  "bil_id": 236,
+  "district_id": 52
+ },
+ {
+  "id": 245,
+  "bil_id": 237,
+  "district_id": 25
+ },
+ {
+  "id": 246,
+  "bil_id": 238,
+  "district_id": 4
+ },
+ {
+  "id": 247,
+  "bil_id": 239,
+  "district_id": 50
+ },
+ {
+  "id": 248,
+  "bil_id": 240,
+  "district_id": 59
+ },
+ {
+  "id": 249,
+  "bil_id": 241,
+  "district_id": 49
+ },
+ {
+  "id": 250,
+  "bil_id": 242,
+  "district_id": 9
+ },
+ {
+  "id": 251,
+  "bil_id": 243,
+  "district_id": 6
+ },
+ {
+  "id": 252,
+  "bil_id": 244,
+  "district_id": 25
+ },
+ {
+  "id": 253,
+  "bil_id": 245,
+  "district_id": 23
+ },
+ {
+  "id": 254,
+  "bil_id": 246,
+  "district_id": 13
+ },
+ {
+  "id": 255,
+  "bil_id": 247,
+  "district_id": 8
+ },
+ {
+  "id": 256,
+  "bil_id": 248,
+  "district_id": 5
+ },
+ {
+  "id": 257,
+  "bil_id": 249,
+  "district_id": 9
+ },
+ {
+  "id": 258,
+  "bil_id": 250,
+  "district_id": 59
+ },
+ {
+  "id": 259,
+  "bil_id": 251,
+  "district_id": 50
+ },
+ {
+  "id": 260,
+  "bil_id": 252,
+  "district_id": 6
+ },
+ {
+  "id": 261,
+  "bil_id": 253,
+  "district_id": 2
+ },
+ {
+  "id": 262,
+  "bil_id": 254,
+  "district_id": 39
+ },
+ {
+  "id": 263,
+  "bil_id": 255,
+  "district_id": 6
+ },
+ {
+  "id": 264,
+  "bil_id": 256,
+  "district_id": 9
+ },
+ {
+  "id": 265,
+  "bil_id": 257,
+  "district_id": 59
+ },
+ {
+  "id": 266,
+  "bil_id": 258,
+  "district_id": 25
+ },
+ {
+  "id": 267,
+  "bil_id": 258,
+  "district_id": 59
+ },
+ {
+  "id": 268,
+  "bil_id": 259,
+  "district_id": 25
+ },
+ {
+  "id": 269,
+  "bil_id": 260,
+  "district_id": 19
+ },
+ {
+  "id": 270,
+  "bil_id": 261,
+  "district_id": 59
+ },
+ {
+  "id": 271,
+  "bil_id": 262,
+  "district_id": 59
+ },
+ {
+  "id": 272,
+  "bil_id": 263,
+  "district_id": 54
+ },
+ {
+  "id": 273,
+  "bil_id": 264,
+  "district_id": 6
+ },
+ {
+  "id": 274,
+  "bil_id": 265,
+  "district_id": 36
+ },
+ {
+  "id": 275,
+  "bil_id": 266,
+  "district_id": 59
+ },
+ {
+  "id": 276,
+  "bil_id": 267,
+  "district_id": 9
+ },
+ {
+  "id": 277,
+  "bil_id": 268,
+  "district_id": 25
+ },
+ {
+  "id": 278,
+  "bil_id": 269,
+  "district_id": 6
+ },
+ {
+  "id": 279,
+  "bil_id": 270,
+  "district_id": 25
+ },
+ {
+  "id": 280,
+  "bil_id": 271,
+  "district_id": 9
+ },
+ {
+  "id": 281,
+  "bil_id": 272,
+  "district_id": 9
+ },
+ {
+  "id": 282,
+  "bil_id": 273,
+  "district_id": 6
+ },
+ {
+  "id": 283,
+  "bil_id": 274,
+  "district_id": 6
+ },
+ {
+  "id": 284,
+  "bil_id": 275,
+  "district_id": 9
+ },
+ {
+  "id": 285,
+  "bil_id": 276,
+  "district_id": 17
+ },
+ {
+  "id": 286,
+  "bil_id": 277,
+  "district_id": 25
+ },
+ {
+  "id": 287,
+  "bil_id": 278,
+  "district_id": 27
+ },
+ {
+  "id": 288,
+  "bil_id": 279,
+  "district_id": 30
+ },
+ {
+  "id": 289,
+  "bil_id": 280,
+  "district_id": 31
+ },
+ {
+  "id": 290,
+  "bil_id": 281,
+  "district_id": 35
+ },
+ {
+  "id": 291,
+  "bil_id": 282,
+  "district_id": 48
+ },
+ {
+  "id": 292,
+  "bil_id": 283,
+  "district_id": 50
+ },
+ {
+  "id": 293,
+  "bil_id": 284,
+  "district_id": 51
+ },
+ {
+  "id": 294,
+  "bil_id": 285,
+  "district_id": 52
+ },
+ {
+  "id": 295,
+  "bil_id": 286,
+  "district_id": 54
+ },
+ {
+  "id": 296,
+  "bil_id": 287,
+  "district_id": 58
+ },
+ {
+  "id": 297,
+  "bil_id": 288,
+  "district_id": 59
+ },
+ {
+  "id": 298,
+  "bil_id": 289,
+  "district_id": 9
+ },
+ {
+  "id": 299,
+  "bil_id": 290,
+  "district_id": 46
+ },
+ {
+  "id": 300,
+  "bil_id": 290,
+  "district_id": 47
+ },
+ {
+  "id": 301,
+  "bil_id": 291,
+  "district_id": 53
+ },
+ {
+  "id": 302,
+  "bil_id": 292,
+  "district_id": 6
+ },
+ {
+  "id": 303,
+  "bil_id": 293,
+  "district_id": 6
+ },
+ {
+  "id": 304,
+  "bil_id": 294,
+  "district_id": 54
+ },
+ {
+  "id": 305,
+  "bil_id": 295,
+  "district_id": 6
+ },
+ {
+  "id": 306,
+  "bil_id": 296,
+  "district_id": 6
+ },
+ {
+  "id": 307,
+  "bil_id": 297,
+  "district_id": 52
+ },
+ {
+  "id": 308,
+  "bil_id": 298,
+  "district_id": 52
+ },
+ {
+  "id": 309,
+  "bil_id": 299,
+  "district_id": 52
+ },
+ {
+  "id": 310,
+  "bil_id": 300,
+  "district_id": 2
+ },
+ {
+  "id": 311,
+  "bil_id": 301,
+  "district_id": 9
+ },
+ {
+  "id": 312,
+  "bil_id": 302,
+  "district_id": 37
+ },
+ {
+  "id": 313,
+  "bil_id": 303,
+  "district_id": 52
+ },
+ {
+  "id": 314,
+  "bil_id": 304,
+  "district_id": 2
+ },
+ {
+  "id": 315,
+  "bil_id": 305,
+  "district_id": 52
+ },
+ {
+  "id": 316,
+  "bil_id": 306,
+  "district_id": 2
+ },
+ {
+  "id": 317,
+  "bil_id": 307,
+  "district_id": 19
+ },
+ {
+  "id": 318,
+  "bil_id": 308,
+  "district_id": 50
+ },
+ {
+  "id": 319,
+  "bil_id": 309,
+  "district_id": 52
+ },
+ {
+  "id": 320,
+  "bil_id": 310,
+  "district_id": 9
+ },
+ {
+  "id": 321,
+  "bil_id": 311,
+  "district_id": 50
+ },
+ {
+  "id": 322,
+  "bil_id": 312,
+  "district_id": 58
+ },
+ {
+  "id": 323,
+  "bil_id": 313,
+  "district_id": 47
+ },
+ {
+  "id": 324,
+  "bil_id": 314,
+  "district_id": 19
+ },
+ {
+  "id": 325,
+  "bil_id": 315,
+  "district_id": 2
+ },
+ {
+  "id": 326,
+  "bil_id": 316,
+  "district_id": 9
+ },
+ {
+  "id": 327,
+  "bil_id": 317,
+  "district_id": 50
+ },
+ {
+  "id": 328,
+  "bil_id": 318,
+  "district_id": 52
+ },
+ {
+  "id": 329,
+  "bil_id": 319,
+  "district_id": 59
+ },
+ {
+  "id": 330,
+  "bil_id": 320,
+  "district_id": 52
+ },
+ {
+  "id": 331,
+  "bil_id": 321,
+  "district_id": 52
+ },
+ {
+  "id": 332,
+  "bil_id": 322,
+  "district_id": 50
+ },
+ {
+  "id": 333,
+  "bil_id": 323,
+  "district_id": 8
+ },
+ {
+  "id": 334,
+  "bil_id": 324,
+  "district_id": 25
+ },
+ {
+  "id": 335,
+  "bil_id": 325,
+  "district_id": 23
+ },
+ {
+  "id": 336,
+  "bil_id": 326,
+  "district_id": 25
+ },
+ {
+  "id": 337,
+  "bil_id": 327,
+  "district_id": 25
+ },
+ {
+  "id": 338,
+  "bil_id": 328,
+  "district_id": 50
+ },
+ {
+  "id": 339,
+  "bil_id": 329,
+  "district_id": 9
+ },
+ {
+  "id": 340,
+  "bil_id": 330,
+  "district_id": 25
+ },
+ {
+  "id": 341,
+  "bil_id": 331,
+  "district_id": 6
+ },
+ {
+  "id": 342,
+  "bil_id": 332,
+  "district_id": 16
+ },
+ {
+  "id": 343,
+  "bil_id": 333,
+  "district_id": 50
+ },
+ {
+  "id": 344,
+  "bil_id": 334,
+  "district_id": 25
+ },
+ {
+  "id": 345,
+  "bil_id": 335,
+  "district_id": 25
+ },
+ {
+  "id": 346,
+  "bil_id": 336,
+  "district_id": 59
+ },
+ {
+  "id": 347,
+  "bil_id": 337,
+  "district_id": 27
+ },
+ {
+  "id": 348,
+  "bil_id": 338,
+  "district_id": 13
+ },
+ {
+  "id": 349,
+  "bil_id": 339,
+  "district_id": 51
+ },
+ {
+  "id": 350,
+  "bil_id": 340,
+  "district_id": 50
+ },
+ {
+  "id": 351,
+  "bil_id": 341,
+  "district_id": 40
+ },
+ {
+  "id": 352,
+  "bil_id": 342,
+  "district_id": 5
+ },
+ {
+  "id": 353,
+  "bil_id": 343,
+  "district_id": 52
+ },
+ {
+  "id": 354,
+  "bil_id": 344,
+  "district_id": 25
+ },
+ {
+  "id": 355,
+  "bil_id": 344,
+  "district_id": 59
+ },
+ {
+  "id": 356,
+  "bil_id": 345,
+  "district_id": 19
+ },
+ {
+  "id": 357,
+  "bil_id": 346,
+  "district_id": 19
+ },
+ {
+  "id": 358,
+  "bil_id": 347,
+  "district_id": 25
+ },
+ {
+  "id": 359,
+  "bil_id": 348,
+  "district_id": 48
+ },
+ {
+  "id": 360,
+  "bil_id": 349,
+  "district_id": 25
+ },
+ {
+  "id": 361,
+  "bil_id": 350,
+  "district_id": 50
+ },
+ {
+  "id": 362,
+  "bil_id": 351,
+  "district_id": 34
+ },
+ {
+  "id": 363,
+  "bil_id": 352,
+  "district_id": 52
+ },
+ {
+  "id": 364,
+  "bil_id": 353,
+  "district_id": 30
+ },
+ {
+  "id": 365,
+  "bil_id": 354,
+  "district_id": 50
+ },
+ {
+  "id": 366,
+  "bil_id": 355,
+  "district_id": 50
+ },
+ {
+  "id": 367,
+  "bil_id": 356,
+  "district_id": 17
+ },
+ {
+  "id": 368,
+  "bil_id": 357,
+  "district_id": 51
+ },
+ {
+  "id": 369,
+  "bil_id": 358,
+  "district_id": 9
+ },
+ {
+  "id": 370,
+  "bil_id": 359,
+  "district_id": 9
+ },
+ {
+  "id": 371,
+  "bil_id": 360,
+  "district_id": 9
+ },
+ {
+  "id": 372,
+  "bil_id": 361,
+  "district_id": 60
+ },
+ {
+  "id": 373,
+  "bil_id": 362,
+  "district_id": 59
+ },
+ {
+  "id": 374,
+  "bil_id": 363,
+  "district_id": 60
+ },
+ {
+  "id": 375,
+  "bil_id": 364,
+  "district_id": 50
+ },
+ {
+  "id": 376,
+  "bil_id": 365,
+  "district_id": 54
+ },
+ {
+  "id": 377,
+  "bil_id": 366,
+  "district_id": 9
+ },
+ {
+  "id": 378,
+  "bil_id": 367,
+  "district_id": 56
+ },
+ {
+  "id": 379,
+  "bil_id": 368,
+  "district_id": 50
+ },
+ {
+  "id": 380,
+  "bil_id": 369,
+  "district_id": 60
+ },
+ {
+  "id": 381,
+  "bil_id": 370,
+  "district_id": 52
+ },
+ {
+  "id": 382,
+  "bil_id": 371,
+  "district_id": 6
+ },
+ {
+  "id": 383,
+  "bil_id": 372,
+  "district_id": 6
+ },
+ {
+  "id": 384,
+  "bil_id": 373,
+  "district_id": 25
+ },
+ {
+  "id": 385,
+  "bil_id": 374,
+  "district_id": 17
+ },
+ {
+  "id": 386,
+  "bil_id": 375,
+  "district_id": 25
+ },
+ {
+  "id": 387,
+  "bil_id": 376,
+  "district_id": 9
+ },
+ {
+  "id": 388,
+  "bil_id": 377,
+  "district_id": 17
+ },
+ {
+  "id": 389,
+  "bil_id": 378,
+  "district_id": 53
+ },
+ {
+  "id": 390,
+  "bil_id": 379,
+  "district_id": 40
+ },
+ {
+  "id": 391,
+  "bil_id": 380,
+  "district_id": 9
+ },
+ {
+  "id": 392,
+  "bil_id": 381,
+  "district_id": 6
+ },
+ {
+  "id": 393,
+  "bil_id": 382,
+  "district_id": 52
+ },
+ {
+  "id": 394,
+  "bil_id": 383,
+  "district_id": 25
+ },
+ {
+  "id": 395,
+  "bil_id": 384,
+  "district_id": 25
+ },
+ {
+  "id": 396,
+  "bil_id": 385,
+  "district_id": 6
+ },
+ {
+  "id": 397,
+  "bil_id": 386,
+  "district_id": 52
+ },
+ {
+  "id": 398,
+  "bil_id": 387,
+  "district_id": 47
+ },
+ {
+  "id": 399,
+  "bil_id": 388,
+  "district_id": 53
+ },
+ {
+  "id": 400,
+  "bil_id": 389,
+  "district_id": 48
+ },
+ {
+  "id": 401,
+  "bil_id": 390,
+  "district_id": 17
+ },
+ {
+  "id": 402,
+  "bil_id": 391,
+  "district_id": 13
+ },
+ {
+  "id": 403,
+  "bil_id": 392,
+  "district_id": 52
+ },
+ {
+  "id": 404,
+  "bil_id": 393,
+  "district_id": 51
+ },
+ {
+  "id": 405,
+  "bil_id": 394,
+  "district_id": 53
+ },
+ {
+  "id": 406,
+  "bil_id": 395,
+  "district_id": 50
+ },
+ {
+  "id": 407,
+  "bil_id": 396,
+  "district_id": 46
+ },
+ {
+  "id": 408,
+  "bil_id": 397,
+  "district_id": 52
+ },
+ {
+  "id": 409,
+  "bil_id": 398,
+  "district_id": 9
+ },
+ {
+  "id": 410,
+  "bil_id": 399,
+  "district_id": 5
+ },
+ {
+  "id": 411,
+  "bil_id": 399,
+  "district_id": 35
+ },
+ {
+  "id": 412,
+  "bil_id": 400,
+  "district_id": 25
+ },
+ {
+  "id": 413,
+  "bil_id": 400,
+  "district_id": 59
+ },
+ {
+  "id": 414,
+  "bil_id": 401,
+  "district_id": 6
+ },
+ {
+  "id": 415,
+  "bil_id": 402,
+  "district_id": 6
+ },
+ {
+  "id": 416,
+  "bil_id": 403,
+  "district_id": 52
+ },
+ {
+  "id": 417,
+  "bil_id": 404,
+  "district_id": 17
+ },
+ {
+  "id": 418,
+  "bil_id": 405,
+  "district_id": 29
+ },
+ {
+  "id": 419,
+  "bil_id": 406,
+  "district_id": 52
+ },
+ {
+  "id": 420,
+  "bil_id": 407,
+  "district_id": 50
+ },
+ {
+  "id": 421,
+  "bil_id": 408,
+  "district_id": 50
+ },
+ {
+  "id": 422,
+  "bil_id": 409,
+  "district_id": 25
+ },
+ {
+  "id": 423,
+  "bil_id": 410,
+  "district_id": 48
+ },
+ {
+  "id": 424,
+  "bil_id": 411,
+  "district_id": 52
+ },
+ {
+  "id": 425,
+  "bil_id": 412,
+  "district_id": 60
+ },
+ {
+  "id": 426,
+  "bil_id": 413,
+  "district_id": 9
+ },
+ {
+  "id": 427,
+  "bil_id": 414,
+  "district_id": 52
+ },
+ {
+  "id": 428,
+  "bil_id": 415,
+  "district_id": 59
+ },
+ {
+  "id": 429,
+  "bil_id": 416,
+  "district_id": 6
+ },
+ {
+  "id": 430,
+  "bil_id": 417,
+  "district_id": 9
+ },
+ {
+  "id": 431,
+  "bil_id": 418,
+  "district_id": 59
+ },
+ {
+  "id": 432,
+  "bil_id": 419,
+  "district_id": 52
+ },
+ {
+  "id": 433,
+  "bil_id": 420,
+  "district_id": 25
+ },
+ {
+  "id": 434,
+  "bil_id": 421,
+  "district_id": 59
+ },
+ {
+  "id": 435,
+  "bil_id": 422,
+  "district_id": 9
+ },
+ {
+  "id": 436,
+  "bil_id": 423,
+  "district_id": 31
+ },
+ {
+  "id": 437,
+  "bil_id": 424,
+  "district_id": 25
+ },
+ {
+  "id": 438,
+  "bil_id": 425,
+  "district_id": 34
+ },
+ {
+  "id": 439,
+  "bil_id": 426,
+  "district_id": 50
+ },
+ {
+  "id": 440,
+  "bil_id": 427,
+  "district_id": 52
+ },
+ {
+  "id": 441,
+  "bil_id": 428,
+  "district_id": 25
+ },
+ {
+  "id": 442,
+  "bil_id": 429,
+  "district_id": 52
+ },
+ {
+  "id": 443,
+  "bil_id": 430,
+  "district_id": 9
+ },
+ {
+  "id": 444,
+  "bil_id": 431,
+  "district_id": 37
+ },
+ {
+  "id": 445,
+  "bil_id": 432,
+  "district_id": 25
+ },
+ {
+  "id": 446,
+  "bil_id": 433,
+  "district_id": 6
+ },
+ {
+  "id": 447,
+  "bil_id": 434,
+  "district_id": 9
+ },
+ {
+  "id": 448,
+  "bil_id": 435,
+  "district_id": 59
+ },
+ {
+  "id": 449,
+  "bil_id": 436,
+  "district_id": 60
+ },
+ {
+  "id": 450,
+  "bil_id": 437,
+  "district_id": 2
+ },
+ {
+  "id": 451,
+  "bil_id": 438,
+  "district_id": 6
+ },
+ {
+  "id": 452,
+  "bil_id": 439,
+  "district_id": 23
+ },
+ {
+  "id": 453,
+  "bil_id": 440,
+  "district_id": 59
+ },
+ {
+  "id": 454,
+  "bil_id": 441,
+  "district_id": 13
+ },
+ {
+  "id": 455,
+  "bil_id": 442,
+  "district_id": 52
+ },
+ {
+  "id": 456,
+  "bil_id": 443,
+  "district_id": 25
+ },
+ {
+  "id": 457,
+  "bil_id": 444,
+  "district_id": 9
+ },
+ {
+  "id": 458,
+  "bil_id": 445,
+  "district_id": 34
+ },
+ {
+  "id": 459,
+  "bil_id": 445,
+  "district_id": 35
+ },
+ {
+  "id": 460,
+  "bil_id": 446,
+  "district_id": 52
+ },
+ {
+  "id": 461,
+  "bil_id": 447,
+  "district_id": 6
+ },
+ {
+  "id": 462,
+  "bil_id": 448,
+  "district_id": 25
+ },
+ {
+  "id": 463,
+  "bil_id": 449,
+  "district_id": 2
+ },
+ {
+  "id": 464,
+  "bil_id": 450,
+  "district_id": 6
+ },
+ {
+  "id": 465,
+  "bil_id": 451,
+  "district_id": 46
+ },
+ {
+  "id": 466,
+  "bil_id": 452,
+  "district_id": 50
+ },
+ {
+  "id": 467,
+  "bil_id": 453,
+  "district_id": 50
+ },
+ {
+  "id": 468,
+  "bil_id": 454,
+  "district_id": 27
+ },
+ {
+  "id": 469,
+  "bil_id": 455,
+  "district_id": 50
+ },
+ {
+  "id": 470,
+  "bil_id": 456,
+  "district_id": 59
+ },
+ {
+  "id": 471,
+  "bil_id": 457,
+  "district_id": 51
+ },
+ {
+  "id": 472,
+  "bil_id": 458,
+  "district_id": 9
+ },
+ {
+  "id": 473,
+  "bil_id": 459,
+  "district_id": 19
+ },
+ {
+  "id": 474,
+  "bil_id": 459,
+  "district_id": 60
+ },
+ {
+  "id": 475,
+  "bil_id": 460,
+  "district_id": 25
+ },
+ {
+  "id": 476,
+  "bil_id": 461,
+  "district_id": 39
+ },
+ {
+  "id": 477,
+  "bil_id": 462,
+  "district_id": 37
+ },
+ {
+  "id": 478,
+  "bil_id": 463,
+  "district_id": 52
+ },
+ {
+  "id": 479,
+  "bil_id": 464,
+  "district_id": 35
+ },
+ {
+  "id": 480,
+  "bil_id": 465,
+  "district_id": 27
+ },
+ {
+  "id": 481,
+  "bil_id": 466,
+  "district_id": 51
+ },
+ {
+  "id": 482,
+  "bil_id": 467,
+  "district_id": 52
+ },
+ {
+  "id": 483,
+  "bil_id": 468,
+  "district_id": 52
+ },
+ {
+  "id": 484,
+  "bil_id": 469,
+  "district_id": 54
+ },
+ {
+  "id": 485,
+  "bil_id": 470,
+  "district_id": 40
+ },
+ {
+  "id": 486,
+  "bil_id": 471,
+  "district_id": 6
+ },
+ {
+  "id": 487,
+  "bil_id": 472,
+  "district_id": 2
+ },
+ {
+  "id": 488,
+  "bil_id": 473,
+  "district_id": 35
+ },
+ {
+  "id": 489,
+  "bil_id": 474,
+  "district_id": 25
+ },
+ {
+  "id": 490,
+  "bil_id": 475,
+  "district_id": 59
+ },
+ {
+  "id": 491,
+  "bil_id": 476,
+  "district_id": 50
+ },
+ {
+  "id": 492,
+  "bil_id": 477,
+  "district_id": 53
+ },
+ {
+  "id": 493,
+  "bil_id": 478,
+  "district_id": 2
+ },
+ {
+  "id": 494,
+  "bil_id": 479,
+  "district_id": 25
+ },
+ {
+  "id": 495,
+  "bil_id": 480,
+  "district_id": 17
+ },
+ {
+  "id": 496,
+  "bil_id": 481,
+  "district_id": 25
+ },
+ {
+  "id": 497,
+  "bil_id": 482,
+  "district_id": 50
+ },
+ {
+  "id": 498,
+  "bil_id": 483,
+  "district_id": 9
+ },
+ {
+  "id": 499,
+  "bil_id": 484,
+  "district_id": 2
+ },
+ {
+  "id": 500,
+  "bil_id": 485,
+  "district_id": 6
+ },
+ {
+  "id": 501,
+  "bil_id": 486,
+  "district_id": 52
+ },
+ {
+  "id": 502,
+  "bil_id": 487,
+  "district_id": 52
+ },
+ {
+  "id": 503,
+  "bil_id": 488,
+  "district_id": 17
+ },
+ {
+  "id": 504,
+  "bil_id": 489,
+  "district_id": 13
+ },
+ {
+  "id": 505,
+  "bil_id": 490,
+  "district_id": 6
+ },
+ {
+  "id": 506,
+  "bil_id": 491,
+  "district_id": 50
+ },
+ {
+  "id": 507,
+  "bil_id": 492,
+  "district_id": 25
+ },
+ {
+  "id": 508,
+  "bil_id": 493,
+  "district_id": 48
+ },
+ {
+  "id": 509,
+  "bil_id": 494,
+  "district_id": 9
+ },
+ {
+  "id": 510,
+  "bil_id": 495,
+  "district_id": 52
+ },
+ {
+  "id": 511,
+  "bil_id": 496,
+  "district_id": 34
+ },
+ {
+  "id": 512,
+  "bil_id": 497,
+  "district_id": 53
+ },
+ {
+  "id": 513,
+  "bil_id": 498,
+  "district_id": 59
+ },
+ {
+  "id": 514,
+  "bil_id": 499,
+  "district_id": 2
+ },
+ {
+  "id": 515,
+  "bil_id": 500,
+  "district_id": 2
+ },
+ {
+  "id": 516,
+  "bil_id": 501,
+  "district_id": 2
+ },
+ {
+  "id": 517,
+  "bil_id": 502,
+  "district_id": 13
+ },
+ {
+  "id": 518,
+  "bil_id": 503,
+  "district_id": 6
+ },
+ {
+  "id": 519,
+  "bil_id": 504,
+  "district_id": 17
+ },
+ {
+  "id": 520,
+  "bil_id": 505,
+  "district_id": 2
+ },
+ {
+  "id": 521,
+  "bil_id": 506,
+  "district_id": 2
+ },
+ {
+  "id": 522,
+  "bil_id": 507,
+  "district_id": 53
+ },
+ {
+  "id": 523,
+  "bil_id": 508,
+  "district_id": 54
+ },
+ {
+  "id": 524,
+  "bil_id": 509,
+  "district_id": 2
+ },
+ {
+  "id": 525,
+  "bil_id": 510,
+  "district_id": 51
+ },
+ {
+  "id": 526,
+  "bil_id": 511,
+  "district_id": 52
+ },
+ {
+  "id": 527,
+  "bil_id": 512,
+  "district_id": 2
+ },
+ {
+  "id": 528,
+  "bil_id": 513,
+  "district_id": 13
+ },
+ {
+  "id": 529,
+  "bil_id": 513,
+  "district_id": 46
+ },
+ {
+  "id": 530,
+  "bil_id": 514,
+  "district_id": 51
+ },
+ {
+  "id": 531,
+  "bil_id": 515,
+  "district_id": 51
+ },
+ {
+  "id": 532,
+  "bil_id": 516,
+  "district_id": 56
+ },
+ {
+  "id": 533,
+  "bil_id": 517,
+  "district_id": 9
+ },
+ {
+  "id": 534,
+  "bil_id": 518,
+  "district_id": 6
+ },
+ {
+  "id": 535,
+  "bil_id": 519,
+  "district_id": 52
+ },
+ {
+  "id": 536,
+  "bil_id": 520,
+  "district_id": 59
+ },
+ {
+  "id": 537,
+  "bil_id": 521,
+  "district_id": 51
+ },
+ {
+  "id": 538,
+  "bil_id": 522,
+  "district_id": 34
+ },
+ {
+  "id": 539,
+  "bil_id": 523,
+  "district_id": 25
+ },
+ {
+  "id": 540,
+  "bil_id": 524,
+  "district_id": 15
+ },
+ {
+  "id": 541,
+  "bil_id": 525,
+  "district_id": 51
+ },
+ {
+  "id": 542,
+  "bil_id": 526,
+  "district_id": 40
+ },
+ {
+  "id": 543,
+  "bil_id": 527,
+  "district_id": 52
+ },
+ {
+  "id": 544,
+  "bil_id": 528,
+  "district_id": 59
+ },
+ {
+  "id": 545,
+  "bil_id": 529,
+  "district_id": 50
+ },
+ {
+  "id": 546,
+  "bil_id": 530,
+  "district_id": 48
+ },
+ {
+  "id": 547,
+  "bil_id": 531,
+  "district_id": 59
+ },
+ {
+  "id": 548,
+  "bil_id": 532,
+  "district_id": 6
+ },
+ {
+  "id": 549,
+  "bil_id": 533,
+  "district_id": 55
+ },
+ {
+  "id": 550,
+  "bil_id": 534,
+  "district_id": 56
+ },
+ {
+  "id": 551,
+  "bil_id": 535,
+  "district_id": 23
+ },
+ {
+  "id": 552,
+  "bil_id": 536,
+  "district_id": 2
+ },
+ {
+  "id": 553,
+  "bil_id": 537,
+  "district_id": 50
+ },
+ {
+  "id": 554,
+  "bil_id": 538,
+  "district_id": 2
+ },
+ {
+  "id": 555,
+  "bil_id": 539,
+  "district_id": 13
+ },
+ {
+  "id": 556,
+  "bil_id": 540,
+  "district_id": 53
+ },
+ {
+  "id": 557,
+  "bil_id": 541,
+  "district_id": 34
+ },
+ {
+  "id": 558,
+  "bil_id": 542,
+  "district_id": 9
+ },
+ {
+  "id": 559,
+  "bil_id": 543,
+  "district_id": 5
+ },
+ {
+  "id": 560,
+  "bil_id": 544,
+  "district_id": 13
+ },
+ {
+  "id": 561,
+  "bil_id": 545,
+  "district_id": 25
+ },
+ {
+  "id": 562,
+  "bil_id": 546,
+  "district_id": 9
+ },
+ {
+  "id": 563,
+  "bil_id": 547,
+  "district_id": 52
+ },
+ {
+  "id": 564,
+  "bil_id": 548,
+  "district_id": 23
+ },
+ {
+  "id": 565,
+  "bil_id": 549,
+  "district_id": 59
+ },
+ {
+  "id": 566,
+  "bil_id": 550,
+  "district_id": 16
+ },
+ {
+  "id": 567,
+  "bil_id": 551,
+  "district_id": 38
+ },
+ {
+  "id": 568,
+  "bil_id": 552,
+  "district_id": 47
+ },
+ {
+  "id": 569,
+  "bil_id": 553,
+  "district_id": 59
+ },
+ {
+  "id": 570,
+  "bil_id": 554,
+  "district_id": 48
+ },
+ {
+  "id": 571,
+  "bil_id": 555,
+  "district_id": 58
+ },
+ {
+  "id": 572,
+  "bil_id": 556,
+  "district_id": 31
+ },
+ {
+  "id": 573,
+  "bil_id": 557,
+  "district_id": 9
+ },
+ {
+  "id": 574,
+  "bil_id": 558,
+  "district_id": 5
+ },
+ {
+  "id": 575,
+  "bil_id": 559,
+  "district_id": 9
+ },
+ {
+  "id": 576,
+  "bil_id": 560,
+  "district_id": 17
+ },
+ {
+  "id": 577,
+  "bil_id": 561,
+  "district_id": 60
+ },
+ {
+  "id": 578,
+  "bil_id": 562,
+  "district_id": 6
+ },
+ {
+  "id": 579,
+  "bil_id": 563,
+  "district_id": 25
+ },
+ {
+  "id": 580,
+  "bil_id": 564,
+  "district_id": 52
+ },
+ {
+  "id": 581,
+  "bil_id": 565,
+  "district_id": 52
+ },
+ {
+  "id": 582,
+  "bil_id": 566,
+  "district_id": 13
+ },
+ {
+  "id": 583,
+  "bil_id": 567,
+  "district_id": 60
+ },
+ {
+  "id": 584,
+  "bil_id": 568,
+  "district_id": 6
+ },
+ {
+  "id": 585,
+  "bil_id": 569,
+  "district_id": 60
+ },
+ {
+  "id": 586,
+  "bil_id": 570,
+  "district_id": 17
+ },
+ {
+  "id": 587,
+  "bil_id": 571,
+  "district_id": 13
+ },
+ {
+  "id": 588,
+  "bil_id": 572,
+  "district_id": 3
+ },
+ {
+  "id": 589,
+  "bil_id": 573,
+  "district_id": 25
+ },
+ {
+  "id": 590,
+  "bil_id": 574,
+  "district_id": 60
+ },
+ {
+  "id": 591,
+  "bil_id": 575,
+  "district_id": 53
+ },
+ {
+  "id": 592,
+  "bil_id": 576,
+  "district_id": 53
+ },
+ {
+  "id": 593,
+  "bil_id": 577,
+  "district_id": 19
+ },
+ {
+  "id": 594,
+  "bil_id": 578,
+  "district_id": 59
+ },
+ {
+  "id": 595,
+  "bil_id": 579,
+  "district_id": 6
+ },
+ {
+  "id": 596,
+  "bil_id": 580,
+  "district_id": 59
+ },
+ {
+  "id": 597,
+  "bil_id": 581,
+  "district_id": 59
+ },
+ {
+  "id": 598,
+  "bil_id": 582,
+  "district_id": 5
+ },
+ {
+  "id": 599,
+  "bil_id": 583,
+  "district_id": 52
+ },
+ {
+  "id": 600,
+  "bil_id": 584,
+  "district_id": 5
+ },
+ {
+  "id": 601,
+  "bil_id": 585,
+  "district_id": 2
+ },
+ {
+  "id": 602,
+  "bil_id": 586,
+  "district_id": 13
+ },
+ {
+  "id": 603,
+  "bil_id": 587,
+  "district_id": 9
+ },
+ {
+  "id": 604,
+  "bil_id": 588,
+  "district_id": 9
+ },
+ {
+  "id": 605,
+  "bil_id": 589,
+  "district_id": 17
+ },
+ {
+  "id": 606,
+  "bil_id": 590,
+  "district_id": 23
+ },
+ {
+  "id": 607,
+  "bil_id": 591,
+  "district_id": 53
+ },
+ {
+  "id": 608,
+  "bil_id": 592,
+  "district_id": 59
+ },
+ {
+  "id": 609,
+  "bil_id": 593,
+  "district_id": 60
+ },
+ {
+  "id": 610,
+  "bil_id": 594,
+  "district_id": 50
+ },
+ {
+  "id": 611,
+  "bil_id": 595,
+  "district_id": 58
+ },
+ {
+  "id": 612,
+  "bil_id": 596,
+  "district_id": 6
+ },
+ {
+  "id": 613,
+  "bil_id": 597,
+  "district_id": 13
+ },
+ {
+  "id": 614,
+  "bil_id": 598,
+  "district_id": 19
+ },
+ {
+  "id": 615,
+  "bil_id": 599,
+  "district_id": 60
+ },
+ {
+  "id": 616,
+  "bil_id": 600,
+  "district_id": 2
+ },
+ {
+  "id": 617,
+  "bil_id": 601,
+  "district_id": 25
+ },
+ {
+  "id": 618,
+  "bil_id": 602,
+  "district_id": 52
+ },
+ {
+  "id": 619,
+  "bil_id": 603,
+  "district_id": 59
+ },
+ {
+  "id": 620,
+  "bil_id": 604,
+  "district_id": 52
+ },
+ {
+  "id": 621,
+  "bil_id": 605,
+  "district_id": 25
+ },
+ {
+  "id": 622,
+  "bil_id": 606,
+  "district_id": 2
+ },
+ {
+  "id": 623,
+  "bil_id": 607,
+  "district_id": 59
+ },
+ {
+  "id": 624,
+  "bil_id": 608,
+  "district_id": 25
+ },
+ {
+  "id": 625,
+  "bil_id": 609,
+  "district_id": 25
+ },
+ {
+  "id": 626,
+  "bil_id": 609,
+  "district_id": 50
+ },
+ {
+  "id": 627,
+  "bil_id": 610,
+  "district_id": 4
+ },
+ {
+  "id": 628,
+  "bil_id": 611,
+  "district_id": 2
+ },
+ {
+  "id": 629,
+  "bil_id": 612,
+  "district_id": 54
+ },
+ {
+  "id": 630,
+  "bil_id": 613,
+  "district_id": 2
+ },
+ {
+  "id": 631,
+  "bil_id": 614,
+  "district_id": 2
+ },
+ {
+  "id": 632,
+  "bil_id": 615,
+  "district_id": 53
+ },
+ {
+  "id": 633,
+  "bil_id": 616,
+  "district_id": 13
+ },
+ {
+  "id": 634,
+  "bil_id": 617,
+  "district_id": 9
+ },
+ {
+  "id": 635,
+  "bil_id": 618,
+  "district_id": 59
+ },
+ {
+  "id": 636,
+  "bil_id": 619,
+  "district_id": 34
+ },
+ {
+  "id": 637,
+  "bil_id": 620,
+  "district_id": 50
+ },
+ {
+  "id": 638,
+  "bil_id": 621,
+  "district_id": 52
+ },
+ {
+  "id": 639,
+  "bil_id": 622,
+  "district_id": 48
+ },
+ {
+  "id": 640,
+  "bil_id": 623,
+  "district_id": 9
+ },
+ {
+  "id": 641,
+  "bil_id": 624,
+  "district_id": 59
+ },
+ {
+  "id": 642,
+  "bil_id": 625,
+  "district_id": 6
+ },
+ {
+  "id": 643,
+  "bil_id": 626,
+  "district_id": 6
+ },
+ {
+  "id": 644,
+  "bil_id": 627,
+  "district_id": 2
+ },
+ {
+  "id": 645,
+  "bil_id": 628,
+  "district_id": 6
+ },
+ {
+  "id": 646,
+  "bil_id": 629,
+  "district_id": 25
+ },
+ {
+  "id": 647,
+  "bil_id": 630,
+  "district_id": 35
+ },
+ {
+  "id": 648,
+  "bil_id": 631,
+  "district_id": 52
+ },
+ {
+  "id": 649,
+  "bil_id": 632,
+  "district_id": 37
+ },
+ {
+  "id": 650,
+  "bil_id": 633,
+  "district_id": 24
+ },
+ {
+  "id": 651,
+  "bil_id": 634,
+  "district_id": 46
+ },
+ {
+  "id": 652,
+  "bil_id": 635,
+  "district_id": 13
+ },
+ {
+  "id": 653,
+  "bil_id": 636,
+  "district_id": 30
+ },
+ {
+  "id": 654,
+  "bil_id": 637,
+  "district_id": 40
+ },
+ {
+  "id": 655,
+  "bil_id": 638,
+  "district_id": 2
+ },
+ {
+  "id": 656,
+  "bil_id": 639,
+  "district_id": 35
+ },
+ {
+  "id": 657,
+  "bil_id": 640,
+  "district_id": 46
+ },
+ {
+  "id": 658,
+  "bil_id": 641,
+  "district_id": 34
+ },
+ {
+  "id": 659,
+  "bil_id": 641,
+  "district_id": 35
+ },
+ {
+  "id": 660,
+  "bil_id": 642,
+  "district_id": 48
+ },
+ {
+  "id": 661,
+  "bil_id": 643,
+  "district_id": 50
+ },
+ {
+  "id": 662,
+  "bil_id": 644,
+  "district_id": 58
+ },
+ {
+  "id": 663,
+  "bil_id": 645,
+  "district_id": 4
+ },
+ {
+  "id": 664,
+  "bil_id": 646,
+  "district_id": 59
+ },
+ {
+  "id": 665,
+  "bil_id": 647,
+  "district_id": 3
+ },
+ {
+  "id": 666,
+  "bil_id": 648,
+  "district_id": 6
+ },
+ {
+  "id": 667,
+  "bil_id": 649,
+  "district_id": 50
+ },
+ {
+  "id": 668,
+  "bil_id": 650,
+  "district_id": 35
+ },
+ {
+  "id": 669,
+  "bil_id": 651,
+  "district_id": 47
+ },
+ {
+  "id": 670,
+  "bil_id": 652,
+  "district_id": 8
+ },
+ {
+  "id": 671,
+  "bil_id": 652,
+  "district_id": 58
+ },
+ {
+  "id": 672,
+  "bil_id": 653,
+  "district_id": 25
+ },
+ {
+  "id": 673,
+  "bil_id": 654,
+  "district_id": 34
+ },
+ {
+  "id": 674,
+  "bil_id": 655,
+  "district_id": 59
+ },
+ {
+  "id": 675,
+  "bil_id": 656,
+  "district_id": 9
+ },
+ {
+  "id": 676,
+  "bil_id": 657,
+  "district_id": 59
+ },
+ {
+  "id": 677,
+  "bil_id": 658,
+  "district_id": 2
+ },
+ {
+  "id": 678,
+  "bil_id": 659,
+  "district_id": 56
+ },
+ {
+  "id": 679,
+  "bil_id": 660,
+  "district_id": 7
+ },
+ {
+  "id": 680,
+  "bil_id": 661,
+  "district_id": 7
+ },
+ {
+  "id": 681,
+  "bil_id": 662,
+  "district_id": 6
+ },
+ {
+  "id": 682,
+  "bil_id": 663,
+  "district_id": 17
+ },
+ {
+  "id": 683,
+  "bil_id": 664,
+  "district_id": 25
+ },
+ {
+  "id": 684,
+  "bil_id": 665,
+  "district_id": 46
+ },
+ {
+  "id": 685,
+  "bil_id": 666,
+  "district_id": 50
+ },
+ {
+  "id": 686,
+  "bil_id": 667,
+  "district_id": 51
+ },
+ {
+  "id": 687,
+  "bil_id": 668,
+  "district_id": 52
+ },
+ {
+  "id": 688,
+  "bil_id": 669,
+  "district_id": 54
+ },
+ {
+  "id": 689,
+  "bil_id": 670,
+  "district_id": 2
+ },
+ {
+  "id": 690,
+  "bil_id": 671,
+  "district_id": 13
+ },
+ {
+  "id": 691,
+  "bil_id": 672,
+  "district_id": 14
+ },
+ {
+  "id": 692,
+  "bil_id": 673,
+  "district_id": 59
+ },
+ {
+  "id": 693,
+  "bil_id": 674,
+  "district_id": 7
+ },
+ {
+  "id": 694,
+  "bil_id": 675,
+  "district_id": 59
+ },
+ {
+  "id": 695,
+  "bil_id": 676,
+  "district_id": 13
+ },
+ {
+  "id": 696,
+  "bil_id": 677,
+  "district_id": 25
+ },
+ {
+  "id": 697,
+  "bil_id": 678,
+  "district_id": 4
+ },
+ {
+  "id": 698,
+  "bil_id": 679,
+  "district_id": 52
+ },
+ {
+  "id": 699,
+  "bil_id": 680,
+  "district_id": 9
+ },
+ {
+  "id": 700,
+  "bil_id": 681,
+  "district_id": 16
+ },
+ {
+  "id": 701,
+  "bil_id": 682,
+  "district_id": 17
+ },
+ {
+  "id": 702,
+  "bil_id": 683,
+  "district_id": 13
+ },
+ {
+  "id": 703,
+  "bil_id": 684,
+  "district_id": 25
+ },
+ {
+  "id": 704,
+  "bil_id": 685,
+  "district_id": 52
+ },
+ {
+  "id": 705,
+  "bil_id": 686,
+  "district_id": 51
+ },
+ {
+  "id": 706,
+  "bil_id": 687,
+  "district_id": 50
+ },
+ {
+  "id": 707,
+  "bil_id": 688,
+  "district_id": 9
+ },
+ {
+  "id": 708,
+  "bil_id": 689,
+  "district_id": 9
+ },
+ {
+  "id": 709,
+  "bil_id": 690,
+  "district_id": 6
+ },
+ {
+  "id": 710,
+  "bil_id": 691,
+  "district_id": 6
+ },
+ {
+  "id": 711,
+  "bil_id": 692,
+  "district_id": 51
+ },
+ {
+  "id": 712,
+  "bil_id": 693,
+  "district_id": 52
+ },
+ {
+  "id": 713,
+  "bil_id": 694,
+  "district_id": 25
+ },
+ {
+  "id": 714,
+  "bil_id": 695,
+  "district_id": 52
+ },
+ {
+  "id": 715,
+  "bil_id": 696,
+  "district_id": 50
+ },
+ {
+  "id": 716,
+  "bil_id": 697,
+  "district_id": 6
+ },
+ {
+  "id": 717,
+  "bil_id": 698,
+  "district_id": 19
+ },
+ {
+  "id": 718,
+  "bil_id": 699,
+  "district_id": 40
+ },
+ {
+  "id": 719,
+  "bil_id": 700,
+  "district_id": 50
+ },
+ {
+  "id": 720,
+  "bil_id": 701,
+  "district_id": 51
+ },
+ {
+  "id": 721,
+  "bil_id": 702,
+  "district_id": 52
+ },
+ {
+  "id": 722,
+  "bil_id": 703,
+  "district_id": 53
+ },
+ {
+  "id": 723,
+  "bil_id": 704,
+  "district_id": 59
+ },
+ {
+  "id": 724,
+  "bil_id": 705,
+  "district_id": 52
+ },
+ {
+  "id": 725,
+  "bil_id": 706,
+  "district_id": 50
+ },
+ {
+  "id": 726,
+  "bil_id": 707,
+  "district_id": 19
+ },
+ {
+  "id": 727,
+  "bil_id": 708,
+  "district_id": 25
+ },
+ {
+  "id": 728,
+  "bil_id": 709,
+  "district_id": 50
+ },
+ {
+  "id": 729,
+  "bil_id": 710,
+  "district_id": 51
+ },
+ {
+  "id": 730,
+  "bil_id": 711,
+  "district_id": 52
+ },
+ {
+  "id": 731,
+  "bil_id": 712,
+  "district_id": 54
+ },
+ {
+  "id": 732,
+  "bil_id": 713,
+  "district_id": 2
+ },
+ {
+  "id": 733,
+  "bil_id": 714,
+  "district_id": 48
+ },
+ {
+  "id": 734,
+  "bil_id": 715,
+  "district_id": 51
+ },
+ {
+  "id": 735,
+  "bil_id": 716,
+  "district_id": 25
+ },
+ {
+  "id": 736,
+  "bil_id": 717,
+  "district_id": 52
+ },
+ {
+  "id": 737,
+  "bil_id": 718,
+  "district_id": 6
+ },
+ {
+  "id": 738,
+  "bil_id": 719,
+  "district_id": 9
+ },
+ {
+  "id": 739,
+  "bil_id": 720,
+  "district_id": 56
+ },
+ {
+  "id": 740,
+  "bil_id": 721,
+  "district_id": 52
+ },
+ {
+  "id": 741,
+  "bil_id": 721,
+  "district_id": 59
+ },
+ {
+  "id": 742,
+  "bil_id": 722,
+  "district_id": 2
+ },
+ {
+  "id": 743,
+  "bil_id": 723,
+  "district_id": 19
+ },
+ {
+  "id": 744,
+  "bil_id": 724,
+  "district_id": 2
+ },
+ {
+  "id": 745,
+  "bil_id": 725,
+  "district_id": 9
+ },
+ {
+  "id": 746,
+  "bil_id": 726,
+  "district_id": 8
+ },
+ {
+  "id": 747,
+  "bil_id": 727,
+  "district_id": 52
+ },
+ {
+  "id": 748,
+  "bil_id": 728,
+  "district_id": 51
+ },
+ {
+  "id": 749,
+  "bil_id": 729,
+  "district_id": 56
+ },
+ {
+  "id": 750,
+  "bil_id": 730,
+  "district_id": 5
+ },
+ {
+  "id": 751,
+  "bil_id": 731,
+  "district_id": 59
+ },
+ {
+  "id": 752,
+  "bil_id": 732,
+  "district_id": 52
+ },
+ {
+  "id": 753,
+  "bil_id": 733,
+  "district_id": 60
+ },
+ {
+  "id": 754,
+  "bil_id": 734,
+  "district_id": 6
+ },
+ {
+  "id": 755,
+  "bil_id": 735,
+  "district_id": 6
+ },
+ {
+  "id": 756,
+  "bil_id": 736,
+  "district_id": 53
+ },
+ {
+  "id": 757,
+  "bil_id": 737,
+  "district_id": 52
+ },
+ {
+  "id": 758,
+  "bil_id": 738,
+  "district_id": 34
+ },
+ {
+  "id": 759,
+  "bil_id": 739,
+  "district_id": 25
+ },
+ {
+  "id": 760,
+  "bil_id": 739,
+  "district_id": 50
+ },
+ {
+  "id": 761,
+  "bil_id": 740,
+  "district_id": 51
+ },
+ {
+  "id": 762,
+  "bil_id": 741,
+  "district_id": 25
+ },
+ {
+  "id": 763,
+  "bil_id": 742,
+  "district_id": 52
+ },
+ {
+  "id": 764,
+  "bil_id": 743,
+  "district_id": 52
+ },
+ {
+  "id": 765,
+  "bil_id": 744,
+  "district_id": 50
+ },
+ {
+  "id": 766,
+  "bil_id": 745,
+  "district_id": 25
+ },
+ {
+  "id": 767,
+  "bil_id": 746,
+  "district_id": 25
+ },
+ {
+  "id": 768,
+  "bil_id": 747,
+  "district_id": 52
+ },
+ {
+  "id": 769,
+  "bil_id": 748,
+  "district_id": 9
+ },
+ {
+  "id": 770,
+  "bil_id": 749,
+  "district_id": 9
+ },
+ {
+  "id": 771,
+  "bil_id": 750,
+  "district_id": 52
+ },
+ {
+  "id": 772,
+  "bil_id": 751,
+  "district_id": 6
+ },
+ {
+  "id": 773,
+  "bil_id": 752,
+  "district_id": 52
+ },
+ {
+  "id": 774,
+  "bil_id": 753,
+  "district_id": 52
+ },
+ {
+  "id": 775,
+  "bil_id": 754,
+  "district_id": 52
+ },
+ {
+  "id": 776,
+  "bil_id": 755,
+  "district_id": 50
+ },
+ {
+  "id": 777,
+  "bil_id": 756,
+  "district_id": 9
+ },
+ {
+  "id": 778,
+  "bil_id": 757,
+  "district_id": 9
+ },
+ {
+  "id": 779,
+  "bil_id": 758,
+  "district_id": 59
+ },
+ {
+  "id": 780,
+  "bil_id": 759,
+  "district_id": 50
+ },
+ {
+  "id": 781,
+  "bil_id": 760,
+  "district_id": 25
+ },
+ {
+  "id": 782,
+  "bil_id": 761,
+  "district_id": 48
+ },
+ {
+  "id": 783,
+  "bil_id": 762,
+  "district_id": 27
+ },
+ {
+  "id": 784,
+  "bil_id": 763,
+  "district_id": 17
+ },
+ {
+  "id": 785,
+  "bil_id": 764,
+  "district_id": 60
+ },
+ {
+  "id": 786,
+  "bil_id": 765,
+  "district_id": 52
+ },
+ {
+  "id": 787,
+  "bil_id": 766,
+  "district_id": 25
+ },
+ {
+  "id": 788,
+  "bil_id": 767,
+  "district_id": 37
+ },
+ {
+  "id": 789,
+  "bil_id": 768,
+  "district_id": 2
+ },
+ {
+  "id": 790,
+  "bil_id": 769,
+  "district_id": 51
+ },
+ {
+  "id": 791,
+  "bil_id": 770,
+  "district_id": 25
+ },
+ {
+  "id": 792,
+  "bil_id": 771,
+  "district_id": 5
+ },
+ {
+  "id": 793,
+  "bil_id": 772,
+  "district_id": 2
+ },
+ {
+  "id": 794,
+  "bil_id": 773,
+  "district_id": 2
+ },
+ {
+  "id": 795,
+  "bil_id": 774,
+  "district_id": 59
+ },
+ {
+  "id": 796,
+  "bil_id": 775,
+  "district_id": 53
+ },
+ {
+  "id": 797,
+  "bil_id": 776,
+  "district_id": 9
+ },
+ {
+  "id": 798,
+  "bil_id": 777,
+  "district_id": 59
+ },
+ {
+  "id": 799,
+  "bil_id": 778,
+  "district_id": 50
+ },
+ {
+  "id": 800,
+  "bil_id": 779,
+  "district_id": 52
+ },
+ {
+  "id": 801,
+  "bil_id": 780,
+  "district_id": 30
+ },
+ {
+  "id": 802,
+  "bil_id": 781,
+  "district_id": 59
+ },
+ {
+  "id": 803,
+  "bil_id": 782,
+  "district_id": 19
+ },
+ {
+  "id": 804,
+  "bil_id": 783,
+  "district_id": 19
+ },
+ {
+  "id": 805,
+  "bil_id": 784,
+  "district_id": 52
+ },
+ {
+  "id": 806,
+  "bil_id": 785,
+  "district_id": 2
+ },
+ {
+  "id": 807,
+  "bil_id": 786,
+  "district_id": 7
+ },
+ {
+  "id": 808,
+  "bil_id": 787,
+  "district_id": 50
+ },
+ {
+  "id": 809,
+  "bil_id": 788,
+  "district_id": 31
+ },
+ {
+  "id": 810,
+  "bil_id": 789,
+  "district_id": 35
+ },
+ {
+  "id": 811,
+  "bil_id": 790,
+  "district_id": 8
+ },
+ {
+  "id": 812,
+  "bil_id": 791,
+  "district_id": 52
+ },
+ {
+  "id": 813,
+  "bil_id": 792,
+  "district_id": 8
+ },
+ {
+  "id": 814,
+  "bil_id": 793,
+  "district_id": 53
+ },
+ {
+  "id": 815,
+  "bil_id": 794,
+  "district_id": 9
+ },
+ {
+  "id": 816,
+  "bil_id": 795,
+  "district_id": 50
+ },
+ {
+  "id": 817,
+  "bil_id": 795,
+  "district_id": 52
+ },
+ {
+  "id": 818,
+  "bil_id": 796,
+  "district_id": 48
+ },
+ {
+  "id": 819,
+  "bil_id": 797,
+  "district_id": 25
+ },
+ {
+  "id": 820,
+  "bil_id": 798,
+  "district_id": 53
+ },
+ {
+  "id": 821,
+  "bil_id": 799,
+  "district_id": 25
+ },
+ {
+  "id": 822,
+  "bil_id": 800,
+  "district_id": 46
+ },
+ {
+  "id": 823,
+  "bil_id": 801,
+  "district_id": 34
+ },
+ {
+  "id": 824,
+  "bil_id": 802,
+  "district_id": 56
+ },
+ {
+  "id": 825,
+  "bil_id": 803,
+  "district_id": 59
+ },
+ {
+  "id": 826,
+  "bil_id": 804,
+  "district_id": 8
+ },
+ {
+  "id": 827,
+  "bil_id": 805,
+  "district_id": 52
+ },
+ {
+  "id": 828,
+  "bil_id": 806,
+  "district_id": 52
+ },
+ {
+  "id": 829,
+  "bil_id": 807,
+  "district_id": 17
+ },
+ {
+  "id": 830,
+  "bil_id": 808,
+  "district_id": 53
+ },
+ {
+  "id": 831,
+  "bil_id": 809,
+  "district_id": 6
+ },
+ {
+  "id": 832,
+  "bil_id": 810,
+  "district_id": 52
+ },
+ {
+  "id": 833,
+  "bil_id": 811,
+  "district_id": 2
+ },
+ {
+  "id": 834,
+  "bil_id": 812,
+  "district_id": 25
+ },
+ {
+  "id": 835,
+  "bil_id": 813,
+  "district_id": 59
+ },
+ {
+  "id": 836,
+  "bil_id": 814,
+  "district_id": 52
+ },
+ {
+  "id": 837,
+  "bil_id": 815,
+  "district_id": 2
+ },
+ {
+  "id": 838,
+  "bil_id": 816,
+  "district_id": 6
+ },
+ {
+  "id": 839,
+  "bil_id": 817,
+  "district_id": 6
+ },
+ {
+  "id": 840,
+  "bil_id": 818,
+  "district_id": 25
+ },
+ {
+  "id": 841,
+  "bil_id": 819,
+  "district_id": 57
+ },
+ {
+  "id": 842,
+  "bil_id": 820,
+  "district_id": 59
+ },
+ {
+  "id": 843,
+  "bil_id": 821,
+  "district_id": 7
+ },
+ {
+  "id": 844,
+  "bil_id": 822,
+  "district_id": 25
+ },
+ {
+  "id": 845,
+  "bil_id": 822,
+  "district_id": 59
+ },
+ {
+  "id": 846,
+  "bil_id": 823,
+  "district_id": 52
+ },
+ {
+  "id": 847,
+  "bil_id": 824,
+  "district_id": 59
+ },
+ {
+  "id": 848,
+  "bil_id": 825,
+  "district_id": 25
+ },
+ {
+  "id": 849,
+  "bil_id": 826,
+  "district_id": 2
+ },
+ {
+  "id": 850,
+  "bil_id": 827,
+  "district_id": 52
+ },
+ {
+  "id": 851,
+  "bil_id": 828,
+  "district_id": 48
+ },
+ {
+  "id": 852,
+  "bil_id": 829,
+  "district_id": 56
+ },
+ {
+  "id": 853,
+  "bil_id": 830,
+  "district_id": 54
+ },
+ {
+  "id": 854,
+  "bil_id": 831,
+  "district_id": 58
+ },
+ {
+  "id": 855,
+  "bil_id": 832,
+  "district_id": 51
+ },
+ {
+  "id": 856,
+  "bil_id": 833,
+  "district_id": 9
+ },
+ {
+  "id": 857,
+  "bil_id": 834,
+  "district_id": 9
+ },
+ {
+  "id": 858,
+  "bil_id": 835,
+  "district_id": 9
+ },
+ {
+  "id": 859,
+  "bil_id": 836,
+  "district_id": 34
+ },
+ {
+  "id": 860,
+  "bil_id": 837,
+  "district_id": 52
+ },
+ {
+  "id": 861,
+  "bil_id": 838,
+  "district_id": 23
+ },
+ {
+  "id": 862,
+  "bil_id": 839,
+  "district_id": 5
+ },
+ {
+  "id": 863,
+  "bil_id": 839,
+  "district_id": 39
+ },
+ {
+  "id": 864,
+  "bil_id": 840,
+  "district_id": 54
+ },
+ {
+  "id": 865,
+  "bil_id": 841,
+  "district_id": 53
+ },
+ {
+  "id": 866,
+  "bil_id": 842,
+  "district_id": 8
+ },
+ {
+  "id": 867,
+  "bil_id": 843,
+  "district_id": 48
+ },
+ {
+  "id": 868,
+  "bil_id": 844,
+  "district_id": 54
+ },
+ {
+  "id": 869,
+  "bil_id": 845,
+  "district_id": 6
+ },
+ {
+  "id": 870,
+  "bil_id": 846,
+  "district_id": 13
+ },
+ {
+  "id": 871,
+  "bil_id": 847,
+  "district_id": 50
+ },
+ {
+  "id": 872,
+  "bil_id": 848,
+  "district_id": 23
+ },
+ {
+  "id": 873,
+  "bil_id": 849,
+  "district_id": 48
+ },
+ {
+  "id": 874,
+  "bil_id": 850,
+  "district_id": 49
+ },
+ {
+  "id": 875,
+  "bil_id": 851,
+  "district_id": 40
+ },
+ {
+  "id": 876,
+  "bil_id": 852,
+  "district_id": 23
+ },
+ {
+  "id": 877,
+  "bil_id": 853,
+  "district_id": 25
+ },
+ {
+  "id": 878,
+  "bil_id": 853,
+  "district_id": 50
+ },
+ {
+  "id": 879,
+  "bil_id": 854,
+  "district_id": 52
+ },
+ {
+  "id": 880,
+  "bil_id": 855,
+  "district_id": 14
+ },
+ {
+  "id": 881,
+  "bil_id": 856,
+  "district_id": 52
+ },
+ {
+  "id": 882,
+  "bil_id": 857,
+  "district_id": 58
+ },
+ {
+  "id": 883,
+  "bil_id": 858,
+  "district_id": 30
+ },
+ {
+  "id": 884,
+  "bil_id": 859,
+  "district_id": 9
+ },
+ {
+  "id": 885,
+  "bil_id": 860,
+  "district_id": 9
+ },
+ {
+  "id": 886,
+  "bil_id": 861,
+  "district_id": 53
+ },
+ {
+  "id": 887,
+  "bil_id": 862,
+  "district_id": 56
+ },
+ {
+  "id": 888,
+  "bil_id": 863,
+  "district_id": 25
+ },
+ {
+  "id": 889,
+  "bil_id": 864,
+  "district_id": 52
+ },
+ {
+  "id": 890,
+  "bil_id": 865,
+  "district_id": 50
+ },
+ {
+  "id": 891,
+  "bil_id": 866,
+  "district_id": 34
+ },
+ {
+  "id": 892,
+  "bil_id": 866,
+  "district_id": 37
+ },
+ {
+  "id": 893,
+  "bil_id": 867,
+  "district_id": 6
+ },
+ {
+  "id": 894,
+  "bil_id": 868,
+  "district_id": 35
+ },
+ {
+  "id": 895,
+  "bil_id": 869,
+  "district_id": 6
+ },
+ {
+  "id": 896,
+  "bil_id": 870,
+  "district_id": 8
+ },
+ {
+  "id": 897,
+  "bil_id": 871,
+  "district_id": 25
+ },
+ {
+  "id": 898,
+  "bil_id": 872,
+  "district_id": 59
+ },
+ {
+  "id": 899,
+  "bil_id": 873,
+  "district_id": 50
+ },
+ {
+  "id": 900,
+  "bil_id": 874,
+  "district_id": 19
+ },
+ {
+  "id": 901,
+  "bil_id": 875,
+  "district_id": 55
+ },
+ {
+  "id": 902,
+  "bil_id": 876,
+  "district_id": 25
+ },
+ {
+  "id": 903,
+  "bil_id": 877,
+  "district_id": 54
+ },
+ {
+  "id": 904,
+  "bil_id": 878,
+  "district_id": 9
+ },
+ {
+  "id": 905,
+  "bil_id": 879,
+  "district_id": 9
+ },
+ {
+  "id": 906,
+  "bil_id": 880,
+  "district_id": 52
+ },
+ {
+  "id": 907,
+  "bil_id": 881,
+  "district_id": 51
+ },
+ {
+  "id": 908,
+  "bil_id": 882,
+  "district_id": 17
+ },
+ {
+  "id": 909,
+  "bil_id": 883,
+  "district_id": 17
+ },
+ {
+  "id": 910,
+  "bil_id": 884,
+  "district_id": 9
+ },
+ {
+  "id": 911,
+  "bil_id": 885,
+  "district_id": 52
+ },
+ {
+  "id": 912,
+  "bil_id": 886,
+  "district_id": 59
+ },
+ {
+  "id": 913,
+  "bil_id": 887,
+  "district_id": 60
+ },
+ {
+  "id": 914,
+  "bil_id": 888,
+  "district_id": 59
+ },
+ {
+  "id": 915,
+  "bil_id": 889,
+  "district_id": 25
+ },
+ {
+  "id": 916,
+  "bil_id": 890,
+  "district_id": 6
+ },
+ {
+  "id": 917,
+  "bil_id": 891,
+  "district_id": 50
+ },
+ {
+  "id": 918,
+  "bil_id": 892,
+  "district_id": 52
+ },
+ {
+  "id": 919,
+  "bil_id": 893,
+  "district_id": 54
+ },
+ {
+  "id": 920,
+  "bil_id": 894,
+  "district_id": 9
+ },
+ {
+  "id": 921,
+  "bil_id": 895,
+  "district_id": 59
+ },
+ {
+  "id": 922,
+  "bil_id": 896,
+  "district_id": 6
+ },
+ {
+  "id": 923,
+  "bil_id": 897,
+  "district_id": 6
+ },
+ {
+  "id": 924,
+  "bil_id": 898,
+  "district_id": 9
+ },
+ {
+  "id": 925,
+  "bil_id": 899,
+  "district_id": 17
+ },
+ {
+  "id": 926,
+  "bil_id": 900,
+  "district_id": 19
+ },
+ {
+  "id": 927,
+  "bil_id": 901,
+  "district_id": 25
+ },
+ {
+  "id": 928,
+  "bil_id": 902,
+  "district_id": 59
+ },
+ {
+  "id": 929,
+  "bil_id": 903,
+  "district_id": 59
+ },
+ {
+  "id": 930,
+  "bil_id": 904,
+  "district_id": 59
+ },
+ {
+  "id": 931,
+  "bil_id": 905,
+  "district_id": 25
+ },
+ {
+  "id": 932,
+  "bil_id": 906,
+  "district_id": 8
+ },
+ {
+  "id": 933,
+  "bil_id": 907,
+  "district_id": 31
+ },
+ {
+  "id": 934,
+  "bil_id": 908,
+  "district_id": 2
+ },
+ {
+  "id": 935,
+  "bil_id": 909,
+  "district_id": 52
+ },
+ {
+  "id": 936,
+  "bil_id": 910,
+  "district_id": 3
+ },
+ {
+  "id": 937,
+  "bil_id": 911,
+  "district_id": 17
+ },
+ {
+  "id": 938,
+  "bil_id": 912,
+  "district_id": 50
+ },
+ {
+  "id": 939,
+  "bil_id": 913,
+  "district_id": 52
+ },
+ {
+  "id": 940,
+  "bil_id": 914,
+  "district_id": 6
+ },
+ {
+  "id": 941,
+  "bil_id": 915,
+  "district_id": 50
+ },
+ {
+  "id": 942,
+  "bil_id": 916,
+  "district_id": 9
+ },
+ {
+  "id": 943,
+  "bil_id": 917,
+  "district_id": 37
+ },
+ {
+  "id": 944,
+  "bil_id": 918,
+  "district_id": 46
+ },
+ {
+  "id": 945,
+  "bil_id": 919,
+  "district_id": 48
+ },
+ {
+  "id": 946,
+  "bil_id": 920,
+  "district_id": 53
+ },
+ {
+  "id": 947,
+  "bil_id": 921,
+  "district_id": 50
+ },
+ {
+  "id": 948,
+  "bil_id": 922,
+  "district_id": 52
+ },
+ {
+  "id": 949,
+  "bil_id": 922,
+  "district_id": 59
+ },
+ {
+  "id": 950,
+  "bil_id": 923,
+  "district_id": 52
+ },
+ {
+  "id": 951,
+  "bil_id": 923,
+  "district_id": 59
+ },
+ {
+  "id": 952,
+  "bil_id": 924,
+  "district_id": 52
+ },
+ {
+  "id": 953,
+  "bil_id": 925,
+  "district_id": 59
+ },
+ {
+  "id": 954,
+  "bil_id": 926,
+  "district_id": 54
+ },
+ {
+  "id": 955,
+  "bil_id": 927,
+  "district_id": 59
+ },
+ {
+  "id": 956,
+  "bil_id": 928,
+  "district_id": 6
+ },
+ {
+  "id": 957,
+  "bil_id": 929,
+  "district_id": 59
+ },
+ {
+  "id": 958,
+  "bil_id": 930,
+  "district_id": 59
+ },
+ {
+  "id": 959,
+  "bil_id": 931,
+  "district_id": 52
+ },
+ {
+  "id": 960,
+  "bil_id": 932,
+  "district_id": 9
+ },
+ {
+  "id": 961,
+  "bil_id": 933,
+  "district_id": 7
+ },
+ {
+  "id": 962,
+  "bil_id": 934,
+  "district_id": 9
+ },
+ {
+  "id": 963,
+  "bil_id": 935,
+  "district_id": 9
+ },
+ {
+  "id": 964,
+  "bil_id": 936,
+  "district_id": 6
+ },
+ {
+  "id": 965,
+  "bil_id": 937,
+  "district_id": 52
+ },
+ {
+  "id": 966,
+  "bil_id": 938,
+  "district_id": 60
+ },
+ {
+  "id": 967,
+  "bil_id": 939,
+  "district_id": 25
+ },
+ {
+  "id": 968,
+  "bil_id": 940,
+  "district_id": 35
+ },
+ {
+  "id": 969,
+  "bil_id": 941,
+  "district_id": 7
+ },
+ {
+  "id": 970,
+  "bil_id": 942,
+  "district_id": 52
+ },
+ {
+  "id": 971,
+  "bil_id": 943,
+  "district_id": 11
+ },
+ {
+  "id": 972,
+  "bil_id": 944,
+  "district_id": 47
+ },
+ {
+  "id": 973,
+  "bil_id": 945,
+  "district_id": 6
+ },
+ {
+  "id": 974,
+  "bil_id": 946,
+  "district_id": 6
+ },
+ {
+  "id": 975,
+  "bil_id": 947,
+  "district_id": 51
+ },
+ {
+  "id": 976,
+  "bil_id": 948,
+  "district_id": 25
+ },
+ {
+  "id": 977,
+  "bil_id": 949,
+  "district_id": 50
+ },
+ {
+  "id": 978,
+  "bil_id": 950,
+  "district_id": 52
+ },
+ {
+  "id": 979,
+  "bil_id": 951,
+  "district_id": 56
+ },
+ {
+  "id": 980,
+  "bil_id": 952,
+  "district_id": 59
+ },
+ {
+  "id": 981,
+  "bil_id": 953,
+  "district_id": 6
+ },
+ {
+  "id": 982,
+  "bil_id": 954,
+  "district_id": 25
+ },
+ {
+  "id": 983,
+  "bil_id": 955,
+  "district_id": 9
+ },
+ {
+  "id": 984,
+  "bil_id": 956,
+  "district_id": 54
+ },
+ {
+  "id": 985,
+  "bil_id": 957,
+  "district_id": 25
+ },
+ {
+  "id": 986,
+  "bil_id": 958,
+  "district_id": 6
+ },
+ {
+  "id": 987,
+  "bil_id": 959,
+  "district_id": 9
+ },
+ {
+  "id": 988,
+  "bil_id": 960,
+  "district_id": 25
+ },
+ {
+  "id": 989,
+  "bil_id": 961,
+  "district_id": 59
+ },
+ {
+  "id": 990,
+  "bil_id": 962,
+  "district_id": 46
+ },
+ {
+  "id": 991,
+  "bil_id": 963,
+  "district_id": 59
+ },
+ {
+  "id": 992,
+  "bil_id": 964,
+  "district_id": 6
+ },
+ {
+  "id": 993,
+  "bil_id": 965,
+  "district_id": 9
+ },
+ {
+  "id": 994,
+  "bil_id": 966,
+  "district_id": 17
+ },
+ {
+  "id": 995,
+  "bil_id": 967,
+  "district_id": 19
+ },
+ {
+  "id": 996,
+  "bil_id": 968,
+  "district_id": 40
+ },
+ {
+  "id": 997,
+  "bil_id": 969,
+  "district_id": 50
+ },
+ {
+  "id": 998,
+  "bil_id": 969,
+  "district_id": 52
+ },
+ {
+  "id": 999,
+  "bil_id": 970,
+  "district_id": 51
+ },
+ {
+  "id": 1000,
+  "bil_id": 971,
+  "district_id": 59
+ },
+ {
+  "id": 1001,
+  "bil_id": 972,
+  "district_id": 52
+ },
+ {
+  "id": 1002,
+  "bil_id": 973,
+  "district_id": 7
+ },
+ {
+  "id": 1003,
+  "bil_id": 974,
+  "district_id": 13
+ },
+ {
+  "id": 1004,
+  "bil_id": 975,
+  "district_id": 35
+ },
+ {
+  "id": 1005,
+  "bil_id": 976,
+  "district_id": 59
+ },
+ {
+  "id": 1006,
+  "bil_id": 977,
+  "district_id": 59
+ },
+ {
+  "id": 1007,
+  "bil_id": 978,
+  "district_id": 59
+ },
+ {
+  "id": 1008,
+  "bil_id": 979,
+  "district_id": 46
+ },
+ {
+  "id": 1009,
+  "bil_id": 980,
+  "district_id": 34
+ },
+ {
+  "id": 1010,
+  "bil_id": 981,
+  "district_id": 5
+ },
+ {
+  "id": 1011,
+  "bil_id": 982,
+  "district_id": 2
+ },
+ {
+  "id": 1012,
+  "bil_id": 983,
+  "district_id": 2
+ },
+ {
+  "id": 1013,
+  "bil_id": 984,
+  "district_id": 9
+ },
+ {
+  "id": 1014,
+  "bil_id": 985,
+  "district_id": 9
+ },
+ {
+  "id": 1015,
+  "bil_id": 986,
+  "district_id": 52
+ },
+ {
+  "id": 1016,
+  "bil_id": 987,
+  "district_id": 52
+ },
+ {
+  "id": 1017,
+  "bil_id": 988,
+  "district_id": 35
+ },
+ {
+  "id": 1018,
+  "bil_id": 989,
+  "district_id": 6
+ },
+ {
+  "id": 1019,
+  "bil_id": 990,
+  "district_id": 9
+ },
+ {
+  "id": 1020,
+  "bil_id": 991,
+  "district_id": 25
+ },
+ {
+  "id": 1021,
+  "bil_id": 992,
+  "district_id": 50
+ },
+ {
+  "id": 1022,
+  "bil_id": 993,
+  "district_id": 4
+ },
+ {
+  "id": 1023,
+  "bil_id": 994,
+  "district_id": 52
+ },
+ {
+  "id": 1024,
+  "bil_id": 995,
+  "district_id": 4
+ },
+ {
+  "id": 1025,
+  "bil_id": 996,
+  "district_id": 6
+ },
+ {
+  "id": 1026,
+  "bil_id": 997,
+  "district_id": 5
+ },
+ {
+  "id": 1027,
+  "bil_id": 997,
+  "district_id": 35
+ },
+ {
+  "id": 1028,
+  "bil_id": 998,
+  "district_id": 58
+ },
+ {
+  "id": 1029,
+  "bil_id": 999,
+  "district_id": 25
+ },
+ {
+  "id": 1030,
+  "bil_id": 1000,
+  "district_id": 60
+ },
+ {
+  "id": 1031,
+  "bil_id": 1001,
+  "district_id": 17
+ },
+ {
+  "id": 1032,
+  "bil_id": 1002,
+  "district_id": 59
+ },
+ {
+  "id": 1033,
+  "bil_id": 1003,
+  "district_id": 50
+ },
+ {
+  "id": 1034,
+  "bil_id": 1003,
+  "district_id": 52
+ },
+ {
+  "id": 1035,
+  "bil_id": 1004,
+  "district_id": 27
+ },
+ {
+  "id": 1036,
+  "bil_id": 1005,
+  "district_id": 46
+ },
+ {
+  "id": 1037,
+  "bil_id": 1006,
+  "district_id": 60
+ },
+ {
+  "id": 1038,
+  "bil_id": 1007,
+  "district_id": 2
+ },
+ {
+  "id": 1039,
+  "bil_id": 1008,
+  "district_id": 59
+ },
+ {
+  "id": 1040,
+  "bil_id": 1009,
+  "district_id": 6
+ },
+ {
+  "id": 1041,
+  "bil_id": 1010,
+  "district_id": 48
+ },
+ {
+  "id": 1042,
+  "bil_id": 1011,
+  "district_id": 23
+ },
+ {
+  "id": 1043,
+  "bil_id": 1012,
+  "district_id": 25
+ },
+ {
+  "id": 1044,
+  "bil_id": 1013,
+  "district_id": 25
+ },
+ {
+  "id": 1045,
+  "bil_id": 1014,
+  "district_id": 52
+ },
+ {
+  "id": 1046,
+  "bil_id": 1015,
+  "district_id": 6
+ },
+ {
+  "id": 1047,
+  "bil_id": 1016,
+  "district_id": 6
+ },
+ {
+  "id": 1048,
+  "bil_id": 1017,
+  "district_id": 9
+ },
+ {
+  "id": 1049,
+  "bil_id": 1018,
+  "district_id": 17
+ },
+ {
+  "id": 1050,
+  "bil_id": 1019,
+  "district_id": 52
+ },
+ {
+  "id": 1051,
+  "bil_id": 1020,
+  "district_id": 52
+ },
+ {
+  "id": 1052,
+  "bil_id": 1021,
+  "district_id": 53
+ },
+ {
+  "id": 1053,
+  "bil_id": 1022,
+  "district_id": 19
+ },
+ {
+  "id": 1054,
+  "bil_id": 1023,
+  "district_id": 60
+ },
+ {
+  "id": 1055,
+  "bil_id": 1024,
+  "district_id": 17
+ },
+ {
+  "id": 1056,
+  "bil_id": 1025,
+  "district_id": 19
+ },
+ {
+  "id": 1057,
+  "bil_id": 1026,
+  "district_id": 52
+ },
+ {
+  "id": 1058,
+  "bil_id": 1027,
+  "district_id": 59
+ },
+ {
+  "id": 1059,
+  "bil_id": 1028,
+  "district_id": 9
+ },
+ {
+  "id": 1060,
+  "bil_id": 1028,
+  "district_id": 59
+ },
+ {
+  "id": 1061,
+  "bil_id": 1029,
+  "district_id": 9
+ },
+ {
+  "id": 1062,
+  "bil_id": 1030,
+  "district_id": 51
+ },
+ {
+  "id": 1063,
+  "bil_id": 1031,
+  "district_id": 59
+ },
+ {
+  "id": 1064,
+  "bil_id": 1032,
+  "district_id": 2
+ },
+ {
+  "id": 1065,
+  "bil_id": 1033,
+  "district_id": 30
+ },
+ {
+  "id": 1066,
+  "bil_id": 1034,
+  "district_id": 59
+ },
+ {
+  "id": 1067,
+  "bil_id": 1035,
+  "district_id": 52
+ },
+ {
+  "id": 1068,
+  "bil_id": 1036,
+  "district_id": 25
+ },
+ {
+  "id": 1069,
+  "bil_id": 1037,
+  "district_id": 51
+ },
+ {
+  "id": 1070,
+  "bil_id": 1038,
+  "district_id": 6
+ },
+ {
+  "id": 1071,
+  "bil_id": 1039,
+  "district_id": 51
+ },
+ {
+  "id": 1072,
+  "bil_id": 1040,
+  "district_id": 6
+ },
+ {
+  "id": 1073,
+  "bil_id": 1041,
+  "district_id": 8
+ },
+ {
+  "id": 1074,
+  "bil_id": 1042,
+  "district_id": 17
+ },
+ {
+  "id": 1075,
+  "bil_id": 1043,
+  "district_id": 51
+ },
+ {
+  "id": 1076,
+  "bil_id": 1044,
+  "district_id": 59
+ },
+ {
+  "id": 1077,
+  "bil_id": 1045,
+  "district_id": 59
+ },
+ {
+  "id": 1078,
+  "bil_id": 1046,
+  "district_id": 52
+ },
+ {
+  "id": 1079,
+  "bil_id": 1047,
+  "district_id": 50
+ },
+ {
+  "id": 1080,
+  "bil_id": 1048,
+  "district_id": 51
+ },
+ {
+  "id": 1081,
+  "bil_id": 1049,
+  "district_id": 27
+ },
+ {
+  "id": 1082,
+  "bil_id": 1050,
+  "district_id": 51
+ },
+ {
+  "id": 1083,
+  "bil_id": 1051,
+  "district_id": 13
+ },
+ {
+  "id": 1084,
+  "bil_id": 1052,
+  "district_id": 52
+ },
+ {
+  "id": 1085,
+  "bil_id": 1053,
+  "district_id": 46
+ },
+ {
+  "id": 1086,
+  "bil_id": 1054,
+  "district_id": 17
+ },
+ {
+  "id": 1087,
+  "bil_id": 1055,
+  "district_id": 52
+ },
+ {
+  "id": 1088,
+  "bil_id": 1056,
+  "district_id": 60
+ },
+ {
+  "id": 1089,
+  "bil_id": 1057,
+  "district_id": 25
+ },
+ {
+  "id": 1090,
+  "bil_id": 1058,
+  "district_id": 9
+ },
+ {
+  "id": 1091,
+  "bil_id": 1059,
+  "district_id": 53
+ },
+ {
+  "id": 1092,
+  "bil_id": 1060,
+  "district_id": 60
+ },
+ {
+  "id": 1093,
+  "bil_id": 1061,
+  "district_id": 53
+ },
+ {
+  "id": 1094,
+  "bil_id": 1062,
+  "district_id": 53
+ },
+ {
+  "id": 1095,
+  "bil_id": 1063,
+  "district_id": 25
+ },
+ {
+  "id": 1096,
+  "bil_id": 1064,
+  "district_id": 13
+ },
+ {
+  "id": 1097,
+  "bil_id": 1065,
+  "district_id": 50
+ },
+ {
+  "id": 1098,
+  "bil_id": 1066,
+  "district_id": 6
+ },
+ {
+  "id": 1099,
+  "bil_id": 1067,
+  "district_id": 9
+ },
+ {
+  "id": 1100,
+  "bil_id": 1068,
+  "district_id": 34
+ },
+ {
+  "id": 1101,
+  "bil_id": 1069,
+  "district_id": 6
+ },
+ {
+  "id": 1102,
+  "bil_id": 1070,
+  "district_id": 51
+ },
+ {
+  "id": 1103,
+  "bil_id": 1071,
+  "district_id": 37
+ },
+ {
+  "id": 1104,
+  "bil_id": 1072,
+  "district_id": 50
+ },
+ {
+  "id": 1105,
+  "bil_id": 1073,
+  "district_id": 59
+ },
+ {
+  "id": 1106,
+  "bil_id": 1074,
+  "district_id": 5
+ },
+ {
+  "id": 1107,
+  "bil_id": 1075,
+  "district_id": 52
+ },
+ {
+  "id": 1108,
+  "bil_id": 1076,
+  "district_id": 40
+ },
+ {
+  "id": 1109,
+  "bil_id": 1077,
+  "district_id": 59
+ },
+ {
+  "id": 1110,
+  "bil_id": 1078,
+  "district_id": 16
+ },
+ {
+  "id": 1111,
+  "bil_id": 1079,
+  "district_id": 51
+ },
+ {
+  "id": 1112,
+  "bil_id": 1080,
+  "district_id": 25
+ },
+ {
+  "id": 1113,
+  "bil_id": 1081,
+  "district_id": 6
+ },
+ {
+  "id": 1114,
+  "bil_id": 1082,
+  "district_id": 52
+ },
+ {
+  "id": 1115,
+  "bil_id": 1083,
+  "district_id": 5
+ },
+ {
+  "id": 1116,
+  "bil_id": 1084,
+  "district_id": 52
+ },
+ {
+  "id": 1117,
+  "bil_id": 1085,
+  "district_id": 52
+ },
+ {
+  "id": 1118,
+  "bil_id": 1086,
+  "district_id": 52
+ },
+ {
+  "id": 1119,
+  "bil_id": 1087,
+  "district_id": 17
+ },
+ {
+  "id": 1120,
+  "bil_id": 1088,
+  "district_id": 52
+ },
+ {
+  "id": 1121,
+  "bil_id": 1089,
+  "district_id": 51
+ },
+ {
+  "id": 1122,
+  "bil_id": 1090,
+  "district_id": 56
+ },
+ {
+  "id": 1123,
+  "bil_id": 1091,
+  "district_id": 50
+ },
+ {
+  "id": 1124,
+  "bil_id": 1091,
+  "district_id": 52
+ },
+ {
+  "id": 1125,
+  "bil_id": 1092,
+  "district_id": 50
+ },
+ {
+  "id": 1126,
+  "bil_id": 1093,
+  "district_id": 2
+ },
+ {
+  "id": 1127,
+  "bil_id": 1094,
+  "district_id": 51
+ },
+ {
+  "id": 1128,
+  "bil_id": 1095,
+  "district_id": 39
+ },
+ {
+  "id": 1129,
+  "bil_id": 1096,
+  "district_id": 50
+ },
+ {
+  "id": 1130,
+  "bil_id": 1097,
+  "district_id": 51
+ },
+ {
+  "id": 1131,
+  "bil_id": 1098,
+  "district_id": 52
+ },
+ {
+  "id": 1132,
+  "bil_id": 1099,
+  "district_id": 17
+ },
+ {
+  "id": 1133,
+  "bil_id": 1100,
+  "district_id": 59
+ },
+ {
+  "id": 1134,
+  "bil_id": 1101,
+  "district_id": 59
+ },
+ {
+  "id": 1135,
+  "bil_id": 1102,
+  "district_id": 17
+ },
+ {
+  "id": 1136,
+  "bil_id": 1103,
+  "district_id": 13
+ },
+ {
+  "id": 1137,
+  "bil_id": 1104,
+  "district_id": 25
+ },
+ {
+  "id": 1138,
+  "bil_id": 1105,
+  "district_id": 52
+ },
+ {
+  "id": 1139,
+  "bil_id": 1106,
+  "district_id": 14
+ },
+ {
+  "id": 1140,
+  "bil_id": 1107,
+  "district_id": 14
+ },
+ {
+  "id": 1141,
+  "bil_id": 1108,
+  "district_id": 19
+ },
+ {
+  "id": 1142,
+  "bil_id": 1109,
+  "district_id": 52
+ },
+ {
+  "id": 1143,
+  "bil_id": 1110,
+  "district_id": 40
+ },
+ {
+  "id": 1144,
+  "bil_id": 1111,
+  "district_id": 50
+ },
+ {
+  "id": 1145,
+  "bil_id": 1112,
+  "district_id": 51
+ },
+ {
+  "id": 1146,
+  "bil_id": 1113,
+  "district_id": 17
+ },
+ {
+  "id": 1147,
+  "bil_id": 1114,
+  "district_id": 2
+ },
+ {
+  "id": 1148,
+  "bil_id": 1115,
+  "district_id": 14
+ },
+ {
+  "id": 1149,
+  "bil_id": 1116,
+  "district_id": 59
+ },
+ {
+  "id": 1150,
+  "bil_id": 1117,
+  "district_id": 54
+ },
+ {
+  "id": 1151,
+  "bil_id": 1118,
+  "district_id": 14
+ },
+ {
+  "id": 1152,
+  "bil_id": 1119,
+  "district_id": 52
+ },
+ {
+  "id": 1153,
+  "bil_id": 1120,
+  "district_id": 9
+ },
+ {
+  "id": 1154,
+  "bil_id": 1120,
+  "district_id": 59
+ },
+ {
+  "id": 1155,
+  "bil_id": 1121,
+  "district_id": 50
+ },
+ {
+  "id": 1156,
+  "bil_id": 1122,
+  "district_id": 52
+ },
+ {
+  "id": 1157,
+  "bil_id": 1123,
+  "district_id": 59
+ },
+ {
+  "id": 1158,
+  "bil_id": 1124,
+  "district_id": 25
+ },
+ {
+  "id": 1159,
+  "bil_id": 1125,
+  "district_id": 50
+ },
+ {
+  "id": 1160,
+  "bil_id": 1126,
+  "district_id": 2
+ },
+ {
+  "id": 1161,
+  "bil_id": 1127,
+  "district_id": 52
+ },
+ {
+  "id": 1162,
+  "bil_id": 1128,
+  "district_id": 13
+ },
+ {
+  "id": 1163,
+  "bil_id": 1129,
+  "district_id": 54
+ },
+ {
+  "id": 1164,
+  "bil_id": 1130,
+  "district_id": 25
+ },
+ {
+  "id": 1165,
+  "bil_id": 1131,
+  "district_id": 59
+ },
+ {
+  "id": 1166,
+  "bil_id": 1132,
+  "district_id": 48
+ },
+ {
+  "id": 1167,
+  "bil_id": 1133,
+  "district_id": 9
+ },
+ {
+  "id": 1168,
+  "bil_id": 1134,
+  "district_id": 36
+ },
+ {
+  "id": 1169,
+  "bil_id": 1135,
+  "district_id": 50
+ },
+ {
+  "id": 1170,
+  "bil_id": 1136,
+  "district_id": 25
+ },
+ {
+  "id": 1171,
+  "bil_id": 1137,
+  "district_id": 59
+ },
+ {
+  "id": 1172,
+  "bil_id": 1138,
+  "district_id": 58
+ },
+ {
+  "id": 1173,
+  "bil_id": 1139,
+  "district_id": 50
+ },
+ {
+  "id": 1174,
+  "bil_id": 1140,
+  "district_id": 53
+ },
+ {
+  "id": 1175,
+  "bil_id": 1141,
+  "district_id": 25
+ },
+ {
+  "id": 1176,
+  "bil_id": 1142,
+  "district_id": 6
+ },
+ {
+  "id": 1177,
+  "bil_id": 1143,
+  "district_id": 34
+ },
+ {
+  "id": 1178,
+  "bil_id": 1144,
+  "district_id": 16
+ },
+ {
+  "id": 1179,
+  "bil_id": 1145,
+  "district_id": 6
+ },
+ {
+  "id": 1180,
+  "bil_id": 1146,
+  "district_id": 25
+ },
+ {
+  "id": 1181,
+  "bil_id": 1147,
+  "district_id": 52
+ },
+ {
+  "id": 1182,
+  "bil_id": 1148,
+  "district_id": 25
+ },
+ {
+  "id": 1183,
+  "bil_id": 1149,
+  "district_id": 59
+ },
+ {
+  "id": 1184,
+  "bil_id": 1150,
+  "district_id": 25
+ },
+ {
+  "id": 1185,
+  "bil_id": 1151,
+  "district_id": 36
+ },
+ {
+  "id": 1186,
+  "bil_id": 1152,
+  "district_id": 52
+ },
+ {
+  "id": 1187,
+  "bil_id": 1153,
+  "district_id": 9
+ },
+ {
+  "id": 1188,
+  "bil_id": 1154,
+  "district_id": 13
+ },
+ {
+  "id": 1189,
+  "bil_id": 1155,
+  "district_id": 14
+ },
+ {
+  "id": 1190,
+  "bil_id": 1156,
+  "district_id": 17
+ },
+ {
+  "id": 1191,
+  "bil_id": 1157,
+  "district_id": 25
+ },
+ {
+  "id": 1192,
+  "bil_id": 1158,
+  "district_id": 31
+ },
+ {
+  "id": 1193,
+  "bil_id": 1159,
+  "district_id": 36
+ },
+ {
+  "id": 1194,
+  "bil_id": 1160,
+  "district_id": 53
+ },
+ {
+  "id": 1195,
+  "bil_id": 1161,
+  "district_id": 6
+ },
+ {
+  "id": 1196,
+  "bil_id": 1162,
+  "district_id": 50
+ },
+ {
+  "id": 1197,
+  "bil_id": 1163,
+  "district_id": 25
+ },
+ {
+  "id": 1198,
+  "bil_id": 1164,
+  "district_id": 13
+ },
+ {
+  "id": 1199,
+  "bil_id": 1165,
+  "district_id": 60
+ },
+ {
+  "id": 1200,
+  "bil_id": 1166,
+  "district_id": 13
+ },
+ {
+  "id": 1201,
+  "bil_id": 1167,
+  "district_id": 51
+ },
+ {
+  "id": 1202,
+  "bil_id": 1168,
+  "district_id": 59
+ },
+ {
+  "id": 1203,
+  "bil_id": 1169,
+  "district_id": 52
+ },
+ {
+  "id": 1204,
+  "bil_id": 1170,
+  "district_id": 25
+ },
+ {
+  "id": 1205,
+  "bil_id": 1171,
+  "district_id": 6
+ },
+ {
+  "id": 1206,
+  "bil_id": 1172,
+  "district_id": 52
+ },
+ {
+  "id": 1207,
+  "bil_id": 1173,
+  "district_id": 54
+ },
+ {
+  "id": 1208,
+  "bil_id": 1174,
+  "district_id": 30
+ },
+ {
+  "id": 1209,
+  "bil_id": 1175,
+  "district_id": 6
+ },
+ {
+  "id": 1210,
+  "bil_id": 1176,
+  "district_id": 6
+ },
+ {
+  "id": 1211,
+  "bil_id": 1177,
+  "district_id": 25
+ },
+ {
+  "id": 1212,
+  "bil_id": 1178,
+  "district_id": 59
+ },
+ {
+  "id": 1213,
+  "bil_id": 1179,
+  "district_id": 19
+ },
+ {
+  "id": 1214,
+  "bil_id": 1180,
+  "district_id": 6
+ },
+ {
+  "id": 1215,
+  "bil_id": 1181,
+  "district_id": 59
+ },
+ {
+  "id": 1216,
+  "bil_id": 1182,
+  "district_id": 6
+ },
+ {
+  "id": 1217,
+  "bil_id": 1182,
+  "district_id": 51
+ },
+ {
+  "id": 1218,
+  "bil_id": 1183,
+  "district_id": 14
+ },
+ {
+  "id": 1219,
+  "bil_id": 1184,
+  "district_id": 7
+ },
+ {
+  "id": 1220,
+  "bil_id": 1185,
+  "district_id": 2
+ },
+ {
+  "id": 1221,
+  "bil_id": 1186,
+  "district_id": 59
+ },
+ {
+  "id": 1222,
+  "bil_id": 1187,
+  "district_id": 6
+ },
+ {
+  "id": 1223,
+  "bil_id": 1188,
+  "district_id": 58
+ },
+ {
+  "id": 1224,
+  "bil_id": 1189,
+  "district_id": 48
+ },
+ {
+  "id": 1225,
+  "bil_id": 1190,
+  "district_id": 50
+ },
+ {
+  "id": 1226,
+  "bil_id": 1191,
+  "district_id": 59
+ },
+ {
+  "id": 1227,
+  "bil_id": 1192,
+  "district_id": 60
+ },
+ {
+  "id": 1228,
+  "bil_id": 1193,
+  "district_id": 51
+ },
+ {
+  "id": 1229,
+  "bil_id": 1194,
+  "district_id": 19
+ },
+ {
+  "id": 1230,
+  "bil_id": 1195,
+  "district_id": 50
+ },
+ {
+  "id": 1231,
+  "bil_id": 1196,
+  "district_id": 59
+ },
+ {
+  "id": 1232,
+  "bil_id": 1197,
+  "district_id": 13
+ },
+ {
+  "id": 1233,
+  "bil_id": 1198,
+  "district_id": 59
+ },
+ {
+  "id": 1234,
+  "bil_id": 1199,
+  "district_id": 9
+ },
+ {
+  "id": 1235,
+  "bil_id": 1200,
+  "district_id": 13
+ },
+ {
+  "id": 1236,
+  "bil_id": 1201,
+  "district_id": 39
+ },
+ {
+  "id": 1237,
+  "bil_id": 1202,
+  "district_id": 50
+ },
+ {
+  "id": 1238,
+  "bil_id": 1203,
+  "district_id": 52
+ },
+ {
+  "id": 1239,
+  "bil_id": 1204,
+  "district_id": 60
+ },
+ {
+  "id": 1240,
+  "bil_id": 1205,
+  "district_id": 25
+ },
+ {
+  "id": 1241,
+  "bil_id": 1206,
+  "district_id": 2
+ },
+ {
+  "id": 1242,
+  "bil_id": 1207,
+  "district_id": 50
+ },
+ {
+  "id": 1243,
+  "bil_id": 1208,
+  "district_id": 52
+ },
+ {
+  "id": 1244,
+  "bil_id": 1209,
+  "district_id": 59
+ },
+ {
+  "id": 1245,
+  "bil_id": 1210,
+  "district_id": 6
+ },
+ {
+  "id": 1246,
+  "bil_id": 1211,
+  "district_id": 59
+ },
+ {
+  "id": 1247,
+  "bil_id": 1212,
+  "district_id": 52
+ },
+ {
+  "id": 1248,
+  "bil_id": 1213,
+  "district_id": 9
+ },
+ {
+  "id": 1249,
+  "bil_id": 1214,
+  "district_id": 25
+ },
+ {
+  "id": 1250,
+  "bil_id": 1215,
+  "district_id": 9
+ },
+ {
+  "id": 1251,
+  "bil_id": 1216,
+  "district_id": 60
+ },
+ {
+  "id": 1252,
+  "bil_id": 1217,
+  "district_id": 59
+ },
+ {
+  "id": 1253,
+  "bil_id": 1218,
+  "district_id": 25
+ },
+ {
+  "id": 1254,
+  "bil_id": 1219,
+  "district_id": 47
+ },
+ {
+  "id": 1255,
+  "bil_id": 1220,
+  "district_id": 54
+ },
+ {
+  "id": 1256,
+  "bil_id": 1221,
+  "district_id": 5
+ },
+ {
+  "id": 1257,
+  "bil_id": 1222,
+  "district_id": 35
+ },
+ {
+  "id": 1258,
+  "bil_id": 1223,
+  "district_id": 52
+ },
+ {
+  "id": 1259,
+  "bil_id": 1223,
+  "district_id": 59
+ },
+ {
+  "id": 1260,
+  "bil_id": 1224,
+  "district_id": 40
+ },
+ {
+  "id": 1261,
+  "bil_id": 1225,
+  "district_id": 46
+ },
+ {
+  "id": 1262,
+  "bil_id": 1226,
+  "district_id": 6
+ },
+ {
+  "id": 1263,
+  "bil_id": 1227,
+  "district_id": 6
+ },
+ {
+  "id": 1264,
+  "bil_id": 1228,
+  "district_id": 52
+ },
+ {
+  "id": 1265,
+  "bil_id": 1229,
+  "district_id": 6
+ },
+ {
+  "id": 1266,
+  "bil_id": 1230,
+  "district_id": 52
+ },
+ {
+  "id": 1267,
+  "bil_id": 1231,
+  "district_id": 46
+ },
+ {
+  "id": 1268,
+  "bil_id": 1232,
+  "district_id": 17
+ },
+ {
+  "id": 1269,
+  "bil_id": 1233,
+  "district_id": 25
+ },
+ {
+  "id": 1270,
+  "bil_id": 1234,
+  "district_id": 17
+ },
+ {
+  "id": 1271,
+  "bil_id": 1235,
+  "district_id": 59
+ },
+ {
+  "id": 1272,
+  "bil_id": 1236,
+  "district_id": 6
+ },
+ {
+  "id": 1273,
+  "bil_id": 1237,
+  "district_id": 59
+ },
+ {
+  "id": 1274,
+  "bil_id": 1238,
+  "district_id": 48
+ },
+ {
+  "id": 1275,
+  "bil_id": 1239,
+  "district_id": 59
+ },
+ {
+  "id": 1276,
+  "bil_id": 1240,
+  "district_id": 46
+ },
+ {
+  "id": 1277,
+  "bil_id": 1241,
+  "district_id": 52
+ },
+ {
+  "id": 1278,
+  "bil_id": 1242,
+  "district_id": 52
+ },
+ {
+  "id": 1279,
+  "bil_id": 1243,
+  "district_id": 54
+ },
+ {
+  "id": 1280,
+  "bil_id": 1244,
+  "district_id": 25
+ },
+ {
+  "id": 1281,
+  "bil_id": 1245,
+  "district_id": 6
+ },
+ {
+  "id": 1282,
+  "bil_id": 1246,
+  "district_id": 6
+ },
+ {
+  "id": 1283,
+  "bil_id": 1247,
+  "district_id": 6
+ },
+ {
+  "id": 1284,
+  "bil_id": 1248,
+  "district_id": 53
+ },
+ {
+  "id": 1285,
+  "bil_id": 1249,
+  "district_id": 52
+ },
+ {
+  "id": 1286,
+  "bil_id": 1250,
+  "district_id": 59
+ },
+ {
+  "id": 1287,
+  "bil_id": 1251,
+  "district_id": 50
+ },
+ {
+  "id": 1288,
+  "bil_id": 1252,
+  "district_id": 52
+ },
+ {
+  "id": 1289,
+  "bil_id": 1252,
+  "district_id": 59
+ },
+ {
+  "id": 1290,
+  "bil_id": 1253,
+  "district_id": 19
+ },
+ {
+  "id": 1291,
+  "bil_id": 1254,
+  "district_id": 9
+ },
+ {
+  "id": 1292,
+  "bil_id": 1255,
+  "district_id": 6
+ },
+ {
+  "id": 1293,
+  "bil_id": 1256,
+  "district_id": 19
+ },
+ {
+  "id": 1294,
+  "bil_id": 1257,
+  "district_id": 4
+ },
+ {
+  "id": 1295,
+  "bil_id": 1258,
+  "district_id": 40
+ },
+ {
+  "id": 1296,
+  "bil_id": 1259,
+  "district_id": 52
+ },
+ {
+  "id": 1297,
+  "bil_id": 1260,
+  "district_id": 52
+ },
+ {
+  "id": 1298,
+  "bil_id": 1261,
+  "district_id": 9
+ },
+ {
+  "id": 1299,
+  "bil_id": 1262,
+  "district_id": 17
+ },
+ {
+  "id": 1300,
+  "bil_id": 1263,
+  "district_id": 9
+ },
+ {
+  "id": 1301,
+  "bil_id": 1264,
+  "district_id": 17
+ },
+ {
+  "id": 1302,
+  "bil_id": 1265,
+  "district_id": 52
+ },
+ {
+  "id": 1303,
+  "bil_id": 1266,
+  "district_id": 50
+ },
+ {
+  "id": 1304,
+  "bil_id": 1267,
+  "district_id": 25
+ },
+ {
+  "id": 1305,
+  "bil_id": 1268,
+  "district_id": 52
+ },
+ {
+  "id": 1306,
+  "bil_id": 1269,
+  "district_id": 25
+ },
+ {
+  "id": 1307,
+  "bil_id": 1270,
+  "district_id": 59
+ },
+ {
+  "id": 1308,
+  "bil_id": 1271,
+  "district_id": 8
+ },
+ {
+  "id": 1309,
+  "bil_id": 1272,
+  "district_id": 53
+ },
+ {
+  "id": 1310,
+  "bil_id": 1273,
+  "district_id": 23
+ },
+ {
+  "id": 1311,
+  "bil_id": 1274,
+  "district_id": 59
+ },
+ {
+  "id": 1312,
+  "bil_id": 1275,
+  "district_id": 6
+ },
+ {
+  "id": 1313,
+  "bil_id": 1276,
+  "district_id": 19
+ },
+ {
+  "id": 1314,
+  "bil_id": 1277,
+  "district_id": 52
+ },
+ {
+  "id": 1315,
+  "bil_id": 1278,
+  "district_id": 60
+ },
+ {
+  "id": 1316,
+  "bil_id": 1279,
+  "district_id": 17
+ },
+ {
+  "id": 1317,
+  "bil_id": 1280,
+  "district_id": 52
+ },
+ {
+  "id": 1318,
+  "bil_id": 1281,
+  "district_id": 25
+ },
+ {
+  "id": 1319,
+  "bil_id": 1282,
+  "district_id": 4
+ },
+ {
+  "id": 1320,
+  "bil_id": 1283,
+  "district_id": 4
+ },
+ {
+  "id": 1321,
+  "bil_id": 1284,
+  "district_id": 37
+ },
+ {
+  "id": 1322,
+  "bil_id": 1285,
+  "district_id": 34
+ },
+ {
+  "id": 1323,
+  "bil_id": 1286,
+  "district_id": 2
+ },
+ {
+  "id": 1324,
+  "bil_id": 1287,
+  "district_id": 52
+ },
+ {
+  "id": 1325,
+  "bil_id": 1288,
+  "district_id": 7
+ },
+ {
+  "id": 1326,
+  "bil_id": 1289,
+  "district_id": 50
+ },
+ {
+  "id": 1327,
+  "bil_id": 1290,
+  "district_id": 50
+ },
+ {
+  "id": 1328,
+  "bil_id": 1291,
+  "district_id": 9
+ },
+ {
+  "id": 1329,
+  "bil_id": 1292,
+  "district_id": 50
+ },
+ {
+  "id": 1330,
+  "bil_id": 1293,
+  "district_id": 2
+ },
+ {
+  "id": 1331,
+  "bil_id": 1294,
+  "district_id": 55
+ },
+ {
+  "id": 1332,
+  "bil_id": 1295,
+  "district_id": 2
+ },
+ {
+  "id": 1333,
+  "bil_id": 1296,
+  "district_id": 2
+ },
+ {
+  "id": 1334,
+  "bil_id": 1297,
+  "district_id": 37
+ },
+ {
+  "id": 1335,
+  "bil_id": 1298,
+  "district_id": 51
+ },
+ {
+  "id": 1336,
+  "bil_id": 1299,
+  "district_id": 52
+ },
+ {
+  "id": 1337,
+  "bil_id": 1300,
+  "district_id": 19
+ },
+ {
+  "id": 1338,
+  "bil_id": 1301,
+  "district_id": 40
+ },
+ {
+  "id": 1339,
+  "bil_id": 1302,
+  "district_id": 9
+ },
+ {
+  "id": 1340,
+  "bil_id": 1303,
+  "district_id": 25
+ },
+ {
+  "id": 1341,
+  "bil_id": 1304,
+  "district_id": 52
+ },
+ {
+  "id": 1342,
+  "bil_id": 1305,
+  "district_id": 19
+ },
+ {
+  "id": 1343,
+  "bil_id": 1306,
+  "district_id": 45
+ },
+ {
+  "id": 1344,
+  "bil_id": 1307,
+  "district_id": 52
+ },
+ {
+  "id": 1345,
+  "bil_id": 1308,
+  "district_id": 9
+ },
+ {
+  "id": 1346,
+  "bil_id": 1309,
+  "district_id": 17
+ },
+ {
+  "id": 1347,
+  "bil_id": 1310,
+  "district_id": 17
+ },
+ {
+  "id": 1348,
+  "bil_id": 1311,
+  "district_id": 40
+ },
+ {
+  "id": 1349,
+  "bil_id": 1312,
+  "district_id": 47
+ },
+ {
+  "id": 1350,
+  "bil_id": 1313,
+  "district_id": 2
+ },
+ {
+  "id": 1351,
+  "bil_id": 1314,
+  "district_id": 50
+ },
+ {
+  "id": 1352,
+  "bil_id": 1315,
+  "district_id": 6
+ },
+ {
+  "id": 1353,
+  "bil_id": 1316,
+  "district_id": 40
+ },
+ {
+  "id": 1354,
+  "bil_id": 1317,
+  "district_id": 36
+ },
+ {
+  "id": 1355,
+  "bil_id": 1318,
+  "district_id": 25
+ },
+ {
+  "id": 1356,
+  "bil_id": 1319,
+  "district_id": 6
+ },
+ {
+  "id": 1357,
+  "bil_id": 1320,
+  "district_id": 50
+ },
+ {
+  "id": 1358,
+  "bil_id": 1321,
+  "district_id": 6
+ },
+ {
+  "id": 1359,
+  "bil_id": 1322,
+  "district_id": 51
+ },
+ {
+  "id": 1360,
+  "bil_id": 1323,
+  "district_id": 51
+ },
+ {
+  "id": 1361,
+  "bil_id": 1324,
+  "district_id": 52
+ },
+ {
+  "id": 1362,
+  "bil_id": 1325,
+  "district_id": 48
+ },
+ {
+  "id": 1363,
+  "bil_id": 1326,
+  "district_id": 53
+ },
+ {
+  "id": 1364,
+  "bil_id": 1327,
+  "district_id": 58
+ },
+ {
+  "id": 1365,
+  "bil_id": 1328,
+  "district_id": 53
+ },
+ {
+  "id": 1366,
+  "bil_id": 1329,
+  "district_id": 6
+ },
+ {
+  "id": 1367,
+  "bil_id": 1329,
+  "district_id": 52
+ },
+ {
+  "id": 1368,
+  "bil_id": 1330,
+  "district_id": 25
+ },
+ {
+  "id": 1369,
+  "bil_id": 1331,
+  "district_id": 25
+ },
+ {
+  "id": 1370,
+  "bil_id": 1332,
+  "district_id": 59
+ },
+ {
+  "id": 1371,
+  "bil_id": 1333,
+  "district_id": 52
+ },
+ {
+  "id": 1372,
+  "bil_id": 1334,
+  "district_id": 34
+ },
+ {
+  "id": 1373,
+  "bil_id": 1335,
+  "district_id": 52
+ },
+ {
+  "id": 1374,
+  "bil_id": 1336,
+  "district_id": 31
+ },
+ {
+  "id": 1375,
+  "bil_id": 1337,
+  "district_id": 50
+ },
+ {
+  "id": 1376,
+  "bil_id": 1338,
+  "district_id": 52
+ },
+ {
+  "id": 1377,
+  "bil_id": 1339,
+  "district_id": 4
+ },
+ {
+  "id": 1378,
+  "bil_id": 1339,
+  "district_id": 46
+ },
+ {
+  "id": 1379,
+  "bil_id": 1340,
+  "district_id": 9
+ },
+ {
+  "id": 1380,
+  "bil_id": 1341,
+  "district_id": 9
+ },
+ {
+  "id": 1381,
+  "bil_id": 1342,
+  "district_id": 25
+ },
+ {
+  "id": 1382,
+  "bil_id": 1343,
+  "district_id": 30
+ },
+ {
+  "id": 1383,
+  "bil_id": 1344,
+  "district_id": 52
+ },
+ {
+  "id": 1384,
+  "bil_id": 1345,
+  "district_id": 59
+ },
+ {
+  "id": 1385,
+  "bil_id": 1346,
+  "district_id": 59
+ },
+ {
+  "id": 1386,
+  "bil_id": 1347,
+  "district_id": 6
+ },
+ {
+  "id": 1387,
+  "bil_id": 1348,
+  "district_id": 52
+ },
+ {
+  "id": 1388,
+  "bil_id": 1349,
+  "district_id": 9
+ },
+ {
+  "id": 1389,
+  "bil_id": 1350,
+  "district_id": 50
+ },
+ {
+  "id": 1390,
+  "bil_id": 1351,
+  "district_id": 52
+ },
+ {
+  "id": 1391,
+  "bil_id": 1352,
+  "district_id": 59
+ },
+ {
+  "id": 1392,
+  "bil_id": 1353,
+  "district_id": 59
+ },
+ {
+  "id": 1393,
+  "bil_id": 1354,
+  "district_id": 9
+ },
+ {
+  "id": 1394,
+  "bil_id": 1355,
+  "district_id": 9
+ },
+ {
+  "id": 1395,
+  "bil_id": 1356,
+  "district_id": 14
+ },
+ {
+  "id": 1396,
+  "bil_id": 1357,
+  "district_id": 9
+ },
+ {
+  "id": 1397,
+  "bil_id": 1358,
+  "district_id": 25
+ },
+ {
+  "id": 1398,
+  "bil_id": 1359,
+  "district_id": 9
+ },
+ {
+  "id": 1399,
+  "bil_id": 1360,
+  "district_id": 7
+ },
+ {
+  "id": 1400,
+  "bil_id": 1361,
+  "district_id": 50
+ },
+ {
+  "id": 1401,
+  "bil_id": 1362,
+  "district_id": 6
+ },
+ {
+  "id": 1402,
+  "bil_id": 1363,
+  "district_id": 51
+ },
+ {
+  "id": 1403,
+  "bil_id": 1364,
+  "district_id": 52
+ },
+ {
+  "id": 1404,
+  "bil_id": 1365,
+  "district_id": 9
+ },
+ {
+  "id": 1405,
+  "bil_id": 1366,
+  "district_id": 6
+ },
+ {
+  "id": 1406,
+  "bil_id": 1367,
+  "district_id": 6
+ },
+ {
+  "id": 1407,
+  "bil_id": 1368,
+  "district_id": 25
+ },
+ {
+  "id": 1408,
+  "bil_id": 1369,
+  "district_id": 9
+ },
+ {
+  "id": 1409,
+  "bil_id": 1370,
+  "district_id": 59
+ },
+ {
+  "id": 1410,
+  "bil_id": 1371,
+  "district_id": 59
+ },
+ {
+  "id": 1411,
+  "bil_id": 1372,
+  "district_id": 51
+ },
+ {
+  "id": 1412,
+  "bil_id": 1373,
+  "district_id": 59
+ },
+ {
+  "id": 1413,
+  "bil_id": 1374,
+  "district_id": 59
+ },
+ {
+  "id": 1414,
+  "bil_id": 1375,
+  "district_id": 9
+ },
+ {
+  "id": 1415,
+  "bil_id": 1376,
+  "district_id": 54
+ },
+ {
+  "id": 1416,
+  "bil_id": 1377,
+  "district_id": 36
+ },
+ {
+  "id": 1417,
+  "bil_id": 1377,
+  "district_id": 38
+ },
+ {
+  "id": 1418,
+  "bil_id": 1378,
+  "district_id": 14
+ },
+ {
+  "id": 1419,
+  "bil_id": 1379,
+  "district_id": 52
+ },
+ {
+  "id": 1420,
+  "bil_id": 1380,
+  "district_id": 52
+ },
+ {
+  "id": 1421,
+  "bil_id": 1381,
+  "district_id": 13
+ },
+ {
+  "id": 1422,
+  "bil_id": 1382,
+  "district_id": 39
+ },
+ {
+  "id": 1423,
+  "bil_id": 1383,
+  "district_id": 48
+ },
+ {
+  "id": 1424,
+  "bil_id": 1384,
+  "district_id": 52
+ },
+ {
+  "id": 1425,
+  "bil_id": 1385,
+  "district_id": 9
+ },
+ {
+  "id": 1426,
+  "bil_id": 1386,
+  "district_id": 40
+ },
+ {
+  "id": 1427,
+  "bil_id": 1387,
+  "district_id": 25
+ },
+ {
+  "id": 1428,
+  "bil_id": 1388,
+  "district_id": 9
+ },
+ {
+  "id": 1429,
+  "bil_id": 1389,
+  "district_id": 4
+ },
+ {
+  "id": 1430,
+  "bil_id": 1390,
+  "district_id": 60
+ },
+ {
+  "id": 1431,
+  "bil_id": 1391,
+  "district_id": 17
+ },
+ {
+  "id": 1432,
+  "bil_id": 1392,
+  "district_id": 48
+ },
+ {
+  "id": 1433,
+  "bil_id": 1393,
+  "district_id": 19
+ },
+ {
+  "id": 1434,
+  "bil_id": 1394,
+  "district_id": 58
+ },
+ {
+  "id": 1435,
+  "bil_id": 1395,
+  "district_id": 46
+ },
+ {
+  "id": 1436,
+  "bil_id": 1396,
+  "district_id": 8
+ },
+ {
+  "id": 1437,
+  "bil_id": 1397,
+  "district_id": 5
+ },
+ {
+  "id": 1438,
+  "bil_id": 1397,
+  "district_id": 35
+ },
+ {
+  "id": 1439,
+  "bil_id": 1398,
+  "district_id": 25
+ },
+ {
+  "id": 1440,
+  "bil_id": 1399,
+  "district_id": 25
+ },
+ {
+  "id": 1441,
+  "bil_id": 1400,
+  "district_id": 52
+ },
+ {
+  "id": 1442,
+  "bil_id": 1401,
+  "district_id": 52
+ },
+ {
+  "id": 1443,
+  "bil_id": 1402,
+  "district_id": 2
+ },
+ {
+  "id": 1444,
+  "bil_id": 1403,
+  "district_id": 52
+ },
+ {
+  "id": 1445,
+  "bil_id": 1404,
+  "district_id": 52
+ },
+ {
+  "id": 1446,
+  "bil_id": 1405,
+  "district_id": 3
+ },
+ {
+  "id": 1447,
+  "bil_id": 1406,
+  "district_id": 25
+ },
+ {
+  "id": 1448,
+  "bil_id": 1407,
+  "district_id": 9
+ },
+ {
+  "id": 1449,
+  "bil_id": 1408,
+  "district_id": 51
+ },
+ {
+  "id": 1450,
+  "bil_id": 1409,
+  "district_id": 9
+ },
+ {
+  "id": 1451,
+  "bil_id": 1410,
+  "district_id": 52
+ },
+ {
+  "id": 1452,
+  "bil_id": 1411,
+  "district_id": 36
+ },
+ {
+  "id": 1453,
+  "bil_id": 1412,
+  "district_id": 6
+ },
+ {
+  "id": 1454,
+  "bil_id": 1413,
+  "district_id": 58
+ },
+ {
+  "id": 1455,
+  "bil_id": 1414,
+  "district_id": 50
+ },
+ {
+  "id": 1456,
+  "bil_id": 1415,
+  "district_id": 59
+ },
+ {
+  "id": 1457,
+  "bil_id": 1416,
+  "district_id": 9
+ },
+ {
+  "id": 1458,
+  "bil_id": 1417,
+  "district_id": 4
+ },
+ {
+  "id": 1459,
+  "bil_id": 1418,
+  "district_id": 52
+ },
+ {
+  "id": 1460,
+  "bil_id": 1419,
+  "district_id": 25
+ },
+ {
+  "id": 1461,
+  "bil_id": 1420,
+  "district_id": 25
+ },
+ {
+  "id": 1462,
+  "bil_id": 1421,
+  "district_id": 59
+ },
+ {
+  "id": 1463,
+  "bil_id": 1422,
+  "district_id": 31
+ },
+ {
+  "id": 1464,
+  "bil_id": 1423,
+  "district_id": 6
+ },
+ {
+  "id": 1465,
+  "bil_id": 1424,
+  "district_id": 9
+ },
+ {
+  "id": 1466,
+  "bil_id": 1425,
+  "district_id": 35
+ },
+ {
+  "id": 1467,
+  "bil_id": 1426,
+  "district_id": 59
+ },
+ {
+  "id": 1468,
+  "bil_id": 1427,
+  "district_id": 34
+ },
+ {
+  "id": 1469,
+  "bil_id": 1427,
+  "district_id": 35
+ },
+ {
+  "id": 1470,
+  "bil_id": 1428,
+  "district_id": 6
+ },
+ {
+  "id": 1471,
+  "bil_id": 1429,
+  "district_id": 30
+ },
+ {
+  "id": 1472,
+  "bil_id": 1430,
+  "district_id": 5
+ },
+ {
+  "id": 1473,
+  "bil_id": 1431,
+  "district_id": 6
+ },
+ {
+  "id": 1474,
+  "bil_id": 1432,
+  "district_id": 2
+ },
+ {
+  "id": 1475,
+  "bil_id": 1433,
+  "district_id": 48
+ },
+ {
+  "id": 1476,
+  "bil_id": 1434,
+  "district_id": 5
+ },
+ {
+  "id": 1477,
+  "bil_id": 1435,
+  "district_id": 48
+ },
+ {
+  "id": 1478,
+  "bil_id": 1436,
+  "district_id": 59
+ },
+ {
+  "id": 1479,
+  "bil_id": 1437,
+  "district_id": 13
+ },
+ {
+  "id": 1480,
+  "bil_id": 1438,
+  "district_id": 13
+ },
+ {
+  "id": 1481,
+  "bil_id": 1439,
+  "district_id": 19
+ },
+ {
+  "id": 1482,
+  "bil_id": 1440,
+  "district_id": 52
+ },
+ {
+  "id": 1483,
+  "bil_id": 1441,
+  "district_id": 50
+ },
+ {
+  "id": 1484,
+  "bil_id": 1441,
+  "district_id": 51
+ },
+ {
+  "id": 1485,
+  "bil_id": 1442,
+  "district_id": 9
+ },
+ {
+  "id": 1486,
+  "bil_id": 1443,
+  "district_id": 25
+ },
+ {
+  "id": 1487,
+  "bil_id": 1444,
+  "district_id": 60
+ },
+ {
+  "id": 1488,
+  "bil_id": 1445,
+  "district_id": 9
+ },
+ {
+  "id": 1489,
+  "bil_id": 1446,
+  "district_id": 51
+ },
+ {
+  "id": 1490,
+  "bil_id": 1447,
+  "district_id": 19
+ },
+ {
+  "id": 1491,
+  "bil_id": 1448,
+  "district_id": 53
+ },
+ {
+  "id": 1492,
+  "bil_id": 1449,
+  "district_id": 9
+ },
+ {
+  "id": 1493,
+  "bil_id": 1450,
+  "district_id": 25
+ },
+ {
+  "id": 1494,
+  "bil_id": 1451,
+  "district_id": 14
+ },
+ {
+  "id": 1495,
+  "bil_id": 1452,
+  "district_id": 30
+ },
+ {
+  "id": 1496,
+  "bil_id": 1453,
+  "district_id": 59
+ },
+ {
+  "id": 1497,
+  "bil_id": 1454,
+  "district_id": 17
+ },
+ {
+  "id": 1498,
+  "bil_id": 1455,
+  "district_id": 4
+ },
+ {
+  "id": 1499,
+  "bil_id": 1456,
+  "district_id": 9
+ },
+ {
+  "id": 1500,
+  "bil_id": 1457,
+  "district_id": 59
+ },
+ {
+  "id": 1501,
+  "bil_id": 1458,
+  "district_id": 31
+ },
+ {
+  "id": 1502,
+  "bil_id": 1459,
+  "district_id": 50
+ },
+ {
+  "id": 1503,
+  "bil_id": 1460,
+  "district_id": 59
+ },
+ {
+  "id": 1504,
+  "bil_id": 1461,
+  "district_id": 25
+ },
+ {
+  "id": 1505,
+  "bil_id": 1462,
+  "district_id": 9
+ },
+ {
+  "id": 1506,
+  "bil_id": 1463,
+  "district_id": 6
+ },
+ {
+  "id": 1507,
+  "bil_id": 1464,
+  "district_id": 4
+ },
+ {
+  "id": 1508,
+  "bil_id": 1465,
+  "district_id": 50
+ },
+ {
+  "id": 1509,
+  "bil_id": 1466,
+  "district_id": 52
+ },
+ {
+  "id": 1510,
+  "bil_id": 1467,
+  "district_id": 52
+ },
+ {
+  "id": 1511,
+  "bil_id": 1468,
+  "district_id": 49
+ },
+ {
+  "id": 1512,
+  "bil_id": 1469,
+  "district_id": 4
+ },
+ {
+  "id": 1513,
+  "bil_id": 1470,
+  "district_id": 25
+ },
+ {
+  "id": 1514,
+  "bil_id": 1471,
+  "district_id": 50
+ },
+ {
+  "id": 1515,
+  "bil_id": 1472,
+  "district_id": 60
+ },
+ {
+  "id": 1516,
+  "bil_id": 1473,
+  "district_id": 6
+ },
+ {
+  "id": 1517,
+  "bil_id": 1474,
+  "district_id": 50
+ },
+ {
+  "id": 1518,
+  "bil_id": 1475,
+  "district_id": 19
+ },
+ {
+  "id": 1519,
+  "bil_id": 1476,
+  "district_id": 52
+ },
+ {
+  "id": 1520,
+  "bil_id": 1477,
+  "district_id": 50
+ },
+ {
+  "id": 1521,
+  "bil_id": 1478,
+  "district_id": 52
+ },
+ {
+  "id": 1522,
+  "bil_id": 1479,
+  "district_id": 3
+ },
+ {
+  "id": 1523,
+  "bil_id": 1480,
+  "district_id": 60
+ },
+ {
+  "id": 1524,
+  "bil_id": 1481,
+  "district_id": 59
+ },
+ {
+  "id": 1525,
+  "bil_id": 1482,
+  "district_id": 52
+ },
+ {
+  "id": 1526,
+  "bil_id": 1483,
+  "district_id": 52
+ },
+ {
+  "id": 1527,
+  "bil_id": 1484,
+  "district_id": 17
+ },
+ {
+  "id": 1528,
+  "bil_id": 1485,
+  "district_id": 52
+ },
+ {
+  "id": 1529,
+  "bil_id": 1486,
+  "district_id": 59
+ },
+ {
+  "id": 1530,
+  "bil_id": 1487,
+  "district_id": 6
+ },
+ {
+  "id": 1531,
+  "bil_id": 1488,
+  "district_id": 52
+ },
+ {
+  "id": 1532,
+  "bil_id": 1489,
+  "district_id": 58
+ },
+ {
+  "id": 1533,
+  "bil_id": 1490,
+  "district_id": 5
+ },
+ {
+  "id": 1534,
+  "bil_id": 1491,
+  "district_id": 9
+ },
+ {
+  "id": 1535,
+  "bil_id": 1492,
+  "district_id": 46
+ },
+ {
+  "id": 1536,
+  "bil_id": 1493,
+  "district_id": 59
+ },
+ {
+  "id": 1537,
+  "bil_id": 1494,
+  "district_id": 9
+ },
+ {
+  "id": 1538,
+  "bil_id": 1495,
+  "district_id": 49
+ },
+ {
+  "id": 1539,
+  "bil_id": 1496,
+  "district_id": 60
+ },
+ {
+  "id": 1540,
+  "bil_id": 1497,
+  "district_id": 5
+ },
+ {
+  "id": 1541,
+  "bil_id": 1498,
+  "district_id": 25
+ },
+ {
+  "id": 1542,
+  "bil_id": 1499,
+  "district_id": 59
+ },
+ {
+  "id": 1543,
+  "bil_id": 1500,
+  "district_id": 53
+ },
+ {
+  "id": 1544,
+  "bil_id": 1501,
+  "district_id": 7
+ },
+ {
+  "id": 1545,
+  "bil_id": 1502,
+  "district_id": 52
+ },
+ {
+  "id": 1546,
+  "bil_id": 1503,
+  "district_id": 25
+ },
+ {
+  "id": 1547,
+  "bil_id": 1504,
+  "district_id": 5
+ },
+ {
+  "id": 1548,
+  "bil_id": 1505,
+  "district_id": 36
+ },
+ {
+  "id": 1549,
+  "bil_id": 1506,
+  "district_id": 50
+ },
+ {
+  "id": 1550,
+  "bil_id": 1507,
+  "district_id": 17
+ },
+ {
+  "id": 1551,
+  "bil_id": 1508,
+  "district_id": 7
+ },
+ {
+  "id": 1552,
+  "bil_id": 1509,
+  "district_id": 25
+ },
+ {
+  "id": 1553,
+  "bil_id": 1510,
+  "district_id": 6
+ },
+ {
+  "id": 1554,
+  "bil_id": 1511,
+  "district_id": 52
+ },
+ {
+  "id": 1555,
+  "bil_id": 1512,
+  "district_id": 9
+ },
+ {
+  "id": 1556,
+  "bil_id": 1513,
+  "district_id": 19
+ },
+ {
+  "id": 1557,
+  "bil_id": 1514,
+  "district_id": 53
+ },
+ {
+  "id": 1558,
+  "bil_id": 1515,
+  "district_id": 9
+ },
+ {
+  "id": 1559,
+  "bil_id": 1516,
+  "district_id": 59
+ },
+ {
+  "id": 1560,
+  "bil_id": 1517,
+  "district_id": 52
+ },
+ {
+  "id": 1561,
+  "bil_id": 1518,
+  "district_id": 52
+ },
+ {
+  "id": 1562,
+  "bil_id": 1519,
+  "district_id": 2
+ },
+ {
+  "id": 1563,
+  "bil_id": 1520,
+  "district_id": 52
+ },
+ {
+  "id": 1564,
+  "bil_id": 1521,
+  "district_id": 52
+ },
+ {
+  "id": 1565,
+  "bil_id": 1522,
+  "district_id": 51
+ },
+ {
+  "id": 1566,
+  "bil_id": 1523,
+  "district_id": 60
+ },
+ {
+  "id": 1567,
+  "bil_id": 1524,
+  "district_id": 60
+ },
+ {
+  "id": 1568,
+  "bil_id": 1525,
+  "district_id": 46
+ },
+ {
+  "id": 1569,
+  "bil_id": 1526,
+  "district_id": 52
+ },
+ {
+  "id": 1570,
+  "bil_id": 1527,
+  "district_id": 5
+ },
+ {
+  "id": 1571,
+  "bil_id": 1528,
+  "district_id": 14
+ },
+ {
+  "id": 1572,
+  "bil_id": 1529,
+  "district_id": 7
+ },
+ {
+  "id": 1573,
+  "bil_id": 1530,
+  "district_id": 35
+ },
+ {
+  "id": 1574,
+  "bil_id": 1531,
+  "district_id": 6
+ },
+ {
+  "id": 1575,
+  "bil_id": 1532,
+  "district_id": 6
+ },
+ {
+  "id": 1576,
+  "bil_id": 1533,
+  "district_id": 6
+ },
+ {
+  "id": 1577,
+  "bil_id": 1534,
+  "district_id": 52
+ },
+ {
+  "id": 1578,
+  "bil_id": 1535,
+  "district_id": 46
+ },
+ {
+  "id": 1579,
+  "bil_id": 1535,
+  "district_id": 47
+ },
+ {
+  "id": 1580,
+  "bil_id": 1536,
+  "district_id": 13
+ },
+ {
+  "id": 1581,
+  "bil_id": 1537,
+  "district_id": 59
+ },
+ {
+  "id": 1582,
+  "bil_id": 1538,
+  "district_id": 9
+ },
+ {
+  "id": 1583,
+  "bil_id": 1539,
+  "district_id": 59
+ },
+ {
+  "id": 1584,
+  "bil_id": 1540,
+  "district_id": 9
+ },
+ {
+  "id": 1585,
+  "bil_id": 1541,
+  "district_id": 6
+ },
+ {
+  "id": 1586,
+  "bil_id": 1542,
+  "district_id": 48
+ },
+ {
+  "id": 1587,
+  "bil_id": 1543,
+  "district_id": 51
+ },
+ {
+  "id": 1588,
+  "bil_id": 1544,
+  "district_id": 25
+ },
+ {
+  "id": 1589,
+  "bil_id": 1545,
+  "district_id": 42
+ },
+ {
+  "id": 1590,
+  "bil_id": 1546,
+  "district_id": 13
+ },
+ {
+  "id": 1591,
+  "bil_id": 1547,
+  "district_id": 6
+ },
+ {
+  "id": 1592,
+  "bil_id": 1548,
+  "district_id": 4
+ },
+ {
+  "id": 1593,
+  "bil_id": 1549,
+  "district_id": 9
+ },
+ {
+  "id": 1594,
+  "bil_id": 1550,
+  "district_id": 52
+ },
+ {
+  "id": 1595,
+  "bil_id": 1551,
+  "district_id": 60
+ },
+ {
+  "id": 1596,
+  "bil_id": 1552,
+  "district_id": 60
+ },
+ {
+  "id": 1597,
+  "bil_id": 1553,
+  "district_id": 6
+ },
+ {
+  "id": 1598,
+  "bil_id": 1554,
+  "district_id": 52
+ },
+ {
+  "id": 1599,
+  "bil_id": 1555,
+  "district_id": 23
+ },
+ {
+  "id": 1600,
+  "bil_id": 1556,
+  "district_id": 25
+ },
+ {
+  "id": 1601,
+  "bil_id": 1557,
+  "district_id": 9
+ },
+ {
+  "id": 1602,
+  "bil_id": 1558,
+  "district_id": 23
+ },
+ {
+  "id": 1603,
+  "bil_id": 1559,
+  "district_id": 9
+ },
+ {
+  "id": 1604,
+  "bil_id": 1560,
+  "district_id": 5
+ },
+ {
+  "id": 1605,
+  "bil_id": 1561,
+  "district_id": 51
+ },
+ {
+  "id": 1606,
+  "bil_id": 1562,
+  "district_id": 17
+ },
+ {
+  "id": 1607,
+  "bil_id": 1563,
+  "district_id": 4
+ },
+ {
+  "id": 1608,
+  "bil_id": 1564,
+  "district_id": 16
+ },
+ {
+  "id": 1609,
+  "bil_id": 1565,
+  "district_id": 27
+ },
+ {
+  "id": 1610,
+  "bil_id": 1566,
+  "district_id": 4
+ },
+ {
+  "id": 1611,
+  "bil_id": 1566,
+  "district_id": 46
+ },
+ {
+  "id": 1612,
+  "bil_id": 1567,
+  "district_id": 37
+ },
+ {
+  "id": 1613,
+  "bil_id": 1568,
+  "district_id": 40
+ },
+ {
+  "id": 1614,
+  "bil_id": 1569,
+  "district_id": 59
+ },
+ {
+  "id": 1615,
+  "bil_id": 1570,
+  "district_id": 52
+ },
+ {
+  "id": 1616,
+  "bil_id": 1571,
+  "district_id": 3
+ },
+ {
+  "id": 1617,
+  "bil_id": 1571,
+  "district_id": 23
+ },
+ {
+  "id": 1618,
+  "bil_id": 1572,
+  "district_id": 2
+ },
+ {
+  "id": 1619,
+  "bil_id": 1573,
+  "district_id": 52
+ },
+ {
+  "id": 1620,
+  "bil_id": 1574,
+  "district_id": 48
+ },
+ {
+  "id": 1621,
+  "bil_id": 1575,
+  "district_id": 25
+ },
+ {
+  "id": 1622,
+  "bil_id": 1576,
+  "district_id": 9
+ },
+ {
+  "id": 1623,
+  "bil_id": 1577,
+  "district_id": 16
+ },
+ {
+  "id": 1624,
+  "bil_id": 1578,
+  "district_id": 35
+ },
+ {
+  "id": 1625,
+  "bil_id": 1579,
+  "district_id": 17
+ },
+ {
+  "id": 1626,
+  "bil_id": 1580,
+  "district_id": 52
+ },
+ {
+  "id": 1627,
+  "bil_id": 1581,
+  "district_id": 59
+ },
+ {
+  "id": 1628,
+  "bil_id": 1582,
+  "district_id": 52
+ },
+ {
+  "id": 1629,
+  "bil_id": 1583,
+  "district_id": 59
+ },
+ {
+  "id": 1630,
+  "bil_id": 1584,
+  "district_id": 52
+ },
+ {
+  "id": 1631,
+  "bil_id": 1585,
+  "district_id": 39
+ },
+ {
+  "id": 1632,
+  "bil_id": 1586,
+  "district_id": 35
+ },
+ {
+  "id": 1633,
+  "bil_id": 1587,
+  "district_id": 48
+ },
+ {
+  "id": 1634,
+  "bil_id": 1588,
+  "district_id": 60
+ },
+ {
+  "id": 1635,
+  "bil_id": 1589,
+  "district_id": 13
+ },
+ {
+  "id": 1636,
+  "bil_id": 1590,
+  "district_id": 9
+ },
+ {
+  "id": 1637,
+  "bil_id": 1591,
+  "district_id": 59
+ },
+ {
+  "id": 1638,
+  "bil_id": 1592,
+  "district_id": 59
+ },
+ {
+  "id": 1639,
+  "bil_id": 1593,
+  "district_id": 52
+ },
+ {
+  "id": 1640,
+  "bil_id": 1594,
+  "district_id": 34
+ },
+ {
+  "id": 1641,
+  "bil_id": 1595,
+  "district_id": 50
+ },
+ {
+  "id": 1642,
+  "bil_id": 1596,
+  "district_id": 25
+ },
+ {
+  "id": 1643,
+  "bil_id": 1597,
+  "district_id": 25
+ },
+ {
+  "id": 1644,
+  "bil_id": 1598,
+  "district_id": 39
+ },
+ {
+  "id": 1645,
+  "bil_id": 1599,
+  "district_id": 13
+ },
+ {
+  "id": 1646,
+  "bil_id": 1600,
+  "district_id": 13
+ },
+ {
+  "id": 1647,
+  "bil_id": 1601,
+  "district_id": 2
+ },
+ {
+  "id": 1648,
+  "bil_id": 1602,
+  "district_id": 8
+ },
+ {
+  "id": 1649,
+  "bil_id": 1603,
+  "district_id": 54
+ },
+ {
+  "id": 1650,
+  "bil_id": 1604,
+  "district_id": 55
+ },
+ {
+  "id": 1651,
+  "bil_id": 1605,
+  "district_id": 56
+ },
+ {
+  "id": 1652,
+  "bil_id": 1606,
+  "district_id": 50
+ },
+ {
+  "id": 1653,
+  "bil_id": 1607,
+  "district_id": 52
+ },
+ {
+  "id": 1654,
+  "bil_id": 1608,
+  "district_id": 51
+ },
+ {
+  "id": 1655,
+  "bil_id": 1609,
+  "district_id": 3
+ },
+ {
+  "id": 1656,
+  "bil_id": 1610,
+  "district_id": 19
+ },
+ {
+  "id": 1657,
+  "bil_id": 1611,
+  "district_id": 52
+ },
+ {
+  "id": 1658,
+  "bil_id": 1612,
+  "district_id": 5
+ },
+ {
+  "id": 1659,
+  "bil_id": 1613,
+  "district_id": 40
+ },
+ {
+  "id": 1660,
+  "bil_id": 1614,
+  "district_id": 56
+ },
+ {
+  "id": 1661,
+  "bil_id": 1615,
+  "district_id": 9
+ },
+ {
+  "id": 1662,
+  "bil_id": 1616,
+  "district_id": 6
+ },
+ {
+  "id": 1663,
+  "bil_id": 1617,
+  "district_id": 52
+ },
+ {
+  "id": 1664,
+  "bil_id": 1618,
+  "district_id": 35
+ },
+ {
+  "id": 1665,
+  "bil_id": 1619,
+  "district_id": 52
+ },
+ {
+  "id": 1666,
+  "bil_id": 1620,
+  "district_id": 5
+ },
+ {
+  "id": 1667,
+  "bil_id": 1621,
+  "district_id": 3
+ },
+ {
+  "id": 1668,
+  "bil_id": 1621,
+  "district_id": 23
+ },
+ {
+  "id": 1669,
+  "bil_id": 1622,
+  "district_id": 51
+ },
+ {
+  "id": 1670,
+  "bil_id": 1623,
+  "district_id": 52
+ },
+ {
+  "id": 1671,
+  "bil_id": 1624,
+  "district_id": 35
+ },
+ {
+  "id": 1672,
+  "bil_id": 1625,
+  "district_id": 6
+ },
+ {
+  "id": 1673,
+  "bil_id": 1626,
+  "district_id": 8
+ },
+ {
+  "id": 1674,
+  "bil_id": 1627,
+  "district_id": 25
+ },
+ {
+  "id": 1675,
+  "bil_id": 1628,
+  "district_id": 17
+ },
+ {
+  "id": 1676,
+  "bil_id": 1629,
+  "district_id": 6
+ },
+ {
+  "id": 1677,
+  "bil_id": 1630,
+  "district_id": 52
+ },
+ {
+  "id": 1678,
+  "bil_id": 1631,
+  "district_id": 52
+ },
+ {
+  "id": 1679,
+  "bil_id": 1632,
+  "district_id": 59
+ },
+ {
+  "id": 1680,
+  "bil_id": 1633,
+  "district_id": 9
+ },
+ {
+  "id": 1681,
+  "bil_id": 1634,
+  "district_id": 48
+ },
+ {
+  "id": 1682,
+  "bil_id": 1635,
+  "district_id": 17
+ },
+ {
+  "id": 1683,
+  "bil_id": 1636,
+  "district_id": 59
+ },
+ {
+  "id": 1684,
+  "bil_id": 1637,
+  "district_id": 58
+ },
+ {
+  "id": 1685,
+  "bil_id": 1638,
+  "district_id": 34
+ },
+ {
+  "id": 1686,
+  "bil_id": 1639,
+  "district_id": 36
+ },
+ {
+  "id": 1687,
+  "bil_id": 1640,
+  "district_id": 60
+ },
+ {
+  "id": 1688,
+  "bil_id": 1641,
+  "district_id": 23
+ },
+ {
+  "id": 1689,
+  "bil_id": 1642,
+  "district_id": 5
+ },
+ {
+  "id": 1690,
+  "bil_id": 1643,
+  "district_id": 4
+ },
+ {
+  "id": 1691,
+  "bil_id": 1644,
+  "district_id": 50
+ },
+ {
+  "id": 1692,
+  "bil_id": 1645,
+  "district_id": 60
+ },
+ {
+  "id": 1693,
+  "bil_id": 1646,
+  "district_id": 59
+ },
+ {
+  "id": 1694,
+  "bil_id": 1647,
+  "district_id": 6
+ },
+ {
+  "id": 1695,
+  "bil_id": 1648,
+  "district_id": 25
+ },
+ {
+  "id": 1696,
+  "bil_id": 1649,
+  "district_id": 50
+ },
+ {
+  "id": 1697,
+  "bil_id": 1650,
+  "district_id": 51
+ },
+ {
+  "id": 1698,
+  "bil_id": 1651,
+  "district_id": 60
+ },
+ {
+  "id": 1699,
+  "bil_id": 1652,
+  "district_id": 25
+ },
+ {
+  "id": 1700,
+  "bil_id": 1653,
+  "district_id": 17
+ },
+ {
+  "id": 1701,
+  "bil_id": 1654,
+  "district_id": 34
+ },
+ {
+  "id": 1702,
+  "bil_id": 1655,
+  "district_id": 25
+ },
+ {
+  "id": 1703,
+  "bil_id": 1656,
+  "district_id": 9
+ },
+ {
+  "id": 1704,
+  "bil_id": 1657,
+  "district_id": 52
+ },
+ {
+  "id": 1705,
+  "bil_id": 1658,
+  "district_id": 52
+ },
+ {
+  "id": 1706,
+  "bil_id": 1659,
+  "district_id": 47
+ },
+ {
+  "id": 1707,
+  "bil_id": 1660,
+  "district_id": 33
+ },
+ {
+  "id": 1708,
+  "bil_id": 1661,
+  "district_id": 5
+ },
+ {
+  "id": 1709,
+  "bil_id": 1661,
+  "district_id": 35
+ },
+ {
+  "id": 1710,
+  "bil_id": 1662,
+  "district_id": 4
+ },
+ {
+  "id": 1711,
+  "bil_id": 1663,
+  "district_id": 25
+ },
+ {
+  "id": 1712,
+  "bil_id": 1664,
+  "district_id": 4
+ },
+ {
+  "id": 1713,
+  "bil_id": 1665,
+  "district_id": 9
+ },
+ {
+  "id": 1714,
+  "bil_id": 1666,
+  "district_id": 52
+ },
+ {
+  "id": 1715,
+  "bil_id": 1667,
+  "district_id": 13
+ },
+ {
+  "id": 1716,
+  "bil_id": 1668,
+  "district_id": 19
+ },
+ {
+  "id": 1717,
+  "bil_id": 1669,
+  "district_id": 5
+ },
+ {
+  "id": 1718,
+  "bil_id": 1670,
+  "district_id": 52
+ },
+ {
+  "id": 1719,
+  "bil_id": 1671,
+  "district_id": 51
+ },
+ {
+  "id": 1720,
+  "bil_id": 1672,
+  "district_id": 9
+ },
+ {
+  "id": 1721,
+  "bil_id": 1673,
+  "district_id": 51
+ },
+ {
+  "id": 1722,
+  "bil_id": 1674,
+  "district_id": 8
+ },
+ {
+  "id": 1723,
+  "bil_id": 1675,
+  "district_id": 52
+ },
+ {
+  "id": 1724,
+  "bil_id": 1676,
+  "district_id": 48
+ },
+ {
+  "id": 1725,
+  "bil_id": 1677,
+  "district_id": 52
+ },
+ {
+  "id": 1726,
+  "bil_id": 1678,
+  "district_id": 51
+ },
+ {
+  "id": 1727,
+  "bil_id": 1679,
+  "district_id": 50
+ },
+ {
+  "id": 1728,
+  "bil_id": 1680,
+  "district_id": 59
+ },
+ {
+  "id": 1729,
+  "bil_id": 1681,
+  "district_id": 25
+ },
+ {
+  "id": 1730,
+  "bil_id": 1682,
+  "district_id": 46
+ },
+ {
+  "id": 1731,
+  "bil_id": 1683,
+  "district_id": 19
+ },
+ {
+  "id": 1732,
+  "bil_id": 1684,
+  "district_id": 60
+ },
+ {
+  "id": 1733,
+  "bil_id": 1685,
+  "district_id": 31
+ },
+ {
+  "id": 1734,
+  "bil_id": 1686,
+  "district_id": 54
+ },
+ {
+  "id": 1735,
+  "bil_id": 1687,
+  "district_id": 60
+ },
+ {
+  "id": 1736,
+  "bil_id": 1688,
+  "district_id": 2
+ },
+ {
+  "id": 1737,
+  "bil_id": 1689,
+  "district_id": 53
+ },
+ {
+  "id": 1738,
+  "bil_id": 1690,
+  "district_id": 25
+ },
+ {
+  "id": 1739,
+  "bil_id": 1691,
+  "district_id": 52
+ },
+ {
+  "id": 1740,
+  "bil_id": 1692,
+  "district_id": 40
+ },
+ {
+  "id": 1741,
+  "bil_id": 1693,
+  "district_id": 25
+ },
+ {
+  "id": 1742,
+  "bil_id": 1694,
+  "district_id": 9
+ },
+ {
+  "id": 1743,
+  "bil_id": 1694,
+  "district_id": 19
+ },
+ {
+  "id": 1744,
+  "bil_id": 1695,
+  "district_id": 54
+ },
+ {
+  "id": 1745,
+  "bil_id": 1696,
+  "district_id": 6
+ },
+ {
+  "id": 1746,
+  "bil_id": 1697,
+  "district_id": 25
+ },
+ {
+  "id": 1747,
+  "bil_id": 1698,
+  "district_id": 6
+ },
+ {
+  "id": 1748,
+  "bil_id": 1699,
+  "district_id": 59
+ },
+ {
+  "id": 1749,
+  "bil_id": 1700,
+  "district_id": 59
+ },
+ {
+  "id": 1750,
+  "bil_id": 1701,
+  "district_id": 52
+ },
+ {
+  "id": 1751,
+  "bil_id": 1702,
+  "district_id": 52
+ },
+ {
+  "id": 1752,
+  "bil_id": 1703,
+  "district_id": 40
+ },
+ {
+  "id": 1753,
+  "bil_id": 1704,
+  "district_id": 31
+ },
+ {
+  "id": 1754,
+  "bil_id": 1705,
+  "district_id": 59
+ },
+ {
+  "id": 1755,
+  "bil_id": 1706,
+  "district_id": 6
+ },
+ {
+  "id": 1756,
+  "bil_id": 1707,
+  "district_id": 50
+ },
+ {
+  "id": 1757,
+  "bil_id": 1708,
+  "district_id": 9
+ },
+ {
+  "id": 1758,
+  "bil_id": 1709,
+  "district_id": 59
+ },
+ {
+  "id": 1759,
+  "bil_id": 1710,
+  "district_id": 9
+ },
+ {
+  "id": 1760,
+  "bil_id": 1711,
+  "district_id": 9
+ },
+ {
+  "id": 1761,
+  "bil_id": 1712,
+  "district_id": 30
+ },
+ {
+  "id": 1762,
+  "bil_id": 1713,
+  "district_id": 5
+ },
+ {
+  "id": 1763,
+  "bil_id": 1713,
+  "district_id": 39
+ },
+ {
+  "id": 1764,
+  "bil_id": 1714,
+  "district_id": 50
+ },
+ {
+  "id": 1765,
+  "bil_id": 1715,
+  "district_id": 52
+ },
+ {
+  "id": 1766,
+  "bil_id": 1716,
+  "district_id": 35
+ },
+ {
+  "id": 1767,
+  "bil_id": 1717,
+  "district_id": 52
+ },
+ {
+  "id": 1768,
+  "bil_id": 1718,
+  "district_id": 52
+ },
+ {
+  "id": 1769,
+  "bil_id": 1719,
+  "district_id": 2
+ },
+ {
+  "id": 1770,
+  "bil_id": 1720,
+  "district_id": 9
+ },
+ {
+  "id": 1771,
+  "bil_id": 1721,
+  "district_id": 2
+ },
+ {
+  "id": 1772,
+  "bil_id": 1722,
+  "district_id": 14
+ },
+ {
+  "id": 1773,
+  "bil_id": 1723,
+  "district_id": 53
+ },
+ {
+  "id": 1774,
+  "bil_id": 1724,
+  "district_id": 53
+ },
+ {
+  "id": 1775,
+  "bil_id": 1725,
+  "district_id": 60
+ },
+ {
+  "id": 1776,
+  "bil_id": 1726,
+  "district_id": 27
+ },
+ {
+  "id": 1777,
+  "bil_id": 1727,
+  "district_id": 13
+ },
+ {
+  "id": 1778,
+  "bil_id": 1728,
+  "district_id": 4
+ },
+ {
+  "id": 1779,
+  "bil_id": 1729,
+  "district_id": 52
+ },
+ {
+  "id": 1780,
+  "bil_id": 1730,
+  "district_id": 6
+ },
+ {
+  "id": 1781,
+  "bil_id": 1731,
+  "district_id": 9
+ },
+ {
+  "id": 1782,
+  "bil_id": 1732,
+  "district_id": 46
+ },
+ {
+  "id": 1783,
+  "bil_id": 1733,
+  "district_id": 52
+ },
+ {
+  "id": 1784,
+  "bil_id": 1734,
+  "district_id": 52
+ },
+ {
+  "id": 1785,
+  "bil_id": 1735,
+  "district_id": 40
+ },
+ {
+  "id": 1786,
+  "bil_id": 1736,
+  "district_id": 59
+ },
+ {
+  "id": 1787,
+  "bil_id": 1737,
+  "district_id": 50
+ },
+ {
+  "id": 1788,
+  "bil_id": 1738,
+  "district_id": 50
+ },
+ {
+  "id": 1789,
+  "bil_id": 1739,
+  "district_id": 5
+ },
+ {
+  "id": 1790,
+  "bil_id": 1740,
+  "district_id": 19
+ },
+ {
+  "id": 1791,
+  "bil_id": 1741,
+  "district_id": 6
+ },
+ {
+  "id": 1792,
+  "bil_id": 1742,
+  "district_id": 25
+ },
+ {
+  "id": 1793,
+  "bil_id": 1743,
+  "district_id": 25
+ },
+ {
+  "id": 1794,
+  "bil_id": 1744,
+  "district_id": 59
+ },
+ {
+  "id": 1795,
+  "bil_id": 1745,
+  "district_id": 34
+ },
+ {
+  "id": 1796,
+  "bil_id": 1746,
+  "district_id": 4
+ },
+ {
+  "id": 1797,
+  "bil_id": 1747,
+  "district_id": 19
+ },
+ {
+  "id": 1798,
+  "bil_id": 1748,
+  "district_id": 59
+ },
+ {
+  "id": 1799,
+  "bil_id": 1749,
+  "district_id": 6
+ },
+ {
+  "id": 1800,
+  "bil_id": 1750,
+  "district_id": 30
+ },
+ {
+  "id": 1801,
+  "bil_id": 1751,
+  "district_id": 50
+ },
+ {
+  "id": 1802,
+  "bil_id": 1752,
+  "district_id": 34
+ },
+ {
+  "id": 1803,
+  "bil_id": 1753,
+  "district_id": 52
+ },
+ {
+  "id": 1804,
+  "bil_id": 1754,
+  "district_id": 6
+ },
+ {
+  "id": 1805,
+  "bil_id": 1755,
+  "district_id": 53
+ },
+ {
+  "id": 1806,
+  "bil_id": 1756,
+  "district_id": 52
+ },
+ {
+  "id": 1807,
+  "bil_id": 1757,
+  "district_id": 52
+ },
+ {
+  "id": 1808,
+  "bil_id": 1758,
+  "district_id": 52
+ },
+ {
+  "id": 1809,
+  "bil_id": 1759,
+  "district_id": 52
+ },
+ {
+  "id": 1810,
+  "bil_id": 1760,
+  "district_id": 25
+ },
+ {
+  "id": 1811,
+  "bil_id": 1761,
+  "district_id": 6
+ },
+ {
+  "id": 1812,
+  "bil_id": 1762,
+  "district_id": 52
+ },
+ {
+  "id": 1813,
+  "bil_id": 1763,
+  "district_id": 54
+ },
+ {
+  "id": 1814,
+  "bil_id": 1764,
+  "district_id": 59
+ },
+ {
+  "id": 1815,
+  "bil_id": 1765,
+  "district_id": 60
+ },
+ {
+  "id": 1816,
+  "bil_id": 1766,
+  "district_id": 59
+ },
+ {
+  "id": 1817,
+  "bil_id": 1767,
+  "district_id": 19
+ },
+ {
+  "id": 1818,
+  "bil_id": 1768,
+  "district_id": 6
+ },
+ {
+  "id": 1819,
+  "bil_id": 1769,
+  "district_id": 59
+ },
+ {
+  "id": 1820,
+  "bil_id": 1770,
+  "district_id": 54
+ },
+ {
+  "id": 1821,
+  "bil_id": 1771,
+  "district_id": 50
+ },
+ {
+  "id": 1822,
+  "bil_id": 1772,
+  "district_id": 25
+ },
+ {
+  "id": 1823,
+  "bil_id": 1773,
+  "district_id": 54
+ },
+ {
+  "id": 1824,
+  "bil_id": 1773,
+  "district_id": 55
+ },
+ {
+  "id": 1825,
+  "bil_id": 1774,
+  "district_id": 48
+ },
+ {
+  "id": 1826,
+  "bil_id": 1775,
+  "district_id": 52
+ },
+ {
+  "id": 1827,
+  "bil_id": 1776,
+  "district_id": 6
+ },
+ {
+  "id": 1828,
+  "bil_id": 1777,
+  "district_id": 50
+ },
+ {
+  "id": 1829,
+  "bil_id": 1778,
+  "district_id": 9
+ },
+ {
+  "id": 1830,
+  "bil_id": 1779,
+  "district_id": 25
+ },
+ {
+  "id": 1831,
+  "bil_id": 1780,
+  "district_id": 4
+ },
+ {
+  "id": 1832,
+  "bil_id": 1781,
+  "district_id": 52
+ },
+ {
+  "id": 1833,
+  "bil_id": 1782,
+  "district_id": 9
+ },
+ {
+  "id": 1834,
+  "bil_id": 1783,
+  "district_id": 59
+ },
+ {
+  "id": 1835,
+  "bil_id": 1784,
+  "district_id": 52
+ },
+ {
+  "id": 1836,
+  "bil_id": 1785,
+  "district_id": 52
+ },
+ {
+  "id": 1837,
+  "bil_id": 1786,
+  "district_id": 6
+ },
+ {
+  "id": 1838,
+  "bil_id": 1787,
+  "district_id": 59
+ },
+ {
+  "id": 1839,
+  "bil_id": 1788,
+  "district_id": 6
+ },
+ {
+  "id": 1840,
+  "bil_id": 1789,
+  "district_id": 54
+ },
+ {
+  "id": 1841,
+  "bil_id": 1790,
+  "district_id": 59
+ },
+ {
+  "id": 1842,
+  "bil_id": 1791,
+  "district_id": 35
+ },
+ {
+  "id": 1843,
+  "bil_id": 1792,
+  "district_id": 48
+ },
+ {
+  "id": 1844,
+  "bil_id": 1793,
+  "district_id": 53
+ },
+ {
+  "id": 1845,
+  "bil_id": 1794,
+  "district_id": 8
+ },
+ {
+  "id": 1846,
+  "bil_id": 1795,
+  "district_id": 9
+ },
+ {
+  "id": 1847,
+  "bil_id": 1796,
+  "district_id": 50
+ },
+ {
+  "id": 1848,
+  "bil_id": 1797,
+  "district_id": 50
+ },
+ {
+  "id": 1849,
+  "bil_id": 1798,
+  "district_id": 2
+ },
+ {
+  "id": 1850,
+  "bil_id": 1799,
+  "district_id": 52
+ },
+ {
+  "id": 1851,
+  "bil_id": 1800,
+  "district_id": 52
+ },
+ {
+  "id": 1852,
+  "bil_id": 1801,
+  "district_id": 52
+ },
+ {
+  "id": 1853,
+  "bil_id": 1802,
+  "district_id": 51
+ },
+ {
+  "id": 1854,
+  "bil_id": 1803,
+  "district_id": 14
+ },
+ {
+  "id": 1855,
+  "bil_id": 1804,
+  "district_id": 50
+ },
+ {
+  "id": 1856,
+  "bil_id": 1805,
+  "district_id": 50
+ },
+ {
+  "id": 1857,
+  "bil_id": 1806,
+  "district_id": 52
+ },
+ {
+  "id": 1858,
+  "bil_id": 1807,
+  "district_id": 59
+ },
+ {
+  "id": 1859,
+  "bil_id": 1808,
+  "district_id": 17
+ },
+ {
+  "id": 1860,
+  "bil_id": 1809,
+  "district_id": 36
+ },
+ {
+  "id": 1861,
+  "bil_id": 1810,
+  "district_id": 30
+ },
+ {
+  "id": 1862,
+  "bil_id": 1811,
+  "district_id": 59
+ },
+ {
+  "id": 1863,
+  "bil_id": 1812,
+  "district_id": 53
+ },
+ {
+  "id": 1864,
+  "bil_id": 1813,
+  "district_id": 19
+ },
+ {
+  "id": 1865,
+  "bil_id": 1814,
+  "district_id": 53
+ },
+ {
+  "id": 1866,
+  "bil_id": 1815,
+  "district_id": 19
+ },
+ {
+  "id": 1867,
+  "bil_id": 1816,
+  "district_id": 52
+ },
+ {
+  "id": 1868,
+  "bil_id": 1817,
+  "district_id": 59
+ },
+ {
+  "id": 1869,
+  "bil_id": 1818,
+  "district_id": 51
+ },
+ {
+  "id": 1870,
+  "bil_id": 1819,
+  "district_id": 4
+ },
+ {
+  "id": 1871,
+  "bil_id": 1820,
+  "district_id": 42
+ },
+ {
+  "id": 1872,
+  "bil_id": 1821,
+  "district_id": 52
+ },
+ {
+  "id": 1873,
+  "bil_id": 1822,
+  "district_id": 60
+ },
+ {
+  "id": 1874,
+  "bil_id": 1823,
+  "district_id": 51
+ },
+ {
+  "id": 1875,
+  "bil_id": 1824,
+  "district_id": 25
+ },
+ {
+  "id": 1876,
+  "bil_id": 1825,
+  "district_id": 9
+ },
+ {
+  "id": 1877,
+  "bil_id": 1826,
+  "district_id": 52
+ },
+ {
+  "id": 1878,
+  "bil_id": 1827,
+  "district_id": 25
+ },
+ {
+  "id": 1879,
+  "bil_id": 1828,
+  "district_id": 25
+ },
+ {
+  "id": 1880,
+  "bil_id": 1829,
+  "district_id": 25
+ },
+ {
+  "id": 1881,
+  "bil_id": 1830,
+  "district_id": 6
+ },
+ {
+  "id": 1882,
+  "bil_id": 1831,
+  "district_id": 6
+ },
+ {
+  "id": 1883,
+  "bil_id": 1832,
+  "district_id": 9
+ },
+ {
+  "id": 1884,
+  "bil_id": 1833,
+  "district_id": 14
+ },
+ {
+  "id": 1885,
+  "bil_id": 1834,
+  "district_id": 9
+ },
+ {
+  "id": 1886,
+  "bil_id": 1835,
+  "district_id": 59
+ },
+ {
+  "id": 1887,
+  "bil_id": 1836,
+  "district_id": 17
+ },
+ {
+  "id": 1888,
+  "bil_id": 1837,
+  "district_id": 19
+ },
+ {
+  "id": 1889,
+  "bil_id": 1838,
+  "district_id": 25
+ },
+ {
+  "id": 1890,
+  "bil_id": 1839,
+  "district_id": 52
+ },
+ {
+  "id": 1891,
+  "bil_id": 1840,
+  "district_id": 9
+ },
+ {
+  "id": 1892,
+  "bil_id": 1841,
+  "district_id": 17
+ },
+ {
+  "id": 1893,
+  "bil_id": 1842,
+  "district_id": 25
+ },
+ {
+  "id": 1894,
+  "bil_id": 1843,
+  "district_id": 9
+ },
+ {
+  "id": 1895,
+  "bil_id": 1844,
+  "district_id": 9
+ },
+ {
+  "id": 1896,
+  "bil_id": 1845,
+  "district_id": 6
+ },
+ {
+  "id": 1897,
+  "bil_id": 1846,
+  "district_id": 51
+ },
+ {
+  "id": 1898,
+  "bil_id": 1847,
+  "district_id": 9
+ },
+ {
+  "id": 1899,
+  "bil_id": 1848,
+  "district_id": 31
+ },
+ {
+  "id": 1900,
+  "bil_id": 1849,
+  "district_id": 59
+ },
+ {
+  "id": 1901,
+  "bil_id": 1850,
+  "district_id": 2
+ },
+ {
+  "id": 1902,
+  "bil_id": 1851,
+  "district_id": 52
+ },
+ {
+  "id": 1903,
+  "bil_id": 1852,
+  "district_id": 59
+ },
+ {
+  "id": 1904,
+  "bil_id": 1853,
+  "district_id": 52
+ },
+ {
+  "id": 1905,
+  "bil_id": 1854,
+  "district_id": 52
+ },
+ {
+  "id": 1906,
+  "bil_id": 1855,
+  "district_id": 25
+ },
+ {
+  "id": 1907,
+  "bil_id": 1856,
+  "district_id": 48
+ },
+ {
+  "id": 1908,
+  "bil_id": 1857,
+  "district_id": 8
+ },
+ {
+  "id": 1909,
+  "bil_id": 1858,
+  "district_id": 6
+ },
+ {
+  "id": 1910,
+  "bil_id": 1859,
+  "district_id": 50
+ },
+ {
+  "id": 1911,
+  "bil_id": 1860,
+  "district_id": 59
+ },
+ {
+  "id": 1912,
+  "bil_id": 1861,
+  "district_id": 52
+ },
+ {
+  "id": 1913,
+  "bil_id": 1861,
+  "district_id": 59
+ },
+ {
+  "id": 1914,
+  "bil_id": 1862,
+  "district_id": 9
+ },
+ {
+  "id": 1915,
+  "bil_id": 1863,
+  "district_id": 6
+ },
+ {
+  "id": 1916,
+  "bil_id": 1863,
+  "district_id": 51
+ },
+ {
+  "id": 1917,
+  "bil_id": 1864,
+  "district_id": 25
+ },
+ {
+  "id": 1918,
+  "bil_id": 1865,
+  "district_id": 52
+ },
+ {
+  "id": 1919,
+  "bil_id": 1866,
+  "district_id": 59
+ },
+ {
+  "id": 1920,
+  "bil_id": 1867,
+  "district_id": 40
+ },
+ {
+  "id": 1921,
+  "bil_id": 1868,
+  "district_id": 25
+ },
+ {
+  "id": 1922,
+  "bil_id": 1869,
+  "district_id": 25
+ },
+ {
+  "id": 1923,
+  "bil_id": 1870,
+  "district_id": 52
+ },
+ {
+  "id": 1924,
+  "bil_id": 1871,
+  "district_id": 59
+ },
+ {
+  "id": 1925,
+  "bil_id": 1872,
+  "district_id": 9
+ },
+ {
+  "id": 1926,
+  "bil_id": 1873,
+  "district_id": 25
+ },
+ {
+  "id": 1927,
+  "bil_id": 1874,
+  "district_id": 52
+ },
+ {
+  "id": 1928,
+  "bil_id": 1875,
+  "district_id": 52
+ },
+ {
+  "id": 1929,
+  "bil_id": 1876,
+  "district_id": 5
+ },
+ {
+  "id": 1930,
+  "bil_id": 1877,
+  "district_id": 6
+ },
+ {
+  "id": 1931,
+  "bil_id": 1878,
+  "district_id": 52
+ },
+ {
+  "id": 1932,
+  "bil_id": 1879,
+  "district_id": 25
+ },
+ {
+  "id": 1933,
+  "bil_id": 1880,
+  "district_id": 25
+ },
+ {
+  "id": 1934,
+  "bil_id": 1881,
+  "district_id": 9
+ },
+ {
+  "id": 1935,
+  "bil_id": 1882,
+  "district_id": 48
+ },
+ {
+  "id": 1936,
+  "bil_id": 1883,
+  "district_id": 25
+ },
+ {
+  "id": 1937,
+  "bil_id": 1884,
+  "district_id": 53
+ },
+ {
+  "id": 1938,
+  "bil_id": 1885,
+  "district_id": 9
+ },
+ {
+  "id": 1939,
+  "bil_id": 1886,
+  "district_id": 52
+ },
+ {
+  "id": 1940,
+  "bil_id": 1887,
+  "district_id": 52
+ },
+ {
+  "id": 1941,
+  "bil_id": 1888,
+  "district_id": 29
+ },
+ {
+  "id": 1942,
+  "bil_id": 1889,
+  "district_id": 40
+ },
+ {
+  "id": 1943,
+  "bil_id": 1890,
+  "district_id": 52
+ },
+ {
+  "id": 1944,
+  "bil_id": 1891,
+  "district_id": 52
+ },
+ {
+  "id": 1945,
+  "bil_id": 1892,
+  "district_id": 27
+ },
+ {
+  "id": 1946,
+  "bil_id": 1893,
+  "district_id": 17
+ },
+ {
+  "id": 1947,
+  "bil_id": 1894,
+  "district_id": 23
+ },
+ {
+  "id": 1948,
+  "bil_id": 1895,
+  "district_id": 54
+ },
+ {
+  "id": 1949,
+  "bil_id": 1896,
+  "district_id": 25
+ },
+ {
+  "id": 1950,
+  "bil_id": 1897,
+  "district_id": 51
+ },
+ {
+  "id": 1951,
+  "bil_id": 1898,
+  "district_id": 52
+ },
+ {
+  "id": 1952,
+  "bil_id": 1899,
+  "district_id": 9
+ },
+ {
+  "id": 1953,
+  "bil_id": 1900,
+  "district_id": 54
+ },
+ {
+  "id": 1954,
+  "bil_id": 1901,
+  "district_id": 54
+ },
+ {
+  "id": 1955,
+  "bil_id": 1902,
+  "district_id": 25
+ },
+ {
+  "id": 1956,
+  "bil_id": 1903,
+  "district_id": 5
+ },
+ {
+  "id": 1957,
+  "bil_id": 1904,
+  "district_id": 13
+ },
+ {
+  "id": 1958,
+  "bil_id": 1905,
+  "district_id": 25
+ },
+ {
+  "id": 1959,
+  "bil_id": 1906,
+  "district_id": 25
+ },
+ {
+  "id": 1960,
+  "bil_id": 1907,
+  "district_id": 24
+ },
+ {
+  "id": 1961,
+  "bil_id": 1908,
+  "district_id": 9
+ },
+ {
+  "id": 1962,
+  "bil_id": 1909,
+  "district_id": 46
+ },
+ {
+  "id": 1963,
+  "bil_id": 1910,
+  "district_id": 37
+ },
+ {
+  "id": 1964,
+  "bil_id": 1911,
+  "district_id": 25
+ },
+ {
+  "id": 1965,
+  "bil_id": 1912,
+  "district_id": 59
+ },
+ {
+  "id": 1966,
+  "bil_id": 1913,
+  "district_id": 17
+ },
+ {
+  "id": 1967,
+  "bil_id": 1914,
+  "district_id": 59
+ },
+ {
+  "id": 1968,
+  "bil_id": 1915,
+  "district_id": 50
+ },
+ {
+  "id": 1969,
+  "bil_id": 1916,
+  "district_id": 59
+ },
+ {
+  "id": 1970,
+  "bil_id": 1917,
+  "district_id": 59
+ },
+ {
+  "id": 1971,
+  "bil_id": 1918,
+  "district_id": 19
+ },
+ {
+  "id": 1972,
+  "bil_id": 1919,
+  "district_id": 59
+ },
+ {
+  "id": 1973,
+  "bil_id": 1920,
+  "district_id": 6
+ },
+ {
+  "id": 1974,
+  "bil_id": 1921,
+  "district_id": 6
+ },
+ {
+  "id": 1975,
+  "bil_id": 1922,
+  "district_id": 52
+ },
+ {
+  "id": 1976,
+  "bil_id": 1923,
+  "district_id": 4
+ },
+ {
+  "id": 1977,
+  "bil_id": 1924,
+  "district_id": 6
+ },
+ {
+  "id": 1978,
+  "bil_id": 1925,
+  "district_id": 13
+ },
+ {
+  "id": 1979,
+  "bil_id": 1926,
+  "district_id": 46
+ },
+ {
+  "id": 1980,
+  "bil_id": 1927,
+  "district_id": 50
+ },
+ {
+  "id": 1981,
+  "bil_id": 1928,
+  "district_id": 14
+ },
+ {
+  "id": 1982,
+  "bil_id": 1929,
+  "district_id": 56
+ },
+ {
+  "id": 1983,
+  "bil_id": 1930,
+  "district_id": 51
+ },
+ {
+  "id": 1984,
+  "bil_id": 1931,
+  "district_id": 17
+ },
+ {
+  "id": 1985,
+  "bil_id": 1932,
+  "district_id": 6
+ },
+ {
+  "id": 1986,
+  "bil_id": 1933,
+  "district_id": 25
+ },
+ {
+  "id": 1987,
+  "bil_id": 1934,
+  "district_id": 9
+ },
+ {
+  "id": 1988,
+  "bil_id": 1935,
+  "district_id": 5
+ },
+ {
+  "id": 1989,
+  "bil_id": 1936,
+  "district_id": 50
+ },
+ {
+  "id": 1990,
+  "bil_id": 1937,
+  "district_id": 59
+ },
+ {
+  "id": 1991,
+  "bil_id": 1938,
+  "district_id": 52
+ },
+ {
+  "id": 1992,
+  "bil_id": 1939,
+  "district_id": 52
+ },
+ {
+  "id": 1993,
+  "bil_id": 1940,
+  "district_id": 59
+ },
+ {
+  "id": 1994,
+  "bil_id": 1941,
+  "district_id": 50
+ },
+ {
+  "id": 1995,
+  "bil_id": 1942,
+  "district_id": 6
+ },
+ {
+  "id": 1996,
+  "bil_id": 1943,
+  "district_id": 6
+ },
+ {
+  "id": 1997,
+  "bil_id": 1944,
+  "district_id": 6
+ },
+ {
+  "id": 1998,
+  "bil_id": 1945,
+  "district_id": 51
+ },
+ {
+  "id": 1999,
+  "bil_id": 1946,
+  "district_id": 50
+ },
+ {
+  "id": 2000,
+  "bil_id": 1947,
+  "district_id": 6
+ },
+ {
+  "id": 2001,
+  "bil_id": 1948,
+  "district_id": 25
+ },
+ {
+  "id": 2002,
+  "bil_id": 1949,
+  "district_id": 9
+ },
+ {
+  "id": 2003,
+  "bil_id": 1950,
+  "district_id": 59
+ },
+ {
+  "id": 2004,
+  "bil_id": 1951,
+  "district_id": 6
+ },
+ {
+  "id": 2005,
+  "bil_id": 1952,
+  "district_id": 59
+ },
+ {
+  "id": 2006,
+  "bil_id": 1953,
+  "district_id": 25
+ },
+ {
+  "id": 2007,
+  "bil_id": 1954,
+  "district_id": 17
+ },
+ {
+  "id": 2008,
+  "bil_id": 1955,
+  "district_id": 31
+ },
+ {
+  "id": 2009,
+  "bil_id": 1956,
+  "district_id": 25
+ },
+ {
+  "id": 2010,
+  "bil_id": 1956,
+  "district_id": 59
+ },
+ {
+  "id": 2011,
+  "bil_id": 1957,
+  "district_id": 53
+ },
+ {
+  "id": 2012,
+  "bil_id": 1958,
+  "district_id": 4
+ },
+ {
+  "id": 2013,
+  "bil_id": 1959,
+  "district_id": 8
+ },
+ {
+  "id": 2014,
+  "bil_id": 1960,
+  "district_id": 5
+ },
+ {
+  "id": 2015,
+  "bil_id": 1961,
+  "district_id": 25
+ },
+ {
+  "id": 2016,
+  "bil_id": 1962,
+  "district_id": 2
+ },
+ {
+  "id": 2017,
+  "bil_id": 1963,
+  "district_id": 6
+ },
+ {
+  "id": 2018,
+  "bil_id": 1964,
+  "district_id": 59
+ },
+ {
+  "id": 2019,
+  "bil_id": 1965,
+  "district_id": 46
+ },
+ {
+  "id": 2020,
+  "bil_id": 1966,
+  "district_id": 17
+ },
+ {
+  "id": 2021,
+  "bil_id": 1967,
+  "district_id": 59
+ },
+ {
+  "id": 2022,
+  "bil_id": 1968,
+  "district_id": 59
+ },
+ {
+  "id": 2023,
+  "bil_id": 1969,
+  "district_id": 2
+ },
+ {
+  "id": 2024,
+  "bil_id": 1970,
+  "district_id": 6
+ },
+ {
+  "id": 2025,
+  "bil_id": 1971,
+  "district_id": 8
+ },
+ {
+  "id": 2026,
+  "bil_id": 1972,
+  "district_id": 50
+ },
+ {
+  "id": 2027,
+  "bil_id": 1973,
+  "district_id": 25
+ },
+ {
+  "id": 2028,
+  "bil_id": 1974,
+  "district_id": 46
+ },
+ {
+  "id": 2029,
+  "bil_id": 1975,
+  "district_id": 50
+ },
+ {
+  "id": 2030,
+  "bil_id": 1976,
+  "district_id": 6
+ },
+ {
+  "id": 2031,
+  "bil_id": 1977,
+  "district_id": 59
+ },
+ {
+  "id": 2032,
+  "bil_id": 1978,
+  "district_id": 50
+ },
+ {
+  "id": 2033,
+  "bil_id": 1979,
+  "district_id": 25
+ },
+ {
+  "id": 2034,
+  "bil_id": 1980,
+  "district_id": 17
+ },
+ {
+  "id": 2035,
+  "bil_id": 1981,
+  "district_id": 50
+ },
+ {
+  "id": 2036,
+  "bil_id": 1982,
+  "district_id": 16
+ },
+ {
+  "id": 2037,
+  "bil_id": 1983,
+  "district_id": 50
+ },
+ {
+  "id": 2038,
+  "bil_id": 1984,
+  "district_id": 54
+ },
+ {
+  "id": 2039,
+  "bil_id": 1985,
+  "district_id": 60
+ },
+ {
+  "id": 2040,
+  "bil_id": 1986,
+  "district_id": 59
+ },
+ {
+  "id": 2041,
+  "bil_id": 1987,
+  "district_id": 9
+ },
+ {
+  "id": 2042,
+  "bil_id": 1988,
+  "district_id": 60
+ },
+ {
+  "id": 2043,
+  "bil_id": 1989,
+  "district_id": 13
+ },
+ {
+  "id": 2044,
+  "bil_id": 1990,
+  "district_id": 25
+ },
+ {
+  "id": 2045,
+  "bil_id": 1991,
+  "district_id": 34
+ },
+ {
+  "id": 2046,
+  "bil_id": 1992,
+  "district_id": 50
+ },
+ {
+  "id": 2047,
+  "bil_id": 1993,
+  "district_id": 2
+ },
+ {
+  "id": 2048,
+  "bil_id": 1994,
+  "district_id": 52
+ },
+ {
+  "id": 2049,
+  "bil_id": 1995,
+  "district_id": 50
+ },
+ {
+  "id": 2050,
+  "bil_id": 1996,
+  "district_id": 5
+ },
+ {
+  "id": 2051,
+  "bil_id": 1996,
+  "district_id": 35
+ },
+ {
+  "id": 2052,
+  "bil_id": 1997,
+  "district_id": 23
+ },
+ {
+  "id": 2053,
+  "bil_id": 1998,
+  "district_id": 59
+ },
+ {
+  "id": 2054,
+  "bil_id": 1999,
+  "district_id": 51
+ },
+ {
+  "id": 2055,
+  "bil_id": 2000,
+  "district_id": 25
+ },
+ {
+  "id": 2056,
+  "bil_id": 2001,
+  "district_id": 2
+ },
+ {
+  "id": 2057,
+  "bil_id": 2002,
+  "district_id": 52
+ },
+ {
+  "id": 2058,
+  "bil_id": 2003,
+  "district_id": 54
+ },
+ {
+  "id": 2059,
+  "bil_id": 2004,
+  "district_id": 46
+ },
+ {
+  "id": 2060,
+  "bil_id": 2005,
+  "district_id": 5
+ },
+ {
+  "id": 2061,
+  "bil_id": 2006,
+  "district_id": 6
+ },
+ {
+  "id": 2062,
+  "bil_id": 2007,
+  "district_id": 52
+ },
+ {
+  "id": 2063,
+  "bil_id": 2008,
+  "district_id": 59
+ },
+ {
+  "id": 2064,
+  "bil_id": 2009,
+  "district_id": 5
+ },
+ {
+  "id": 2065,
+  "bil_id": 2009,
+  "district_id": 39
+ },
+ {
+  "id": 2066,
+  "bil_id": 2010,
+  "district_id": 54
+ },
+ {
+  "id": 2067,
+  "bil_id": 2011,
+  "district_id": 2
+ },
+ {
+  "id": 2068,
+  "bil_id": 2012,
+  "district_id": 56
+ },
+ {
+  "id": 2069,
+  "bil_id": 2013,
+  "district_id": 25
+ },
+ {
+  "id": 2070,
+  "bil_id": 2014,
+  "district_id": 53
+ },
+ {
+  "id": 2071,
+  "bil_id": 2015,
+  "district_id": 6
+ },
+ {
+  "id": 2072,
+  "bil_id": 2016,
+  "district_id": 51
+ },
+ {
+  "id": 2073,
+  "bil_id": 2017,
+  "district_id": 6
+ },
+ {
+  "id": 2074,
+  "bil_id": 2018,
+  "district_id": 59
+ },
+ {
+  "id": 2075,
+  "bil_id": 2019,
+  "district_id": 59
+ },
+ {
+  "id": 2076,
+  "bil_id": 2020,
+  "district_id": 33
+ },
+ {
+  "id": 2077,
+  "bil_id": 2021,
+  "district_id": 58
+ },
+ {
+  "id": 2078,
+  "bil_id": 2022,
+  "district_id": 50
+ },
+ {
+  "id": 2079,
+  "bil_id": 2023,
+  "district_id": 60
+ },
+ {
+  "id": 2080,
+  "bil_id": 2024,
+  "district_id": 52
+ },
+ {
+  "id": 2081,
+  "bil_id": 2025,
+  "district_id": 52
+ },
+ {
+  "id": 2082,
+  "bil_id": 2026,
+  "district_id": 51
+ },
+ {
+  "id": 2083,
+  "bil_id": 2027,
+  "district_id": 9
+ },
+ {
+  "id": 2084,
+  "bil_id": 2028,
+  "district_id": 51
+ },
+ {
+  "id": 2085,
+  "bil_id": 2029,
+  "district_id": 50
+ },
+ {
+  "id": 2086,
+  "bil_id": 2030,
+  "district_id": 59
+ },
+ {
+  "id": 2087,
+  "bil_id": 2031,
+  "district_id": 23
+ },
+ {
+  "id": 2088,
+  "bil_id": 2032,
+  "district_id": 52
+ },
+ {
+  "id": 2089,
+  "bil_id": 2033,
+  "district_id": 9
+ },
+ {
+  "id": 2090,
+  "bil_id": 2034,
+  "district_id": 59
+ },
+ {
+  "id": 2091,
+  "bil_id": 2035,
+  "district_id": 6
+ },
+ {
+  "id": 2092,
+  "bil_id": 2036,
+  "district_id": 52
+ },
+ {
+  "id": 2093,
+  "bil_id": 2037,
+  "district_id": 51
+ },
+ {
+  "id": 2094,
+  "bil_id": 2038,
+  "district_id": 52
+ },
+ {
+  "id": 2095,
+  "bil_id": 2039,
+  "district_id": 25
+ },
+ {
+  "id": 2096,
+  "bil_id": 2040,
+  "district_id": 59
+ },
+ {
+  "id": 2097,
+  "bil_id": 2041,
+  "district_id": 2
+ },
+ {
+  "id": 2098,
+  "bil_id": 2042,
+  "district_id": 6
+ },
+ {
+  "id": 2099,
+  "bil_id": 2043,
+  "district_id": 52
+ },
+ {
+  "id": 2100,
+  "bil_id": 2044,
+  "district_id": 17
+ },
+ {
+  "id": 2101,
+  "bil_id": 2044,
+  "district_id": 27
+ },
+ {
+  "id": 2102,
+  "bil_id": 2045,
+  "district_id": 50
+ },
+ {
+  "id": 2103,
+  "bil_id": 2046,
+  "district_id": 17
+ },
+ {
+  "id": 2104,
+  "bil_id": 2047,
+  "district_id": 34
+ },
+ {
+  "id": 2105,
+  "bil_id": 2048,
+  "district_id": 34
+ },
+ {
+  "id": 2106,
+  "bil_id": 2049,
+  "district_id": 59
+ },
+ {
+  "id": 2107,
+  "bil_id": 2050,
+  "district_id": 59
+ },
+ {
+  "id": 2108,
+  "bil_id": 2051,
+  "district_id": 4
+ },
+ {
+  "id": 2109,
+  "bil_id": 2052,
+  "district_id": 52
+ },
+ {
+  "id": 2110,
+  "bil_id": 2053,
+  "district_id": 16
+ },
+ {
+  "id": 2111,
+  "bil_id": 2054,
+  "district_id": 2
+ },
+ {
+  "id": 2112,
+  "bil_id": 2055,
+  "district_id": 4
+ },
+ {
+  "id": 2113,
+  "bil_id": 2056,
+  "district_id": 48
+ },
+ {
+  "id": 2114,
+  "bil_id": 2057,
+  "district_id": 52
+ },
+ {
+  "id": 2115,
+  "bil_id": 2058,
+  "district_id": 6
+ },
+ {
+  "id": 2116,
+  "bil_id": 2059,
+  "district_id": 2
+ },
+ {
+  "id": 2117,
+  "bil_id": 2060,
+  "district_id": 2
+ },
+ {
+  "id": 2118,
+  "bil_id": 2061,
+  "district_id": 9
+ },
+ {
+  "id": 2119,
+  "bil_id": 2062,
+  "district_id": 31
+ },
+ {
+  "id": 2120,
+  "bil_id": 2063,
+  "district_id": 53
+ },
+ {
+  "id": 2121,
+  "bil_id": 2064,
+  "district_id": 49
+ },
+ {
+  "id": 2122,
+  "bil_id": 2065,
+  "district_id": 46
+ },
+ {
+  "id": 2123,
+  "bil_id": 2066,
+  "district_id": 25
+ },
+ {
+  "id": 2124,
+  "bil_id": 2067,
+  "district_id": 53
+ },
+ {
+  "id": 2125,
+  "bil_id": 2068,
+  "district_id": 25
+ },
+ {
+  "id": 2126,
+  "bil_id": 2069,
+  "district_id": 60
+ },
+ {
+  "id": 2127,
+  "bil_id": 2070,
+  "district_id": 25
+ },
+ {
+  "id": 2128,
+  "bil_id": 2071,
+  "district_id": 60
+ },
+ {
+  "id": 2129,
+  "bil_id": 2072,
+  "district_id": 25
+ },
+ {
+  "id": 2130,
+  "bil_id": 2073,
+  "district_id": 55
+ },
+ {
+  "id": 2131,
+  "bil_id": 2074,
+  "district_id": 46
+ },
+ {
+  "id": 2132,
+  "bil_id": 2075,
+  "district_id": 5
+ },
+ {
+  "id": 2133,
+  "bil_id": 2076,
+  "district_id": 52
+ },
+ {
+  "id": 2134,
+  "bil_id": 2077,
+  "district_id": 14
+ },
+ {
+  "id": 2135,
+  "bil_id": 2078,
+  "district_id": 25
+ },
+ {
+  "id": 2136,
+  "bil_id": 2079,
+  "district_id": 35
+ },
+ {
+  "id": 2137,
+  "bil_id": 2080,
+  "district_id": 9
+ },
+ {
+  "id": 2138,
+  "bil_id": 2081,
+  "district_id": 8
+ },
+ {
+  "id": 2139,
+  "bil_id": 2082,
+  "district_id": 51
+ },
+ {
+  "id": 2140,
+  "bil_id": 2083,
+  "district_id": 59
+ },
+ {
+  "id": 2141,
+  "bil_id": 2084,
+  "district_id": 51
+ },
+ {
+  "id": 2142,
+  "bil_id": 2085,
+  "district_id": 6
+ },
+ {
+  "id": 2143,
+  "bil_id": 2086,
+  "district_id": 52
+ },
+ {
+  "id": 2144,
+  "bil_id": 2087,
+  "district_id": 6
+ },
+ {
+  "id": 2145,
+  "bil_id": 2088,
+  "district_id": 9
+ },
+ {
+  "id": 2146,
+  "bil_id": 2089,
+  "district_id": 59
+ },
+ {
+  "id": 2147,
+  "bil_id": 2090,
+  "district_id": 54
+ },
+ {
+  "id": 2148,
+  "bil_id": 2091,
+  "district_id": 52
+ },
+ {
+  "id": 2149,
+  "bil_id": 2092,
+  "district_id": 17
+ },
+ {
+  "id": 2150,
+  "bil_id": 2093,
+  "district_id": 51
+ },
+ {
+  "id": 2151,
+  "bil_id": 2094,
+  "district_id": 50
+ },
+ {
+  "id": 2152,
+  "bil_id": 2095,
+  "district_id": 54
+ },
+ {
+  "id": 2153,
+  "bil_id": 2096,
+  "district_id": 7
+ },
+ {
+  "id": 2154,
+  "bil_id": 2097,
+  "district_id": 6
+ },
+ {
+  "id": 2155,
+  "bil_id": 2098,
+  "district_id": 14
+ },
+ {
+  "id": 2156,
+  "bil_id": 2099,
+  "district_id": 52
+ },
+ {
+  "id": 2157,
+  "bil_id": 2100,
+  "district_id": 51
+ },
+ {
+  "id": 2158,
+  "bil_id": 2101,
+  "district_id": 4
+ },
+ {
+  "id": 2159,
+  "bil_id": 2102,
+  "district_id": 50
+ },
+ {
+  "id": 2160,
+  "bil_id": 2103,
+  "district_id": 60
+ },
+ {
+  "id": 2161,
+  "bil_id": 2104,
+  "district_id": 8
+ },
+ {
+  "id": 2162,
+  "bil_id": 2105,
+  "district_id": 8
+ },
+ {
+  "id": 2163,
+  "bil_id": 2106,
+  "district_id": 50
+ },
+ {
+  "id": 2164,
+  "bil_id": 2107,
+  "district_id": 9
+ },
+ {
+  "id": 2165,
+  "bil_id": 2108,
+  "district_id": 8
+ },
+ {
+  "id": 2166,
+  "bil_id": 2109,
+  "district_id": 48
+ },
+ {
+  "id": 2167,
+  "bil_id": 2110,
+  "district_id": 6
+ },
+ {
+  "id": 2168,
+  "bil_id": 2111,
+  "district_id": 59
+ },
+ {
+  "id": 2169,
+  "bil_id": 2112,
+  "district_id": 14
+ },
+ {
+  "id": 2170,
+  "bil_id": 2113,
+  "district_id": 34
+ },
+ {
+  "id": 2171,
+  "bil_id": 2114,
+  "district_id": 59
+ },
+ {
+  "id": 2172,
+  "bil_id": 2115,
+  "district_id": 17
+ },
+ {
+  "id": 2173,
+  "bil_id": 2116,
+  "district_id": 23
+ },
+ {
+  "id": 2174,
+  "bil_id": 2117,
+  "district_id": 27
+ },
+ {
+  "id": 2175,
+  "bil_id": 2118,
+  "district_id": 35
+ },
+ {
+  "id": 2176,
+  "bil_id": 2119,
+  "district_id": 19
+ },
+ {
+  "id": 2177,
+  "bil_id": 2120,
+  "district_id": 25
+ },
+ {
+  "id": 2178,
+  "bil_id": 2121,
+  "district_id": 6
+ },
+ {
+  "id": 2179,
+  "bil_id": 2122,
+  "district_id": 9
+ },
+ {
+  "id": 2180,
+  "bil_id": 2123,
+  "district_id": 23
+ },
+ {
+  "id": 2181,
+  "bil_id": 2124,
+  "district_id": 53
+ },
+ {
+  "id": 2182,
+  "bil_id": 2125,
+  "district_id": 6
+ },
+ {
+  "id": 2183,
+  "bil_id": 2126,
+  "district_id": 52
+ },
+ {
+  "id": 2184,
+  "bil_id": 2127,
+  "district_id": 6
+ },
+ {
+  "id": 2185,
+  "bil_id": 2128,
+  "district_id": 30
+ },
+ {
+  "id": 2186,
+  "bil_id": 2129,
+  "district_id": 31
+ },
+ {
+  "id": 2187,
+  "bil_id": 2130,
+  "district_id": 6
+ },
+ {
+  "id": 2188,
+  "bil_id": 2131,
+  "district_id": 9
+ },
+ {
+  "id": 2189,
+  "bil_id": 2132,
+  "district_id": 5
+ },
+ {
+  "id": 2190,
+  "bil_id": 2132,
+  "district_id": 39
+ },
+ {
+  "id": 2191,
+  "bil_id": 2133,
+  "district_id": 52
+ },
+ {
+  "id": 2192,
+  "bil_id": 2134,
+  "district_id": 50
+ },
+ {
+  "id": 2193,
+  "bil_id": 2135,
+  "district_id": 52
+ },
+ {
+  "id": 2194,
+  "bil_id": 2136,
+  "district_id": 2
+ },
+ {
+  "id": 2195,
+  "bil_id": 2137,
+  "district_id": 14
+ },
+ {
+  "id": 2196,
+  "bil_id": 2138,
+  "district_id": 49
+ },
+ {
+  "id": 2197,
+  "bil_id": 2139,
+  "district_id": 30
+ },
+ {
+  "id": 2198,
+  "bil_id": 2140,
+  "district_id": 46
+ },
+ {
+  "id": 2199,
+  "bil_id": 2141,
+  "district_id": 54
+ },
+ {
+  "id": 2200,
+  "bil_id": 2142,
+  "district_id": 55
+ },
+ {
+  "id": 2201,
+  "bil_id": 2143,
+  "district_id": 25
+ },
+ {
+  "id": 2202,
+  "bil_id": 2144,
+  "district_id": 13
+ },
+ {
+  "id": 2203,
+  "bil_id": 2145,
+  "district_id": 52
+ },
+ {
+  "id": 2204,
+  "bil_id": 2146,
+  "district_id": 25
+ },
+ {
+  "id": 2205,
+  "bil_id": 2147,
+  "district_id": 52
+ },
+ {
+  "id": 2206,
+  "bil_id": 2148,
+  "district_id": 46
+ },
+ {
+  "id": 2207,
+  "bil_id": 2149,
+  "district_id": 9
+ },
+ {
+  "id": 2208,
+  "bil_id": 2150,
+  "district_id": 40
+ },
+ {
+  "id": 2209,
+  "bil_id": 2151,
+  "district_id": 52
+ },
+ {
+  "id": 2210,
+  "bil_id": 2152,
+  "district_id": 9
+ },
+ {
+  "id": 2211,
+  "bil_id": 2153,
+  "district_id": 25
+ },
+ {
+  "id": 2212,
+  "bil_id": 2154,
+  "district_id": 53
+ },
+ {
+  "id": 2213,
+  "bil_id": 2155,
+  "district_id": 53
+ },
+ {
+  "id": 2214,
+  "bil_id": 2156,
+  "district_id": 53
+ },
+ {
+  "id": 2215,
+  "bil_id": 2157,
+  "district_id": 2
+ },
+ {
+  "id": 2216,
+  "bil_id": 2158,
+  "district_id": 36
+ },
+ {
+  "id": 2217,
+  "bil_id": 2159,
+  "district_id": 35
+ },
+ {
+  "id": 2218,
+  "bil_id": 2160,
+  "district_id": 59
+ },
+ {
+  "id": 2219,
+  "bil_id": 2161,
+  "district_id": 25
+ },
+ {
+  "id": 2220,
+  "bil_id": 2162,
+  "district_id": 16
+ },
+ {
+  "id": 2221,
+  "bil_id": 2163,
+  "district_id": 56
+ },
+ {
+  "id": 2222,
+  "bil_id": 2164,
+  "district_id": 9
+ },
+ {
+  "id": 2223,
+  "bil_id": 2165,
+  "district_id": 52
+ },
+ {
+  "id": 2224,
+  "bil_id": 2166,
+  "district_id": 6
+ },
+ {
+  "id": 2225,
+  "bil_id": 2167,
+  "district_id": 9
+ },
+ {
+  "id": 2226,
+  "bil_id": 2168,
+  "district_id": 25
+ },
+ {
+  "id": 2227,
+  "bil_id": 2169,
+  "district_id": 60
+ },
+ {
+  "id": 2228,
+  "bil_id": 2170,
+  "district_id": 50
+ },
+ {
+  "id": 2229,
+  "bil_id": 2171,
+  "district_id": 50
+ },
+ {
+  "id": 2230,
+  "bil_id": 2172,
+  "district_id": 17
+ },
+ {
+  "id": 2231,
+  "bil_id": 2173,
+  "district_id": 25
+ },
+ {
+  "id": 2232,
+  "bil_id": 2174,
+  "district_id": 2
+ },
+ {
+  "id": 2233,
+  "bil_id": 2175,
+  "district_id": 46
+ },
+ {
+  "id": 2234,
+  "bil_id": 2176,
+  "district_id": 50
+ },
+ {
+  "id": 2235,
+  "bil_id": 2177,
+  "district_id": 35
+ },
+ {
+  "id": 2236,
+  "bil_id": 2178,
+  "district_id": 25
+ },
+ {
+  "id": 2237,
+  "bil_id": 2179,
+  "district_id": 59
+ },
+ {
+  "id": 2238,
+  "bil_id": 2180,
+  "district_id": 9
+ },
+ {
+  "id": 2239,
+  "bil_id": 2181,
+  "district_id": 58
+ },
+ {
+  "id": 2240,
+  "bil_id": 2182,
+  "district_id": 35
+ },
+ {
+  "id": 2241,
+  "bil_id": 2183,
+  "district_id": 6
+ },
+ {
+  "id": 2242,
+  "bil_id": 2184,
+  "district_id": 6
+ },
+ {
+  "id": 2243,
+  "bil_id": 2185,
+  "district_id": 6
+ },
+ {
+  "id": 2244,
+  "bil_id": 2186,
+  "district_id": 7
+ },
+ {
+  "id": 2245,
+  "bil_id": 2187,
+  "district_id": 52
+ },
+ {
+  "id": 2246,
+  "bil_id": 2188,
+  "district_id": 17
+ },
+ {
+  "id": 2247,
+  "bil_id": 2189,
+  "district_id": 25
+ },
+ {
+  "id": 2248,
+  "bil_id": 2190,
+  "district_id": 4
+ },
+ {
+  "id": 2249,
+  "bil_id": 2191,
+  "district_id": 2
+ },
+ {
+  "id": 2250,
+  "bil_id": 2192,
+  "district_id": 25
+ },
+ {
+  "id": 2251,
+  "bil_id": 2193,
+  "district_id": 48
+ },
+ {
+  "id": 2252,
+  "bil_id": 2194,
+  "district_id": 59
+ },
+ {
+  "id": 2253,
+  "bil_id": 2195,
+  "district_id": 4
+ },
+ {
+  "id": 2254,
+  "bil_id": 2196,
+  "district_id": 17
+ },
+ {
+  "id": 2255,
+  "bil_id": 2197,
+  "district_id": 51
+ },
+ {
+  "id": 2256,
+  "bil_id": 2198,
+  "district_id": 60
+ },
+ {
+  "id": 2257,
+  "bil_id": 2199,
+  "district_id": 50
+ },
+ {
+  "id": 2258,
+  "bil_id": 2200,
+  "district_id": 54
+ },
+ {
+  "id": 2259,
+  "bil_id": 2201,
+  "district_id": 59
+ },
+ {
+  "id": 2260,
+  "bil_id": 2202,
+  "district_id": 53
+ },
+ {
+  "id": 2261,
+  "bil_id": 2203,
+  "district_id": 13
+ },
+ {
+  "id": 2262,
+  "bil_id": 2204,
+  "district_id": 59
+ },
+ {
+  "id": 2263,
+  "bil_id": 2205,
+  "district_id": 53
+ },
+ {
+  "id": 2264,
+  "bil_id": 2206,
+  "district_id": 35
+ },
+ {
+  "id": 2265,
+  "bil_id": 2207,
+  "district_id": 37
+ },
+ {
+  "id": 2266,
+  "bil_id": 2208,
+  "district_id": 13
+ },
+ {
+  "id": 2267,
+  "bil_id": 2209,
+  "district_id": 9
+ },
+ {
+  "id": 2268,
+  "bil_id": 2210,
+  "district_id": 40
+ },
+ {
+  "id": 2269,
+  "bil_id": 2211,
+  "district_id": 59
+ },
+ {
+  "id": 2270,
+  "bil_id": 2212,
+  "district_id": 6
+ },
+ {
+  "id": 2271,
+  "bil_id": 2213,
+  "district_id": 51
+ },
+ {
+  "id": 2272,
+  "bil_id": 2214,
+  "district_id": 52
+ },
+ {
+  "id": 2273,
+  "bil_id": 2215,
+  "district_id": 9
+ },
+ {
+  "id": 2274,
+  "bil_id": 2216,
+  "district_id": 13
+ },
+ {
+  "id": 2275,
+  "bil_id": 2217,
+  "district_id": 9
+ },
+ {
+  "id": 2276,
+  "bil_id": 2218,
+  "district_id": 53
+ },
+ {
+  "id": 2277,
+  "bil_id": 2219,
+  "district_id": 35
+ },
+ {
+  "id": 2278,
+  "bil_id": 2220,
+  "district_id": 35
+ },
+ {
+  "id": 2279,
+  "bil_id": 2221,
+  "district_id": 5
+ },
+ {
+  "id": 2280,
+  "bil_id": 2222,
+  "district_id": 5
+ },
+ {
+  "id": 2281,
+  "bil_id": 2223,
+  "district_id": 25
+ },
+ {
+  "id": 2282,
+  "bil_id": 2224,
+  "district_id": 34
+ },
+ {
+  "id": 2283,
+  "bil_id": 2225,
+  "district_id": 35
+ },
+ {
+  "id": 2284,
+  "bil_id": 2226,
+  "district_id": 36
+ },
+ {
+  "id": 2285,
+  "bil_id": 2227,
+  "district_id": 39
+ },
+ {
+  "id": 2286,
+  "bil_id": 2228,
+  "district_id": 50
+ },
+ {
+  "id": 2287,
+  "bil_id": 2229,
+  "district_id": 52
+ },
+ {
+  "id": 2288,
+  "bil_id": 2230,
+  "district_id": 34
+ },
+ {
+  "id": 2289,
+  "bil_id": 2230,
+  "district_id": 35
+ },
+ {
+  "id": 2290,
+  "bil_id": 2231,
+  "district_id": 59
+ },
+ {
+  "id": 2291,
+  "bil_id": 2232,
+  "district_id": 25
+ },
+ {
+  "id": 2292,
+  "bil_id": 2233,
+  "district_id": 53
+ },
+ {
+  "id": 2293,
+  "bil_id": 2234,
+  "district_id": 55
+ },
+ {
+  "id": 2294,
+  "bil_id": 2235,
+  "district_id": 31
+ },
+ {
+  "id": 2295,
+  "bil_id": 2236,
+  "district_id": 59
+ },
+ {
+  "id": 2296,
+  "bil_id": 2237,
+  "district_id": 9
+ },
+ {
+  "id": 2297,
+  "bil_id": 2237,
+  "district_id": 59
+ },
+ {
+  "id": 2298,
+  "bil_id": 2238,
+  "district_id": 50
+ },
+ {
+  "id": 2299,
+  "bil_id": 2239,
+  "district_id": 50
+ },
+ {
+  "id": 2300,
+  "bil_id": 2240,
+  "district_id": 6
+ },
+ {
+  "id": 2301,
+  "bil_id": 2241,
+  "district_id": 54
+ },
+ {
+  "id": 2302,
+  "bil_id": 2242,
+  "district_id": 19
+ },
+ {
+  "id": 2303,
+  "bil_id": 2243,
+  "district_id": 60
+ },
+ {
+  "id": 2304,
+  "bil_id": 2244,
+  "district_id": 52
+ },
+ {
+  "id": 2305,
+  "bil_id": 2245,
+  "district_id": 2
+ },
+ {
+  "id": 2306,
+  "bil_id": 2246,
+  "district_id": 2
+ },
+ {
+  "id": 2307,
+  "bil_id": 2247,
+  "district_id": 16
+ },
+ {
+  "id": 2308,
+  "bil_id": 2248,
+  "district_id": 8
+ },
+ {
+  "id": 2309,
+  "bil_id": 2249,
+  "district_id": 17
+ },
+ {
+  "id": 2310,
+  "bil_id": 2250,
+  "district_id": 34
+ },
+ {
+  "id": 2311,
+  "bil_id": 2251,
+  "district_id": 59
+ },
+ {
+  "id": 2312,
+  "bil_id": 2252,
+  "district_id": 46
+ },
+ {
+  "id": 2313,
+  "bil_id": 2253,
+  "district_id": 52
+ },
+ {
+  "id": 2314,
+  "bil_id": 2254,
+  "district_id": 59
+ },
+ {
+  "id": 2315,
+  "bil_id": 2255,
+  "district_id": 52
+ },
+ {
+  "id": 2316,
+  "bil_id": 2256,
+  "district_id": 35
+ },
+ {
+  "id": 2317,
+  "bil_id": 2257,
+  "district_id": 34
+ },
+ {
+  "id": 2318,
+  "bil_id": 2258,
+  "district_id": 51
+ },
+ {
+  "id": 2319,
+  "bil_id": 2259,
+  "district_id": 31
+ },
+ {
+  "id": 2320,
+  "bil_id": 2260,
+  "district_id": 53
+ },
+ {
+  "id": 2321,
+  "bil_id": 2261,
+  "district_id": 60
+ },
+ {
+  "id": 2322,
+  "bil_id": 2262,
+  "district_id": 52
+ },
+ {
+  "id": 2323,
+  "bil_id": 2263,
+  "district_id": 17
+ },
+ {
+  "id": 2324,
+  "bil_id": 2264,
+  "district_id": 60
+ },
+ {
+  "id": 2325,
+  "bil_id": 2265,
+  "district_id": 6
+ },
+ {
+  "id": 2326,
+  "bil_id": 2266,
+  "district_id": 9
+ },
+ {
+  "id": 2327,
+  "bil_id": 2267,
+  "district_id": 50
+ },
+ {
+  "id": 2328,
+  "bil_id": 2268,
+  "district_id": 2
+ },
+ {
+  "id": 2329,
+  "bil_id": 2269,
+  "district_id": 52
+ },
+ {
+  "id": 2330,
+  "bil_id": 2270,
+  "district_id": 9
+ },
+ {
+  "id": 2331,
+  "bil_id": 2271,
+  "district_id": 8
+ },
+ {
+  "id": 2332,
+  "bil_id": 2272,
+  "district_id": 9
+ },
+ {
+  "id": 2333,
+  "bil_id": 2273,
+  "district_id": 25
+ },
+ {
+  "id": 2334,
+  "bil_id": 2274,
+  "district_id": 23
+ },
+ {
+  "id": 2335,
+  "bil_id": 2275,
+  "district_id": 52
+ },
+ {
+  "id": 2336,
+  "bil_id": 2276,
+  "district_id": 49
+ },
+ {
+  "id": 2337,
+  "bil_id": 2277,
+  "district_id": 53
+ },
+ {
+  "id": 2338,
+  "bil_id": 2278,
+  "district_id": 48
+ },
+ {
+  "id": 2339,
+  "bil_id": 2279,
+  "district_id": 52
+ },
+ {
+  "id": 2340,
+  "bil_id": 2280,
+  "district_id": 6
+ },
+ {
+  "id": 2341,
+  "bil_id": 2281,
+  "district_id": 5
+ },
+ {
+  "id": 2342,
+  "bil_id": 2282,
+  "district_id": 25
+ },
+ {
+  "id": 2343,
+  "bil_id": 2283,
+  "district_id": 16
+ },
+ {
+  "id": 2344,
+  "bil_id": 2284,
+  "district_id": 59
+ },
+ {
+  "id": 2345,
+  "bil_id": 2285,
+  "district_id": 46
+ },
+ {
+  "id": 2346,
+  "bil_id": 2286,
+  "district_id": 17
+ },
+ {
+  "id": 2347,
+  "bil_id": 2287,
+  "district_id": 51
+ },
+ {
+  "id": 2348,
+  "bil_id": 2288,
+  "district_id": 50
+ },
+ {
+  "id": 2349,
+  "bil_id": 2289,
+  "district_id": 23
+ },
+ {
+  "id": 2350,
+  "bil_id": 2290,
+  "district_id": 13
+ },
+ {
+  "id": 2351,
+  "bil_id": 2291,
+  "district_id": 6
+ },
+ {
+  "id": 2352,
+  "bil_id": 2292,
+  "district_id": 6
+ },
+ {
+  "id": 2353,
+  "bil_id": 2293,
+  "district_id": 40
+ },
+ {
+  "id": 2354,
+  "bil_id": 2294,
+  "district_id": 9
+ },
+ {
+  "id": 2355,
+  "bil_id": 2295,
+  "district_id": 52
+ },
+ {
+  "id": 2356,
+  "bil_id": 2296,
+  "district_id": 25
+ },
+ {
+  "id": 2357,
+  "bil_id": 2297,
+  "district_id": 52
+ },
+ {
+  "id": 2358,
+  "bil_id": 2298,
+  "district_id": 9
+ },
+ {
+  "id": 2359,
+  "bil_id": 2299,
+  "district_id": 59
+ },
+ {
+  "id": 2360,
+  "bil_id": 2300,
+  "district_id": 6
+ },
+ {
+  "id": 2361,
+  "bil_id": 2301,
+  "district_id": 52
+ },
+ {
+  "id": 2362,
+  "bil_id": 2302,
+  "district_id": 52
+ },
+ {
+  "id": 2363,
+  "bil_id": 2302,
+  "district_id": 59
+ },
+ {
+  "id": 2364,
+  "bil_id": 2303,
+  "district_id": 52
+ },
+ {
+  "id": 2365,
+  "bil_id": 2304,
+  "district_id": 4
+ },
+ {
+  "id": 2366,
+  "bil_id": 2305,
+  "district_id": 25
+ },
+ {
+  "id": 2367,
+  "bil_id": 2306,
+  "district_id": 25
+ },
+ {
+  "id": 2368,
+  "bil_id": 2307,
+  "district_id": 6
+ },
+ {
+  "id": 2369,
+  "bil_id": 2308,
+  "district_id": 2
+ },
+ {
+  "id": 2370,
+  "bil_id": 2309,
+  "district_id": 6
+ },
+ {
+  "id": 2371,
+  "bil_id": 2310,
+  "district_id": 2
+ },
+ {
+  "id": 2372,
+  "bil_id": 2311,
+  "district_id": 59
+ },
+ {
+  "id": 2373,
+  "bil_id": 2312,
+  "district_id": 54
+ },
+ {
+  "id": 2374,
+  "bil_id": 2313,
+  "district_id": 27
+ },
+ {
+  "id": 2375,
+  "bil_id": 2314,
+  "district_id": 9
+ },
+ {
+  "id": 2376,
+  "bil_id": 2315,
+  "district_id": 59
+ },
+ {
+  "id": 2377,
+  "bil_id": 2316,
+  "district_id": 54
+ },
+ {
+  "id": 2378,
+  "bil_id": 2317,
+  "district_id": 5
+ },
+ {
+  "id": 2379,
+  "bil_id": 2318,
+  "district_id": 52
+ },
+ {
+  "id": 2380,
+  "bil_id": 2319,
+  "district_id": 6
+ },
+ {
+  "id": 2381,
+  "bil_id": 2319,
+  "district_id": 52
+ },
+ {
+  "id": 2382,
+  "bil_id": 2320,
+  "district_id": 60
+ },
+ {
+  "id": 2383,
+  "bil_id": 2321,
+  "district_id": 25
+ },
+ {
+  "id": 2384,
+  "bil_id": 2322,
+  "district_id": 59
+ },
+ {
+  "id": 2385,
+  "bil_id": 2323,
+  "district_id": 13
+ },
+ {
+  "id": 2386,
+  "bil_id": 2324,
+  "district_id": 50
+ },
+ {
+  "id": 2387,
+  "bil_id": 2325,
+  "district_id": 51
+ },
+ {
+  "id": 2388,
+  "bil_id": 2326,
+  "district_id": 4
+ },
+ {
+  "id": 2389,
+  "bil_id": 2327,
+  "district_id": 51
+ },
+ {
+  "id": 2390,
+  "bil_id": 2328,
+  "district_id": 51
+ },
+ {
+  "id": 2391,
+  "bil_id": 2329,
+  "district_id": 6
+ },
+ {
+  "id": 2392,
+  "bil_id": 2330,
+  "district_id": 2
+ },
+ {
+  "id": 2393,
+  "bil_id": 2331,
+  "district_id": 2
+ },
+ {
+  "id": 2394,
+  "bil_id": 2332,
+  "district_id": 52
+ },
+ {
+  "id": 2395,
+  "bil_id": 2333,
+  "district_id": 9
+ },
+ {
+  "id": 2396,
+  "bil_id": 2334,
+  "district_id": 50
+ },
+ {
+  "id": 2397,
+  "bil_id": 2334,
+  "district_id": 51
+ },
+ {
+  "id": 2398,
+  "bil_id": 2335,
+  "district_id": 17
+ },
+ {
+  "id": 2399,
+  "bil_id": 2336,
+  "district_id": 6
+ },
+ {
+  "id": 2400,
+  "bil_id": 2337,
+  "district_id": 6
+ },
+ {
+  "id": 2401,
+  "bil_id": 2338,
+  "district_id": 9
+ },
+ {
+  "id": 2402,
+  "bil_id": 2339,
+  "district_id": 52
+ },
+ {
+  "id": 2403,
+  "bil_id": 2340,
+  "district_id": 52
+ },
+ {
+  "id": 2404,
+  "bil_id": 2341,
+  "district_id": 52
+ },
+ {
+  "id": 2405,
+  "bil_id": 2342,
+  "district_id": 6
+ },
+ {
+  "id": 2406,
+  "bil_id": 2343,
+  "district_id": 52
+ },
+ {
+  "id": 2407,
+  "bil_id": 2344,
+  "district_id": 59
+ },
+ {
+  "id": 2408,
+  "bil_id": 2345,
+  "district_id": 50
+ },
+ {
+  "id": 2409,
+  "bil_id": 2346,
+  "district_id": 51
+ },
+ {
+  "id": 2410,
+  "bil_id": 2347,
+  "district_id": 9
+ },
+ {
+  "id": 2411,
+  "bil_id": 2348,
+  "district_id": 52
+ },
+ {
+  "id": 2412,
+  "bil_id": 2349,
+  "district_id": 25
+ },
+ {
+  "id": 2413,
+  "bil_id": 2350,
+  "district_id": 50
+ },
+ {
+  "id": 2414,
+  "bil_id": 2351,
+  "district_id": 51
+ },
+ {
+  "id": 2415,
+  "bil_id": 2352,
+  "district_id": 40
+ },
+ {
+  "id": 2416,
+  "bil_id": 2353,
+  "district_id": 19
+ },
+ {
+  "id": 2417,
+  "bil_id": 2354,
+  "district_id": 34
+ },
+ {
+  "id": 2418,
+  "bil_id": 2355,
+  "district_id": 6
+ },
+ {
+  "id": 2419,
+  "bil_id": 2356,
+  "district_id": 25
+ },
+ {
+  "id": 2420,
+  "bil_id": 2357,
+  "district_id": 52
+ },
+ {
+  "id": 2421,
+  "bil_id": 2358,
+  "district_id": 51
+ },
+ {
+  "id": 2422,
+  "bil_id": 2359,
+  "district_id": 52
+ },
+ {
+  "id": 2423,
+  "bil_id": 2360,
+  "district_id": 48
+ },
+ {
+  "id": 2424,
+  "bil_id": 2361,
+  "district_id": 50
+ },
+ {
+  "id": 2425,
+  "bil_id": 2362,
+  "district_id": 51
+ },
+ {
+  "id": 2426,
+  "bil_id": 2363,
+  "district_id": 25
+ },
+ {
+  "id": 2427,
+  "bil_id": 2364,
+  "district_id": 25
+ },
+ {
+  "id": 2428,
+  "bil_id": 2365,
+  "district_id": 9
+ },
+ {
+  "id": 2429,
+  "bil_id": 2366,
+  "district_id": 19
+ },
+ {
+  "id": 2430,
+  "bil_id": 2367,
+  "district_id": 60
+ },
+ {
+  "id": 2431,
+  "bil_id": 2368,
+  "district_id": 39
+ },
+ {
+  "id": 2432,
+  "bil_id": 2369,
+  "district_id": 52
+ },
+ {
+  "id": 2433,
+  "bil_id": 2370,
+  "district_id": 6
+ },
+ {
+  "id": 2434,
+  "bil_id": 2371,
+  "district_id": 51
+ },
+ {
+  "id": 2435,
+  "bil_id": 2372,
+  "district_id": 25
+ },
+ {
+  "id": 2436,
+  "bil_id": 2373,
+  "district_id": 6
+ },
+ {
+  "id": 2437,
+  "bil_id": 2374,
+  "district_id": 25
+ },
+ {
+  "id": 2438,
+  "bil_id": 2375,
+  "district_id": 40
+ },
+ {
+  "id": 2439,
+  "bil_id": 2376,
+  "district_id": 52
+ },
+ {
+  "id": 2440,
+  "bil_id": 2377,
+  "district_id": 51
+ },
+ {
+  "id": 2441,
+  "bil_id": 2378,
+  "district_id": 40
+ },
+ {
+  "id": 2442,
+  "bil_id": 2379,
+  "district_id": 52
+ },
+ {
+  "id": 2443,
+  "bil_id": 2380,
+  "district_id": 8
+ },
+ {
+  "id": 2444,
+  "bil_id": 2381,
+  "district_id": 19
+ },
+ {
+  "id": 2445,
+  "bil_id": 2382,
+  "district_id": 5
+ },
+ {
+  "id": 2446,
+  "bil_id": 2383,
+  "district_id": 50
+ },
+ {
+  "id": 2447,
+  "bil_id": 2384,
+  "district_id": 25
+ },
+ {
+  "id": 2448,
+  "bil_id": 2385,
+  "district_id": 35
+ },
+ {
+  "id": 2449,
+  "bil_id": 2386,
+  "district_id": 52
+ },
+ {
+  "id": 2450,
+  "bil_id": 2387,
+  "district_id": 54
+ },
+ {
+  "id": 2451,
+  "bil_id": 2388,
+  "district_id": 52
+ },
+ {
+  "id": 2452,
+  "bil_id": 2389,
+  "district_id": 52
+ },
+ {
+  "id": 2453,
+  "bil_id": 2390,
+  "district_id": 25
+ },
+ {
+  "id": 2454,
+  "bil_id": 2391,
+  "district_id": 54
+ },
+ {
+  "id": 2455,
+  "bil_id": 2392,
+  "district_id": 9
+ },
+ {
+  "id": 2456,
+  "bil_id": 2393,
+  "district_id": 35
+ },
+ {
+  "id": 2457,
+  "bil_id": 2394,
+  "district_id": 54
+ },
+ {
+  "id": 2458,
+  "bil_id": 2395,
+  "district_id": 2
+ },
+ {
+  "id": 2459,
+  "bil_id": 2396,
+  "district_id": 48
+ },
+ {
+  "id": 2460,
+  "bil_id": 2397,
+  "district_id": 52
+ },
+ {
+  "id": 2461,
+  "bil_id": 2398,
+  "district_id": 40
+ },
+ {
+  "id": 2462,
+  "bil_id": 2399,
+  "district_id": 59
+ },
+ {
+  "id": 2463,
+  "bil_id": 2400,
+  "district_id": 50
+ },
+ {
+  "id": 2464,
+  "bil_id": 2401,
+  "district_id": 9
+ },
+ {
+  "id": 2465,
+  "bil_id": 2402,
+  "district_id": 30
+ },
+ {
+  "id": 2466,
+  "bil_id": 2403,
+  "district_id": 9
+ },
+ {
+  "id": 2467,
+  "bil_id": 2404,
+  "district_id": 34
+ },
+ {
+  "id": 2468,
+  "bil_id": 2405,
+  "district_id": 6
+ },
+ {
+  "id": 2469,
+  "bil_id": 2406,
+  "district_id": 59
+ },
+ {
+  "id": 2470,
+  "bil_id": 2407,
+  "district_id": 8
+ },
+ {
+  "id": 2471,
+  "bil_id": 2408,
+  "district_id": 46
+ },
+ {
+  "id": 2472,
+  "bil_id": 2409,
+  "district_id": 9
+ },
+ {
+  "id": 2473,
+  "bil_id": 2410,
+  "district_id": 46
+ },
+ {
+  "id": 2474,
+  "bil_id": 2411,
+  "district_id": 50
+ },
+ {
+  "id": 2475,
+  "bil_id": 2412,
+  "district_id": 50
+ },
+ {
+  "id": 2476,
+  "bil_id": 2412,
+  "district_id": 52
+ },
+ {
+  "id": 2477,
+  "bil_id": 2413,
+  "district_id": 9
+ },
+ {
+  "id": 2478,
+  "bil_id": 2414,
+  "district_id": 59
+ },
+ {
+  "id": 2479,
+  "bil_id": 2415,
+  "district_id": 52
+ },
+ {
+  "id": 2480,
+  "bil_id": 2416,
+  "district_id": 30
+ },
+ {
+  "id": 2481,
+  "bil_id": 2417,
+  "district_id": 25
+ },
+ {
+  "id": 2482,
+  "bil_id": 2418,
+  "district_id": 40
+ },
+ {
+  "id": 2483,
+  "bil_id": 2419,
+  "district_id": 17
+ },
+ {
+  "id": 2484,
+  "bil_id": 2420,
+  "district_id": 52
+ },
+ {
+  "id": 2485,
+  "bil_id": 2421,
+  "district_id": 52
+ },
+ {
+  "id": 2486,
+  "bil_id": 2422,
+  "district_id": 60
+ },
+ {
+  "id": 2487,
+  "bil_id": 2423,
+  "district_id": 6
+ },
+ {
+  "id": 2488,
+  "bil_id": 2424,
+  "district_id": 6
+ },
+ {
+  "id": 2489,
+  "bil_id": 2425,
+  "district_id": 6
+ },
+ {
+  "id": 2490,
+  "bil_id": 2426,
+  "district_id": 25
+ },
+ {
+  "id": 2491,
+  "bil_id": 2427,
+  "district_id": 5
+ },
+ {
+  "id": 2492,
+  "bil_id": 2428,
+  "district_id": 9
+ },
+ {
+  "id": 2493,
+  "bil_id": 2429,
+  "district_id": 6
+ },
+ {
+  "id": 2494,
+  "bil_id": 2430,
+  "district_id": 40
+ },
+ {
+  "id": 2495,
+  "bil_id": 2431,
+  "district_id": 9
+ },
+ {
+  "id": 2496,
+  "bil_id": 2432,
+  "district_id": 50
+ },
+ {
+  "id": 2497,
+  "bil_id": 2433,
+  "district_id": 52
+ },
+ {
+  "id": 2498,
+  "bil_id": 2434,
+  "district_id": 6
+ },
+ {
+  "id": 2499,
+  "bil_id": 2435,
+  "district_id": 23
+ },
+ {
+  "id": 2500,
+  "bil_id": 2436,
+  "district_id": 25
+ },
+ {
+  "id": 2501,
+  "bil_id": 2437,
+  "district_id": 2
+ },
+ {
+  "id": 2502,
+  "bil_id": 2438,
+  "district_id": 52
+ },
+ {
+  "id": 2503,
+  "bil_id": 2439,
+  "district_id": 50
+ },
+ {
+  "id": 2504,
+  "bil_id": 2440,
+  "district_id": 50
+ },
+ {
+  "id": 2505,
+  "bil_id": 2441,
+  "district_id": 59
+ },
+ {
+  "id": 2506,
+  "bil_id": 2442,
+  "district_id": 50
+ },
+ {
+  "id": 2507,
+  "bil_id": 2443,
+  "district_id": 6
+ },
+ {
+  "id": 2508,
+  "bil_id": 2444,
+  "district_id": 25
+ },
+ {
+  "id": 2509,
+  "bil_id": 2445,
+  "district_id": 50
+ },
+ {
+  "id": 2510,
+  "bil_id": 2446,
+  "district_id": 52
+ },
+ {
+  "id": 2511,
+  "bil_id": 2447,
+  "district_id": 52
+ },
+ {
+  "id": 2512,
+  "bil_id": 2448,
+  "district_id": 59
+ },
+ {
+  "id": 2513,
+  "bil_id": 2449,
+  "district_id": 19
+ },
+ {
+  "id": 2514,
+  "bil_id": 2450,
+  "district_id": 59
+ },
+ {
+  "id": 2515,
+  "bil_id": 2451,
+  "district_id": 9
+ },
+ {
+  "id": 2516,
+  "bil_id": 2452,
+  "district_id": 59
+ },
+ {
+  "id": 2517,
+  "bil_id": 2453,
+  "district_id": 6
+ },
+ {
+  "id": 2518,
+  "bil_id": 2454,
+  "district_id": 52
+ },
+ {
+  "id": 2519,
+  "bil_id": 2455,
+  "district_id": 19
+ },
+ {
+  "id": 2520,
+  "bil_id": 2456,
+  "district_id": 35
+ },
+ {
+  "id": 2521,
+  "bil_id": 2457,
+  "district_id": 25
+ },
+ {
+  "id": 2522,
+  "bil_id": 2458,
+  "district_id": 60
+ },
+ {
+  "id": 2523,
+  "bil_id": 2459,
+  "district_id": 13
+ },
+ {
+  "id": 2524,
+  "bil_id": 2460,
+  "district_id": 51
+ },
+ {
+  "id": 2525,
+  "bil_id": 2461,
+  "district_id": 9
+ },
+ {
+  "id": 2526,
+  "bil_id": 2462,
+  "district_id": 50
+ },
+ {
+  "id": 2527,
+  "bil_id": 2463,
+  "district_id": 59
+ },
+ {
+  "id": 2528,
+  "bil_id": 2464,
+  "district_id": 25
+ },
+ {
+  "id": 2529,
+  "bil_id": 2465,
+  "district_id": 59
+ },
+ {
+  "id": 2530,
+  "bil_id": 2466,
+  "district_id": 30
+ },
+ {
+  "id": 2531,
+  "bil_id": 2467,
+  "district_id": 50
+ },
+ {
+  "id": 2532,
+  "bil_id": 2468,
+  "district_id": 13
+ },
+ {
+  "id": 2533,
+  "bil_id": 2469,
+  "district_id": 29
+ },
+ {
+  "id": 2534,
+  "bil_id": 2470,
+  "district_id": 6
+ },
+ {
+  "id": 2535,
+  "bil_id": 2471,
+  "district_id": 49
+ },
+ {
+  "id": 2536,
+  "bil_id": 2472,
+  "district_id": 6
+ },
+ {
+  "id": 2537,
+  "bil_id": 2473,
+  "district_id": 17
+ },
+ {
+  "id": 2538,
+  "bil_id": 2474,
+  "district_id": 36
+ },
+ {
+  "id": 2539,
+  "bil_id": 2475,
+  "district_id": 47
+ },
+ {
+  "id": 2540,
+  "bil_id": 2476,
+  "district_id": 29
+ },
+ {
+  "id": 2541,
+  "bil_id": 2477,
+  "district_id": 52
+ },
+ {
+  "id": 2542,
+  "bil_id": 2478,
+  "district_id": 49
+ },
+ {
+  "id": 2543,
+  "bil_id": 2479,
+  "district_id": 34
+ },
+ {
+  "id": 2544,
+  "bil_id": 2480,
+  "district_id": 2
+ },
+ {
+  "id": 2545,
+  "bil_id": 2481,
+  "district_id": 53
+ },
+ {
+  "id": 2546,
+  "bil_id": 2482,
+  "district_id": 52
+ },
+ {
+  "id": 2547,
+  "bil_id": 2483,
+  "district_id": 35
+ },
+ {
+  "id": 2548,
+  "bil_id": 2484,
+  "district_id": 49
+ },
+ {
+  "id": 2549,
+  "bil_id": 2485,
+  "district_id": 9
+ },
+ {
+  "id": 2550,
+  "bil_id": 2486,
+  "district_id": 59
+ },
+ {
+  "id": 2551,
+  "bil_id": 2487,
+  "district_id": 6
+ },
+ {
+  "id": 2552,
+  "bil_id": 2488,
+  "district_id": 25
+ },
+ {
+  "id": 2553,
+  "bil_id": 2489,
+  "district_id": 59
+ },
+ {
+  "id": 2554,
+  "bil_id": 2490,
+  "district_id": 60
+ },
+ {
+  "id": 2555,
+  "bil_id": 2491,
+  "district_id": 59
+ },
+ {
+  "id": 2556,
+  "bil_id": 2492,
+  "district_id": 60
+ },
+ {
+  "id": 2557,
+  "bil_id": 2493,
+  "district_id": 25
+ },
+ {
+  "id": 2558,
+  "bil_id": 2494,
+  "district_id": 52
+ },
+ {
+  "id": 2559,
+  "bil_id": 2495,
+  "district_id": 25
+ },
+ {
+  "id": 2560,
+  "bil_id": 2496,
+  "district_id": 52
+ },
+ {
+  "id": 2561,
+  "bil_id": 2497,
+  "district_id": 52
+ },
+ {
+  "id": 2562,
+  "bil_id": 2498,
+  "district_id": 46
+ },
+ {
+  "id": 2563,
+  "bil_id": 2499,
+  "district_id": 59
+ },
+ {
+  "id": 2564,
+  "bil_id": 2500,
+  "district_id": 17
+ },
+ {
+  "id": 2565,
+  "bil_id": 2501,
+  "district_id": 40
+ },
+ {
+  "id": 2566,
+  "bil_id": 2502,
+  "district_id": 13
+ },
+ {
+  "id": 2567,
+  "bil_id": 2503,
+  "district_id": 50
+ },
+ {
+  "id": 2568,
+  "bil_id": 2504,
+  "district_id": 40
+ },
+ {
+  "id": 2569,
+  "bil_id": 2505,
+  "district_id": 46
+ },
+ {
+  "id": 2570,
+  "bil_id": 2506,
+  "district_id": 9
+ },
+ {
+  "id": 2571,
+  "bil_id": 2507,
+  "district_id": 59
+ },
+ {
+  "id": 2572,
+  "bil_id": 2508,
+  "district_id": 59
+ },
+ {
+  "id": 2573,
+  "bil_id": 2509,
+  "district_id": 52
+ },
+ {
+  "id": 2574,
+  "bil_id": 2510,
+  "district_id": 17
+ },
+ {
+  "id": 2575,
+  "bil_id": 2511,
+  "district_id": 2
+ },
+ {
+  "id": 2576,
+  "bil_id": 2512,
+  "district_id": 51
+ },
+ {
+  "id": 2577,
+  "bil_id": 2513,
+  "district_id": 52
+ },
+ {
+  "id": 2578,
+  "bil_id": 2514,
+  "district_id": 52
+ },
+ {
+  "id": 2579,
+  "bil_id": 2515,
+  "district_id": 25
+ },
+ {
+  "id": 2580,
+  "bil_id": 2516,
+  "district_id": 60
+ },
+ {
+  "id": 2581,
+  "bil_id": 2517,
+  "district_id": 25
+ },
+ {
+  "id": 2582,
+  "bil_id": 2518,
+  "district_id": 9
+ },
+ {
+  "id": 2583,
+  "bil_id": 2519,
+  "district_id": 51
+ },
+ {
+  "id": 2584,
+  "bil_id": 2520,
+  "district_id": 59
+ },
+ {
+  "id": 2585,
+  "bil_id": 2521,
+  "district_id": 58
+ },
+ {
+  "id": 2586,
+  "bil_id": 2522,
+  "district_id": 52
+ },
+ {
+  "id": 2587,
+  "bil_id": 2523,
+  "district_id": 59
+ },
+ {
+  "id": 2588,
+  "bil_id": 2524,
+  "district_id": 2
+ },
+ {
+  "id": 2589,
+  "bil_id": 2525,
+  "district_id": 9
+ },
+ {
+  "id": 2590,
+  "bil_id": 2526,
+  "district_id": 51
+ },
+ {
+  "id": 2591,
+  "bil_id": 2527,
+  "district_id": 52
+ },
+ {
+  "id": 2592,
+  "bil_id": 2528,
+  "district_id": 46
+ },
+ {
+  "id": 2593,
+  "bil_id": 2529,
+  "district_id": 2
+ },
+ {
+  "id": 2594,
+  "bil_id": 2530,
+  "district_id": 2
+ },
+ {
+  "id": 2595,
+  "bil_id": 2531,
+  "district_id": 2
+ },
+ {
+  "id": 2596,
+  "bil_id": 2532,
+  "district_id": 2
+ },
+ {
+  "id": 2597,
+  "bil_id": 2533,
+  "district_id": 31
+ },
+ {
+  "id": 2598,
+  "bil_id": 2534,
+  "district_id": 13
+ },
+ {
+  "id": 2599,
+  "bil_id": 2535,
+  "district_id": 52
+ },
+ {
+  "id": 2600,
+  "bil_id": 2536,
+  "district_id": 52
+ },
+ {
+  "id": 2601,
+  "bil_id": 2537,
+  "district_id": 52
+ },
+ {
+  "id": 2602,
+  "bil_id": 2538,
+  "district_id": 9
+ },
+ {
+  "id": 2603,
+  "bil_id": 2539,
+  "district_id": 52
+ },
+ {
+  "id": 2604,
+  "bil_id": 2540,
+  "district_id": 59
+ },
+ {
+  "id": 2605,
+  "bil_id": 2541,
+  "district_id": 50
+ },
+ {
+  "id": 2606,
+  "bil_id": 2542,
+  "district_id": 34
+ },
+ {
+  "id": 2607,
+  "bil_id": 2543,
+  "district_id": 59
+ },
+ {
+  "id": 2608,
+  "bil_id": 2544,
+  "district_id": 17
+ },
+ {
+  "id": 2609,
+  "bil_id": 2545,
+  "district_id": 6
+ },
+ {
+  "id": 2610,
+  "bil_id": 2546,
+  "district_id": 52
+ },
+ {
+  "id": 2611,
+  "bil_id": 2547,
+  "district_id": 52
+ },
+ {
+  "id": 2612,
+  "bil_id": 2548,
+  "district_id": 52
+ },
+ {
+  "id": 2613,
+  "bil_id": 2549,
+  "district_id": 52
+ },
+ {
+  "id": 2614,
+  "bil_id": 2550,
+  "district_id": 52
+ },
+ {
+  "id": 2615,
+  "bil_id": 2551,
+  "district_id": 2
+ },
+ {
+  "id": 2616,
+  "bil_id": 2552,
+  "district_id": 54
+ },
+ {
+  "id": 2617,
+  "bil_id": 2553,
+  "district_id": 54
+ },
+ {
+  "id": 2618,
+  "bil_id": 2554,
+  "district_id": 17
+ },
+ {
+  "id": 2619,
+  "bil_id": 2555,
+  "district_id": 54
+ },
+ {
+  "id": 2620,
+  "bil_id": 2556,
+  "district_id": 52
+ },
+ {
+  "id": 2621,
+  "bil_id": 2557,
+  "district_id": 5
+ },
+ {
+  "id": 2622,
+  "bil_id": 2557,
+  "district_id": 35
+ },
+ {
+  "id": 2623,
+  "bil_id": 2558,
+  "district_id": 60
+ },
+ {
+  "id": 2624,
+  "bil_id": 2559,
+  "district_id": 35
+ },
+ {
+  "id": 2625,
+  "bil_id": 2560,
+  "district_id": 2
+ },
+ {
+  "id": 2626,
+  "bil_id": 2561,
+  "district_id": 6
+ },
+ {
+  "id": 2627,
+  "bil_id": 2562,
+  "district_id": 52
+ },
+ {
+  "id": 2628,
+  "bil_id": 2563,
+  "district_id": 53
+ },
+ {
+  "id": 2629,
+  "bil_id": 2564,
+  "district_id": 9
+ },
+ {
+  "id": 2630,
+  "bil_id": 2565,
+  "district_id": 2
+ },
+ {
+  "id": 2631,
+  "bil_id": 2566,
+  "district_id": 13
+ },
+ {
+  "id": 2632,
+  "bil_id": 2567,
+  "district_id": 50
+ },
+ {
+  "id": 2633,
+  "bil_id": 2568,
+  "district_id": 53
+ },
+ {
+  "id": 2634,
+  "bil_id": 2569,
+  "district_id": 53
+ },
+ {
+  "id": 2635,
+  "bil_id": 2570,
+  "district_id": 6
+ },
+ {
+  "id": 2636,
+  "bil_id": 2571,
+  "district_id": 19
+ },
+ {
+  "id": 2637,
+  "bil_id": 2572,
+  "district_id": 59
+ },
+ {
+  "id": 2638,
+  "bil_id": 2573,
+  "district_id": 17
+ },
+ {
+  "id": 2639,
+  "bil_id": 2574,
+  "district_id": 6
+ },
+ {
+  "id": 2640,
+  "bil_id": 2575,
+  "district_id": 46
+ },
+ {
+  "id": 2641,
+  "bil_id": 2576,
+  "district_id": 17
+ },
+ {
+  "id": 2642,
+  "bil_id": 2577,
+  "district_id": 35
+ },
+ {
+  "id": 2643,
+  "bil_id": 2578,
+  "district_id": 53
+ },
+ {
+  "id": 2644,
+  "bil_id": 2579,
+  "district_id": 13
+ },
+ {
+  "id": 2645,
+  "bil_id": 2580,
+  "district_id": 52
+ },
+ {
+  "id": 2646,
+  "bil_id": 2581,
+  "district_id": 52
+ },
+ {
+  "id": 2647,
+  "bil_id": 2582,
+  "district_id": 2
+ },
+ {
+  "id": 2648,
+  "bil_id": 2583,
+  "district_id": 59
+ },
+ {
+  "id": 2649,
+  "bil_id": 2584,
+  "district_id": 52
+ },
+ {
+  "id": 2650,
+  "bil_id": 2585,
+  "district_id": 37
+ },
+ {
+  "id": 2651,
+  "bil_id": 2586,
+  "district_id": 40
+ },
+ {
+  "id": 2652,
+  "bil_id": 2587,
+  "district_id": 6
+ },
+ {
+  "id": 2653,
+  "bil_id": 2588,
+  "district_id": 2
+ },
+ {
+  "id": 2654,
+  "bil_id": 2589,
+  "district_id": 53
+ },
+ {
+  "id": 2655,
+  "bil_id": 2590,
+  "district_id": 25
+ },
+ {
+  "id": 2656,
+  "bil_id": 2591,
+  "district_id": 48
+ },
+ {
+  "id": 2657,
+  "bil_id": 2592,
+  "district_id": 51
+ },
+ {
+  "id": 2658,
+  "bil_id": 2593,
+  "district_id": 52
+ },
+ {
+  "id": 2659,
+  "bil_id": 2594,
+  "district_id": 19
+ },
+ {
+  "id": 2660,
+  "bil_id": 2595,
+  "district_id": 19
+ },
+ {
+  "id": 2661,
+  "bil_id": 2596,
+  "district_id": 59
+ },
+ {
+  "id": 2662,
+  "bil_id": 2597,
+  "district_id": 25
+ },
+ {
+  "id": 2663,
+  "bil_id": 2598,
+  "district_id": 16
+ },
+ {
+  "id": 2664,
+  "bil_id": 2599,
+  "district_id": 59
+ },
+ {
+  "id": 2665,
+  "bil_id": 2600,
+  "district_id": 48
+ },
+ {
+  "id": 2666,
+  "bil_id": 2601,
+  "district_id": 54
+ },
+ {
+  "id": 2667,
+  "bil_id": 2602,
+  "district_id": 46
+ },
+ {
+  "id": 2668,
+  "bil_id": 2603,
+  "district_id": 52
+ },
+ {
+  "id": 2669,
+  "bil_id": 2604,
+  "district_id": 9
+ },
+ {
+  "id": 2670,
+  "bil_id": 2605,
+  "district_id": 9
+ },
+ {
+  "id": 2671,
+  "bil_id": 2605,
+  "district_id": 59
+ },
+ {
+  "id": 2672,
+  "bil_id": 2606,
+  "district_id": 52
+ },
+ {
+  "id": 2673,
+  "bil_id": 2607,
+  "district_id": 13
+ },
+ {
+  "id": 2674,
+  "bil_id": 2608,
+  "district_id": 46
+ },
+ {
+  "id": 2675,
+  "bil_id": 2609,
+  "district_id": 23
+ },
+ {
+  "id": 2676,
+  "bil_id": 2610,
+  "district_id": 19
+ },
+ {
+  "id": 2677,
+  "bil_id": 2611,
+  "district_id": 6
+ },
+ {
+  "id": 2678,
+  "bil_id": 2612,
+  "district_id": 38
+ },
+ {
+  "id": 2679,
+  "bil_id": 2613,
+  "district_id": 59
+ },
+ {
+  "id": 2680,
+  "bil_id": 2614,
+  "district_id": 6
+ },
+ {
+  "id": 2681,
+  "bil_id": 2615,
+  "district_id": 9
+ },
+ {
+  "id": 2682,
+  "bil_id": 2616,
+  "district_id": 30
+ },
+ {
+  "id": 2683,
+  "bil_id": 2617,
+  "district_id": 36
+ },
+ {
+  "id": 2684,
+  "bil_id": 2618,
+  "district_id": 31
+ },
+ {
+  "id": 2685,
+  "bil_id": 2619,
+  "district_id": 6
+ },
+ {
+  "id": 2686,
+  "bil_id": 2620,
+  "district_id": 59
+ },
+ {
+  "id": 2687,
+  "bil_id": 2621,
+  "district_id": 50
+ },
+ {
+  "id": 2688,
+  "bil_id": 2622,
+  "district_id": 6
+ },
+ {
+  "id": 2689,
+  "bil_id": 2623,
+  "district_id": 8
+ },
+ {
+  "id": 2690,
+  "bil_id": 2624,
+  "district_id": 59
+ },
+ {
+  "id": 2691,
+  "bil_id": 2625,
+  "district_id": 8
+ },
+ {
+  "id": 2692,
+  "bil_id": 2626,
+  "district_id": 25
+ },
+ {
+  "id": 2693,
+  "bil_id": 2627,
+  "district_id": 19
+ },
+ {
+  "id": 2694,
+  "bil_id": 2628,
+  "district_id": 2
+ },
+ {
+  "id": 2695,
+  "bil_id": 2629,
+  "district_id": 19
+ },
+ {
+  "id": 2696,
+  "bil_id": 2630,
+  "district_id": 2
+ },
+ {
+  "id": 2697,
+  "bil_id": 2631,
+  "district_id": 55
+ },
+ {
+  "id": 2698,
+  "bil_id": 2632,
+  "district_id": 56
+ },
+ {
+  "id": 2699,
+  "bil_id": 2633,
+  "district_id": 5
+ },
+ {
+  "id": 2700,
+  "bil_id": 2634,
+  "district_id": 53
+ },
+ {
+  "id": 2701,
+  "bil_id": 2635,
+  "district_id": 48
+ },
+ {
+  "id": 2702,
+  "bil_id": 2636,
+  "district_id": 51
+ },
+ {
+  "id": 2703,
+  "bil_id": 2637,
+  "district_id": 59
+ },
+ {
+  "id": 2704,
+  "bil_id": 2638,
+  "district_id": 9
+ },
+ {
+  "id": 2705,
+  "bil_id": 2639,
+  "district_id": 59
+ },
+ {
+  "id": 2706,
+  "bil_id": 2640,
+  "district_id": 36
+ },
+ {
+  "id": 2707,
+  "bil_id": 2641,
+  "district_id": 25
+ },
+ {
+  "id": 2708,
+  "bil_id": 2642,
+  "district_id": 25
+ },
+ {
+  "id": 2709,
+  "bil_id": 2643,
+  "district_id": 59
+ },
+ {
+  "id": 2710,
+  "bil_id": 2644,
+  "district_id": 6
+ },
+ {
+  "id": 2711,
+  "bil_id": 2645,
+  "district_id": 25
+ },
+ {
+  "id": 2712,
+  "bil_id": 2646,
+  "district_id": 2
+ },
+ {
+  "id": 2713,
+  "bil_id": 2647,
+  "district_id": 19
+ },
+ {
+  "id": 2714,
+  "bil_id": 2648,
+  "district_id": 53
+ },
+ {
+  "id": 2715,
+  "bil_id": 2649,
+  "district_id": 2
+ },
+ {
+  "id": 2716,
+  "bil_id": 2650,
+  "district_id": 52
+ },
+ {
+  "id": 2717,
+  "bil_id": 2651,
+  "district_id": 35
+ },
+ {
+  "id": 2718,
+  "bil_id": 2652,
+  "district_id": 35
+ },
+ {
+  "id": 2719,
+  "bil_id": 2653,
+  "district_id": 25
+ },
+ {
+  "id": 2720,
+  "bil_id": 2654,
+  "district_id": 34
+ },
+ {
+  "id": 2721,
+  "bil_id": 2654,
+  "district_id": 37
+ },
+ {
+  "id": 2722,
+  "bil_id": 2655,
+  "district_id": 52
+ },
+ {
+  "id": 2723,
+  "bil_id": 2656,
+  "district_id": 25
+ },
+ {
+  "id": 2724,
+  "bil_id": 2657,
+  "district_id": 52
+ },
+ {
+  "id": 2725,
+  "bil_id": 2658,
+  "district_id": 6
+ },
+ {
+  "id": 2726,
+  "bil_id": 2659,
+  "district_id": 50
+ },
+ {
+  "id": 2727,
+  "bil_id": 2660,
+  "district_id": 59
+ },
+ {
+  "id": 2728,
+  "bil_id": 2661,
+  "district_id": 60
+ },
+ {
+  "id": 2729,
+  "bil_id": 2662,
+  "district_id": 52
+ },
+ {
+  "id": 2730,
+  "bil_id": 2663,
+  "district_id": 49
+ },
+ {
+  "id": 2731,
+  "bil_id": 2664,
+  "district_id": 52
+ },
+ {
+  "id": 2732,
+  "bil_id": 2665,
+  "district_id": 50
+ },
+ {
+  "id": 2733,
+  "bil_id": 2666,
+  "district_id": 5
+ },
+ {
+  "id": 2734,
+  "bil_id": 2667,
+  "district_id": 19
+ },
+ {
+  "id": 2735,
+  "bil_id": 2668,
+  "district_id": 5
+ },
+ {
+  "id": 2736,
+  "bil_id": 2669,
+  "district_id": 52
+ },
+ {
+  "id": 2737,
+  "bil_id": 2670,
+  "district_id": 52
+ },
+ {
+  "id": 2738,
+  "bil_id": 2671,
+  "district_id": 52
+ },
+ {
+  "id": 2739,
+  "bil_id": 2672,
+  "district_id": 35
+ },
+ {
+  "id": 2740,
+  "bil_id": 2673,
+  "district_id": 52
+ },
+ {
+  "id": 2741,
+  "bil_id": 2674,
+  "district_id": 52
+ },
+ {
+  "id": 2742,
+  "bil_id": 2675,
+  "district_id": 37
+ },
+ {
+  "id": 2743,
+  "bil_id": 2676,
+  "district_id": 52
+ },
+ {
+  "id": 2744,
+  "bil_id": 2677,
+  "district_id": 54
+ },
+ {
+  "id": 2745,
+  "bil_id": 2678,
+  "district_id": 4
+ },
+ {
+  "id": 2746,
+  "bil_id": 2679,
+  "district_id": 46
+ },
+ {
+  "id": 2747,
+  "bil_id": 2680,
+  "district_id": 35
+ },
+ {
+  "id": 2748,
+  "bil_id": 2681,
+  "district_id": 31
+ },
+ {
+  "id": 2749,
+  "bil_id": 2682,
+  "district_id": 9
+ },
+ {
+  "id": 2750,
+  "bil_id": 2683,
+  "district_id": 52
+ },
+ {
+  "id": 2751,
+  "bil_id": 2684,
+  "district_id": 9
+ },
+ {
+  "id": 2752,
+  "bil_id": 2685,
+  "district_id": 55
+ },
+ {
+  "id": 2753,
+  "bil_id": 2686,
+  "district_id": 25
+ },
+ {
+  "id": 2754,
+  "bil_id": 2687,
+  "district_id": 60
+ },
+ {
+  "id": 2755,
+  "bil_id": 2688,
+  "district_id": 59
+ },
+ {
+  "id": 2756,
+  "bil_id": 2689,
+  "district_id": 4
+ },
+ {
+  "id": 2757,
+  "bil_id": 2689,
+  "district_id": 47
+ },
+ {
+  "id": 2758,
+  "bil_id": 2690,
+  "district_id": 35
+ },
+ {
+  "id": 2759,
+  "bil_id": 2691,
+  "district_id": 59
+ },
+ {
+  "id": 2760,
+  "bil_id": 2692,
+  "district_id": 52
+ },
+ {
+  "id": 2761,
+  "bil_id": 2693,
+  "district_id": 25
+ },
+ {
+  "id": 2762,
+  "bil_id": 2694,
+  "district_id": 59
+ },
+ {
+  "id": 2763,
+  "bil_id": 2695,
+  "district_id": 13
+ },
+ {
+  "id": 2764,
+  "bil_id": 2696,
+  "district_id": 35
+ },
+ {
+  "id": 2765,
+  "bil_id": 2697,
+  "district_id": 49
+ },
+ {
+  "id": 2766,
+  "bil_id": 2698,
+  "district_id": 52
+ },
+ {
+  "id": 2767,
+  "bil_id": 2699,
+  "district_id": 60
+ },
+ {
+  "id": 2768,
+  "bil_id": 2700,
+  "district_id": 35
+ },
+ {
+  "id": 2769,
+  "bil_id": 2701,
+  "district_id": 6
+ },
+ {
+  "id": 2770,
+  "bil_id": 2701,
+  "district_id": 52
+ },
+ {
+  "id": 2771,
+  "bil_id": 2702,
+  "district_id": 25
+ },
+ {
+  "id": 2772,
+  "bil_id": 2703,
+  "district_id": 50
+ },
+ {
+  "id": 2773,
+  "bil_id": 2704,
+  "district_id": 6
+ },
+ {
+  "id": 2774,
+  "bil_id": 2705,
+  "district_id": 2
+ },
+ {
+  "id": 2775,
+  "bil_id": 2706,
+  "district_id": 31
+ },
+ {
+  "id": 2776,
+  "bil_id": 2707,
+  "district_id": 60
+ },
+ {
+  "id": 2777,
+  "bil_id": 2708,
+  "district_id": 52
+ },
+ {
+  "id": 2778,
+  "bil_id": 2709,
+  "district_id": 53
+ },
+ {
+  "id": 2779,
+  "bil_id": 2710,
+  "district_id": 60
+ },
+ {
+  "id": 2780,
+  "bil_id": 2711,
+  "district_id": 9
+ },
+ {
+  "id": 2781,
+  "bil_id": 2712,
+  "district_id": 6
+ },
+ {
+  "id": 2782,
+  "bil_id": 2713,
+  "district_id": 59
+ },
+ {
+  "id": 2783,
+  "bil_id": 2714,
+  "district_id": 17
+ },
+ {
+  "id": 2784,
+  "bil_id": 2715,
+  "district_id": 59
+ },
+ {
+  "id": 2785,
+  "bil_id": 2716,
+  "district_id": 9
+ },
+ {
+  "id": 2786,
+  "bil_id": 2717,
+  "district_id": 6
+ },
+ {
+  "id": 2787,
+  "bil_id": 2718,
+  "district_id": 52
+ },
+ {
+  "id": 2788,
+  "bil_id": 2718,
+  "district_id": 59
+ },
+ {
+  "id": 2789,
+  "bil_id": 2719,
+  "district_id": 58
+ },
+ {
+  "id": 2790,
+  "bil_id": 2720,
+  "district_id": 3
+ },
+ {
+  "id": 2791,
+  "bil_id": 2721,
+  "district_id": 9
+ },
+ {
+  "id": 2792,
+  "bil_id": 2722,
+  "district_id": 14
+ },
+ {
+  "id": 2793,
+  "bil_id": 2723,
+  "district_id": 52
+ },
+ {
+  "id": 2794,
+  "bil_id": 2724,
+  "district_id": 36
+ },
+ {
+  "id": 2795,
+  "bil_id": 2725,
+  "district_id": 9
+ },
+ {
+  "id": 2796,
+  "bil_id": 2726,
+  "district_id": 53
+ },
+ {
+  "id": 2797,
+  "bil_id": 2727,
+  "district_id": 53
+ },
+ {
+  "id": 2798,
+  "bil_id": 2728,
+  "district_id": 50
+ },
+ {
+  "id": 2799,
+  "bil_id": 2729,
+  "district_id": 52
+ },
+ {
+  "id": 2800,
+  "bil_id": 2730,
+  "district_id": 52
+ },
+ {
+  "id": 2801,
+  "bil_id": 2731,
+  "district_id": 50
+ },
+ {
+  "id": 2802,
+  "bil_id": 2732,
+  "district_id": 46
+ },
+ {
+  "id": 2803,
+  "bil_id": 2733,
+  "district_id": 53
+ },
+ {
+  "id": 2804,
+  "bil_id": 2734,
+  "district_id": 60
+ },
+ {
+  "id": 2805,
+  "bil_id": 2735,
+  "district_id": 6
+ },
+ {
+  "id": 2806,
+  "bil_id": 2735,
+  "district_id": 51
+ },
+ {
+  "id": 2807,
+  "bil_id": 2736,
+  "district_id": 59
+ },
+ {
+  "id": 2808,
+  "bil_id": 2737,
+  "district_id": 53
+ },
+ {
+  "id": 2809,
+  "bil_id": 2738,
+  "district_id": 54
+ },
+ {
+  "id": 2810,
+  "bil_id": 2739,
+  "district_id": 9
+ },
+ {
+  "id": 2811,
+  "bil_id": 2740,
+  "district_id": 59
+ },
+ {
+  "id": 2812,
+  "bil_id": 2741,
+  "district_id": 6
+ },
+ {
+  "id": 2813,
+  "bil_id": 2742,
+  "district_id": 56
+ },
+ {
+  "id": 2814,
+  "bil_id": 2743,
+  "district_id": 35
+ },
+ {
+  "id": 2815,
+  "bil_id": 2744,
+  "district_id": 35
+ },
+ {
+  "id": 2816,
+  "bil_id": 2745,
+  "district_id": 54
+ },
+ {
+  "id": 2817,
+  "bil_id": 2746,
+  "district_id": 50
+ },
+ {
+  "id": 2818,
+  "bil_id": 2747,
+  "district_id": 6
+ },
+ {
+  "id": 2819,
+  "bil_id": 2748,
+  "district_id": 37
+ },
+ {
+  "id": 2820,
+  "bil_id": 2749,
+  "district_id": 52
+ },
+ {
+  "id": 2821,
+  "bil_id": 2750,
+  "district_id": 36
+ },
+ {
+  "id": 2822,
+  "bil_id": 2751,
+  "district_id": 52
+ },
+ {
+  "id": 2823,
+  "bil_id": 2752,
+  "district_id": 50
+ },
+ {
+  "id": 2824,
+  "bil_id": 2753,
+  "district_id": 52
+ },
+ {
+  "id": 2825,
+  "bil_id": 2754,
+  "district_id": 6
+ },
+ {
+  "id": 2826,
+  "bil_id": 2755,
+  "district_id": 9
+ },
+ {
+  "id": 2827,
+  "bil_id": 2756,
+  "district_id": 54
+ },
+ {
+  "id": 2828,
+  "bil_id": 2757,
+  "district_id": 25
+ },
+ {
+  "id": 2829,
+  "bil_id": 2758,
+  "district_id": 52
+ },
+ {
+  "id": 2830,
+  "bil_id": 2759,
+  "district_id": 60
+ },
+ {
+  "id": 2831,
+  "bil_id": 2760,
+  "district_id": 59
+ },
+ {
+  "id": 2832,
+  "bil_id": 2761,
+  "district_id": 35
+ },
+ {
+  "id": 2833,
+  "bil_id": 2762,
+  "district_id": 17
+ },
+ {
+  "id": 2834,
+  "bil_id": 2763,
+  "district_id": 54
+ },
+ {
+  "id": 2835,
+  "bil_id": 2764,
+  "district_id": 51
+ },
+ {
+  "id": 2836,
+  "bil_id": 2765,
+  "district_id": 2
+ },
+ {
+  "id": 2837,
+  "bil_id": 2766,
+  "district_id": 9
+ },
+ {
+  "id": 2838,
+  "bil_id": 2767,
+  "district_id": 25
+ },
+ {
+  "id": 2839,
+  "bil_id": 2768,
+  "district_id": 54
+ },
+ {
+  "id": 2840,
+  "bil_id": 2769,
+  "district_id": 6
+ },
+ {
+  "id": 2841,
+  "bil_id": 2770,
+  "district_id": 52
+ },
+ {
+  "id": 2842,
+  "bil_id": 2771,
+  "district_id": 2
+ },
+ {
+  "id": 2843,
+  "bil_id": 2772,
+  "district_id": 57
+ },
+ {
+  "id": 2844,
+  "bil_id": 2773,
+  "district_id": 54
+ },
+ {
+  "id": 2845,
+  "bil_id": 2774,
+  "district_id": 6
+ },
+ {
+  "id": 2846,
+  "bil_id": 2775,
+  "district_id": 51
+ },
+ {
+  "id": 2847,
+  "bil_id": 2776,
+  "district_id": 59
+ },
+ {
+  "id": 2848,
+  "bil_id": 2777,
+  "district_id": 9
+ },
+ {
+  "id": 2849,
+  "bil_id": 2778,
+  "district_id": 52
+ },
+ {
+  "id": 2850,
+  "bil_id": 2779,
+  "district_id": 59
+ },
+ {
+  "id": 2851,
+  "bil_id": 2780,
+  "district_id": 52
+ },
+ {
+  "id": 2852,
+  "bil_id": 2781,
+  "district_id": 52
+ },
+ {
+  "id": 2853,
+  "bil_id": 2782,
+  "district_id": 52
+ },
+ {
+  "id": 2854,
+  "bil_id": 2783,
+  "district_id": 59
+ },
+ {
+  "id": 2855,
+  "bil_id": 2784,
+  "district_id": 25
+ },
+ {
+  "id": 2856,
+  "bil_id": 2785,
+  "district_id": 25
+ },
+ {
+  "id": 2857,
+  "bil_id": 2786,
+  "district_id": 52
+ },
+ {
+  "id": 2858,
+  "bil_id": 2787,
+  "district_id": 59
+ },
+ {
+  "id": 2859,
+  "bil_id": 2788,
+  "district_id": 9
+ },
+ {
+  "id": 2860,
+  "bil_id": 2789,
+  "district_id": 34
+ },
+ {
+  "id": 2861,
+  "bil_id": 2790,
+  "district_id": 5
+ },
+ {
+  "id": 2862,
+  "bil_id": 2791,
+  "district_id": 46
+ },
+ {
+  "id": 2863,
+  "bil_id": 2792,
+  "district_id": 25
+ },
+ {
+  "id": 2864,
+  "bil_id": 2793,
+  "district_id": 35
+ },
+ {
+  "id": 2865,
+  "bil_id": 2794,
+  "district_id": 5
+ },
+ {
+  "id": 2866,
+  "bil_id": 2795,
+  "district_id": 8
+ },
+ {
+  "id": 2867,
+  "bil_id": 2796,
+  "district_id": 6
+ },
+ {
+  "id": 2868,
+  "bil_id": 2797,
+  "district_id": 51
+ },
+ {
+  "id": 2869,
+  "bil_id": 2798,
+  "district_id": 60
+ },
+ {
+  "id": 2870,
+  "bil_id": 2799,
+  "district_id": 9
+ },
+ {
+  "id": 2871,
+  "bil_id": 2800,
+  "district_id": 58
+ },
+ {
+  "id": 2872,
+  "bil_id": 2801,
+  "district_id": 9
+ },
+ {
+  "id": 2873,
+  "bil_id": 2802,
+  "district_id": 52
+ },
+ {
+  "id": 2874,
+  "bil_id": 2803,
+  "district_id": 25
+ },
+ {
+  "id": 2875,
+  "bil_id": 2804,
+  "district_id": 6
+ },
+ {
+  "id": 2876,
+  "bil_id": 2805,
+  "district_id": 13
+ },
+ {
+  "id": 2877,
+  "bil_id": 2806,
+  "district_id": 9
+ },
+ {
+  "id": 2878,
+  "bil_id": 2807,
+  "district_id": 6
+ },
+ {
+  "id": 2879,
+  "bil_id": 2808,
+  "district_id": 51
+ },
+ {
+  "id": 2880,
+  "bil_id": 2809,
+  "district_id": 50
+ },
+ {
+  "id": 2881,
+  "bil_id": 2810,
+  "district_id": 52
+ },
+ {
+  "id": 2882,
+  "bil_id": 2811,
+  "district_id": 52
+ },
+ {
+  "id": 2883,
+  "bil_id": 2812,
+  "district_id": 59
+ },
+ {
+  "id": 2884,
+  "bil_id": 2813,
+  "district_id": 52
+ },
+ {
+  "id": 2885,
+  "bil_id": 2814,
+  "district_id": 53
+ },
+ {
+  "id": 2886,
+  "bil_id": 2815,
+  "district_id": 52
+ },
+ {
+  "id": 2887,
+  "bil_id": 2816,
+  "district_id": 50
+ },
+ {
+  "id": 2888,
+  "bil_id": 2817,
+  "district_id": 50
+ },
+ {
+  "id": 2889,
+  "bil_id": 2818,
+  "district_id": 58
+ },
+ {
+  "id": 2890,
+  "bil_id": 2819,
+  "district_id": 46
+ },
+ {
+  "id": 2891,
+  "bil_id": 2820,
+  "district_id": 52
+ },
+ {
+  "id": 2892,
+  "bil_id": 2821,
+  "district_id": 23
+ },
+ {
+  "id": 2893,
+  "bil_id": 2822,
+  "district_id": 36
+ },
+ {
+  "id": 2894,
+  "bil_id": 2823,
+  "district_id": 9
+ },
+ {
+  "id": 2895,
+  "bil_id": 2824,
+  "district_id": 17
+ },
+ {
+  "id": 2896,
+  "bil_id": 2825,
+  "district_id": 14
+ }
+]
