@@ -11,3 +11,4 @@ id,district_id,division_id,name_en,name_bn,formed_year,bbs_code,latitude,longitu
 10,2,7,Rangpur City Corporation,রংপুর সিটি কর্পোরেশন,2012,75,25.74944451,89.25051023
 11,23,1,Gazipur City Corporation,গাজীপুর সিটি কর্পোরেশন,2013,33,23.94649469,90.39005594
 12,9,8,Mymensingh City Corporation,ময়মনসিংহ সিটি কর্পোরেশন,2018,40,24.75015953,90.40531226
+13,13,3,Bogura City Corporation,বগুড়া সিটি কর্পোরেশন,2026,,24.85125963,89.36905111

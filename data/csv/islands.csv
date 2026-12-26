@@ -7,7 +7,6 @@ id,name_bn,name_en,division_ids,district_ids,upazila_ids,area_ha,source,status
 6,,Dimer Char,4,33,228,295.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 7,,Pakkhir Char,4,33,228,428.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 8,ভাসানচর,Bhasan Char,2,1,344,5000.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
-9,জাহাজির চর,Jahajjir Char,2,1,344,18100.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 10,সন্দ্বীপ,Sandwip,2,1,344,23947.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 11,,Char Amanullah,2,1,344,206.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 12,,Huridrakhali,2,1,344,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
@@ -78,7 +77,7 @@ id,name_bn,name_en,division_ids,district_ids,upazila_ids,area_ha,source,status
 78,,Char Burham,5,18,,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 79,,Char Hare,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 80,,Char Kachua,5,18,159,2897.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
-81,,Jaliar Char,5,18,159,951.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
+81,,Jaliar Char,5,18,159,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 82,,Char Kasem,5,18,"164,484",727.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 83,,Char Montaz,5,18,"164,484",6570.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 84,,Char Bastin,5,18,"164,484",313.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
@@ -96,9 +95,9 @@ id,name_bn,name_en,division_ids,district_ids,upazila_ids,area_ha,source,status
 96,,Char Kazal,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 97,,Char Monohar,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 98,,Char Nazir,5,18,164,676.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
-99,,Char Nilkamal,5,18,164,4272.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
+99,,Char Nilkamal,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 100,,North Char,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
-101,,Sonar Char,5,18,164,945.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
+101,,Sonar Char,5,18,164,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 102,,Under Char,5,18,"164,484",,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),existing
 103,ছেঁড়া দ্বীপ,Chhera Dwip,2,42,,,bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ; sattacademy.com বাংলাদেশের দ্বীপসমূহ,existing
 104,জালিয়ার দ্বীপ,Jaliar Dwip,2,42,259,,bn.wikipedia বাংলাদেশের দ্বীপের তালিকা / বিষয়শ্রেণী:বাংলাদেশের দ্বীপ,existing
