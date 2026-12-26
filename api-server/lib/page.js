@@ -635,13 +635,21 @@ const textCell=v=>v?esc(v):null;
 // and tables whose own ইউনিয়ন/থানা/উপজেলা/জেলা columns already cover the
 // smallest parent (special-units, postcodes, thanas, post-offices) get no
 // এলাকা either — it only repeated the value beside it (শাহবাগ থানা twice).
-// এলাকা stays where it is the only parent column (rivers, nature tables,
-// railway, airports, ports, universities), and on tourist-places /
+// Nature junction tables (haors, bils, islands, chars, hills, waterfalls,
+// forests) get no এলাকা either: every row's parent is upazila-level
+// (haors 313/313, waterfalls 40/40; the rest upazila with a few
+// district-only rows), so the header is the exact level — প্রবাহিত উপজেলা
+// for haors/bils (detail convention), উপজেলা for the rest — plus a জেলা
+// column, so district-only rows are never mislabelled as upazila.
+// এলাকা stays only where the parent level truly varies row to row and is
+// the only parent column (railway, airports, ports, universities), and on
+// tourist-places /
 // mass-graves only for a smaller parent that has no column of its own
 // (village/city area/…), never repeating a neighbouring column's value.
 const NO_AREA=new Set(['divisions','districts','upazilas','unions','villages',
  'city-corporations','city-areas','municipalities','municipality-areas',
- 'special-units','postcodes','thanas','post-offices','rivers']);
+ 'special-units','postcodes','thanas','post-offices','rivers',
+ 'haors','bils','islands','chars','hills','waterfalls','forests']);
 const showArea=table=>!NO_AREA.has(table);
 const AREA_ONLY_TABLES={
  // tourist columns already show ইউনিয়ন/থানা/উপজেলা/জেলা
@@ -707,6 +715,8 @@ const formedCol=['গঠিত বছর',r=>r.formed_year?bnYear(r.formed_year)
 const upazilaCol=['উপজেলা',(r,p)=>placeCell('upazilas',p.upazila_id),'upazila'];
 const districtCol=['জেলা',(r,p)=>placeCell('districts',p.district_id),'district'];
 const divisionCol=['বিভাগ',(r,p)=>placeCell('divisions',p.division_id),'division'];
+const junctionUpazilaCol=label=>[label,r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'];
+const junctionDistrictCol=['জেলা',r=>(r.district_ids||[]).map(id=>placeCell('districts',id)).filter(Boolean).join(', ')||null,'district'];
 const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza),'mauza'];
 const wardCol=['ওয়ার্ড',r=>textCell(r.ward),'ward'];
 const typeCol=['ধরন',r=>textCell(typeLabel(r)),'type'];
@@ -731,13 +741,13 @@ const TABLE_COLS={
  thanas:[typeCol,upazilaCol,districtCol],
  'post-offices':[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol,['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
  'tourist-places':[['ইউনিয়ন',(r,p)=>placeCell('unions',p.union_id),'union'],['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
- haors:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- bils:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- islands:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- chars:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- hills:[['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
- waterfalls:[['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
- forests:[['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ chars:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ hills:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
+ waterfalls:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
+ forests:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  'railway-stations':[typeCol,['স্টেশন কোড',r=>textCell(r.station_code),'type'],statusCol],
  airports:[typeCol,['IATA',r=>textCell(r.iata),'type']],
  ports:[typeCol,statusCol],

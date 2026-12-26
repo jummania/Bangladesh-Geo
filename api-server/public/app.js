@@ -177,7 +177,8 @@ const namedCell = (table, id, bn, en) => {
 // shows only a smaller parent with no column of its own. Matches page.js.
 const NO_AREA = new Set(["divisions", "districts", "upazilas", "unions", "villages",
   "city-corporations", "city-areas", "municipalities", "municipality-areas",
-  "special-units", "postcodes", "thanas", "post-offices", "rivers"]);
+  "special-units", "postcodes", "thanas", "post-offices", "rivers",
+  "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests"]);
 const showArea = table => !NO_AREA.has(table);
 const AREA_ONLY_TABLES = {
   "tourist-places": ["villages", "municipality-areas", "city-areas", "municipalities", "city-corporations"],
@@ -199,6 +200,8 @@ const nearestParentCell = (r, table) => {
     || parentCell("districts", "districts", r.district_id)
     || parentCell("divisions", "divisions", r.division_id);
 };
+const junctionUpazilaCol = key => [key, r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"];
+const junctionDistrictCol = ["district", r => (r.district_ids || []).map(id => parentCell("districts", "districts", id)).filter(Boolean).join(", ") || null, "district"];
 const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null, "formed_year"];
 const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en), "upazila"];
 const districtCol = ["district", r => parentCell("districts", "districts", r.district_id), "district"];
@@ -232,13 +235,13 @@ const TABLE_COLS = {
   rivers: [["parentRiver", r => namedCell("rivers", r.parent_river_id, r.parent_river_bn, r.parent_river_en), "parent_river"],
     ["flowingUpazilas", r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"],
     ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
-  haors: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  bils: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  islands: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  chars: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  hills: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
-  waterfalls: [["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
-  forests: [["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
+  haors: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
+  bils: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
+  islands: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
+  chars: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
+  hills: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
+  waterfalls: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
+  forests: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
   "railway-stations": [typeCol, statusCol],
   airports: [typeCol],
   ports: [typeCol, statusCol],
