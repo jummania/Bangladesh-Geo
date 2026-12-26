@@ -165,9 +165,30 @@ function enrich(table,row,full){
  if(up&&out.district_id==null)out.district_id=up.district_id;
  const dist=out.district_id?parents('districts')[out.district_id]:null;
  if(dist&&out.division_id==null)out.division_id=dist.division_id;
+ // Nearest parent (Jumman, 2026-12-26): always the closest known parent —
+ // union/thana/upazila before district/division, so the chain upward can
+ // always be derived; a big parent alone hides the smaller ones.
+ const np=nearestParent(table,out);
+ if(np)out.nearest_parent=np;
  if(table==='tourist-places'&&!full)delete out.description;
  if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
  return out;
+}
+function nearestParent(table,row){
+ const one=(t,id)=>{const r=id!=null&&TABLES[t]?parents(t)[id]:null;
+   return r?{table:t,id:r.id,name_bn:r.name_bn||null,name_en:r.name_en||null}:null;};
+ const many=(t,ids)=>{const list=(ids||[]).map(id=>one(t,id)).filter(Boolean);
+   return list.length?{table:t,ids:list.map(x=>x.id),
+     name_bn:list.map(x=>x.name_bn||x.name_en).join(', '),
+     name_en:list.map(x=>x.name_en||x.name_bn).join(', ')}:null;};
+ if(table==='divisions')return null;
+ return one('villages',row.village_id)||one('unions',row.union_id)
+  ||one('thanas',row.thana_id)||one('municipalities',row.municipality_id)
+  ||one('city-corporations',row.city_corporation_id)
+  ||one('rivers',row.parent_river_id)
+  ||many('upazilas',row.upazila_ids)||one('upazilas',row.upazila_id)
+  ||many('districts',row.district_ids)||one('districts',row.district_id)
+  ||many('divisions',row.division_ids)||one('divisions',row.division_id);
 }
 let currentReq=null;
 function send(res,code,obj){
@@ -188,7 +209,7 @@ function send(res,code,obj){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth','area_ha']);
+ 'municipality','type','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','height_m']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
@@ -220,6 +241,9 @@ function sortValue(table,row,key){
   case 'postcode':return row.postcode?Number(row.postcode):null;
   case 'area_ha':return row.area_ha!=null?Number(row.area_ha):null;
   case 'length_km':return row.length_km!=null?Number(row.length_km):null;
+  case 'nearest_parent':{const np=nearestParent(table,row);return np?(np.name_bn||np.name_en):null;}
+  case 'parent_river':return place('rivers',row.parent_river_id);
+  case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'source_mouth':return row.source_mouth||null;
   case 'outfall_mouth':return row.outfall_mouth||null;
   default:return null;
