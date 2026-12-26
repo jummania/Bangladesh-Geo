@@ -858,7 +858,7 @@ async function spaNavigate(url, push = true, regionName = null){
     // fragment (?fragment=table), not the full HTML. Everything else —
     // hero, detail facts, the embedded map iframe — stays untouched,
     // so the map does not reload.
-    const existingRegion = main && (regionName
+    const existingRegion = main && (regionName && regionName !== "all"
       ? main.querySelector(`.table-region[data-region="${regionName}"]`)
       : main.querySelector(".table-region"));
     if(target.pathname === location.pathname && existingRegion){
@@ -877,11 +877,20 @@ async function spaNavigate(url, push = true, regionName = null){
       if(seq !== spaSeq) return;
       if(frag){
         const fdoc = new DOMParser().parseFromString(frag, "text/html");
-        const region = fdoc.querySelector(".table-region");
-        if(region){
+        const regions = [...fdoc.querySelectorAll(".table-region")];
+        if(regions.length){
           const scrollY = window.scrollY;
-          const newRegion = document.importNode(region, true);
-          existingRegion.replaceWith(newRegion);
+          // One-search submit returns every table region; sort/pager one.
+          // Replace each by name so hero/facts/map stay untouched.
+          const newRegions = regions.map(region => {
+            const existing = main.querySelector(
+              `.table-region[data-region="${region.dataset.region}"]`);
+            if(!existing) return null;
+            const node = document.importNode(region, true);
+            existing.replaceWith(node);
+            return node;
+          }).filter(Boolean);
+          const newRegion = newRegions[0];
           // Other tables' pager/sort links were rendered before this
           // change; apply the URL param diff to them so their state
           // (e.g. another table's page) is not lost on the next click.
@@ -890,7 +899,7 @@ async function spaNavigate(url, push = true, regionName = null){
           const changed = [...new Set([...oldP.keys(), ...newP.keys()])]
             .filter(k => oldP.get(k) !== newP.get(k));
           if(changed.length) main.querySelectorAll("a[href]").forEach(link => {
-            if(newRegion.contains(link)) return;
+            if(newRegions.some(r => r.contains(link))) return;
             const u = new URL(link.getAttribute("href"), location.origin);
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
@@ -991,7 +1000,10 @@ document.addEventListener("submit", e => {
   const p = new URLSearchParams();
   new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
   const regionEl = form.closest && form.closest(".table-region");
-  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""), true, regionEl ? regionEl.dataset.region : null);
+  // The one page search queries all tables: refresh every region.
+  const region = form.classList.contains("page-search") ? "all"
+    : regionEl ? regionEl.dataset.region : null;
+  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""), true, region);
 }, true);
 history.replaceState({ spa: true }, "", location.pathname + location.search);
 
