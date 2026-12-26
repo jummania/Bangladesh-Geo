@@ -927,16 +927,53 @@ module.exports=async(req,res)=>{
         {'@type':'ListItem',position:1,name:L('বাংলাদেশ জিও','Bangladesh Geo'),item:SITE+'/'},
         {'@type':'ListItem',position:2,name:isEn()?cfg.pluralEn:cfg.pluralBn,item:SITE+'/'+table}]},
       itemListLd(table,rows,total,sentence.replace(/:$/,''),pg)]};
-    out=render({title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
-      `<section class="seo-prerender"><h2>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h2>${TR()}<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
+    // Combined tab (Jumman, 2026-12-26): পোস্ট অফিস ও পোস্টকোড is ONE tab,
+    // so its page shows BOTH lists — post offices first, then postcodes
+    // (and the reverse on /postcodes). One search filters both; each list
+    // paginates/sorts independently (page_postcodes / sort_postcodes …).
+    const combined=table==='post-offices'?'postcodes':table==='postcodes'?'post-offices':null;
+    let combinedHtml='',combinedState={};
+    if(combined){
+      let rows2=load(TABLES[combined].file);
+      for(const f of Object.keys(filterParams))
+        if(rows2.some(r=>f in r))rows2=rows2.filter(r=>String(r[f])===String(q[f]));
+      if(q.q){const nt=String(q.q).normalize('NFC').trim().toLowerCase();
+        rows2=rows2.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
+          &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
+          .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));}
+      const st2=sortState(q,'sort_'+combined,'order_'+combined);
+      rows2=sortRows(combined,rows2,{sort:q['sort_'+combined],order:q['order_'+combined]});
+      const total2=rows2.length,pg2=pageInfo(q,total2,'page_'+combined);
+      if(pg2.page>1)combinedState['page_'+combined]=pg2.page;
+      if(st2.sort){combinedState['sort_'+combined]=st2.sort;combinedState['order_'+combined]=st2.order;}
+      const params2={...filterParams,...sortParams,...(q.q?{q:q.q}:{}),
+        ...(q.perPage?{perPage:q.perPage}:{}),...(pg.page>1?{page:pg.page}:{}),...combinedState};
+      combinedHtml=TR('rel-'+combined)
+        +`<h3>${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)}</h3>`
+        +`<p>${listSentenceHtml(combined,total2,parentRow,parentTable)}</p>`
+        +(isEn()
+          ?`<p class="meta">Total <strong>${bnNum(total2)}</strong> · Page ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · Showing ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`
+          :`<p class="meta">মোট <strong>${bnNum(total2)}টি</strong> · পৃষ্ঠা ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · দেখানো হচ্ছে ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`)
+        +dataTable(combined,rows2,pg2,'/'+table,params2,
+          {pageParam:'page_'+combined,sortParam:'sort_'+combined,orderParam:'order_'+combined})
+        +TRE;
+    }
+    const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
+      :(isEn()?cfg.pluralEn:cfg.pluralBn);
+    out=render({title:combined?`${heading} — Bangladesh Geo`:title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
+      `<section class="seo-prerender"><h2>${esc(heading)}</h2>${TR()}${combined?`<h3>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`:''}<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`
       +`<form class="list-filter" method="get" action="/${table}">`
-      +Object.entries({...filterParams,...sortParams,...(isEn()?{lang:'en'}:{})}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
-      +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="${L('এই তালিকায় খুঁজুন…','Search this list…')}" aria-label="${L('এই তালিকায় খুঁজুন','Search this list')}">`
+      +Object.entries({...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
+      +`<input type="search" name="q" value="${esc(q.q||'')}" placeholder="${combined?L('দুই তালিকায় খুঁজুন…','Search both lists…'):L('এই তালিকায় খুঁজুন…','Search this list…')}" aria-label="${combined?L('দুই তালিকায় খুঁজুন','Search both lists'):L('এই তালিকায় খুঁজুন','Search this list')}">`
       +`<button type="submit">${L('খুঁজুন','Search')}</button></form>`
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}<p>${esc(sourceLine(table))}</p><p><a href="/api/${table}">JSON API</a></p></section>`);
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...combinedState,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}`
+      +combinedHtml
+      +`<p>${esc(sourceLine(table))}</p>`
+      +(combined?`<p>${esc(sourceLine(combined))}</p>`:'')
+      +`<p><a href="/api/${table}">JSON API</a>${combined?` · <a href="/api/${combined}">JSON API (${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)})</a>`:''}</p></section>`);
   }else if(TABLES[parts[0]]&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){

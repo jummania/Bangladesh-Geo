@@ -911,9 +911,13 @@ async function spaNavigate(url, push = true, regionName = null){
     // fragment (?fragment=table), not the full HTML. Everything else —
     // hero, detail facts, the embedded map iframe — stays untouched,
     // so the map does not reload.
+    // No named region (search form) on a multi-table page (post offices +
+    // postcodes): a single fragment would leave the other table stale,
+    // so fall through to the full section swap instead.
     const existingRegion = main && (regionName
       ? main.querySelector(`.table-region[data-region="${regionName}"]`)
-      : main.querySelector(".table-region"));
+      : (main.querySelectorAll(".table-region").length === 1
+          ? main.querySelector(".table-region") : null));
     if(target.pathname === location.pathname && existingRegion){
       const fragPath = path + (target.search ? "&" : "?") + "fragment=table"
         + (regionName ? "&region=" + encodeURIComponent(regionName) : "");
