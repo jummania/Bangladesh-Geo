@@ -46,7 +46,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `postcodes` | পোস্টকোড | 1,349 | division, district, upazila |
 | `mass_graves` | বধ্যভূমি ও গণকবর | 3,040 | district, upazila, village |
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
-| `tourist_places` | ভ্রমণের জায়গা | 2,017 | union, thana, upazila, district, division |
+| `tourist_places` | ভ্রমণের জায়গা | 2,340 | union, thana, upazila, district, division |
 | `rivers` | নদী | 1,415 | parent river (`parent_river_id`, distributary relation) |
 | `haors` | হাওর | 313 | division, district, upazila (junction tables) |
 | `river_divisions` / `river_districts` / `river_upazilas` | নদী junction | — | river ↔ division/district/upazila |
