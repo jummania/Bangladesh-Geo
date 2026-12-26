@@ -281,301 +281,291 @@
  },
  {
   "id": 57,
-  "island_id": 54,
-  "district_id": 12
- },
- {
-  "id": 58,
-  "island_id": 54,
-  "district_id": 1
- },
- {
-  "id": 59,
   "island_id": 55,
   "district_id": 12
  },
  {
-  "id": 60,
+  "id": 58,
   "island_id": 56,
   "district_id": 12
  },
  {
-  "id": 61,
+  "id": 59,
   "island_id": 57,
+  "district_id": 12
+ },
+ {
+  "id": 60,
+  "island_id": 57,
+  "district_id": 44
+ },
+ {
+  "id": 61,
+  "island_id": 58,
   "district_id": 12
  },
  {
   "id": 62,
-  "island_id": 57,
+  "island_id": 58,
   "district_id": 44
  },
  {
   "id": 63,
-  "island_id": 58,
-  "district_id": 12
- },
- {
-  "id": 64,
-  "island_id": 58,
-  "district_id": 44
- },
- {
-  "id": 65,
   "island_id": 59,
   "district_id": 12
  },
  {
-  "id": 66,
+  "id": 64,
   "island_id": 60,
   "district_id": 12
  },
  {
-  "id": 67,
+  "id": 65,
   "island_id": 61,
   "district_id": 12
  },
  {
-  "id": 68,
+  "id": 66,
   "island_id": 62,
   "district_id": 12
  },
  {
-  "id": 69,
+  "id": 67,
   "island_id": 63,
   "district_id": 12
  },
  {
-  "id": 70,
+  "id": 68,
   "island_id": 64,
   "district_id": 12
  },
  {
-  "id": 71,
+  "id": 69,
   "island_id": 65,
   "district_id": 12
  },
  {
-  "id": 72,
+  "id": 70,
   "island_id": 66,
   "district_id": 12
  },
  {
-  "id": 73,
+  "id": 71,
   "island_id": 67,
   "district_id": 12
  },
  {
-  "id": 74,
+  "id": 72,
   "island_id": 68,
   "district_id": 12
  },
  {
-  "id": 75,
+  "id": 73,
   "island_id": 69,
   "district_id": 12
  },
  {
-  "id": 76,
+  "id": 74,
   "island_id": 70,
   "district_id": 12
  },
  {
-  "id": 77,
+  "id": 75,
   "island_id": 71,
   "district_id": 12
  },
  {
-  "id": 78,
+  "id": 76,
   "island_id": 72,
   "district_id": 12
  },
  {
-  "id": 79,
+  "id": 77,
   "island_id": 73,
   "district_id": 12
  },
  {
-  "id": 80,
+  "id": 78,
   "island_id": 74,
   "district_id": 12
  },
  {
-  "id": 81,
+  "id": 79,
   "island_id": 75,
   "district_id": 12
  },
  {
-  "id": 82,
+  "id": 80,
   "island_id": 76,
   "district_id": 12
  },
  {
-  "id": 83,
+  "id": 81,
   "island_id": 77,
   "district_id": 12
  },
  {
-  "id": 84,
+  "id": 82,
   "island_id": 78,
   "district_id": 18
  },
  {
-  "id": 85,
+  "id": 83,
   "island_id": 79,
   "district_id": 18
  },
  {
-  "id": 86,
+  "id": 84,
   "island_id": 80,
   "district_id": 18
  },
  {
-  "id": 87,
+  "id": 85,
   "island_id": 81,
   "district_id": 18
  },
  {
-  "id": 88,
+  "id": 86,
   "island_id": 82,
   "district_id": 18
  },
  {
-  "id": 89,
+  "id": 87,
   "island_id": 83,
   "district_id": 18
  },
  {
-  "id": 90,
+  "id": 88,
   "island_id": 84,
   "district_id": 18
  },
  {
-  "id": 91,
+  "id": 89,
   "island_id": 85,
   "district_id": 18
  },
  {
-  "id": 92,
+  "id": 90,
   "island_id": 86,
   "district_id": 18
  },
  {
-  "id": 93,
+  "id": 91,
   "island_id": 87,
   "district_id": 18
  },
  {
-  "id": 94,
+  "id": 92,
   "island_id": 88,
   "district_id": 18
  },
  {
-  "id": 95,
+  "id": 93,
   "island_id": 89,
   "district_id": 18
  },
  {
-  "id": 96,
+  "id": 94,
   "island_id": 90,
   "district_id": 18
  },
  {
-  "id": 97,
+  "id": 95,
   "island_id": 91,
   "district_id": 18
  },
  {
-  "id": 98,
+  "id": 96,
   "island_id": 92,
   "district_id": 18
  },
  {
-  "id": 99,
+  "id": 97,
   "island_id": 93,
   "district_id": 18
  },
  {
-  "id": 100,
+  "id": 98,
   "island_id": 94,
   "district_id": 18
  },
  {
-  "id": 101,
+  "id": 99,
   "island_id": 95,
   "district_id": 18
  },
  {
-  "id": 102,
+  "id": 100,
   "island_id": 96,
   "district_id": 18
  },
  {
-  "id": 103,
+  "id": 101,
   "island_id": 97,
   "district_id": 18
  },
  {
-  "id": 104,
+  "id": 102,
   "island_id": 98,
   "district_id": 18
  },
  {
-  "id": 105,
+  "id": 103,
   "island_id": 99,
   "district_id": 18
  },
  {
-  "id": 106,
+  "id": 104,
   "island_id": 100,
   "district_id": 18
  },
  {
-  "id": 107,
+  "id": 105,
   "island_id": 101,
   "district_id": 18
  },
  {
-  "id": 108,
+  "id": 106,
   "island_id": 102,
   "district_id": 18
  },
  {
-  "id": 109,
+  "id": 107,
   "island_id": 103,
   "district_id": 42
  },
  {
-  "id": 110,
+  "id": 108,
   "island_id": 104,
   "district_id": 42
  },
  {
-  "id": 111,
+  "id": 109,
   "island_id": 105,
   "district_id": 42
  },
  {
-  "id": 112,
+  "id": 110,
   "island_id": 106,
   "district_id": 42
  },
  {
-  "id": 113,
+  "id": 111,
   "island_id": 107,
   "district_id": 61
  },
  {
-  "id": 114,
+  "id": 112,
   "island_id": 108,
   "district_id": 62
  },
  {
-  "id": 115,
+  "id": 113,
   "island_id": 109,
   "district_id": 1
  },
  {
-  "id": 116,
+  "id": 114,
   "island_id": 110,
   "district_id": 39
  }

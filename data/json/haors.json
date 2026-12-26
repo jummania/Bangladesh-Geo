@@ -3186,7 +3186,8 @@
    52
   ],
   "upazila_ids": [
-   295
+   295,
+   292
   ],
   "area_ha": 9727.0,
   "segments": 1,
@@ -3891,7 +3892,7 @@
  },
  {
   "id": 229,
-  "name_bn": "০১.কাকাইলছেও হাওর",
+  "name_bn": "কাকাইলছেও হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3908,7 +3909,7 @@
  },
  {
   "id": 230,
-  "name_bn": "০২.রসুলপুর হাওর",
+  "name_bn": "রসুলপুর হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3925,7 +3926,7 @@
  },
  {
   "id": 231,
-  "name_bn": "০৩.কামালপুরের হাওর",
+  "name_bn": "কামালপুরের হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3942,7 +3943,7 @@
  },
  {
   "id": 232,
-  "name_bn": "০৪.বিরাটের হাওর",
+  "name_bn": "বিরাটের হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3959,7 +3960,7 @@
  },
  {
   "id": 233,
-  "name_bn": "০৫.ঝিলুয়ার হাওর",
+  "name_bn": "ঝিলুয়ার হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3976,7 +3977,7 @@
  },
  {
   "id": 234,
-  "name_bn": "০৬.বদলপুরের হাওর",
+  "name_bn": "বদলপুরের হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -3993,7 +3994,7 @@
  },
  {
   "id": 235,
-  "name_bn": "০৭.জলসুখার হাওর",
+  "name_bn": "জলসুখার হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -4010,7 +4011,7 @@
  },
  {
   "id": 236,
-  "name_bn": "০৮.নলাইর হাওর",
+  "name_bn": "নলাইর হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -4027,7 +4028,7 @@
  },
  {
   "id": 237,
-  "name_bn": "০৯.শিবপাশার হাওর",
+  "name_bn": "শিবপাশার হাওর",
   "name_en": null,
   "division_ids": [
    6
@@ -5147,23 +5148,6 @@
    488
   ],
   "area_ha": 27.0,
-  "segments": 1,
-  "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
- },
- {
-  "id": 303,
-  "name_bn": "লোভার হাওর",
-  "name_en": null,
-  "division_ids": [
-   6
-  ],
-  "district_ids": [
-   52
-  ],
-  "upazila_ids": [
-   295
-  ],
-  "area_ha": 3540,
   "segments": 1,
   "source": "মৎস্য অধিদপ্তর, হাওড় সংক্রান্ত তথ্য ছক (হালনাগাদ ২৩ জুন ২০২৫), fisheries.gov.bd"
  },

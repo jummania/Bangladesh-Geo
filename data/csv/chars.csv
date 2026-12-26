@@ -1,24 +1,22 @@
 id,name_bn,name_en,division_ids,district_ids,upazila_ids,area_ha,source,type
-1,,Bhola Char,5,61,330,144062.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 2,,Kachubariar Char,5,61,330,87.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 3,,Char Gopalpur and Jangalia,5,11,115,6931.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 4,,Darichar Khajuria,5,11,115,1898.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 5,,Dhulkhola,5,11,"113,115",3030.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 6,,Shayestabad,5,11,114,2770.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-7,,1 Char Monai,5,11,114,4162.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+7,,Char Monai,5,11,114,4162.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 8,,Char Bhairabi,2,41,401,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-9,,2 Char Nilkamal,2,41,401,4272.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-10,,3 Rishkatwali,2,41,401,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-11,,4 Ishan Bala,2,41,401,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+9,,Char Nilkamal,2,41,401,4272.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+10,,Rishkatwali,2,41,401,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+11,,Ishan Bala,2,41,401,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 12,,Char Koralia,2,41,401,734.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 13,,Char Abdullah,2,44,267,4029.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-14,,2 Char Gajaria,2,44,267,933.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
-15,,3 Taillar Char,2,44,267,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+14,,Char Gajaria,2,44,267,933.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
+15,,Taillar Char,2,44,267,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 16,,Majher Char,5,"64,61",330,303.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 17,,Char Kachikata,1,32,219,1063.97,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),detached_char
 18,,Alimabad,5,11,115,4886.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 19,,Andharmanika,5,11,115,1898.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
-20,,Bhasan Char,5,11,115,5000.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 21,,Gobindapur,5,11,115,4284.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 22,,Harinathpur,5,11,113,11218.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 23,,Hizla Gurabdi,5,11,113,11218.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
@@ -46,7 +44,7 @@ id,name_bn,name_en,division_ids,district_ids,upazila_ids,area_ha,source,type
 45,,Chakaria,2,42,"256,259",57526.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 46,সোনাদিয়া দ্বীপ,Sonadia,2,42,257,,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 47,,Ukhia,2,42,"258,259",17468.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
-48,মুহুরীর চর,Sonagazi,2,43,264,23518.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
+48,মুহুরীর চর,Muhurir Char,2,43,264,23518.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 49,,Bagalir Char,4,15,140,17.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 50,,Bhadra Nadir Char,4,15,138,2400.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char
 51,,Chunkuri,4,15,138,81.0,PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002),attached_char

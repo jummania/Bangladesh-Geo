@@ -312,7 +312,7 @@
  {
   "id": 18,
   "name_bn": "ইনানী জাতীয় উদ্যান",
-  "name_en": "Sheikh Jamal Inani National Park",
+  "name_en": "Inani National Park",
   "type": "national_park",
   "division_ids": [
    2
@@ -914,7 +914,7 @@
  {
   "id": 51,
   "name_bn": "যমুনা সেতু পশ্চিম পাড় ইকোপার্ক",
-  "name_en": "Jamuna Bridge",
+  "name_en": "Jamuna Bridge West Bank Ecopark",
   "type": "ecopark",
   "division_ids": [
    3
@@ -950,7 +950,7 @@
  {
   "id": 53,
   "name_bn": "এভিয়ারী ও ইকো-পার্ক",
-  "name_en": "Sheikh Russel Aviary and Eco-Park",
+  "name_en": "Aviary and Eco-Park",
   "type": "other",
   "division_ids": [
    2

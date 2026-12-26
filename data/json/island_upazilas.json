@@ -97,7 +97,7 @@
  {
   "id": 20,
   "island_id": 20,
-  "upazila_id": 254
+  "upazila_id": 256
  },
  {
   "id": 21,
@@ -231,281 +231,276 @@
  },
  {
   "id": 47,
-  "island_id": 54,
-  "upazila_id": 344
- },
- {
-  "id": 48,
   "island_id": 55,
   "upazila_id": 121
  },
  {
-  "id": 49,
+  "id": 48,
   "island_id": 56,
   "upazila_id": 121
  },
  {
-  "id": 50,
+  "id": 49,
   "island_id": 57,
   "upazila_id": 403
  },
  {
-  "id": 51,
+  "id": 50,
   "island_id": 58,
   "upazila_id": 403
  },
  {
-  "id": 52,
+  "id": 51,
   "island_id": 59,
   "upazila_id": 121
  },
  {
-  "id": 53,
+  "id": 52,
   "island_id": 60,
   "upazila_id": 121
  },
  {
-  "id": 54,
+  "id": 53,
   "island_id": 61,
   "upazila_id": 121
  },
  {
-  "id": 55,
+  "id": 54,
   "island_id": 62,
   "upazila_id": 121
  },
  {
-  "id": 56,
+  "id": 55,
   "island_id": 63,
   "upazila_id": 121
  },
  {
-  "id": 57,
+  "id": 56,
   "island_id": 64,
   "upazila_id": 121
  },
  {
-  "id": 58,
+  "id": 57,
   "island_id": 65,
   "upazila_id": 121
  },
  {
-  "id": 59,
+  "id": 58,
   "island_id": 66,
   "upazila_id": 121
  },
  {
-  "id": 60,
+  "id": 59,
   "island_id": 67,
   "upazila_id": 121
  },
  {
-  "id": 61,
+  "id": 60,
   "island_id": 68,
   "upazila_id": 121
  },
  {
-  "id": 62,
+  "id": 61,
   "island_id": 69,
   "upazila_id": 121
  },
  {
-  "id": 63,
+  "id": 62,
   "island_id": 70,
   "upazila_id": 121
  },
  {
-  "id": 64,
+  "id": 63,
   "island_id": 73,
   "upazila_id": 121
  },
  {
-  "id": 65,
+  "id": 64,
   "island_id": 74,
   "upazila_id": 121
  },
  {
-  "id": 66,
+  "id": 65,
   "island_id": 75,
   "upazila_id": 121
  },
  {
-  "id": 67,
+  "id": 66,
   "island_id": 76,
   "upazila_id": 121
  },
  {
-  "id": 68,
+  "id": 67,
   "island_id": 79,
   "upazila_id": 164
  },
  {
-  "id": 69,
+  "id": 68,
   "island_id": 80,
   "upazila_id": 159
  },
  {
-  "id": 70,
+  "id": 69,
   "island_id": 81,
   "upazila_id": 159
  },
  {
-  "id": 71,
+  "id": 70,
   "island_id": 82,
   "upazila_id": 164
  },
  {
-  "id": 72,
+  "id": 71,
   "island_id": 82,
   "upazila_id": 484
+ },
+ {
+  "id": 72,
+  "island_id": 83,
+  "upazila_id": 164
  },
  {
   "id": 73,
   "island_id": 83,
-  "upazila_id": 164
+  "upazila_id": 484
  },
  {
   "id": 74,
-  "island_id": 83,
-  "upazila_id": 484
+  "island_id": 84,
+  "upazila_id": 164
  },
  {
   "id": 75,
   "island_id": 84,
-  "upazila_id": 164
+  "upazila_id": 484
  },
  {
   "id": 76,
-  "island_id": 84,
-  "upazila_id": 484
+  "island_id": 85,
+  "upazila_id": 164
  },
  {
   "id": 77,
   "island_id": 85,
-  "upazila_id": 164
- },
- {
-  "id": 78,
-  "island_id": 85,
   "upazila_id": 484
  },
  {
-  "id": 79,
+  "id": 78,
   "island_id": 88,
   "upazila_id": 164
  },
  {
-  "id": 80,
+  "id": 79,
   "island_id": 89,
   "upazila_id": 164
  },
  {
-  "id": 81,
+  "id": 80,
   "island_id": 90,
+  "upazila_id": 164
+ },
+ {
+  "id": 81,
+  "island_id": 91,
   "upazila_id": 164
  },
  {
   "id": 82,
   "island_id": 91,
-  "upazila_id": 164
- },
- {
-  "id": 83,
-  "island_id": 91,
   "upazila_id": 484
  },
  {
-  "id": 84,
+  "id": 83,
   "island_id": 92,
   "upazila_id": 164
  },
  {
-  "id": 85,
+  "id": 84,
   "island_id": 93,
   "upazila_id": 484
  },
  {
-  "id": 86,
+  "id": 85,
   "island_id": 94,
   "upazila_id": 164
  },
  {
-  "id": 87,
+  "id": 86,
   "island_id": 95,
   "upazila_id": 164
  },
  {
-  "id": 88,
+  "id": 87,
   "island_id": 96,
   "upazila_id": 164
  },
  {
-  "id": 89,
+  "id": 88,
   "island_id": 97,
   "upazila_id": 164
  },
  {
-  "id": 90,
+  "id": 89,
   "island_id": 98,
   "upazila_id": 164
  },
  {
-  "id": 91,
+  "id": 90,
   "island_id": 99,
   "upazila_id": 164
  },
  {
-  "id": 92,
+  "id": 91,
   "island_id": 100,
   "upazila_id": 164
  },
  {
-  "id": 93,
+  "id": 92,
   "island_id": 101,
+  "upazila_id": 164
+ },
+ {
+  "id": 93,
+  "island_id": 102,
   "upazila_id": 164
  },
  {
   "id": 94,
   "island_id": 102,
-  "upazila_id": 164
- },
- {
-  "id": 95,
-  "island_id": 102,
   "upazila_id": 484
  },
  {
-  "id": 96,
+  "id": 95,
   "island_id": 104,
   "upazila_id": 259
  },
  {
-  "id": 97,
+  "id": 96,
   "island_id": 105,
   "upazila_id": 257
  },
  {
-  "id": 98,
+  "id": 97,
   "island_id": 106,
   "upazila_id": 259
  },
  {
-  "id": 99,
+  "id": 98,
   "island_id": 107,
   "upazila_id": 330
  },
  {
-  "id": 100,
+  "id": 99,
   "island_id": 108,
   "upazila_id": 40
  },
  {
-  "id": 101,
+  "id": 100,
   "island_id": 109,
   "upazila_id": 43
  },
  {
-  "id": 102,
+  "id": 101,
   "island_id": 110,
   "upazila_id": 24
  }

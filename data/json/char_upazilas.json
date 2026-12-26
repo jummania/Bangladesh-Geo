@@ -1,421 +1,411 @@
 [
  {
   "id": 1,
-  "char_id": 1,
-  "upazila_id": 330
- },
- {
-  "id": 2,
   "char_id": 2,
   "upazila_id": 330
  },
  {
-  "id": 3,
+  "id": 2,
   "char_id": 3,
   "upazila_id": 115
  },
  {
-  "id": 4,
+  "id": 3,
   "char_id": 4,
   "upazila_id": 115
  },
  {
-  "id": 5,
+  "id": 4,
   "char_id": 5,
   "upazila_id": 113
  },
  {
-  "id": 6,
+  "id": 5,
   "char_id": 5,
   "upazila_id": 115
  },
  {
-  "id": 7,
+  "id": 6,
   "char_id": 6,
   "upazila_id": 114
  },
  {
-  "id": 8,
+  "id": 7,
   "char_id": 7,
   "upazila_id": 114
  },
  {
-  "id": 9,
+  "id": 8,
   "char_id": 8,
   "upazila_id": 401
  },
  {
-  "id": 10,
+  "id": 9,
   "char_id": 9,
   "upazila_id": 401
  },
  {
-  "id": 11,
+  "id": 10,
   "char_id": 10,
   "upazila_id": 401
  },
  {
-  "id": 12,
+  "id": 11,
   "char_id": 11,
   "upazila_id": 401
  },
  {
-  "id": 13,
+  "id": 12,
   "char_id": 12,
   "upazila_id": 401
  },
  {
-  "id": 14,
+  "id": 13,
   "char_id": 13,
   "upazila_id": 267
  },
  {
-  "id": 15,
+  "id": 14,
   "char_id": 14,
   "upazila_id": 267
  },
  {
-  "id": 16,
+  "id": 15,
   "char_id": 15,
   "upazila_id": 267
  },
  {
-  "id": 17,
+  "id": 16,
   "char_id": 16,
   "upazila_id": 330
  },
  {
-  "id": 18,
+  "id": 17,
   "char_id": 17,
   "upazila_id": 219
  },
  {
-  "id": 19,
+  "id": 18,
   "char_id": 18,
   "upazila_id": 115
  },
  {
-  "id": 20,
+  "id": 19,
   "char_id": 19,
   "upazila_id": 115
  },
  {
-  "id": 21,
-  "char_id": 20,
-  "upazila_id": 115
- },
- {
-  "id": 22,
+  "id": 20,
   "char_id": 21,
   "upazila_id": 115
  },
  {
-  "id": 23,
+  "id": 21,
   "char_id": 22,
   "upazila_id": 113
  },
  {
-  "id": 24,
+  "id": 22,
   "char_id": 23,
   "upazila_id": 113
  },
  {
-  "id": 25,
+  "id": 23,
   "char_id": 24,
   "upazila_id": 449
  },
  {
-  "id": 26,
+  "id": 24,
   "char_id": 30,
   "upazila_id": 227
  },
  {
-  "id": 27,
+  "id": 25,
   "char_id": 31,
   "upazila_id": 228
  },
  {
-  "id": 28,
+  "id": 26,
   "char_id": 32,
   "upazila_id": 229
  },
  {
-  "id": 29,
+  "id": 27,
   "char_id": 33,
   "upazila_id": 228
  },
  {
-  "id": 30,
+  "id": 28,
   "char_id": 35,
   "upazila_id": 40
  },
  {
-  "id": 31,
+  "id": 29,
   "char_id": 36,
   "upazila_id": 441
  },
  {
-  "id": 32,
+  "id": 30,
   "char_id": 37,
   "upazila_id": 441
  },
  {
-  "id": 33,
+  "id": 31,
   "char_id": 38,
   "upazila_id": 401
  },
  {
-  "id": 34,
+  "id": 32,
   "char_id": 39,
   "upazila_id": 401
  },
  {
-  "id": 35,
+  "id": 33,
   "char_id": 40,
   "upazila_id": 400
  },
  {
-  "id": 36,
+  "id": 34,
   "char_id": 41,
   "upazila_id": 400
  },
  {
-  "id": 37,
+  "id": 35,
   "char_id": 42,
   "upazila_id": 400
  },
  {
-  "id": 38,
+  "id": 36,
   "char_id": 43,
   "upazila_id": 400
  },
  {
-  "id": 39,
+  "id": 37,
   "char_id": 44,
   "upazila_id": 5
  },
  {
-  "id": 40,
+  "id": 38,
   "char_id": 45,
   "upazila_id": 256
  },
  {
-  "id": 41,
+  "id": 39,
   "char_id": 45,
   "upazila_id": 259
  },
  {
-  "id": 42,
+  "id": 40,
   "char_id": 46,
   "upazila_id": 257
  },
  {
-  "id": 43,
+  "id": 41,
   "char_id": 47,
   "upazila_id": 258
  },
  {
-  "id": 44,
+  "id": 42,
   "char_id": 47,
   "upazila_id": 259
  },
  {
-  "id": 45,
+  "id": 43,
   "char_id": 48,
   "upazila_id": 264
  },
  {
-  "id": 46,
+  "id": 44,
   "char_id": 49,
   "upazila_id": 140
  },
  {
-  "id": 47,
+  "id": 45,
   "char_id": 50,
   "upazila_id": 138
  },
  {
-  "id": 48,
+  "id": 46,
   "char_id": 51,
   "upazila_id": 138
  },
  {
-  "id": 49,
+  "id": 47,
   "char_id": 52,
   "upazila_id": 138
  },
  {
-  "id": 50,
+  "id": 48,
   "char_id": 53,
   "upazila_id": 138
  },
  {
-  "id": 51,
+  "id": 49,
   "char_id": 54,
   "upazila_id": 138
  },
  {
-  "id": 52,
+  "id": 50,
   "char_id": 55,
   "upazila_id": 140
  },
  {
-  "id": 53,
+  "id": 51,
   "char_id": 56,
   "upazila_id": 370
  },
  {
-  "id": 54,
+  "id": 52,
   "char_id": 57,
   "upazila_id": 140
  },
  {
-  "id": 55,
+  "id": 53,
   "char_id": 58,
   "upazila_id": 141
  },
  {
-  "id": 56,
+  "id": 54,
   "char_id": 59,
   "upazila_id": 138
  },
  {
-  "id": 57,
+  "id": 55,
   "char_id": 60,
   "upazila_id": 267
  },
  {
-  "id": 58,
+  "id": 56,
   "char_id": 61,
   "upazila_id": 267
  },
  {
-  "id": 59,
+  "id": 57,
   "char_id": 62,
   "upazila_id": 267
  },
  {
-  "id": 60,
+  "id": 58,
   "char_id": 63,
   "upazila_id": 267
  },
  {
-  "id": 61,
+  "id": 59,
   "char_id": 64,
   "upazila_id": 267
  },
  {
-  "id": 62,
+  "id": 60,
   "char_id": 65,
   "upazila_id": 265
  },
  {
-  "id": 63,
+  "id": 61,
   "char_id": 66,
   "upazila_id": 267
  },
  {
-  "id": 64,
+  "id": 62,
   "char_id": 67,
   "upazila_id": 367
  },
  {
-  "id": 65,
+  "id": 63,
   "char_id": 68,
   "upazila_id": 367
  },
  {
-  "id": 66,
+  "id": 64,
   "char_id": 68,
   "upazila_id": 120
  },
  {
-  "id": 67,
+  "id": 65,
   "char_id": 69,
   "upazila_id": 121
  },
  {
-  "id": 68,
+  "id": 66,
   "char_id": 70,
   "upazila_id": 120
  },
  {
-  "id": 69,
+  "id": 67,
   "char_id": 70,
   "upazila_id": 367
  },
  {
-  "id": 70,
+  "id": 68,
   "char_id": 71,
   "upazila_id": 367
  },
  {
-  "id": 71,
+  "id": 69,
   "char_id": 72,
   "upazila_id": 367
  },
  {
-  "id": 72,
+  "id": 70,
   "char_id": 73,
   "upazila_id": 47
  },
  {
-  "id": 73,
+  "id": 71,
   "char_id": 73,
   "upazila_id": 264
  },
  {
-  "id": 74,
+  "id": 72,
   "char_id": 74,
   "upazila_id": 164
  },
  {
-  "id": 75,
+  "id": 73,
   "char_id": 75,
   "upazila_id": 164
  },
  {
-  "id": 76,
+  "id": 74,
   "char_id": 76,
   "upazila_id": 164
  },
  {
-  "id": 77,
+  "id": 75,
   "char_id": 77,
   "upazila_id": 161
  },
  {
-  "id": 78,
+  "id": 76,
   "char_id": 78,
   "upazila_id": 341
  },
  {
-  "id": 79,
+  "id": 77,
   "char_id": 78,
   "upazila_id": 342
  },
  {
-  "id": 80,
+  "id": 78,
   "char_id": 79,
   "upazila_id": 241
  },
  {
-  "id": 81,
+  "id": 79,
   "char_id": 80,
   "upazila_id": 24
  },
  {
-  "id": 82,
+  "id": 80,
   "char_id": 81,
   "upazila_id": 220
  },
  {
-  "id": 83,
+  "id": 81,
   "char_id": 82,
   "upazila_id": 219
  },
  {
-  "id": 84,
+  "id": 82,
   "char_id": 83,
   "upazila_id": 219
  }

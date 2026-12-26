@@ -278,7 +278,9 @@
    4
   ],
   "district_ids": [
-   33
+   33,
+   15,
+   38
   ],
   "upazila_ids": [
    144,
@@ -854,7 +856,7 @@
  },
  {
   "id": 43,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    2
@@ -1218,7 +1220,7 @@
    27
   ],
   "upazila_ids": [
-   87,
+   58,
    56,
    205,
    203,
@@ -1946,7 +1948,9 @@
   ],
   "district_ids": [
    35,
-   15
+   15,
+   5,
+   39
   ],
   "upazila_ids": [
    140,
@@ -2888,7 +2892,8 @@
    3
   ],
   "district_ids": [
-   47
+   47,
+   14
   ],
   "upazila_ids": [
    409,
@@ -3251,7 +3256,7 @@
  },
  {
   "id": 165,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    6
@@ -3725,7 +3730,8 @@
    8
   ],
   "district_ids": [
-   9
+   9,
+   59
   ],
   "upazila_ids": [
    97,
@@ -3788,7 +3794,7 @@
   ],
   "upazila_ids": [
    57,
-   87,
+   58,
    383,
    204,
    382,
@@ -3882,7 +3888,7 @@
  },
  {
   "id": 197,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -5000,7 +5006,8 @@
    6
   ],
   "district_ids": [
-   6
+   6,
+   52
   ],
   "upazila_ids": [
    77,
@@ -5471,11 +5478,17 @@
   "id": 277,
   "name_bn": "গঙ্গা/ পদ্মা",
   "name_en": null,
-  "division_ids": [],
+  "division_ids": [
+   1,
+   3,
+   4
+  ],
   "district_ids": [
    31,
    47,
-   16
+   16,
+   14,
+   4
   ],
   "upazila_ids": [
    482,
@@ -5711,7 +5724,7 @@
  },
  {
   "id": 289,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -5758,7 +5771,9 @@
   "district_ids": [
    36,
    35,
-   31
+   31,
+   16,
+   7
   ],
   "upazila_ids": [
    236,
@@ -6092,8 +6107,8 @@
   "name_bn": "গাংনাই",
   "name_en": null,
   "division_ids": [
-   3,
-   7
+   7,
+   3
   ],
   "district_ids": [
    53,
@@ -6885,7 +6900,8 @@
   "name_bn": "ঘাঘর (বরিশাল)",
   "name_en": null,
   "division_ids": [
-   5
+   5,
+   1
   ],
   "district_ids": [
    11,
@@ -7018,7 +7034,7 @@
  },
  {
   "id": 355,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -7358,7 +7374,7 @@
  },
  {
   "id": 372,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    1
@@ -7705,7 +7721,9 @@
   "division_ids": [
    5
   ],
-  "district_ids": [],
+  "district_ids": [
+   64
+  ],
   "upazila_ids": [],
   "source_mouth": "বেড়ের দোন",
   "outfall_mouth": "আয়লা",
@@ -8380,7 +8398,7 @@
  },
  {
   "id": 423,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -8618,7 +8636,8 @@
    2
   ],
   "district_ids": [
-   10
+   10,
+   43
   ],
   "upazila_ids": [
    103,
@@ -8637,8 +8656,8 @@
   "name_bn": "ছোট যমুনা",
   "name_en": null,
   "division_ids": [
-   3,
-   7
+   7,
+   3
   ],
   "district_ids": [
    8,
@@ -8966,7 +8985,7 @@
  },
  {
   "id": 453,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    3
@@ -9260,7 +9279,7 @@
  },
  {
   "id": 468,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    2
@@ -9500,7 +9519,7 @@
  },
  {
   "id": 480,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    4
@@ -10462,12 +10481,13 @@
   "name_bn": "তিতাস (নরসিংদী সদর- বাঙ্থারামপুর)",
   "name_en": null,
   "division_ids": [
-   1,
-   2
+   2,
+   1
   ],
   "district_ids": [
    10,
-   30
+   30,
+   40
   ],
   "upazila_ids": [
    249,
@@ -10727,9 +10747,7 @@
    3,
    23
   ],
-  "upazila_ids": [
-   149
-  ],
+  "upazila_ids": [],
   "source_mouth": "বংশী (কালিয়াকৈর, গাজীপুর)",
   "outfall_mouth": "বুড়িগঙ্গা",
   "length_km": 65.0,
@@ -11032,7 +11050,7 @@
  },
  {
   "id": 558,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    4
@@ -11273,7 +11291,8 @@
    3
   ],
   "district_ids": [
-   46
+   46,
+   48
   ],
   "upazila_ids": [
    273,
@@ -12052,7 +12071,7 @@
    57,
    443,
    59,
-   87,
+   58,
    152,
    157,
    457,
@@ -12117,12 +12136,10 @@
    2
   ],
   "district_ids": [
-   25
+   25,
+   40
   ],
-  "upazila_ids": [
-   204,
-   157
-  ],
+  "upazila_ids": [],
   "source_mouth": "মেঘনা আপার/ কালনী ,(ইকুরদিয়া, পূর্ব অষ্টগ্রাম)",
   "outfall_mouth": "মেঘনা আপার/ কালনী , (রাজাপুর, ব্রাহ্মণবাড়িয়া)",
   "length_km": 22.2,
@@ -12321,7 +12338,7 @@
  },
  {
   "id": 623,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -12827,7 +12844,7 @@
   "upazila_ids": [
    195,
    196,
-   308
+   377
   ],
   "source_mouth": "নরসুন্দা",
   "outfall_mouth": "নরসুন্দা",
@@ -13984,12 +14001,17 @@
   "name_en": null,
   "division_ids": [
    1,
-   2
+   7
   ],
   "district_ids": [
    27,
    28,
-   26
+   26,
+   3,
+   8,
+   7,
+   31,
+   32
   ],
   "upazila_ids": [
    56,
@@ -15057,7 +15079,7 @@
  },
  {
   "id": 761,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    6
@@ -15222,12 +15244,17 @@
   "name_en": null,
   "division_ids": [
    7,
-   8,
-   1
+   1,
+   8
   ],
   "district_ids": [
    53,
-   23
+   23,
+   25,
+   30,
+   19,
+   9,
+   60
   ],
   "upazila_ids": [
    16,
@@ -16393,8 +16420,8 @@
   "name_bn": "বংশী",
   "name_en": null,
   "division_ids": [
-   8,
-   1
+   1,
+   8
   ],
   "district_ids": [
    3,
@@ -16731,7 +16758,8 @@
   ],
   "district_ids": [
    13,
-   49
+   49,
+   53
   ],
   "upazila_ids": [
    427,
@@ -17780,7 +17808,7 @@
  },
  {
   "id": 899,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -17964,8 +17992,8 @@
   "name_bn": "বিশারকন্দ-বাগদা",
   "name_en": null,
   "division_ids": [
-   1,
-   5
+   5,
+   1
   ],
   "district_ids": [
    11,
@@ -18244,10 +18272,10 @@
   "name_bn": "বুড়াইল (পরশুরাম)",
   "name_en": null,
   "division_ids": [
-   7
+   2
   ],
   "district_ids": [
-   2
+   43
   ],
   "upazila_ids": [
    263
@@ -18452,7 +18480,7 @@
  },
  {
   "id": 933,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    7
@@ -18515,14 +18543,15 @@
  },
  {
   "id": 936,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    5
   ],
   "district_ids": [
    11,
-   61
+   61,
+   18
   ],
   "upazila_ids": [
    39,
@@ -18820,7 +18849,7 @@
  },
  {
   "id": 951,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    4
@@ -19129,7 +19158,7 @@
  },
  {
   "id": 967,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    2
@@ -19216,9 +19245,9 @@
   "name_en": null,
   "division_ids": [
    1,
-   8,
    7,
-   3
+   3,
+   8
   ],
   "district_ids": [
    17,
@@ -19226,7 +19255,10 @@
    54,
    14,
    49,
-   13
+   13,
+   27,
+   31,
+   19
   ],
   "upazila_ids": [
    155,
@@ -19572,13 +19604,14 @@
  },
  {
   "id": 988,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    6
   ],
   "district_ids": [
-   52
+   52,
+   6
   ],
   "upazila_ids": [
    293,
@@ -19592,7 +19625,7 @@
  },
  {
   "id": 989,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    2
@@ -19614,11 +19647,12 @@
   "name_bn": "ভাষা",
   "name_en": null,
   "division_ids": [
-   5,
-   4
+   4,
+   5
   ],
   "district_ids": [
-   33
+   33,
+   64
   ],
   "upazila_ids": [
    340
@@ -19897,7 +19931,9 @@
    4
   ],
   "district_ids": [
-   34
+   34,
+   5,
+   15
   ],
   "upazila_ids": [
    354,
@@ -19920,7 +19956,8 @@
    4
   ],
   "district_ids": [
-   15
+   15,
+   33
   ],
   "upazila_ids": [
    223,
@@ -20646,7 +20683,7 @@
  },
  {
   "id": 1042,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    3
@@ -20820,7 +20857,6 @@
   "name_bn": "মরা চিত্রা",
   "name_en": null,
   "division_ids": [
-   5,
    4
   ],
   "district_ids": [
@@ -21089,7 +21125,6 @@
   "name_bn": "মরা বলেশ্বর",
   "name_en": null,
   "division_ids": [
-   5,
    4
   ],
   "district_ids": [
@@ -21109,11 +21144,12 @@
   "name_bn": "মরা বলেশ্বর (নাজিরপুর)",
   "name_en": null,
   "division_ids": [
-   5,
-   4
+   4,
+   5
   ],
   "district_ids": [
-   33
+   33,
+   64
   ],
   "upazila_ids": [
    340,
@@ -21785,7 +21821,8 @@
    4
   ],
   "district_ids": [
-   34
+   34,
+   37
   ],
   "upazila_ids": [
    393,
@@ -21959,7 +21996,7 @@
  },
  {
   "id": 1109,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    4
@@ -22179,7 +22216,7 @@
    1
   ],
   "upazila_ids": [
-   396,
+   46,
    50
   ],
   "source_mouth": "পাহাডি এলাকা",
@@ -22368,7 +22405,8 @@
    5
   ],
   "district_ids": [
-   18
+   18,
+   11
   ],
   "upazila_ids": [
    111,
@@ -22498,7 +22536,9 @@
    30,
    10,
    41,
-   40
+   40,
+   29,
+   28
   ],
   "upazila_ids": [
    462,
@@ -22528,13 +22568,15 @@
   "name_en": null,
   "division_ids": [
    1,
-   5,
-   2
+   2,
+   5
   ],
   "district_ids": [
    32,
    44,
-   41
+   41,
+   11,
+   62
   ],
   "upazila_ids": [
    220,
@@ -23592,11 +23634,12 @@
   "name_bn": "লংগন বলভদ্র",
   "name_en": null,
   "division_ids": [
-   2,
-   6
+   6,
+   2
   ],
   "district_ids": [
-   50
+   50,
+   40
   ],
   "upazila_ids": [
    286,
@@ -23613,10 +23656,12 @@
   "name_bn": "লংগন বলভদ্র (হবিগঞ্জ)",
   "name_en": null,
   "division_ids": [
-   6
+   6,
+   2
   ],
   "district_ids": [
-   50
+   50,
+   40
   ],
   "upazila_ids": [
    286,
@@ -23697,7 +23742,8 @@
    6
   ],
   "district_ids": [
-   51
+   51,
+   50
   ],
   "upazila_ids": [
    31,
@@ -25382,8 +25428,8 @@
   "name_bn": "সাইডুলি/ বর্ণি (নেত্রকোণা-কিশোরগঞ্জ)",
   "name_en": null,
   "division_ids": [
-   1,
-   8
+   8,
+   1
   ],
   "district_ids": [
    59,
@@ -25921,8 +25967,8 @@
   "name_bn": "সিরাজপুর হাওর",
   "name_en": null,
   "division_ids": [
-   1,
-   4
+   4,
+   1
   ],
   "district_ids": [
    16,
@@ -27743,7 +27789,7 @@
  },
  {
   "id": 1404,
-  "name_bn": "",
+  "name_bn": null,
   "name_en": null,
   "division_ids": [
    6

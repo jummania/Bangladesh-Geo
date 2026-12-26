@@ -55,7 +55,6 @@
    2
   ],
   "district_ids": [
-   1,
    22
   ],
   "upazila_ids": [
@@ -120,7 +119,6 @@
    2
   ],
   "district_ids": [
-   1,
    20
   ],
   "upazila_ids": [
@@ -473,13 +471,10 @@
    2
   ],
   "district_ids": [
-   1,
    22
   ],
   "upazila_ids": [
-   178,
-   179,
-   489
+   178
   ],
   "height_m": null,
   "source": "বাংলা উইকিপিডিয়া: শুভলং ঝর্ণা"

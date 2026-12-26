@@ -17,7 +17,7 @@
  {
   "id": 4,
   "waterfall_id": 4,
-  "district_id": 1
+  "district_id": 22
  },
  {
   "id": 5,
@@ -37,175 +37,165 @@
  {
   "id": 8,
   "waterfall_id": 8,
-  "district_id": 1
- },
- {
-  "id": 9,
-  "waterfall_id": 8,
   "district_id": 20
  },
  {
-  "id": 10,
+  "id": 9,
   "waterfall_id": 9,
   "district_id": 20
  },
  {
-  "id": 11,
+  "id": 10,
   "waterfall_id": 10,
   "district_id": 20
  },
  {
-  "id": 12,
+  "id": 11,
   "waterfall_id": 11,
   "district_id": 1
  },
  {
-  "id": 13,
+  "id": 12,
   "waterfall_id": 12,
   "district_id": 20
  },
  {
-  "id": 14,
+  "id": 13,
   "waterfall_id": 13,
   "district_id": 21
  },
  {
-  "id": 15,
+  "id": 14,
   "waterfall_id": 14,
   "district_id": 21
  },
  {
-  "id": 16,
+  "id": 15,
   "waterfall_id": 15,
   "district_id": 21
  },
  {
-  "id": 17,
+  "id": 16,
   "waterfall_id": 16,
   "district_id": 21
  },
  {
-  "id": 18,
+  "id": 17,
   "waterfall_id": 17,
   "district_id": 20
  },
  {
-  "id": 19,
+  "id": 18,
   "waterfall_id": 18,
   "district_id": 20
  },
  {
-  "id": 20,
+  "id": 19,
   "waterfall_id": 19,
   "district_id": 22
  },
  {
-  "id": 21,
+  "id": 20,
   "waterfall_id": 20,
   "district_id": 1
  },
  {
-  "id": 22,
+  "id": 21,
   "waterfall_id": 21,
   "district_id": 20
  },
  {
-  "id": 23,
+  "id": 22,
   "waterfall_id": 22,
   "district_id": 51
  },
  {
-  "id": 24,
+  "id": 23,
   "waterfall_id": 23,
   "district_id": 20
  },
  {
-  "id": 25,
+  "id": 24,
   "waterfall_id": 24,
   "district_id": 6
  },
  {
-  "id": 26,
+  "id": 25,
   "waterfall_id": 25,
   "district_id": 51
  },
  {
-  "id": 27,
+  "id": 26,
   "waterfall_id": 26,
   "district_id": 22
  },
  {
-  "id": 28,
+  "id": 27,
   "waterfall_id": 27,
   "district_id": 21
  },
  {
-  "id": 29,
+  "id": 28,
   "waterfall_id": 28,
   "district_id": 20
  },
  {
-  "id": 30,
+  "id": 29,
   "waterfall_id": 29,
   "district_id": 6
  },
  {
-  "id": 31,
-  "waterfall_id": 30,
-  "district_id": 1
- },
- {
-  "id": 32,
+  "id": 30,
   "waterfall_id": 30,
   "district_id": 22
  },
  {
-  "id": 33,
+  "id": 31,
   "waterfall_id": 31,
   "district_id": 6
  },
  {
-  "id": 34,
+  "id": 32,
   "waterfall_id": 32,
   "district_id": 1
  },
  {
-  "id": 35,
+  "id": 33,
   "waterfall_id": 33,
   "district_id": 22
  },
  {
-  "id": 36,
+  "id": 34,
   "waterfall_id": 34,
   "district_id": 1
  },
  {
-  "id": 37,
+  "id": 35,
   "waterfall_id": 35,
   "district_id": 22
  },
  {
-  "id": 38,
+  "id": 36,
   "waterfall_id": 36,
   "district_id": 51
  },
  {
-  "id": 39,
+  "id": 37,
   "waterfall_id": 37,
   "district_id": 42
  },
  {
-  "id": 40,
+  "id": 38,
   "waterfall_id": 38,
   "district_id": 1
  },
  {
-  "id": 41,
+  "id": 39,
   "waterfall_id": 39,
   "district_id": 20
  },
  {
-  "id": 42,
+  "id": 40,
   "waterfall_id": 40,
   "district_id": 20
  }

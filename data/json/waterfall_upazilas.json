@@ -151,61 +151,51 @@
  },
  {
   "id": 31,
-  "waterfall_id": 30,
-  "upazila_id": 179
- },
- {
-  "id": 32,
-  "waterfall_id": 30,
-  "upazila_id": 489
- },
- {
-  "id": 33,
   "waterfall_id": 31,
   "upazila_id": 74
  },
  {
-  "id": 34,
+  "id": 32,
   "waterfall_id": 32,
   "upazila_id": 51
  },
  {
-  "id": 35,
+  "id": 33,
   "waterfall_id": 33,
   "upazila_id": 177
  },
  {
-  "id": 36,
+  "id": 34,
   "waterfall_id": 34,
   "upazila_id": 51
  },
  {
-  "id": 37,
+  "id": 35,
   "waterfall_id": 35,
   "upazila_id": 177
  },
  {
-  "id": 38,
+  "id": 36,
   "waterfall_id": 36,
   "upazila_id": 290
  },
  {
-  "id": 39,
+  "id": 37,
   "waterfall_id": 37,
   "upazila_id": 255
  },
  {
-  "id": 40,
+  "id": 38,
   "waterfall_id": 38,
   "upazila_id": 47
  },
  {
-  "id": 41,
+  "id": 39,
   "waterfall_id": 39,
   "upazila_id": 372
  },
  {
-  "id": 42,
+  "id": 40,
   "waterfall_id": 40,
   "upazila_id": 445
  }
