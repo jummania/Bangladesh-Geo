@@ -106,7 +106,7 @@ const SOURCES={
  thanas:'তথ্যসূত্র: বাংলা উইকিপিডিয়ার বাংলাদেশের থানার তালিকা।',
  'mass-graves':'তথ্যসূত্র: সংগ্রামের নোটবুক ও মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের বধ্যভূমি ও গণকবরের তালিকা।',
  'tourist-places':'তথ্যসূত্র: VromonGuide, Unseen Bangladesh, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ ও Goofly24-এর তালিকা মিলিয়ে।',
- haors:'বিশেষ দ্রষ্টব্য: এই তালিকা মৎস্য অধিদপ্তরের "হাওড় সংক্রান্ত তথ্য" ছক অনুযায়ী (হালনাগাদ ২৩ জুন ২০২৫, fisheries.gov.bd), ৭ জেলার ৩০৯টি হাওর, সঙ্গে হাওর বোর্ডের Master Plan (২০১২, DBHWD Dec 2016) থেকে সাম্প্রতিক অস্তিত্ব যাচাই করা আরও ৫টি — মোট ৩১৪টি। Master Plan অনুযায়ী হাওর ৩৭৩টি; দুই সরকারি তালিকার সংখ্যায় অমিল আছে, বাকিগুলো যাচাইাধীন।',
+ haors:'বিশেষ দ্রষ্টব্য: এই তালিকা মৎস্য অধিদপ্তরের "হাওড় সংক্রান্ত তথ্য" ছক অনুযায়ী (হালনাগাদ ২৩ জুন ২০২৫, fisheries.gov.bd), ৭ জেলার ৩০৯টি হাওর, সঙ্গে হাওর বোর্ডের Master Plan (২০১২, DBHWD Dec 2016) থেকে সাম্প্রতিক অস্তিত্ব যাচাই করা আরও ৫টি — মোট ৩১৩টি। Master Plan অনুযায়ী হাওর ৩৭৩টি; দুই সরকারি তালিকার সংখ্যায় অমিল আছে, বাকিগুলো যাচাইাধীন।',
  bils:'বিশেষ দ্রষ্টব্য: এই তালিকা DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD তথ্য) অনুযায়ী চিহ্নিত ২,৮৪৪টি বিল (Annexure 4-এর ২,৮২৫ + উইকিপিডিয়া ও আদার ব্যাপারী থেকে যাচাই করা ১৯) — দেশের সব বিল নয়; সরকারি হিসাবে বিলের সংখ্যা অনেক বেশি (হাওর অঞ্চলেই প্রায় ৬,৩০০, FAP 6 1994)।',
  islands:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) অনুযায়ী উপকূলীয় দ্বীপ — পুরোনো তথ্য, ভাঙন ও পলিতে দ্বীপ-চর বদলায়; দেশের সব দ্বীপ নয়।',
  chars:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory (Mar 2002) অনুযায়ী উপকূলীয় চর (বিচ্ছিন্ন ও সংলগ্ন) — পুরোনো তথ্য, চর ভাঙে ও গড়ে; অভ্যন্তরীণ নদীর চর এতে নেই, দেশের সব চর নয়।',
@@ -124,7 +124,7 @@ const SOURCES_EN={
  thanas:'Source: Bangla Wikipedia list of thanas of Bangladesh.',
  'mass-graves':'Source: Songramer Notebook and Ministry of Liberation War Affairs list of killing fields and mass graves.',
  'tourist-places':'Source: VromonGuide, Unseen Bangladesh, Department of Archaeology, Bengali Wikipedia, Wikivoyage and Goofly24 lists merged.',
- haors:'Note: this list follows the Department of Fisheries haor table (updated 23 June 2025, fisheries.gov.bd) — 309 haors in 7 districts, plus 5 from the Haor Board Master Plan (2012, DBHWD Dec 2016) whose recent existence was verified — 314 total. The Master Plan counts 373; the two official lists differ and the rest remain under verification.',
+ haors:'Note: this list follows the Department of Fisheries haor table (updated 23 June 2025, fisheries.gov.bd) — 309 haors in 7 districts, plus 5 from the Haor Board Master Plan (2012, DBHWD Dec 2016) whose recent existence was verified — 313 total. The Master Plan counts 373; the two official lists differ and the rest remain under verification.',
  bils:'Note: 2,844 identified bils (2,825 from Annexure 4 + 19 verified from Wikipedia and Adar Bepari) from DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD data) — not all bils of the country; official estimates are far higher (about 6,300 in the haor region alone, FAP 6 1994).',
  islands:'Note: coastal islands from the PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) — old data; islands and chars change with erosion and accretion; not all islands of the country.',
  chars:'Note: coastal chars (detached and attached) from the PDO-ICZM/WARPO Inventory (Mar 2002) — old data; chars erode and form anew; inland river chars are not included; not all chars of the country.',
@@ -417,7 +417,7 @@ function detailFacts(table,row,extraCounts){
  if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
  if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
    `${row.latitude}, ${row.longitude} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">${L('মানচিত্রে দেখুন','View on map')}</a>`);
- const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ'};
+ const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন'};
  const typeTxt=t=>isEn()?String(t).replace(/_/g,' '):(typeBn[t]||t);
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));
@@ -550,36 +550,10 @@ const typeLabel=row=>isEn()
 const placeCell=(table,id)=>{const r=byId(table,id);
  return r?`<a href="/${table}/${r.id}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
-// Nearest parent column (Jumman, 2026-12-26): visible in EVERY table,
-// always the closest known parent (union/thana/upazila before district).
-function nearestParentCell(table,r){
- const many=(t,ids)=>(ids||[]).map(id=>placeCell(t,id)).filter(Boolean).join(', ')||null;
- if(table==='divisions')return null;
- return placeCell('villages',r.village_id)||placeCell('unions',r.union_id)
-  ||placeCell('thanas',r.thana_id)||placeCell('municipalities',r.municipality_id)
-  ||placeCell('city-corporations',r.city_corporation_id)
-  ||placeCell('rivers',r.parent_river_id)
-  ||many('upazilas',r.upazila_ids)||placeCell('upazilas',r.upazila_id)
-  ||many('districts',r.district_ids)||placeCell('districts',r.district_id)
-  ||many('divisions',r.division_ids)||placeCell('divisions',r.division_id);
-}
-function nearestParentName(table,r){
- const name=(t,id)=>{const x=id!=null?byId(t,id):null;return x?(x.name_bn||x.name_en):null;};
- const many=(t,ids)=>(ids||[]).map(id=>name(t,id)).filter(Boolean).join(', ')||null;
- if(table==='divisions')return null;
- return name('villages',r.village_id)||name('unions',r.union_id)
-  ||name('thanas',r.thana_id)||name('municipalities',r.municipality_id)
-  ||name('city-corporations',r.city_corporation_id)
-  ||name('rivers',r.parent_river_id)
-  ||many('upazilas',r.upazila_ids)||name('upazilas',r.upazila_id)
-  ||many('districts',r.district_ids)||name('districts',r.district_id)
-  ||many('divisions',r.division_ids)||name('divisions',r.division_id);
-}
 // Resolve ancestor ids through the parent chain (village -> union -> …).
 function parentIds(row){
- let union_id=row.union_id,upazila_id=row.upazila_id||(row.upazila_ids||[])[0],
-     district_id=row.district_id||(row.district_ids||[])[0],
-     division_id=row.division_id||(row.division_ids||[])[0];
+ let union_id=row.union_id,upazila_id=row.upazila_id,
+     district_id=row.district_id,division_id=row.division_id;
  if(union_id&&!upazila_id){const u=byId('unions',union_id);if(u)upazila_id=u.upazila_id;}
  if(row.municipality_id&&!upazila_id){const m=byId('municipalities',row.municipality_id);
    if(m){upazila_id=m.upazila_id;district_id=district_id||m.district_id;}}
@@ -699,7 +673,6 @@ function dataTable(table,rows,pg,basePath,params,opts){
         +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
-   +`<td>${nearestParentCell(table,r)||'—'}</td>`
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
@@ -721,7 +694,6 @@ function dataTable(table,rows,pg,basePath,params,opts){
  return `<div class="table-wrap"><table class="data-table"><thead><tr>`
   +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
                               :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
-  +th(L('নিকটতম প্যারেন্ট','Nearest parent'),'nearest_parent')
   +(NO_POP.has(table)?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
   +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode'}[label]||label):label,key)).join('')
   +`</tr></thead>`
