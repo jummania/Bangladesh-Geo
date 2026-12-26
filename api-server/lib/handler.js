@@ -14,6 +14,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
  'tourist-places':{file:'tourist_places',filters:['division_id','district_id','upazila_id','thana_id','union_id']},
+ 'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode']},
  rivers:{file:'rivers',filters:['district_ids','division_ids','upazila_ids','parent_river_id']},
 };
 const cache={};
@@ -225,7 +226,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':3048,postcodes:1349,thanas:638,'tourist-places':2175,rivers:1415}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':12,'city-areas':4307,municipalities:327,'municipality-areas':10846,'special-units':12,'mass-graves':3048,postcodes:1349,thanas:638,'tourist-places':2175,rivers:1415,'post-offices':9788}});
  }
 
  if(parts[0]==='analysis'){

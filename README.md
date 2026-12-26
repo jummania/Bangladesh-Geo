@@ -48,6 +48,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
 | `tourist_places` | ভ্রমণের জায়গা | 2,027 | union, thana, upazila, district, division |
 | `rivers` | নদী | 1,415 | parent river (`parent_river_id`, distributary relation) |
+| `post_offices` | পোস্ট অফিস | 9,788 | thana, district, division |
 
 Files are organised as follows:
 
@@ -123,6 +124,7 @@ The website URL structure mirrors the API: removing `/api` from an API URL opens
 | `GET /api/special-units` | Cantonments and reserved forests |
 | `GET /api/tourist-places?district_id=` | Tourist places |
 | `GET /api/rivers?parent_river_id=` | Rivers; `parent_river_id` lists the distributaries (শাখা নদী) of a parent river |
+| `GET /api/post-offices?district_id=` | Post offices with postcodes |
 | `GET /api/<table>/<id>` | A single row by id |
 | `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
 
@@ -193,6 +195,7 @@ Corrections are welcome, particularly with a source: please open an [issue](http
 | Division, district, upazila and union structure | Government of Bangladesh administrative listings, compiled and maintained in this repository since 2024 |
 | Thanas | [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/বাংলাদেশের_থানার_তালিকা), Bengali Wikipedia |
 | Postcodes | [ifahimreza/bangladesh-geojson](https://github.com/ifahimreza/bangladesh-geojson) |
+| Post offices | [ekdak.com](https://ekdak.com/thikana/postcode/), Bangladesh Post Office |
 | Mass graves | Ministry of Liberation War Affairs, Government of Bangladesh; [Songramer Notebook](https://songramernotebook.com/killing-fields) |
 
 Original government data remains the property of its respective publishers. This project compiles, connects and republishes it in open formats with attribution.
