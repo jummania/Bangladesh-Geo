@@ -1996,7 +1996,7 @@
  },
  {
   "id": 67,
-  "name_bn": "মুড়াপাড়া গণহত্যা ও গণকবর",
+  "name_bn": "মুড়াপাড়া গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -5921,38 +5921,6 @@
   "serial_source": null
  },
  {
-  "id": 197,
-  "name_bn": "ঢাকা শহর গণহত্যা ও বধ্যভূমি",
-  "name_en": null,
-  "type": [
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "ঢাকা শহর গণহত্যা ও বধ্যভূমি ঢাকা শহর গণহত্যা ও বধ্যভূমি ১৯৭১-এ পুরো বাংলাদেশকে একটি বধ্যভূমি বানিয়েছিল হানাদার পাকিস্তানি বাহিনী ও তাদের দোসররা। বাংলাদেশের নানা স্থানে বধ্যভূমি ছড়িয়ে-ছিটিয়ে রয়েছে। কোনো- কোনো বধ্যভূমি রয়েছে নগরের প্রান্তে, কোনোটি ইট-কাঠের মাঝে, কোনোটি জলার ধারে, কোনোটি বনাঞ্চলে বা কৃষিজমিতে। প্রতিটি ধূলিকণায় মিশে আছে শহীদদের দেহাবশেষ ও রক্ত। ‘ওয়ার ক্রাইমস ফ্যাক্টস […]",
-  "source_url": "https://songramernotebook.com/archives/499526",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 198,
   "name_bn": "ঢাকা বাজু টেডিগেট বধ্যভূমি",
   "name_en": null,
@@ -8530,7 +8498,7 @@
  },
  {
   "id": 283,
-  "name_bn": "আদারভিটা-নগর গ্রাম গণহত্যা ও গণকবর",
+  "name_bn": "আদারভিটা-নগর গ্রাম গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -8838,37 +8806,6 @@
   "serial_source": null
  },
  {
-  "id": 293,
-  "name_bn": "ঢাকা এখন কবরখানা",
-  "name_en": null,
-  "type": [
-   "killing_field"
-  ],
-  "division_id": 1,
-  "district_id": 3,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": "সাপ্তাহিক সপ্তাহ",
-  "upazila_name_source": "সাপ্তাহিক সপ্তাহ",
-  "village_name_source": null,
-  "date": "1971.04.16",
-  "description": "ঢাকা এখন কবরখানা (বিশেষ প্রতিনিধি) আমেরিকান এবং চীনা মেশিনগানের সেই নির্বিচার এবং অফুরন্ত গুলি বৃষ্টি সহসা একটু যেন ক্ষান্ত হলো রাজারবাগ পুলিশ লাইনের সামনে। সেখানে পুলিশবাহিনী আগে থেকেই প্রস্তুত ছিল। বন্দুকের লড়াই প্রায় দুই ঘণ্টা ধরে চলেছে। পাকিস্তানি বাহিনীর প্রায় পাঁচশ সৈন্য সেখানে খতম হয়। ওরা ছিল রাস্তায়, আর পুলিশরা লাইনের মধ্যে। কাজেই সামান্য রাইফেলের […]",
-  "source_url": "https://songramernotebook.com/archives/495969",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 294,
   "name_bn": "সুনামগঞ্জ জেলার গণকবরসমূহের তালিকা",
   "name_en": null,
@@ -9087,7 +9024,7 @@
  },
  {
   "id": 301,
-  "name_bn": "কালিগঞ্জ ব্যারেজ গণহত্যা ও বধ্যভূমি, নীলফামারী",
+  "name_bn": "কালিগঞ্জ ব্যারেজ বধ্যভূমি, নীলফামারী",
   "name_en": null,
   "type": [
    "killing_field",
@@ -9336,7 +9273,7 @@
  },
  {
   "id": 309,
-  "name_bn": "কাঁঠালবাড়ী গণহত্যা ও বধ্যভূমি, কুড়িগ্রাম",
+  "name_bn": "কাঁঠালবাড়ী বধ্যভূমি, কুড়িগ্রাম",
   "name_en": null,
   "type": [
    "killing_field",
@@ -9460,7 +9397,7 @@
  },
  {
   "id": 313,
-  "name_bn": "হেলাল পার্ক গণহত্যা ও বধ্যভূমি, গাইবান্ধা",
+  "name_bn": "হেলাল পার্ক বধ্যভূমি, গাইবান্ধা",
   "name_en": null,
   "type": [
    "killing_field",
@@ -9584,7 +9521,7 @@
  },
  {
   "id": 317,
-  "name_bn": "দখিগঞ্জ গণহত্যা ও বধ্যভূমি, রংপুর",
+  "name_bn": "দখিগঞ্জ বধ্যভূমি, রংপুর",
   "name_en": null,
   "type": [
    "killing_field",
@@ -9604,270 +9541,6 @@
   "date": "1971.04.03",
   "description": "দখিগঞ্জ গণহত্যা ও বধ্যভূমি, রংপুর পাকিস্তানি সেনাবাহিনীর প্রথম থেকেই টার্গেট ছিল তিস্তা ব্রিজ। এই ব্রিজটি তাদের দখলে না থাকলে তিস্তা নদীর পূর্ব পাড় অর্থাৎ বুড়িমারী থেকে রৌমারী পর্যন্ত প্রায় ৫০০ কিলোমিটার সীমান্ত এলাকা মুক্তাঞ্চল থেকে যায়। যার ভেতরে লালমনিরহাট বিমানবন্দর ও রেলওয়ে জংশন ছিল। সঙ্গতকারণে মুক্তিবাহিনী ২৮ মার্চ থেকেই তিস্তা ব্রিজের দখল নেন। সেখানে বিপুল […]",
   "source_url": "https://songramernotebook.com/archives/488406",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 318,
-  "name_bn": "রংপুর জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 2,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "রংপুর জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ রংপুর শহর গণহত্যা ৩ মার্চ ১৯৭১ কোতয়ালী সদর, রংপুর ২ সেনানিবাস গণহত্যা কোতয়ালী সদর, রংপুর ৩ দখিগঞ্জ শ্মশান বধ্যভূমি কোতয়ালী সদর, রংপুর ৪ বালার খাইল গণহত্যা কোতয়ালী সদর, রংপুর ৫ নিসবেতগঞ্জ গণহত্যা ও বধ্যভূমি কোতয়ালী সদর, রংপুর ৬ নব্দীগঞ্জ গণহত্যা কোতয়ালী সদর, রংপুর ৭ টাউনহল গণহত্যা ও […]",
-  "source_url": "https://songramernotebook.com/archives/488374",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 319,
-  "name_bn": "লালমনিরহাট জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 55,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "লালমনিরহাট জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ লালমনিরহাট গণহত্যা ৪ এপ্রিল লালমনিরহাট সদর লালমনিরহাট সদর, লালমনিরহাট ২ লালমনিরহাট শহর গণহত্যা ৫ এপ্রিল লালমনিরহাট সদর লালমনিরহাট সদর, লালমনিরহাট ৩ লালমনিরহাট শহর গণহত্যা ১৯ এপ্রিল লালমনিরহাট সদর লালমনিরহাট সদর, লালমনিরহাট ৪ রেলওয়ে হাসপাতাল গণহত্যা লালমনিরহাট সদর লালমনিরহাট সদর, লালমনিরহাট ৫ লালমনিরহাট রেলস্টেশন গণহত্যা লালমনিরহাট সদর লালমনিরহাট […]",
-  "source_url": "https://songramernotebook.com/archives/488375",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 320,
-  "name_bn": "কুড়িগ্রাম জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 54,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "কুড়িগ্রাম জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ জেলখানা গণহত্যা ও গণকবর নতুন শহর কুড়িগ্রাম কুড়িগ্রাম সদর, কুড়িগ্রাম ২ বেলগাছা গণহত্যা কালে কুড়িগ্রাম সদর, কুড়িগ্রাম ৩ চানমারী গণহত্যা ও বধ্যভূমি সওদাগড় পাড়া কুড়িগ্রাম সদর, কুড়িগ্রাম ৪ কাঁঠালবাড়ী গণহত্যা কাঁঠালবাড়ী কুড়িগ্রাম সদর, কুড়িগ্রাম ৫ কুড়িগ্রাম শহর গণহত্যা নতুন শহর কুড়িগ্রাম কুড়িগ্রাম সদর, কুড়িগ্রাম ৬ ব্যাপারী পাড়া […]",
-  "source_url": "https://songramernotebook.com/archives/488376",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 321,
-  "name_bn": "গাইবান্ধা জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 53,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "গাইবান্ধা জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ হেলাল পার্ক গণহত্যা গাইবান্ধা স্টেডিয়াম গাইবান্ধা সদর, গাইবান্ধা ২ গাইবান্ধা স্টেডিয়াম সংলগ্ন বধ্যভূমি গাইবান্ধা সদর গাইবান্ধা সদর, গাইবান্ধা ৩ ওয়ারলেস স্টেশন গণহত্যা গাইবান্ধা সদর গাইবান্ধা সদর, গাইবান্ধা ৪ ভি এইড রোড গণহত্যা গাইবান্ধা সদর গাইবান্ধা সদর, গাইবান্ধা ৫ বিসিক গণকবর গাইবান্ধা সদর গাইবান্ধা […]",
-  "source_url": "https://songramernotebook.com/archives/488377",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 322,
-  "name_bn": "নীলফামারী জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 56,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "নীলফামারী জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ সৈয়দপুর শহর গণহত্যা ও বধ্যভূমি সৈয়দপুর সৈয়দপুর, নীলফামারী ২ গোলাহাট গণহত্যা ও বধ্যভূমি সৈয়দপুর সৈয়দপুর, নীলফামারী ৩ দারুল উলুম মাদ্রাসা গণহত্যা ও বধ্যভূমি সৈয়দপুর সৈয়দপুর, নীলফামারী ৪ সৈয়দপুর হাইস্কুল বধ্যভূমি সৈয়দপুর সৈয়দপুর, নীলফামারী ৫ সৈয়দপুর টেকনিক্যাল স্কুল বধ্যভূমি সৈয়দপুর সৈয়দপুর, নীলফামারী ৬ সৈয়দপুর পুলিশ ফাঁড়ি বধ্যভূমি সৈয়দপুর […]",
-  "source_url": "https://songramernotebook.com/archives/488378",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 323,
-  "name_bn": "পঞ্চগড় জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 57,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "পঞ্চগড় জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ পঞ্চগড় গোরস্তান গণহত্যা ও গণকবর পঞ্চগড় সদর পঞ্চগড় সদর, পঞ্চগড় ২ তিস্তা হাট গণহত্যা পঞ্চগড় সদর পঞ্চগড় সদর, পঞ্চগড় ৩ ডাঙ্গি কলেজ গণহত্যা ও গণকবর পঞ্চগড় সদর পঞ্চগড় সদর, পঞ্চগড় ৪ মীরগড় গণহত্যা ও বধ্যভূমি পঞ্চগড় সদর পঞ্চগড় সদর, পঞ্চগড় ৫ লইপাড়া গণহত্যা পঞ্চগড় সদর পঞ্চগড় সদর, […]",
-  "source_url": "https://songramernotebook.com/archives/488379",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 324,
-  "name_bn": "ঠাকুরগাঁও জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 58,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "ঠাকুরগাঁও জেলার গণহত্যা গণকবর ও বধ্যভূমির তালিকা ১ সালন্দর গণহত্যা সদর থানা ঠাকুরগাঁও ২ ঠাকুরগাঁও-গড়েয়া সড়ক গণকবর সদর থানা ঠাকুরগাঁও ৩ জাঠিভাঙ্গা গণহত্যা সদর থানা ঠাকুরগাঁও ৪ ফারাবাড়ি কুয়া গণকবর সদর থানা ঠাকুরগাঁও ৫ টাঙ্গন ব্রিজ গণহত্যা ও বধ্যভূমি সদর থানা ঠাকুরগাঁও ৬ সুগার মিল জোড়া কবর সদর থানা ঠাকুরগাঁও ৭ রামনাথহাট গণহত্যা রুহিয়া সদর […]",
-  "source_url": "https://songramernotebook.com/archives/488380",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 325,
-  "name_bn": "দিনাজপুর জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা",
-  "name_en": null,
-  "type": [
-   "mass_grave",
-   "killing_field",
-   "genocide_site"
-  ],
-  "division_id": 7,
-  "district_id": 8,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "দিনাজপুর জেলার গণহত্যা, গণকবর ও বধ্যভূমির তালিকা ১ চড়ারহাট গণহত্যা ও বধ্যভূমি নবাবগঞ্জ নবাবগঞ্জ, দিনাজপুর ২ আন্দল গ্রাম গণহত্যা নবাবগঞ্জ নবাবগঞ্জ, দিনাজপুর ৩ মহেশপুর গণহত্যা নবাবগঞ্জ নবাবগঞ্জ, দিনাজপুর ৪ গুনবিহার গণহত্যা নবাবগঞ্জ নবাবগঞ্জ, দিনাজপুর ৫ বড়াইহাট গণকবর ফুলবাড়ী ফুলবাড়ী, দিনাজপুর ৬ খানপুর গণকবর ফুলবাড়ী ফুলবাড়ী, দিনাজপুর ৭ বড়গ্রাম গণকবর ফুলবাড়ী ফুলবাড়ী, দিনাজপুর ৮ জামালপুর গণকবর […]",
-  "source_url": "https://songramernotebook.com/archives/488381",
   "parent_matched": true,
   "parent_match_level": "district",
   "sources": [
@@ -10490,7 +10163,7 @@
  },
  {
   "id": 346,
-  "name_bn": "হাদল-কালিকাপুর গ্রাম গণহত্যা, গণকবর ও বধ্যভূমি",
+  "name_bn": "হাদল-কালিকাপুর গ্রাম গণকবর ও বধ্যভূমি",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -10523,7 +10196,7 @@
  },
  {
   "id": 347,
-  "name_bn": "হাতিয়া গণহত্যা ও বধ্যভূমি",
+  "name_bn": "হাতিয়া বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -11043,7 +10716,7 @@
  },
  {
   "id": 364,
-  "name_bn": "সালুটিকর গণহত্যা ও বধ্যভূমি",
+  "name_bn": "সালুটিকর বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -11259,7 +10932,7 @@
  },
  {
   "id": 371,
-  "name_bn": "সতীশ পালের বাড়ি গণহত্যা ও গণকবর",
+  "name_bn": "সতীশ পালের বাড়ি গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -11755,7 +11428,7 @@
  },
  {
   "id": 387,
-  "name_bn": "লালমনিরহাট গণহত্যা ও বধ্যভূমি",
+  "name_bn": "লালমনিরহাট বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -13119,7 +12792,7 @@
  },
  {
   "id": 431,
-  "name_bn": "মানসা গণহত্যা ও বধ্যভূমি",
+  "name_bn": "মানসা বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -13305,7 +12978,7 @@
  },
  {
   "id": 437,
-  "name_bn": "ময়মনসিংহ পাকবাহিনীর গণহত্যা ও বধ্যভূমি",
+  "name_bn": "ময়মনসিংহ বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -13737,7 +13410,7 @@
  },
  {
   "id": 451,
-  "name_bn": "বুরুঙ্গা উচ্চ বিদ্যালয় গণহত্যা ও গণকবর",
+  "name_bn": "বুরুঙ্গা উচ্চ বিদ্যালয় গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -13831,7 +13504,7 @@
  },
  {
   "id": 454,
-  "name_bn": "বিজেশ্বর গণহত্যা ও গণকবর",
+  "name_bn": "বিজেশ্বর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -13893,7 +13566,7 @@
  },
  {
   "id": 456,
-  "name_bn": "বালুপাড়া গ্রাম গণহত্যা ও গণকবর",
+  "name_bn": "বালুপাড়া গ্রাম গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -14079,7 +13752,7 @@
  },
  {
   "id": 462,
-  "name_bn": "বাগবাটি গণহত্যা ও বধ্যভূমি",
+  "name_bn": "বাগবাটি বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -14296,7 +13969,7 @@
  },
  {
   "id": 469,
-  "name_bn": "বড়শালা গ্রাম গণহত্যা ও গণকবর",
+  "name_bn": "বড়শালা গ্রাম গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -14328,7 +14001,7 @@
  },
  {
   "id": 470,
-  "name_bn": "বগুড়ার বিভিন্ন গ্রামের গণহত্যা ও গণকবর",
+  "name_bn": "বগুড়ার বিভিন্ন গ্রামের গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -14514,7 +14187,7 @@
  },
  {
   "id": 476,
-  "name_bn": "ফেনী শহর ও শহরতলী গণহত্যা ও বধ্যভূমি",
+  "name_bn": "ফেনী শহর ও শহরতলী বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -14699,7 +14372,7 @@
  },
  {
   "id": 482,
-  "name_bn": "ফাড়াবাড়ী হাটের বধ্যভূমি ও গণহত্যা",
+  "name_bn": "ফাড়াবাড়ী হাটের বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -14792,7 +14465,7 @@
  },
  {
   "id": 485,
-  "name_bn": "ফতুল্লা গণহত্যা, বধ্যভূমি ও নির্যাতন কেন্দ্র",
+  "name_bn": "ফতুল্লা বধ্যভূমি ও নির্যাতন কেন্দ্র",
   "name_en": null,
   "type": [
    "killing_field",
@@ -14856,7 +14529,7 @@
  },
  {
   "id": 487,
-  "name_bn": "প্রাগপুর হাইস্কুল সংলগ্ন গণহত্যা ও গণকবর",
+  "name_bn": "প্রাগপুর হাইস্কুল সংলগ্ন গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15073,7 +14746,7 @@
  },
  {
   "id": 494,
-  "name_bn": "পিপল জুট মিল গণহত্যা ও বধ্যভূমি",
+  "name_bn": "পিপল জুট মিল বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -15105,7 +14778,7 @@
  },
  {
   "id": 495,
-  "name_bn": "পিপরাইল চারাবাড়ি ঘাট গণহত্যা ও বধ্যভূমি",
+  "name_bn": "পিপরাইল চারাবাড়ি ঘাট বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -15198,7 +14871,7 @@
  },
  {
   "id": 498,
-  "name_bn": "পার্বতীপুর শহর গণহত্যা, গণকবর ও বধ্যভূমি",
+  "name_bn": "পার্বতীপুর শহর গণকবর ও বধ্যভূমি",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15417,7 +15090,7 @@
  },
  {
   "id": 505,
-  "name_bn": "পাঁচগাঁও গণহত্যা ও গণকবর",
+  "name_bn": "পাঁচগাঁও গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15573,7 +15246,7 @@
  },
  {
   "id": 510,
-  "name_bn": "পশ্চিম পীর মহল্লা গণহত্যা ও গণকবর",
+  "name_bn": "পশ্চিম পীর মহল্লা গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15855,7 +15528,7 @@
  },
  {
   "id": 519,
-  "name_bn": "নাগেশ্বরী স্কুল গণহত্যা ও গণকবর",
+  "name_bn": "নাগেশ্বরী স্কুল গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15886,7 +15559,7 @@
  },
  {
   "id": 520,
-  "name_bn": "নিলখাদ গণহত্যা ও গণকবর",
+  "name_bn": "নিলখাদ গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -15948,7 +15621,7 @@
  },
  {
   "id": 522,
-  "name_bn": "নারায়ণগঞ্জের বিভিন্ন জায়গার নির্যাতন ও গণহত্যা",
+  "name_bn": "নারায়ণগঞ্জের বিভিন্ন জায়গার বধ্যভূমি ও গণকবর",
   "name_en": null,
   "type": [
    "genocide_site",
@@ -16073,7 +15746,7 @@
  },
  {
   "id": 526,
-  "name_bn": "নব্দীগঞ্জ গণহত্যা ও গণকবর",
+  "name_bn": "নব্দীগঞ্জ গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16105,7 +15778,7 @@
  },
  {
   "id": 527,
-  "name_bn": "নতুন রাস্তার মোড় ও পাবলার গণহত্যা ও গণকবর",
+  "name_bn": "নতুন রাস্তার মোড় ও পাবলার গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16137,7 +15810,7 @@
  },
  {
   "id": 528,
-  "name_bn": "নজরগঞ্জ গণহত্যা ও গণকবর, কেরানীগঞ্জ",
+  "name_bn": "নজরগঞ্জ গণকবর, কেরানীগঞ্জ",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16383,7 +16056,7 @@
  },
  {
   "id": 536,
-  "name_bn": "দেয়াড়া গণহত্যা ও গণকবর",
+  "name_bn": "দেয়াড়া গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16475,7 +16148,7 @@
  },
  {
   "id": 539,
-  "name_bn": "দিঘলিয়া থানা গণহত্যা, গণকবর ও নিযাতন",
+  "name_bn": "দিঘলিয়া থানা গণকবর ও নিযাতন",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16567,7 +16240,7 @@
  },
  {
   "id": 542,
-  "name_bn": "তেলচিপাড়া গণহত্যা ও গণকবর",
+  "name_bn": "তেলচিপাড়া গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -16599,7 +16272,7 @@
  },
  {
   "id": 543,
-  "name_bn": "ত্রিমোহনী গণহত্যা ও বধ্যভূমি",
+  "name_bn": "ত্রিমোহনী বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -16662,7 +16335,7 @@
  },
  {
   "id": 545,
-  "name_bn": "দাড়িয়াপুর গণহত্যা ও গণকবর",
+  "name_bn": "দাড়িয়াপুর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -17127,7 +16800,7 @@
  },
  {
   "id": 560,
-  "name_bn": "জাটিভাঙ্গা বধ্যভূমি ও গণহত্যা",
+  "name_bn": "জাটিভাঙ্গা বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -17190,7 +16863,7 @@
  },
  {
   "id": 562,
-  "name_bn": "জয়রাম আনোয়ার মৌজার গণহত্যা ও গণকবর",
+  "name_bn": "জয়রাম আনোয়ার মৌজার গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -17253,7 +16926,7 @@
  },
  {
   "id": 564,
-  "name_bn": "জয়দেবপুর রাজবাড়ি গণহত্যা, বধ্যভূমি ও নির্যাতন কেন্দ্র",
+  "name_bn": "জয়দেবপুর রাজবাড়ি বধ্যভূমি ও নির্যাতন কেন্দ্র",
   "name_en": null,
   "type": [
    "killing_field",
@@ -17563,7 +17236,7 @@
  },
  {
   "id": 574,
-  "name_bn": "চাঁদপুর শহর গণহত্যা ও গণকবর",
+  "name_bn": "চাঁদপুর শহর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -17719,7 +17392,7 @@
  },
  {
   "id": 579,
-  "name_bn": "চকচন্দ্রপুর, খিরনাল গ্রাম গণহত্যা ও গণকবর",
+  "name_bn": "চকচন্দ্রপুর, খিরনাল গ্রাম গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -17812,7 +17485,7 @@
  },
  {
   "id": 582,
-  "name_bn": "গৌরীপুর গণহত্যা ও গণকবর",
+  "name_bn": "গৌরীপুর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -17965,7 +17638,7 @@
  },
  {
   "id": 587,
-  "name_bn": "গোবিন্দ নগর মন্দির গণহত্যা ও গণকবর",
+  "name_bn": "গোবিন্দ নগর মন্দির গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -18090,7 +17763,7 @@
  },
  {
   "id": 591,
-  "name_bn": "গল্লামারী গণহত্যা ও বধ্যভূমি",
+  "name_bn": "গল্লামারী বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -18153,7 +17826,7 @@
  },
  {
   "id": 593,
-  "name_bn": "গজারিয়া গণহত্যা ও গণকবর",
+  "name_bn": "গজারিয়া গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -18184,7 +17857,7 @@
  },
  {
   "id": 594,
-  "name_bn": "গঙ্গাসাগর গণহত্যা ও গণকবর",
+  "name_bn": "গঙ্গাসাগর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -18494,7 +18167,7 @@
  },
  {
   "id": 604,
-  "name_bn": "কোলা গণহত্যা ও গনকবর",
+  "name_bn": "কোলা গনকবর",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -18617,7 +18290,7 @@
  },
  {
   "id": 608,
-  "name_bn": "কৃষ্ণনগর গণহত্যা ও বধ্যভূমি",
+  "name_bn": "কৃষ্ণনগর বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -18862,7 +18535,7 @@
  },
  {
   "id": 616,
-  "name_bn": "কিশোরগঞ্জ গণহত্যা ও বধ্যভূমি",
+  "name_bn": "কিশোরগঞ্জ বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -19019,7 +18692,7 @@
  },
  {
   "id": 621,
-  "name_bn": "কালামপুর বাজার কালভার্টে গণহত্যা ও বধ্যভূমি",
+  "name_bn": "কালামপুর বাজার কালভার্টে বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -19175,7 +18848,7 @@
  },
  {
   "id": 626,
-  "name_bn": "কামান্না গ্রাম গণহত্যা ও গণকবর",
+  "name_bn": "কামান্না গ্রাম গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -19238,7 +18911,7 @@
  },
  {
   "id": 628,
-  "name_bn": "কাজীপুর গণহত্যা ও গণকবর",
+  "name_bn": "কাজীপুর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -19730,7 +19403,7 @@
  },
  {
   "id": 644,
-  "name_bn": "ইশান গোপালপুর গণহত্যা ও গণকবর",
+  "name_bn": "ইশান গোপালপুর গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -19885,7 +19558,7 @@
  },
  {
   "id": 649,
-  "name_bn": "আলীনগর গণহত্যা",
+  "name_bn": "আলীনগর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -20256,38 +19929,6 @@
   "serial_source": null
  },
  {
-  "id": 661,
-  "name_bn": "রায়েরবাজারের বধ্যভূমিতে বুদ্ধিজীবীদের স্মৃতিফলক",
-  "name_en": null,
-  "type": [
-   "killing_field"
-  ],
-  "division_id": null,
-  "district_id": null,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": "দৈনিক আজাদ",
-  "district_name_source": null,
-  "upazila_name_source": "দৈনিক আজাদ",
-  "village_name_source": null,
-  "date": "1972.11.13",
-  "description": "রায়েরবাজারের বধ্যভূমিতে বুদ্ধিজীবীদের স্মৃতিফলক গত বছর ডিসেম্বর মাসে শত্রুর আত্মসমর্পণের প্রাক্কালে যেসকল বুদ্ধিজীবীকে পাকিস্তান সেনাবাহিনী এবং তাদের সহযোগী আল বদররা নৃশংসভাবে হত্যা করেছে তাদের নাম সম্বলিত একটি স্মৃতিফলক স্থাপনের জায়গা নির্বাচনের ব্যাপারে ঢাকা শহরের উপকণ্ঠবর্তী রায়ের বাজার এলাকার কাঁটাবন পরিদর্শনের জন্যে প্রধানমন্ত্রী বঙ্গবন্ধু শেখ মুজিবুর রহমান পূর্তমন্ত্রী জনাব মতিউর রহমান নির্দেশ দেন। প্রসঙ্গতঃ উল্লেখযোগ্য যে, […]",
-  "source_url": "https://songramernotebook.com/archives/387665",
-  "parent_matched": false,
-  "parent_match_level": "unmatched",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 662,
   "name_bn": "বাংলার মাটিতে আর কত বধ্যভূমি আবিষ্কৃত হবে?",
   "name_en": null,
@@ -20309,70 +19950,6 @@
   "date": "1972.02.11",
   "description": "বাংলার মাটিতে আর কত বধ্যভূমি আবিষ্কৃত হবে? বরিশাল। পটুয়াখালিতে আরো পাইকারী কবর আবিষ্কৃত হয়েছে বলে জানা গেছে। পটুয়াখালি ডিষ্ট্রিক্ট জেলের মধ্যে প্রায় পাঁচশ নিরপরাধ ব্যক্তিকে হত্যা করে স্তুপিকৃত করে রাখা হয় বলে প্রকাশ। অন্য আরেকটি পাইকারি কবরের সন্ধান সি এন্ড বি বিল্ডিং-এ পাওয়া গেছে। এখানে ইতস্ততঃ বিক্ষিপ্ত নরকংকালসমূহ এখনো দেখা যায়। আরো দশ হাজার ব্যক্তিকে […]",
   "source_url": "https://songramernotebook.com/archives/387896",
-  "parent_matched": false,
-  "parent_match_level": "unmatched",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 663,
-  "name_bn": "বাংলাদেশে গণহত্যা",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": null,
-  "district_id": null,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": "২৯ মে ১৯৮০",
-  "district_name_source": null,
-  "upazila_name_source": "২৯ মে ১৯৮০",
-  "village_name_source": null,
-  "date": null,
-  "description": "বাংলাদেশে গণহত্যা | মোহাম্মদ আবু জাফর | সাপ্তাহিক বিচিত্রা | ২৯ মে ১৯৮০ ১৯৭১ সালে পাকিস্তানী সরকার ও সেনাবাহিনী ও তাদের এদেশী দালালরা অত্যন্ত পরিকল্পিত পন্থায় বাংলাদেশের জনগণের জাতিগত জাতীয়তাগত, ভাষা-ধর্ম সংস্কৃতিগত ও গোত্রগত অস্তিত্ব ধ্বংস করার জন্যে অসামরিক নিরীহ নিরস্ত্র নরনারীকে হত্যা করে ও নানা উপায়ে তাদের (অস্পষ্ট) অবমাননা করে। একটি সশস্ত্র সংঘর্ষকালে বেসামরিক […]",
-  "source_url": "https://songramernotebook.com/archives/386125",
-  "parent_matched": false,
-  "parent_match_level": "unmatched",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 664,
-  "name_bn": "‘জেনোসাইড ইন বাংলাদেশ’ বাংলাদেশে হত্যাযজ্ঞের উপর একটি প্রচার পুস্তিকা",
-  "name_en": null,
-  "type": [
-   "killing_field"
-  ],
-  "division_id": null,
-  "district_id": null,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": "ব্যারিস্টার সাখাওয়াত হুসাইন",
-  "district_name_source": null,
-  "upazila_name_source": "ব্যারিস্টার সাখাওয়াত হুসাইন",
-  "village_name_source": null,
-  "date": "1971",
-  "description": "শিরোনাম সূত্র তারিখ ‘জেনোসাইড ইন বাংলাদেশ’ বাংলাদেশে হত্যাযজ্ঞের উপর একটি প্রচার পুস্তিকা ব্যারিস্টার সাখাওয়াত হুসাইন ১৯৭১ বাংলাদেশে গণহত্যা সাখাওয়াত হোসেইন ব্যারিস্টার-অ্যাট-ল দ্বিতীয় মুদ্রণ নতুন মূল্য ৫ পেন্স ১৯৪৪ সালে ডাক্তার রাফায়েল লেমকিন প্রবর্তিত শব্দ ‘গণহত্যা’ বলতে বোঝায়, অন্যান্য জিনিসের মধ্যে (ক) মেরে ফেলা; (খ) গুরুতর শারীরিক বা মানসিক ক্ষতি করা; (গ) স্বেচ্ছায় বিবাদে জড়িয়ে পুরোপুরি […]",
-  "source_url": "https://songramernotebook.com/archives/375630",
   "parent_matched": false,
   "parent_match_level": "unmatched",
   "sources": [
@@ -21546,7 +21123,7 @@
  },
  {
   "id": 703,
-  "name_bn": "সুরিকোনা গণহত্যা",
+  "name_bn": "সুরিকোনা বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -21668,7 +21245,7 @@
  },
  {
   "id": 707,
-  "name_bn": "সুন্দিশাইল গণহত্যা",
+  "name_bn": "সুন্দিশাইল বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -21824,7 +21401,7 @@
  },
  {
   "id": 712,
-  "name_bn": "গালিমপুর গণহত্যা",
+  "name_bn": "গালিমপুর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -21855,7 +21432,7 @@
  },
  {
   "id": 713,
-  "name_bn": "আদিত্যপুর গণহত্যা",
+  "name_bn": "আদিত্যপুর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -21886,7 +21463,7 @@
  },
  {
   "id": 714,
-  "name_bn": "বুরুঙ্গা গণহত্যা",
+  "name_bn": "বুরুঙ্গা বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -22136,7 +21713,7 @@
  },
  {
   "id": 722,
-  "name_bn": "স্টার চা বাগানে গণহত্যা",
+  "name_bn": "স্টার চা বাগানে বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -22258,7 +21835,7 @@
  },
  {
   "id": 726,
-  "name_bn": "কলারোয়া উপজেলায় গণহত্যা",
+  "name_bn": "কলারোয়া বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -27296,7 +26873,7 @@
  },
  {
   "id": 890,
-  "name_bn": "রামপাল বধ্যভূমি ও গণহত্যা",
+  "name_bn": "রামপাল বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -27327,7 +26904,7 @@
  },
  {
   "id": 891,
-  "name_bn": "মঘিয়া বধ্যভূমি ও গণহত্যা",
+  "name_bn": "মঘিয়া বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field",
@@ -27358,7 +26935,7 @@
  },
  {
   "id": 892,
-  "name_bn": "বগী গণহত্যা",
+  "name_bn": "বগী বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -27388,7 +26965,7 @@
  },
  {
   "id": 893,
-  "name_bn": "শাখারীকাঠি গণহত্যা",
+  "name_bn": "শাখারীকাঠি বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -27418,7 +26995,7 @@
  },
  {
   "id": 894,
-  "name_bn": "ডাকরার গণহত্যা",
+  "name_bn": "ডাকরার বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -29197,7 +28774,7 @@
  },
  {
   "id": 952,
-  "name_bn": "ইটবাড়ীয়া গ্রামের পূর্ব প্রান্তের গণহত্যা",
+  "name_bn": "ইটবাড়ীয়া গ্রামের পূর্ব প্রান্তের বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -29598,7 +29175,7 @@
  },
  {
   "id": 965,
-  "name_bn": "সোনাপুর, শ্রীপুর ও মহব্বতপুর গণহত্যা",
+  "name_bn": "সোনাপুর, শ্রীপুর ও মহব্বতপুর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -29628,7 +29205,7 @@
  },
  {
   "id": 966,
-  "name_bn": "গোপালপুর গণহত্যা",
+  "name_bn": "গোপালপুর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -29809,7 +29386,7 @@
  },
  {
   "id": 972,
-  "name_bn": "আজগরা গণহত্যা",
+  "name_bn": "আজগরা বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -30202,7 +29779,7 @@
  },
  {
   "id": 985,
-  "name_bn": "শহরের নিতাইগঞ্জ গণহত্যা",
+  "name_bn": "শহরের নিতাইগঞ্জ বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -30353,7 +29930,7 @@
  },
  {
   "id": 990,
-  "name_bn": "বন্দর গণহত্যা",
+  "name_bn": "বন্দর বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -30383,7 +29960,7 @@
  },
  {
   "id": 991,
-  "name_bn": "বক্তাবলী গণহত্যা",
+  "name_bn": "বক্তাবলী বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -31027,7 +30604,7 @@
  },
  {
   "id": 1012,
-  "name_bn": "ইতনা গণহত্যা",
+  "name_bn": "ইতনা বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -34042,7 +33619,7 @@
  },
  {
   "id": 1110,
-  "name_bn": "সরোজগঞ্জ গণহত্যা",
+  "name_bn": "সরোজগঞ্জ বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -34073,7 +33650,7 @@
  },
  {
   "id": 1111,
-  "name_bn": "হাটবোয়ালিয়া গণহত্যা",
+  "name_bn": "হাটবোয়ালিয়া বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -36465,7 +36042,7 @@
  },
  {
   "id": 1188,
-  "name_bn": "জয়দেবপুরে গণহত্যা",
+  "name_bn": "জয়দেবপুরে বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -36496,7 +36073,7 @@
  },
  {
   "id": 1189,
-  "name_bn": "গাজীপুর সদর উপজেলার ইছর কান্দি গণহত্যা",
+  "name_bn": "গাজীপুর সদর উপজেলার ইছর কান্দি বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -36556,7 +36133,7 @@
  },
  {
   "id": 1191,
-  "name_bn": "শ্রীপুরের গণহত্যা ও গণকবর",
+  "name_bn": "শ্রীপুরের গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -36587,7 +36164,7 @@
  },
  {
   "id": 1192,
-  "name_bn": "টঙ্গীর আরিচপুরের গণহত্যা",
+  "name_bn": "টঙ্গীর আরিচপুরের বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -36618,7 +36195,7 @@
  },
  {
   "id": 1193,
-  "name_bn": "টঙ্গি গণহত্যা ও গণকবর",
+  "name_bn": "টঙ্গি গণকবর",
   "name_en": null,
   "type": [
    "mass_grave",
@@ -38340,7 +37917,7 @@
  },
  {
   "id": 1249,
-  "name_bn": "বড়ইতলা গণহত্যা",
+  "name_bn": "বড়ইতলা বধ্যভূমি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -38779,37 +38356,6 @@
   "serial_source": null
  },
  {
-  "id": 1263,
-  "name_bn": "মৌলভীবাজার জেলার গণহত্যার তালিকা",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": 6,
-  "district_id": 51,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "মৌলভীবাজার জেলার গণহত্যার তালিকা এখানে ক্লিক করুন",
-  "source_url": "https://songramernotebook.com/archives/102366",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 1264,
   "name_bn": "রাজাপুর বধ্যভূমি",
   "name_en": null,
@@ -38872,37 +38418,6 @@
   "serial_source": null
  },
  {
-  "id": 1266,
-  "name_bn": "চাঁদপুর জেলার গণহত্যার  তালিকা",
-  "name_en": null,
-  "type": [
-   "genocide_site"
-  ],
-  "division_id": 2,
-  "district_id": 41,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "চাঁদপুর জেলার গণহত্যার তালিকা [pdf-embedder url=”https://songramernotebook.com/wp-content/uploads/securepdfs/2019/10/701.pdf”]",
-  "source_url": "https://songramernotebook.com/archives/80927",
-  "parent_matched": true,
-  "parent_match_level": "district",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
   "id": 1267,
   "name_bn": "মহেশখালির প্রথম বধ্যভূমি গোরকঘাটা বাজার",
   "name_en": null,
@@ -38956,38 +38471,6 @@
   "date": null,
   "description": "বাহারছড়া বধ্যভূমি কক্সবাজার শহরের পুরনো রেস্টহাউস ময়দানে এ বধ্যভূমিটি। বর্তমানে এই বধ্যভূমিটি সেনা বাহিনীর ১৭ ইসিবির (ইঞ্জিনিয়ারিং কন্সট্রাকশন ব্যাটালিয়ন) সংরক্ষিত এলাকার মধ্যে পড়েছে। চট্টগ্রামে বিশ্ববিদ্যালয়ের অধ্যাপক মাহবুবুল হক জানান, এটি ছিল মুক্তিযুদ্ধকালীন পাকিস্তানি সেনাদের ক্যাম্প। এখানে সাধারণ মানুষ, মুক্তিযোদ্ধা, নারীদের নির্যাতন করা হতো। বর্ত্মান স্মৃতিস্তম্ভের কাছেই সে সময় গুলি করে হত্যা করা হতো। মুক্তিযুদ্ধের পর […]",
   "source_url": "https://songramernotebook.com/archives/58394",
-  "parent_matched": false,
-  "parent_match_level": "unmatched",
-  "sources": [
-   "songramernotebook"
-  ],
-  "mouza": null,
-  "dag_no": null,
-  "khatian_no": null,
-  "serial_source": null
- },
- {
-  "id": 1269,
-  "name_bn": "জল্লাদখানা বধ্যভূমি : স্মৃতিপীঠ-ভাবনা",
-  "name_en": null,
-  "type": [
-   "killing_field"
-  ],
-  "division_id": null,
-  "district_id": null,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
-  "city_corporation_id": null,
-  "latitude": null,
-  "longitude": null,
-  "location_text": null,
-  "district_name_source": null,
-  "upazila_name_source": null,
-  "village_name_source": null,
-  "date": null,
-  "description": "জল্লাদখানা বধ্যভূমি : স্মৃতিপীঠ-ভাবনা মীরপুরের নূরী মসজিদ সম্প্রসারণের কাজ করবার জন্য খোঁড়াখুড়ি চললে মাটির নিচ থেকে বেরিয়ে আসে কিছু হাড়গােড় এরপর খনন অব্যাহত থাকলে অস্থি-খুলি মিলিয়ে একাকার অবস্থার পরিচয় ফুটে উঠতে থাকে, পত্রপত্রিকায় খবর বের হয় এবং স্থানীয় জনগণ আর কোথাও না গিয়ে ছুটে আসেন মুক্তিযুদ্ধ জাদুঘরে, এইসব অস্থি যে ইঙ্গিত দিচ্ছে মাটিচাপাপড়া একাত্তরের […]",
-  "source_url": "https://songramernotebook.com/archives/57128",
   "parent_matched": false,
   "parent_match_level": "unmatched",
   "sources": [
@@ -39096,7 +38579,7 @@
  },
  {
   "id": 1273,
-  "name_bn": "বগী গণহত্যা, বাগেরহাট",
+  "name_bn": "বগী বধ্যভূমি, বাগেরহাট",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -42340,7 +41823,7 @@
  },
  {
   "id": 1378,
-  "name_bn": "খলিষাকুণ্ডি গণহত্যা ও পাকবাহিনী ক্যাম্প",
+  "name_bn": "খলিষাকুণ্ডি পাকবাহিনী ক্যাম্প",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -44098,7 +43581,7 @@
  },
  {
   "id": 1435,
-  "name_bn": "ইছরখালী গণহত্যা ও গাছা স্কুল",
+  "name_bn": "ইছরখালী গাছা স্কুল",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -44345,7 +43828,7 @@
  },
  {
   "id": 1443,
-  "name_bn": "সাতখামাইর গণহত্যা ও আতর আলীর ভিটা",
+  "name_bn": "সাতখামাইর আতর আলীর ভিটা",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -44810,7 +44293,7 @@
  },
  {
   "id": 1458,
-  "name_bn": "টুংগীপাড়া ১৯ মে গণহত্যা ও শেখ বাড়ি",
+  "name_bn": "টুংগীপাড়া ১৯ মে শেখ বাড়ি",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -52225,7 +51708,7 @@
  },
  {
   "id": 1698,
-  "name_bn": "কাতলমারী গণহত্যা ও কূপ",
+  "name_bn": "কাতলমারী কূপ",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -52349,7 +51832,7 @@
  },
  {
   "id": 1702,
-  "name_bn": "বানীযুগী গণহত্যা ও বানীযুগী মাঠ",
+  "name_bn": "বানীযুগী বানীযুগী মাঠ",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -56768,7 +56251,7 @@
  },
  {
   "id": 1845,
-  "name_bn": "ঘোড়াইল গণহত্যা ও ডোবার পাড়",
+  "name_bn": "ঘোড়াইল ডোবার পাড়",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -73848,7 +73331,7 @@
  },
  {
   "id": 2398,
-  "name_bn": "নাকুগাঁও-ডালু গণহত্যা ও স্থলবন্দর",
+  "name_bn": "নাকুগাঁও-ডালু স্থলবন্দর",
   "name_en": null,
   "type": [
    "genocide_site"
@@ -76999,7 +76482,7 @@
  },
  {
   "id": 2500,
-  "name_bn": "কৃষ্ণপুর গণহত্যা ও কমলাময়ী হাইস্কুল",
+  "name_bn": "কৃষ্ণপুর কমলাময়ী হাইস্কুল",
   "name_en": null,
   "type": [
    "genocide_site"
