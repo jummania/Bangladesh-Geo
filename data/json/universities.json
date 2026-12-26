@@ -1260,12 +1260,12 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 162,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 1992,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/123): Foy's Lake, Khulshi, Zakir Hossain Road, Chattogram-4202"
  },
  {
   "id": 63,
@@ -1279,12 +1279,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 12,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 1818,
   "village_id": null,
   "established_year": 1993,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/67): 6, Hatkhola Road, Dhaka"
  },
  {
   "id": 64,
@@ -1475,12 +1475,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 40,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 873,
   "village_id": null,
   "established_year": 1996,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/88): UGC blank; own site House 43/E Road 17/A Banani (Block E)"
  },
  {
   "id": 74,
@@ -1927,13 +1927,15 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   77
+  ],
   "thana_id": null,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2003,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/106): Bateshwar, Sylhet-3104 (Sylhet Sadar)"
  },
  {
   "id": 97,
@@ -2023,12 +2025,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 46,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 1272,
   "village_id": null,
   "established_year": 2003,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/94): House-01 Road-4 Sector-13 Uttara Dhaka-1230"
  },
  {
   "id": 102,
@@ -2120,12 +2122,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 23,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2003,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/127): 58/11/A Panthapath Dhaka-1205 (Kalabagan)"
  },
  {
   "id": 107,
@@ -2139,12 +2141,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 48,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2003,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/128): Sector-17/H Uttara Dhaka-1230 (Turag)"
  },
  {
   "id": 108,
@@ -2234,12 +2236,12 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 162,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2006,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/74): East Nasirabad, Khulshi, Chittagong 4209"
  },
  {
   "id": 113,
@@ -2314,12 +2316,12 @@
    15
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 369,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 2897,
   "village_id": null,
   "established_year": 2010,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/167): 41-42 Mojid Sharani, Shibbari More, Sonadanga, Khulna-9100"
  },
  {
   "id": 117,
@@ -2431,13 +2433,15 @@
   "district_ids": [
    25
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   377
+  ],
+  "thana_id": 109,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2012,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/102): 461 Nilganj Road, Sholakia, Kishoreganj"
  },
  {
   "id": 123,
@@ -2547,13 +2551,15 @@
   "district_ids": [
    32
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   219
+  ],
+  "thana_id": 152,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2012,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/132): Vill. Madhupur, Post Karticpur, P/S Bhedergong, Shariatpur"
  },
  {
   "id": 129,
@@ -2667,13 +2673,15 @@
   "district_ids": [
    23
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   185
+  ],
+  "thana_id": 62,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 2272,
   "village_id": null,
   "established_year": 2013,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/82): 38 T&T Road Telepara, Chandana Chowrasta, Joydevpur, Gazipur Sadar"
  },
  {
   "id": 135,
@@ -2788,12 +2796,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 46,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 1273,
   "village_id": null,
   "established_year": 2014,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/215): UGC blank; Sector 14 Uttara (EIIN Uttara Paschim)"
  },
  {
   "id": 141,
@@ -2973,12 +2981,12 @@
    1
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 158,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2015,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/169): 1084 Shah Amanat Bridge Connecting Road, Bahaddarhat, Chandgaon, Chattogram"
  },
  {
   "id": 150,
@@ -3011,12 +3019,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 46,
   "union_id": null,
-  "city_area_id": null,
+  "city_area_id": 1270,
   "village_id": null,
   "established_year": 2016,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/171): House 6 Gareeb e Nawaz Road Sector-11 Uttara Dhaka-1230"
  },
  {
   "id": 152,
@@ -3126,13 +3134,15 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   114
+  ],
   "thana_id": null,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2018,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/193): Ruiya, Nobogram Road, Barishal-8200 (Barishal Sadar)"
  },
  {
   "id": 158,
@@ -3186,12 +3196,12 @@
    3
   ],
   "upazila_ids": [],
-  "thana_id": null,
+  "thana_id": 39,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2018,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/180): 200 Gulshan Avenue, Gulshan-2, Dhaka-1212"
  },
  {
   "id": 161,
@@ -3225,13 +3235,15 @@
   "district_ids": [
    6
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   77
+  ],
   "thana_id": null,
-  "union_id": null,
+  "union_id": 4581,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2020,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/216): TB Gate, Tultikar Union, Sylhet-3100"
  },
  {
   "id": 163,
@@ -3286,13 +3298,15 @@
   "district_ids": [
    3
   ],
-  "upazila_ids": [],
-  "thana_id": null,
-  "union_id": null,
+  "upazila_ids": [
+   59
+  ],
+  "thana_id": 57,
+  "union_id": 309,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2023,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/228): Baipail, Ashulia, Dhaka-1349 (Ashulia Union, Savar)"
  },
  {
   "id": 166,
@@ -3305,13 +3319,15 @@
   "district_ids": [
    16
   ],
-  "upazila_ids": [],
-  "thana_id": null,
+  "upazila_ids": [
+   148
+  ],
+  "thana_id": 423,
   "union_id": null,
   "city_area_id": null,
   "village_id": null,
   "established_year": 2023,
-  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26)"
+  "source": "en.wikipedia List of universities in Bangladesh (UGC-affiliated list); UGC counts public 59, private 116, international 3 (ugc.gov.bd, fetched 2026-12-26); smallest parent from UGC campus address (ugc-universities.gov.bd/university-detail/231): 128 NS Road, Kushtia 7000 (Kushtia Sadar)"
  },
  {
   "id": 167,
