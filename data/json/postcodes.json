@@ -77,7 +77,7 @@
   "district_id": 11,
   "upazila_id": 109,
   "name_en": "Agailzhara",
-  "name_bn": null,
+  "name_bn": "আগৈলঝাড়া",
   "postcode": "8240"
  },
  {
@@ -167,7 +167,7 @@
   "district_id": 11,
   "upazila_id": null,
   "name_en": "Barajalia",
-  "name_bn": null,
+  "name_bn": "বড়জালিয়া",
   "upazila_en": "Barajalia",
   "postcode": "8260"
  },
@@ -196,7 +196,7 @@
   "district_id": 11,
   "upazila_id": 114,
   "name_en": "Bukhainagar",
-  "name_bn": null,
+  "name_bn": "চর বুখাইনগর",
   "postcode": "8201"
  },
  {
@@ -232,7 +232,7 @@
   "district_id": 11,
   "upazila_id": 114,
   "name_en": "Saheberhat",
-  "name_bn": null,
+  "name_bn": "সাহেবেরহাট",
   "postcode": "8202"
  },
  {
@@ -534,7 +534,7 @@
   "district_id": 62,
   "upazila_id": 334,
   "name_en": "Hajirhat",
-  "name_bn": null,
+  "name_bn": "হাজীর হাট",
   "upazila_en": "Hajirhat",
   "postcode": "8360"
  },
@@ -890,7 +890,7 @@
   "district_id": 64,
   "upazila_id": 339,
   "name_en": "Kaukhali",
-  "name_bn": null,
+  "name_bn": "কাউখালি সদর",
   "postcode": "8510"
  },
  {
@@ -980,7 +980,7 @@
   "district_id": 64,
   "upazila_id": 340,
   "name_en": "Sriramkathi",
-  "name_bn": null,
+  "name_bn": "শ্রীরামকাঠী",
   "postcode": "8541"
  },
  {
@@ -1046,7 +1046,7 @@
   "district_id": 64,
   "upazila_id": 342,
   "name_en": "Swarupkathi",
-  "name_bn": null,
+  "name_bn": "স্বরুপকাঠী",
   "upazila_en": "Swarupkathi",
   "postcode": "8520"
  },
@@ -1407,7 +1407,7 @@
   "district_id": 41,
   "upazila_id": 26,
   "name_en": "Chandra",
-  "name_bn": null,
+  "name_bn": "চান্দ্রা",
   "postcode": "3651"
  },
  {
@@ -1506,7 +1506,7 @@
   "district_id": 41,
   "upazila_id": 252,
   "name_en": "Pak Shrirampur",
-  "name_bn": null,
+  "name_bn": "পাক শ্রীরামপুর",
   "postcode": "3631"
  },
  {
@@ -1524,7 +1524,7 @@
   "district_id": 41,
   "upazila_id": 252,
   "name_en": "Shachar",
-  "name_bn": null,
+  "name_bn": "সাচার",
   "postcode": "3633"
  },
  {
@@ -1680,7 +1680,7 @@
   "district_id": 1,
   "upazila_id": 43,
   "name_en": "Sakpura",
-  "name_bn": null,
+  "name_bn": "শাকপুরা",
   "postcode": "4367"
  },
  {
@@ -1708,7 +1708,7 @@
   "district_id": 1,
   "upazila_id": null,
   "name_en": "Amin Jute Mills",
-  "name_bn": null,
+  "name_bn": "আমিন জুট মিলস",
   "upazila_en": "Chittagong Sadar",
   "postcode": "4211"
  },
@@ -2327,7 +2327,7 @@
   "district_id": 1,
   "upazila_id": 343,
   "name_en": "Beenajuri",
-  "name_bn": null,
+  "name_bn": "বিনাজুরী",
   "postcode": "4341"
  },
  {
@@ -2363,7 +2363,7 @@
   "district_id": 1,
   "upazila_id": 343,
   "name_en": "Guzra Noapara",
-  "name_bn": null,
+  "name_bn": "গুজরা নোয়াপাড়া",
   "postcode": "4346"
  },
  {
@@ -2372,7 +2372,7 @@
   "district_id": 1,
   "upazila_id": 343,
   "name_en": "jagannath Hat",
-  "name_bn": null,
+  "name_bn": "জগন্নাথ হাট",
   "postcode": "4344"
  },
  {
@@ -2597,7 +2597,7 @@
   "district_id": 10,
   "upazila_id": 102,
   "name_en": "Madhaiabazar",
-  "name_bn": null,
+  "name_bn": "মাধাইয়া বাজার",
   "postcode": "3511"
  },
  {
@@ -2719,7 +2719,7 @@
   "district_id": 10,
   "upazila_id": null,
   "name_en": "Barashalghar",
-  "name_bn": null,
+  "name_bn": "বড়শালঘর",
   "upazila_en": "Davidhar",
   "postcode": "3532"
  },
@@ -2739,7 +2739,7 @@
   "district_id": 10,
   "upazila_id": null,
   "name_en": "Dhamtee",
-  "name_bn": null,
+  "name_bn": "ধামতী",
   "upazila_en": "Davidhar",
   "postcode": "3533"
  },
@@ -3016,7 +3016,7 @@
   "district_id": 43,
   "upazila_id": 261,
   "name_en": "Chhagalnaia",
-  "name_bn": null,
+  "name_bn": "ছাগলনাইয়া",
   "postcode": "3910"
  },
  {
@@ -3133,7 +3133,7 @@
   "district_id": 43,
   "upazila_id": 263,
   "name_en": "Munshirhat",
-  "name_bn": null,
+  "name_bn": "মুন্সিরহাট",
   "postcode": "3943"
  },
  {
@@ -3335,7 +3335,7 @@
   "district_id": 44,
   "upazila_id": 403,
   "name_en": "Dalal Bazar",
-  "name_bn": null,
+  "name_bn": "দালাল বাজার",
   "postcode": "3701"
  },
  {
@@ -3416,7 +3416,7 @@
   "district_id": 44,
   "upazila_id": 266,
   "name_en": "Naagmud",
-  "name_bn": null,
+  "name_bn": "নাগমুদ",
   "postcode": "3724"
  },
  {
@@ -3470,7 +3470,7 @@
   "district_id": 44,
   "upazila_id": 265,
   "name_en": "Rakhallia",
-  "name_bn": null,
+  "name_bn": "রাখালিয়া",
   "postcode": "3711"
  },
  {
@@ -3508,7 +3508,7 @@
   "district_id": 12,
   "upazila_id": 118,
   "name_en": "Alaiarpur",
-  "name_bn": null,
+  "name_bn": "আলাইয়ারপুর",
   "postcode": "3831"
  },
  {
@@ -3517,7 +3517,7 @@
   "district_id": 12,
   "upazila_id": 118,
   "name_en": "Amisha Para",
-  "name_bn": null,
+  "name_bn": "আমিশাপাড়া",
   "postcode": "3847"
  },
  {
@@ -3814,7 +3814,7 @@
   "district_id": 12,
   "upazila_id": 119,
   "name_en": "Shingbahura",
-  "name_bn": null,
+  "name_bn": "সিংবাহুরা",
   "postcode": "3883"
  },
  {
@@ -3823,7 +3823,7 @@
   "district_id": 12,
   "upazila_id": 119,
   "name_en": "Solla",
-  "name_bn": null,
+  "name_bn": "শোল্লা",
   "postcode": "3875"
  },
  {
@@ -3841,7 +3841,7 @@
   "district_id": 12,
   "upazila_id": 121,
   "name_en": "Hatiya",
-  "name_bn": null,
+  "name_bn": "হাতিয়া",
   "postcode": "3890"
  },
  {
@@ -3859,7 +3859,7 @@
   "district_id": 12,
   "upazila_id": 367,
   "name_en": "Chaprashir Hat",
-  "name_bn": null,
+  "name_bn": "চাপরাশিরহাট",
   "postcode": "3811"
  },
  {
@@ -3958,7 +3958,7 @@
   "district_id": 12,
   "upazila_id": 122,
   "name_en": "Beezbag",
-  "name_bn": null,
+  "name_bn": "বিজবাগ",
   "postcode": "3862"
  },
  {
@@ -3967,7 +3967,7 @@
   "district_id": 12,
   "upazila_id": 122,
   "name_en": "Chatarpaia",
-  "name_bn": null,
+  "name_bn": "ছাতারপাইয়া",
   "postcode": "3864"
  },
  {
@@ -4326,7 +4326,7 @@
   "district_id": 3,
   "upazila_id": null,
   "name_en": "Posta TSO",
-  "name_bn": null,
+  "name_bn": "পোস্তা টিএসও",
   "upazila_en": "Lalbag",
   "postcode": "1211"
  },
@@ -4489,7 +4489,7 @@
   "district_id": 3,
   "upazila_id": 59,
   "name_en": "Dairy Farm",
-  "name_bn": null,
+  "name_bn": "ডেইরি ফার্ম",
   "postcode": "1341"
  },
  {
@@ -4516,7 +4516,7 @@
   "district_id": 3,
   "upazila_id": 59,
   "name_en": "Kashem Cotton Mills",
-  "name_bn": null,
+  "name_bn": "কাশেম কটন মিলস",
   "postcode": "1346"
  },
  {
@@ -4525,7 +4525,7 @@
   "district_id": 3,
   "upazila_id": 59,
   "name_en": "Rajphulbaria",
-  "name_bn": null,
+  "name_bn": "রাজ ফুলবাড়িয়া",
   "postcode": "1347"
  },
  {
@@ -4570,7 +4570,7 @@
   "district_id": 3,
   "upazila_id": null,
   "name_en": "Dhaka Sadar HO",
-  "name_bn": null,
+  "name_bn": "ঢাকা সদর",
   "upazila_en": "Sutrapur",
   "postcode": "1100"
  },
@@ -4693,7 +4693,7 @@
   "district_id": 7,
   "upazila_id": 82,
   "name_en": "Faridpursadar",
-  "name_bn": null,
+  "name_bn": "ফরিদপুর সদর",
   "postcode": "7800"
  },
  {
@@ -4720,7 +4720,7 @@
   "district_id": 7,
   "upazila_id": 83,
   "name_en": "Madukhali",
-  "name_bn": null,
+  "name_bn": "মধুখালী",
   "postcode": "7850"
  },
  {
@@ -4820,7 +4820,7 @@
   "district_id": 23,
   "upazila_id": 185,
   "name_en": "National University",
-  "name_bn": null,
+  "name_bn": "জাতীয় বিশ্ববিদ্যালয়",
   "postcode": "1704"
  },
  {
@@ -4883,7 +4883,7 @@
   "district_id": 23,
   "upazila_id": 16,
   "name_en": "kapashia",
-  "name_bn": null,
+  "name_bn": "কাপাসিয়া",
   "postcode": "1730"
  },
  {
@@ -5201,7 +5201,7 @@
   "district_id": 19,
   "upazila_id": 170,
   "name_en": "Mahmoodpur",
-  "name_bn": null,
+  "name_bn": "মাহমুদপুর",
   "postcode": "2013"
  },
  {
@@ -5246,7 +5246,7 @@
   "district_id": 19,
   "upazila_id": 171,
   "name_en": "Bausee",
-  "name_bn": null,
+  "name_bn": "বাউসী",
   "postcode": "2052"
  },
  {
@@ -5583,7 +5583,7 @@
   "district_id": 26,
   "upazila_id": 380,
   "name_en": "Mustafapur",
-  "name_bn": null,
+  "name_bn": "মস্তফাপুর",
   "postcode": "7904"
  },
  {
@@ -5703,7 +5703,7 @@
   "district_id": 27,
   "upazila_id": 383,
   "name_en": "Saturia",
-  "name_bn": null,
+  "name_bn": "সাটুরিয়া",
   "postcode": "1810"
  },
  {
@@ -5766,7 +5766,7 @@
   "district_id": 27,
   "upazila_id": 207,
   "name_en": "Singair",
-  "name_bn": null,
+  "name_bn": "সিংগাইর",
   "postcode": "1820"
  },
  {
@@ -5882,7 +5882,7 @@
   "district_id": 28,
   "upazila_id": null,
   "name_en": "Medini Mandal EDSO",
-  "name_bn": null,
+  "name_bn": "মেদিনীমন্ডল ইডিএসও",
   "upazila_en": "Lohajong",
   "postcode": "1535"
  },
@@ -5946,7 +5946,7 @@
   "district_id": 28,
   "upazila_id": 209,
   "name_en": "Malkha Nagar",
-  "name_bn": null,
+  "name_bn": "মালখানগর",
   "postcode": "1543"
  },
  {
@@ -5991,7 +5991,7 @@
   "district_id": 28,
   "upazila_id": 210,
   "name_en": "Bhaggyakul",
-  "name_bn": null,
+  "name_bn": "ভাগ্যকুল",
   "postcode": "1558"
  },
  {
@@ -6036,7 +6036,7 @@
   "district_id": 28,
   "upazila_id": 210,
   "name_en": "Srinagar",
-  "name_bn": null,
+  "name_bn": "শ্রীনগর",
   "postcode": "1550"
  },
  {
@@ -6225,7 +6225,7 @@
   "district_id": 9,
   "upazila_id": 93,
   "name_en": "Munshirhat",
-  "name_bn": null,
+  "name_bn": "মুন্সীরহাট",
   "postcode": "2262"
  },
  {
@@ -6592,7 +6592,7 @@
   "district_id": 29,
   "upazila_id": null,
   "name_en": "Siddirganj",
-  "name_bn": null,
+  "name_bn": "সিদ্ধিরগঞ্জ",
   "upazila_en": "Siddirganj",
   "postcode": "1430"
  },
@@ -7020,7 +7020,7 @@
   "district_id": 32,
   "upazila_id": 22,
   "name_en": "Damudhya",
-  "name_bn": null,
+  "name_bn": "ডামুড্যা",
   "postcode": "8040"
  },
  {
@@ -7047,7 +7047,7 @@
   "district_id": 32,
   "upazila_id": 221,
   "name_en": "Bhozeshwar",
-  "name_bn": null,
+  "name_bn": "ভোজেশ্বর",
   "postcode": "8021"
  },
  {
@@ -7056,7 +7056,7 @@
   "district_id": 32,
   "upazila_id": 221,
   "name_en": "Gharisar",
-  "name_bn": null,
+  "name_bn": "ঘড়িষার",
   "postcode": "8022"
  },
  {
@@ -7619,7 +7619,7 @@
   "district_id": 33,
   "upazila_id": null,
   "name_en": "Mongla Port",
-  "name_bn": null,
+  "name_bn": "মোংলা বন্দর",
   "upazila_en": "Chalna Ankorage",
   "postcode": "9351"
  },
@@ -7692,7 +7692,7 @@
   "district_id": 33,
   "upazila_id": 225,
   "name_en": "Charkulia",
-  "name_bn": null,
+  "name_bn": "চর কুলিয়া",
   "postcode": "9383"
  },
  {
@@ -7800,7 +7800,7 @@
   "district_id": 33,
   "upazila_id": 227,
   "name_en": "Sonatunia",
-  "name_bn": null,
+  "name_bn": "সোনাতুনিয়া",
   "postcode": "9342"
  },
  {
@@ -8400,7 +8400,7 @@
   "district_id": 15,
   "upazila_id": null,
   "name_en": "Amadee",
-  "name_bn": null,
+  "name_bn": "আমাদি",
   "upazila_en": "Madinabad",
   "postcode": "9291"
  },
@@ -8542,7 +8542,7 @@
   "district_id": 16,
   "upazila_id": 145,
   "name_en": "Allardarga",
-  "name_bn": null,
+  "name_bn": "আল্লার দর্গা",
   "postcode": "7042"
  },
  {
@@ -8607,7 +8607,7 @@
   "district_id": 16,
   "upazila_id": 148,
   "name_en": "Islami University",
-  "name_bn": null,
+  "name_bn": "ইসলামী বিশ্ববিদ্যালয়",
   "postcode": "7003"
  },
  {
@@ -8634,7 +8634,7 @@
   "district_id": 16,
   "upazila_id": 148,
   "name_en": "Kustia Sadar",
-  "name_bn": null,
+  "name_bn": "কুষ্টিয়া সদর",
   "postcode": "7000"
  },
  {
@@ -8812,7 +8812,7 @@
   "district_id": 37,
   "upazila_id": 394,
   "name_en": "Mujib Nagar Complex",
-  "name_bn": null,
+  "name_bn": "মুজিবনগর কমপ্লেক্স",
   "postcode": "7102"
  },
  {
@@ -8926,7 +8926,7 @@
   "district_id": 39,
   "upazila_id": 242,
   "name_en": "Debbhata",
-  "name_bn": null,
+  "name_bn": "দেবহাটা",
   "postcode": "9430"
  },
  {
@@ -9094,7 +9094,7 @@
   "district_id": 39,
   "upazila_id": 398,
   "name_en": "Gunakar kati",
-  "name_bn": null,
+  "name_bn": "গুণাকরকাটী",
   "postcode": "9402"
  },
  {
@@ -9130,7 +9130,7 @@
   "district_id": 39,
   "upazila_id": 245,
   "name_en": "Taala",
-  "name_bn": null,
+  "name_bn": "তালা",
   "postcode": "9420"
  },
  {
@@ -9238,7 +9238,7 @@
   "district_id": 13,
   "upazila_id": 128,
   "name_en": "Kahalu",
-  "name_bn": null,
+  "name_bn": "কাহালু",
   "postcode": "5870"
  },
  {
@@ -9256,7 +9256,7 @@
   "district_id": 13,
   "upazila_id": 130,
   "name_en": "Chandan Baisha",
-  "name_bn": null,
+  "name_bn": "চন্দনবাইশা",
   "postcode": "5831"
  },
  {
@@ -9382,7 +9382,7 @@
   "district_id": 48,
   "upazila_id": null,
   "name_en": "Gomashtapur",
-  "name_bn": null,
+  "name_bn": "গোমস্তাপুর",
   "upazila_en": "Rohanpur",
   "postcode": "6321"
  },
@@ -9811,7 +9811,7 @@
   "district_id": 14,
   "upazila_id": 134,
   "name_en": "Nakalia",
-  "name_bn": null,
+  "name_bn": "চর নাকালিয়া",
   "postcode": "6681"
  },
  {
@@ -10119,7 +10119,7 @@
   "district_id": 4,
   "upazila_id": null,
   "name_en": "Rajshahi Court",
-  "name_bn": null,
+  "name_bn": "রাজশাহী কোর্ট",
   "upazila_en": "Rajshahi Sadar",
   "postcode": "6201"
  },
@@ -10619,7 +10619,7 @@
   "district_id": 53,
   "upazila_id": 425,
   "name_en": "Phulchhari",
-  "name_bn": null,
+  "name_bn": "ফুলছড়ি",
   "postcode": "5760"
  },
  {
@@ -10637,7 +10637,7 @@
   "district_id": 53,
   "upazila_id": 428,
   "name_en": "Saadullapur",
-  "name_bn": null,
+  "name_bn": "সাদুল্লাপুর",
   "postcode": "5710"
  },
  {
@@ -10727,7 +10727,7 @@
   "district_id": 54,
   "upazila_id": 302,
   "name_en": "Nazimkhan",
-  "name_bn": null,
+  "name_bn": "নাজিমখাঁন",
   "postcode": "5611"
  },
  {
@@ -10817,7 +10817,7 @@
   "district_id": 55,
   "upazila_id": 433,
   "name_en": "Moghalhat",
-  "name_bn": null,
+  "name_bn": "মোগলহাট",
   "postcode": "5501"
  },
  {
@@ -11000,7 +11000,7 @@
   "district_id": 57,
   "upazila_id": 312,
   "name_en": "Tetulia",
-  "name_bn": null,
+  "name_bn": "তেঁতুলিয়া",
   "postcode": "5030"
  },
  {
@@ -11190,7 +11190,7 @@
   "district_id": 58,
   "upazila_id": 316,
   "name_en": "Rani Sankail",
-  "name_bn": null,
+  "name_bn": "রাণীশংকৈল",
   "postcode": "5120"
  },
  {
@@ -11408,7 +11408,7 @@
   "district_id": 50,
   "upazila_id": 288,
   "name_en": "Goplarbazar",
-  "name_bn": null,
+  "name_bn": "গোপলার বাজার",
   "postcode": "3371"
  },
  {
@@ -11417,7 +11417,7 @@
   "district_id": 50,
   "upazila_id": 288,
   "name_en": "Inathganj",
-  "name_bn": null,
+  "name_bn": "ইনাতগঞ্জ",
   "postcode": "3374"
  },
  {
@@ -11453,7 +11453,7 @@
   "district_id": 51,
   "upazila_id": 289,
   "name_en": "Juri",
-  "name_bn": null,
+  "name_bn": "জুড়ী",
   "postcode": "3251"
  },
  {
@@ -11507,7 +11507,7 @@
   "district_id": 51,
   "upazila_id": 290,
   "name_en": "Shamsher Nagar",
-  "name_bn": null,
+  "name_bn": "শমশেরনগর",
   "postcode": "3223"
  },
  {
@@ -11570,7 +11570,7 @@
   "district_id": 51,
   "upazila_id": 456,
   "name_en": "Tillagaon",
-  "name_bn": null,
+  "name_bn": "টিলাগাঁও",
   "postcode": "3231"
  },
  {
@@ -12213,7 +12213,7 @@
   "district_id": 6,
   "upazila_id": 78,
   "name_en": "Jakiganj",
-  "name_bn": null,
+  "name_bn": "জকিগঞ্জ",
   "postcode": "3190"
  },
  {
@@ -12231,7 +12231,7 @@
   "district_id": 6,
   "upazila_id": 76,
   "name_en": "Gachbari",
-  "name_bn": null,
+  "name_bn": "গাছবাড়ি",
   "postcode": "3183"
  },
  {

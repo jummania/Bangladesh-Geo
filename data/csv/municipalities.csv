@@ -36,7 +36,7 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 37,40,2,248,Kasba Paurashava,কসবা পৌরসভা,,76,23.74934018,91.14348809
 38,40,2,249,Nabinagar Paurashava,নবীনগর পৌরসভা,,88,23.87604397,90.96955412
 39,41,2,400,Chandpur Paurashava,চাঁদপুর পৌরসভা,,14,23.22847143,90.65988681
-40,41,2,464,Chhengarchar Paurashava,,,28,23.44305881,90.62362401
+40,41,2,464,Chhengarchar Paurashava,চেঙ্গারচর,,28,23.44305881,90.62362401
 41,41,2,26,Faridganj Paurashava,ফরিদগঞ্জ পৌরসভা,,35,23.13699914,90.74821503
 42,41,2,251,Hajiganj Paurashava,হাজীগঞ্জ পৌরসভা,,42,23.24866094,90.84783799
 43,41,2,252,Kachua Paurashava,কচুয়া পৌরসভা,,57,23.34135677,90.89277295
@@ -133,7 +133,7 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 134,5,4,69,Manirampur Paurashava,মণিরামপুর পৌরসভা,,66,23.02081881,89.23323054
 135,5,4,353,Noapara Paurashava,নোয়াপাড়া পৌরসভা,,83,23.02586994,89.39378389
 136,63,5,442,Jhalokathi Paurashava,,,33,22.64297293,90.19550916
-137,63,5,336,Nalchhity Paurashava,,,66,22.63644222,90.28649159
+137,63,5,336,Nalchhity Paurashava,নলছিটি,,66,22.63644222,90.28649159
 138,35,4,232,Harinakundu Paurashava,হরিণাকুন্ডু পৌরসভা,,12,,
 139,35,4,392,Jhenaidah Paurashava,ঝিনাইদহ পৌরসভা,,16,,
 140,35,4,233,Kaliganj Paurashava,কালিগঞ্জ পৌরসভা,,32,,
@@ -178,7 +178,7 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 179,26,1,202,Shibchar Paurashava,শিবচর পৌরসভা,,75,23.34989968,90.15950498
 180,36,4,237,Magura Paurashava,মাগুরা পৌরসভা,,50,23.48524002,89.41379344
 181,27,1,382,Manikganj Paurashava,মানিকগঞ্জ পৌরসভা,,50,23.85777623,90.01013515
-182,27,1,207,Singair Paurashava,,,87,23.81501125,90.13976096
+182,27,1,207,Singair Paurashava,সিংগাইর,,87,23.81501125,90.13976096
 183,37,4,393,Gangni Paurashava,গাংনী পৌরসভা,,22,23.81816063,88.74641158
 184,37,4,394,Meherpur Paurashava,মেহেরপুর পৌরসভা,,33,23.77532843,88.63335248
 185,51,6,289,Baralekha Paurashava,বড়লেখা পৌরসভা,,13,24.70202728,92.18552225
@@ -235,7 +235,7 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 236,12,2,120,Basurhat Paurashava,,,16,22.87426767,91.2783147
 237,12,2,119,Chatkhil Paurashava,চাটখিল পৌরসভা,,50,23.05969191,90.97096726
 238,12,2,118,Choumuhani Paurashava,চৌমুহনী পৌরসভা,,33,22.94444817,91.11455932
-239,12,2,121,Hatiya Paurashava,,,60,22.27611935,91.14162974
+239,12,2,121,Hatiya Paurashava,হাতিয়া,,60,22.27611935,91.14162974
 240,12,2,478,Kabirhat Paurashava,কবিরহাট পৌরসভা,,66,22.83038461,91.20295578
 241,12,2,367,Noakhali Paurashava,নোয়াখালী পৌরসভা,,83,22.8503243,91.09823874
 242,12,2,122,Senbag Paurashava,সেনবাগ পৌরসভা,,75,22.99331387,91.23494045
@@ -260,7 +260,7 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 261,64,5,338,Bhandaria Paurashava,ভাণ্ডারিয়া পৌরসভা,,10,22.47987225,90.06401205
 262,64,5,41,Mathbaria Paurashava,মঠবাড়িয়া পৌরসভা,,25,22.29002136,89.9573361
 263,64,5,341,Pirojpur Paurashava,পিরোজপুর পৌরসভা,,50,22.58127714,89.97840586
-264,64,5,342,Swarupkathi Paurashava,,,75,22.74734736,90.1047891
+264,64,5,342,Swarupkathi Paurashava,স্বরুপকাঠী,,75,22.74734736,90.1047891
 265,31,1,387,Goalanda Paurashava,গোয়ালন্দ পৌরসভা,,22,23.72393993,89.75668791
 266,31,1,388,Pangsha Paurashava,পাংশা পৌরসভা,,33,23.7879078,89.41616667
 267,31,1,218,Rajbari Paurashava,রাজবাড়ি পৌরসভা,,66,23.75975113,89.64856025
@@ -322,5 +322,5 @@ id,district_id,division_id,upazila_id,name_en,name_bn,formed_year,bbs_code,latit
 323,17,1,158,Sakhipur Paurashava,সখিপুর পৌরসভা,,80,24.32205245,90.17330374
 324,17,1,371,Tangail Paurashava,টাঙ্গাইল পৌরসভা,,87,24.24513414,89.91273196
 325,58,7,315,Pirganj Paurashava,পীরগঞ্জ পৌরসভা,,33,25.863001,88.35381823
-326,58,7,316,Ranishankail Paurashava,,,55,25.8942752,88.2590082
+326,58,7,316,Ranishankail Paurashava,রাণীশংকৈল,,55,25.8942752,88.2590082
 327,58,7,438,Thakurgaon Paurashava,ঠাকুরগাঁও পৌরসভা,,66,26.03306719,88.46184556
