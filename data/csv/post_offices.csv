@@ -5831,7 +5831,7 @@ id,division_id,district_id,thana_id,upazila_id,name_bn,name_en,postcode,postcode
 5830,3,13,307,468,কামারপাড়া ইডিবিও,Kamarpara EDBO,5801,997,EDBO,5277,324,Sajahanpur,35,True
 5831,3,13,307,468,,Majhira EDBO,5801,997,EDBO,5274,324,Sajahanpur,35,True
 5832,3,13,307,468,,Nogorhat EDBO,5801,997,EDBO,5278,324,Sajahanpur,35,True
-5833,3,13,307,468,,শাহাজানপুর ইউপিও অফিস বন্ধ,5801,997,,5271,324,Sajahanpur,35,True
+5833,3,13,307,468,,Shahjahanpur UPO,5801,997,,5271,324,Sajahanpur,35,True
 5834,3,13,308,,,Aliyer hat EDBO,5810,1012,EDBO,5247,322,Shibgonj,35,True
 5835,3,13,308,,৩নং আটমূল ইডিবিও,Atmul EDBO,5810,1012,EDBO,5244,322,Shibgonj,35,True
 5836,3,13,308,,,Biharhat EDBO,5810,1012,EDBO,5248,322,Shibgonj,35,True
