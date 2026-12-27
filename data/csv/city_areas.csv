@@ -985,12 +985,12 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 984,8,Shyamali Road No. 4,,,3026258000028408392,23.77794564,90.36378418,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,392,963,3271,1940,1331,0,শেরে বাংলা নগর থানা
 985,8,Shyamalibag,,,3026258000028408400,23.78085302,90.366568,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,400,4383,16636,9081,7554,1,শেরে বাংলা নগর থানা
 986,8,Taltala Govt. Colony,,,3026258000028408408,23.78204683,90.37499092,Ward No. 28,028,Shere Bangla Nagar Thana,80,Kafrul (Part)*,408,408,2452,9233,4647,4586,0,শেরে বাংলা নগর থানা
-987,8,Aziz Mahalla,,,3026255000029487074,23.76782056,90.36179153,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,074,4633,18446,10362,8084,0,মহম্মদপুর থানা
-988,8,Bijlee Mahalla,,,3026255000029487028,23.77020645,90.36088399,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,028,1070,4046,2140,1906,0,মহম্মদপুর থানা
-989,8,Jahuri Mahalla,,,3026255000029487188,23.77189911,90.3623007,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,188,2170,8830,4924,3906,0,মহম্মদপুর থানা
-990,8,Shahjahan Road,,,3026255000029487368,23.76568022,90.36465982,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,368,404,1626,807,819,0,মহম্মদপুর থানা
-991,8,Tajmahal Road,,,3026255000029487388,23.76433882,90.36236224,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,388,4089,16570,9131,7439,0,মহম্মদপুর থানা
-992,8,Tikkapara,,,3026255000029487396,23.76891241,90.35955621,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,396,2109,7898,4496,3402,0,মহম্মদপুর থানা
+987,8,Aziz Mahalla,,,3026255000029487074,23.76782056,90.36179153,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,074,4633,18446,10362,8084,0,মোহাম্মদপুর থানা
+988,8,Bijlee Mahalla,,,3026255000029487028,23.77020645,90.36088399,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,028,1070,4046,2140,1906,0,মোহাম্মদপুর থানা
+989,8,Jahuri Mahalla,,,3026255000029487188,23.77189911,90.3623007,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,188,2170,8830,4924,3906,0,মোহাম্মদপুর থানা
+990,8,Shahjahan Road,,,3026255000029487368,23.76568022,90.36465982,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,368,404,1626,807,819,0,মোহাম্মদপুর থানা
+991,8,Tajmahal Road,,,3026255000029487388,23.76433882,90.36236224,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,388,4089,16570,9131,7439,0,মোহাম্মদপুর থানা
+992,8,Tikkapara,,,3026255000029487396,23.76891241,90.35955621,Ward No. 29,029,Mohammadpur Thana,50,Mohammadpur Residential Area*,487,396,2109,7898,4496,3402,0,মোহাম্মদপুর থানা
 993,8,Adarsha Chhayaneer Housing,,,3026250200030780043,23.77262303,90.35995493,Ward No. 30,030,Adabar Thana,02,Uttar Adabar*,780,043,305,995,570,425,0,আদাবর থানা
 994,8,Alif Housing,,,3026250200030780016,23.77527552,90.35494366,Ward No. 30,030,Adabar Thana,02,Uttar Adabar*,780,016,411,1501,810,691,0,আদাবর থানা
 995,8,Baitul Aman Housing Part,,,3026250200030780028,23.77174008,90.35327219,Ward No. 30,030,Adabar Thana,02,Uttar Adabar*,780,028,8999,33666,17715,15951,0,আদাবর থানা
@@ -1022,78 +1022,78 @@ id,city_corporation_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude,w
 1021,8,Turag Housing,তুরাগ হাউজিং,,3026250200030668408,23.76822525,90.34388852,Ward No. 30,030,Adabar Thana,02,Ramchandrapur*,668,408,1703,5326,2969,2357,0,আদাবর থানা
 1022,8,Unique Housing,,,3026250200030780408,23.77561457,90.35155178,Ward No. 30,030,Adabar Thana,02,Uttar Adabar*,780,408,163,555,361,194,0,আদাবর থানা
 1023,8,Uttar Adabar,উত্তর আদাবর,,3026250200030780416,23.77434349,90.3572044,Ward No. 30,030,Adabar Thana,02,Uttar Adabar*,780,416,3217,11443,6357,5086,0,আদাবর থানা
-1024,8,Asad Avenue,,,3026255000031485064,23.76143503,90.3679901,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,064,325,1234,722,512,0,মহম্মদপুর থানা
-1025,8,Azam Road,,,3026255000031485024,23.76078047,90.36695995,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,024,208,710,388,322,0,মহম্মদপুর থানা
-1026,8,Kazi Nazrul Islam Road,,,3026255000031485208,23.75717666,90.36352102,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,208,1388,4695,2402,2293,0,মহম্মদপুর থানা
-1027,8,Noorjahan Road,,,3026255000031485268,23.76032142,90.36075072,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,268,2867,9845,5344,4501,0,মহম্মদপুর থানা
-1028,8,Razia Sultana Road,,,3026255000031485348,23.76014268,90.36224945,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,348,1078,3802,2074,1728,0,মহম্মদপুর থানা
-1029,8,Saheed Salimullah Road,,,3026255000031485368,23.76097705,90.36287747,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,368,2016,7338,4054,3284,0,মহম্মদপুর থানা
-1030,8,Shahjahan Road,,,3026255000031485376,23.76181042,90.36657158,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,376,561,2027,1061,966,0,মহম্মদপুর থানা
-1031,8,Sher Shah Suri Road,,,3026255000031485384,23.7612723,90.36464786,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,384,2515,9401,5511,3890,0,মহম্মদপুর থানা
-1032,8,Zakir Hossain Road,,,3026255000031485508,23.75824556,90.36645178,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,508,2761,9997,5207,4790,0,মহম্মদপুর থানা
-1033,8,Asad Avenue,,,3026255000032486064,23.75996373,90.3701152,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,064,238,998,479,519,0,মহম্মদপুর থানা
-1034,8,Aurangazeb Road,,,3026255000032486016,23.76336365,90.36868385,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,016,163,765,414,351,0,মহম্মদপুর থানা
-1035,8,Babar Road,,,3026255000032486028,23.77070168,90.36546427,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,028,1377,5248,2714,2534,0,মহম্মদপুর থানা
-1036,8,Gaznabi Road,,,3026255000032486128,23.76770874,90.36736072,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,128,182,774,399,375,0,মহম্মদপুর থানা
-1037,8,Geneva Camp,,,3026255000032486267,23.76820307,90.36530817,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,267,9173,28729,14744,13985,0,মহম্মদপুর থানা
-1038,8,Humayun Road,,,3026255000032486148,23.76895381,90.36750104,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,148,763,2727,1608,1119,0,মহম্মদপুর থানা
-1039,8,Iqbal Road,,,3026255000032486168,23.76183845,90.37011484,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,168,915,3616,1744,1872,0,মহম্মদপুর থানা
-1040,8,Khilzi Road,,,3026255000032486208,23.77275713,90.36611529,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,208,806,3125,1671,1454,0,মহম্মদপুর থানা
-1041,8,Lalmatia Block-A (Bir Uttam Khaled Mosharaf Sarak,,,3026255000032447228,23.75717809,90.37320964,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,228,587,2233,1157,1076,0,মহম্মদপুর থানা
-1042,8,Lalmatia Block-B,লালমাটিয়া ব্লক-বি,,3026255000032447236,23.75719234,90.36968066,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,236,1318,5324,2622,2702,0,মহম্মদপুর থানা
-1043,8,Lalmatia Block-C,লালমাটিয়া ব্লক-সি,,3026255000032447244,23.75523674,90.37065972,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,244,733,3052,1596,1456,0,মহম্মদপুর থানা
-1044,8,Lalmatia Block-D,লালমাটিয়া ব্লক-ডি,,3026255000032447252,23.75370623,90.36801924,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,252,575,2127,1077,1050,0,মহম্মদপুর থানা
-1045,8,Lalmatia Block-E,লালমাটিয়া ব্লক-ই,,3026255000032447260,23.7549841,90.36712718,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,260,588,2350,1155,1195,0,মহম্মদপুর থানা
-1046,8,Lalmatia Block-F,লালমাটিয়া ব্লক-এফ,,3026255000032447268,23.75580662,90.36576441,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,268,659,3540,1894,1646,0,মহম্মদপুর থানা
-1047,8,Lalmatia Block-G,,,3026255000032447276,23.75701754,90.36474553,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,276,199,794,354,440,0,মহম্মদপুর থানা
-1048,8,Lalmatia Colony,লালমাটিয়া কলোনি,,3026255000032447420,23.75868242,90.3719081,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,420,414,1683,842,841,0,মহম্মদপুর থানা
-1049,8,Pisiculture Housing Society,,,3026255000032486555,23.77308222,90.36384452,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,555,710,2803,1705,1097,1,মহম্মদপুর থানা
-1050,8,Residential Model School And College Area,,,3026255000032486348,23.76543689,90.36774223,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,348,147,1114,825,288,1,মহম্মদপুর থানা
-1051,8,Shamoly,,,3026255000032486001,23.77449242,90.36533404,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,001,83,285,196,89,0,মহম্মদপুর থানা
-1052,8,Sir Syed Road,,,3026255000032486368,23.76282932,90.36902994,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,368,480,1980,971,1009,0,মহম্মদপুর থানা
-1053,8,Akkas Real Estate,,,3026255000033673080,23.76563131,90.34565044,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,080,698,2204,1156,1048,0,মহম্মদপুর থানা
-1054,8,Ali Noor Housing,,,3026255000033673058,23.75718675,90.35892033,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,058,725,3346,2152,1194,0,মহম্মদপুর থানা
-1055,8,Aram Model Town,,,3026255000033409016,23.7530124,90.34589232,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,016,98,390,272,118,0,মহম্মদপুর থানা
-1056,8,Banshbari,বাঁশবাড়ি,,3026255000033409028,23.75864765,90.3593688,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,028,982,3601,1961,1640,0,মহম্মদপুর থানা
-1057,8,Basila,,,3026255000033409036,23.74765389,90.34320694,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,036,2109,8220,4223,3997,0,মহম্মদপুর থানা
-1058,8,Basila City Developers,,,3026255000033409044,23.74823667,90.34952269,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,044,1321,5164,2798,2366,0,মহম্মদপুর থানা
-1059,8,Basila Garden City,,,3026255000033409052,23.75217923,90.3380292,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,052,1259,5766,3760,2006,0,মহম্মদপুর থানা
-1060,8,Basila Model Town,,,3026255000033409060,23.74928791,90.34581049,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,060,1351,5485,3098,2387,0,মহম্মদপুর থানা
-1061,8,Chand Udyan,,,3026255000033673048,23.75546637,90.35361612,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,048,7057,26920,15770,11147,3,মহম্মদপুর থানা
-1062,8,Chandrima Housing,চন্দ্রিমা হাউজিং,,3026255000033673123,23.75730485,90.33997604,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,123,2199,7438,4144,3294,0,মহম্মদপুর থানা
-1063,8,Chanmia Housing,,,3026255000033673064,23.75999391,90.35794834,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,064,2434,9106,4558,4548,0,মহম্মদপুর থানা
-1064,8,Dhaka Real Estate,,,3026255000033409673,23.75605294,90.35831815,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,673,444,1573,846,727,0,মহম্মদপুর থানা
-1065,8,Dhaka Udyan,,,3026255000033673068,23.76237796,90.34137771,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,068,9311,32957,18455,14502,0,মহম্মদপুর থানা
-1066,8,Ekata Housing,,,3026255000033673088,23.76591977,90.34354973,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,088,1797,6000,3184,2816,0,মহম্মদপুর থানা
-1067,8,Future Town,,,3026255000033409128,23.75411365,90.34837086,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,128,878,3190,1888,1302,0,মহম্মদপুর থানা
-1068,8,Green City,,,3026255000033673138,23.75512546,90.3345902,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,138,135,392,257,135,0,মহম্মদপুর থানা
-1069,8,Green View Housing,,,3026255000033409148,23.75365798,90.35666108,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,148,1331,5104,2739,2364,1,মহম্মদপুর থানা
+1024,8,Asad Avenue,,,3026255000031485064,23.76143503,90.3679901,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,064,325,1234,722,512,0,মোহাম্মদপুর থানা
+1025,8,Azam Road,,,3026255000031485024,23.76078047,90.36695995,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,024,208,710,388,322,0,মোহাম্মদপুর থানা
+1026,8,Kazi Nazrul Islam Road,,,3026255000031485208,23.75717666,90.36352102,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,208,1388,4695,2402,2293,0,মোহাম্মদপুর থানা
+1027,8,Noorjahan Road,,,3026255000031485268,23.76032142,90.36075072,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,268,2867,9845,5344,4501,0,মোহাম্মদপুর থানা
+1028,8,Razia Sultana Road,,,3026255000031485348,23.76014268,90.36224945,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,348,1078,3802,2074,1728,0,মোহাম্মদপুর থানা
+1029,8,Saheed Salimullah Road,,,3026255000031485368,23.76097705,90.36287747,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,368,2016,7338,4054,3284,0,মোহাম্মদপুর থানা
+1030,8,Shahjahan Road,,,3026255000031485376,23.76181042,90.36657158,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,376,561,2027,1061,966,0,মোহাম্মদপুর থানা
+1031,8,Sher Shah Suri Road,,,3026255000031485384,23.7612723,90.36464786,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,384,2515,9401,5511,3890,0,মোহাম্মদপুর থানা
+1032,8,Zakir Hossain Road,,,3026255000031485508,23.75824556,90.36645178,Ward No. 31,031,Mohammadpur Thana,50,Mohammadpur (Part)*,485,508,2761,9997,5207,4790,0,মোহাম্মদপুর থানা
+1033,8,Asad Avenue,,,3026255000032486064,23.75996373,90.3701152,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,064,238,998,479,519,0,মোহাম্মদপুর থানা
+1034,8,Aurangazeb Road,,,3026255000032486016,23.76336365,90.36868385,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,016,163,765,414,351,0,মোহাম্মদপুর থানা
+1035,8,Babar Road,,,3026255000032486028,23.77070168,90.36546427,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,028,1377,5248,2714,2534,0,মোহাম্মদপুর থানা
+1036,8,Gaznabi Road,,,3026255000032486128,23.76770874,90.36736072,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,128,182,774,399,375,0,মোহাম্মদপুর থানা
+1037,8,Geneva Camp,,,3026255000032486267,23.76820307,90.36530817,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,267,9173,28729,14744,13985,0,মোহাম্মদপুর থানা
+1038,8,Humayun Road,,,3026255000032486148,23.76895381,90.36750104,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,148,763,2727,1608,1119,0,মোহাম্মদপুর থানা
+1039,8,Iqbal Road,,,3026255000032486168,23.76183845,90.37011484,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,168,915,3616,1744,1872,0,মোহাম্মদপুর থানা
+1040,8,Khilzi Road,,,3026255000032486208,23.77275713,90.36611529,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,208,806,3125,1671,1454,0,মোহাম্মদপুর থানা
+1041,8,Lalmatia Block-A (Bir Uttam Khaled Mosharaf Sarak,,,3026255000032447228,23.75717809,90.37320964,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,228,587,2233,1157,1076,0,মোহাম্মদপুর থানা
+1042,8,Lalmatia Block-B,লালমাটিয়া ব্লক-বি,,3026255000032447236,23.75719234,90.36968066,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,236,1318,5324,2622,2702,0,মোহাম্মদপুর থানা
+1043,8,Lalmatia Block-C,লালমাটিয়া ব্লক-সি,,3026255000032447244,23.75523674,90.37065972,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,244,733,3052,1596,1456,0,মোহাম্মদপুর থানা
+1044,8,Lalmatia Block-D,লালমাটিয়া ব্লক-ডি,,3026255000032447252,23.75370623,90.36801924,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,252,575,2127,1077,1050,0,মোহাম্মদপুর থানা
+1045,8,Lalmatia Block-E,লালমাটিয়া ব্লক-ই,,3026255000032447260,23.7549841,90.36712718,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,260,588,2350,1155,1195,0,মোহাম্মদপুর থানা
+1046,8,Lalmatia Block-F,লালমাটিয়া ব্লক-এফ,,3026255000032447268,23.75580662,90.36576441,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,268,659,3540,1894,1646,0,মোহাম্মদপুর থানা
+1047,8,Lalmatia Block-G,,,3026255000032447276,23.75701754,90.36474553,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,276,199,794,354,440,0,মোহাম্মদপুর থানা
+1048,8,Lalmatia Colony,লালমাটিয়া কলোনি,,3026255000032447420,23.75868242,90.3719081,Ward No. 32,032,Mohammadpur Thana,50,Lalmatia R /A*,447,420,414,1683,842,841,0,মোহাম্মদপুর থানা
+1049,8,Pisiculture Housing Society,,,3026255000032486555,23.77308222,90.36384452,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,555,710,2803,1705,1097,1,মোহাম্মদপুর থানা
+1050,8,Residential Model School And College Area,,,3026255000032486348,23.76543689,90.36774223,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,348,147,1114,825,288,1,মোহাম্মদপুর থানা
+1051,8,Shamoly,,,3026255000032486001,23.77449242,90.36533404,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,001,83,285,196,89,0,মোহাম্মদপুর থানা
+1052,8,Sir Syed Road,,,3026255000032486368,23.76282932,90.36902994,Ward No. 32,032,Mohammadpur Thana,50,Mohammadpur (Part)*,486,368,480,1980,971,1009,0,মোহাম্মদপুর থানা
+1053,8,Akkas Real Estate,,,3026255000033673080,23.76563131,90.34565044,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,080,698,2204,1156,1048,0,মোহাম্মদপুর থানা
+1054,8,Ali Noor Housing,,,3026255000033673058,23.75718675,90.35892033,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,058,725,3346,2152,1194,0,মোহাম্মদপুর থানা
+1055,8,Aram Model Town,,,3026255000033409016,23.7530124,90.34589232,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,016,98,390,272,118,0,মোহাম্মদপুর থানা
+1056,8,Banshbari,বাঁশবাড়ি,,3026255000033409028,23.75864765,90.3593688,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,028,982,3601,1961,1640,0,মোহাম্মদপুর থানা
+1057,8,Basila,,,3026255000033409036,23.74765389,90.34320694,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,036,2109,8220,4223,3997,0,মোহাম্মদপুর থানা
+1058,8,Basila City Developers,,,3026255000033409044,23.74823667,90.34952269,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,044,1321,5164,2798,2366,0,মোহাম্মদপুর থানা
+1059,8,Basila Garden City,,,3026255000033409052,23.75217923,90.3380292,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,052,1259,5766,3760,2006,0,মোহাম্মদপুর থানা
+1060,8,Basila Model Town,,,3026255000033409060,23.74928791,90.34581049,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,060,1351,5485,3098,2387,0,মোহাম্মদপুর থানা
+1061,8,Chand Udyan,,,3026255000033673048,23.75546637,90.35361612,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,048,7057,26920,15770,11147,3,মোহাম্মদপুর থানা
+1062,8,Chandrima Housing,চন্দ্রিমা হাউজিং,,3026255000033673123,23.75730485,90.33997604,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,123,2199,7438,4144,3294,0,মোহাম্মদপুর থানা
+1063,8,Chanmia Housing,,,3026255000033673064,23.75999391,90.35794834,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,064,2434,9106,4558,4548,0,মোহাম্মদপুর থানা
+1064,8,Dhaka Real Estate,,,3026255000033409673,23.75605294,90.35831815,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,673,444,1573,846,727,0,মোহাম্মদপুর থানা
+1065,8,Dhaka Udyan,,,3026255000033673068,23.76237796,90.34137771,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,068,9311,32957,18455,14502,0,মোহাম্মদপুর থানা
+1066,8,Ekata Housing,,,3026255000033673088,23.76591977,90.34354973,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,088,1797,6000,3184,2816,0,মোহাম্মদপুর থানা
+1067,8,Future Town,,,3026255000033409128,23.75411365,90.34837086,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,128,878,3190,1888,1302,0,মোহাম্মদপুর থানা
+1068,8,Green City,,,3026255000033673138,23.75512546,90.3345902,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,138,135,392,257,135,0,মোহাম্মদপুর থানা
+1069,8,Green View Housing,,,3026255000033409148,23.75365798,90.35666108,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,148,1331,5104,2739,2364,1,মোহাম্মদপুর থানা
 1070,8,Japan Garden City,,,3026250200033038188,23.76443654,90.35793141,Ward No. 33 (Part),033,Adabar Thana,02,Adabachak*,038,188,1433,5889,2741,3148,0,আদাবর থানা
-1071,8,Kaderabad Housing,,,3026255000033409228,23.7494034,90.35634511,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,228,2782,9769,5508,4261,0,মহম্মদপুর থানা
-1072,8,Latif Real Estate,,,3026255000033409248,23.75620249,90.35925769,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,248,446,1623,858,765,0,মহম্মদপুর থানা
-1073,8,Metro Housing,,,3026255000033673489,23.74517116,90.35322309,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,489,1965,6932,3963,2969,0,মহম্মদপুর থানা
-1074,8,Mohammadpur Housing Ltd.,,,3026255000033673248,23.76052629,90.35474282,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,248,6261,24770,13834,10936,0,মহম্মদপুর থানা
+1071,8,Kaderabad Housing,,,3026255000033409228,23.7494034,90.35634511,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,228,2782,9769,5508,4261,0,মোহাম্মদপুর থানা
+1072,8,Latif Real Estate,,,3026255000033409248,23.75620249,90.35925769,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,248,446,1623,858,765,0,মোহাম্মদপুর থানা
+1073,8,Metro Housing,,,3026255000033673489,23.74517116,90.35322309,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,489,1965,6932,3963,2969,0,মোহাম্মদপুর থানা
+1074,8,Mohammadpur Housing Ltd.,,,3026255000033673248,23.76052629,90.35474282,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,248,6261,24770,13834,10936,0,মোহাম্মদপুর থানা
 1075,8,Mohammadpur Housing Society,,,3026250200033673256,23.76309305,90.35578516,Ward No. 33 (Part),033,Adabar Thana,02,Ramchandrapur*,673,256,3186,12087,6347,5740,0,আদাবর থানা
-1076,8,Nabinagar Housing,নবীনগর হাউজিং,,3026255000033673268,23.75996415,90.34727734,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,268,6431,22545,12388,10154,3,মহম্মদপুর থানা
-1077,8,Naboday Housing Block-C,,,3026255000033673276,23.76215333,90.35168714,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,276,739,2779,1478,1301,0,মহম্মদপুর থানা
-1078,8,Priti College And Graphic Arts Institute,,,3026255000033409618,23.75398418,90.36432547,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,618,80,283,184,99,0,মহম্মদপুর থানা
-1079,8,Purba Katasur,,,3026255000033409231,23.75457916,90.3618253,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,231,3480,13090,7294,5796,0,মহম্মদপুর থানা
-1080,8,Saikat Housing,,,3026255000033409388,23.75516046,90.35899388,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,388,731,2708,1562,1146,0,মহম্মদপুর থানা
-1081,8,Samrat Real Estate,,,3026255000033409396,23.75582447,90.35953912,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,396,603,2102,1149,953,0,মহম্মদপুর থানা
-1082,8,Satmasjid Grihanirman Samabay Samiti,,,3026255000033409404,23.75745238,90.35069876,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,404,4001,14926,8187,6739,0,মহম্মদপুর থানা
-1083,8,Shahjalal Housing,,,3026255000033409412,23.75149924,90.35318161,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,412,410,2472,1674,798,0,মহম্মদপুর থানা
-1084,8,Swapnadhara Housing,,,3026255000033409428,23.75259809,90.35144907,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,428,1525,7090,4403,2687,0,মহম্মদপুর থানা
-1085,8,Swapnaneer Housing,,,3026255000033409436,23.75766062,90.3564612,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,436,461,1673,938,735,0,মহম্মদপুর থানা
-1086,8,Washpur,,,3026255000033409508,23.74320064,90.34792721,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,508,585,2087,1097,990,0,মহম্মদপুর থানা
-1087,8,West Dhanmondi,পশ্চিম ধানমন্ডি,,3026255000033673859,23.74267041,90.35009796,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,859,1896,7177,3836,3341,0,মহম্মদপুর থানা
-1088,8,Bari Khali,বড়ি খালী,,3026255000034713029,23.74289735,90.35589293,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,029,3262,11003,6125,4876,2,মহম্মদপুর থানা
-1089,8,Jafarabad,জাফরাবাদ,,3026255000034712188,23.74762059,90.361515,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,188,10406,37041,20292,16747,2,মহম্মদপুর থানা
+1076,8,Nabinagar Housing,নবীনগর হাউজিং,,3026255000033673268,23.75996415,90.34727734,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,268,6431,22545,12388,10154,3,মোহাম্মদপুর থানা
+1077,8,Naboday Housing Block-C,,,3026255000033673276,23.76215333,90.35168714,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,276,739,2779,1478,1301,0,মোহাম্মদপুর থানা
+1078,8,Priti College And Graphic Arts Institute,,,3026255000033409618,23.75398418,90.36432547,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,618,80,283,184,99,0,মোহাম্মদপুর থানা
+1079,8,Purba Katasur,,,3026255000033409231,23.75457916,90.3618253,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,231,3480,13090,7294,5796,0,মোহাম্মদপুর থানা
+1080,8,Saikat Housing,,,3026255000033409388,23.75516046,90.35899388,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,388,731,2708,1562,1146,0,মোহাম্মদপুর থানা
+1081,8,Samrat Real Estate,,,3026255000033409396,23.75582447,90.35953912,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,396,603,2102,1149,953,0,মোহাম্মদপুর থানা
+1082,8,Satmasjid Grihanirman Samabay Samiti,,,3026255000033409404,23.75745238,90.35069876,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,404,4001,14926,8187,6739,0,মোহাম্মদপুর থানা
+1083,8,Shahjalal Housing,,,3026255000033409412,23.75149924,90.35318161,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,412,410,2472,1674,798,0,মোহাম্মদপুর থানা
+1084,8,Swapnadhara Housing,,,3026255000033409428,23.75259809,90.35144907,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,428,1525,7090,4403,2687,0,মোহাম্মদপুর থানা
+1085,8,Swapnaneer Housing,,,3026255000033409436,23.75766062,90.3564612,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,436,461,1673,938,735,0,মোহাম্মদপুর থানা
+1086,8,Washpur,,,3026255000033409508,23.74320064,90.34792721,Ward No. 33 (Part),033,Mohammadpur Thana,50,Katasur*,409,508,585,2087,1097,990,0,মোহাম্মদপুর থানা
+1087,8,West Dhanmondi,পশ্চিম ধানমন্ডি,,3026255000033673859,23.74267041,90.35009796,Ward No. 33 (Part),033,Mohammadpur Thana,50,Ramchandrapur*,673,859,1896,7177,3836,3341,0,মোহাম্মদপুর থানা
+1088,8,Bari Khali,বড়ি খালী,,3026255000034713029,23.74289735,90.35589293,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,029,3262,11003,6125,4876,2,মোহাম্মদপুর থানা
+1089,8,Jafarabad,জাফরাবাদ,,3026255000034712188,23.74762059,90.361515,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,188,10406,37041,20292,16747,2,মোহাম্মদপুর থানা
 1090,8,Madhubazar,,,3026251600034712248,23.74707837,90.36713612,Ward No. 34 (Part),034,Dhanmondi Thana,16,Sarai Jafarabad (Part)*,712,248,2856,10194,5765,4428,1,ধানমন্ডি থানা
-1091,8,Pashchim Jafarabad,পশ্চিম জাফরাবাদ,,3026255000034712316,23.75025884,90.36005565,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,316,6026,21066,11671,9394,1,মহম্মদপুর থানা
-1092,8,Purba Jafarabad,পূর্ব জাফরাবাদ,,3026255000034712324,23.74971207,90.36414532,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,324,1658,6272,3336,2936,0,মহম্মদপুর থানা
-1093,8,Purba Rayerbazar,,,3026255000034713308,23.7452556,90.3660698,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,308,1584,5754,2987,2767,0,মহম্মদপুর থানা
+1091,8,Pashchim Jafarabad,পশ্চিম জাফরাবাদ,,3026255000034712316,23.75025884,90.36005565,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,316,6026,21066,11671,9394,1,মোহাম্মদপুর থানা
+1092,8,Purba Jafarabad,পূর্ব জাফরাবাদ,,3026255000034712324,23.74971207,90.36414532,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sarai Jafarabad (Part)*,712,324,1658,6272,3336,2936,0,মোহাম্মদপুর থানা
+1093,8,Purba Rayerbazar,,,3026255000034713308,23.7452556,90.3660698,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,308,1584,5754,2987,2767,0,মোহাম্মদপুর থানা
 1094,8,Shankar,,,3026251600034712368,23.75048165,90.36555953,Ward No. 34 (Part),034,Dhanmondi Thana,16,Sarai Jafarabad (Part)*,712,368,4557,16596,9238,7358,0,ধানমন্ডি থানা
-1095,8,Sultanganj,সুলতানগঞ্জ,,3026255000034713376,23.7451338,90.36311467,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,376,5099,18039,9855,8180,4,মহম্মদপুর থানা
+1095,8,Sultanganj,সুলতানগঞ্জ,,3026255000034713376,23.7451338,90.36311467,Ward No. 34 (Part),034,Mohammadpur Thana,50,Sultanganj*,713,376,5099,18039,9855,8180,4,মোহাম্মদপুর থানা
 1096,8,Aambagan,,,3026256600035076039,23.75803444,90.40764517,Ward No. 35,035,Ramna Thana,66,Bara Magbazar*,076,039,1621,5980,3177,2803,0,রমনা থানা
 1097,8,Banglamotor (Part),,,3026256600035076028,23.74877856,90.39586969,Ward No. 35,035,Ramna Thana,66,Bara Magbazar*,076,028,1842,6465,3842,2623,0,রমনা থানা
 1098,8,Bara Magbazar,বারা মগবাজার,,3026256600035076036,23.75224908,90.40423793,Ward No. 35,035,Ramna Thana,66,Bara Magbazar*,076,036,4105,14106,8021,6070,15,রমনা থানা
