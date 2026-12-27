@@ -68,42 +68,65 @@ const TABLES={
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
+// Bengali spelling-variant folding for search (Jumman, 2026-12-27):
+// searching পুথাই must find পূথাই. Fold term and haystack alike:
+// উ/ূ, ই/ী, ণ/ন, শ/ষ/স, ড়/ঢ়/র, য়/য, chandrabindu optional.
+// Exact (unfolded) matches keep their scores and always rank first;
+// folded-only matches score +5. Folded matching needs a >=3-char term
+// so 1-2 letter queries do not flood with variant hits.
+function foldBn(s){return String(s||'')
+ .replace(/ড়/g,'র').replace(/ঢ়/g,'র').replace(/য়/g,'য')
+ .replace(/ঊ/g,'উ').replace(/ূ/g,'ু')
+ .replace(/ঈ/g,'ই').replace(/ী/g,'ি')
+ .replace(/ণ/g,'ন').replace(/[শষ]/g,'স')
+ .replace(/[\u0981\u200c\u200d]/g,'');}
+const foldTerm=term=>{const f=foldBn(term);return f.length>=3?f:null;};
 const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text'];
 const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',thana_id:'thanas',union_id:'unions'};
 let parentNames=null;
 function ensureParentNames(){
- if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en)];}}
+ if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en),foldBn(norm(r.name_bn)),foldBn(norm(r.name_en))];}}
 }
-function parentScore(row,term){
+function parentScore(row,term,ft){
  ensureParentNames();
  let best=null;
  for(const f of Object.keys(PARENT_TABLES)){
    const names=row[f]!=null&&parentNames[f][row[f]]; if(!names)continue;
-   for(const v of names){ if(v&&v.includes(term)){const sc=v===term?3:4; if(best===null||sc<best)best=sc;} }
+   for(let i=0;i<2;i++){ const v=names[i];
+     if(v&&v.includes(term)){const sc=v===term?3:4; if(best===null||sc<best)best=sc;}
+     else if(ft&&names[i+2]&&names[i+2].includes(ft)){const sc=names[i+2]===ft?8:9; if(best===null||sc<best)best=sc;}
+   }
  }
  return best;
 }
 const normCache=new WeakMap();
-function score(row,term){
+function score(row,term,ft){
  let best=null;
  let entry=normCache.get(row);
  if(!entry){
    const vals=SEARCH_FIELDS.map(f=>norm(row[f]));
+   const fvals=vals.map(foldBn);
    // Joined haystack (own fields + parent names) for one includes() reject:
    // most rows don't match, so avoid 10 field checks + parent lookups per row.
    ensureParentNames();
-   const pn=[];for(const f of Object.keys(PARENT_TABLES)){const n=row[f]!=null&&parentNames[f][row[f]];if(n)pn.push(n[0],n[1]);}
-   entry={vals,joined:vals.concat(pn).join('\n')};normCache.set(row,entry);
+   const pn=[],fpn=[];for(const f of Object.keys(PARENT_TABLES)){const n=row[f]!=null&&parentNames[f][row[f]];if(n){pn.push(n[0],n[1]);fpn.push(n[2],n[3]);}}
+   entry={vals,fvals,joined:vals.concat(pn).join('\n'),fjoined:fvals.concat(fpn).join('\n')};normCache.set(row,entry);
  }
- if(!term.includes('\n')&&!entry.joined.includes(term))return null;
+ if(!term.includes('\n')&&!entry.joined.includes(term)&&!(ft&&entry.fjoined.includes(ft)))return null;
  const vals=entry.vals;
  for(let i=0;i<SEARCH_FIELDS.length;i++){
-   const f=SEARCH_FIELDS[i],v=vals[i]; if(!v||!v.includes(term))continue;
+   const f=SEARCH_FIELDS[i],v=vals[i]; if(!v)continue;
    const name=(f==='name_bn'||f==='name_en');
-   const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
-   if(best===null||s<best)best=s;
+   if(v.includes(term)){
+     const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
+     if(best===null||s<best)best=s;
+   }else if(ft&&entry.fvals[i].includes(ft)){
+     const fv=entry.fvals[i];
+     const s=(fv===ft?0:fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+     if(best===null||s<best)best=s;
+   }
  }
- const ps=parentScore(row,term);
+ const ps=parentScore(row,term,ft);
  return best===null?ps:(ps===null?best:Math.min(best,ps));
 }
 function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
@@ -388,10 +411,11 @@ module.exports=async(req,res)=>{
  if(parts[0]==='search'){
    const term=norm(q.q);
    if(!term)return send(res,400,{error:'q parameter required'});
+   const ft=foldTerm(term);
    const scored=[];
    for(const [table,cfg] of Object.entries(TABLES)){
      for(const row of load(cfg.file)){
-       const s=score(row,term);
+       const s=score(row,term,ft);
        if(s!==null)scored.push({s,table,row,len:nameLen(row)});
      }
    }
@@ -426,8 +450,8 @@ module.exports=async(req,res)=>{
    if(q[f]!==undefined)filtered=filtered.filter(r=>Array.isArray(r[f])?r[f].map(String).includes(String(q[f])):String(r[f])===String(q[f]));
  }
  if(q.q){
-   const term=norm(q.q);
-   filtered=filtered.map(r=>({s:score(r,term),r})).filter(x=>x.s!==null)
+   const term=norm(q.q),ft=foldTerm(term);
+   filtered=filtered.map(r=>({s:score(r,term,ft),r})).filter(x=>x.s!==null)
      .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
  filtered=sortRows(parts[0],filtered,q);

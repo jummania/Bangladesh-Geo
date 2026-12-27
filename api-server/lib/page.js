@@ -1042,12 +1042,33 @@ function pageSearchHtml(action,hidden,term,placeholder){
   +`<input type="search" name="q" value="${esc(term||'')}" placeholder="${esc(placeholder)}" aria-label="${L('সব টেবিলে খুঁজুন','Search all tables')}">`
   +`<button type="submit">${L('খুঁজুন','Search')}</button></form></div>`;
 }
+// Bengali spelling-variant folding for search (Jumman, 2026-12-27):
+// searching পুথাই must find পূথাই. Fold term and haystack alike:
+// উ/ূ, ই/ী, ণ/ন, শ/ষ/স, ড়/ঢ়/র, য়/য, chandrabindu optional.
+// Exact (unfolded) matches always rank first; folded-only matches
+// score +5 (search page) / come after exact rows (list filter).
+// Folded matching needs a >=3-char term so short queries don't flood.
+// Mirrors lib/handler.js — keep the two in sync.
+function foldBn(s){return String(s||'')
+ .replace(/ড়/g,'র').replace(/ঢ়/g,'র').replace(/য়/g,'য')
+ .replace(/ঊ/g,'উ').replace(/ূ/g,'ু')
+ .replace(/ঈ/g,'ই').replace(/ী/g,'ি')
+ .replace(/ণ/g,'ন').replace(/[শষ]/g,'স')
+ .replace(/[\u0981\u200c\u200d]/g,'');}
+const foldTerm=term=>{const f=foldBn(term);return f.length>=3?f:null;};
 const qFilter=(rows,term)=>{
  if(!term)return rows;
  const nt=String(term).normalize('NFC').trim().toLowerCase();
- return rows.filter(r=>(nt.includes('\n')||normEntry(r).joined.includes(nt))
-  &&['name_bn','name_en','postcode','mauza_en','ward','location_text']
-  .some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)));
+ const ft=foldTerm(nt);
+ const fields=['name_bn','name_en','postcode','mauza_en','ward','location_text'];
+ const exact=[],folded=[];
+ for(const r of rows){
+   const e=normEntry(r);
+   if(!nt.includes('\n')&&!e.joined.includes(nt)&&!(ft&&e.fjoined.includes(ft)))continue;
+   if(fields.some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)))exact.push(r);
+   else if(ft&&fields.some(f=>foldBn(String(r[f]||'').normalize('NFC').toLowerCase()).includes(ft)))folded.push(r);
+ }
+ return exact.concat(folded);
 };
 function itemListLd(table,rows,total,name,pg){
  const slice=pg?rows.slice(pg.offset,pg.offset+pg.perPage):rows.slice(0,60);
@@ -1159,7 +1180,8 @@ const SEARCH_FIELDS=['name_bn','name_en','thana_bn','thana_en','postcode','mauza
 function normEntry(row){
  let e=normCache.get(row);
  if(!e){const vals=SEARCH_FIELDS.map(f=>String(row[f]||'').normalize('NFC').trim().toLowerCase());
-   e={vals,joined:vals.join('\n')};normCache.set(row,e);}
+   const fvals=vals.map(foldBn);
+   e={vals,fvals,joined:vals.join('\n'),fjoined:fvals.join('\n')};normCache.set(row,e);}
  return e;
 }
 module.exports=async(req,res)=>{
@@ -1197,22 +1219,29 @@ module.exports=async(req,res)=>{
       +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('সব টেবিলে খুঁজুন…','Search all tables…'));
     if(term){
       const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
-      const nt=norm(term);const scored=[];
+      const nt=norm(term),ft=foldTerm(nt);const scored=[];
       for(const [table,cfg] of Object.entries(TABLES)){
         for(const row of load(cfg.file)){
           const entry=normEntry(row);
-          if(!nt.includes('\n')&&!entry.joined.includes(nt))continue;
+          if(!nt.includes('\n')&&!entry.joined.includes(nt)&&!(ft&&entry.fjoined.includes(ft)))continue;
           let best=null;
           for(let i=0;i<SEARCH_FIELDS.length;i++){
-            const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v||!v.includes(nt))continue;
+            const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v)continue;
             const name=(f==='name_bn'||f==='name_en');
-            const sc=v===nt?0:v.startsWith(nt)?(name?1:3):(name?2:4);
-            if(best===null||sc<best)best=sc;
+            if(v.includes(nt)){
+              const sc=v===nt?0:v.startsWith(nt)?(name?1:3):(name?2:4);
+              if(best===null||sc<best)best=sc;
+            }else if(ft&&entry.fvals[i].includes(ft)){
+              const fv=entry.fvals[i];
+              const sc=(fv===ft?0:fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+              if(best===null||sc<best)best=sc;
+            }
           }
-          if(best!==null)scored.push({s:best,table,row});
+          if(best!==null)scored.push({s:best,table,row,
+            len:Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999)});
         }
       }
-      scored.sort((a,b)=>a.s-b.s);
+      scored.sort((a,b)=>a.s-b.s||a.len-b.len);
       const groups={};for(const x of scored)(groups[x.table]=groups[x.table]||[]).push(x.row);
       const sortParams={q:term,...(isEn()?{lang:'en'}:{}),...(q.perPage?{perPage:q.perPage}:{})};
       for(const t of Object.keys(groups)){

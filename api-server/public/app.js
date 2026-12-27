@@ -714,6 +714,10 @@ $("drawerBackdrop").onclick = closeDrawer;
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
 
 /* ---------- search ---------- */
+// Bengali spelling variants (পুথাই -> পূথাই: উ/ূ, ই/ী, ণ/ন, শ/ষ/স,
+// ড়/র, য়/য, chandrabindu optional) are folded server-side in
+// lib/handler.js + lib/page.js, exact matches first. The client must
+// send the ORIGINAL term — folding here would lose exact-first ranking.
 async function doSearch(q, preservePage=false) {
   q = q.trim(); if (!q) return; currentSearch=q; $("searchInput").value=q; routeTable=null; routeId=null; routeParams={}; if(!preservePage){routePage=1;routePerPage=PAGE;} syncURL();
   const sec = $("searchSection");
