@@ -5580,11 +5580,6 @@
   "district_id": 2
  },
  {
-  "id": 1118,
-  "river_id": 922,
-  "district_id": 43
- },
- {
   "id": 1119,
   "river_id": 923,
   "district_id": 2
@@ -8538,5 +8533,40 @@
   "id": 1709,
   "river_id": 1415,
   "district_id": 4
+ },
+ {
+  "id": 1710,
+  "river_id": 469,
+  "district_id": 64
+ },
+ {
+  "id": 1711,
+  "river_id": 895,
+  "district_id": 26
+ },
+ {
+  "id": 1712,
+  "river_id": 895,
+  "district_id": 32
+ },
+ {
+  "id": 1713,
+  "river_id": 1300,
+  "district_id": 60
+ },
+ {
+  "id": 1714,
+  "river_id": 66,
+  "district_id": 5
+ },
+ {
+  "id": 1715,
+  "river_id": 66,
+  "district_id": 34
+ },
+ {
+  "id": 1716,
+  "river_id": 922,
+  "district_id": 2
  }
 ]

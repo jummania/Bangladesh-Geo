@@ -9199,7 +9199,7 @@
   ],
   "division_id": 1,
   "district_id": 29,
-  "upazila_id": null,
+  "upazila_id": 385,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -9212,7 +9212,7 @@
   "description": "আদমজী জুট মিলস পুকুরপাড় বধ্যভূমি আদমজী জুট মিলস পুকুরপাড় বধ্যভূমি (নারায়ণগঞ্জ) নারায়ণগঞ্জ জেলার সিদ্ধিরগঞ্জ এলাকায় অবস্থিত। এখানকার মিলে অবস্থিত ক্যাম্পের পাকসেনারা নরসিংদী, আড়াইহাজার, বরপা, তারাবাে, কাঁচপুর ও গুদারাঘাট থেকে মুক্তিযােদ্ধা সন্দেহে, কখনাে বা যাত্রীবাহী বাস থামিয়ে যুবকদের ধরে ২নং মিলের পাটগুদামের ক্যান্টিনের দক্ষিণ পাশে পুকুরপাড়ে নিয়ে আসত। এখানকার ক্যান্টিনের বিপরীত পাশে পুকুর-সংলগ্ন একটি গভীর নর্দমা […]",
   "source_url": "https://songramernotebook.com/archives/496820",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -9220,7 +9220,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 75,
   "city_area_id": null
  },
  {
@@ -9628,7 +9628,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": null,
+  "upazila_id": 307,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -9641,7 +9641,7 @@
   "description": "কালিগঞ্জ ব্যারেজ গণহত্যা ও বধ্যভূমি, নীলফামারী নীলফামারীর জলঢাকায় কালিগঞ্জ ব্যারেজে পাকিস্তানিদের একটি শক্ত অবস্থান ছিল। পাকিস্তানিরা এই ব্যারেজের নিয়ন্ত্রণ ৮ এপ্রিলের মধ্যে নিয়ে নেয়। ব্যারেজ দখলের আগে সেখানে মুক্তিযোদ্ধাদের সাথে প্রবল লড়াই হয়। পাকিস্তানিদের ভারী অস্ত্রের কাছে মুক্তিযোদ্ধারা সীমিত অস্ত্রের ক্ষয় করা যুক্তিসঙ্গত মনে না করে কৌশলে ডিফেন্স প্রত্যাহার করে পরবর্তী ব্যাপক প্রস্তুতির জন্য পাটগ্রাম […]",
   "source_url": "https://songramernotebook.com/archives/488500",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -12849,7 +12849,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 3,
   "latitude": null,
   "longitude": null,
   "location_text": "রাজশাহী",
@@ -12859,7 +12859,7 @@
   "description": "রাজশাহী শহর বধ্যভূমি, রাজশাহী রাজশাহী মহানগরীর প্রাণকেন্দ্রে রয়েছে একটি বধ্যভূমি। বোয়ালিয়া থানার ২৫ গজ পূর্বে ঠিকাদার মুসলিম শাহ্-এর দ্বিতল বাড়ির পেছনে এই বধ্যভূমিটির অবস্থান। এই বধ্যভূমি পাকবাহিনীর প্রত্যক্ষ সহযোগী আলবদর ও রাজাকারদের সৃষ্টি। অসংখ্য মা-বোন ও গৃহবধূকে আলবদররা ধর্ষণ করে এই ক্যাম্পে। নির্যাতন ও ধর্ষণের পর ক্যাম্পের পেছনে দেয়াল ঘেরা জঙ্গলে হত্যা করে মাটিচাপা দিয়ে […]",
   "source_url": "https://songramernotebook.com/archives/485505",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -12867,7 +12867,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 279,
   "city_area_id": null
  },
  {
@@ -13248,7 +13248,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -13258,7 +13258,7 @@
   "description": "মোহাম্মদপুর থানার উত্তর সীমান্ত বধ্যভূমি ও গণকবর, ঢাকা এখানে ৫টি গণকবরের সন্ধান পাওয়া গেছে। এগুলোতে রয়েছে শত শত নরকঙ্কাল। হানাদার পাকবাহিনী ও তাদের এদেশীয় সহযোগী রাজাকার- আলবদররা নারী-পুরুষ-শিশু নির্বিশেষে নিরীহ বাঙালিদের এখানে হত্যার পর মাটিচাপা দিত। প্রাপ্ত বেশ কয়েকটি কঙ্কালের খুলিতে লম্বা চুল ও চুড়ি দেখে বোঝা যায় এগুলো নারীদের দেহাবশেষ। উল্লেখ্য, স্থানীয় অধিবাসীদের বক্তব্য […]",
   "source_url": "https://songramernotebook.com/archives/485439",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -13266,7 +13266,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 33,
   "city_area_id": null
  },
  {
@@ -13347,7 +13347,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -13357,7 +13357,7 @@
   "description": "মুসলিম বাজার বধ্যভূমি, ঢাকা গোটা মিরপুরে বধ্যভূমিগুলোর কথা মানুষ জানলেও ‘মুসলিম বাজার বধ্যভূমি’র কথা কেউ জানত না। ‘মুসলিম বাজার বধ্যভূমি’ ঢাকার মিরপুর ১২ নম্বর সেকশনের নূরী মসজিদ সংলগ্ন ফাঁকা জায়গায়। নতুন পিলার তৈরির সময় মাটির নিচে একটি পরিত্যক্ত কুয়ার সন্ধান পান নির্মাণ শ্রমিকরা। কুয়ার মুখটি কংক্রিটের স্লাব দিয়ে ঢাকা ছিল। নির্মাণ শ্রমিকরা স্লাবের অংশবিশেষ ভেঙে […]",
   "source_url": "https://songramernotebook.com/archives/485420",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -13365,7 +13365,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 26,
   "city_area_id": null
  },
  {
@@ -14298,7 +14298,7 @@
   ],
   "division_id": 6,
   "district_id": 6,
-  "upazila_id": null,
+  "upazila_id": 6,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -14311,7 +14311,7 @@
   "description": "বুরুঙ্গা উচ্চ বিদ্যালয় গণহত্যা ও গণকবর, সিলেট ২৫ মে বিকেলে সিলেটের বালাগঞ্জে এসে খানসেনারা ঘোষণা করে, পরদিন সকালে বুরুঙ্গা উচ্চবিদ্যালয়ে একটি সভা করে নির্বিঘ্নে চলাফেরার সুবিধার্থে সবাইকে পরিচয়পত্র দেয়া হবে। আশপাশের প্রতিটি গ্রামের পুরুষরা যেন অবশ্যই সে সময় উপস্থিত থাকেন। এ নির্দেশ শুনে অনেকে আশ্বস্ত হলেও কারো কারো মনে সন্দেহ দানা বেঁধে ওঠে। পরের দিন […]",
   "source_url": "https://songramernotebook.com/archives/485238",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -14698,7 +14698,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -14708,7 +14708,7 @@
   "description": "বাংলা কলেজ আমবাগান বধ্যভূমি, ঢাকা রাজধানী ঢাকার মিরপুরে অবস্থিত সরকারি বাংলা কলেজে পুরো একাত্তর জুড়েই চলেছে নারকীয় হত্যাকাণ্ড। টিচার্স কমনরুমের দক্ষিণে দুটি কুয়া ছিল, অধ্যাপকের বাসভবনের গেটের সামনে এবং একটি কুয়ার একাত্তরে ভর্তি ছিল শহীদদের লাশে। অধ্যক্ষের বাসভবনের পেছনে যে আমবাগানটি ছিল (এখন মাত্র কয়েকটি আমগাছ রয়েছে) সেখানে হত্যা করা হয়েছিল ব্যাপক সংখ্যক বাঙালিকে। ছাত্রাবাসের […]",
   "source_url": "https://songramernotebook.com/archives/485174",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -14716,7 +14716,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 26,
   "city_area_id": null
  },
  {
@@ -15989,7 +15989,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -15999,7 +15999,7 @@
   "description": "পানির ট্যাঙ্ক বধ্যভূমি, ঢাকা অসংখ্য নিরীহ মানুষকে জবাই করে হত্যা করা হয়েছে ঢাকার মিরপুরে। মিরপুরের তৎকালীন পানির ট্যাঙ্কের আশপাশের বিভিন্ন ডোবায় এদের মৃতদেহ ফেলে দেয়া হতো। এ অঞ্চলে এ সময় অনেক কুয়ো ছিল। অনেকের দেহ টুকরো টুকরো করে ঐ সমস্ত কুয়োয় ফেলে দেয়া হয়। [৩৪] ডা. এম.এ. হাসান সূত্র: মুক্তিযুদ্ধ কোষ (দ্বিতীয় খণ্ড) – মুনতাসীর […]",
   "source_url": "https://songramernotebook.com/archives/485039",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -16007,7 +16007,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 26,
   "city_area_id": null
  },
  {
@@ -16019,9 +16019,9 @@
   ],
   "division_id": 4,
   "district_id": 38,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
+  "upazila_id": 397,
+  "union_id": 2864,
+  "village_id": 57273,
   "city_corporation_id": null,
   "latitude": null,
   "longitude": null,
@@ -16032,7 +16032,7 @@
   "description": "পানি উন্নয়ন বোর্ড গণকবর, নড়াইল নড়াইল জেলার তুলারামপুর গ্রামটি ছিল তৎকালীন নড়াইল মহকুমার প্রবেশদ্বার। তাই মুক্তিবাহিনীর সদস্যরা এখানে অবস্থান করে বিভিন্ন অপারেশনের পরিকল্পনা করত। এবং ঐ গ্রামের বাসিন্দারাও মুক্তিযোদ্ধাদের বিভিন্নভাবে সাহায্য সহযোগিতা করত তেমনি একটি পরিবার ছিল তরফদার পরিবার। এই পরিবারের সদস্যরা শুধু মুক্তিযোদ্ধাদের আশ্রয়ই দেয়নি তারাও যুদ্ধে অংশ নিয়েছিল। এই খবর স্থানীয় পিস কমিটির […]",
   "source_url": "https://songramernotebook.com/archives/484975",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "village",
   "sources": [
    "songramernotebook"
   ],
@@ -16620,7 +16620,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 2,
   "latitude": null,
   "longitude": null,
   "location_text": "খুলনা",
@@ -16630,7 +16630,7 @@
   "description": "নিউজপ্রিন্ট মিল বধ্যভূমি, খুলনা খুলনার খালিশপুরে অবস্থিত নিউজপ্রিন্ট মিল পাকসেনা ও বিহারিদের আর একটি বধ্যভূমি। ২৮ মার্চের মধ্যে এ মিলের সিংহভাগ শ্রমিক-কর্মচারী খুলনা শহর ত্যাগ করে চলে যায়। খুলনা বেতারে শহরে স্বাভাবিক অবস্থা ফিরে আসার খবর প্রচারের পাশাপাশি নির্ধারিত সময়ের মধ্যে সকলকে কাজে যোগদানের আহ্বান জানালে অন্যান্য মিলের ন্যায় এ মিলের শ্রমিক-কর্মচারীরাও পর্যায়ক্রমে আসতে শুরু […]",
   "source_url": "https://songramernotebook.com/archives/484915",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -16638,7 +16638,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 365,
   "city_area_id": null
  },
  {
@@ -18634,7 +18634,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -18644,7 +18644,7 @@
   "description": "গোলারটেক বধ্যভূমি, ঢাকা রাজধানী ঢাকার মিরপুরে অবস্থিত শহীদ বুদ্ধিজীবী স্মৃতিসৌধের ঠিক পেছনের এলাকাটির নাম গোলারটেক। শহীদ বুদ্ধিজীবী স্মৃতিসৌধের ঠিক উত্তর দিকে যে গণকবরটি রয়েছে সেখানে ১৮টি শহীদের লাশ একসাথে কবর দেয়া হয় এবং স্মৃতিসৌধের জায়গাটি আব্দুল মান্নান খান সাহেবের পুরানো বাড়ি হিসেবে পরিচিত। ‘৭১-এ যেখানে ছিল শত শত শহীদের লাশের স্তূপ। শহীদ বুদ্ধিজীবী স্মৃতিসৌধের পশ্চিমে […]",
   "source_url": "https://songramernotebook.com/archives/484495",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -18652,7 +18652,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 26,
   "city_area_id": null
  },
  {
@@ -19887,7 +19887,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -19897,7 +19897,7 @@
   "description": "কালাপানি বধ্যভূমি, ঢাকা ঢাকার মিরপুর ১২নং সেকশনের সিরামিক ফ্যাক্টরের পাশ দিয়ে বর্তমানে সাগুফতা হাউজিং যেতে যে সড়কটি ব্যবহার করা হয় তারই মাঝামাঝি বঙ্গবন্ধু কলেজের পূর্বপাশে ‘কালাপানি বধ্যভূমি’ অবস্থিত। যা বর্তমানে শহীদবাগ নামে পরিচিত। মিরপুরে অবস্থিত যতগুলো বধ্যভূমি আছে তাঁর মধ্যে ব্যাপক সংখ্যক শহিদের লাশ পাওয়া যায় এই ‘কালাপানি বধ্যভূমি’ থেকে। স্থানীয় বাসিন্দা প্রত্যক্ষদর্শী মোহাম্মদ সিরাজউদ্দিন […]",
   "source_url": "https://songramernotebook.com/archives/484354",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -19905,7 +19905,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 26,
   "city_area_id": null
  },
  {
@@ -20020,7 +20020,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 1,
   "latitude": null,
   "longitude": null,
   "location_text": "চট্টগ্রাম",
@@ -20030,7 +20030,7 @@
   "description": "কামানটিলা বধ্যভুমি,চট্টগ্রাম ৫ ডিসেম্বর ১৯৯৯ পতেঙ্গায় নতুন আন্তর্জাতিক বিমানবন্দরের রানওয়ে নির্মানের জন্য মাটি খননকালে এর উত্তর পূর্ব পাশে আবিষ্কৃত হয় একটি বধ্যভূমি। এই বধ্যভূমিটি ছিল এরোড্রামের বেশ কাছে। সম্প্রসারনকালে এই বধ্যভূমিটি নতুন করে আবিষ্কৃত হয়। ৬ ও ৭ ডিসেম্বর এটি খনন করে উদ্ধার করা হয় শহীদদের মাথার খুলি, হাড়গোড় ও কাপর চোপড়। মুক্তিযুদ্ধ চলাকালে পাকিবাহিনী […]",
   "source_url": "https://songramernotebook.com/archives/484315",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -20038,7 +20038,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 163,
   "city_area_id": null
  },
  {
@@ -20908,7 +20908,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": "ঢাকা",
@@ -20918,7 +20918,7 @@
   "description": "আদাবর বধ্যভূমি ও গণকবর, ঢাকা মোহাম্মদপুর জয়েন্ট কলোনি ও কল্যাণপুর বাস ডিপোর মাঝামাঝি স্থানে অবস্থিত আদাবরে ১৯৭২ সালেই বেশকিছু গনকবরের সন্ধান পাওয়া গিয়েছিল। এসব গণকবর থেকে উদ্ধার করা হয় শত শত নরকঙ্কাল। মুক্তিযুদ্ধকালীন সময়ে প্রায় প্রতিদিনই বিভিন্ন স্থান থেকে ধৃত নিরপরাধ বাঙালিদের এখানে এনে নৃশংসভাবে গুলি বা জবাই করে হত্যার পর মাটিচাপা দেয়া হতো। স্থানীয় […]",
   "source_url": "https://songramernotebook.com/archives/484176",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -20926,7 +20926,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 38,
   "city_area_id": null
  },
  {
@@ -22635,7 +22635,7 @@
   ],
   "division_id": 6,
   "district_id": 6,
-  "upazila_id": null,
+  "upazila_id": 77,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -22648,7 +22648,7 @@
   "description": "ইলাশকান্দি ১৯৭১ সালের ৮ এপ্রিল সদর উপজেলার লাক্কাতুরা চা বাগানের অনতিদূরে ইলাশকান্দি এলাকায় পাকবাহিনী প্রবেশ করে। পূর্বেই এ এলাকা থেকে নিরাপদ স্থানে চলে যান অনেকে। যারা যাননি তাঁদের ধরে নিয়ে যায় পাক সেনারা। এক কাতারে দাঁড় করিয়ে হত্যা করা হয় ১৮ জনকে। ইলাশকান্দি বধ্যভূমিতে ১৮ জন শহীদের লাশ গলে দীর্ঘদিন দুর্গন্ধ ছড়িয়েছিল। কেউ এই বধ্যভূমিতে […]",
   "source_url": "https://songramernotebook.com/archives/372404",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook",
    "repo_list"
@@ -23326,7 +23326,7 @@
   ],
   "division_id": 4,
   "district_id": 39,
-  "upazila_id": null,
+  "upazila_id": 398,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -23339,7 +23339,7 @@
   "description": "বাঁকাল সেতু বধ্যভূমি সদর উপজেলায় সাতক্ষীরা-কালিগঞ্জ সড়কের বাঁকাল সেতু ছিল পাক হানাদারদের একটি হত্যাযজ্ঞের স্থান। মুক্তিকামী বাঙালিদের ধরে এনে গুলি করে বা জবাই করে সেতুর নিচে লাশ ফেলে দিতো। এ জায়গাটি প্রভাবশালীদের দখলে চলে গেছে।",
   "source_url": "https://songramernotebook.com/archives/372343",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25198,9 +25198,9 @@
   ],
   "division_id": 4,
   "district_id": 5,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
+  "upazila_id": 70,
+  "union_id": 467,
+  "village_id": 32736,
   "city_corporation_id": null,
   "latitude": null,
   "longitude": null,
@@ -25211,7 +25211,7 @@
   "description": "জামতলার গণকবর যশোর-সাতক্ষীরা মহাসড়কের পাশে জামতলা বাজারের কাছে ৭১’র একটি গণকবর রয়েছে। স্থানীয়ভাবে এটাকে পাঁচ কবর বা পাকা মাজার বলা হয়। জেলা সদর সড়ক পথে ৩৫ কিলোমিটার দূরে শার্শা উপজেলায় এটির অবস্থান। নভেম্বর কলারোয়ার পাচনলের মতিয়ার, রশিদ ও সামছুরকে ধরে নিয়ে যায় কলারোয়া থানার অবাঙালী সিপাহীরা। বাবার আবেদন নিবেদনে গভীর রাতে সামছুর মুক্তি পেলেও শার্শার […]",
   "source_url": "https://songramernotebook.com/archives/372128",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "village",
   "sources": [
    "songramernotebook"
   ],
@@ -25297,8 +25297,8 @@
   ],
   "division_id": 4,
   "district_id": 5,
-  "upazila_id": null,
-  "union_id": null,
+  "upazila_id": 67,
+  "union_id": 418,
   "village_id": null,
   "city_corporation_id": null,
   "latitude": null,
@@ -25310,7 +25310,7 @@
   "description": "নাভারনের গণকবর শার্শার নাভারনে পাকবাহিনি ও আলবদর বাহিনীর একটি শক্তিশালী ঘাঁটি ছিল। নাভারন জামে মসজিদের পশ্চিম পাশে উপজেলা ফুড অফিসের পিছনে ছিল তবি খান অফিস। প্রতিদিন সেখানে বসতো রাজাকার আলবদর বাহিনী আর খানসেনাদের মিলনমেলা। প্রতিদিনই বিভিন্ন স্থান থেকে মুক্তিযুদ্ধের পক্ষের লোকজনদের ধরে এনে খানসেনারা ঐ ক্যাম্পে নির্যাতনের পর নৃশংসভাবে হত্যা করত। নাভারন হাইস্কুলের পিছনে, নাভারন […]",
   "source_url": "https://songramernotebook.com/archives/372046",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "union",
   "sources": [
    "songramernotebook"
   ],
@@ -31687,7 +31687,7 @@
   ],
   "division_id": 3,
   "district_id": 47,
-  "upazila_id": null,
+  "upazila_id": 278,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -31700,7 +31700,7 @@
   "description": "বাওড়া রেলওয়ে ব্রিজ বধ্যভূমি নাটোরের লালপুর থানায় আজিমনগর-আব্দুলপুরের মাঝে ‘বাওড়া’ রেলওয়ে ব্রিজটি মহাশ্মশান নামে আজও খ্যাত। এটি ছিল আবদুলপুর, মালঞ্চি, আড়ানী, লোকমানপুর, ইয়াছিনপুর, গোপালপুর, ঈশ্বরদী ও নাটরের গণবন্দীদের বধ্যভূমি। তাঁদের রাতের আঁধারে ওয়াগন ভরে নিয়ে আসা হতো। গণহত্যার নিহতের লাশগুলো স্রোতের প্রবল তোড়ে ভেসে গেলেও কিছু কিছু লাশ আটকে থাকতো কিনারায় এবং বিক্ষিপ্তভাবে ঝোপে-জঙ্গলে। হাত […]",
   "source_url": "https://songramernotebook.com/archives/371376",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -31708,7 +31708,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 349,
   "city_area_id": null
  },
  {
@@ -32668,7 +32668,7 @@
   ],
   "division_id": 7,
   "district_id": 8,
-  "upazila_id": null,
+  "upazila_id": 359,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -32681,7 +32681,7 @@
   "description": "দিনাজপুরের সেতাবগঞ্জের গণকবরের উপর বাড়ি দিনাজপুরের বোচাগঞ্জ উপজেলায় মুক্তিযুদ্ধের শুরুতে পাকিস্তান হানাদার বাহিনী প্রতিরোধের মুখে পড়ে। সীমান্ত এলাকাসহ বিভিন্ন এলাকা থেকে বাঙালি ইপিআর সদস্যসহ মুক্তিযোদ্ধাদের যোগাযোগ এবং চলাচলের ক্ষেত্রে বোচাগঞ্জের সেতাবগঞ্জ চিনিকল বড় ভূমিকা পালন করে। এখানকার ট্রাক্টরসহ অন্যান্য গাড়িগুলোকে ব্যবহার করত তারা। এই সহযোগিতার জন্য মুক্তিযোদ্ধারা অনেক তৎপর হয়ে হানাদারদের পথে পথে প্রতিরোধ করতে […]",
   "source_url": "https://songramernotebook.com/archives/371264",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -33130,7 +33130,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 8,
   "latitude": null,
   "longitude": null,
   "location_text": null,
@@ -33140,7 +33140,7 @@
   "description": "মোহাম্মদপুর থানা উত্তর সীমান্ত বধ্যভূমি ঢাকার মোহাম্মদপুর থানার উত্তর সীমান্তে পাঁচটি গণকবরের সন্ধান পাওয়া যায়। এই গণকবরগুলোতে শতশত মানুষের কঙ্কাল রয়েছে বলে গ্রামবাসীরা জানান। পাকহানাদার বাহিনী ও রাজাকার-আলবদরেরা নারী-পুরুষ-শিশু নির্বিশেষে নিরীহ বাঙালিদের হত্যার পর এখানে মাটিচাপা দেয়। প্রাপ্ত বেশ কয়েকটি কঙ্কালের খুলিতে লম্বা চুল ও চুড়ি দেখে বোঝা যায় এগুলো নারীদের দেহাবশেষ। স্থানীয় অধিবাসীরা জানান, […]",
   "source_url": "https://songramernotebook.com/archives/371239",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -33148,7 +33148,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 33,
   "city_area_id": null
  },
  {
@@ -33845,8 +33845,8 @@
   ],
   "division_id": 4,
   "district_id": 35,
-  "upazila_id": null,
-  "union_id": null,
+  "upazila_id": 236,
+  "union_id": 2741,
   "village_id": null,
   "city_corporation_id": null,
   "latitude": null,
@@ -33858,7 +33858,7 @@
   "description": "কবিরপুর ও আবাইপুর গণকবর ঝিনাইদহে ৭১’র ১৪ অক্টোবর শৈলকুপার আবাইপুরে মুক্তিযোদ্ধাদের সঙ্গে পাক সেনাদের সম্মুখ যুদ্ধ হয়। এ যুদ্ধে ৪১ জন মুক্তিযোদ্ধা শহীদ হন। তাঁদের ৬ জনকে কবিরপুরের (ছবিতে) এই বধ্যভূমিতে গণকবর দেওয়া হয়। আবাইপুরে একটি গণকবরে ৩ জন মুক্তিযোদ্ধাকে গণকবর দেওয়া হয়। বাকি মুক্তিযোদ্ধাদের লাশ নদীতে ভাসিয়ে দেওয়া হয়েছিল।",
   "source_url": "https://songramernotebook.com/archives/371104",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "union",
   "sources": [
    "songramernotebook"
   ],
@@ -34236,9 +34236,9 @@
   ],
   "division_id": 5,
   "district_id": 63,
-  "upazila_id": null,
-  "union_id": null,
-  "village_id": null,
+  "upazila_id": 442,
+  "union_id": 4491,
+  "village_id": 33080,
   "city_corporation_id": null,
   "latitude": null,
   "longitude": null,
@@ -34249,7 +34249,7 @@
   "description": "রাজপাশা বধ্যভূমি ঝালকাঠীর সদর উপজেলার রাজপাশা গ্রামে মুক্তিযুদ্ধের শেষ মুহূর্তে ৬ ডিসেম্বর রোকেয়া খাতুন বালিকা বিদ্যালয়ের কাছে অনেককে জবাই ও গুলি করে হত্যা করা হয়। মুক্তিযুদ্ধের স্থানীয় লেখক শ্যামল সরকার এ তথ্য জানান। তবে স্থানটি জেলা মুক্তিযোদ্ধা সংসদের তালিকায় নেই।",
   "source_url": "https://songramernotebook.com/archives/371079",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "village",
   "sources": [
    "songramernotebook"
   ],
@@ -34269,7 +34269,7 @@
   ],
   "division_id": 5,
   "district_id": 63,
-  "upazila_id": null,
+  "upazila_id": 442,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -34282,7 +34282,7 @@
   "description": "চাচৈর বধ্যভূমি ঝালকাঠীর সদর উপজেলার চাচৈর প্রাথমিক বিদ্যালয়ের পিছনে যুদ্ধাকালীন সময়ে কয়েকজনকে হত্যা করা হয়। পরে ১৩ নভেম্বর এখানে সম্মুখ যুদ্ধে মুক্তিযোদ্ধাদের কাছে পাকবাহিনী পরাজিত হয়। এ যুদ্ধে শহীদ হন আবদুল আউয়াল। জেলা মুক্তিযোদ্ধা সংসদ এ তথ্য জানিয়েছে।",
   "source_url": "https://songramernotebook.com/archives/371078",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -36757,7 +36757,7 @@
   ],
   "division_id": 2,
   "district_id": 41,
-  "upazila_id": null,
+  "upazila_id": 253,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -36770,7 +36770,7 @@
   "description": "মেহের রেলস্টেশন বধ্যভূমি শাহরাস্তি উপজেলায় চাদপুর-লাকসাম রেল সড়কের মেহের স্টেশনে হানাদার বাহিনী ঘাঁটি স্থাপন করে। মেহের স্টেশন সংলগ্ন সূয়াপাড়া গ্রামের মৃত সেকেন্দর আলী পাটোয়ারীর ছেলে ছেলামত উল্যাহ পাটোয়ারী (৭০) বলেন, “আমাদের বাড়ির পাশে মেহের স্টেশন। আমি স্বচক্ষে দেখেছি কিভাবে পাক হানাদার বাহিনী এই এলাকার নিরীহ মানুষদের হত্যা করে। মেহের স্টেশনের পূর্ব পাশে একটি আম গাছ […]",
   "source_url": "https://songramernotebook.com/archives/370762",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -36953,7 +36953,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 1,
   "latitude": null,
   "longitude": null,
   "location_text": null,
@@ -36963,7 +36963,7 @@
   "description": "কামানটিলা বধ্যভূমি ৫ ডিসেম্বর ১৯৯৯ সালে পতেঙ্গায় নতুন আন্তর্জাতিক বিমান বন্দরের রানওয়ে নির্মাণের জন্য মাটি খননকালে এর উত্তর-পূর্ব পাশে আবিষ্কৃত হয় একটি বধ্যভূমি। এই বধ্যভূমিটি ছিল এরোড্রামের বেশ কাছে। ’৯৯-এর ৬ ও ৭ ডিসেম্বর এটি খনন করে উদ্ধার করা হয় শহীদদের মাথার খুলি, হাড়গোড় ও কাপড়চোপড়। মুক্তিযুদ্ধ চলাকালে পাকবাহিনী পতেঙ্গা, হালিশহর, চৌধুরী পাড়া, শীলপাড়া, জেলেপাড়াসহ […]",
   "source_url": "https://songramernotebook.com/archives/370756",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -36971,7 +36971,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 163,
   "city_area_id": null
  },
  {
@@ -37016,7 +37016,7 @@
   ],
   "division_id": 2,
   "district_id": 1,
-  "upazila_id": null,
+  "upazila_id": 42,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -37029,7 +37029,7 @@
   "description": "বড়পুকুরপাড় গণকবর ১৯৭১ সালের ১৯ মে পাকবাহিনী চট্টগ্রামের বাঁশখালী থানায় প্রবেশ করে নির্বিচারে গণহত্যা শুরু করে দেয়। গ্রামের পর গ্রাম জ্বালিয়ে দেয়। প্রথম দিনেই তারা বাঁশখালির বাণী গ্রামের বিভূতিরঞ্জন চৌধুরী, আশুতোষ, দুই সহোদর সুধাংশু দে ও সুশান্ত দেসহ মোট ১৮ জনকে বড়পুকুর ঘাটে এনে গুলি করে হত্যা করে। পরে পাকবাহিনী গ্রাম ছেড়ে চলে গেলে গ্রামবাসীরা […]",
   "source_url": "https://songramernotebook.com/archives/370754",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -37037,7 +37037,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 186,
   "city_area_id": null
  },
  {
@@ -37052,7 +37052,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 1,
   "latitude": null,
   "longitude": null,
   "location_text": null,
@@ -37062,7 +37062,7 @@
   "description": "পাঁচলাইশ বধ্যভূমি চট্টগ্রামের পাঁচলাইশে দাম্পিং ডিপোর কাছে একটি বধ্যভূমি আবিষ্কৃত হয়। এই স্থানের মাটি সরাবার পর শত শত নরকঙ্কাল পাওয়া যায়। মানুষের খুলি এবং হাড়গোড়ের পরিমাণ দেখে এখানকার বধ্যভূমিতে প্রায় পাঁচ শতাধিক বাঙালিকে হত্যা করা হয়েছে বলে অনুমান করা হয়। কোনো কোনো কঙ্কাল তখনও বুলেট বিদ্ধ অবস্থায় ছিল। (মুক্তিযুদ্ধ সংগৃহীত তথ্য সূত্র: একাত্তরের বধ্যভূমি ও […]",
   "source_url": "https://songramernotebook.com/archives/370753",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -37070,7 +37070,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 157,
   "city_area_id": null
  },
  {
@@ -37480,7 +37480,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 1,
   "latitude": null,
   "longitude": null,
   "location_text": null,
@@ -37490,7 +37490,7 @@
   "description": "হালিশহর বধ্যভূমি চট্টগ্রামের হালিশহরে নাথপাড়ায় একাত্তরের ৩১ মার্চ একটি পরিকল্পিত গণহত্যা চালানো হয়। পাক বাহিনীর সাঁড়াশী অভিযানের সমর্থনে শওকত নামে এক জল্লাদের নেতৃত্বে স্থানীয় বিহারিরা এই হত্যাকাণ্ড চালায়। অল্প সময়ের মধ্যে কুড়াল, কিরিচ এবং রামদা দিয়ে কুপিয়ে ৪০ জন ইপিআরসহ ৭৯ জনকে হত্যা করে। ২৯ মার্চ পশ্চিম দিকের বঙ্গোপসাগর উপকূল দিয়ে পাকবাহিনী দক্ষিন কাট্টলীর ইপিআর […]",
   "source_url": "https://songramernotebook.com/archives/370720",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -37498,7 +37498,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 166,
   "city_area_id": null
  },
  {
@@ -39639,7 +39639,7 @@
   ],
   "division_id": 2,
   "district_id": 10,
-  "upazila_id": null,
+  "upazila_id": 102,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -39652,7 +39652,7 @@
   "description": "হাড়ং গণকবর কুমিল্লার চান্দিনা থানায় হাড়ং গ্রামের বিশিষ্ট মুক্তিযোদ্ধা আব্দুল মান্নান ভূঁইয়ার বাড়ির পাশে তারা এক খন্ড জমি পাক হানাদার ও তাঁদের দোসররা গণকবর হিসেবে ব্যবহার করে। পাকসেনারা যাকে যেখানে হত্যা করতো তাঁকেই এখানে পুঁতে ফেলতো। আব্দুল মান্নান ভূঁইয়ার মাকেও হানাদারের দোসররা এখানে মাটিচাপা দেয়। ১৮ জন মুক্তিযোদ্ধাকে এখানে গণকবর দেওয়া হয়েছে। এই জমিটি আজও […]",
   "source_url": "https://songramernotebook.com/archives/370311",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -39660,7 +39660,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 194,
   "city_area_id": null
  },
  {
@@ -40232,7 +40232,7 @@
   "upazila_id": null,
   "union_id": null,
   "village_id": null,
-  "city_corporation_id": null,
+  "city_corporation_id": 3,
   "latitude": null,
   "longitude": null,
   "location_text": null,
@@ -40243,7 +40243,7 @@
   "description": "1972.01.15 | রাজশাহীতে ৬ জনের লাশ উদ্ধার রাজশাহী শহরের কেন্দ্রস্থলে একটি গর্ত হতে রাজশাহী বিশ্ববিদ্যালয় ও স্থানীয় অন্যান্য কলেজের ৬ জন ছাত্রের মৃতদেহ উদ্ধারের পর কুখ্যাত আলবদরবাহিনীর দ্বারা সংগঠিত ঘৃণ্য অপরাধের হদিস পাওয়া গেল। যাদের লাশ উদ্ধার করা হলো : রাজশাহী বিশ্ববিদ্যালয়ের তৃতীয় বর্ষ অর্থনীতির (অনার্স) ছাত্র পাবনা জেলার অধিবাসী মোহাম্মদ আলী; ইঞ্জিনিয়ারিং কলেজের ছাত্র […]",
   "source_url": "https://songramernotebook.com/archives/311497",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "thana",
   "sources": [
    "songramernotebook"
   ],
@@ -40251,7 +40251,7 @@
   "dag_no": null,
   "khatian_no": null,
   "serial_source": null,
-  "thana_id": null,
+  "thana_id": 279,
   "city_area_id": null
  },
  {
