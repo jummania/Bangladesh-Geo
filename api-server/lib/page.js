@@ -57,10 +57,10 @@ const bnFmt=new Intl.NumberFormat('bn-BD');
 function load(name){
  if(cache[name])return cache[name];
  const dir=path.join(__dirname,'..','data');
- const parts=fs.readdirSync(dir).filter(f=>f.startsWith(name+'.json.gz.part')).sort();
- const gz=parts.length?Buffer.concat(parts.map(f=>fs.readFileSync(path.join(dir,f))))
-   :fs.readFileSync(path.join(dir,name+'.json.gz'));
- const data=JSON.parse(zlib.gunzipSync(gz).toString('utf8'));
+ const parts=fs.readdirSync(dir).filter(f=>f.startsWith(name+'.json.gz.b64.part')).sort();
+ const b64=parts.length?parts.map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('')
+   :fs.readFileSync(path.join(dir,name+'.json.gz.b64'),'utf8');
+ const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
  cache[name]=data;hydrate(name,data);return data;
 }
 // Field order (Jumman, 2026-12-27): id first, then parent ids
@@ -391,7 +391,7 @@ function listSentenceHtml(table,total,parentRow,parentTable){
 let totalsCache=null;
 function totals(){
  if(totalsCache)return totalsCache;
- // Precomputed totals (data/totals.json.gz, regenerate when data changes).
+ // Precomputed totals (data/totals.json.gz.b64, regenerate when data changes).
  try{const raw=load('totals');const T={};
    for(const [k,v] of Object.entries(raw))T[k]={population:v[0],households:v[1],
      population_male:v[2],population_female:v[3],population_hijra:v[4]};

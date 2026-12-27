@@ -4,149 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain134: verified data fixes, search/API improvements, minimal relational data">
-      <change afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/airport_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/airport_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/airport_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/airports.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/bil_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/bil_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/bil_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/bils.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/char_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/char_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/char_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/chars.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/city_areas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/city_corporations.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/forest_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/forest_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/forest_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/forests.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/haor_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/haor_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/haor_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/haors.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/hill_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/hill_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/hill_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/hills.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/island_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/island_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/island_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/islands.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/mass_graves.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/municipalities.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/municipality_areas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/port_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/port_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/port_rivers.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/port_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/ports.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/post_offices.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/postcodes.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/railway_station_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/railway_station_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/railway_station_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/railway_stations.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/river_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/river_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/river_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/rivers.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/special_units.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/thanas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/totals.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/tourist_places.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/unions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/universities.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/university_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/university_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/university_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part1" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part4" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/waterfall_districts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/waterfall_divisions.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/waterfall_upazilas.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/waterfalls.json.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/airport_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/airport_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/airport_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/airports.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/bil_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/bil_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/bil_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/bils.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/char_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/char_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/char_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/chars.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/city_areas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/city_corporations.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/forest_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/forest_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/forest_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/forests.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/haor_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/haor_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/haor_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/haors.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/hill_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/hill_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/hill_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/hills.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/island_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/island_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/island_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/islands.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/mass_graves.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/municipalities.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/municipality_areas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/port_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/port_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/port_rivers.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/port_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/ports.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/post_offices.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/postcodes.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/railway_station_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/railway_station_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/railway_station_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/railway_stations.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/river_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/river_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/river_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/rivers.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/special_units.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/thanas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/totals.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/tourist_places.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/unions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/universities.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/university_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/university_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/university_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/villages.json.gz.b64.part1" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/villages.json.gz.b64.part2" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/villages.json.gz.b64.part3" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/villages.json.gz.b64.part4" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/waterfall_districts.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/waterfall_divisions.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/waterfall_upazilas.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/waterfalls.json.gz.b64" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
-    </list>
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain135: binary gzip bundle, remove base64" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -232,6 +90,7 @@
     <MESSAGE value="plain131: mass graves 3069, audit fixes, footer, sources trim, complete SQL" />
     <MESSAGE value="plain132: remove log/provenance fields, minimal data" />
     <MESSAGE value="plain134: verified data fixes, search/API improvements, minimal relational data" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain134: verified data fixes, search/API improvements, minimal relational data" />
+    <MESSAGE value="plain135: binary gzip bundle, remove base64" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain135: binary gzip bundle, remove base64" />
   </component>
 </project>
