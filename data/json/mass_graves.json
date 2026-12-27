@@ -2456,9 +2456,9 @@
   "type": [
    "killing_field"
   ],
-  "division_id": 1,
-  "district_id": 29,
-  "upazila_id": null,
+  "division_id": 2,
+  "district_id": 12,
+  "upazila_id": 367,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -2468,10 +2468,10 @@
   "upazila_name_source": null,
   "village_name_source": null,
   "date": null,
-  "description": "মাইজদী জেনারেল হাসপাতাল বধ্যভূমি (নোয়াখালী সদর) মাইজদী জেনারেল হাসপাতাল বধ্যভূমি (নোয়াখালী সদর) নোয়াখালী সদর উপজেলায় অবস্থিত। মুক্তিযুদ্ধের সময় এখানে ৬ জন মুক্তিযোদ্ধাসহ অসংখ্য লোককে হত্যা করা হয়। মাইজদী জেনারেল হাসপাতালটি নোয়াখালী জেলা শহরের কেন্দ্রস্থলে নোয়াখালী পৌরসভাধীন ১নং ওয়ার্ডে অবস্থিত। মুক্তিযুদ্ধকালীন সময়ে এ হাসপাতালটি ছিল নির্মাণাধীন। পাকিস্তানি হানাদার বাহিনী ২৪শে মার্চ মাইজদীতে প্রবেশের পর এ হাসপাতালে […]",
+  "description": "মাইজদী জেনারেল হাসপাতাল বধ্যভূমি নোয়াখালী জেলা শহরের কেন্দ্রস্থলে নোয়াখালী পৌরসভার ১ নম্বর ওয়ার্ডে অবস্থিত বর্তমান ২৫০ শয্যাবিশিষ্ট নোয়াখালী জেনারেল হাসপাতাল প্রাঙ্গণের পূর্ব-দক্ষিণ অংশে অবস্থিত। ১৯৭১ সালে নির্মাণাধীন এই হাসপাতালটি ছিল পাকিস্তানি হানাদার বাহিনীর অন্যতম নির্যাতন ও হত্যাযজ্ঞের কেন্দ্র। মুক্তিযুদ্ধের সময় এখানে ৬ জন মুক্তিযোদ্ধাসহ অসংখ্য লোককে হত্যা করা হয়।",
   "source_url": "https://songramernotebook.com/archives/502131",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "municipality",
   "sources": [
    "songramernotebook"
   ],
@@ -2480,7 +2480,9 @@
   "khatian_no": null,
   "serial_source": null,
   "thana_id": null,
-  "city_area_id": null
+  "city_area_id": null,
+  "municipality_id": 241,
+  "municipality_area_id": 2231
  },
  {
   "id": 78,
@@ -9661,7 +9663,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": null,
+  "upazila_id": 34,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -9674,7 +9676,7 @@
   "description": "পালপাড়া শ্মশানঘাট বধ্যভূমি নীলফামারী এই পাড়াটি হিন্দু অধ্যুষিত। এখানে একাত্তরে ব্যাপক গণহত্যা করে পাকিস্তানি বাহিনী। যাদের হত্যা করা হতো তাদেরকে পাশে চিকলী ব্রিজের কাছে ও পালপাড়া শ্মশানঘাটে ফেলে আসত। তাঁদের কাউকেই ধর্মমতে সমাহিত করা হয়নি। ওই বধ্যভূমিতে দু’টিতে অসংখ্য হিন্দু-মুসলিমের লাশ একত্রে মিশে গিয়েছে। আহার হয়েছে কুকুর-শৃগালের। কিছু লাশ পানিতে ভেসে গিয়ে সলিল সমাধি হয়েছে। […]",
   "source_url": "https://songramernotebook.com/archives/488505",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -10157,7 +10159,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -10170,7 +10172,7 @@
   "description": "দখিগঞ্জ গণহত্যা ও বধ্যভূমি, রংপুর পাকিস্তানি সেনাবাহিনীর প্রথম থেকেই টার্গেট ছিল তিস্তা ব্রিজ। এই ব্রিজটি তাদের দখলে না থাকলে তিস্তা নদীর পূর্ব পাড় অর্থাৎ বুড়িমারী থেকে রৌমারী পর্যন্ত প্রায় ৫০০ কিলোমিটার সীমান্ত এলাকা মুক্তাঞ্চল থেকে যায়। যার ভেতরে লালমনিরহাট বিমানবন্দর ও রেলওয়ে জংশন ছিল। সঙ্গতকারণে মুক্তিবাহিনী ২৮ মার্চ থেকেই তিস্তা ব্রিজের দখল নেন। সেখানে বিপুল […]",
   "source_url": "https://songramernotebook.com/archives/488406",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -10638,7 +10640,7 @@
  },
  {
   "id": 340,
-  "name_bn": "কৃপ বাধ্যভূমি, মধুপুর সদর",
+  "name_bn": "কৃপ বধ্যভূমি, মধুপুর সদর",
   "name_en": null,
   "type": [
    "killing_field"
@@ -12154,7 +12156,7 @@
   ],
   "division_id": 6,
   "district_id": 51,
-  "upazila_id": null,
+  "upazila_id": 290,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -12167,7 +12169,7 @@
   "description": "শমসেরনগর বিমান ঘাঁটি বধ্যভূমি ও গণকবর, মৌলভীবাজার মৌলভীবাজার জেলাধীন শমসেরনগর বিমান ঘাঁটি ব্রিটিশ আমলে নির্মিত অন্যতম বিমান ঘাঁটি হিসেবে পরিচিত ছিল। মুক্তিযুদ্ধ-পূর্ববর্তী সময়ে চালু না থাকায় ঝোপ- জঙ্গলে পূর্ণ হয়ে পড়ে এর অধিকাংশ জায়গা। নিভৃত এ স্থানটিকেই পাক হানাদার বাহিনী একাত্তরের বধ্যভূমি হিসেবে বেছে নিয়েছিল। প্রায় প্রতিদিন এলাকাবাসীকে ধরে এনে এখানে হত্যা করা হতো। [৪৮] […]",
   "source_url": "https://songramernotebook.com/archives/485582",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -12945,7 +12947,7 @@
   ],
   "division_id": 2,
   "district_id": 10,
-  "upazila_id": null,
+  "upazila_id": 471,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -12958,7 +12960,7 @@
   "description": "রসুলপুর ও দিশাবন্দ বধ্যভূমি, কুমিল্লা স্টেশনের নাম রসুলপুর কুমিল্লা, পূর্ব নাম ছিল ফকিরহাট। সেখানে স্থাপন করা হয়েছিল পাকহানাদার বাহিনীর ক্যাম্প। স্টেশন সংলগ্ন ভ্যাংরা ক্যাম্পে এনে নির্মমভাবে হত্যা করা হতো নিরীহ নিরস্ত্র বাঙালিদের। তাদের বধ করার কৌশল ছিল বড়ই করুণ-লোমহর্ষক। ধরে আনা নিরীহ মানুষগুলোকে দিয়েই গর্ত খুঁড়িয়ে তাদের নির্দেশ দেয়া হতো গর্তে নেমে পড়তে, এরপর ব্রাশফায়ার। […]",
   "source_url": "https://songramernotebook.com/archives/485482",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -13871,7 +13873,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -13884,7 +13886,7 @@
   "description": "মডার্ন সিনেমা হলের পেছনে গণকবর, রংপুর ১ মে, ১৯ জন বাঙালি সেনা অফিসার ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত বারোটার দিকে সাহেবগঞ্জের (রংপুর) এই সিনেমা হলের পেছনে বধ্যভূমিতে হত্যা করে মাটিচাপা দেয়া হয়। এই বধ্যভূমি থেকে বেঁচে যায় এক রিক্সাচালক। পাকসেনাদের এক দালাল জব্বার নভেম্বরের ৮ তারিখে একই রিক্সাচালককে ন্যাপের কর্মী বলে ধরে […]",
   "source_url": "https://songramernotebook.com/archives/485316",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -14411,7 +14413,7 @@
   "description": "বিজেশ্বর গণহত্যা ও গণকবর, ব্রাহ্মণবাড়িয়া ব্রাহ্মণবাড়িয়ার শহরতলি বিজেশ্বর গ্রামে মুক্তিযুদ্ধ চলাকালীন পাকিস্তানি সৈন্যরা অতর্কিত আক্রমণ চালিয়ে ৭ জনকে নির্মমভাবে হত্যা করে। বিজেশ্বর বাজারের পশ্চিম দিকে কবরস্থানের পাশে ৭ জন শহীদের গণকবর রয়েছে। [১১৯] শাহজাহান আলম সাজু সূত্র: মুক্তিযুদ্ধ কোষ (দ্বিতীয় খণ্ড) – মুনতাসীর মামুন সম্পাদিত",
   "source_url": "https://songramernotebook.com/archives/485246",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -14628,7 +14630,7 @@
   ],
   "division_id": 2,
   "district_id": 44,
-  "upazila_id": null,
+  "upazila_id": 403,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -14641,7 +14643,7 @@
   "description": "বাগবাড়ি বধ্যভূমি ও গণকবর, লক্ষ্মীপুর লক্ষ্মীপুরেও রয়েছে বধ্যভূমি ও গণকবর। লক্ষ্মীপুর উপকণ্ঠে রাস্তার উত্তর পাশের স্থানটির নাম বাগবাড়ি। এখানেই ছিল পাকিস্তানিদের ক্যাম্প। ১৯৭১ সালে বাগবাড়ি বধ্যভূমির নাম শোনেনি এমন মানুষ লক্ষ্মীপুরে খুব কমই ছিল। এই বাগবাড়িতে ছিল একটি সারের গুদাম। আর এই গুদামটিকেই বধ্যভূমি হিসেবে বেছে নেয়া হয়। তারপর গোটা নয় মাস চালানো হয় হত্যাযজ্ঞ। […]",
   "source_url": "https://songramernotebook.com/archives/485200",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -15348,7 +15350,7 @@
  },
  {
   "id": 483,
-  "name_bn": "ফয়&#8217;স লেক বধ্যভূমি",
+  "name_bn": "ফয়’স লেক বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -16518,7 +16520,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -16531,7 +16533,7 @@
   "description": "নিসবেতগঞ্জ বধ্যভূমি, রংপুর ২৩ মে ‘৭১ রোববার। রংপুর শহরের লিচুবাগান এলাকা। আশপাশের বাড়িতে রাতের খাবার প্রায় শেষ। ইলেকট্রিক মিস্ত্রি শৈলেন দত্ত খেতে বসার প্রস্তুতি নিচ্ছেন। এমন সময় গাড়ির শব্দ শোনা গেল। সাথে হুইসেলের শব্দ। অসংখ্য বুটের আওয়াজে প্রকম্পিত হলো মহল্লা। কিছুক্ষণ পর দরজার কড়া নাড়ার শব্দ হলো। সাথে সাথে অশীল ভাষায় গালিগালাজ। স্পষ্ট বাংলায় শোনা […]",
   "source_url": "https://songramernotebook.com/archives/484958",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -16750,7 +16752,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -16763,7 +16765,7 @@
   "description": "নব্দীগঞ্জ গণহত্যা ও গণকবর, রংপুর ১৩ এপ্রিল ‘৭১ মঙ্গলবার। রংপুর শহর থেকে ৭ কিলোমিটার দূরে রংপুর-কুড়িগ্রাম সড়কের পাশে নব্দীগঞ্জে পাকিস্তানি হানাদার বাহিনী ইপিআরের ১১ জন বীর বাঙালি সদস্যকে হত্যা করল নির্মমভাবে। হত্যাকাণ্ডের পরদিন স্থানীয় লোকজন এসব আত্মত্যাগী বীরদের জানাজা শেষে একই স্থানে ১১ জনকে কবর দেন। ঠাকুরগাঁও থেকে এসব ইপিআর বাহিনীর সদস্যদের এনে নব্দীগঞ্জে রাতের […]",
   "source_url": "https://songramernotebook.com/archives/484872",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -17905,7 +17907,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": 346,
+  "upazila_id": 345,
   "union_id": 202,
   "village_id": null,
   "city_corporation_id": null,
@@ -17918,7 +17920,7 @@
   "description": "জয়রাম আনোয়ার মৌজার গণহত্যা ও গণকবর, রংপুর ২২ এপ্রিল ‘৭১ বৃহস্পতিবার। পাকিস্তানি দখলদার বাহিনী রংপুর জেলার পায়রাবন্দ ইউনিয়নে গুলি করে হত্যা করে ২৬ জন মানুষকে। এক নামে সারাদেশের মানুষ চেনে পায়রাবন্দকে। বাংলার নারী আন্দোলনের পথিকৃৎ বেগম রোকেয়ার জন্মস্থান। পায়রাবন্দ ইউনিয়নের জয়রাম আনোয়ার মৌজার দুটি স্থানে এ হত্যাকাণ্ড চালানো হয়। রংপুর শহর থেকে ১২ কিলোমিটার দূরে […]",
   "source_url": "https://songramernotebook.com/archives/484624",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -18500,7 +18502,7 @@
   ],
   "division_id": 7,
   "district_id": 53,
-  "upazila_id": null,
+  "upazila_id": 426,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -18513,7 +18515,7 @@
   "description": "চকগয়েশপুর গণকবর, গাইবান্ধা গাইবান্ধার বল্লমজার ইউনিয়নের চক গয়েশপুর শহীদের কবর। নান্দিনার যুদ্ধে পরাজিত হয়ে পালানোর সময় তিনজন মুক্তিযোদ্ধা এই গ্রামে রাজাকার কর্তৃক আক্রান্ত হয়ে দুজন শহীদ হন। রাতে গ্রামবাসী গাইবান্ধা-সাদুল্লাপুর সড়কের পূর্ব পাশে মাঠের মধ্যে গ্রাম্য গোরস্তানে দুজনকে পাশাপাশি কবর দেন। শহীদদের নাম ও ঠিকানা অজ্ঞাত। তাছাড়া এখানে আরো অনেক শহীদের কবর রয়েছে। [৫৮০] মো. […]",
   "source_url": "https://songramernotebook.com/archives/484536",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -18756,7 +18758,7 @@
  },
  {
   "id": 588,
-  "name_bn": "গাড়াদহ বধ্যভুমি",
+  "name_bn": "গাড়াদহ বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -18929,7 +18931,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 246,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -18942,7 +18944,7 @@
   "description": "গঙ্গাসাগর গণহত্যা ও গণকবর, ব্রাহ্মণবাড়িয়া আখাউড়া সিমান্তের নিকটবর্তী গঙ্গাসাগর এলাকাটি মুক্তিযুদ্ধের প্রায় পুরো সময়টির মুক্তিবাহিনীর সঙ্গে পাকবাহিনীর যুদ্ধ লেগেই থাকত। এছাড়া পাকবাহিনীর আক্রমনে অনেক মানুষ জীবন দিয়েছেন। গঙ্গাসাগরের পশ্চিমপাড়ের মধ্যভাগে শহীদ মুক্তিযোদ্ধা তারামিয়া, শহীদ মুক্তিযোদ্ধা সার্জুল হক, শহীদ মুক্তিযোদ্ধা সমল মিয়া সহ ৪২ জনের গণকবর রয়েছে। [১১৯] শাহজাহান আলম সাজু সূত্র: মুক্তিযুদ্ধ কোষ (দ্বিতীয় খণ্ড) […]",
   "source_url": "https://songramernotebook.com/archives/484437",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -18988,7 +18990,7 @@
  },
  {
   "id": 596,
-  "name_bn": "খুনিয়াদীঘি বধ্যভুমি",
+  "name_bn": "খুনিয়াদীঘি বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -19020,9 +19022,11 @@
  },
  {
   "id": 597,
-  "name_bn": "খালিশপুর উপশহর গনহত্যা, নির্যাতন কেন্দ্র ও বধ্যভুমি",
+  "name_bn": "খালিশপুর উপশহর গণহত্যা, নির্যাতন কেন্দ্র ও বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
+   "genocide_site",
    "torture_centre"
   ],
   "division_id": 4,
@@ -19251,9 +19255,10 @@
  },
  {
   "id": 604,
-  "name_bn": "কোলা গনকবর",
+  "name_bn": "কোলা গণকবর",
   "name_en": null,
   "type": [
+   "mass_grave",
    "genocide_site"
   ],
   "division_id": 4,
@@ -19415,7 +19420,7 @@
  },
  {
   "id": 609,
-  "name_bn": "কেটিচত্বর বধ্যভুমি",
+  "name_bn": "কেটিচত্বর বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -19513,10 +19518,11 @@
  },
  {
   "id": 612,
-  "name_bn": "কুলাউড়া শহর গনহত্যা ও বধ্যভূমি",
+  "name_bn": "কুলাউড়া শহর গণহত্যা ও বধ্যভূমি",
   "name_en": null,
   "type": [
-   "killing_field"
+   "killing_field",
+   "genocide_site"
   ],
   "division_id": 6,
   "district_id": 51,
@@ -19611,10 +19617,11 @@
  },
  {
   "id": 615,
-  "name_bn": "কুচনি গ্রাম গনহত্যা ও গণকবর",
+  "name_bn": "কুচনি গ্রাম গণহত্যা ও গণকবর",
   "name_en": null,
   "type": [
-   "mass_grave"
+   "mass_grave",
+   "genocide_site"
   ],
   "division_id": 2,
   "district_id": 40,
@@ -20010,7 +20017,7 @@
  },
  {
   "id": 627,
-  "name_bn": "কামানটিলা বধ্যভুমি",
+  "name_bn": "কামানটিলা বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -20420,7 +20427,7 @@
   "upazila_name_source": null,
   "village_name_source": null,
   "date": null,
-  "description": "ওয়াপদা ডাকবাংলো গণকবর, নড়াইল নড়াইল ওয়াপদা ডাকবাংলো প্রাঙ্গণে রয়েছে গণকবর। তুলারামপুরে কতিপয় আওয়ামী লীগ নেতা তরফদার আতিয়ার রহমানের বাড়িতে এক গোপন সভায় মিলিত হন। সভায় সিদ্দান্ত হয় সামরিক প্রশিক্ষণ নেবার জন্য সবাই ভারতে যাবেন। তুলারামপুরের বাসিন্দা নড়াইলের রাজাকার প্রধান মাওলানা সোলায়মান এই সংবাদ পাকসেনাদের জানায়। ১৯৭৮ বঙ্গাব্দের ১২ বৈশাখ তুলারামপুরে অভিযান চালিয়ে হানাদাররা গ্রেফতার করে […]",
+  "description": "ওয়াপদা ডাকবাংলো গণকবর, নড়াইল নড়াইল ওয়াপদা ডাকবাংলো প্রাঙ্গণে রয়েছে গণকবর। তুলারামপুরে কতিপয় আওয়ামী লীগ নেতা তরফদার আতিয়ার রহমানের বাড়িতে এক গোপন সভায় মিলিত হন। সভায় সিদ্দান্ত হয় সামরিক প্রশিক্ষণ নেবার জন্য সবাই ভারতে যাবেন। তুলারামপুরের বাসিন্দা নড়াইলের রাজাকার প্রধান মাওলানা সোলায়মান এই সংবাদ পাকসেনাদের জানায়। ১৩৭৮ বঙ্গাব্দের ১২ বৈশাখ তুলারামপুরে অভিযান চালিয়ে হানাদাররা গ্রেফতার করে […]",
   "source_url": "https://songramernotebook.com/archives/484258",
   "parent_matched": true,
   "parent_match_level": "district",
@@ -20702,6 +20709,7 @@
   "name_bn": "আলীনগর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 6,
@@ -21095,7 +21103,7 @@
  },
  {
   "id": 662,
-  "name_bn": "বাংলার মাটিতে আর কত বধ্যভূমি আবিষ্কৃত হবে?",
+  "name_bn": null,
   "name_en": null,
   "type": [
    "killing_field"
@@ -22369,6 +22377,7 @@
   "name_bn": "সুরিকোনা গণকবর",
   "name_en": null,
   "type": [
+   "mass_grave",
    "genocide_site"
   ],
   "division_id": 6,
@@ -22499,6 +22508,7 @@
   "name_bn": "সুন্দিশাইল বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 6,
@@ -22665,6 +22675,7 @@
   "name_bn": "গালিমপুর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 6,
@@ -22698,6 +22709,7 @@
   "name_bn": "আদিত্যপুর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 6,
@@ -22931,6 +22943,7 @@
   "name_bn": "স্টার চা বাগানে বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 6,
@@ -23751,7 +23764,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": null,
+  "upazila_id": 433,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -23764,7 +23777,7 @@
   "description": "সাহেবপাড়া গণকবর লালমনিরহাটের সাহেবপাড়া এলাকার বিভিন্ন স্থানে রয়েছে অনেকগুলা গণকবর। এই গণকবরগুলোতে বিচ্ছিন্নভাবে ৫০ জন শহীদকে সমাহিত করা হয়। এটি বাউন্ডারি ওয়াল দিয়ে সংস্কার করে শহীদদের নাম লেখা আছে। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১২; মুক্তিযুদ্ধ কোষ, চতুর্থ খণ্ড – মুনতাসীর মামুন সম্পাদিত, পৃ.-১৮৯)",
   "source_url": "https://songramernotebook.com/archives/372324",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -23850,7 +23863,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": null,
+  "upazila_id": 433,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -23863,7 +23876,7 @@
   "description": "রেলস্টেশন রিকশা স্ট্যান্ড বধ্যভূমি রেলস্টেশনের পশ্চিমে ওভারব্রিজের নিচে শান বাধানো রিকশা স্ট্যান্ড ছিল লালমনিরহাট শহরের প্রধান বধ্যভূমি। এখানে বহু লোককে হত্যা করা হয়। ডিভিশনাল অফিসের দক্ষিণে একটি জলাভূমিতে ফেলে দেওয়া হয় অসংখ্য লাশ। গুলিতে আহত রেলকর্মী আবুল মনসুর আহমদ সেখানে কমপক্ষে আড়াইশ’ মানুষের লাশ দেখেছেন। এখানে শহীদ যাদের নাম জানা গেছে সে সব মুক্তিযোদ্ধার নাম […]",
   "source_url": "https://songramernotebook.com/archives/372317",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24703,7 +24716,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24716,7 +24729,7 @@
   "description": "টাউন হল বধ্যভূমি রংপুর শহরের টাউন হলে পাকিস্তানি বাহিনী ও তাঁদের দোসররা সবচেয়ে বেশি হত্যাকাণ্ড ঘটে। এটি পাকসেনাদের নারী নির্যাতনের প্রধান কেন্দ্র ছিল। এই টাউন হলে মেয়েদের আটকে রেখে পাশবিক নির্যাতন চালিয়ে মেরে ফেলা হতো। এসব লাশসহ অসংখ্য মুক্তিকামী বাঙালির লাশ টাউন হলের পিছনের কৃষি খামারের মধ্যে পুঁতে রাখা হতো। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: যুদ্ধাপরাধ […]",
   "source_url": "https://songramernotebook.com/archives/372163",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24736,7 +24749,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24749,7 +24762,7 @@
   "description": "শিবগঞ্জ এলাকা বধ্যভূমি রংপুরের শিবগঞ্জ এলাকা ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫-৪১৭; দৈনিক বাংলা, ২৬ এপ্রিল ও ১৯ জানুয়ারি ১৯৭২)",
   "source_url": "https://songramernotebook.com/archives/372158",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24769,7 +24782,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24782,7 +24795,7 @@
   "description": "দেবীপুর বধ্যভূমি রংপুরের দেবীপুর ছিল পাক হানাদার বাহিনীর বধ্যভূমি। এখানে অনেক মানুষকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫-৪১৭; দৈনিক বাংলা, ২৬ এপ্রিল ও ১৯ জানুয়ারি ১৯৭২)",
   "source_url": "https://songramernotebook.com/archives/372162",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24802,7 +24815,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24815,7 +24828,7 @@
   "description": "মডার্ন সিনেমা হল বধ্যভূমি মডার্ন সিনেমা হলের পিছনের বধ্যভূমিতে ১৯ জন বাঙালি সেনা কর্মকর্তা ও সৈনিককে সেনানিবাস থেকে বের করে এনে রাত ১২টার দিকে সাহেবগঞ্জে হত্যা করে মাটিচাপা দেওয়া হয়। এই বধ্যভূমি থেকে বেঁচে যায় এক রিক্সাচালক। সেখানে জিনকি, মালেক, আলী হোসেন, ফারুক হোসেনসহ সবাইকে জবাই করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও […]",
   "source_url": "https://songramernotebook.com/archives/372160",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24835,7 +24848,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24848,7 +24861,7 @@
   "description": "কুকুরুন বিল বধ্যভূমি রংপুর শহরের উপকণ্ঠে কুকুরুনের বিলে বহু মানুষকে হত্যা করা হয়েছে। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫; দৈনিক বাংলা, ২৬ এপ্রিল ও ১৯ জানুয়ারি ১৯৭২)",
   "source_url": "https://songramernotebook.com/archives/372159",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24868,7 +24881,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24881,7 +24894,7 @@
   "description": "সাহেবগঞ্জ বধ্যভূমি পাক সেনারা রংপুর জেলখানা থেকে ১১ জন বন্দি ইপিআর সদস্যকে ধরে এনে হত্যা করে। হারাগাছ রোড ও সাহেবগঞ্জের মাঝামাঝি একটি স্থানে এই শহীদদের গণকবর রয়েছে। রংপুরের আলহাজ্ব আমির উদ্দিন এ তথ্য এন। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ […]",
   "source_url": "https://songramernotebook.com/archives/372157",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24901,7 +24914,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24914,7 +24927,7 @@
   "description": "বলদিপুকুর বধ্যভূমি রংপুরের বলদিপুকুরে পাক হানাদার বাহিনীর আরেকটি বধ্যভূমি ছিল। এখানে অনেক মানুষকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫-৪১৭; দৈনিক বাংলা, ২৬ এপ্রিল ও ১৯ জানুয়ারি ১৯৭২)",
   "source_url": "https://songramernotebook.com/archives/372138",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24934,7 +24947,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 346,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24947,7 +24960,7 @@
   "description": "দমদমা সেতু বধ্যভূমি রংপুর কারমাইকেল কলেজ থেকে দুই মাইল দক্ষিণ-পূর্বে দমদমা সেতুর নিচে রয়েছে একটি বধ্যভূমি। এই বধ্যভূমিতে ৩০ এপ্রিল কারমাইকেল কলেজের শিক্ষক রামকৃষ্ণ অধিকারী, কালাচাঁদ রায়, সুনীলবরণ চক্রবর্তী, চিত্তরঞ্জন রায়সহ আরও অনেককে হত্যা করা হয়। প্রায় প্রতিদিন এখানে বাঙালিদের হত্যা করা হতো। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৪-৮৫; […]",
   "source_url": "https://songramernotebook.com/archives/372134",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -24967,7 +24980,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -24980,7 +24993,7 @@
   "description": "বৈরাগীগঞ্জ বধ্যভূমি রংপুরের বৈরাগীগঞ্জে পাকবাহিনীর একটি বধ্যভূমি ছিল। এখানে বহু মানুষকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫-৪১৭; দৈনিক বাংলা, ২৬ এপ্রিল ও ১৯ জানুয়ারি ১৯৭২)",
   "source_url": "https://songramernotebook.com/archives/372136",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25000,7 +25013,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -25013,7 +25026,7 @@
   "description": "নিশবেতগঞ্জ বধ্যভূমি স্বাধীনতার পর রংপুরের নিশবেতগঞ্জ সেতু এলাকার সর্বত্র মানুষের খুলি ও কঙ্কাল পড়ে থাকতে দেখা যায়। পীরগঞ্জের তহশিলদার আহমদ আলী এখানে অসংখ্য মানুষকে হত্যা করতে দেখেছেন। ১ এপ্রিল রাত ১১টায় এখানে একে একে ১২ জনকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৪-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের […]",
   "source_url": "https://songramernotebook.com/archives/372132",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25033,7 +25046,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -25046,7 +25059,7 @@
   "description": "নাবিরহাট বধ্যভূমি রংপুরের বধ্যভূমিগুলোর মধ্যে নাবিরহাট বধ্যভূমি অন্যতম। এখানে বহু মানুষকে হত্যা করা হয়। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; যুদ্ধাপরাধ গণহত্যা ও বিচারের অন্বেষণ – ডা. এম এ হাসান, পৃ.-৪১৫-৪১৭; বাংলাদেশের স্বাধীনতাযুদ্ধ দলিলপত্র, অষ্টম খণ্ড – হাসান হাফিজুর রহমান সম্পাদিত, পৃ.-৪৩০; দৈনিক বাংলা, ২৬ এপ্রিল ১৯৭২; দৈনিক বাংলা, […]",
   "source_url": "https://songramernotebook.com/archives/372137",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25066,7 +25079,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -25079,7 +25092,7 @@
   "description": "জাফরগঞ্জ পুল বধ্যভূমি রংপুরের জাফরগঞ্জের পুল ছিল পাক হানাদার বাহিনীর একটি বধ্যভূমি। এখানে বহু মানুষকে হত্যা করা হয়। এই পুলের ওপর দুই দিনে ১০ জনকে হত্যা করা হয়। সেতুর কাছে বসবাসকারী মেহের উদ্দিন ও তার ছেলে এহসান উদ্দিন ১৯৭২ সালে এই তথ্য জানান। (মুক্তিযুদ্ধ জাদুঘর সংগৃহীত তথ্যসূত্র: একাত্তরের বধ্যভূমি ও গণকবর – সুকুমার বিশ্বাস, পৃ.-৮৫; […]",
   "source_url": "https://songramernotebook.com/archives/372130",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25132,7 +25145,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -25145,7 +25158,7 @@
   "description": "রংপুর সেনানিবাস গণকবর রংপুর সেনানিবাসের পাশেই রয়েছে একটি গণকবর। এই গণকবরটিতে পাকবাহিনী বেঙ্গল রেজিমেন্ট এবং বাঙালি ইপিআর সদস্যসহ প্রায় ২শ’ ব্যক্তির লাশ পুঁতে রাখে। প্রত্যক্ষদর্শীর বিবরণ অনুযায়ী, ‘স্বাধীনতার পর এখান থেকে প্রায় ১০ হাজার শহীদের লাশ উদ্ধার করা হয়’। ১২ এপ্রিল হানাদাররা সৈয়দপুর থেকে বহুসংখ্যক মাড়োয়ারিকে ধরে এনে হত্যা করে এখানে পুঁতে রাখে। (মুক্তিযুদ্ধ জাদুঘর […]",
   "source_url": "https://songramernotebook.com/archives/372135",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -25942,7 +25955,7 @@
   ],
   "division_id": 6,
   "district_id": 51,
-  "upazila_id": null,
+  "upazila_id": 290,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -25955,7 +25968,7 @@
   "description": "শমসের নগর বিমানবন্দর বধ্যভূমি মৌলভীবাজার জেলার শমসের নগর বিমান ঘাঁটি বৃটিশ আমলে নির্মিত হয়। মুক্তিযুদ্ধের আগে বিমান ঘাঁটিটি চালু না থাকায় ঝোপঝাড়ে পরিপূর্ণ ছিল। কমলগঞ্জের নিভৃত এই স্থানটিকে পাকহানাদাররা একাত্তরে বধ্যভূমি হিসেবে বেছে নেয়। প্রায় প্রতিদিন এলাকাবাসীদের ধরে এনে এখানে হত্যা করা হতো। এখানে শহীদ কয়েকজনের নাম-রমেশ দত্ত (শ্রীসূর্য), কৃপেশ দত্ত (শ্রীসূর্য), আপ্তার মিয়া (পতনঊষার), […]",
   "source_url": "https://songramernotebook.com/archives/371998",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -26105,7 +26118,7 @@
   ],
   "division_id": 6,
   "district_id": 51,
-  "upazila_id": null,
+  "upazila_id": 31,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -26118,7 +26131,7 @@
   "description": "রাহামারা (ভাড়াউড়া) বধ্যভূমি ১৯৭১ সালের ১ মে শ্রীমঙ্গল সরকারী কলেহ সংলগ্ন ভাড়াউড়া চা বাগানের রাহামারায় ৫০ জন নিরীহ চা শ্রমিককে পাক সেনারা লাইন করে দাঁড় করিয়ে গুলি করে হত্যা করে। এসবস শ্রমিককে উচ্চ মজুরিতে বাংকার খনন ও সামরিক প্রশিক্ষণের কথা বলে জড়ো করা হয়। সড়কের পাশে ছড়ার পাড়ে দাঁড় করিয়ে মুহূর্তের মধ্যে এঁদের ওপর গুলি […]",
   "source_url": "https://songramernotebook.com/archives/371982",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -28103,7 +28116,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -28116,7 +28129,7 @@
   "description": "খারঘর বধ্যভূমি ব্রাহ্মণবাড়িয়া নবীনগরে স্বাধীনতা যুদ্ধের সময় সংগঠিত গণহত্যাগুলোর অন্যতম ব্রাহ্মণবাড়িয়া নবীনগরের খারঘর গণহত্যা। ১৯৭১ এর ১০ অক্টোবর সকালে বড়াইল ও খারঘর গ্রামে অভিযান চালায় পাকসেনারা। কয়েক ঘন্টার এ অভিযানে তারা ৫৩ জন নারীপুরুষকে হত্যা করে। আহত হয় ১১৭ জন। বড়াইল-খারঘর গ্রাম ছিল মুক্তিযোদ্ধাদের নিরাপদ ঘাঁটি। এখন থেকে পরিচালিত হয় অনেক বড়বড় অভিযান। আর এ […]",
   "source_url": "https://songramernotebook.com/archives/371768",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -28136,7 +28149,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 399,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -28149,7 +28162,7 @@
   "description": "পৈরতলা বধ্যভূমি ব্রাহ্মণবাড়িয়া পৌরসভার অন্তর্গত পৈরতলা গ্রামের পশ্চিম- দক্ষিণ প্রান্তে তিনটি বিরাট গর্ত আবিষ্কৃত হলে দেখা যায় প্রতিটি গর্তে গাদাগাদি অবস্থায় শত শত মানুষের দেহাবশেষ পড়ে আছে। পৈরতলা গ্রামটি পৌরসভার পশ্চিম প্রান্তে অবস্থিত। এই গর্তগুলো একটি নির্জন এলাকার রেল সেতুর পাশে। বিশ বর্গ গজের প্রতিটি গর্তের গভীরতা ১৫ হাতের বেশি। একজন প্রত্যক্ষদর্শী জানান, যে ঈদুল […]",
   "source_url": "https://songramernotebook.com/archives/371767",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -28169,7 +28182,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 399,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -28182,7 +28195,7 @@
   "description": "কুরুলিয়া খাল বধ্যভূমি যুদ্ধে পরাজয়ের ঠিক পূর্ব মুহূর্তে ৬ ডিসেম্বর রাতে ব্রাহ্মণবাড়িয়া কারাগার থেকে বের করে গাড়িতে তুলে ৪০ জনকে বধ্যভূমির দিকে যখন নিয়ে যাওয়া হচ্ছিল তখন মুক্তিযোদ্ধা আকবর হোসেনের ছোট ভাই আফজল হোসেন ওইসব জল্লাদের অনেক অনুনয়-বিনয় করে বলেছিলেন, “তোমরা আমাকে হত্যা করো, আমার ভাইকে হত্যা করো না। আমি নিজেকে মুক্তি বাহিনীর গেরিলা বলে […]",
   "source_url": "https://songramernotebook.com/archives/371766",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -28395,6 +28408,7 @@
   "name_bn": "বগী বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -28427,6 +28441,7 @@
   "name_bn": "শাখারীকাঠি বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -28459,6 +28474,7 @@
   "name_bn": "ডাকরার বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -28648,7 +28664,7 @@
  },
  {
   "id": 900,
-  "name_bn": "মেহেন্দিগঞ্জের ৩টি বধ্যভুমি বালিকা বিদ্যালয় সংলগ্ন খাল, বদিরপুর পুল বধ্যভূমি ও থানা খাল",
+  "name_bn": "মেহেন্দিগঞ্জের ৩টি বধ্যভূমি বালিকা বিদ্যালয় সংলগ্ন খাল, বদিরপুর পুল বধ্যভূমি ও থানা খাল",
   "name_en": null,
   "type": [
    "killing_field"
@@ -30354,6 +30370,7 @@
   "name_bn": "ইটবাড়ীয়া গ্রামের পূর্ব প্রান্তের বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 5,
@@ -30781,6 +30798,7 @@
   "name_bn": "সোনাপুর, শ্রীপুর ও মহব্বতপুর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 2,
@@ -30813,6 +30831,7 @@
   "name_bn": "গোপালপুর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 2,
@@ -31006,6 +31025,7 @@
   "name_bn": "আজগরা বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 8,
@@ -31425,6 +31445,7 @@
   "name_bn": "শহরের নিতাইগঞ্জ বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -31586,6 +31607,7 @@
   "name_bn": "বন্দর বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -31618,6 +31640,7 @@
   "name_bn": "বক্তাবলী বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -32304,6 +32327,7 @@
   "name_bn": "ইতনা বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -35515,6 +35539,7 @@
   "name_bn": "সরোজগঞ্জ বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -35548,6 +35573,7 @@
   "name_bn": "হাটবোয়ালিয়া বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 4,
@@ -37869,7 +37895,7 @@
   ],
   "division_id": 7,
   "district_id": 53,
-  "upazila_id": null,
+  "upazila_id": 426,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -37882,7 +37908,7 @@
   "description": "কামারজানি বাজার বধ্যভূমি শহীদের বুকের উপর কাঠ চেরাই কল, কেটে চলছে কাঠ। কাঠের গুড়া নয়, যেন সর্বক্ষণ ঝরছে রক্ত। সেই রক্ত কি তবে কারো গায়ে লাগছে না। ৪০ বছর তো পার হয়ে গেল অসংখ্য শহীদদের বুকের উপর একটু স্মৃতিস্তম্ভ নির্মাণ হলো না। বসানো হল কাঠ চেরাই কল। কামারজানি বাজারের পান-সিগারেট ব্যবসায়ী বীরমুক্তিযোদ্ধা মো. মেহের আলী […]",
   "source_url": "https://songramernotebook.com/archives/370698",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -38060,6 +38086,7 @@
   "name_bn": "জয়দেবপুরে বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -38093,6 +38120,7 @@
   "name_bn": "গাজীপুর সদর উপজেলার ইছর কান্দি বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -38190,6 +38218,7 @@
   "name_bn": "টঙ্গীর আরিচপুরের বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -38747,7 +38776,7 @@
  },
  {
   "id": 1209,
-  "name_bn": "রেল কলোনি সংলগ্ম ডবা বধ্যভুমি",
+  "name_bn": "রেল কলোনি সংলগ্ম ডবা বধ্যভূমি",
   "name_en": null,
   "type": [
    "killing_field"
@@ -39312,7 +39341,7 @@
   ],
   "division_id": 7,
   "district_id": 54,
-  "upazila_id": null,
+  "upazila_id": 432,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -39325,7 +39354,7 @@
   "description": "ডাকবাংলো গণকবর কুড়িগ্রামের উলিপুর ডাকবাংলো ছিল গণহত্যা ও নারী নির্যাতনের প্রধান কেন্দ্র। রেল লাইনের ধারে অবস্থিত ডাকবাংলোয় মুক্তিযুদ্ধের সময় কেউ গিয়ে ফিরে আসার নজির নেই। পাকসেনাদের খেতাবপ্রাপ্ত অস্থায়ী মেজর শাহাবুদ্দিন এবং রাজাকাররা গ্রামগঞ্জের বিভিন্ন এলাকা থেকে মেয়েদের ধরে এনে এই ক্যাম্পে সরবরাহ করতো। মেয়েদের সবসময় ঘরে তালাবদ্ধ করে রাখা হতো। নির্যাতন ও ধর্ষন করার পর […]",
   "source_url": "https://songramernotebook.com/archives/370334",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -39736,7 +39765,7 @@
   ],
   "division_id": 2,
   "district_id": 10,
-  "upazila_id": null,
+  "upazila_id": 471,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -39749,7 +39778,7 @@
   "description": "রসুলপুর ও দিশাবন্দের বধ্যভূমি স্টেশনের নাম রসুলপুর, পূর্ব নাম ছিল ফকির হাত। কুমিল্লা শহর থেকে মাত্র আট কিলোমিটার উত্তরে রেল লাইনের পাশঘেঁষে অবস্থিত একটি শান্ত গ্রাম। সেখানে পাক হানাদার বাহিনীর একটি ক্যাম্প স্থাপন করা হয়েছিল। নিরীহ নিরস্ত্র বাঙালিদের স্টেশন সংলগ্ন ভ্যাঙ্গরা বাড়িতে স্থাপিত এ ক্যাম্পে এনে নির্মম্ভাবে হত্যা করা হতো। তাদের বধ করার কৌশল ছিল […]",
   "source_url": "https://songramernotebook.com/archives/370308",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -40057,6 +40086,7 @@
   "name_bn": "বড়ইতলা বধ্যভূমি",
   "name_en": null,
   "type": [
+   "killing_field",
    "genocide_site"
   ],
   "division_id": 1,
@@ -42762,7 +42792,7 @@
   ],
   "division_id": 2,
   "district_id": 10,
-  "upazila_id": null,
+  "upazila_id": 471,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -42775,7 +42805,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -45555,7 +45585,7 @@
   ],
   "division_id": 7,
   "district_id": 53,
-  "upazila_id": null,
+  "upazila_id": 426,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -45568,7 +45598,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -45588,7 +45618,7 @@
   ],
   "division_id": 7,
   "district_id": 53,
-  "upazila_id": null,
+  "upazila_id": 426,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -45601,7 +45631,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -53447,7 +53477,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -53460,7 +53490,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -53480,7 +53510,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -53493,7 +53523,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58092,7 +58122,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 34,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58105,7 +58135,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58224,7 +58254,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 34,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58237,7 +58267,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58290,7 +58320,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 308,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58303,7 +58333,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58323,7 +58353,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 308,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58336,7 +58366,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58388,7 +58418,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 307,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58401,7 +58431,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58454,7 +58484,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 309,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58467,7 +58497,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58487,7 +58517,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 309,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58500,7 +58530,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58520,7 +58550,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 309,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58533,7 +58563,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58586,7 +58616,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 309,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58599,7 +58629,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58619,7 +58649,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 309,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58632,7 +58662,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -58652,7 +58682,7 @@
   ],
   "division_id": 7,
   "district_id": 56,
-  "upazila_id": 436,
+  "upazila_id": 435,
   "union_id": 4099,
   "village_id": 63508,
   "city_corporation_id": null,
@@ -58665,7 +58695,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -59355,7 +59385,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -60130,7 +60160,7 @@
   ],
   "division_id": 7,
   "district_id": 57,
-  "upazila_id": null,
+  "upazila_id": 437,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -60143,7 +60173,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -60196,7 +60226,7 @@
   ],
   "division_id": 7,
   "district_id": 57,
-  "upazila_id": null,
+  "upazila_id": 311,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -60209,7 +60239,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -60229,7 +60259,7 @@
   ],
   "division_id": 7,
   "district_id": 57,
-  "upazila_id": null,
+  "upazila_id": 310,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -60242,7 +60272,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -60458,7 +60488,7 @@
   ],
   "division_id": 7,
   "district_id": 57,
-  "upazila_id": null,
+  "upazila_id": 310,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -60471,7 +60501,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -60491,7 +60521,7 @@
   ],
   "division_id": 7,
   "district_id": 57,
-  "upazila_id": null,
+  "upazila_id": 310,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -60504,7 +60534,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -61770,7 +61800,8 @@
   "name_bn": "নূরপুর বিদ্যুৎ কেন্দ্র টর্চার সেল",
   "name_en": null,
   "type": [
-   "killing_field"
+   "killing_field",
+   "torture_centre"
   ],
   "division_id": 3,
   "district_id": 14,
@@ -66876,7 +66907,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -66889,7 +66920,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -66909,7 +66940,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 246,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -66922,7 +66953,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -66942,7 +66973,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 246,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -66955,7 +66986,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67074,7 +67105,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67087,7 +67118,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67107,7 +67138,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67120,7 +67151,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67206,7 +67237,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67219,7 +67250,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67239,7 +67270,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67252,7 +67283,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67272,7 +67303,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 248,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67285,7 +67316,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67305,7 +67336,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67318,7 +67349,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67338,7 +67369,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67351,7 +67382,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67371,7 +67402,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67384,7 +67415,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67404,7 +67435,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67417,7 +67448,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -67437,7 +67468,7 @@
   ],
   "division_id": 2,
   "district_id": 40,
-  "upazila_id": null,
+  "upazila_id": 249,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -67450,7 +67481,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -72301,7 +72332,7 @@
   ],
   "division_id": 6,
   "district_id": 51,
-  "upazila_id": null,
+  "upazila_id": 31,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -72314,7 +72345,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73222,7 +73253,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73235,7 +73266,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73255,7 +73286,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 53,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73268,7 +73299,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73354,7 +73385,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73367,7 +73398,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73387,7 +73418,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73400,7 +73431,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73420,7 +73451,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73433,7 +73464,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73453,7 +73484,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73466,7 +73497,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73519,7 +73550,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73532,7 +73563,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73683,7 +73714,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73696,7 +73727,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -73749,7 +73780,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 345,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -73762,7 +73793,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -75720,7 +75751,7 @@
   ],
   "division_id": 2,
   "district_id": 44,
-  "upazila_id": null,
+  "upazila_id": 403,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -75733,7 +75764,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76258,7 +76289,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76389,7 +76420,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76574,7 +76605,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": 433,
+  "upazila_id": 304,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -76587,7 +76618,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76607,7 +76638,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": 433,
+  "upazila_id": 304,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -76620,7 +76651,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76673,7 +76704,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": 433,
+  "upazila_id": 304,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -76686,7 +76717,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76706,7 +76737,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": 433,
+  "upazila_id": 304,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -76719,7 +76750,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76739,7 +76770,7 @@
   ],
   "division_id": 7,
   "district_id": 55,
-  "upazila_id": 433,
+  "upazila_id": 304,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -76752,7 +76783,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -76851,7 +76882,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -79733,7 +79764,7 @@
   ],
   "division_id": 6,
   "district_id": 52,
-  "upazila_id": null,
+  "upazila_id": 32,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -79746,7 +79777,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -79799,7 +79830,7 @@
   ],
   "division_id": 6,
   "district_id": 52,
-  "upazila_id": null,
+  "upazila_id": 424,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -79812,7 +79843,7 @@
   "description": null,
   "source_url": "https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/blob/main/%E0%A6%97%E0%A6%A3%E0%A6%95%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "repo_list"
   ],
@@ -86945,8 +86976,8 @@
  },
  {
   "id": 2694,
-  "name_bn": "Kishira boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Kishira boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -86977,8 +87008,8 @@
  },
  {
   "id": 2695,
-  "name_bn": "Gava boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Gava boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87009,8 +87040,8 @@
  },
  {
   "id": 2696,
-  "name_bn": "East yearbeg infront of Chandpur bridge (west side)",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "East yearbeg infront of Chandpur bridge (west side)",
   "type": [
    "killing_field"
   ],
@@ -87041,8 +87072,8 @@
  },
  {
   "id": 2697,
-  "name_bn": "Pourashava kheya ghat boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Pourashava kheya ghat boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87073,8 +87104,8 @@
  },
  {
   "id": 2698,
-  "name_bn": "Itbaria boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Itbaria boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87105,8 +87136,8 @@
  },
  {
   "id": 2699,
-  "name_bn": "Baroibari boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Baroibari boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87137,8 +87168,8 @@
  },
  {
   "id": 2700,
-  "name_bn": "Dakbanglo post office boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Dakbanglo post office boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87169,8 +87200,8 @@
  },
  {
   "id": 2701,
-  "name_bn": "Sourjomoni boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Sourjomoni boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87201,8 +87232,8 @@
  },
  {
   "id": 2702,
-  "name_bn": "Jangal grave yard vill gangal, mogra union",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Jangal grave yard vill gangal, mogra union",
   "type": [
    "killing_field"
   ],
@@ -87233,8 +87264,8 @@
  },
  {
   "id": 2703,
-  "name_bn": "Kollapathor shahid shamadi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Kollapathor shahid shamadi",
   "type": [
    "killing_field"
   ],
@@ -87265,8 +87296,8 @@
  },
  {
   "id": 2704,
-  "name_bn": "Kharghor grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Kharghor grave yard",
   "type": [
    "killing_field"
   ],
@@ -87297,8 +87328,8 @@
  },
  {
   "id": 2705,
-  "name_bn": "Boddobhumi near Dakatia river",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Boddobhumi near Dakatia river",
   "type": [
    "killing_field"
   ],
@@ -87330,8 +87361,8 @@
  },
  {
   "id": 2706,
-  "name_bn": "Manra munshibari grave yard of Hasnabad union",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Manra munshibari grave yard of Hasnabad union",
   "type": [
    "killing_field"
   ],
@@ -87363,8 +87394,8 @@
  },
  {
   "id": 2707,
-  "name_bn": "Bagbari boddbhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Bagbari boddbhumi",
   "type": [
    "killing_field"
   ],
@@ -87395,8 +87426,8 @@
  },
  {
   "id": 2708,
-  "name_bn": "Bondor boddobhumi chirty complex",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Bondor boddobhumi chirty complex",
   "type": [
    "killing_field"
   ],
@@ -87427,8 +87458,8 @@
  },
  {
   "id": 2709,
-  "name_bn": "Mojaforabad boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Mojaforabad boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87459,8 +87490,8 @@
  },
  {
   "id": 2710,
-  "name_bn": "Boddobhumi of 1971",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Boddobhumi of 1971",
   "type": [
    "killing_field"
   ],
@@ -87491,8 +87522,8 @@
  },
  {
   "id": 2711,
-  "name_bn": "Madharipur sabek jut miler boddbhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Madharipur sabek jut miler boddbhumi",
   "type": [
    "killing_field"
   ],
@@ -87523,8 +87554,8 @@
  },
  {
   "id": 2712,
-  "name_bn": "Kendoua union boddbhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Kendoua union boddbhumi",
   "type": [
    "killing_field"
   ],
@@ -87555,8 +87586,8 @@
  },
  {
   "id": 2713,
-  "name_bn": "Mitha pokor boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Mitha pokor boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87587,8 +87618,8 @@
  },
  {
   "id": 2714,
-  "name_bn": "Rajour upozalai shaindia ghat boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Rajour upozalai shaindia ghat boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87619,9 +87650,10 @@
  },
  {
   "id": 2715,
-  "name_bn": "Mass grave yard, jamalpur shasanghat, sherpur.Near Jamalpur bridge",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Mass grave yard, jamalpur shasanghat, sherpur.Near Jamalpur bridge",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 8,
@@ -87651,8 +87683,8 @@
  },
  {
   "id": 2716,
-  "name_bn": "Haokhali longair boddhumi, lingair union",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Haokhali longair boddhumi, lingair union",
   "type": [
    "killing_field"
   ],
@@ -87684,8 +87716,8 @@
  },
  {
   "id": 2717,
-  "name_bn": "Shalihar boddhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shalihar boddhumi",
   "type": [
    "killing_field"
   ],
@@ -87716,8 +87748,8 @@
  },
  {
   "id": 2718,
-  "name_bn": "Doakhola Boddobhumi stand north side of Aiman river",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Doakhola Boddobhumi stand north side of Aiman river",
   "type": [
    "killing_field"
   ],
@@ -87748,8 +87780,8 @@
  },
  {
   "id": 2719,
-  "name_bn": "Near kali barimondir boddhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Near kali barimondir boddhumi",
   "type": [
    "killing_field"
   ],
@@ -87780,8 +87812,8 @@
  },
  {
   "id": 2720,
-  "name_bn": "Boddhumi wilson road Bandar, Situated west-south sidof sirs-ud-dola club ground",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Boddhumi wilson road Bandar, Situated west-south sidof sirs-ud-dola club ground",
   "type": [
    "killing_field"
   ],
@@ -87812,9 +87844,10 @@
  },
  {
   "id": 2721,
-  "name_bn": "Baddohumi/Mass graveyard purbaopara",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Baddohumi/Mass graveyard purbaopara",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 1,
@@ -87844,8 +87877,8 @@
  },
  {
   "id": 2722,
-  "name_bn": "Lakshinagor Purbapara Boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Lakshinagor Purbapara Boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -87877,8 +87910,8 @@
  },
  {
   "id": 2723,
-  "name_bn": "Birishiri boddhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Birishiri boddhumi",
   "type": [
    "killing_field"
   ],
@@ -87909,9 +87942,10 @@
  },
  {
   "id": 2724,
-  "name_bn": "Mohishar mass gravereard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Mohishar mass gravereard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 1,
@@ -87941,8 +87975,8 @@
  },
  {
   "id": 2725,
-  "name_bn": "South boddhumi Monohar bazar grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "South boddhumi Monohar bazar grave yard",
   "type": [
    "killing_field"
   ],
@@ -87973,8 +88007,8 @@
  },
  {
   "id": 2726,
-  "name_bn": "Modhupur boddhubhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Modhupur boddhubhumi",
   "type": [
    "killing_field"
   ],
@@ -88006,8 +88040,8 @@
  },
  {
   "id": 2727,
-  "name_bn": "Boddobhumi Stand near piljong Higher secondary school",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Boddobhumi Stand near piljong Higher secondary school",
   "type": [
    "killing_field"
   ],
@@ -88038,8 +88072,8 @@
  },
  {
   "id": 2728,
-  "name_bn": "Hazirbag grave yeard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Hazirbag grave yeard",
   "type": [
    "killing_field"
   ],
@@ -88070,8 +88104,8 @@
  },
  {
   "id": 2729,
-  "name_bn": "Chandpur school near Bridge Shahid Muktijoddha grav yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Chandpur school near Bridge Shahid Muktijoddha grav yard",
   "type": [
    "killing_field"
   ],
@@ -88103,8 +88137,8 @@
  },
  {
   "id": 2730,
-  "name_bn": "Bir Shrestho Nur Mohammad grave yard in kashipur",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Bir Shrestho Nur Mohammad grave yard in kashipur",
   "type": [
    "killing_field"
   ],
@@ -88135,8 +88169,8 @@
  },
  {
   "id": 2731,
-  "name_bn": "Chuknagar boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Chuknagar boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88167,8 +88201,8 @@
  },
  {
   "id": 2732,
-  "name_bn": "Gorai River boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Gorai River boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88199,8 +88233,8 @@
  },
  {
   "id": 2733,
-  "name_bn": "Magura PTI boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Magura PTI boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88231,9 +88265,10 @@
  },
  {
   "id": 2734,
-  "name_bn": "Arapara Rest house mass grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Arapara Rest house mass grave yard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 4,
@@ -88263,8 +88298,8 @@
  },
  {
   "id": 2735,
-  "name_bn": "Near Judge Court boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Near Judge Court boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88295,9 +88330,10 @@
  },
  {
   "id": 2736,
-  "name_bn": "Jalalpur mass graveyard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Jalalpur mass graveyard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 4,
@@ -88327,8 +88363,8 @@
  },
  {
   "id": 2737,
-  "name_bn": "Shahid Muktijoddah graveyard in Magura union",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shahid Muktijoddah graveyard in Magura union",
   "type": [
    "killing_field"
   ],
@@ -88359,8 +88395,8 @@
  },
  {
   "id": 2738,
-  "name_bn": "Akkelpur khokon pikar boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Akkelpur khokon pikar boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88391,8 +88427,8 @@
  },
  {
   "id": 2739,
-  "name_bn": "Kulfogpur boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Kulfogpur boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88423,8 +88459,8 @@
  },
  {
   "id": 2740,
-  "name_bn": "Durgapur Boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Durgapur Boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88455,8 +88491,8 @@
  },
  {
   "id": 2741,
-  "name_bn": "Ashranda bazar",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Ashranda bazar",
   "type": [
    "killing_field"
   ],
@@ -88487,9 +88523,10 @@
  },
  {
   "id": 2742,
-  "name_bn": "Moyna mass grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Moyna mass grave yard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 3,
@@ -88519,8 +88556,8 @@
  },
  {
   "id": 2743,
-  "name_bn": "Bera Bibi pilot High School grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Bera Bibi pilot High School grave yard",
   "type": [
    "killing_field"
   ],
@@ -88551,8 +88588,8 @@
  },
  {
   "id": 2744,
-  "name_bn": "Shakoa boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shakoa boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88584,8 +88621,8 @@
  },
  {
   "id": 2745,
-  "name_bn": "Talonda boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Talonda boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88616,8 +88653,8 @@
  },
  {
   "id": 2746,
-  "name_bn": "Padma nader darea T groin boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Padma nader darea T groin boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88649,8 +88686,8 @@
  },
  {
   "id": 2747,
-  "name_bn": "Baraihat Boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Baraihat Boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88681,8 +88718,8 @@
  },
  {
   "id": 2748,
-  "name_bn": "2 No. Adelapur union boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "2 No. Adelapur union boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88713,8 +88750,8 @@
  },
  {
   "id": 2749,
-  "name_bn": "Islampur kalebare boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Islampur kalebare boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88745,9 +88782,10 @@
  },
  {
   "id": 2750,
-  "name_bn": "South Udakkhali (mass grave yard)",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "South Udakkhali (mass grave yard)",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 7,
@@ -88778,8 +88816,8 @@
  },
  {
   "id": 2751,
-  "name_bn": "Goyaler Ghat Boddohumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Goyaler Ghat Boddohumi",
   "type": [
    "killing_field"
   ],
@@ -88810,8 +88848,8 @@
  },
  {
   "id": 2752,
-  "name_bn": "Shahid Mojoruddin, Father Late Shajimuddin, vill Chandra Khan grave yard of fulbari govt grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shahid Mojoruddin, Father Late Shajimuddin, vill Chandra Khan grave yard of fulbari govt grave yard",
   "type": [
    "killing_field"
   ],
@@ -88843,8 +88881,8 @@
  },
  {
   "id": 2753,
-  "name_bn": "Ramkrishnapur jharuer bil boddohumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Ramkrishnapur jharuer bil boddohumi",
   "type": [
    "killing_field"
   ],
@@ -88875,8 +88913,8 @@
  },
  {
   "id": 2754,
-  "name_bn": "Domdom bridge boddohumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Domdom bridge boddohumi",
   "type": [
    "killing_field"
   ],
@@ -88907,8 +88945,8 @@
  },
  {
   "id": 2755,
-  "name_bn": "Nesbotgonj Balarkhal boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Nesbotgonj Balarkhal boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -88939,8 +88977,8 @@
  },
  {
   "id": 2756,
-  "name_bn": "Dhontala Sobhanpara boddohumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Dhontala Sobhanpara boddohumi",
   "type": [
    "killing_field"
   ],
@@ -88971,8 +89009,8 @@
  },
  {
   "id": 2757,
-  "name_bn": "Shukhanpukhuri boddohumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shukhanpukhuri boddohumi",
   "type": [
    "killing_field"
   ],
@@ -89003,8 +89041,8 @@
  },
  {
   "id": 2758,
-  "name_bn": "bahegille bosneia para boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "bahegille bosneia para boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -89036,8 +89074,8 @@
  },
  {
   "id": 2759,
-  "name_bn": "Golna union, kaligong boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Golna union, kaligong boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -89069,8 +89107,8 @@
  },
  {
   "id": 2760,
-  "name_bn": "Golahat boddobhumi (koiagolahat)",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Golahat boddobhumi (koiagolahat)",
   "type": [
    "killing_field"
   ],
@@ -89102,8 +89140,8 @@
  },
  {
   "id": 2761,
-  "name_bn": "Shashia bazar boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Shashia bazar boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -89134,9 +89172,10 @@
  },
  {
   "id": 2762,
-  "name_bn": "Moheshkhala mass grave yard & wartime clinic",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Moheshkhala mass grave yard & wartime clinic",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 6,
@@ -89167,8 +89206,8 @@
  },
  {
   "id": 2763,
-  "name_bn": "Srimongol borboreia tea bagan alaka",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Srimongol borboreia tea bagan alaka",
   "type": [
    "killing_field"
   ],
@@ -89200,9 +89239,10 @@
  },
  {
   "id": 2764,
-  "name_bn": "Galimpur mass grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Galimpur mass grave yard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 6,
@@ -89233,8 +89273,8 @@
  },
  {
   "id": 2765,
-  "name_bn": "Sylhet cadet Collage",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Sylhet cadet Collage",
   "type": [
    "killing_field"
   ],
@@ -89265,9 +89305,10 @@
  },
  {
   "id": 2766,
-  "name_bn": "Lalmatia mass grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Lalmatia mass grave yard",
   "type": [
+   "mass_grave",
    "killing_field"
   ],
   "division_id": 6,
@@ -89297,8 +89338,8 @@
  },
  {
   "id": 2767,
-  "name_bn": "Barhal boddobhumi",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Barhal boddobhumi",
   "type": [
    "killing_field"
   ],
@@ -89330,8 +89371,8 @@
  },
  {
   "id": 2768,
-  "name_bn": "Burungabazar nass grave yard",
-  "name_en": null,
+  "name_bn": null,
+  "name_en": "Burungabazar nass grave yard",
   "type": [
    "killing_field"
   ],
@@ -89621,7 +89662,8 @@
   "name_bn": "ইপিআর গণহত্যা ঘাঘট পাড়",
   "name_en": null,
   "type": [
-   "killing_field"
+   "killing_field",
+   "genocide_site"
   ],
   "division_id": 7,
   "district_id": 2,
@@ -89785,7 +89827,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 348,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -89797,7 +89839,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488374",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -89817,7 +89859,7 @@
   ],
   "division_id": 7,
   "district_id": 2,
-  "upazila_id": null,
+  "upazila_id": 348,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -89829,7 +89871,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488374",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -91349,7 +91391,8 @@
   "name_bn": "মোগলবাসা গণহত্যা গণকবর",
   "name_en": null,
   "type": [
-   "mass_grave"
+   "mass_grave",
+   "genocide_site"
   ],
   "division_id": 7,
   "district_id": 54,
@@ -91929,7 +91972,7 @@
   ],
   "division_id": 7,
   "district_id": 54,
-  "upazila_id": null,
+  "upazila_id": 431,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -91941,7 +91984,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488376",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -94869,7 +94912,8 @@
   "name_bn": "বাঁশগাড়ী গণহত্যা নীলফামারী",
   "name_en": null,
   "type": [
-   "killing_field"
+   "killing_field",
+   "genocide_site"
   ],
   "division_id": 7,
   "district_id": 56,
@@ -95993,7 +96037,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96005,7 +96049,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96025,7 +96069,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96037,7 +96081,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96057,7 +96101,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96069,7 +96113,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96089,7 +96133,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96101,7 +96145,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96121,7 +96165,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 502,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96133,7 +96177,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96153,7 +96197,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96165,7 +96209,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96185,7 +96229,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96197,7 +96241,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96217,7 +96261,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96229,7 +96273,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -96249,7 +96293,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -96261,7 +96305,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97305,7 +97349,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 438,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97317,7 +97361,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97337,7 +97381,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97349,7 +97393,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97369,7 +97413,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97381,7 +97425,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97401,7 +97445,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97413,7 +97457,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97465,7 +97509,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97477,7 +97521,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97497,7 +97541,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97509,7 +97553,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97529,7 +97573,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97541,7 +97585,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97561,7 +97605,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97573,7 +97617,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97593,7 +97637,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97605,7 +97649,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -97625,7 +97669,7 @@
   ],
   "division_id": 7,
   "district_id": 58,
-  "upazila_id": null,
+  "upazila_id": 313,
   "union_id": null,
   "village_id": null,
   "city_corporation_id": null,
@@ -97637,7 +97681,7 @@
   "description": null,
   "source_url": "https://songramernotebook.com/archives/488380",
   "parent_matched": true,
-  "parent_match_level": "district",
+  "parent_match_level": "upazila",
   "sources": [
    "songramernotebook"
   ],
@@ -98895,5 +98939,1331 @@
   "serial_source": null,
   "thana_id": null,
   "city_area_id": null
+ },
+ {
+  "id": 3069,
+  "name_bn": "মাইজদী কোর্ট রেলস্টেশন বধ্যভূমি",
+  "name_en": null,
+  "type": [
+   "killing_field"
+  ],
+  "division_id": 2,
+  "district_id": 12,
+  "upazila_id": 367,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মাইজদী কোর্ট রেলওয়ে স্টেশনের দক্ষিণ পাশে, নোয়াখালী সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "মাইজদী কোর্ট রেলওয়ে স্টেশনের দক্ষিণ পাশে এই বধ্যভূমিটি অবস্থিত। মুক্তিযুদ্ধের সময় এখানে ৩০ থেকে ৪০ জন মানুষকে হত্যা করে মাটিচাপা দেওয়া হয়েছিল।",
+  "source_url": null,
+  "parent_matched": true,
+  "parent_match_level": "municipality",
+  "sources": [
+   "jumman"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": 241,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3070,
+  "name_bn": "কুড়িগ্রাম শহর গণহত্যা",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 7,
+  "district_id": 54,
+  "upazila_id": 430,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "নতুন শহর কুড়িগ্রাম",
+  "village_name_source": null,
+  "date": null,
+  "description": "কুড়িগ্রাম শহর গণহত্যা — নতুন শহর কুড়িগ্রাম। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488376",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3071,
+  "name_bn": "রংপুর শহর গণহত্যা ৩ মার্চ ১৯৭১",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 7,
+  "district_id": 2,
+  "upazila_id": 345,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "কোতয়ালী",
+  "village_name_source": null,
+  "date": null,
+  "description": "রংপুর শহর গণহত্যা ৩ মার্চ ১৯৭১ — কোতয়ালী। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488374",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3072,
+  "name_bn": "লালমনিরহাট শ্মশানঘাট বধ্যভূমি",
+  "name_en": null,
+  "type": [
+   "killing_field"
+  ],
+  "division_id": 7,
+  "district_id": 55,
+  "upazila_id": 433,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "লালমনিরহাট সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "লালমনিরহাট শ্মশানঘাট বধ্যভূমি — লালমনিরহাট সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488375",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3073,
+  "name_bn": "হাসানপুর পুকুরপাড়",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 2,
+  "district_id": 10,
+  "upazila_id": 108,
+  "union_id": 1066,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মোকড়া, লাঙ্গলকোট",
+  "village_name_source": null,
+  "date": null,
+  "description": "হাসানপুর পুকুরপাড় — মোকড়া, লাঙ্গলকোট। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488589",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3074,
+  "name_bn": "মহিউদ্দিন নগরে নাম না জানা ৫ জন শহীদের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": 2967,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "সুলতানপুর, ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "মহিউদ্দিন নগরে নাম না জানা ৫ জন শহীদের গণকবর — সুলতানপুর, ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3075,
+  "name_bn": "দাউরা শ্মশানের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": 3016,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "গুনিয়াউক, নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "দাউরা শ্মশানের গণকবর — গুনিয়াউক, নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3076,
+  "name_bn": "বরুড়া শ্মশানে, গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": 3016,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "গুনিয়াউক , নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "বরুড়া শ্মশানে, গণকবর — গুনিয়াউক , নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3077,
+  "name_bn": "গুটমা শ্মশানের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": 3016,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "গুনিয়াউক , নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "গুটমা শ্মশানের গণকবর — গুনিয়াউক , নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3078,
+  "name_bn": "নিশ্চিন্তপুর শ্মশানের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": 3016,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "গুনিয়াউক, নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "নিশ্চিন্তপুর শ্মশানের গণকবর — গুনিয়াউক, নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3079,
+  "name_bn": "চিতনা শ্মশানের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": 3016,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "গুনিয়াউক, নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "চিতনা শ্মশানের গণকবর — গুনিয়াউক, নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3080,
+  "name_bn": "অজ্ঞাত মুক্তিযোদ্ধার গণকবর ( নাছিরনগর)",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "অজ্ঞাত মুক্তিযোদ্ধার গণকবর ( নাছিরনগর) — নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3081,
+  "name_bn": "কুলিকুন্ডা শ্মশানে, গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 250,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "নাছিরনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "কুলিকুন্ডা শ্মশানে, গণকবর — নাছিরনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3082,
+  "name_bn": "দরখার গ্রামের দক্ষিণে গৌরাঙ্গ কর্মকারের পুকুরপাড়ে ৩ জনের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "দরখার গ্রামের দক্ষিণে গৌরাঙ্গ কর্মকারের পুকুরপাড়ে ৩ জনের গণকবর — আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3083,
+  "name_bn": "মনিয়ন্দ গ্রামের আজিজ সর্দারের বাড়ির গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": 2930,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মনিয়ন্দ, আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "মনিয়ন্দ গ্রামের আজিজ সর্দারের বাড়ির গণকবর — মনিয়ন্দ, আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3084,
+  "name_bn": "মনিয়ন্দ রেলওয়ে ব্রিজের পশ্চিম পাশে গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": 2930,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মনিয়ন্দ, আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "মনিয়ন্দ রেলওয়ে ব্রিজের পশ্চিম পাশে গণকবর — মনিয়ন্দ, আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3085,
+  "name_bn": "নারায়ণপুর ব্রিজ গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": 2932,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "আখাউড়া ( দঃ ), আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "নারায়ণপুর ব্রিজ গণকবর — আখাউড়া ( দঃ ), আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3086,
+  "name_bn": "দুর্গাপুরের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": 2931,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "আখাউড়া ( উত্তর ), আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "দুর্গাপুরের গণকবর — আখাউড়া ( উত্তর ), আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3087,
+  "name_bn": "রঘুনাথপুরের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": 2980,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "বায়েক, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "রঘুনাথপুরের গণকবর — বায়েক, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3088,
+  "name_bn": "মাদলার গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": 2980,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "বায়েক, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "মাদলার গণকবর — বায়েক, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3089,
+  "name_bn": "আকবপুর অজ্ঞাত মুক্তিযোদ্ধাদের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "কসবা, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "আকবপুর অজ্ঞাত মুক্তিযোদ্ধাদের গণকবর — কসবা, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3090,
+  "name_bn": "আড়াইবাড়ির গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "কসবা, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "আড়াইবাড়ির গণকবর — কসবা, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3091,
+  "name_bn": "শ্রীরামপুরী গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 249,
+  "union_id": 3007,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "শ্রীরামপুর, নবীনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "শ্রীরামপুরী গণকবর — শ্রীরামপুর, নবীনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3092,
+  "name_bn": "লালপুরের, গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 462,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "পূর্ব শরীফপুর, আশুগঞ্জ",
+  "village_name_source": null,
+  "date": null,
+  "description": "লালপুরের, গণকবর — পূর্ব শরীফপুর, আশুগঞ্জ। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3093,
+  "name_bn": "গোপালপুর গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 249,
+  "union_id": 3007,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "শ্রীরামপুর, নবীনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "গোপালপুর গণকবর — শ্রীরামপুর, নবীনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3094,
+  "name_bn": "নাটাই গ্রামের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "চাঁদপুর, ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "নাটাই গ্রামের গণকবর — চাঁদপুর, ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3095,
+  "name_bn": "রামরাইল ঈদগাহ মাঠের পাশের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ছান্দুরা, ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "রামরাইল ঈদগাহ মাঠের পাশের গণকবর — ছান্দুরা, ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3096,
+  "name_bn": "সেমন্তঘর গ্রামের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 249,
+  "union_id": 2989,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "বিদ্যাকুট, নবীনগর",
+  "village_name_source": null,
+  "date": null,
+  "description": "সেমন্তঘর গ্রামের গণকবর — বিদ্যাকুট, নবীনগর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3097,
+  "name_bn": "খালাজোড়ার গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 246,
+  "union_id": 2934,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মোগড়া, আখাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "খালাজোড়ার গনকবর — মোগড়া, আখাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3098,
+  "name_bn": "চাঁদপুরের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "দক্ষিণ ইছাপুর, ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "চাঁদপুরের গণকবর — দক্ষিণ ইছাপুর, ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3099,
+  "name_bn": "রাউতহাট গ্রামের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মনিয়ন্দ, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "রাউতহাট গ্রামের গনকবর — মনিয়ন্দ, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3100,
+  "name_bn": "খাড়েরা হাইস্কুলের পুকুরের পশ্চিম পাশের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 248,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "মনিয়ন্দ, কসবা",
+  "village_name_source": null,
+  "date": null,
+  "description": "খাড়েরা হাইস্কুলের পুকুরের পশ্চিম পাশের গণকবর — মনিয়ন্দ, কসবা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3101,
+  "name_bn": "উত্তর সিঙ্গার বিল বাজারের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "উত্তর সিঙ্গার বিল, ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "উত্তর সিঙ্গার বিল বাজারের গণকবর — উত্তর সিঙ্গার বিল, ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3102,
+  "name_bn": "চন্দার চরের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 2,
+  "district_id": 40,
+  "upazila_id": 399,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "বিদ্যাকুট , ব্রাহ্মণবাড়িয়া সদর",
+  "village_name_source": null,
+  "date": null,
+  "description": "চন্দার চরের গণকবর — বিদ্যাকুট , ব্রাহ্মণবাড়িয়া সদর। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/488568",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3103,
+  "name_bn": "সায়পুর",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 6,
+  "district_id": 51,
+  "upazila_id": 289,
+  "union_id": 3693,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ইউনিয়ন: উত্তর শাহবাজপুর, থানা: বড়লেখা",
+  "village_name_source": null,
+  "date": null,
+  "description": "সায়পুর — ইউনিয়ন: উত্তর শাহবাজপুর, থানা: বড়লেখা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/489032",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3104,
+  "name_bn": "কেছরী গুল",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 6,
+  "district_id": 51,
+  "upazila_id": 289,
+  "union_id": 3685,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ইউনিয়ন: বড়লেখা, থানা: বড়লেখা",
+  "village_name_source": null,
+  "date": null,
+  "description": "কেছরী গুল — ইউনিয়ন: বড়লেখা, থানা: বড়লেখা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/489032",
+  "parent_matched": true,
+  "parent_match_level": "union",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3105,
+  "name_bn": "উত্তর ভবানীপুর",
+  "name_en": null,
+  "type": [
+   "genocide_site"
+  ],
+  "division_id": 6,
+  "district_id": 51,
+  "upazila_id": 289,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ইউনিয়ন: পশ্চিম জুরী, থানা: বড়লেখা",
+  "village_name_source": null,
+  "date": null,
+  "description": "উত্তর ভবানীপুর — ইউনিয়ন: পশ্চিম জুরী, থানা: বড়লেখা। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/489032",
+  "parent_matched": true,
+  "parent_match_level": "upazila",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": null,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3106,
+  "name_bn": "কুলাউড়া বালিকা উচ্চ বিদ্যালয়ের দক্ষিণ-পূর্ব কোণায় গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 6,
+  "district_id": 51,
+  "upazila_id": 456,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ইউনিয়ন: কুলাউড়া পৌরসভা, থানা: কুলাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "কুলাউড়া বালিকা উচ্চ বিদ্যালয়ের দক্ষিণ-পূর্ব কোণায় গণকবর — ইউনিয়ন: কুলাউড়া পৌরসভা, থানা: কুলাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/489032",
+  "parent_matched": true,
+  "parent_match_level": "municipality",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": 187,
+  "municipality_area_id": null
+ },
+ {
+  "id": 3107,
+  "name_bn": "বিচারকান্দি গ্রামের গণকবর",
+  "name_en": null,
+  "type": [
+   "mass_grave"
+  ],
+  "division_id": 6,
+  "district_id": 51,
+  "upazila_id": 456,
+  "union_id": null,
+  "village_id": null,
+  "city_corporation_id": null,
+  "latitude": null,
+  "longitude": null,
+  "location_text": "ইউনিয়ন: কুলাউড়া পৌরসভা, থানা: কুলাউড়া",
+  "village_name_source": null,
+  "date": null,
+  "description": "বিচারকান্দি গ্রামের গণকবর — ইউনিয়ন: কুলাউড়া পৌরসভা, থানা: কুলাউড়া। সংগ্রামের নোটবুকের জেলা তালিকা অনুযায়ী।",
+  "source_url": "https://songramernotebook.com/archives/489032",
+  "parent_matched": true,
+  "parent_match_level": "municipality",
+  "sources": [
+   "songramernotebook"
+  ],
+  "mouza": null,
+  "dag_no": null,
+  "khatian_no": null,
+  "serial_source": null,
+  "thana_id": null,
+  "city_area_id": null,
+  "municipality_id": 187,
+  "municipality_area_id": null
  }
 ]
