@@ -6,8 +6,7 @@
     "formed_year": 1829,
     "bbs_code": 30,
     "latitude": 23.810332,
-    "longitude": 90.412518,
-    "cluster_id": 10
+    "longitude": 90.412518
   },
   {
     "id": 2,
@@ -16,8 +15,7 @@
     "formed_year": 1829,
     "bbs_code": 20,
     "latitude": 22.356851,
-    "longitude": 91.783182,
-    "cluster_id": 12
+    "longitude": 91.783182
   },
   {
     "id": 3,
@@ -26,8 +24,7 @@
     "formed_year": 1829,
     "bbs_code": 50,
     "latitude": 24.363589,
-    "longitude": 88.624135,
-    "cluster_id": 13
+    "longitude": 88.624135
   },
   {
     "id": 4,
@@ -36,8 +33,7 @@
     "formed_year": 1960,
     "bbs_code": 40,
     "latitude": 22.845641,
-    "longitude": 89.540328,
-    "cluster_id": 11
+    "longitude": 89.540328
   },
   {
     "id": 5,
@@ -46,8 +42,7 @@
     "formed_year": 1993,
     "bbs_code": 10,
     "latitude": 22.701002,
-    "longitude": 90.353451,
-    "cluster_id": 17
+    "longitude": 90.353451
   },
   {
     "id": 6,
@@ -56,8 +51,7 @@
     "formed_year": 1995,
     "bbs_code": 70,
     "latitude": 24.894929,
-    "longitude": 91.868706,
-    "cluster_id": 14
+    "longitude": 91.868706
   },
   {
     "id": 7,
@@ -66,8 +60,7 @@
     "formed_year": 2010,
     "bbs_code": 55,
     "latitude": 25.743892,
-    "longitude": 89.275227,
-    "cluster_id": 15
+    "longitude": 89.275227
   },
   {
     "id": 8,
@@ -76,7 +69,6 @@
     "formed_year": 2015,
     "bbs_code": 45,
     "latitude": 24.747149,
-    "longitude": 90.420273,
-    "cluster_id": 16
+    "longitude": 90.420273
   }
 ]

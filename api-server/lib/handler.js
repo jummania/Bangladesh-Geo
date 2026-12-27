@@ -68,7 +68,7 @@ const TABLES={
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
 function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
-const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','wiki_title','mauza_en','ward','location_text'];
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text'];
 const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',thana_id:'thanas',union_id:'unions'};
 let parentNames=null;
 function ensureParentNames(){

@@ -653,15 +653,10 @@ function detailFacts(table,row,extraCounts,chain){
  if(row.status_bn)add('অবস্থা',isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):row.status_bn);
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
- if(!row.district_id)add('জেলা (সূত্র অনুযায়ী)',row.district_name_source);
- if(!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_name_source);
- if(!row.village_id)add('গ্রাম (সূত্র অনুযায়ী)',row.village_name_source);
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  let html='';
  if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  const desc=isEn()?(row.description_en||row.description||row.description_bn):(row.description_bn||row.description||row.description_en); if(desc)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(desc)}</p>`;
- if(row.source_url)html+=`<p><a href="${esc(row.source_url)}" target="_blank" rel="noopener">${L('মূল সূত্র','Original source')}</a></p>`;
- if(row.wiki_title)html+=`<p><a href="https://bn.wikipedia.org/wiki/${encodeURIComponent(row.wiki_title.replace(/ /g,'_'))}" target="_blank" rel="noopener">${L('উইকিপিডিয়ায় পড়ুন','Read on Wikipedia')}</a></p>`;
  return html;
 }
 const EN_LABELS={title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
