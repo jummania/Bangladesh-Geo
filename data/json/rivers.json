@@ -1511,14 +1511,16 @@
  },
  {
   "id": 66,
-  "name_bn": "ইছামতি-কালিন্দি/ ইছামতি/ কালিন্দি",
+  "name_bn": "ইছামতি-কালিন্দী",
   "name_en": null,
   "division_ids": [
    4
   ],
   "district_ids": [
    39,
-   35
+   35,
+   5,
+   34
   ],
   "upazila_ids": [
    243,
@@ -1658,7 +1660,10 @@
    20,
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   444,
+   254
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা",
   "outfall_mouth": "মাতামুহরী",
@@ -2198,7 +2203,10 @@
   "district_ids": [
    51
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   476,
+   456
+  ],
   "parent_river_id": null,
   "source_mouth": "জুরী",
   "outfall_mouth": "ফানাই",
@@ -2771,7 +2779,9 @@
   "district_ids": [
    30
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   21
+  ],
   "parent_river_id": null,
   "source_mouth": "আড়িয়াল খাঁ নরসিংদী (লোয়ার)",
   "outfall_mouth": "মেঘনা (আপার)",
@@ -4321,7 +4331,10 @@
   "district_ids": [
    25
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   193,
+   378
+  ],
   "parent_river_id": 1136,
   "source_mouth": "মেঘনা (আপার)",
   "outfall_mouth": "নিম্নাঞ্চল (কুলিয়ারচর)",
@@ -5124,7 +5137,9 @@
   "district_ids": [
    52
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   451
+  ],
   "parent_river_id": 411,
   "source_mouth": "চিলাই (সুনামগঞ্জ)",
   "outfall_mouth": "নয়া গাং খোসিয়ামারা)",
@@ -7856,7 +7871,10 @@
   "district_ids": [
    8
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   84,
+   361
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "ভারত",
@@ -10680,7 +10698,7 @@
  },
  {
   "id": 468,
-  "name_bn": null,
+  "name_bn": "জোয়ারিয়া নালা",
   "name_en": null,
   "division_ids": [
    2
@@ -10688,7 +10706,10 @@
   "district_ids": [
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   494,
+   258
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা",
   "outfall_mouth": null,
@@ -10708,9 +10729,15 @@
   ],
   "district_ids": [
    11,
-   24
+   24,
+   64
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   112,
+   117,
+   340,
+   190
+  ],
   "parent_river_id": 711,
   "source_mouth": "পয়সা",
   "outfall_mouth": "শোলদহ",
@@ -11515,7 +11542,11 @@
    1,
    22
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   45,
+   343,
+   14
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা",
   "outfall_mouth": "হালদা",
@@ -13381,7 +13412,10 @@
   "district_ids": [
    9
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   91,
+   95
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "আইমান-আখিলা",
@@ -14170,7 +14204,10 @@
   "district_ids": [
    11
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   117,
+   109
+  ],
   "parent_river_id": 53,
   "source_mouth": "আশোকাঠি",
   "outfall_mouth": "ওটরা",
@@ -15075,7 +15112,10 @@
   "district_ids": [
    39
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   243,
+   398
+  ],
   "parent_river_id": 943,
   "source_mouth": "বেতনা",
   "outfall_mouth": "মজুমদার খাল",
@@ -15511,7 +15551,10 @@
   "district_ids": [
    17
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   150,
+   12
+  ],
   "parent_river_id": null,
   "source_mouth": "লাঙ্গালিয়া",
   "outfall_mouth": "বংশী",
@@ -16527,7 +16570,10 @@
    15,
    39
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   140,
+   241
+  ],
   "parent_river_id": 98,
   "source_mouth": "কপোতাক্ষ",
   "outfall_mouth": "কয়রা",
@@ -18252,7 +18298,10 @@
   "district_ids": [
    54
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   298,
+   431
+  ],
   "parent_river_id": 791,
   "source_mouth": "ফুলকুমার",
   "outfall_mouth": "ফুলকুমার",
@@ -18954,7 +19003,9 @@
   "district_ids": [
    18
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   163
+  ],
   "parent_river_id": 325,
   "source_mouth": "গুলিশাখালী",
   "outfall_mouth": "লোহালিয়া",
@@ -19946,7 +19997,10 @@
   "district_ids": [
    16
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   147,
+   148
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "সাগরখালী",
@@ -20418,8 +20472,15 @@
   "division_ids": [
    1
   ],
-  "district_ids": [],
-  "upazila_ids": [],
+  "district_ids": [
+   26,
+   32
+  ],
+  "upazila_ids": [
+   379,
+   380,
+   389
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "কীর্তিনাশা",
@@ -21033,14 +21094,12 @@
   "name_bn": "বুড়াইল (পরশুরাম)",
   "name_en": null,
   "division_ids": [
-   2
+   7
   ],
   "district_ids": [
-   43
+   2
   ],
-  "upazila_ids": [
-   263
-  ],
+  "upazila_ids": [],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "শ্যামাসুন্দরী",
@@ -23159,7 +23218,9 @@
   "district_ids": [
    52
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   451
+  ],
   "parent_river_id": null,
   "source_mouth": null,
   "outfall_mouth": "চিলাই",
@@ -23385,7 +23446,10 @@
   "district_ids": [
    39
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   243,
+   398
+  ],
   "parent_river_id": 1342,
   "source_mouth": "সোনাই (সাতক্ষীরা)",
   "outfall_mouth": "সাতক্ষীরা খাল",
@@ -23616,7 +23680,10 @@
   "district_ids": [
    1
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   1,
+   45
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ি এলাকা",
   "outfall_mouth": "হালদা",
@@ -24032,7 +24099,9 @@
   "district_ids": [
    52
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   451
+  ],
   "parent_river_id": null,
   "source_mouth": "ভারত (মেঘালয়)",
   "outfall_mouth": "পিয়াইন (সিলেট- সুনামগঞ্জ)",
@@ -26233,7 +26302,9 @@
   "district_ids": [
    52
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   451
+  ],
   "parent_river_id": null,
   "source_mouth": null,
   "outfall_mouth": "চিলাই",
@@ -27190,7 +27261,10 @@
   "district_ids": [
    20
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   372,
+   446
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা",
   "outfall_mouth": "সাংগু",
@@ -27844,7 +27918,9 @@
   "district_ids": [
    13
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   368
+  ],
   "parent_river_id": null,
   "source_mouth": "শিপ্নভূমি",
   "outfall_mouth": "ভেলকা",
@@ -29655,9 +29731,14 @@
    8
   ],
   "district_ids": [
-   19
+   19,
+   60
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   170,
+   326,
+   439
+  ],
   "parent_river_id": null,
   "source_mouth": "যমুনা",
   "outfall_mouth": "যমুনা",
@@ -30799,7 +30880,9 @@
   "district_ids": [
    52
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   451
+  ],
   "parent_river_id": null,
   "source_mouth": null,
   "outfall_mouth": "পিয়াইন",
@@ -31316,7 +31399,10 @@
   "district_ids": [
    13
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   125,
+   131
+  ],
   "parent_river_id": null,
   "source_mouth": "নিম্নাঞ্চল",
   "outfall_mouth": "বাঙ্গালী",
@@ -31490,7 +31576,9 @@
   "district_ids": [
    31
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   218
+  ],
   "parent_river_id": null,
   "source_mouth": "মরা কুমার",
   "outfall_mouth": null,
@@ -31802,7 +31890,10 @@
    20,
    42
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   444,
+   254
+  ],
   "parent_river_id": null,
   "source_mouth": "পাহাড়ী এলাকা",
   "outfall_mouth": "মহেশখালী চ্যানেল",
@@ -32026,7 +32117,11 @@
   "district_ids": [
    16
   ],
-  "upazila_ids": [],
+  "upazila_ids": [
+   146,
+   145,
+   149
+  ],
   "parent_river_id": null,
   "source_mouth": "গঙ্গা",
   "outfall_mouth": "সাগরখালী",
