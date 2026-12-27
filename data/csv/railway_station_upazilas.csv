@@ -1,4 +1,4 @@
-id,railway_station_id,upazila_id
+﻿id,railway_station_id,upazila_id
 1,1,147
 2,4,4
 3,7,149
@@ -197,7 +197,6 @@ id,railway_station_id,upazila_id
 196,311,9
 197,312,98
 198,313,96
-343,314,97
 200,315,98
 201,316,365
 202,317,365
@@ -245,7 +244,6 @@ id,railway_station_id,upazila_id
 244,404,304
 245,409,304
 246,410,434
-344,413,434
 248,417,433
 249,419,305
 250,424,412
@@ -341,3 +339,5 @@ id,railway_station_id,upazila_id
 340,569,452
 341,570,143
 342,571,72
+343,314,97
+344,413,434

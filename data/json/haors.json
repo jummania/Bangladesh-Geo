@@ -3,15 +3,6 @@
     "id": 1,
     "name_bn": "ইটনা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1556.0,
     "segments": 1
   },
@@ -19,15 +10,6 @@
     "id": 2,
     "name_bn": "বাজেকর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 765.0,
     "segments": 1
   },
@@ -35,15 +17,6 @@
     "id": 3,
     "name_bn": "বলদা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1156.0,
     "segments": 1
   },
@@ -51,15 +24,6 @@
     "id": 4,
     "name_bn": "ধনপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1772.0,
     "segments": 1
   },
@@ -67,15 +31,6 @@
     "id": 5,
     "name_bn": "মৃগার হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1506.0,
     "segments": 1
   },
@@ -83,15 +38,6 @@
     "id": 6,
     "name_bn": "বাদলা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1860.0,
     "segments": 1
   },
@@ -99,15 +45,6 @@
     "id": 7,
     "name_bn": "বড়িবাড়ি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1894.0,
     "segments": 1
   },
@@ -115,15 +52,6 @@
     "id": 8,
     "name_bn": "রায়টুটি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1284.0,
     "segments": 1
   },
@@ -131,15 +59,6 @@
     "id": 9,
     "name_bn": "জয়সিদ্ধি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1206.0,
     "segments": 1
   },
@@ -147,15 +66,6 @@
     "id": 10,
     "name_bn": "দক্ষিণের হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 519.0,
     "segments": 1
   },
@@ -163,15 +73,6 @@
     "id": 11,
     "name_bn": "উত্তরবন হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 2062.0,
     "segments": 1
   },
@@ -179,15 +80,6 @@
     "id": 12,
     "name_bn": "চাতর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1287.38,
     "segments": 1
   },
@@ -195,15 +87,6 @@
     "id": 13,
     "name_bn": "কাটাবিল হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 551.0,
     "segments": 1
   },
@@ -211,15 +94,6 @@
     "id": 14,
     "name_bn": "নয়ানগর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 1161.0,
     "segments": 1
   },
@@ -227,15 +101,6 @@
     "id": 15,
     "name_bn": "বলাকান্দি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 699.0,
     "segments": 1
   },
@@ -243,15 +108,6 @@
     "id": 16,
     "name_bn": "চৌগাংগা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      195
-    ],
     "area_ha": 734.0,
     "segments": 1
   },
@@ -259,15 +115,6 @@
     "id": 17,
     "name_bn": "খিদিরপুর কৈয়ারকান্দা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1069.0,
     "segments": 1
   },
@@ -275,16 +122,6 @@
     "id": 18,
     "name_bn": "বড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198,
-      196
-    ],
     "area_ha": 1295.0,
     "segments": 2
   },
@@ -292,15 +129,6 @@
     "id": 19,
     "name_bn": "মাহমুদপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 970.0,
     "segments": 1
   },
@@ -308,15 +136,6 @@
     "id": 20,
     "name_bn": "আতপাশা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1030.0,
     "segments": 1
   },
@@ -324,15 +143,6 @@
     "id": 21,
     "name_bn": "চারিগ্রাম হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1356.0,
     "segments": 1
   },
@@ -340,15 +150,6 @@
     "id": 22,
     "name_bn": "লসকরী হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1010.0,
     "segments": 1
   },
@@ -356,15 +157,6 @@
     "id": 23,
     "name_bn": "ধলাই বগাদিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1019.0,
     "segments": 1
   },
@@ -372,15 +164,6 @@
     "id": 24,
     "name_bn": "শ্যামপুর খাসাপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 612.0,
     "segments": 1
   },
@@ -388,15 +171,6 @@
     "id": 25,
     "name_bn": "অলুয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 700.0,
     "segments": 1
   },
@@ -404,15 +178,6 @@
     "id": 26,
     "name_bn": "ডাইনগাও হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1192.0,
     "segments": 1
   },
@@ -420,15 +185,6 @@
     "id": 27,
     "name_bn": "জলকাটখাল হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 697.0,
     "segments": 1
   },
@@ -436,15 +192,6 @@
     "id": 28,
     "name_bn": "বড়গোপ হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 937.0,
     "segments": 1
   },
@@ -452,15 +199,6 @@
     "id": 29,
     "name_bn": "কেওয়ারজোড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1305.0,
     "segments": 1
   },
@@ -468,15 +206,6 @@
     "id": 30,
     "name_bn": "বৈরাটি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      198
-    ],
     "area_ha": 1265.0,
     "segments": 1
   },
@@ -484,15 +213,6 @@
     "id": 31,
     "name_bn": "দেওঘর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 1290.9,
     "segments": 1
   },
@@ -500,15 +220,6 @@
     "id": 32,
     "name_bn": "অষ্টগ্রাম বড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 870.7,
     "segments": 1
   },
@@ -516,15 +227,6 @@
     "id": 33,
     "name_bn": "আব্দুল্লাহপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 1403.6,
     "segments": 1
   },
@@ -532,15 +234,6 @@
     "id": 34,
     "name_bn": "খয়েরপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 260.8,
     "segments": 1
   },
@@ -548,15 +241,6 @@
     "id": 35,
     "name_bn": "সমারচর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 340.5,
     "segments": 1
   },
@@ -564,15 +248,6 @@
     "id": 36,
     "name_bn": "কদমচাল হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 330.8,
     "segments": 1
   },
@@ -580,15 +255,6 @@
     "id": 37,
     "name_bn": "নোয়াগাঁও হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 270.5,
     "segments": 1
   },
@@ -596,15 +262,6 @@
     "id": 38,
     "name_bn": "বিল মাকসা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 340.4,
     "segments": 1
   },
@@ -612,15 +269,6 @@
     "id": 39,
     "name_bn": "জলডু গ হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 450.6,
     "segments": 1
   },
@@ -628,15 +276,6 @@
     "id": 40,
     "name_bn": "আশিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 860.8,
     "segments": 1
   },
@@ -644,15 +283,6 @@
     "id": 41,
     "name_bn": "বাদাঘাট হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 205.8,
     "segments": 1
   },
@@ -660,15 +290,6 @@
     "id": 42,
     "name_bn": "কান্তা হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 480.7,
     "segments": 1
   },
@@ -676,15 +297,6 @@
     "id": 43,
     "name_bn": "ইকরদিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 340.8,
     "segments": 1
   },
@@ -692,15 +304,6 @@
     "id": 44,
     "name_bn": "বেরি বিল হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 890.7,
     "segments": 1
   },
@@ -708,15 +311,6 @@
     "id": 45,
     "name_bn": "কৈরাইল বন হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 980.8,
     "segments": 1
   },
@@ -724,15 +318,6 @@
     "id": 46,
     "name_bn": "বৈঠা খালি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 324.3,
     "segments": 1
   },
@@ -740,15 +325,6 @@
     "id": 47,
     "name_bn": "চৌদন্ত বন হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -756,15 +332,6 @@
     "id": 48,
     "name_bn": "মানদার বিল হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 970.6,
     "segments": 1
   },
@@ -772,15 +339,6 @@
     "id": 49,
     "name_bn": "আদমপুর বড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 990.8,
     "segments": 1
   },
@@ -788,15 +346,6 @@
     "id": 50,
     "name_bn": "বালিগাও হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      191
-    ],
     "area_ha": 270.5,
     "segments": 1
   },
@@ -804,15 +353,6 @@
     "id": 51,
     "name_bn": "বরুলিয়া হাওড়",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      199
-    ],
     "area_ha": 2644.32,
     "segments": 1
   },
@@ -820,15 +360,6 @@
     "id": 52,
     "name_bn": "সিংপুর হাওড়",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      199
-    ],
     "area_ha": 1267.19,
     "segments": 1
   },
@@ -836,15 +367,6 @@
     "id": 53,
     "name_bn": "সাতু ড়া হাওড়",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      199
-    ],
     "area_ha": 510.44,
     "segments": 1
   },
@@ -852,15 +374,6 @@
     "id": 54,
     "name_bn": "বড়ার হাওড়",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      199
-    ],
     "area_ha": 580.6,
     "segments": 1
   },
@@ -868,15 +381,6 @@
     "id": 55,
     "name_bn": "চামটাবন্দর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      196
-    ],
     "area_ha": 980.0,
     "segments": 1
   },
@@ -884,15 +388,6 @@
     "id": 56,
     "name_bn": "চংনোয়াগাঁও হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      196
-    ],
     "area_ha": 1200.0,
     "segments": 1
   },
@@ -900,15 +395,6 @@
     "id": 57,
     "name_bn": "গেড়াজুরের হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      196
-    ],
     "area_ha": 1500.0,
     "segments": 1
   },
@@ -916,15 +402,6 @@
     "id": 58,
     "name_bn": "পেটখালি হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      196
-    ],
     "area_ha": 870.0,
     "segments": 1
   },
@@ -932,15 +409,6 @@
     "id": 59,
     "name_bn": "হুমাইপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 1240.0,
     "segments": 1
   },
@@ -948,15 +416,6 @@
     "id": 60,
     "name_bn": "মাইজচর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 1120.0,
     "segments": 1
   },
@@ -964,15 +423,6 @@
     "id": 61,
     "name_bn": "দিঘীরপাড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 950.0,
     "segments": 1
   },
@@ -980,15 +430,6 @@
     "id": 62,
     "name_bn": "বলিয়ারদী হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -996,15 +437,6 @@
     "id": 63,
     "name_bn": "কৈলাগ হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 520.0,
     "segments": 1
   },
@@ -1012,15 +444,6 @@
     "id": 64,
     "name_bn": "হিলচিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 510.0,
     "segments": 1
   },
@@ -1028,15 +451,6 @@
     "id": 65,
     "name_bn": "দিলালপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -1044,15 +458,6 @@
     "id": 66,
     "name_bn": "কু নিয়ারবন হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -1060,15 +465,6 @@
     "id": 67,
     "name_bn": "ছয়সূতী হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      192
-    ],
     "area_ha": 200.0,
     "segments": 1
   },
@@ -1076,15 +472,6 @@
     "id": 68,
     "name_bn": "জোয়ানশাহী হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      193
-    ],
     "area_ha": 1685.0,
     "segments": 1
   },
@@ -1092,15 +479,6 @@
     "id": 69,
     "name_bn": "করগাওঁ হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      197
-    ],
     "area_ha": 2000.0,
     "segments": 1
   },
@@ -1108,15 +486,6 @@
     "id": 70,
     "name_bn": "ধুলদিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      197
-    ],
     "area_ha": 1250.0,
     "segments": 1
   },
@@ -1124,15 +493,6 @@
     "id": 71,
     "name_bn": "চান্দপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      197
-    ],
     "area_ha": 1300.0,
     "segments": 1
   },
@@ -1140,15 +500,6 @@
     "id": 72,
     "name_bn": "হুলিয়ারদাইড় হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      197
-    ],
     "area_ha": 183.29,
     "segments": 1
   },
@@ -1156,15 +507,6 @@
     "id": 73,
     "name_bn": "সুনুই হাওর",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      197
-    ],
     "area_ha": 121.05,
     "segments": 1
   },
@@ -1172,15 +514,6 @@
     "id": 74,
     "name_bn": "বড় হাওড়",
     "name_en": null,
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      25
-    ],
-    "upazila_ids": [
-      377
-    ],
     "area_ha": 200.0,
     "segments": 1
   },
@@ -1188,15 +521,6 @@
     "id": 75,
     "name_bn": "গায়ছাত্রা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      321
-    ],
     "area_ha": 380.0,
     "segments": 1
   },
@@ -1204,16 +528,6 @@
     "id": 76,
     "name_bn": "জালিয়ারহাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      321,
-      322
-    ],
     "area_ha": 1630.0,
     "segments": 2
   },
@@ -1221,15 +535,6 @@
     "id": 77,
     "name_bn": "ডিঙ্গাপুতা",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      37
-    ],
     "area_ha": 8000.0,
     "segments": 1
   },
@@ -1237,15 +542,6 @@
     "id": 78,
     "name_bn": "সিংগুয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      318
-    ],
     "area_ha": 324.12,
     "segments": 1
   },
@@ -1253,15 +549,6 @@
     "id": 79,
     "name_bn": "খরমা ডু ইলট হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      318
-    ],
     "area_ha": 320.51,
     "segments": 1
   },
@@ -1269,15 +556,6 @@
     "id": 80,
     "name_bn": "কলমধরের হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      318
-    ],
     "area_ha": 446.1,
     "segments": 1
   },
@@ -1285,16 +563,6 @@
     "id": 81,
     "name_bn": "গনেশের হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      317,
-      322
-    ],
     "area_ha": 2240.0,
     "segments": 2
   },
@@ -1302,15 +570,6 @@
     "id": 82,
     "name_bn": "বাগড়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      317
-    ],
     "area_ha": 1110.0,
     "segments": 1
   },
@@ -1318,15 +577,6 @@
     "id": 83,
     "name_bn": "তলার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      322
-    ],
     "area_ha": 1850.2,
     "segments": 1
   },
@@ -1334,15 +584,6 @@
     "id": 84,
     "name_bn": "কয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      322
-    ],
     "area_ha": 870.04,
     "segments": 1
   },
@@ -1350,15 +591,6 @@
     "id": 85,
     "name_bn": "রুদিয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      322
-    ],
     "area_ha": 1005.02,
     "segments": 1
   },
@@ -1366,15 +598,6 @@
     "id": 86,
     "name_bn": "বিশরপাশা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      320
-    ],
     "area_ha": 415.0,
     "segments": 1
   },
@@ -1382,15 +605,6 @@
     "id": 87,
     "name_bn": "গোড়াডোবা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      320
-    ],
     "area_ha": 335.0,
     "segments": 1
   },
@@ -1398,15 +612,6 @@
     "id": 88,
     "name_bn": "মহিষাশুরা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      320
-    ],
     "area_ha": 320.0,
     "segments": 1
   },
@@ -1414,15 +619,6 @@
     "id": 89,
     "name_bn": "কীর্ত নখোলা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 815.9,
     "segments": 1
   },
@@ -1430,15 +626,6 @@
     "id": 90,
     "name_bn": "বাইদ্যার চর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 758.67,
     "segments": 1
   },
@@ -1446,15 +633,6 @@
     "id": 91,
     "name_bn": "বড়ই বাড়ি হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 455.65,
     "segments": 1
   },
@@ -1462,15 +640,6 @@
     "id": 92,
     "name_bn": "ঘোনার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 388.9,
     "segments": 1
   },
@@ -1478,15 +647,6 @@
     "id": 93,
     "name_bn": "হেমনগর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 504.2,
     "segments": 1
   },
@@ -1494,15 +654,6 @@
     "id": 94,
     "name_bn": "জালরবন হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 455.7,
     "segments": 1
   },
@@ -1510,15 +661,6 @@
     "id": 95,
     "name_bn": "নরবন হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 492.16,
     "segments": 1
   },
@@ -1526,15 +668,6 @@
     "id": 96,
     "name_bn": "রাঙ্গামাটি হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 513.87,
     "segments": 1
   },
@@ -1542,15 +675,6 @@
     "id": 97,
     "name_bn": "কটি চাপড়া",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 459.5,
     "segments": 1
   },
@@ -1558,15 +682,6 @@
     "id": 98,
     "name_bn": "লেইবরার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 510.96,
     "segments": 1
   },
@@ -1574,15 +689,6 @@
     "id": 99,
     "name_bn": "শিবপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 697.8,
     "segments": 1
   },
@@ -1590,15 +696,6 @@
     "id": 100,
     "name_bn": "ফাডার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 510.76,
     "segments": 1
   },
@@ -1606,15 +703,6 @@
     "id": 101,
     "name_bn": "চানতারার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 478.7,
     "segments": 1
   },
@@ -1622,15 +710,6 @@
     "id": 102,
     "name_bn": "গঙ্গাবদর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 477.9,
     "segments": 1
   },
@@ -1638,15 +717,6 @@
     "id": 103,
     "name_bn": "মায়ার চর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 592.3,
     "segments": 1
   },
@@ -1654,15 +724,6 @@
     "id": 104,
     "name_bn": "নাঊটানার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 456.8,
     "segments": 1
   },
@@ -1670,15 +731,6 @@
     "id": 105,
     "name_bn": "পেটনার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 510.9,
     "segments": 1
   },
@@ -1686,15 +738,6 @@
     "id": 106,
     "name_bn": "চুনাই হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 430.9,
     "segments": 1
   },
@@ -1702,15 +745,6 @@
     "id": 107,
     "name_bn": "ছায়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 715.87,
     "segments": 1
   },
@@ -1718,15 +752,6 @@
     "id": 108,
     "name_bn": "কেওরালা হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 322.5,
     "segments": 1
   },
@@ -1734,15 +759,6 @@
     "id": 109,
     "name_bn": "কৈয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 479.7,
     "segments": 1
   },
@@ -1750,15 +766,6 @@
     "id": 110,
     "name_bn": "বড়পাড়া হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 313.19,
     "segments": 1
   },
@@ -1766,15 +773,6 @@
     "id": 111,
     "name_bn": "জিপধরী হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 485.2,
     "segments": 1
   },
@@ -1782,15 +780,6 @@
     "id": 112,
     "name_bn": "কেদাইরার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 677.6,
     "segments": 1
   },
@@ -1798,15 +787,6 @@
     "id": 113,
     "name_bn": "পাড়া গাড়া হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 633.2,
     "segments": 1
   },
@@ -1814,15 +794,6 @@
     "id": 114,
     "name_bn": "বাগানীর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 517.0,
     "segments": 1
   },
@@ -1830,15 +801,6 @@
     "id": 115,
     "name_bn": "চাতলের হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 477.0,
     "segments": 1
   },
@@ -1846,15 +808,6 @@
     "id": 116,
     "name_bn": "কাইচমার হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 415.64,
     "segments": 1
   },
@@ -1862,15 +815,6 @@
     "id": 117,
     "name_bn": "দৈল্লার চর হাওর",
     "name_en": null,
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": 412.0,
     "segments": 1
   },
@@ -1878,15 +822,6 @@
     "id": 118,
     "name_bn": "দত্তখলা হাওর (পূর্বাশার হাওর)",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      399
-    ],
     "area_ha": 10033.0,
     "segments": 1
   },
@@ -1894,15 +829,6 @@
     "id": 119,
     "name_bn": "বারাথর-বসখাল হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      249
-    ],
     "area_ha": 2450.0,
     "segments": 1
   },
@@ -1910,15 +836,6 @@
     "id": 120,
     "name_bn": "মুক্তারমপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      249
-    ],
     "area_ha": 900.0,
     "segments": 1
   },
@@ -1926,15 +843,6 @@
     "id": 121,
     "name_bn": "দত্তখোলা হাওড়",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      246
-    ],
     "area_ha": 7.48,
     "segments": 1
   },
@@ -1942,15 +850,6 @@
     "id": 122,
     "name_bn": "মেদীর হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      250
-    ],
     "area_ha": 5309.0,
     "segments": 1
   },
@@ -1958,15 +857,6 @@
     "id": 123,
     "name_bn": "আকাশী হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      250
-    ],
     "area_ha": 8222.67,
     "segments": 2
   },
@@ -1974,16 +864,6 @@
     "id": 124,
     "name_bn": "সাপুটিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      250,
-      483
-    ],
     "area_ha": 35.0,
     "segments": 3
   },
@@ -1991,15 +871,6 @@
     "id": 125,
     "name_bn": "দত্তখলা হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      483
-    ],
     "area_ha": 150.0,
     "segments": 1
   },
@@ -2007,15 +878,6 @@
     "id": 126,
     "name_bn": "হুগলী-এক্তারপুরহাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      483
-    ],
     "area_ha": 153.6,
     "segments": 1
   },
@@ -2023,15 +885,6 @@
     "id": 127,
     "name_bn": "কাজুলিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      40
-    ],
-    "upazila_ids": [
-      483
-    ],
     "area_ha": 142.0,
     "segments": 1
   },
@@ -2039,20 +892,6 @@
     "id": 128,
     "name_bn": "হাকালুকি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      51,
-      6
-    ],
-    "upazila_ids": [
-      289,
-      476,
-      456,
-      73,
-      2
-    ],
     "area_ha": 8100.0,
     "segments": 5
   },
@@ -2060,15 +899,6 @@
     "id": 129,
     "name_bn": "কাউয়াদীঘি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      51
-    ],
-    "upazila_ids": [
-      422
-    ],
     "area_ha": 12000.0,
     "segments": 2
   },
@@ -2076,15 +906,6 @@
     "id": 130,
     "name_bn": "হাইল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      51
-    ],
-    "upazila_ids": [
-      422
-    ],
     "area_ha": 10050.0,
     "segments": 2
   },
@@ -2092,17 +913,6 @@
     "id": 131,
     "name_bn": "দেখার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424,
-      293,
-      481
-    ],
     "area_ha": 7282.0,
     "segments": 5
   },
@@ -2110,15 +920,6 @@
     "id": 132,
     "name_bn": "ঢাকু য়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 3032.0,
     "segments": 1
   },
@@ -2126,15 +927,6 @@
     "id": 133,
     "name_bn": "ধামাই হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 932.0,
     "segments": 1
   },
@@ -2142,15 +934,6 @@
     "id": 134,
     "name_bn": "কালনার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 4638.0,
     "segments": 1
   },
@@ -2158,15 +941,6 @@
     "id": 135,
     "name_bn": "কালিয়াটাকা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 3500.0,
     "segments": 1
   },
@@ -2174,15 +948,6 @@
     "id": 136,
     "name_bn": "বরামের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 2800.0,
     "segments": 1
   },
@@ -2190,15 +955,6 @@
     "id": 137,
     "name_bn": "চাপতির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 550.0,
     "segments": 1
   },
@@ -2206,15 +962,6 @@
     "id": 138,
     "name_bn": "সরমঙ্গলের হাতর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 1000.0,
     "segments": 1
   },
@@ -2222,15 +969,6 @@
     "id": 139,
     "name_bn": "উৎগলের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 650.0,
     "segments": 1
   },
@@ -2238,15 +976,6 @@
     "id": 140,
     "name_bn": "হুড়ামন্দুরী হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 1150.0,
     "segments": 1
   },
@@ -2254,15 +983,6 @@
     "id": 141,
     "name_bn": "মেদির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 190.0,
     "segments": 1
   },
@@ -2270,15 +990,6 @@
     "id": 142,
     "name_bn": "দা ভাংগা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 1150.0,
     "segments": 1
   },
@@ -2286,15 +997,6 @@
     "id": 143,
     "name_bn": "টান্নির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 750.0,
     "segments": 1
   },
@@ -2302,15 +1004,6 @@
     "id": 144,
     "name_bn": "বাদালিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 800.0,
     "segments": 1
   },
@@ -2318,15 +1011,6 @@
     "id": 145,
     "name_bn": "কাইজমার বন্দ হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 900.0,
     "segments": 1
   },
@@ -2334,16 +1018,6 @@
     "id": 146,
     "name_bn": "ছায়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424,
-      294
-    ],
     "area_ha": 6000.0,
     "segments": 2
   },
@@ -2351,15 +1025,6 @@
     "id": 147,
     "name_bn": "সেকামপুরের হাওর ও কাড়া",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 220.0,
     "segments": 1
   },
@@ -2367,15 +1032,6 @@
     "id": 148,
     "name_bn": "সাকিতপুরের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -2383,15 +1039,6 @@
     "id": 149,
     "name_bn": "সুরিয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 100.0,
     "segments": 1
   },
@@ -2399,15 +1046,6 @@
     "id": 150,
     "name_bn": "কলকলিয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      424
-    ],
     "area_ha": 185.0,
     "segments": 1
   },
@@ -2415,15 +1053,6 @@
     "id": 151,
     "name_bn": "ঝাই হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 121.0,
     "segments": 1
   },
@@ -2431,15 +1060,6 @@
     "id": 152,
     "name_bn": "হাদিবিল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 115.0,
     "segments": 1
   },
@@ -2447,15 +1067,6 @@
     "id": 153,
     "name_bn": "টিলাগাঁও হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 128.0,
     "segments": 1
   },
@@ -2463,15 +1074,6 @@
     "id": 154,
     "name_bn": "ঝাওয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 125.0,
     "segments": 1
   },
@@ -2479,15 +1081,6 @@
     "id": 155,
     "name_bn": "সাপের গোন্না হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 128.0,
     "segments": 1
   },
@@ -2495,15 +1088,6 @@
     "id": 156,
     "name_bn": "চিনি কান্দি হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 131.0,
     "segments": 1
   },
@@ -2511,15 +1095,6 @@
     "id": 157,
     "name_bn": "রুক্কা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 114.21,
     "segments": 1
   },
@@ -2527,16 +1102,6 @@
     "id": 158,
     "name_bn": "বড় হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32,
-      293
-    ],
     "area_ha": 350.0,
     "segments": 2
   },
@@ -2544,15 +1109,6 @@
     "id": 159,
     "name_bn": "বিংগা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 111.0,
     "segments": 1
   },
@@ -2560,15 +1116,6 @@
     "id": 160,
     "name_bn": "কু ড়ি বিল হাওড়",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 134.0,
     "segments": 1
   },
@@ -2576,15 +1123,6 @@
     "id": 161,
     "name_bn": "চাউলিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 124.0,
     "segments": 1
   },
@@ -2592,15 +1130,6 @@
     "id": 162,
     "name_bn": "চাতল বিল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      32
-    ],
     "area_ha": 139.0,
     "segments": 1
   },
@@ -2608,15 +1137,6 @@
     "id": 163,
     "name_bn": "টগার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 3000.0,
     "segments": 1
   },
@@ -2624,15 +1144,6 @@
     "id": 164,
     "name_bn": "কাইঞ্জার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 400.0,
     "segments": 1
   },
@@ -2640,15 +1151,6 @@
     "id": 165,
     "name_bn": "শৈল চাপড়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -2656,15 +1158,6 @@
     "id": 166,
     "name_bn": "মেধা বিল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 420.0,
     "segments": 1
   },
@@ -2672,15 +1165,6 @@
     "id": 167,
     "name_bn": "গোরমা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 450.0,
     "segments": 1
   },
@@ -2688,15 +1172,6 @@
     "id": 168,
     "name_bn": "বোয়ালা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 1526.0,
     "segments": 1
   },
@@ -2704,15 +1179,6 @@
     "id": 169,
     "name_bn": "শালদিঘা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 450.0,
     "segments": 1
   },
@@ -2720,15 +1186,6 @@
     "id": 170,
     "name_bn": "হলদির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 350.0,
     "segments": 1
   },
@@ -2736,15 +1193,6 @@
     "id": 171,
     "name_bn": "সোনামড়ল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 1200.0,
     "segments": 1
   },
@@ -2752,15 +1200,6 @@
     "id": 172,
     "name_bn": "করচা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 950.0,
     "segments": 1
   },
@@ -2768,15 +1207,6 @@
     "id": 173,
     "name_bn": "সাথারিয়া পাথারিয়রা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 300.0,
     "segments": 1
   },
@@ -2784,15 +1214,6 @@
     "id": 174,
     "name_bn": "ধারাম হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -2800,15 +1221,6 @@
     "id": 175,
     "name_bn": "চন্দ্রসোনার থাল হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 640.0,
     "segments": 1
   },
@@ -2816,15 +1228,6 @@
     "id": 176,
     "name_bn": "জালধরা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 550.0,
     "segments": 1
   },
@@ -2832,15 +1235,6 @@
     "id": 177,
     "name_bn": "গোরাডোবা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 500.0,
     "segments": 1
   },
@@ -2848,15 +1242,6 @@
     "id": 178,
     "name_bn": "ফাসুয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 2500.0,
     "segments": 1
   },
@@ -2864,15 +1249,6 @@
     "id": 179,
     "name_bn": "বাইনচাপড়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      292
-    ],
     "area_ha": 1550.0,
     "segments": 1
   },
@@ -2880,15 +1256,6 @@
     "id": 180,
     "name_bn": "খরচার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      291
-    ],
     "area_ha": 3488.0,
     "segments": 1
   },
@@ -2896,15 +1263,6 @@
     "id": 181,
     "name_bn": "দসানতলা খাইকার দাইর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      291
-    ],
     "area_ha": 920.0,
     "segments": 1
   },
@@ -2912,15 +1270,6 @@
     "id": 182,
     "name_bn": "আঙারুলি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      291
-    ],
     "area_ha": 1516.0,
     "segments": 1
   },
@@ -2928,16 +1277,6 @@
     "id": 183,
     "name_bn": "শনির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295,
-      423
-    ],
     "area_ha": 8298.0,
     "segments": 2
   },
@@ -2945,15 +1284,6 @@
     "id": 184,
     "name_bn": "মাটিয়ান হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295
-    ],
     "area_ha": 4501.0,
     "segments": 1
   },
@@ -2961,15 +1291,6 @@
     "id": 185,
     "name_bn": "মহালিয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295
-    ],
     "area_ha": 654.0,
     "segments": 1
   },
@@ -2977,15 +1298,6 @@
     "id": 186,
     "name_bn": "গুলমার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295
-    ],
     "area_ha": 1605.0,
     "segments": 1
   },
@@ -2993,16 +1305,6 @@
     "id": 187,
     "name_bn": "টাংগুয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295,
-      292
-    ],
     "area_ha": 9727.0,
     "segments": 1
   },
@@ -3010,15 +1312,6 @@
     "id": 188,
     "name_bn": "লোভার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      295
-    ],
     "area_ha": 3540.0,
     "segments": 1
   },
@@ -3026,15 +1319,6 @@
     "id": 189,
     "name_bn": "পিংলার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 450.0,
     "segments": 1
   },
@@ -3042,15 +1326,6 @@
     "id": 190,
     "name_bn": "নলুয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 2000.0,
     "segments": 1
   },
@@ -3058,15 +1333,6 @@
     "id": 191,
     "name_bn": "জামাইকাট হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 500.0,
     "segments": 1
   },
@@ -3074,15 +1340,6 @@
     "id": 192,
     "name_bn": "জয়দার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 450.0,
     "segments": 1
   },
@@ -3090,15 +1347,6 @@
     "id": 193,
     "name_bn": "ঢালিয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 500.0,
     "segments": 1
   },
@@ -3106,15 +1354,6 @@
     "id": 194,
     "name_bn": "শেওয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 400.0,
     "segments": 1
   },
@@ -3122,15 +1361,6 @@
     "id": 195,
     "name_bn": "কেওলার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 400.0,
     "segments": 1
   },
@@ -3138,15 +1368,6 @@
     "id": 196,
     "name_bn": "মইয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 1800.0,
     "segments": 1
   },
@@ -3154,15 +1375,6 @@
     "id": 197,
     "name_bn": "শিবগঞ্জের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 450.0,
     "segments": 1
   },
@@ -3170,15 +1382,6 @@
     "id": 198,
     "name_bn": "কাঠার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 300.0,
     "segments": 1
   },
@@ -3186,15 +1389,6 @@
     "id": 199,
     "name_bn": "হাওর,বিষনাই",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 1120.0,
     "segments": 1
   },
@@ -3202,15 +1396,6 @@
     "id": 200,
     "name_bn": "হাওর,চৌলার",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 6060.0,
     "segments": 1
   },
@@ -3218,15 +1403,6 @@
     "id": 201,
     "name_bn": "কানলার হাওর,চুরঙ্গির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      293
-    ],
     "area_ha": 1150.0,
     "segments": 1
   },
@@ -3234,15 +1410,6 @@
     "id": 202,
     "name_bn": "ছনুয়ার হাওর ও জোয়াল ভাঙ্গা",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      423
-    ],
     "area_ha": 1585.35,
     "segments": 1
   },
@@ -3250,15 +1417,6 @@
     "id": 203,
     "name_bn": "হালির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      423
-    ],
     "area_ha": 2530.5,
     "segments": 1
   },
@@ -3266,15 +1424,6 @@
     "id": 204,
     "name_bn": "মিনিপাগনা",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      423
-    ],
     "area_ha": 5195.0,
     "segments": 1
   },
@@ -3282,15 +1431,6 @@
     "id": 205,
     "name_bn": "পাগনার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      423
-    ],
     "area_ha": 1985.0,
     "segments": 1
   },
@@ -3298,15 +1438,6 @@
     "id": 206,
     "name_bn": "মুক্তারপুরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 800.0,
     "segments": 1
   },
@@ -3314,15 +1445,6 @@
     "id": 207,
     "name_bn": "হরিনগরেরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 700.0,
     "segments": 1
   },
@@ -3330,15 +1452,6 @@
     "id": 208,
     "name_bn": "হাবিবপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 1100.0,
     "segments": 1
   },
@@ -3346,15 +1459,6 @@
     "id": 209,
     "name_bn": "গোদারহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 850.0,
     "segments": 1
   },
@@ -3362,15 +1466,6 @@
     "id": 210,
     "name_bn": "কালিগাওহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 900.0,
     "segments": 1
   },
@@ -3378,15 +1473,6 @@
     "id": 211,
     "name_bn": "সিমের কান্দাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 1400.0,
     "segments": 1
   },
@@ -3394,15 +1480,6 @@
     "id": 212,
     "name_bn": "কার্তি কপুরেরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": 1300.0,
     "segments": 1
   },
@@ -3410,15 +1487,6 @@
     "id": 213,
     "name_bn": "সাংহাই হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      481
-    ],
     "area_ha": 1310.0,
     "segments": 1
   },
@@ -3426,15 +1494,6 @@
     "id": 214,
     "name_bn": "খাই হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      481
-    ],
     "area_ha": 1260.0,
     "segments": 1
   },
@@ -3442,15 +1501,6 @@
     "id": 215,
     "name_bn": "জামাইকাটা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      481
-    ],
     "area_ha": 920.0,
     "segments": 2
   },
@@ -3458,15 +1508,6 @@
     "id": 216,
     "name_bn": "জামখলা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      481
-    ],
     "area_ha": 1170.0,
     "segments": 1
   },
@@ -3474,15 +1515,6 @@
     "id": 217,
     "name_bn": "কাচিভাংগা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      481
-    ],
     "area_ha": 632.0,
     "segments": 1
   },
@@ -3490,15 +1522,6 @@
     "id": 218,
     "name_bn": "গোয়ালনগর হাওড়",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      420
-    ],
     "area_ha": 552.45,
     "segments": 1
   },
@@ -3506,15 +1529,6 @@
     "id": 219,
     "name_bn": "গজারিয়াকান্দি হাওড়",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      420
-    ],
     "area_ha": 220.025,
     "segments": 1
   },
@@ -3522,15 +1536,6 @@
     "id": 220,
     "name_bn": "মাদনা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 650.0,
     "segments": 1
   },
@@ -3538,15 +1543,6 @@
     "id": 221,
     "name_bn": "গোয়াকারা বেগুনাই হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 1370.0,
     "segments": 1
   },
@@ -3554,15 +1550,6 @@
     "id": 222,
     "name_bn": "বুল্লা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 650.0,
     "segments": 1
   },
@@ -3570,15 +1557,6 @@
     "id": 223,
     "name_bn": "লাখাই-শিবপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 950.0,
     "segments": 1
   },
@@ -3586,15 +1564,6 @@
     "id": 224,
     "name_bn": "নোয়াগাঁও হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 630.0,
     "segments": 1
   },
@@ -3602,15 +1571,6 @@
     "id": 225,
     "name_bn": "মোড়াকরি-জিরুন্ডা হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      286
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -3618,15 +1578,6 @@
     "id": 226,
     "name_bn": "মাহমুদপুর প্লাবনভূ মি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 113.7,
     "segments": 1
   },
@@ -3634,15 +1585,6 @@
     "id": 227,
     "name_bn": "আন্দিউড়া প্লাবনভূ মি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 105.32,
     "segments": 1
   },
@@ -3650,15 +1592,6 @@
     "id": 228,
     "name_bn": "চৌমুহনী/ ধর্মঘরপ্লাবনভূ মি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 215.36,
     "segments": 1
   },
@@ -3666,15 +1599,6 @@
     "id": 229,
     "name_bn": "কাকাইলছেও হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 170.0,
     "segments": 1
   },
@@ -3682,15 +1606,6 @@
     "id": 230,
     "name_bn": "রসুলপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 775.0,
     "segments": 1
   },
@@ -3698,15 +1613,6 @@
     "id": 231,
     "name_bn": "কামালপুরের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 232.19,
     "segments": 1
   },
@@ -3714,15 +1620,6 @@
     "id": 232,
     "name_bn": "বিরাটের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 1150.0,
     "segments": 1
   },
@@ -3730,15 +1627,6 @@
     "id": 233,
     "name_bn": "ঝিলুয়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 1225.0,
     "segments": 1
   },
@@ -3746,15 +1634,6 @@
     "id": 234,
     "name_bn": "বদলপুরের হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 950.0,
     "segments": 1
   },
@@ -3762,15 +1641,6 @@
     "id": 235,
     "name_bn": "জলসুখার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 850.0,
     "segments": 1
   },
@@ -3778,15 +1648,6 @@
     "id": 236,
     "name_bn": "নলাইর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 1245.0,
     "segments": 1
   },
@@ -3794,15 +1655,6 @@
     "id": 237,
     "name_bn": "শিবপাশার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      287
-    ],
     "area_ha": 915.0,
     "segments": 1
   },
@@ -3810,15 +1662,6 @@
     "id": 238,
     "name_bn": "বেরির হাওর বেরির হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 1124.2,
     "segments": 1
   },
@@ -3826,15 +1669,6 @@
     "id": 239,
     "name_bn": "গুংগিয়াজুড়ি হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 5452.12,
     "segments": 1
   },
@@ -3842,15 +1676,6 @@
     "id": 240,
     "name_bn": "জোয়াল ভাংগার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 910.44,
     "segments": 1
   },
@@ -3858,15 +1683,6 @@
     "id": 241,
     "name_bn": "মকার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 6135.55,
     "segments": 1
   },
@@ -3874,15 +1690,6 @@
     "id": 242,
     "name_bn": "আগনার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 645.2,
     "segments": 1
   },
@@ -3890,15 +1697,6 @@
     "id": 243,
     "name_bn": "লক্ষীবাওর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 150.0,
     "segments": 2
   },
@@ -3906,15 +1704,6 @@
     "id": 244,
     "name_bn": "কাগাপাশা ও মন্দরী হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 729.0,
     "segments": 1
   },
@@ -3922,15 +1711,6 @@
     "id": 245,
     "name_bn": "কড়চার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 1250.0,
     "segments": 1
   },
@@ -3938,15 +1718,6 @@
     "id": 246,
     "name_bn": "মাকালকান্দি, কাগাপাশা ও মকার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 3079.0,
     "segments": 1
   },
@@ -3954,15 +1725,6 @@
     "id": 247,
     "name_bn": "মদনমুরদ ও বড়ইউড়ি হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 400.0,
     "segments": 1
   },
@@ -3970,15 +1732,6 @@
     "id": 248,
     "name_bn": "খাগাউড়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 150.0,
     "segments": 1
   },
@@ -3986,15 +1739,6 @@
     "id": 249,
     "name_bn": "পুকড়া ও ধানকু ড়ার হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 300.0,
     "segments": 1
   },
@@ -4002,15 +1746,6 @@
     "id": 250,
     "name_bn": "আতু কু ড়া ও ভবানীপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 250.0,
     "segments": 1
   },
@@ -4018,15 +1753,6 @@
     "id": 251,
     "name_bn": "মকরমপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 671.0,
     "segments": 1
   },
@@ -4034,15 +1760,6 @@
     "id": 252,
     "name_bn": "সুজাতপুর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -4050,15 +1767,6 @@
     "id": 253,
     "name_bn": "মন্দরী হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 500.0,
     "segments": 1
   },
@@ -4066,15 +1774,6 @@
     "id": 254,
     "name_bn": "বিথঙ্গল ও নলাইর হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 1469.0,
     "segments": 1
   },
@@ -4082,15 +1781,6 @@
     "id": 255,
     "name_bn": "কু মড়ি ও পৈলার কান্দি হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      50
-    ],
-    "upazila_ids": [
-      288
-    ],
     "area_ha": 1200.0,
     "segments": 1
   },
@@ -4098,15 +1788,6 @@
     "id": 256,
     "name_bn": "ঝিলকারহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      77
-    ],
     "area_ha": 688.0,
     "segments": 1
   },
@@ -4114,17 +1795,6 @@
     "id": 257,
     "name_bn": "চাতলহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6,
-      76,
-      488
-    ],
     "area_ha": 2471.0,
     "segments": 3
   },
@@ -4132,15 +1802,6 @@
     "id": 258,
     "name_bn": "করচাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 167.69,
     "segments": 1
   },
@@ -4148,15 +1809,6 @@
     "id": 259,
     "name_bn": "আউরিয়া",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 104.9,
     "segments": 1
   },
@@ -4164,15 +1816,6 @@
     "id": 260,
     "name_bn": "পেকু য়াতেতই",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 93.3,
     "segments": 1
   },
@@ -4180,15 +1823,6 @@
     "id": 261,
     "name_bn": "ধুবরীয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 3489.0,
     "segments": 1
   },
@@ -4196,15 +1830,6 @@
     "id": 262,
     "name_bn": "বাঘাদিয়াচাতলা",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 144.33,
     "segments": 1
   },
@@ -4212,15 +1837,6 @@
     "id": 263,
     "name_bn": "বেরাখাঘটিয়া",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 355.16,
     "segments": 1
   },
@@ -4228,15 +1844,6 @@
     "id": 264,
     "name_bn": "মাইঝাইলহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      6
-    ],
     "area_ha": 2900.0,
     "segments": 1
   },
@@ -4244,15 +1851,6 @@
     "id": 265,
     "name_bn": "জামড়ীহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      73
-    ],
     "area_ha": 1200.0,
     "segments": 1
   },
@@ -4260,15 +1858,6 @@
     "id": 266,
     "name_bn": "বাঘাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      73
-    ],
     "area_ha": 2500.0,
     "segments": 1
   },
@@ -4276,15 +1865,6 @@
     "id": 267,
     "name_bn": "আমড়িহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      73
-    ],
     "area_ha": 2000.0,
     "segments": 1
   },
@@ -4292,15 +1872,6 @@
     "id": 268,
     "name_bn": "বীরমঙ্গলহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      74
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -4308,15 +1879,6 @@
     "id": 269,
     "name_bn": "বামনহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      74
-    ],
     "area_ha": 600.0,
     "segments": 1
   },
@@ -4324,15 +1886,6 @@
     "id": 270,
     "name_bn": "নিয়াগুলহাওর,গুরকচিহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      74
-    ],
     "area_ha": 1300.0,
     "segments": 1
   },
@@ -4340,15 +1893,6 @@
     "id": 271,
     "name_bn": "শিয়ালাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      74
-    ],
     "area_ha": 1000.0,
     "segments": 1
   },
@@ -4356,15 +1900,6 @@
     "id": 272,
     "name_bn": "কৈয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      74
-    ],
     "area_ha": 550.0,
     "segments": 1
   },
@@ -4372,15 +1907,6 @@
     "id": 273,
     "name_bn": "পাথরচাউলি",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      7
-    ],
     "area_ha": 2700.0,
     "segments": 1
   },
@@ -4388,15 +1914,6 @@
     "id": 274,
     "name_bn": "গোয়ালাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      7
-    ],
     "area_ha": 1500.0,
     "segments": 1
   },
@@ -4404,15 +1921,6 @@
     "id": 275,
     "name_bn": "বাউয়ারহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      7
-    ],
     "area_ha": 500.0,
     "segments": 1
   },
@@ -4420,15 +1928,6 @@
     "id": 276,
     "name_bn": "রাউটিহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      7
-    ],
     "area_ha": 1334.18,
     "segments": 1
   },
@@ -4436,15 +1935,6 @@
     "id": 277,
     "name_bn": "ধলিয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      7
-    ],
     "area_ha": 365.82,
     "segments": 1
   },
@@ -4452,15 +1942,6 @@
     "id": 278,
     "name_bn": "মুড়িয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      2
-    ],
     "area_ha": 2350.0,
     "segments": 1
   },
@@ -4468,15 +1949,6 @@
     "id": 279,
     "name_bn": "চুনিয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      2
-    ],
     "area_ha": 150.0,
     "segments": 1
   },
@@ -4484,15 +1956,6 @@
     "id": 280,
     "name_bn": "মইলাইটহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      78
-    ],
     "area_ha": 1125.0,
     "segments": 1
   },
@@ -4500,15 +1963,6 @@
     "id": 281,
     "name_bn": "বালাইহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      78
-    ],
     "area_ha": 10113.0,
     "segments": 1
   },
@@ -4516,15 +1970,6 @@
     "id": 282,
     "name_bn": "কেউটিহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 1155.0,
     "segments": 1
   },
@@ -4532,15 +1977,6 @@
     "id": 283,
     "name_bn": "সফিকহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 1963.0,
     "segments": 1
   },
@@ -4548,15 +1984,6 @@
     "id": 284,
     "name_bn": "ঝিঙ্গারখালহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 4624.0,
     "segments": 1
   },
@@ -4564,15 +1991,6 @@
     "id": 285,
     "name_bn": "বীরদলহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 746.0,
     "segments": 1
   },
@@ -4580,15 +1998,6 @@
     "id": 286,
     "name_bn": "বড়হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 21195.0,
     "segments": 1
   },
@@ -4596,15 +2005,6 @@
     "id": 287,
     "name_bn": "ফতেহগঞ্জহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      76
-    ],
     "area_ha": 890.0,
     "segments": 1
   },
@@ -4612,15 +2012,6 @@
     "id": 288,
     "name_bn": "বাওনহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 200.0,
     "segments": 1
   },
@@ -4628,15 +2019,6 @@
     "id": 289,
     "name_bn": "চাতলাপারহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 90.0,
     "segments": 1
   },
@@ -4644,15 +2026,6 @@
     "id": 290,
     "name_bn": "বাউরবাগহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 70.0,
     "segments": 1
   },
@@ -4660,15 +2033,6 @@
     "id": 291,
     "name_bn": "বিরাইমালাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 40.0,
     "segments": 1
   },
@@ -4676,15 +2040,6 @@
     "id": 292,
     "name_bn": "কেন্দ্রীহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 200.0,
     "segments": 1
   },
@@ -4692,15 +2047,6 @@
     "id": 293,
     "name_bn": "ডিবিরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 40.0,
     "segments": 1
   },
@@ -4708,15 +2054,6 @@
     "id": 294,
     "name_bn": "লক্ষীপ্রসাদহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 120.0,
     "segments": 1
   },
@@ -4724,15 +2061,6 @@
     "id": 295,
     "name_bn": "উমনপুরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": 1656.53,
     "segments": 1
   },
@@ -4740,16 +2068,6 @@
     "id": 296,
     "name_bn": "বানাইয়ারহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75,
-      488
-    ],
     "area_ha": 4883.0,
     "segments": 3
   },
@@ -4757,15 +2075,6 @@
     "id": 297,
     "name_bn": "দয়ালংপালাইয়া হাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 868.0,
     "segments": 2
   },
@@ -4773,15 +2082,6 @@
     "id": 298,
     "name_bn": "মুক্তারপুরহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 5089.0,
     "segments": 1
   },
@@ -4789,15 +2089,6 @@
     "id": 299,
     "name_bn": "নিরাইয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 1117.0,
     "segments": 1
   },
@@ -4805,15 +2096,6 @@
     "id": 300,
     "name_bn": "চকরোহিনীহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 1012.0,
     "segments": 2
   },
@@ -4821,15 +2103,6 @@
     "id": 301,
     "name_bn": "রৌয়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 613.0,
     "segments": 1
   },
@@ -4837,15 +2110,6 @@
     "id": 302,
     "name_bn": "কালাসারাহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      488
-    ],
     "area_ha": 27.0,
     "segments": 1
   },
@@ -4853,15 +2117,6 @@
     "id": 304,
     "name_bn": "ধুপনীহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4869,15 +2124,6 @@
     "id": 305,
     "name_bn": "বেদুহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4885,15 +2131,6 @@
     "id": 306,
     "name_bn": "ডেঙ্গাইহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4901,15 +2138,6 @@
     "id": 307,
     "name_bn": "শিখারখাঁহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4917,15 +2145,6 @@
     "id": 308,
     "name_bn": "রুহিলাকান্দিহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4933,15 +2152,6 @@
     "id": 309,
     "name_bn": "দেওচাপড়াহাওর",
     "name_en": null,
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      75
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4949,16 +2159,6 @@
     "id": 310,
     "name_bn": "বরাম হাওর",
     "name_en": "Baram",
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      33,
-      294
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4966,15 +2166,6 @@
     "id": 311,
     "name_bn": "কালিয়াকোটা হাওর",
     "name_en": "Kalikota",
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4982,15 +2173,6 @@
     "id": 312,
     "name_bn": "উগদল বিল",
     "name_en": "Udgal Beel",
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      52
-    ],
-    "upazila_ids": [
-      294
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -4998,15 +2180,6 @@
     "id": 313,
     "name_bn": "চাউলধনী হাওর",
     "name_en": "Chauldhani",
-    "division_ids": [
-      6
-    ],
-    "district_ids": [
-      6
-    ],
-    "upazila_ids": [
-      72
-    ],
     "area_ha": null,
     "segments": 1
   },
@@ -5014,15 +2187,6 @@
     "id": 314,
     "name_bn": "পাঙ্গাসিয়া হাওর",
     "name_en": "Pangachia",
-    "division_ids": [
-      8
-    ],
-    "district_ids": [
-      59
-    ],
-    "upazila_ids": [
-      319
-    ],
     "area_ha": null,
     "segments": 1
   }

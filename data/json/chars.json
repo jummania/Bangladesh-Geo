@@ -3,15 +3,6 @@
     "id": 2,
     "name_bn": null,
     "name_en": "Kachubariar Char",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      61
-    ],
-    "upazila_ids": [
-      330
-    ],
     "area_ha": 87.0,
     "type": "detached_char"
   },
@@ -19,15 +10,6 @@
     "id": 3,
     "name_bn": null,
     "name_en": "Char Gopalpur and Jangalia",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      115
-    ],
     "area_ha": 6931.0,
     "type": "detached_char"
   },
@@ -35,15 +17,6 @@
     "id": 4,
     "name_bn": null,
     "name_en": "Darichar Khajuria",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      115
-    ],
     "area_ha": 1898.0,
     "type": "detached_char"
   },
@@ -51,16 +24,6 @@
     "id": 5,
     "name_bn": "ধুলখোলা",
     "name_en": "Dhulkhola",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      113,
-      115
-    ],
     "area_ha": 3030.0,
     "type": "detached_char"
   },
@@ -68,15 +31,6 @@
     "id": 6,
     "name_bn": "সায়েস্তাবাদ",
     "name_en": "Shayestabad",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      114
-    ],
     "area_ha": 2770.0,
     "type": "detached_char"
   },
@@ -84,15 +38,6 @@
     "id": 7,
     "name_bn": null,
     "name_en": "Char Monai",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      114
-    ],
     "area_ha": 4162.0,
     "type": "detached_char"
   },
@@ -100,15 +45,6 @@
     "id": 8,
     "name_bn": "চর ভৈরবী",
     "name_en": "Char Bhairabi",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": null,
     "type": "detached_char"
   },
@@ -116,15 +52,6 @@
     "id": 9,
     "name_bn": "চর নীলকমল",
     "name_en": "Char Nilkamal",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": 4272.0,
     "type": "detached_char"
   },
@@ -132,15 +59,6 @@
     "id": 10,
     "name_bn": null,
     "name_en": "Rishkatwali",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": null,
     "type": "detached_char"
   },
@@ -148,15 +66,6 @@
     "id": 11,
     "name_bn": null,
     "name_en": "Ishan Bala",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": null,
     "type": "detached_char"
   },
@@ -164,15 +73,6 @@
     "id": 12,
     "name_bn": "চর কোরালিয়া",
     "name_en": "Char Koralia",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": 734.0,
     "type": "detached_char"
   },
@@ -180,15 +80,6 @@
     "id": 13,
     "name_bn": null,
     "name_en": "Char Abdullah",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 4029.0,
     "type": "detached_char"
   },
@@ -196,15 +87,6 @@
     "id": 14,
     "name_bn": "চর গজারিয়া",
     "name_en": "Char Gajaria",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 933.0,
     "type": "detached_char"
   },
@@ -212,15 +94,6 @@
     "id": 15,
     "name_bn": null,
     "name_en": "Taillar Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": null,
     "type": "detached_char"
   },
@@ -228,16 +101,6 @@
     "id": 16,
     "name_bn": null,
     "name_en": "Majher Char",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      64,
-      61
-    ],
-    "upazila_ids": [
-      330
-    ],
     "area_ha": 303.0,
     "type": "detached_char"
   },
@@ -245,15 +108,6 @@
     "id": 17,
     "name_bn": "চর কাচিকাঁটা",
     "name_en": "Char Kachikata",
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      32
-    ],
-    "upazila_ids": [
-      219
-    ],
     "area_ha": 1063.97,
     "type": "detached_char"
   },
@@ -261,15 +115,6 @@
     "id": 18,
     "name_bn": "আলিমাবাদ",
     "name_en": "Alimabad",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      115
-    ],
     "area_ha": 4886.0,
     "type": "attached_char"
   },
@@ -277,15 +122,6 @@
     "id": 19,
     "name_bn": null,
     "name_en": "Andharmanika",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      115
-    ],
     "area_ha": 1898.0,
     "type": "attached_char"
   },
@@ -293,15 +129,6 @@
     "id": 21,
     "name_bn": "গোবিন্দপুর",
     "name_en": "Gobindapur",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      115
-    ],
     "area_ha": 4284.0,
     "type": "attached_char"
   },
@@ -309,15 +136,6 @@
     "id": 22,
     "name_bn": "হরিনাথপুর",
     "name_en": "Harinathpur",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      113
-    ],
     "area_ha": 11218.0,
     "type": "attached_char"
   },
@@ -325,15 +143,6 @@
     "id": 23,
     "name_bn": "হিজলা গৌরাব্দি",
     "name_en": "Hizla Gurabdi",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      11
-    ],
-    "upazila_ids": [
-      113
-    ],
     "area_ha": 11218.0,
     "type": "attached_char"
   },
@@ -341,15 +150,6 @@
     "id": 24,
     "name_bn": null,
     "name_en": "Bholar Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [
-      449
-    ],
     "area_ha": 300.0,
     "type": "attached_char"
   },
@@ -357,13 +157,6 @@
     "id": 25,
     "name_bn": null,
     "name_en": "Boro Ambaria",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -371,13 +164,6 @@
     "id": 26,
     "name_bn": null,
     "name_en": "Choto Ambaria",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [],
     "area_ha": 0.6,
     "type": "attached_char"
   },
@@ -385,13 +171,6 @@
     "id": 27,
     "name_bn": null,
     "name_en": "Kotkar Khot",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -399,13 +178,6 @@
     "id": 28,
     "name_bn": null,
     "name_en": "Kobor Khali",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [],
     "area_ha": 4.0,
     "type": "attached_char"
   },
@@ -413,13 +185,6 @@
     "id": 29,
     "name_bn": null,
     "name_en": "Kokilmoni",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -427,15 +192,6 @@
     "id": 30,
     "name_bn": null,
     "name_en": "Mujib Nagar Char (Bashtali)",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [
-      227
-    ],
     "area_ha": 600.0,
     "type": "attached_char"
   },
@@ -443,15 +199,6 @@
     "id": 31,
     "name_bn": null,
     "name_en": "Narikel Baria",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [
-      228
-    ],
     "area_ha": 4.0,
     "type": "attached_char"
   },
@@ -459,15 +206,6 @@
     "id": 32,
     "name_bn": null,
     "name_en": "Passur Nadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [
-      229
-    ],
     "area_ha": 300.0,
     "type": "attached_char"
   },
@@ -475,15 +213,6 @@
     "id": 33,
     "name_bn": null,
     "name_en": "Selar Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      33
-    ],
-    "upazila_ids": [
-      228
-    ],
     "area_ha": 11.0,
     "type": "attached_char"
   },
@@ -491,13 +220,6 @@
     "id": 34,
     "name_bn": null,
     "name_en": "Bhanga",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      62
-    ],
-    "upazila_ids": [],
     "area_ha": 269.0,
     "type": "attached_char"
   },
@@ -505,15 +227,6 @@
     "id": 35,
     "name_bn": "চর নীলকমল",
     "name_en": "Char Nilkamal",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      62
-    ],
-    "upazila_ids": [
-      40
-    ],
     "area_ha": 1143,
     "type": "attached_char"
   },
@@ -521,15 +234,6 @@
     "id": 36,
     "name_bn": null,
     "name_en": "Char Velumia",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      62
-    ],
-    "upazila_ids": [
-      441
-    ],
     "area_ha": 338.2,
     "type": "attached_char"
   },
@@ -537,15 +241,6 @@
     "id": 37,
     "name_bn": "গজারিয়া",
     "name_en": "Gazaria",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      62
-    ],
-    "upazila_ids": [
-      441
-    ],
     "area_ha": 52.0,
     "type": "attached_char"
   },
@@ -553,15 +248,6 @@
     "id": 38,
     "name_bn": "গাজীপুর",
     "name_en": "Gazipur",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": 448.58,
     "type": "attached_char"
   },
@@ -569,15 +255,6 @@
     "id": 39,
     "name_bn": "হাইম চর",
     "name_en": "Haim Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      401
-    ],
     "area_ha": 17456.0,
     "type": "attached_char"
   },
@@ -585,15 +262,6 @@
     "id": 40,
     "name_bn": null,
     "name_en": "Hanar Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      400
-    ],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -601,15 +269,6 @@
     "id": 41,
     "name_bn": null,
     "name_en": "Ibrahimpur",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      400
-    ],
     "area_ha": 2165.0,
     "type": "attached_char"
   },
@@ -617,15 +276,6 @@
     "id": 42,
     "name_bn": "রাজরাজেশ্বর",
     "name_en": "Rajrajeshwar",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      400
-    ],
     "area_ha": 3951.0,
     "type": "attached_char"
   },
@@ -633,15 +283,6 @@
     "id": 43,
     "name_bn": "সাখুয়া",
     "name_en": "Sakhua",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      41
-    ],
-    "upazila_ids": [
-      400
-    ],
     "area_ha": 2165.0,
     "type": "attached_char"
   },
@@ -649,15 +290,6 @@
     "id": 44,
     "name_bn": null,
     "name_en": "Banskhali",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      1
-    ],
-    "upazila_ids": [
-      5
-    ],
     "area_ha": 32307.0,
     "type": "attached_char"
   },
@@ -665,16 +297,6 @@
     "id": 45,
     "name_bn": "চকরিয়া",
     "name_en": "Chakaria",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      42
-    ],
-    "upazila_ids": [
-      256,
-      259
-    ],
     "area_ha": 57526.0,
     "type": "attached_char"
   },
@@ -682,15 +304,6 @@
     "id": 46,
     "name_bn": "সোনাদিয়া দ্বীপ",
     "name_en": "Sonadia",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      42
-    ],
-    "upazila_ids": [
-      257
-    ],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -698,16 +311,6 @@
     "id": 47,
     "name_bn": null,
     "name_en": "Ukhia",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      42
-    ],
-    "upazila_ids": [
-      258,
-      259
-    ],
     "area_ha": 17468.0,
     "type": "attached_char"
   },
@@ -715,15 +318,6 @@
     "id": 48,
     "name_bn": "মুহুরীর চর",
     "name_en": "Muhurir Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      43
-    ],
-    "upazila_ids": [
-      264
-    ],
     "area_ha": 23518.0,
     "type": "attached_char"
   },
@@ -731,15 +325,6 @@
     "id": 49,
     "name_bn": null,
     "name_en": "Bagalir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      140
-    ],
     "area_ha": 17.0,
     "type": "attached_char"
   },
@@ -747,15 +332,6 @@
     "id": 50,
     "name_bn": null,
     "name_en": "Bhadra Nadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 2400.0,
     "type": "attached_char"
   },
@@ -763,15 +339,6 @@
     "id": 51,
     "name_bn": null,
     "name_en": "Chunkuri",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 81.0,
     "type": "attached_char"
   },
@@ -779,15 +346,6 @@
     "id": 52,
     "name_bn": null,
     "name_en": "Chunkuri Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 81.0,
     "type": "attached_char"
   },
@@ -795,15 +353,6 @@
     "id": 53,
     "name_bn": null,
     "name_en": "Dacope Nadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 5.0,
     "type": "attached_char"
   },
@@ -811,15 +360,6 @@
     "id": 54,
     "name_bn": "দক্ষিণ বাণীশান্তা চর",
     "name_en": "Dakhin Banishanta Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 41.0,
     "type": "attached_char"
   },
@@ -827,15 +367,6 @@
     "id": 55,
     "name_bn": null,
     "name_en": "Dashalia",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      140
-    ],
     "area_ha": 40.0,
     "type": "attached_char"
   },
@@ -843,15 +374,6 @@
     "id": 56,
     "name_bn": null,
     "name_en": "Haliabaranpara",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      370
-    ],
     "area_ha": 300.0,
     "type": "attached_char"
   },
@@ -859,15 +381,6 @@
     "id": 57,
     "name_bn": null,
     "name_en": "Koyra Nadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      140
-    ],
     "area_ha": 15.0,
     "type": "attached_char"
   },
@@ -875,15 +388,6 @@
     "id": 58,
     "name_bn": null,
     "name_en": "Kuchanadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      141
-    ],
     "area_ha": 2000.0,
     "type": "attached_char"
   },
@@ -891,15 +395,6 @@
     "id": 59,
     "name_bn": null,
     "name_en": "Tildanga Jaliakhali Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      15
-    ],
-    "upazila_ids": [
-      138
-    ],
     "area_ha": 200.0,
     "type": "attached_char"
   },
@@ -907,15 +402,6 @@
     "id": 60,
     "name_bn": "চর আলেকজান্ডার",
     "name_en": "Char Alexander",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 3326.0,
     "type": "attached_char"
   },
@@ -923,15 +409,6 @@
     "id": 61,
     "name_bn": "চর আলগী",
     "name_en": "Char Algi",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 3326.0,
     "type": "attached_char"
   },
@@ -939,15 +416,6 @@
     "id": 62,
     "name_bn": null,
     "name_en": "Char Falkon",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 3326.0,
     "type": "attached_char"
   },
@@ -955,15 +423,6 @@
     "id": 63,
     "name_bn": "চর গাজী",
     "name_en": "Char Gazi",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 5159.0,
     "type": "attached_char"
   },
@@ -971,15 +430,6 @@
     "id": 64,
     "name_bn": "চর কালকিনি",
     "name_en": "Char Kalkini",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": 2822.0,
     "type": "attached_char"
   },
@@ -987,15 +437,6 @@
     "id": 65,
     "name_bn": null,
     "name_en": "Jaliar Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      265
-    ],
     "area_ha": 951.0,
     "type": "attached_char"
   },
@@ -1003,15 +444,6 @@
     "id": 66,
     "name_bn": null,
     "name_en": "Patar Char",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      44
-    ],
-    "upazila_ids": [
-      267
-    ],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -1019,15 +451,6 @@
     "id": 67,
     "name_bn": null,
     "name_en": "Char Baggardona – II",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      367
-    ],
     "area_ha": 20.83,
     "type": "attached_char"
   },
@@ -1035,16 +458,6 @@
     "id": 68,
     "name_bn": null,
     "name_en": "Char Batirtek",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      367,
-      120
-    ],
     "area_ha": 1785.0,
     "type": "attached_char"
   },
@@ -1052,15 +465,6 @@
     "id": 69,
     "name_bn": null,
     "name_en": "Char Bouya",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      121
-    ],
     "area_ha": 5510.0,
     "type": "attached_char"
   },
@@ -1068,16 +472,6 @@
     "id": 70,
     "name_bn": null,
     "name_en": "Char Gangchil-Torabali",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      120,
-      367
-    ],
     "area_ha": 874.0,
     "type": "attached_char"
   },
@@ -1085,15 +479,6 @@
     "id": 71,
     "name_bn": "চর মজিদ",
     "name_en": "Char Majid",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      367
-    ],
     "area_ha": 1028.0,
     "type": "attached_char"
   },
@@ -1101,15 +486,6 @@
     "id": 72,
     "name_bn": null,
     "name_en": "Char Mora Dona",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12
-    ],
-    "upazila_ids": [
-      367
-    ],
     "area_ha": 1982.0,
     "type": "attached_char"
   },
@@ -1117,18 +493,6 @@
     "id": 73,
     "name_bn": null,
     "name_en": "Muhuri Accreted Area",
-    "division_ids": [
-      2
-    ],
-    "district_ids": [
-      12,
-      1,
-      43
-    ],
-    "upazila_ids": [
-      47,
-      264
-    ],
     "area_ha": 2000.0,
     "type": "attached_char"
   },
@@ -1136,15 +500,6 @@
     "id": 74,
     "name_bn": null,
     "name_en": "Bara Baisdia",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      18
-    ],
-    "upazila_ids": [
-      164
-    ],
     "area_ha": 13360.0,
     "type": "attached_char"
   },
@@ -1152,15 +507,6 @@
     "id": 75,
     "name_bn": "চালিতাবুনিয়া",
     "name_en": "Chalita Bunia",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      18
-    ],
-    "upazila_ids": [
-      164
-    ],
     "area_ha": 1325.0,
     "type": "attached_char"
   },
@@ -1168,15 +514,6 @@
     "id": 76,
     "name_bn": "চর গঙ্গা",
     "name_en": "Char Ganga",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      18
-    ],
-    "upazila_ids": [
-      164
-    ],
     "area_ha": 1802.0,
     "type": "attached_char"
   },
@@ -1184,15 +521,6 @@
     "id": 77,
     "name_bn": "কলাপাড়া",
     "name_en": "Kalapara",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      18
-    ],
-    "upazila_ids": [
-      161
-    ],
     "area_ha": 48347.0,
     "type": "attached_char"
   },
@@ -1200,16 +528,6 @@
     "id": 78,
     "name_bn": null,
     "name_en": "Char lakhakathi, Soyna Raghunathpur, Nileti Bijoynagar",
-    "division_ids": [
-      5
-    ],
-    "district_ids": [
-      64
-    ],
-    "upazila_ids": [
-      341,
-      342
-    ],
     "area_ha": null,
     "type": "attached_char"
   },
@@ -1217,15 +535,6 @@
     "id": 79,
     "name_bn": "চাকলা",
     "name_en": "Chakla",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      39
-    ],
-    "upazila_ids": [
-      241
-    ],
     "area_ha": 30.0,
     "type": "attached_char"
   },
@@ -1233,15 +542,6 @@
     "id": 80,
     "name_bn": null,
     "name_en": "Chuna Nadir Char",
-    "division_ids": [
-      4
-    ],
-    "district_ids": [
-      39
-    ],
-    "upazila_ids": [
-      24
-    ],
     "area_ha": 2.0,
     "type": "attached_char"
   },
@@ -1249,15 +549,6 @@
     "id": 81,
     "name_bn": null,
     "name_en": "Char Jalapur",
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      32
-    ],
-    "upazila_ids": [
-      220
-    ],
     "area_ha": 702.0,
     "type": "attached_char"
   },
@@ -1265,15 +556,6 @@
     "id": 82,
     "name_bn": "চর কুমারিয়া",
     "name_en": "Char Kumaria",
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      32
-    ],
-    "upazila_ids": [
-      219
-    ],
     "area_ha": 3212.0,
     "type": "attached_char"
   },
@@ -1281,15 +563,6 @@
     "id": 83,
     "name_bn": null,
     "name_en": "Char Tarabunia",
-    "division_ids": [
-      1
-    ],
-    "district_ids": [
-      32
-    ],
-    "upazila_ids": [
-      219
-    ],
     "area_ha": 2129.0,
     "type": "attached_char"
   }

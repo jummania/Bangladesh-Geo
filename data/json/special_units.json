@@ -2,8 +2,8 @@
   {
     "id": 1,
     "upazila_id": 226,
-    "name_en": "Chandpai Range",
     "name_bn": "চাঁদপাই রেঞ্জ",
+    "name_en": "Chandpai Range",
     "type": "forest_range",
     "formed_year": null,
     "bbs_code": "997",
@@ -13,8 +13,8 @@
   {
     "id": 2,
     "upazila_id": 228,
-    "name_en": "Sundarban (Reserve Forest)",
     "name_bn": "সুন্দরবন (রিজার্ভ ফরেস্ট)",
+    "name_en": "Sundarban (Reserve Forest)",
     "type": "forest_range",
     "formed_year": null,
     "bbs_code": "997",
@@ -24,8 +24,8 @@
   {
     "id": 3,
     "upazila_id": 468,
-    "name_en": "Bogura Cantonment",
     "name_bn": "বগুড়া ক্যান্টনমেন্ট",
+    "name_en": "Bogura Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -35,8 +35,8 @@
   {
     "id": 4,
     "upazila_id": 471,
-    "name_en": "Cantonment",
     "name_bn": "ক্যান্টনমেন্ট",
+    "name_en": "Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -46,8 +46,8 @@
   {
     "id": 5,
     "upazila_id": 59,
-    "name_en": "Savar Cantonment",
     "name_bn": "সাভার ক্যান্টনমেন্ট",
+    "name_en": "Savar Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -57,8 +57,8 @@
   {
     "id": 6,
     "upazila_id": 185,
-    "name_en": "Gazipur Cantonment",
     "name_bn": "গাজীপুর ক্যান্টনমেন্ট",
+    "name_en": "Gazipur Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -68,8 +68,8 @@
   {
     "id": 7,
     "upazila_id": 354,
-    "name_en": "Jashore Cantonment",
     "name_bn": "যশোর ক্যান্টনমেন্ট",
+    "name_en": "Jashore Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -79,8 +79,8 @@
   {
     "id": 8,
     "upazila_id": 138,
-    "name_en": "Nalian Range",
     "name_bn": "নলিয়ান রেঞ্জ",
+    "name_en": "Nalian Range",
     "type": "forest_range",
     "formed_year": null,
     "bbs_code": "997",
@@ -90,8 +90,8 @@
   {
     "id": 9,
     "upazila_id": 34,
-    "name_en": "Saidpur Cantonment",
     "name_bn": "সৈদপুর ক্যান্টনমেন্ট",
+    "name_en": "Saidpur Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -101,8 +101,8 @@
   {
     "id": 10,
     "upazila_id": 24,
-    "name_en": "Satkhira Range",
     "name_bn": "সাতক্ষীরা রেঞ্জ",
+    "name_en": "Satkhira Range",
     "type": "forest_range",
     "formed_year": null,
     "bbs_code": "997",
@@ -112,8 +112,8 @@
   {
     "id": 11,
     "upazila_id": 390,
-    "name_en": "Sheikh Russel Cantonment",
     "name_bn": null,
+    "name_en": "Sheikh Russel Cantonment",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",
@@ -123,8 +123,8 @@
   {
     "id": 12,
     "upazila_id": 77,
-    "name_en": "Cantonment Union",
     "name_bn": "ক্যান্টনমেন্ট ইউনিয়ন",
+    "name_en": "Cantonment Union",
     "type": "cantonment",
     "formed_year": null,
     "bbs_code": "998",

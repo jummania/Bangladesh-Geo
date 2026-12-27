@@ -990,11 +990,6 @@
     "upazila_id": 96
   },
   {
-    "id": 343,
-    "railway_station_id": 314,
-    "upazila_id": 97
-  },
-  {
     "id": 200,
     "railway_station_id": 315,
     "upazila_id": 98
@@ -1227,11 +1222,6 @@
   {
     "id": 246,
     "railway_station_id": 410,
-    "upazila_id": 434
-  },
-  {
-    "id": 344,
-    "railway_station_id": 413,
     "upazila_id": 434
   },
   {
@@ -1708,5 +1698,15 @@
     "id": 342,
     "railway_station_id": 571,
     "upazila_id": 72
+  },
+  {
+    "id": 343,
+    "railway_station_id": 314,
+    "upazila_id": 97
+  },
+  {
+    "id": 344,
+    "railway_station_id": 413,
+    "upazila_id": 434
   }
 ]

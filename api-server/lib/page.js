@@ -14,33 +14,33 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
  return isEn()?`Last updated: ${d} ${enM[m-1]} ${y}`:`সর্বশেষ হালনাগাদ: ${bn(d)} ${bnM[m-1]} ${bn(y)}`;};
 const TABLES={
- divisions:{file:'divisions',bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
- districts:{file:'districts',bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
- upazilas:{file:'upazilas',bn:'উপজেলা',en:'Upazila',pluralBn:'উপজেলাসমূহ',pluralEn:'Upazilas'},
- unions:{file:'unions',bn:'ইউনিয়ন',en:'Union',pluralBn:'ইউনিয়নসমূহ',pluralEn:'Unions'},
- villages:{file:'villages',bn:'গ্রাম',en:'Village',pluralBn:'গ্রামসমূহ',pluralEn:'Villages'},
- 'city-corporations':{file:'city_corporations',bn:'সিটি কর্পোরেশন',en:'City Corporation',pluralBn:'সিটি কর্পোরেশনসমূহ',pluralEn:'City Corporations'},
- 'city-areas':{file:'city_areas',bn:'সিটি এলাকা',en:'City Area',pluralBn:'সিটি এলাকাসমূহ',pluralEn:'City Areas'},
- municipalities:{file:'municipalities',bn:'পৌরসভা',en:'Municipality',pluralBn:'পৌরসভাসমূহ',pluralEn:'Municipalities'},
- 'municipality-areas':{file:'municipality_areas',bn:'পৌর এলাকা',en:'Municipality Area',pluralBn:'পৌর এলাকাসমূহ',pluralEn:'Municipality Areas'},
- 'special-units':{file:'special_units',bn:'বিশেষ ইউনিট',en:'Special Unit',pluralBn:'বিশেষ ইউনিটসমূহ',pluralEn:'Special Units'},
- 'mass-graves':{file:'mass_graves',bn:'বধ্যভূমি ও গণকবর',en:'Killing Field & Mass Grave',pluralBn:'বধ্যভূমি ও গণকবর',pluralEn:'Killing Fields & Mass Graves'},
- postcodes:{file:'postcodes',bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
- thanas:{file:'thanas',bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
- 'post-offices':{file:'post_offices',bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
- 'tourist-places':{file:'tourist_places',bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
- rivers:{file:'rivers',bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
- haors:{file:'haors',bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
- bils:{file:'bils',bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
- islands:{file:'islands',bn:'দ্বীপ',en:'Island',pluralBn:'দ্বীপসমূহ',pluralEn:'Islands'},
- chars:{file:'chars',bn:'চর',en:'Char',pluralBn:'চরসমূহ',pluralEn:'Chars'},
- hills:{file:'hills',bn:'পাহাড়',en:'Hill',pluralBn:'পাহাড়সমূহ',pluralEn:'Hills'},
- waterfalls:{file:'waterfalls',bn:'ঝরনা',en:'Waterfall',pluralBn:'ঝরনাসমূহ',pluralEn:'Waterfalls'},
- forests:{file:'forests',bn:'বন ও জাতীয় উদ্যান',en:'Forest & National Park',pluralBn:'বন ও জাতীয় উদ্যানসমূহ',pluralEn:'Forests & National Parks'},
- 'railway-stations':{file:'railway_stations',bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
- airports:{file:'airports',bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
- ports:{file:'ports',bn:'নদী-বন্দর',en:'River Port',pluralBn:'নদী-বন্দরসমূহ',pluralEn:'River Ports'},
- universities:{file:'universities',bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
+ divisions:{file:'divisions',filters:[],bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
+ districts:{file:'districts',filters:['division_id'],bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
+ upazilas:{file:'upazilas',filters:['district_id','division_id'],bn:'উপজেলা',en:'Upazila',pluralBn:'উপজেলাসমূহ',pluralEn:'Upazilas'},
+ unions:{file:'unions',filters:['upazila_id','district_id','division_id'],bn:'ইউনিয়ন',en:'Union',pluralBn:'ইউনিয়নসমূহ',pluralEn:'Unions'},
+ villages:{file:'villages',filters:['union_id','special_unit_id','upazila_id','district_id','division_id'],bn:'গ্রাম',en:'Village',pluralBn:'গ্রামসমূহ',pluralEn:'Villages'},
+ 'city-corporations':{file:'city_corporations',filters:['district_id','division_id'],bn:'সিটি কর্পোরেশন',en:'City Corporation',pluralBn:'সিটি কর্পোরেশনসমূহ',pluralEn:'City Corporations'},
+ 'city-areas':{file:'city_areas',filters:['city_corporation_id','district_id','division_id'],bn:'সিটি এলাকা',en:'City Area',pluralBn:'সিটি এলাকাসমূহ',pluralEn:'City Areas'},
+ municipalities:{file:'municipalities',filters:['upazila_id','district_id','division_id'],bn:'পৌরসভা',en:'Municipality',pluralBn:'পৌরসভাসমূহ',pluralEn:'Municipalities'},
+ 'municipality-areas':{file:'municipality_areas',filters:['municipality_id','upazila_id','district_id','division_id'],bn:'পৌর এলাকা',en:'Municipality Area',pluralBn:'পৌর এলাকাসমূহ',pluralEn:'Municipality Areas'},
+ 'special-units':{file:'special_units',filters:['upazila_id','district_id','division_id','type'],bn:'বিশেষ ইউনিট',en:'Special Unit',pluralBn:'বিশেষ ইউনিটসমূহ',pluralEn:'Special Units'},
+ 'mass-graves':{file:'mass_graves',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type'],bn:'বধ্যভূমি ও গণকবর',en:'Killing Field & Mass Grave',pluralBn:'বধ্যভূমি ও গণকবর',pluralEn:'Killing Fields & Mass Graves'},
+ postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode'],bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
+ thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn'],bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
+ 'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type'],bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
+ rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id'],bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
+ haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
+ bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
+ islands:{file:'islands',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','status'],bn:'দ্বীপ',en:'Island',pluralBn:'দ্বীপসমূহ',pluralEn:'Islands'},
+ chars:{file:'chars',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type'],bn:'চর',en:'Char',pluralBn:'চরসমূহ',pluralEn:'Chars'},
+ hills:{file:'hills',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'পাহাড়',en:'Hill',pluralBn:'পাহাড়সমূহ',pluralEn:'Hills'},
+ waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'ঝরনা',en:'Waterfall',pluralBn:'ঝরনাসমূহ',pluralEn:'Waterfalls'},
+ forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type'],bn:'বন ও জাতীয় উদ্যান',en:'Forest & National Park',pluralBn:'বন ও জাতীয় উদ্যানসমূহ',pluralEn:'Forests & National Parks'},
+ 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn'],bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
+ airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type'],bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
+ ports:{file:'ports',filters:['village_id','city_area_id','municipality_area_id','union_id','union_ids','thana_id','thana_ids','municipality_id','municipality_ids','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','river_ids','type','status'],bn:'নদী-বন্দর',en:'River Port',pluralBn:'নদী-বন্দরসমূহ',pluralEn:'River Ports'},
+ universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type'],bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
 };
 const TABLE_TAB={divisions:'browse',districts:'districts',upazilas:'upazilas',unions:'unions',villages:'villages',
  'city-corporations':'city','city-areas':'city-areas',municipalities:'municipality','municipality-areas':'municipality-areas',
@@ -61,8 +61,70 @@ function load(name){
  const b64=parts.length?parts.map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('')
    :fs.readFileSync(path.join(dir,name+'.json.gz.b64'),'utf8');
  const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
- cache[name]=data;return data;
+ cache[name]=data;hydrate(name,data);return data;
 }
+// Field order (Jumman, 2026-12-27): id first, then parent ids
+// smallest-to-largest (village/city-area/municipality-area -> union/
+// thana/municipality -> upazila -> city corporation -> district ->
+// division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
+// already follow it; derived/enriched fields are placed by this too.
+const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','type','type_bn','type_en'];
+const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
+function reorderRow(row){
+ const entries=Object.entries(row).sort((a,b)=>(FIELD_RANK.get(a[0])??100)-(FIELD_RANK.get(b[0])??100));
+ for(const k of Object.keys(row))delete row[k];
+ for(const [k,v] of entries)row[k]=v;
+ return row;
+}
+// Parent-derivable fields are not stored in the data files (Jumman,
+// 2026-12-27): division_id where district_id is stored, district_id
+// where upazila/city-corporation determines it, *_ids arrays (the 37
+// junction tables are canonical), post_offices.postcode (via
+// postcode_id) and ports type_bn/type_en (via type). They are derived
+// here at load so API/UI/search/detail keep the same fields; raw
+// JSON/CSV/SQL carry only the smallest parent + junction rows.
+const JUNCTION_ENTITY={airports:'airport',bils:'bil',chars:'char',forests:'forest',haors:'haor',hills:'hill',islands:'island',ports:'port',railway_stations:'railway_station',rivers:'river',universities:'university',waterfalls:'waterfall'};
+const PORT_TYPE_LABEL={sea:['সমুদ্রবন্দর','Sea port'],river:['নদীবন্দর','River port'],land:['স্থলবন্দর','Land port']};
+function hydrate(name,data){
+ if(!Array.isArray(data))return data;
+ const sing=JUNCTION_ENTITY[name];
+ if(sing){
+  for(const level of ['division','district','upazila']){
+   const map=new Map();
+   for(const j of load(`${sing}_${level}s`)){
+    if(!map.has(j[sing+'_id']))map.set(j[sing+'_id'],[]);
+    map.get(j[sing+'_id']).push(j[level+'_id']);}
+   for(const r of data)r[level+'_ids']=map.get(r.id)||[];
+  }
+  if(name==='ports'){
+   const map=new Map();
+   for(const j of load('port_rivers')){
+    if(!map.has(j.port_id))map.set(j.port_id,[]);
+    map.get(j.port_id).push(j.river_id);}
+   for(const r of data){
+    r.river_ids=map.get(r.id)||[];
+    r.municipality_ids=r.municipality_id?[r.municipality_id]:[];
+    const lab=PORT_TYPE_LABEL[r.type];r.type_bn=lab?lab[0]:null;r.type_en=lab?lab[1]:null;}
+  }
+ }
+ if(['city_corporations','municipalities','thanas','post_offices','postcodes','mass_graves','tourist_places'].includes(name)){
+  if(name==='municipalities'||name==='thanas'){
+   const up=new Map(load('upazilas').map(r=>[r.id,r]));
+   const cc=name==='thanas'?new Map(load('city_corporations').map(r=>[r.id,r])):null;
+   for(const r of data)r.district_id=(r.upazila_id&&up.get(r.upazila_id)?.district_id)
+    ||(cc&&r.city_corporation_id&&cc.get(r.city_corporation_id)?.district_id)||null;
+  }
+  const dist=new Map(load('districts').map(r=>[r.id,r]));
+  for(const r of data)r.division_id=r.district_id?dist.get(r.district_id)?.division_id??null:null;
+ }
+ if(name==='post_offices'){
+  const pc=new Map(load('postcodes').map(r=>[r.id,r]));
+  for(const r of data)r.postcode=pc.get(r.postcode_id)?.postcode??null;
+ }
+ for(const r of data)reorderRow(r);
+ return data;
+}
+
 let template=null;
 function getTemplate(){
  if(!template)template=fs.readFileSync(path.join(__dirname,'..','public','shell.html'),'utf8');
@@ -73,6 +135,132 @@ const idCache={};
 const byId=(table,id)=>{if(id==null)return null;
  if(!idCache[table]){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);}
  return idCache[table].get(Number(id))||null;};
+
+// Derived parent filters (round 23, mirrors handler.js): UI URL mirrors
+// API, so /villages?upazila_id= must resolve village -> union/special
+// unit -> upazila -> district -> division instead of matching a stored
+// field villages do not carry (it silently showed 0). Singular
+// district_id also matches district_ids arrays. Only geographic parent
+// links are followed, never river/entity links.
+const CHAIN_LINKS={village_id:'villages',city_area_id:'city-areas',
+ municipality_area_id:'municipality-areas',union_id:'unions',
+ special_unit_id:'special-units',municipality_id:'municipalities',
+ city_corporation_id:'city-corporations',thana_id:'thanas',
+ upazila_id:'upazilas',district_id:'districts',postcode_id:'postcodes',
+ union_ids:'unions',thana_ids:'thanas',municipality_ids:'municipalities'};
+const CHAIN_ENTRIES=Object.entries(CHAIN_LINKS); // hoisted: villages filter scans 90,049 rows
+const PLURAL_FIELD={division_id:'division_ids',district_id:'district_ids',
+ upazila_id:'upazila_ids',union_id:'union_ids',thana_id:'thana_ids',
+ municipality_id:'municipality_ids'};
+const parentMatchCache=new WeakMap(); // shared parent rows (one union -> ~20 villages)
+function matchesParent(row,field,value,depth){
+ depth=depth||0;
+ let cacheKey=null,cached=null;
+ if(depth>0){cacheKey=field+'='+value;cached=parentMatchCache.get(row);
+   if(cached&&cached.has(cacheKey))return cached.get(cacheKey);}
+ let result=false;
+ if(row[field]!=null&&String(row[field])===String(value))result=true;
+ else{
+   const plural=PLURAL_FIELD[field]&&row[PLURAL_FIELD[field]];
+   if(Array.isArray(plural)&&plural.map(String).includes(String(value)))result=true;
+   else if(depth<6){
+     for(const [link,table] of CHAIN_ENTRIES){
+       if(link===field||row[link]==null||!TABLES[table])continue;
+       const ids=Array.isArray(row[link])?row[link]:[row[link]];
+       for(const id of ids){
+         const parent=byId(table,id);
+         if(parent&&matchesParent(parent,field,value,depth+1)){result=true;break;}
+       }
+       if(result)break;
+     }
+   }
+ }
+ if(cacheKey){if(!cached){cached=new Map();parentMatchCache.set(row,cached);}cached.set(cacheKey,result);}
+ return result;
+}
+
+// UI filter validation (round 24, mirrors handler.js round 22/23): the
+// list branch used to apply a hardcoded 9 fields to every table and
+// ignore the rest, so /postcodes?city_corporation_id=1 silently showed
+// 0 and /ports?type=sea silently showed all 84. Filters now mirror the
+// API per table; a known filter this table does not support, an empty
+// filter value, an unknown sort/order or an over-long q is a 400 error
+// page instead of a misleading list. Unknown non-filter params (utm_*
+// from shared links) stay ignored, unlike the strict API.
+const ALL_FILTERS=new Set(Object.values(TABLES).flatMap(c=>c.filters));
+const PARENT_FILTERS=new Set(['division_id','district_id','upazila_id',
+ 'union_id','thana_id','city_corporation_id','municipality_id',
+ 'village_id','city_area_id','municipality_area_id','special_unit_id']);
+// Round 61 (mirrors handler.js): type/status filters exist on every
+// table carrying the field and match exact category labels/aliases
+// (round 60 search semantics), not raw-string equality -- ?type=
+// সরকারি/public/Public all mean the same 61 universities, and a
+// known-but-unsupported category param is now a 400 instead of the
+// silent unfiltered list (?status= on islands showed all 108).
+const applyFilter=(rows,f,value)=>{
+ if(CATEGORY_FIELDS.has(f)){
+   const term=String(value).normalize('NFC').trim().toLowerCase(),ft=foldTerm(term);
+   return rows.filter(r=>{const v=categoryVals(r,f);
+     return v.split('\n').includes(term)
+       ||(ft&&v.split('\n').map(foldBn).includes(ft));});
+ }
+ return rows.filter(r=>PARENT_FILTERS.has(f)
+  ?matchesParent(r,f,value)
+  :Array.isArray(r[f])?r[f].map(String).includes(String(value))
+  :String(r[f])===String(value));
+};
+
+// Numeric range filters (round 62): ?min_population=&max_population=,
+// ?min_formed_year=, ?max_length_km= ... Bounds are inclusive; a row
+// whose value is null never matches a range. Population/households use
+// the same derived totals the list shows (divisions/districts/... carry
+// no stored population). Bengali digits and thousand commas are accepted.
+// An inapplicable, non-numeric, empty or inverted (min>max) range is a
+// 400, never a silently unfiltered list.
+const RANGE_FIELDS={
+ divisions:['population','households','formed_year'],
+ districts:['population','households','formed_year'],
+ upazilas:['population','households','formed_year'],
+ unions:['population','households'],
+ villages:['population','households'],
+ 'city-corporations':['population','households','formed_year'],
+ 'city-areas':['population','households'],
+ municipalities:['population','households','formed_year'],
+ 'municipality-areas':['population','households'],
+ 'special-units':['population','households'],
+ rivers:['length_km'],haors:['area_ha'],bils:['area_ha'],
+ islands:['area_ha'],chars:['area_ha'],hills:['height_m'],
+ waterfalls:['height_m'],forests:['area_ha','established_year'],
+ 'railway-stations':['opened_year','closed_year','train_count'],
+ airports:['opened_year','elevation_m'],ports:['opened_year'],
+ universities:['established_year']};
+const rangeParams=table=>(RANGE_FIELDS[table]||[]).flatMap(f=>['min_'+f,'max_'+f]);
+const parseRangeValue=raw=>{
+ const s=String(raw).replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)]).replace(/[,\s]/g,'');
+ return /^-?\d+(\.\d+)?$/.test(s)?Number(s):null;};
+function rangeValue(table,row,f){
+ if(f==='population'||f==='households'){
+   if(row[f]!=null)return Number(row[f]);
+   const t=rowTotals(table,row);return t?t[f]:null;}
+ return row[f]!=null?Number(row[f]):null;}
+function validateRanges(table,q){
+ for(const f of RANGE_FIELDS[table]||[]){
+   const lo=q['min_'+f],hi=q['max_'+f];
+   for(const [k,v] of [['min_'+f,lo],['max_'+f,hi]])
+     if(v!==undefined&&parseRangeValue(v)===null)
+       return {error:'invalid range value',parameter:k,value:v};
+   if(lo!==undefined&&hi!==undefined&&parseRangeValue(lo)>parseRangeValue(hi))
+     return {error:'min greater than max',parameters:['min_'+f,'max_'+f]};}
+ return null;}
+function applyRanges(table,rows,q){
+ for(const f of RANGE_FIELDS[table]||[]){
+   const lo=q['min_'+f]!==undefined?parseRangeValue(q['min_'+f]):null;
+   const hi=q['max_'+f]!==undefined?parseRangeValue(q['max_'+f]):null;
+   if(lo===null&&hi===null)continue;
+   rows=rows.filter(r=>{const v=rangeValue(table,r,f);
+     return v!==null&&(lo===null||v>=lo)&&(hi===null||v<=hi);});}
+ return rows;}
+const ALL_RANGE_PARAMS=new Set(Object.keys(RANGE_FIELDS).flatMap(rangeParams));
 const isEn=()=>currentLang==='en';
 const L=(bn,en)=>isEn()?en:bn;
 const langQ=()=>isEn()?'?lang=en':'';
@@ -130,6 +318,12 @@ function parents(table,row){
 const enFmt=new Intl.NumberFormat('en-US');
 const bnNum=n=>isEn()?enFmt.format(Number(n)):bnFmt.format(Number(n));
 const bnYear=y=>isEn()?String(y):String(y).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+// Fixed decimals in both languages: bnNum(2.0) drops the trailing zero
+// (BN analysis showed ২% where EN showed 2.0%).
+const fmtDec=(v,d)=>new Intl.NumberFormat(isEn()?'en-US':'bn-BD',{minimumFractionDigits:d,maximumFractionDigits:d}).format(Number(v));
+// Nonzero share never rounds to 0%: below 0.01% it reads <0.01%
+// (89,051 of 90,049 villages showed দেশের ০% / 0.00% before).
+const sharePct=v=>v>0&&v<0.01?'<'+fmtDec(0.01,2):fmtDec(v,2);
 const SOURCES={
  postcodes:'তথ্যসূত্র: বাংলাদেশ ডাক বিভাগ (bdpost.gov.bd) ও ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম একডাক (ekdak.com) তালিকার সঙ্গে যাচাই করা পোস্টকোড; আনুমানিক অক্ষাংশ-দ্রাঘিমাংশ GeoNames (CC BY 4.0, geonames.org) থেকে যাচাই করে।',
  thanas:'তথ্যসূত্র: নতুন থানা NICAR অনুমোদন অনুযায়ী (সরকারি); মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া — সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত পাওয়া যায়নি।',
@@ -138,13 +332,13 @@ const SOURCES={
  'tourist-places':'তথ্যসূত্র: বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), প্রত্নতত্ত্ব অধিদপ্তর ও Beautiful Bangladesh (সরকারি); সহায়ক VromonGuide, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24 ও TravelerBD।',
  haors:'বিশেষ দ্রষ্টব্য: এই তালিকা মৎস্য অধিদপ্তরের "হাওড় সংক্রান্ত তথ্য" ছক অনুযায়ী (হালনাগাদ ২৩ জুন ২০২৫, fisheries.gov.bd), ৭ জেলার ৩০৯টি হাওর, সঙ্গে হাওর বোর্ডের Master Plan (২০১২, DBHWD Dec 2016) থেকে সাম্প্রতিক অস্তিত্ব যাচাই করা আরও ৫টি — মোট ৩১৩টি। Master Plan অনুযায়ী হাওর ৩৭৩টি; দুই সরকারি তালিকার সংখ্যায় অমিল আছে, বাকিগুলো যাচাইাধীন।',
  bils:'বিশেষ দ্রষ্টব্য: এই তালিকা DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD তথ্য) অনুযায়ী চিহ্নিত ২,৮৪৪টি বিল (Annexure 4-এর ২,৮২৫ + উইকিপিডিয়া ও আদার ব্যাপারী থেকে যাচাই করা ১৯) — দেশের সব বিল নয়; সরকারি হিসাবে বিলের সংখ্যা অনেক বেশি (হাওর অঞ্চলেই প্রায় ৬,৩০০, FAP 6 1994)।',
- islands:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) অনুযায়ী উপকূলীয় দ্বীপ — পুরোনো তথ্য, ভাঙন ও পলিতে দ্বীপ-চর বদলায়; দেশের সব দ্বীপ নয়।',
+ islands:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) অনুযায়ী উপকূলীয় দ্বীপ — পুরোনো তথ্য, ভাঙন ও পলিতে দ্বীপ-চর বদলায়; দেশের সব দ্বীপ নয়; একটি বিলীন দ্বীপ (পূর্বাশা) detail-এ চিহ্নিত আছে।',
  chars:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory (Mar 2002) অনুযায়ী উপকূলীয় চর (বিচ্ছিন্ন ও সংলগ্ন) — পুরোনো তথ্য, চর ভাঙে ও গড়ে; অভ্যন্তরীণ নদীর চর এতে নেই, দেশের সব চর নয়।',
  hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
  waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
  forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: ট্রেন সংখ্যা বাংলাদেশ রেলওয়ের app.rail.bd (সরকারি) থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে ৫৭১টি — সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই।',
- airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, বাকিগুলো সীমিত/নির্মাণাধীন।',
+ 'railway-stations':'বিশেষ দ্রষ্টব্য: ট্রেন সংখ্যা বাংলাদেশ রেলওয়ের app.rail.bd (সরকারি) থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে ৫৭১টি — সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই; নিষ্ক্রিয়/বন্ধ স্টেশনও তালিকায় আছে, অবস্থা detail-এ চিহ্নিত।',
+ airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, পূর্বানুমতি ৩, সেবা নেই ৩, প্রস্তাবিত ১।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
  rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
@@ -157,20 +351,20 @@ const SOURCES_EN={
  'tourist-places':'Source: Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology and Beautiful Bangladesh (government); supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24 and TravelerBD.',
  haors:'Note: this list follows the Department of Fisheries haor table (updated 23 June 2025, fisheries.gov.bd) — 309 haors in 7 districts, plus 5 from the Haor Board Master Plan (2012, DBHWD Dec 2016) whose recent existence was verified — 313 total. The Master Plan counts 373; the two official lists differ and the rest remain under verification.',
  bils:'Note: 2,844 identified bils (2,825 from Annexure 4 + 19 verified from Wikipedia and Adar Bepari) from DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD data) — not all bils of the country; official estimates are far higher (about 6,300 in the haor region alone, FAP 6 1994).',
- islands:'Note: coastal islands from the PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) — old data; islands and chars change with erosion and accretion; not all islands of the country.',
+ islands:'Note: coastal islands from the PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) — old data; islands and chars change with erosion and accretion; not all islands of the country; one vanished island (Purbasha) is marked on its detail page.',
  chars:'Note: coastal chars (detached and attached) from the PDO-ICZM/WARPO Inventory (Mar 2002) — old data; chars erode and form anew; inland river chars are not included; not all chars of the country.',
  hills:'Note: no official complete hill list exists; this follows Bengali Wikipedia peak list and categories. Heights are GPS-based; officially recognised highest is Tazing Dong (Bijoy), by GPS Saka Haphong is highest.',
  waterfalls:'Note: no official complete waterfall list exists; this follows the Bengali Wikipedia waterfall category with verified locations.',
  forests:'Note: terrestrial protected forests — 19 national parks, 19 wildlife sanctuaries, 10 ecoparks, 2 safari parks, 3 others; per Forest Department declarations (Wikipedia list). Marine protected areas and dolphin sanctuaries are not included.',
- 'railway-stations':'Note: train counts from Bangladesh Railway app.rail.bd (government); base list of 571 from supporting Bengali Wikipedia and RailTrack BD — no official complete station list is published.',
- airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, rest limited/under construction.',
+ 'railway-stations':'Note: train counts from Bangladesh Railway app.rail.bd (government); base list of 571 from supporting Bengali Wikipedia and RailTrack BD — no official complete station list is published; inactive/closed stations are included, with status marked on the detail page.',
+ airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, 3 prior approval, 3 no service, 1 planned.',
  ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
  rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
 };
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
  :(SOURCES[t]||'তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।');
-const locative=name=>{name=String(name||'');return /[া]$/.test(name)?name+'য়':/[নরলগমপ]$/.test(name)?name+'ে':name+'তে';};
+const locative=name=>{name=String(name||'');return /া$/.test(name)?name+'য়':/[িীুূৃেৈোৌ]$/.test(name)?name+'তে':name+'ে';};
 const parentLoc=p=>{const n=String(nm(p.row)).split(',')[0].trim(),t=TABLES[p.table].bn;const norm=x=>x.replace(/\u09df/g,'\u09af\u09bc');return locative(norm(n).includes(norm(t))?n:n+' '+t);};
 // Human sentence: "চতুল ইউনিয়নে আমাদের কাছে তালিকাভুক্ত ২৪টি গ্রাম:" / "আমাদের কাছে তালিকাভুক্ত ১,৪১৫টি নদী:"
 function listSentence(table,total,parentRow){
@@ -246,7 +440,7 @@ function flowClause(table,row,html){
 function describeParts(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
-  let first=`${nm(row)} is ${/^[aeiou]/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
+  let first=`${nm(row)} is ${/^[aeiou]/i.test(cfg.en)&&!/^(union|university)/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
   const locEn=row.location_text_en?row.location_text_en+' area, ':'';
   const flowEn=flowClause(table,row,false);
   if(flowEn)first+=flowEn;
@@ -295,7 +489,7 @@ function describe(table,row,chain){return describeParts(table,row,chain).filter(
 function describeHtml(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
-  let first=`${esc(nm(row))} is ${/^[aeiou]/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
+  let first=`${esc(nm(row))} is ${/^[aeiou]/i.test(cfg.en)&&!/^(union|university)/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
   const locEn=row.location_text_en?esc(row.location_text_en)+' area, ':'';
   const flowEnH=flowClause(table,row,true);
   if(flowEnH)first+=flowEnH;
@@ -324,8 +518,10 @@ function detailMapPlaceholder(row,chain){
  const lat=own?row.latitude:(par?par.row.latitude:null);
  const lon=own?row.longitude:(par?par.row.longitude:null);
  if(lat==null||lon==null)return '<div class="detail-map" data-empty="1"></div>';
+ const approx=par||(row.coordinate_precision&&row.coordinate_precision!=='exact_place');
  return `<div class="detail-map" data-lat="${lat}" data-lon="${lon}"`
-  +(par?` data-approx="1" data-approx-name="${esc(nm(par.row))}" data-approx-href="/${par.table}/${par.row.id}${langQ()}"`:'')
+  +(approx?' data-approx="1"':'')
+  +(par?` data-approx-name="${esc(nm(par.row))}" data-approx-href="/${par.table}/${par.row.id}${langQ()}"`:'')
   +'></div>';
 }
 
@@ -394,12 +590,17 @@ function compareTable(stats,cols,sortKey,param,linkTable,q){
  const dec=k=>['share','avgHousehold','sexRatio','villagesPerUnion','gravesShare','postOfficesPerLakh'].includes(k);
  const keep=Object.entries(q||{}).filter(([k])=>k!==param&&k!=='lang')
    .map(([k,v])=>'&'+k+'='+encodeURIComponent(v)).join('');
- const fmt=(k,v)=>k==='gravesShare'?((v>0&&v<0.1)?(isEn()?v.toFixed(2):bnNum(v.toFixed(2))):(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10)))+'%':dec(k)?(isEn()?v.toFixed(1):bnNum(Math.round(v*10)/10))+(k==='share'?'%':''):bnNum(v);
- const head='<tr><th>#</th><th>'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>
-   `<th><a href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}">${esc(isEn()?en:bn)}</a></th>`).join('')+'</tr>';
- const body=rows.map((r,i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
-   +cols.map(([k])=>`<td>${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
- return `<div class="table-wrap"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ const fmt=(k,v)=>k==='gravesShare'?fmtDec(v,(v>0&&v<0.1)?2:1)+'%':dec(k)?fmtDec(v,1)+(k==='share'?'%':''):bnNum(v);
+ // Sort indicator parity with list tables (round 53): analysis tables
+ // always sort বড় থেকে ছোট, but no header showed which column was
+ // active — no arrow, no aria-sort, no scope; numeric cells also
+ // lacked the num class every list table has.
+ const head='<tr><th scope="col" class="num">#</th><th scope="col">'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>{
+   const active=k===sortKey;
+   return `<th scope="col" class="num"${active?' aria-sort="descending"':''}><a class="sort-link${active?' active':''}" href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}" title="${L('বড় থেকে ছোট সাজান','Sort descending')}">${esc(isEn()?en:bn)}<span aria-hidden="true">${active?' ↓':' ↕'}</span></a></th>`;}).join('')+'</tr>';
+ const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
+   +cols.map(([k])=>`<td class="num">${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
+ return `<div class="table-wrap" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function extremesHtml(){
  const dists=areaStats('district');
@@ -409,6 +610,7 @@ function extremesHtml(){
  const vils=load('villages').filter(v=>v.population!=null)
    .sort((a,b)=>b.population-a.population);
  const oldest=(rows)=>rows.filter(r=>r.formed_year).sort((a,b)=>a.formed_year-b.formed_year)[0];
+ const oldestAll=(rows)=>{const y=oldest(rows).formed_year;return rows.filter(r=>r.formed_year===y);};
  const unionVillages={};for(const v of load('villages'))unionVillages[v.union_id]=(unionVillages[v.union_id]||0)+1;
  const topUnion=load('unions').map(u=>({d:u,n:unionVillages[u.id]||0})).sort((a,b)=>b.n-a.n)[0];
  const topGraves=[...dists].sort((a,b)=>b.graves-a.graves)[0];
@@ -425,7 +627,7 @@ function extremesHtml(){
   [L('সবচেয়ে জনবহুল উপজেলা','Most populous upazila'),link('upazilas',upas[0].d),bnNum(upas[0].population)],
   [L('সবচেয়ে বড় গ্রাম','Largest village'),link('villages',vils[0]),bnNum(vils[0].population)],
   [L('সবচেয়ে পুরনো জেলা','Oldest district'),link('districts',oldest(load('districts'))),bnYear(oldest(load('districts')).formed_year)],
-  [L('সবচেয়ে পুরনো উপজেলা','Oldest upazila'),link('upazilas',oldest(upas.map(u=>u.d))),bnYear(oldest(upas.map(u=>u.d)).formed_year)],
+  [L('সবচেয়ে পুরনো উপজেলা','Oldest upazila'),oldestAll(upas.map(u=>u.d)).map(r=>link('upazilas',r)).join(', '),bnYear(oldest(upas.map(u=>u.d)).formed_year)],
   [L('সবচেয়ে বেশি গ্রামের ইউনিয়ন','Union with most villages'),link('unions',topUnion.d),bnNum(topUnion.n)],
   [L('সবচেয়ে বেশি বধ্যভূমি ও গণকবরের জেলা','District with most killing fields and mass graves'),link('districts',topGraves.d),bnNum(topGraves.graves)],
   [L('সবচেয়ে বেশি নদীর জেলা','District with most rivers'),link('districts',topBy('rivers').d),bnNum(topBy('rivers').rivers)],
@@ -439,35 +641,39 @@ function extremesHtml(){
   [L('সর্বোচ্চ পাহাড়','Highest hill'),link('hills',highestHill),bnNum(highestHill.height_m)+' '+L('মিটার','m')],
  ];
  return `<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
-  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('বিষয়','Item')}</th><th>${L('নাম','Name')}</th><th>${L('মান','Value')}</th></tr></thead><tbody>`
-  +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')
+  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
+  +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
 function commonNamesHtml(){
  const counts={},districtsOf={};
- const unionUpa={},upaDist={};
+ const unionUpa={},upaDist={},specUpa={};
  for(const u of load('upazilas'))upaDist[u.id]=u.district_id;
  for(const u of load('unions'))unionUpa[u.id]=u.upazila_id;
+ for(const u of load('special_units'))specUpa[u.id]=u.upazila_id;
  for(const v of load('villages')){
    const name=(v.name_bn||'').trim();if(!name)continue;
    counts[name]=(counts[name]||0)+1;
-   (districtsOf[name]=districtsOf[name]||new Set()).add(upaDist[unionUpa[v.union_id]]);
+   // Special-unit villages have no union; without this their district
+   // was an undefined set entry, inflating the count by 1 (round 28).
+   (districtsOf[name]=districtsOf[name]||new Set()).add(upaDist[unionUpa[v.union_id]||specUpa[v.special_unit_id]]);
  }
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
  return `<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
-  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>#</th><th>${L('গ্রামের নাম','Village name')}</th><th>${L('কয়টা গ্রাম','Villages')}</th><th>${L('কয়টা জেলায়','Districts')}</th></tr></thead><tbody>`
-  +top.map(([name,n],i)=>`<tr><td>${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}">${esc(name)}</a></td><td>${bnNum(n)}</td><td>${bnNum(districtsOf[name].size)}</td></tr>`).join('')
+  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
+  +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
 function formedDecadeHtml(){
  const decades={};
  const add=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
    const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{})[key]=((decades[d]||{})[key]||0)+1;}};
- add(load('districts'),'districts');add(load('upazilas'),'upazilas');add(load('unions'),'unions');
+ // Unions omitted: villages/unions carry no formed_year field.
+ add(load('districts'),'districts');add(load('upazilas'),'upazilas');
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
  return `<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`
-  +`<div class="table-wrap"><table class="data-table"><thead><tr><th>${L('দশক','Decade')}</th><th>${L('জেলা','Districts')}</th><th>${L('উপজেলা','Upazilas')}</th><th>${L('ইউনিয়ন','Unions')}</th></tr></thead><tbody>`
-  +rows.map(d=>`<tr><td>${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td>${bnNum(decades[d].districts||0)}</td><td>${bnNum(decades[d].upazilas||0)}</td><td>${bnNum(decades[d].unions||0)}</td></tr>`).join('')
+  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
+  +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td class="num">${bnNum(decades[d].districts||0)}</td><td class="num">${bnNum(decades[d].upazilas||0)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
 const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ দ্রষ্টব্য:','Note:')}</strong> ${L('এই তথ্যগুলো আমাদের ডাটাবেজে থাকা তথ্য অনুযায়ী হিসাব করা।','These figures are calculated from the data in our database.')}</p>`;
@@ -492,7 +698,7 @@ function analysisHtml(q){
   ['ports','নদী-বন্দর','River Ports'],['universities','বিশ্ববিদ্যালয়','Universities'],
   ['postOffices','পোস্ট অফিস','Post offices'],
   ['postOfficesPerLakh','প্রতি লাখ জনে পোস্ট অফিস','Post offices per lakh people']];
- const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে প্রবাহিত নদী, হাওর ও বিল প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor or bil flowing through several districts or divisions is counted in each of them, so these tables can add up to more than the national total. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
+ const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
    +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
    +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions',q)
@@ -514,7 +720,7 @@ function analysisHtml(q){
 // population breakdown first, then the remaining fields.
 function detailFacts(table,row,extraCounts,chain){
  const items=[];
- const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','অবস্থার অর্থ':'What this means','ধরনের অর্থ':'What this means','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)'};
+ const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','বন্ধ':'Closed','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','অবস্থার অর্থ':'What this means','ধরনের অর্থ':'What this means','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)','ওয়েবসাইট':'Website','ট্র্যাক':'Tracks','প্রবাহিত বিভাগ':'Divisions it flows through','অবস্থিত বিভাগ':'Divisions','অবস্থিত ইউনিয়ন':'Unions','অবস্থিত থানা':'Thanas','অবস্থিত পৌরসভা':'Municipalities'};
  const fmtVal=v=>{ // never raw JSON/object/array/boolean in UI facts
    if(Array.isArray(v))return v.map(fmtVal).filter(Boolean).join(', ');
    if(typeof v==='boolean')return v?L('হ্যাঁ','Yes'):L('না','No');
@@ -528,10 +734,10 @@ function detailFacts(table,row,extraCounts,chain){
  const pct=v=>{
    if(!(pop&&pop.population>0&&v!=null))return '';
    const p=v/pop.population*100;
-   const txt=v===0?bnNum(0)+'.'+bnNum(0)
-     :p>=0.1?bnNum(p.toFixed(1))
-     :p>=0.01?bnNum(p.toFixed(2))
-     :'&lt;'+bnNum('0.01');
+   const txt=v===0?fmtDec(0,1)
+     :p>=0.1?fmtDec(p,1)
+     :p>=0.01?fmtDec(p,2)
+     :'&lt;'+fmtDec(0.01,2);
    return ` <span class="fact-pct">(${txt}%)</span>`;
  };
  if(pop&&pop.population!=null)add(agg?'মোট জনসংখ্যা':'জনসংখ্যা',`${bnNum(pop.population)} ${L('জন','people')}`);
@@ -547,15 +753,17 @@ function detailFacts(table,row,extraCounts,chain){
        if(t.population>pop.population)rank++;}}
    if(table==='villages')country=165158616;
    const share=country?pop.population/country*100:0;
-   add('জনসংখ্যার অবস্থান',L(`জনসংখ্যায় ${bnNum(rows.length)}টির মধ্যে ${bnNum(rank)} নম্বর, দেশের ${bnNum(Math.round(share*100)/100)}%`,
-     `rank ${bnNum(rank)} of ${bnNum(rows.length)} by population, ${share.toFixed(2)}% of the country`));
+   add('জনসংখ্যার অবস্থান',L(`জনসংখ্যায় ${bnNum(rows.length)}টির মধ্যে ${bnNum(rank)} নম্বর, দেশের ${sharePct(share)}%`,
+     `rank ${bnNum(rank)} of ${bnNum(rows.length)} by population, ${sharePct(share)}% of the country`));
  }
- if(row.postcode)add('পোস্টকোড',row.postcode);
+ if(row.postcode&&row.postcode_id)addHtml('পোস্টকোড',`<a href="/postcodes/${row.postcode_id}${langQ()}">${esc(row.postcode)}</a>`);
+ else if(row.postcode)add('পোস্টকোড',row.postcode);
+ if(row.upazila_en&&!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_en);
  if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
  if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
-   `${row.latitude}, ${row.longitude} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">${L('মানচিত্রে দেখুন','View on map')}</a>`);
- const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',cbhe:'সিবিএইচই',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন'};
- const typeEn={international:'International',domestic:'Domestic',public:'Public',private:'Private',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',torture_centre:'Torture centre',genocide_site:'Genocide site'};
+   `${row.latitude}, ${row.longitude}${row.coordinate_precision&&row.coordinate_precision!=='exact_place'?L(' (আনুমানিক অবস্থান)',' (approximate location)'):''} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">${L('মানচিত্রে দেখুন','View on map')}</a>`);
+ const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',international:'আন্তর্জাতিক',cbhe:'সিবিএইচই',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',planned:'প্রস্তাবিত'};
+ const typeEn={international:'International',domestic:'Domestic',public:'Public',private:'Private',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',torture_centre:'Torture centre',genocide_site:'Genocide site',boddhobhumi:'Killing field',forest:'Forest',detached:'Detached char',attached:'Attached char',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned'};
  const typeTxt=t=>isEn()?(typeEn[t]||String(t).replace(/_/g,' ')):(typeBn[t]||t);
  if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
  else if(row.type)add('ধরন',typeTxt(row.type));
@@ -591,6 +799,7 @@ function detailFacts(table,row,extraCounts,chain){
   cbhe:L('CBHE (Cross-Border Higher Education): বিদেশি বিশ্ববিদ্যালয়ের বাংলাদেশ ক্যাম্পাস।','CBHE (Cross-Border Higher Education): Bangladesh campus of a foreign university.'),
   domestic_prior_approval:L('অভ্যন্তরীণ বিমানবন্দর; ব্যবহারে পূর্বানুমতি লাগে।','Domestic airport; prior approval is required for use.'),
   domestic_no_service:L('অভ্যন্তরীণ বিমানবন্দর; বর্তমানে নিয়মিত সেবা নেই।','Domestic airport; no regular service at present.'),
+  planned:L('প্রস্তাবিত বিমানবন্দর; মূল নির্মাণকাজ শুরু হয়নি বা বন্ধ আছে, এখনো চালু নয়।','Planned airport; main construction has not started or is stalled, not yet operational.'),
   GPO:L('GPO (General Post Office): প্রধান ডাকঘর।','GPO: General Post Office.'),
   HO:L('HO (Head Post Office): প্রধান ডাকঘর (জেলা পর্যায়ের)।','HO: Head Post Office.'),
   SO:L('SO (Sub Office): উপ-ডাকঘর।','SO: Sub Office.'),
@@ -599,7 +808,6 @@ function detailFacts(table,row,extraCounts,chain){
   EDSO:L('EDSO (Extra Departmental Sub Office): অতিরিক্ত বিভাগীয় উপ-ডাকঘর।','EDSO: Extra Departmental Sub Office.'),
   EDBO:L('EDBO (Extra Departmental Branch Office): অতিরিক্ত বিভাগীয় শাখা ডাকঘর।','EDBO: Extra Departmental Branch Office.')};
  if(typeof row.type==='string'&&TYPE_MEANING[row.type])add('ধরনের অর্থ',TYPE_MEANING[row.type]);
- if(table==='airports'&&row.type==='under_construction')add('ধরনের অর্থ',STATUS_MEANING.under_construction);
  // Many-to-many rows: facts list EVERY flowing/located district and
  // upazila, including the one named in the sentence. Excluding the
  // sentence parent made the lists look incomplete and contradict the
@@ -608,12 +816,19 @@ function detailFacts(table,row,extraCounts,chain){
  if(allDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',allDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  const allUpazilas=row.upazila_ids||[];
  if(allUpazilas.length){const us=load('upazilas');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত উপজেলা':'অবস্থিত উপজেলা',allUpazilas.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="/upazilas/${id}${langQ()}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ const allDivisions=row.division_ids||[];
+ if(allDivisions.length>1){const vs=load('divisions');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত বিভাগ':'অবস্থিত বিভাগ',allDivisions.map(id=>{const d=vs.find(x=>x.id===id);return d?`<a href="/divisions/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ // Spanning ports: singular union/thana/municipality in the chain hides
+ // the rest (Payra spans 5 unions, Ashuganj-Bhairab 2 thanas).
+ for(const [ids,tbl,label] of [[row.union_ids,'unions','অবস্থিত ইউনিয়ন'],[row.thana_ids,'thanas','অবস্থিত থানা'],[row.municipality_ids,'municipalities','অবস্থিত পৌরসভা']])
+  if(Array.isArray(ids)&&ids.length>1){const rs=load(tbl);addHtml(label,ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/${tbl}/${id}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
  if(table==='city-areas'&&cityThanaId(row))addHtml('থানা',cityThanaCell(row));
  else add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
  add('মৌজা',row.mauza_en||row.mouza);add('মৌজা কোড',row.mauza_code);
  add('গ্রাম কোড',row.village_code);
  add('BBS কোড',row.bbs_code);
+ if(row.subdomain)addHtml('ওয়েবসাইট',`<a href="https://${esc(row.subdomain)}" target="_blank" rel="noopener">${esc(row.subdomain)}</a>`);
  const locDesc=isEn()?(row.location_text_en||row.location_text):(row.location_text||row.location_text_bn);
  if(locDesc&&locDesc!==row.location_text_bn&&locDesc!==row.location_text_en)add('অবস্থান (বিবরণ)',locDesc);
  add('ঠিকানা',row.address_bn);
@@ -626,7 +841,9 @@ function detailFacts(table,row,extraCounts,chain){
    return id!=null&&label?`<a href="/railway-stations/${id}${langQ()}">${esc(label)}</a>`:esc(label||'');};
  addHtml('আগের স্টেশন',stnHtml(row.previous_station));addHtml('পরের স্টেশন',stnHtml(row.next_station));
  if(row.opened_year)add('চালু',isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে');
+ if(row.closed_year)add('বন্ধ',isEn()?String(row.closed_year):bnYear(row.closed_year)+' সালে');
  if(row.platforms!=null)add('প্ল্যাটফর্ম',bnNum(row.platforms));
+ if(row.tracks!=null)add('ট্র্যাক',bnNum(row.tracks));
  if(row.parking!=null)add('পার্কিং',row.parking?L('আছে','Yes'):L('নেই','No'));
  if(row.bicycle!=null)add('সাইকেল সুবিধা',row.bicycle?L('আছে','Yes'):L('নেই','No'));
  if(row.disabled_access!=null)add('প্রতিবন্ধী প্রবেশাধিকার',row.disabled_access?L('আছে','Yes'):L('নেই','No'));
@@ -648,34 +865,35 @@ function detailFacts(table,row,extraCounts,chain){
  add('ঘোষণার তারিখ',row.declared_date?(isEn()?row.declared_date:bnYear(row.declared_date)):null);
  const AUTHORITY_BN={'Bangladesh Inland Water Transport Authority (BIWTA)':'বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (বিআইডব্লিউটিএ)','Bangladesh Land Port Authority (BLPA)':'বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ','Chattogram Port Authority':'চট্টগ্রাম বন্দর কর্তৃপক্ষ','Mongla Port Authority':'মোংলা বন্দর কর্তৃপক্ষ','Payra Port Authority':'পায়রা বন্দর কর্তৃপক্ষ','Chattogram Port Authority / BIWTA (inland container terminal)':'চট্টগ্রাম বন্দর কর্তৃপক্ষ / বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (অভ্যন্তরীণ কন্টেইনার টার্মিনাল)'};
  if(row.authority)add('কর্তৃপক্ষ',isEn()?row.authority:(AUTHORITY_BN[row.authority]||row.authority));
- if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/rivers/${id}">${esc(isEn()?(x.name_en||x.name_bn):x.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/rivers/${id}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  const STATUS_BN_EN={'সক্রিয়':'Active','চালু':'Operational','সচল':'Active','নিস্ক্রিয়':'Inactive','পুনঃনির্মানধীন':'Under reconstruction','পুনঃনির্মাণ':'Under reconstruction','আন্তঃনগর চালু নাই':'No intercity service','কার্যকর':'Operational','চলমান':'Operational','সক্রিয় নয়':'Not active','নির্মাণাধীন':'Under construction','খোলা':'Open','তৃতীয় শ্রেণি':'Third class','সাময়িক বন্ধ':'Temporarily closed','শুরু হতে যাচ্ছে':'About to start','বন্ধ':'Closed','টার্মিনাল':'Terminal','ফ্ল্যাগ স্টেশন':'Flag station'};
- if(row.status_bn)add('অবস্থা',isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):row.status_bn);
+ if(row.status_bn)add('অবস্থা',isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):({'নিস্ক্রিয়':'নিষ্ক্রিয়','পুনঃনির্মানধীন':'পুনর্নির্মাণাধীন','পুনঃনির্মাণ':'পুনর্নির্মাণ','আন্তঃনগর চালু নাই':'আন্তঃনগর চালু নেই'}[row.status_bn]||row.status_bn));
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  let html='';
- if(items.length)html+='<div class="table-wrap"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
+ if(items.length)html+='<div class="table-wrap" tabindex="0"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  const desc=isEn()?(row.description_en||row.description||row.description_bn):(row.description_bn||row.description||row.description_en); if(desc)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(desc)}</p>`;
  return html;
 }
-const EN_LABELS={title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
+const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
  heroTitle:'Every village of Bangladesh, in one place',
  heroSub:'From division to village — complete administrative information with population, households and location. Plus nature and travel.',
- search:'Search',try:'Try:',browse:'Division',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',analysisTab:'Analysis',specialTab:'Special Unit',city:'City Corporation',
- municipality:'Municipality',massgraves:'Killing Field & Mass Grave',postcodesTab:'Post Office & Postcode',
- thanasTab:'Thana',postOfficesTab:'Post Office',touristTab:'Tourist Place',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
- postcodesTitle:'Postcode',thanasTitle:'Thana (Police Station)',postOfficesTitle:'Post Offices',
+ search:'Search',try:'Try:',browse:'Divisions',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',analysisTab:'Analysis',specialTab:'Special Units',city:'City Corporations',
+ municipality:'Municipalities',massgraves:'Killing Fields & Mass Graves',postcodesTab:'Post Offices & Postcodes',
+ thanasTab:'Thanas',postOfficesTab:'Post Offices',touristTab:'Tourist Places',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
+ postcodesTitle:'Postcodes',thanasTitle:'Thanas (Police Stations)',postOfficesTitle:'Post Offices',
  riversTab:'Rivers',haorsTab:'Haors',bilsTab:'Bils',islandsTab:'Islands',charsTab:'Chars',hillsTab:'Hills',waterfallsTab:'Waterfalls',forestsTab:'Forests & National Parks',railwayStationsTab:'Railway Stations',airportsTab:'Airports',portsTab:'River Ports',universitiesTab:'Universities',
  'special-units':'Special Units',loadMore:'Load more',footer:'Sources',
- districts:'District',upazilas:'Upazila',unions:'Union',villages:'Village',
- cityAreas:'City Area',muniAreas:'Municipality Area',
+ districts:'Districts',upazilas:'Upazilas',unions:'Unions',villages:'Villages',
+ cityAreas:'City Areas',muniAreas:'Municipality Areas',
  footMission:'The administrative structure of Bangladesh from division to village, plus rivers, haors, tourist places, post offices, railway stations and universities — relational, every place linked to its parent place. What is listed with us is what is shown; no uncertain information has been filled in by guessing.',
  footQuick:'Quick Links',footHome:'Home',footSitemap:'Sitemap',footLists:'Lists',
  footTrust:'Trust & Legal',footPrivacy:'Privacy Policy',footTerms:'Terms of Service',
  footDisclaimer:'Disclaimer',footEditorial:'Editorial & Fact-Checking Policy',
  footContact:'Contact',footIssues:'Report an error (GitHub Issues)',
  footCopyright:'© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania). All rights reserved.',
+ lastUpdated:'Last updated: 27 December 2026',
  footLicence:'Data CC BY 4.0 (credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/) · Code Apache 2.0'};
 const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
  filterPh:'Search this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
@@ -694,10 +912,17 @@ function render(meta,prerender,status){
    `<a id="langToggle" class="lang-btn" href="${esc(langHref)}" hreflang="${en?'bn':'en'}">${en?'বাংলা':'EN'}</a>`);
  if(en){
    html=html.replace(/data-i18n="([^"]+)">[^<]*/g,(m,k)=>EN_LABELS[k]?`data-i18n="${k}">${esc(EN_LABELS[k])}`:m);
-   html=html.replace(/data-i18n-ph="([^"]+)" placeholder="[^"]*"/g,(m,k)=>EN_PH[k]?`data-i18n-ph="${k}" placeholder="${esc(EN_PH[k])}"`:m);
+   html=html.replace(/data-i18n-ph="([^"]+)" placeholder="[^"]*" aria-label="[^"]*"/g,(m,k)=>EN_PH[k]?`data-i18n-ph="${k}" placeholder="${esc(EN_PH[k])}" aria-label="${esc(EN_PH[k])}"`:m);
+   html=html.split('aria-label="বন্ধ করুন"').join('aria-label="Close"');
+   html=html.replace('aria-label="বিস্তারিত"','aria-label="Details"');
+   html=html.replace('aria-label="তথ্যের বিভাগ"','aria-label="Data sections"');
+   html=html.replace('aria-label="দ্রুত লিংক"','aria-label="Quick links"');
+   html=html.replace('aria-label="তালিকা"','aria-label="Lists"');
+   html=html.replace('aria-label="বিশ্বাস ও যোগাযোগ"','aria-label="Trust and contact"');
    html=html.replace(/<p class="hero-note">[\s\S]*?<\/p>/,
-     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,340 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en">Search Talshahar</a></p>');
-   html=html.replace('<small>Bangladesh Geo</small>','<small>বাংলাদেশ জিও</small>');
+     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en">Search Talshahar</a></p>');
+   html=html.split('<small class="brand-alt">Bangladesh Geo</small>').join('<small class="brand-alt">বাংলাদেশ জিও</small>');
+   html=html.split('<span class="brand-alt">Bangladesh Geo</span>').join('<span class="brand-alt">বাংলাদেশ জিও</span>');
    html=html.replace(/<a class="chip" href="\/search\?q=[^"]*">[^<]*<\/a>/g,'');
    html=html.replace('<div class="quick">','<div class="quick">');
    html=html.replace(/(<span data-i18n="try">[^<]*<\/span>)/,
@@ -710,9 +935,9 @@ function render(meta,prerender,status){
    // Footer internal links keep English; /api and /sitemap.xml stay plain.
    html=html.replace(/<footer>[\s\S]*?<\/footer>/,f=>f.replace(/href="\/(?!api"|sitemap\.xml")([^"]*)"/g,
      (m,p)=>'href="/'+p+(p?'?lang=en':'?lang=en')+'"'));
-   const statEn=[['8','Division'],['64','District'],['503','Upazila'],['4,582','Union'],['90,049','Village'],['13','City Corporation'],['325','Municipality'],['3,069','Killing Field & Mass Grave'],['1,404','Postcode'],['639','Thana'],['9,788','Post Office'],['2,340','Tourist Place'],['1,415','River'],['313','Haor'],['2,844','Bil'],['108','Island'],['81','Char'],['35','Hill'],['40','Waterfall'],['53','Forest & National Park'],['571','Railway Station'],['15','Airport'],['84','Port'],['181','University']];
+   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,248','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['571','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
-     '<div id="stats" class="stats" aria-live="polite">'
+     '<div id="stats" class="stats">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
      +'</div>\n    <p class="hero-note">');
  }
@@ -727,12 +952,22 @@ function render(meta,prerender,status){
  html=html.replace(/<a class="(tab|tab-sub)( active)?" data-tab="([^"]+)"/g,
    (m,c,_,name)=>`<a class="${c}${name===activeTab?' active':''}"${name===activeTab?' aria-current="page"':''} data-tab="${name}"`);
  const rep=(re,val)=>{html=html.replace(re,val);};
+ // hreflang pair: bn canonical as given, en variant is same URL + lang=en.
+ // EN pages self-canonicalise to the en URL (not the bn one), og:locale swaps.
+ const canonEn=meta.canonical+(meta.canonical.includes('?')?'&':'?')+'lang=en';
+ const canonSelf=en?canonEn:meta.canonical;
  rep(/<title>[^<]*<\/title>/,`<title>${esc(meta.title)}</title>`);
  rep(/(<meta name="description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);
- rep(/(<link rel="canonical" href=")[^"]*(")/,`$1${esc(meta.canonical)}$2`);
+ rep(/(<link rel="canonical" href=")[^"]*(")/,`$1${esc(canonSelf)}$2`);
  rep(/(<meta property="og:title" content=")[^"]*(")/,`$1${esc(meta.title)}$2`);
  rep(/(<meta property="og:description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);
- rep(/(<meta property="og:url" content=")[^"]*(")/,`$1${esc(meta.canonical)}$2`);
+ rep(/(<meta property="og:url" content=")[^"]*(")/,`$1${esc(canonSelf)}$2`);
+ if(en){rep(/(<meta property="og:locale" content=")[^"]*(")/,'$1en_US$2');
+   rep(/(<meta property="og:locale:alternate" content=")[^"]*(")/,'$1bn_BD$2');}
+ if(!meta.noindex)html=html.replace('</head>',
+   `<link rel="alternate" hreflang="bn" href="${esc(meta.canonical)}">\n`
+   +`<link rel="alternate" hreflang="en" href="${esc(canonEn)}">\n`
+   +`<link rel="alternate" hreflang="x-default" href="${esc(meta.canonical)}">\n</head>`);
  rep(/(<meta name="twitter:title" content=")[^"]*(")/,`$1${esc(meta.title)}$2`);
  rep(/(<meta name="twitter:description" content=")[^"]*(")/,`$1${esc(meta.description)}$2`);
  if(meta.noindex)rep(/(<meta name="robots" content=")[^"]*(")/,'$1noindex,follow$2');
@@ -746,7 +981,8 @@ function render(meta,prerender,status){
 }
 function pageInfo(q,total,pageParam){
  // 10 per page by default; ?perPage= adjusts it, minimum 5, maximum 100.
- const perPage=Math.min(100,Math.max(5,parseInt(q.perPage,10)||10));
+ const ppParsed=parseInt(q.perPage,10);
+ const perPage=Number.isNaN(ppParsed)?10:Math.min(100,Math.max(5,ppParsed)); // perPage=0 clamps to 5, same as API
  const totalPages=Math.max(1,Math.ceil(total/perPage));
  const page=Math.min(totalPages,Math.max(1,parseInt(q[pageParam||'page'],10)||1));
  return {page,perPage,totalPages,offset:(page-1)*perPage};
@@ -767,8 +1003,8 @@ function pagerHtml(basePath,params,pg,pageParam){
 // fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…).
 const TYPE_BN={mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',
  torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',
- forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',cbhe:'সিবিএইচই'};
-const TYPE_EN={cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',torture_centre:'Torture centre',genocide_site:'Genocide site'};
+ forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',cbhe:'সিবিএইচই',planned:'প্রস্তাবিত'};
+const TYPE_EN={international:'International',domestic:'Domestic',public:'Public',private:'Private',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',boddhobhumi:'Killing field',forest:'Forest',torture_centre:'Torture centre',genocide_site:'Genocide site'};
 const typeLabel=row=>isEn()
  ?((Array.isArray(row.type)?row.type.map(t=>TYPE_EN[t]||String(t).replace(/_/g,' ')).join(', ')
    :(row.type?(TYPE_EN[row.type]||String(row.type).replace(/_/g,' ')):({'মেট্রোপলিটন থানা':'Metropolitan thana','নন-মেট্রোপলিটন থানা':'Non-metropolitan thana'}[row.type_bn]||null)))||null)
@@ -815,13 +1051,30 @@ const cityThanaCell=r=>{const id=cityThanaId(r);
 // ONE dynamic এলাকা column with the smallest evidenced parent
 // (village/city area/municipality/union/thana/upazila/district) plus a
 // জেলা column. Separate ইউনিয়ন/থানা/উপজেলা columns beside it were
-// dash on most rows (tourist এলাকা dash 2,202/2,340 under plain115).
+// dash on most rows (tourist এলাকা dash 2,202/2,248 under plain115).
 const NO_AREA=new Set(['divisions','districts','upazilas','unions','villages',
  'city-corporations','city-areas','municipalities','municipality-areas',
  'special-units','postcodes','post-offices','rivers',
  'haors','bils','islands','chars','hills','waterfalls','forests']);
 const showArea=table=>!NO_AREA.has(table);
-function areaCell(table,r){return nearestParentCell(table,r);}
+// এলাকা=জেলা duplicate (round 52): when the smallest evidenced parent
+// IS the district, the জেলা column beside it already shows that value —
+// repeating it under এলাকা is the শাহবাগ-thana-twice duplication Jumman
+// banned. Dash there honestly marks "no smaller parent known yet"
+// (tourist 1,259/2,248, mass-graves 1,305/3,058, railway 213/571).
+// The column stays: for the other rows it is the only place the
+// smallest parent (village/union/thana/upazila) is visible in the list.
+function areaCell(table,r){
+ const smaller=r.village_id||r.municipality_area_id||r.city_area_id||r.union_id
+  ||r.thana_id||r.municipality_id||r.city_corporation_id||r.parent_river_id
+  ||(r.upazila_ids&&r.upazila_ids.length)||r.upazila_id;
+ if(!smaller&&(r.district_id||(r.district_ids&&r.district_ids.length)))return null;
+ return nearestParentCell(table,r);
+}
+// Secondary-name column: standard name_bn + name_en columns on every
+// table (Jumman, 2026-12-27) — kept even where a name is missing on
+// most rows; the cell is dash then, never the primary name repeated
+// under the other language's header.
 function areaName(table,r){return nearestParentName(table,r);}
 const nearestParentLabel=table=>L('এলাকা','Area');
 function nearestParentCell(table,r){
@@ -870,8 +1123,8 @@ const junctionDistrictCol=['জেলা',r=>(r.district_ids||[]).map(id=>placeC
 const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza),'mauza'];
 const wardCol=['ওয়ার্ড',r=>textCell(r.ward),'ward'];
 const typeCol=['ধরন',r=>textCell(typeLabel(r)),'type'];
-const STATUS_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'চালু',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
-const STATUS_EN={operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
+const STATUS_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
+const STATUS_EN={proposed:'Proposed',closed:'Closed',suspended:'Suspended',vanished:'Vanished (submerged)',existing:'Existing',declared:'Declared',operational:'Operational',operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
 const statusCol=['অবস্থা',r=>textCell(r.status?(isEn()?(STATUS_EN[r.status]||String(r.status).replace(/_/g,' ')):(STATUS_BN[r.status]||String(r.status).replace(/_/g,' '))):'—'),'status'];
 // Dash-heavy list columns removed (Jumman, 2026-12-26): a column mostly
 // '—' is useless in the list; the value stays on the detail page and in
@@ -900,27 +1153,31 @@ const TABLE_COLS={
  'tourist-places':[districtCol],
  haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol],
- chars:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ islands:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,statusCol],
+ chars:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,typeCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  hills:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['উচ্চতা (মিটার)',r=>textCell(r.height_m!=null?bnNum(r.height_m):'—'),'height_m']],
  waterfalls:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol],
- forests:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
- 'railway-stations':[typeCol,['স্টেশন কোড',r=>textCell(r.station_code),'type']],
- airports:[typeCol,['IATA',r=>textCell(r.iata),'type']],
- ports:[typeCol,statusCol],
- universities:[['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnNum(r.established_year):'—'),'established_year']],
+ forests:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,typeCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
+ 'railway-stations':[junctionDistrictCol,['স্টেশন কোড',r=>textCell(r.station_code),'station_code']],
+ airports:[typeCol,junctionDistrictCol,['IATA',r=>textCell(r.iata),'iata']],
+ ports:[typeCol,statusCol,junctionDistrictCol],
+ universities:[typeCol,junctionDistrictCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
  rivers:[['মূল নদী',r=>placeCell('rivers',r.parent_river_id),'parent_river'],
   ['প্রবাহিত উপজেলা',r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'],
   ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
 };
 // Tables with no population/households of their own get no such columns.
+// Numeric/code list columns (round 53): rendered without the num
+// class, so they wrapped like text and ballooned under auto layout
+// (postcode column 145px for "1000"); population/households/# had it.
+const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata']);
 const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities']);
 // Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
 // pagination so JS on/off show the same order. Header click toggles
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata']);
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';
  const sort=params&&SORT_KEYS.has(params[sp])?params[sp]:null;
@@ -955,6 +1212,8 @@ function sortValue(table,row,key){
   case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'area_ha':return row.area_ha!=null?Number(row.area_ha):null;
   case 'established_year':return row.established_year!=null?Number(row.established_year):null;
+  case 'station_code':return row.station_code||null;
+  case 'iata':return row.iata||null;
   case 'source_mouth':return row.source_mouth||null;
   case 'outfall_mouth':return row.outfall_mouth||null;
   default:return null;
@@ -992,21 +1251,25 @@ function dataTable(table,rows,pg,basePath,params,opts){
  if(en)params={...(params||{}),lang:'en'}; // sort/pager keep the language
  const body=slice.map((r,i)=>{const t=rowTotals(table,r),p=parentIds(r);
   return `<tr><td class="num">${bnNum(start+i)}</td>`
+    // Secondary name: value only when BOTH names exist — with one name
+    // missing it is already the primary (fallback); dash otherwise.
+    // The column itself is standard on every table.
     +(en?`<td><a href="/${table}/${r.id}?lang=en">${esc(r.name_en||r.name_bn||'—')}</a></td>`
-        +`<td>${esc(r.name_bn||r.name_en||'—')}</td>`
+        +`<td>${esc(r.name_bn&&r.name_en?r.name_bn:'—')}</td>`
        :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
-        +`<td>${esc(r.name_en||r.name_bn||'—')}</td>`)
+        +`<td>${esc(r.name_bn&&r.name_en?r.name_en:'—')}</td>`)
    +(table==='ports'?`<td>${(r.river_ids||[]).map(id=>placeCell('rivers',id)).filter(Boolean).join(', ')||'—'}</td>`:'')
    +(showArea(table)?`<td>${areaCell(table,r)||'—'}</td>`:'')
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
-   +cols.map(([,fn])=>`<td>${fn(r,p)||'—'}</td>`).join('')
+   +cols.map(([,fn,key])=>`<td${NUM_COLS.has(key)?' class="num"':''}>${fn(r,p)||'—'}</td>`).join('')
    +`</tr>`;}).join('');
  const sortParam=(opts&&opts.sortParam)||'sort',orderParam=(opts&&opts.orderParam)||'order';
  const st=sortState(params,sortParam,orderParam);
  const th=(label,key)=>{
-   if(!key||!basePath)return `<th scope="col">${esc(label)}</th>`;
+   const numCls=(key==='population'||key==='households'||NUM_COLS.has(key))?' class="num"':'';
+   if(!key||!basePath)return `<th scope="col"${numCls}>${esc(label)}</th>`;
    const active=st.sort===key;
    const nextOrder=active&&st.order==='asc'?'desc':'asc';
    const u=new URLSearchParams(params||{});
@@ -1014,11 +1277,11 @@ function dataTable(table,rows,pg,basePath,params,opts){
    const arrow=active?(st.order==='asc'?' ↑':' ↓'):' ↕';
    const aria=active?` aria-sort="${st.order==='asc'?'ascending':'descending'}"`:'';
    const title=isEn()?(nextOrder==='asc'?'Sort ascending':'Sort descending'):(nextOrder==='asc'?'ছোট থেকে বড় সাজান':'বড় থেকে ছোট সাজান');
-   return `<th scope="col"${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString())}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+   return `<th scope="col"${numCls}${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString())}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
  };
- return `<div class="table-wrap"><table class="data-table"><thead><tr>`
-  +`<th scope="col">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
-                              :th('নাম (বাংলা)','name_bn')+th('নাম (English)','name_en'))
+ return `<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr>`
+  +`<th scope="col" class="num">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
+                              :th('নাম (বাংলা)','name_bn')+th('নাম (ইংরেজি)','name_en'))
   +(table==='ports'?th(L('নদী','River'),'river'):'')
   +(showArea(table)?th(nearestParentLabel(table),'nearest_parent'):'')
   +(NO_POP.has(table)?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
@@ -1049,24 +1312,88 @@ function pageSearchHtml(action,hidden,term,placeholder){
 // score +5 (search page) / come after exact rows (list filter).
 // Folded matching needs a >=3-char term so short queries don't flood.
 // Mirrors lib/handler.js — keep the two in sync.
+// Round 40: also fold Bengali digits (১০০০ postcode), curly quotes and
+// punctuation (cox’s / dhaka! / ঢাকা।), spaces (কক্স বাজার = কক্সবাজার)
+// and old English spellings (comilla/chittagong/barisal/dacca).
 function foldBn(s){return String(s||'')
+ .replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)])
+ .replace(/(?:ward\s*(?:no\.?)?|ওয়ার্ড\s*(?:নং)?)\s*0*(\d+)/g,'ward$1')
  .replace(/ড়/g,'র').replace(/ঢ়/g,'র').replace(/য়/g,'য')
  .replace(/ঊ/g,'উ').replace(/ূ/g,'ু')
  .replace(/ঈ/g,'ই').replace(/ী/g,'ি')
  .replace(/ণ/g,'ন').replace(/[শষ]/g,'স')
- .replace(/[\u0981\u200c\u200d]/g,'');}
-const foldTerm=term=>{const f=foldBn(term);return f.length>=3?f:null;};
+ .replace(/[\u0981\u200c\u200d]/g,'')
+ .replace(/chittagong|chottogram/g,'chattogram').replace(/comilla/g,'cumilla')
+ .replace(/barisal/g,'barishal').replace(/dacca/g,'dhaka')
+ .replace(/coxbazar/g,'coxsbazar').replace(/\bst\.?\s/g,'saint')
+ .replace(/jessore/g,'jashore').replace(/bogra/g,'bogura').replace(/shylet/g,'sylhet')
+ .replace(/[\s'’‘"“”.,!?।;:\-–—()\[\]\/\\*_+&%#@~`^=<>|]+/g,'')
+ .replace(/coxbazar/g,'coxsbazar');} // round57: 'cox bazar' (space) folded to coxbazar, missed coxsbazar
+// Round 59: all-digit folded terms fold at any length — thana_code ৫১
+// returned 0 while 51 returned 803 (folded '51' is <3 chars); Bengali
+// and Latin digit queries must give the same set. Mirrors handler.js.
+const foldTerm=term=>{const f=foldBn(term);return f.length>=3||/^\d+$/.test(f)?f:null;};
+// Ward folds to 'ward51': a bare digit term (51/৫১) must match its number
+// part, as exact substring does on 'Ward No. 51' (round 59).
+const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').includes(ft));
+// Round 58: table-boost relevance. Same-score ties used name length
+// only, so exact পদ্মা river ranked after villages named পদ্মা and
+// বিশ্ববিদ্যালয় postcodes interleaved universities. Major tables win
+// ties. A generic query naming a table (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…)
+// boosts that table by 3: thana names only *contain* থানা (score 2)
+// while villages থানাপাড়া *start* with it (score 1), so the first
+// page of a থানা search held no thana at all.
+const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26};
+const GENERIC_TABLE={};
+for(const [words,table] of [
+ [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
+ [['জেলা','জেলাসমূহ','district','districts'],'districts'],
+ [['উপজেলা','উপজেলাসমূহ','upazila','upazilas'],'upazilas'],
+ [['ইউনিয়ন','ইউনিয়নসমূহ','union','unions'],'unions'],
+ [['গ্রাম','গ্রামসমূহ','village','villages'],'villages'],
+ [['থানা','থানাসমূহ','thana','thanas','police station'],'thanas'],
+ [['নদী','নদীসমূহ','river','rivers'],'rivers'],
+ [['হাওর','হাওড়','হাওরসমূহ','haor','haors'],'haors'],
+ [['বিল','বিলসমূহ','bil','bils','beel'],'bils'],
+ [['দ্বীপ','দ্বীপসমূহ','island','islands'],'islands'],
+ [['চর','চরসমূহ','char','chars'],'chars'],
+ [['পাহাড়','পাহাড়সমূহ','hill','hills'],'hills'],
+ [['ঝর্ণা','ঝর্ণাসমূহ','waterfall','waterfalls'],'waterfalls'],
+ [['বন','বনসমূহ','forest','forests'],'forests'],
+ [['বিশ্ববিদ্যালয়','বিশ্ববিদ্যালয়সমূহ','university','universities'],'universities'],
+ [['বিমানবন্দর','বিমানবন্দরসমূহ','airport','airports'],'airports'],
+ [['বন্দর','নদী-বন্দর','port','ports'],'ports'],
+ [['রেলওয়ে স্টেশন','স্টেশন','railway station','station','stations'],'railway-stations'],
+ [['পোস্ট অফিস','ডাকঘর','post office','post offices'],'post-offices'],
+ [['পোস্টকোড','postcode','postcodes'],'postcodes'],
+ [['পৌরসভা','পৌরসভাসমূহ','municipality','municipalities'],'municipalities'],
+ [['সিটি কর্পোরেশন','city corporation'],'city-corporations'],
+ [['গণকবর','বধ্যভূমি','mass grave','mass graves'],'mass-graves'],
+ [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
+])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
+const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
+const tableRank=t=>TABLE_BOOST[t]??99;
+
 const qFilter=(rows,term)=>{
  if(!term)return rows;
  const nt=String(term).normalize('NFC').trim().toLowerCase();
+ if(!/[\p{L}\p{N}]/u.test(nt))return [];
  const ft=foldTerm(nt);
- const fields=['name_bn','name_en','postcode','mauza_en','ward','location_text'];
+ const fields=SEARCH_FIELDS; // round 56: same fields as search page/API (thana/upazila names included)
  const exact=[],folded=[];
  for(const r of rows){
    const e=normEntry(r);
    if(!nt.includes('\n')&&!e.joined.includes(nt)&&!(ft&&e.fjoined.includes(ft)))continue;
-   if(fields.some(f=>String(r[f]||'').normalize('NFC').toLowerCase().includes(nt)))exact.push(r);
-   else if(ft&&fields.some(f=>foldBn(String(r[f]||'').normalize('NFC').toLowerCase()).includes(ft)))folded.push(r);
+   // Round 60: category (type/status) exact-label only, like codes.
+   const exactHit=fields.some((f,i)=>{const v=e.vals[i];if(!v)return false;
+     if(CODE_FIELDS.has(f))return v===nt;
+     if(CATEGORY_FIELDS.has(f))return v.split('\n').includes(nt);
+     return v.includes(nt);});
+   const foldHit=ft&&fields.some((f,i)=>{const fv=e.fvals[i];if(!fv)return false;
+     if(CODE_FIELDS.has(f)||CATEGORY_FIELDS.has(f))return fv.split('\n').includes(ft);
+     return f==='ward'?wardFold(fv,ft):fv.includes(ft);});
+   if(exactHit)exact.push(r);
+   else if(foldHit)folded.push(r);
  }
  return exact.concat(folded);
 };
@@ -1080,7 +1407,7 @@ function itemListLd(table,rows,total,name,pg){
 
 // Sources runbook: per-dataset source, year, method, limits and refresh step,
 // so future updates can follow sources one by one without searching again.
-const SOURCES_RUNBOOK=[{"bn": {"limit": "নতুন জেলা/উপজেলা গেজেটে ঘোষণা হলে যোগ করতে হয়", "method": "সরকারি পোর্টাল থেকে সংগৃহীত; জনসংখ্যা census Excel-এর যোগফলে যাচাই", "name": "বিভাগ, জেলা, উপজেলা", "src": "সরকারি ওয়েবসাইট (বিভাগ/জেলা/উপজেলা পোর্টাল, gov.bd) + BBS জনশুমারি ২০২২", "taken": "নাম (বাংলা/ইংরেজি), গঠনের বছর, অবস্থান, ওয়েবসাইট", "update": "NICAR/গেজেটে নতুন বিভাগ-জেলা-উপজেলা ঘোষণা দেখা; census এলে জনসংখ্যা নতুন করে যোগ করা", "year": "২০২২"}, "en": {"limit": "New district/upazila must be added on gazette", "method": "Collected from government portals; population verified as census Excel sums", "name": "Divisions, Districts, Upazilas", "src": "Government websites (division/district/upazila portals, gov.bd) + BBS Census 2022", "taken": "Names (BN/EN), formed year, location, website", "update": "Check NICAR/gazette for new units; re-sum population on new census", "year": "2022"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"]], "tables": ["divisions", "districts", "upazilas"]}, {"bn": {"limit": "বাংলা নাম কিছু গ্রামে এখনো নেই; জিওকোড ২০১৭-এর, কিছু কোড বদলেছে", "method": "Excel মূল তালিকা; বাংলা নাম parent মিলিয়ে; অবস্থান GIS centroid", "name": "ইউনিয়ন, গ্রাম", "src": "BBS জনশুমারি ২০২২ Excel (৬৪ জেলা) + BBS জিওকোড PDF ২০১৭ + BBS GIS/ArcGIS", "taken": "ইংরেজি নাম, কোড, খানা, জনসংখ্যা (Excel); বাংলা নাম (জিওকোড PDF); অক্ষাংশ-দ্রাঘিমাংশ (GIS)", "update": "BBS পৃষ্ঠা থেকে নতুন census Excel ও জিওকোড PDF নামানো; তিনটাই একই সরকারি তালিকার রূপ, আলাদা corroboration নয়", "year": "২০২২ / ২০১৭"}, "en": {"limit": "Some villages still lack Bengali name; geocode is 2017, some codes changed", "method": "Excel is base list; Bengali names matched by parent; location from GIS centroid", "name": "Unions, Villages", "src": "BBS Census 2022 Excel (64 districts) + BBS Geocode PDF 2017 + BBS GIS/ArcGIS", "taken": "English name, code, households, population (Excel); Bengali name (geocode PDF); lat/long (GIS)", "update": "Download new census Excel and geocode PDFs from BBS pages; all three are one official list, not independent corroboration", "year": "2022 / 2017"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"], ["BBS Geocode", "https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d"], ["gis.gov.bd", "https://gis.gov.bd/geoportal-map"]], "tables": ["unions", "villages"]}, {"bn": {"limit": "মোকামতলা ও জৈন্তাপুর পৌরসভা (NICAR ২০২৬) এলাকার তথ্য না পাওয়ায় এখনো যোগ হয়নি", "method": "Excel থেকে parent মিলিয়ে; নতুন সিটি কর্পোরেশন গেজেট অনুযায়ী পৌরসভা থেকে সরানো", "name": "সিটি কর্পোরেশন, সিটি এলাকা, পৌরসভা, পৌর এলাকা, বিশেষ ইউনিট", "src": "BBS জনশুমারি ২০২২ Excel + গেজেট (বগুড়া সিটি কর্পোরেশন ২০২৬)", "taken": "নাম, ওয়ার্ড/এলাকা, খানা, জনসংখ্যা, অবস্থান", "update": "NICAR/গেজেটে নতুন সিটি কর্পোরেশন-পৌরসভা দেখা; এলাকা/ওয়ার্ডের তালিকা পেলে যোগ করা", "year": "২০২২ / ২০২৬"}, "en": {"limit": "Mokamtola and Jaintapur municipalities (NICAR 2026) not yet added, ward data missing", "method": "From Excel matched by parent; new city corporation moved from municipality per gazette", "name": "City Corporations, City Areas, Municipalities, Municipality Areas, Special Units", "src": "BBS Census 2022 Excel + gazette (Bogura City Corporation 2026)", "taken": "Name, ward/area, households, population, location", "update": "Check NICAR/gazette for new city corporations/municipalities; add when ward list found", "year": "2022 / 2026"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"]], "tables": ["city-corporations", "city-areas", "municipalities", "municipality-areas", "special-units"]}, {"bn": {"limit": "মোট সংখ্যা নিয়ে মতভেদ (৬৩৯ বনাম ৬৪০ দাবি) যাচাই হয়নি; মেট্রো থানার ৯৯টির সিটি কর্পোরেশন parent আছে; ১১টি সিটি কর্পোরেশনের বাইরে (উপজেলা parent ৮টি, খুলনার ৩টি অনিশ্চিত)", "method": "তালিকা থেকে parent মিলিয়ে; নতুন থানা সরকারি অনুমোদন যাচাই করে", "name": "থানা", "src": "NICAR অনুমোদন (নতুন থানা, যেমন হালদা) — সরকারি; মূল তালিকা সহায়ক সূত্র বাংলা উইকিপিডিয়া (সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত পাওয়া যায়নি)", "taken": "নাম, জেলা, উপজেলা বা সিটি কর্পোরেশন (সবচেয়ে ছোট parent)", "update": "স্বরাষ্ট্র মন্ত্রণালয়/বাংলাদেশ পুলিশের সরকারি থানা-তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন NICAR অনুমোদন ও উইকিপিডিয়া মিলিয়ে দেখা", "year": "২০২৬"}, "en": {"limit": "Total disputed (639 vs claimed 640), unverified; 99 metro thanas have city corporation parent; 11 are outside a city corporation (8 upazila parent, 3 Khulna unresolved)", "method": "From list matched by parent; new thana verified from official approval", "name": "Thanas", "src": "NICAR approvals for new thanas (e.g. Halda) — government; base list from supporting source Bengali Wikipedia (no published official complete list found)", "taken": "Name, district, upazila or city corporation (smallest parent)", "update": "Adopt an official Ministry of Home Affairs / Bangladesh Police thana list as base when found; until then compare NICAR approvals and Wikipedia", "year": "2026"}, "links": [["বাংলাদেশের থানার তালিকা", "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE"]], "tables": ["thanas"]}, {"bn": {"limit": "ekdak অনুযায়ী হালনাগাদ ১,৪০৪টি; bdpost-এ থাকা ৫৫০২ কুলাঘাট রাখা; ১৯টি পুরোনো কোড সরকারি পাতায় যাচাই বাকি", "method": "মূল তালিকা parent মিলিয়ে; পরে ekdak পোস্ট অফিস তালিকার সঙ্গে code-by-code যাচাই", "name": "পোস্টকোড", "src": "একডাক (ekdak.com) — ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম (সরকারি; bdpost.gov.bd থেকে link করা) মূল তালিকা; bdpost.gov.bd জেলাওয়ারী পাতা যাচাই; আনুমানিক অবস্থান সহায়ক GeoNames", "taken": "পোস্টকোড, পোস্ট অফিসের নাম, জেলা-উপজেলা, আনুমানিক অক্ষাংশ-দ্রাঘিমাংশ (GeoNames, CC BY 4.0; parent এলাকা দিয়ে যাচাই করা, ভুল point বাদ)", "update": "bdpost.gov.bd-র জেলাওয়ারী পোস্টকোড পাতা ও ekdak তালিকা ধরে diff দেখা; অমিল কোড সরকারি পাতায় যাচাই করে বদলানো/যোগ করা", "year": "—"}, "en": {"limit": "Updated to 1,404 per ekdak; 5502 Kulaghat kept from bdpost; 19 older codes still to verify on official pages", "method": "Base list matched by parent; later code-by-code check against ekdak post office list", "name": "Postcodes", "src": "ekdak.com — digital service platform of Bangladesh Post Office (government; linked from bdpost.gov.bd), base list; bdpost.gov.bd district pages for verification; approximate location from supporting GeoNames", "taken": "Postcode, post office name, district-upazila, approximate latitude-longitude (GeoNames, CC BY 4.0; validated against parent area, wrong points excluded)", "update": "Diff against bdpost.gov.bd district postcode pages and ekdak list; change/add codes only after official-page verification", "year": "—"}, "links": [["bdpost.gov.bd", "https://bdpost.gov.bd/pages/static-pages/6922e109933eb65569e29c2e"], ["ekdak.com", "https://ekdak.com/thikana/postcode/"]], "tables": ["postcodes"]}, {"bn": {"limit": "ekdak-এ বাংলা নাম নেই; সঠিক অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) বেশিরভাগের নেই", "method": "ekdak API থেকে; বাংলা নাম যাচাই করা সূত্র ও নিজেদের নাম মিলিয়ে, বাকিগুলোর নাম জানা নেই", "name": "পোস্ট অফিস", "src": "একডাক (ekdak.com) — গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্মের পোস্ট অফিস তালিকা (৯,৭৮৮টি)", "taken": "ইংরেজি নাম, ধরন (GPO/HO/SO/TSO/UPO/EDSO/EDBO), পোস্টকোড, থানা-জেলা", "update": "ekdak তালিকা আবার নিয়ে সংখ্যা-diff দেখা; বাংলা নামের নতুন যাচাইযোগ্য সূত্র খোঁজা", "year": "২০২৬"}, "en": {"limit": "ekdak has no Bengali names; exact location missing for most", "method": "From ekdak API; Bengali names from verified sources and own names, for the rest name not known", "name": "Post Offices", "src": "ekdak.com — digital service platform of Bangladesh Post Office (Government of Bangladesh), post office list (9,788)", "taken": "English name, type (GPO/HO/SO/TSO/UPO/EDSO/EDBO), postcode, thana-district", "update": "Re-fetch ekdak list and diff counts; look for verifiable Bengali name source", "year": "2026"}, "links": [["ekdak.com", "https://ekdak.com/thikana/postcode/"]], "tables": ["post-offices"]}, {"bn": {"limit": "সঠিক অবস্থান প্রায় কোনোটারই নেই; duplicate প্রার্থী এখনো আছে; ইংরেজি নাম নেই", "method": "দুই তালিকা মিলিয়ে duplicate বাদ; parent যত ছোট পাওয়া যায়", "name": "বধ্যভূমি ও গণকবর", "src": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের তালিকা (PDF) — সরকারি; সহায়ক সূত্র সংগ্রামের নোটবুক", "taken": "নাম, ধরন, বিবরণ, অবস্থান", "update": "মন্ত্রণালয়ের নতুন তালিকা আগে দেখা; সংগ্রামের নোটবুকের নতুন post সহায়ক হিসেবে; duplicate জোড়া যাচাই করা", "year": "—"}, "en": {"limit": "Exact location almost none; duplicate candidates remain; no English names", "method": "Two lists merged, duplicates removed; smallest parent available", "name": "Killing Fields & Mass Graves", "src": "Ministry of Liberation War Affairs list (PDF) — government; supporting source Songramer Notebook", "taken": "Name, type, description, location", "update": "Check ministry list first; Songramer Notebook posts as supporting; verify duplicate pairs", "year": "—"}, "links": [["সংগ্রামের নোটবুক", "https://songramernotebook.com/killing-fields"]], "tables": ["mass-graves"]}, {"bn": {"limit": "অনেক জায়গার parent এখনো শুধু জেলা; অবস্থান সবার নেই; duplicate প্রার্থী আছে", "method": "সব তালিকা মিলিয়ে duplicate বাদ; নির্দিষ্ট জায়গা ছাড়া row নয়", "name": "ভ্রমণের জায়গা", "src": "বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), প্রত্নতত্ত্ব অধিদপ্তর, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — সরকারি; সহায়ক VromonGuide, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24, TravelerBD", "taken": "নাম, বিবরণ (উইকিপিডিয়া অগ্রাধিকার), সবচেয়ে ছোট parent, অবস্থান যেখানে যাচাই হয়েছে", "update": "parjatan.gov.bd ও beautifulbangladesh.gov.bd আগে দেখা; সহায়ক তালিকা পরে; নতুন জায়গা নির্দিষ্ট parent-সহ যাচাই করে যোগ করা", "year": "২০২৬"}, "en": {"limit": "Many parents still district-only; location not for all; duplicate candidates remain", "method": "All lists merged, duplicates removed; no row without a specific place", "name": "Tourist Places", "src": "Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — government; supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24, TravelerBD", "taken": "Name, description (Wikipedia preferred), smallest parent, location where verified", "update": "Check parjatan.gov.bd and beautifulbangladesh.gov.bd first, supporting lists after; add new places with specific parent after verification", "year": "2026"}, "links": [["vromonguide.com", "https://vromonguide.com/"], ["parjatan.gov.bd", "https://parjatan.gov.bd/"], ["travelerbd.com", "https://travelerbd.com/places"], ["beautifulbangladesh.gov.bd", "https://beautifulbangladesh.gov.bd/"]], "tables": ["tourist-places"]}, {"bn": {"limit": "তালিকা চূড়ান্ত নয় বলে সরকারি সূত্রেই বলা; ইংরেজি নাম বানানো হয়নি", "method": "সরকারি PDF মূল; উইকিপিডিয়া সহায়ক; অমিল চোখে যাচাই", "name": "নদী", "src": "সরকারি \"বাংলাদেশের নদ-নদীর তালিকা\" ১লা বৈশাখ ১৪৩২ (পানি সম্পদ ও নৌপরিবহন মন্ত্রণালয়, BWDB, জাতীয় নদী রক্ষা কমিশন) + BWDB/CEGIS খসড়া প্রতিবেদন এপ্রিল ২০২৪", "taken": "নাম, দৈর্ঘ্য, উৎস-মোহনা, প্রবাহিত জেলা-উপজেলা, মূল নদী", "update": "মন্ত্রণালয়/BWDB-র নতুন তালিকা প্রকাশ হলে PDF নিয়ে সংখ্যা ও নাম diff করা", "year": "১৪৩২ বঙ্গাব্দ / ২০২৪"}, "en": {"limit": "Official source says list is not final; English names not invented", "method": "Official PDF is base; Wikipedia supporting; mismatches checked visually", "name": "Rivers", "src": "Official List of Rivers of Bangladesh, 1 Boishakh 1432 (Ministries of Water Resources and Shipping, BWDB, National River Conservation Commission) + BWDB/CEGIS draft report April 2024", "taken": "Name, length, source-mouth, flowing districts-upazilas, parent river", "update": "When ministry/BWDB publishes a new list, diff count and names from the PDF", "year": "1432 BS / 2024"}, "links": [], "tables": ["rivers"]}, {"bn": {"limit": "দুই সরকারি সংখ্যায় অমিল (৩১৩ বনাম Master Plan ৩৭৩); বাকিগুলো যাচাইাধীন", "method": "মৎস্য ছকের খণ্ডাংশ মিলিয়ে এক হাওর; Master Plan থেকে যাচাই করা ৫টি যোগ", "name": "হাওর", "src": "মৎস্য অধিদপ্তর \"হাওড় সংক্রান্ত তথ্য\" ছক + DBHWD Master Plan Annexure 2", "taken": "বাংলা নাম, উপজেলা-ইউনিয়ন, আয়তন (হেক্টর)", "update": "fisheries.gov.bd-র ছক আবার দেখা; Master Plan-এর বাকি হাওর অস্তিত্ব যাচাই করে যোগ করা", "year": "২০২৫ (হালনাগাদ ২৩ জুন) / ২০১৬"}, "en": {"limit": "Official counts differ (313 vs Master Plan 373); rest under verification", "method": "Fisheries segments merged into one haor; 5 verified from Master Plan added", "name": "Haors", "src": "Department of Fisheries haor table + DBHWD Master Plan Annexure 2", "taken": "Bengali name, upazila-union, area (hectare)", "update": "Re-check fisheries.gov.bd table; verify existence of remaining Master Plan haors", "year": "2025 (updated 23 June) / 2016"}, "links": [["fisheries.gov.bd", "https://fisheries.gov.bd/pages/static-pages/6922df4a933eb65569e21132"], ["DBHWD Annexure 2 PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/3a6ad7abdeb24865b3abadacd469c854.pdf"]], "tables": ["haors"]}, {"bn": {"limit": "দেশের সব বিল নয় (হাওর অঞ্চলেই প্রায় ৬,৩০০); বেশিরভাগের বাংলা নাম এখনো নেই", "method": "উপজেলা-খণ্ডাংশ মিলিয়ে এক বিল; যাচাই করা ১৯টি যোগ; বাংলা নাম নিজেদের নাম মিলিয়ে", "name": "বিল", "src": "DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD তথ্য) — সরকারি; সহায়ক উইকিপিডিয়া ও আদার ব্যাপারী (যাচাই করা ১৯টি)", "taken": "ইংরেজি নাম, উপজেলা-জেলা, আয়তন (হেক্টর)", "update": "DBHWD/WARPO-র নতুন Annexure এলে PDF diff করা; বাংলা নামের সূত্র খোঁজা", "year": "২০১৬"}, "en": {"limit": "Not all bils of the country (about 6,300 in haor region alone); most lack Bengali name", "method": "Upazila segments merged into one bil; 19 verified added; Bengali names matched from own names", "name": "Bils", "src": "DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD data) — government; supporting Wikipedia and Adar Bepari (19 verified)", "taken": "English name, upazila-district, area (hectare)", "update": "Diff new DBHWD/WARPO annexure PDF when published; look for Bengali name source", "year": "2016"}, "links": [["DBHWD Annexure 4 PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/30232900a2ef493ea90cc5c8aff4fc46.pdf"]], "tables": ["bils"]}, {"bn": {"limit": "পুরোনো তথ্য, উপকূলীয় মাত্র; ভাঙন-পলিতে বদলায়; অভ্যন্তরীণ নদীর চর নেই", "method": "Inventory মূল; উইকিপিডিয়া থেকে যাচাই করা যোগ; বিলীন দ্বীপ চিহ্নিত", "name": "দ্বীপ, চর", "src": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars — সরকারি; সহায়ক বাংলা উইকিপিডিয়া (যাচাই করা যোগ)", "taken": "নাম, জেলা, ধরন, আয়তন যেখানে আছে", "update": "WARPO/ICZM-এর নতুন inventory খোঁজা; বিলীন/নতুন চরের খবর যাচাই করে হালনাগাদ", "year": "২০০২"}, "en": {"limit": "Old, coastal only; changes with erosion-accretion; inland river chars absent", "method": "Inventory is base; verified Wikipedia additions; vanished island marked", "name": "Islands, Chars", "src": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars — government; supporting Bengali Wikipedia (verified additions)", "taken": "Name, district, type, area where given", "update": "Look for new WARPO/ICZM inventory; update vanished/new chars after verification", "year": "2002"}, "links": [["WARPO Inventory PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-warpo/2024/12/08bd9cc64dd4460e9b774e21514a1607.PDF"]], "tables": ["islands", "chars"]}, {"bn": {"limit": "সরকারি পূর্ণাঙ্গ তালিকা নেই; সর্বোচ্চ চূড়া নিয়ে সরকারি ও GPS মাপে অমিল", "method": "তালিকা ও বিষয়শ্রেণীর article মিলিয়ে; অবস্থান ছাড়া নাম যোগ হয়নি", "name": "পাহাড়, ঝরনা", "src": "বাংলা উইকিপিডিয়া — পর্বতের তালিকা ও পাহাড়/জলপ্রপাত বিষয়শ্রেণী (সহায়ক; সরকারি পূর্ণাঙ্গ তালিকা পাওয়া যায়নি)", "taken": "নাম, উচ্চতা যেখানে সূত্রে আছে, উপজেলা-জেলা", "update": "জরিপ অধিদপ্তর (Survey of Bangladesh) বা ভূতাত্ত্বিক জরিপ অধিদপ্তরের সরকারি তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন উইকিপিডিয়া বিষয়শ্রেণী", "year": "২০২৬"}, "en": {"limit": "No official complete list; highest peak differs official vs GPS", "method": "List and category articles merged; names without location not added", "name": "Hills, Waterfalls", "src": "Bengali Wikipedia peak list and hill/waterfall categories (supporting; no official complete list found)", "taken": "Name, height where sourced, upazila-district", "update": "Adopt a Survey of Bangladesh / Geological Survey official list as base when found; until then Wikipedia categories", "year": "2026"}, "links": [], "tables": ["hills", "waterfalls"]}, {"bn": {"limit": "সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য নেই; সংরক্ষিত বনের পূর্ণ তালিকা পাওয়া যায়নি", "method": "দুই ভাষার তালিকা মিলিয়ে; স্থলভাগের বন মাত্র", "name": "বন ও জাতীয় উদ্যান", "src": "বন অধিদপ্তরের ঘোষণা (সরকারি) অনুযায়ী সংরক্ষিত এলাকার তালিকা; তালিকা সংকলনে সহায়ক উইকিপিডিয়া (বাংলা ও ইংরেজি)", "taken": "নাম, ধরন, আয়তন, ঘোষণার বছর, জেলা-উপজেলা", "update": "বন অধিদপ্তর (bforest.gov.bd) নতুন ঘোষণা ও উইকিপিডিয়া তালিকা diff করা", "year": "২০২৬"}, "en": {"limit": "Marine protected areas and dolphin sanctuaries excluded; no complete reserved forest list found", "method": "Both language lists merged; terrestrial forests only", "name": "Forests & National Parks", "src": "Protected areas per Forest Department declarations (government); list compiled with supporting Wikipedia (BN and EN)", "taken": "Name, type, area, declaration year, district-upazila", "update": "Diff Forest Department (bforest.gov.bd) new declarations and Wikipedia list", "year": "2026"}, "links": [], "tables": ["forests"]}, {"bn": {"limit": "সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই; কিছু স্টেশনের অবস্থান/কোডে অমিল", "method": "বন্ধ/প্রস্তাবিত বাদ; RailTrack থেকে বাংলাদেশি বাদ-পড়া যোগ, ভারতীয় বাদ", "name": "রেলস্টেশন", "src": "বাংলাদেশ রেলওয়ে app.rail.bd (ট্রেন সংখ্যা) ও railway.gov.bd — সরকারি; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই)", "taken": "নাম, জেলা-উপজেলা, লাইন, পাশের স্টেশন, চালুর বছর, ট্রেন সংখ্যা", "update": "বাংলাদেশ রেলওয়ের সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন app.rail.bd, উইকিপিডিয়া ও RailTrack diff করা", "year": "২০২৬"}, "en": {"limit": "No official complete list published; some locations/codes conflict", "method": "Closed/proposed excluded; Bangladeshi missing from RailTrack added, Indian excluded", "name": "Railway Stations", "src": "Bangladesh Railway app.rail.bd (train counts) and railway.gov.bd — government; base list from supporting Bengali Wikipedia and RailTrack BD (no official complete station list published)", "taken": "Name, district-upazila, line, adjacent stations, opened year, train count", "update": "Adopt an official Bangladesh Railway complete station list as base when found; until then diff app.rail.bd, Wikipedia and RailTrack", "year": "2026"}, "links": [["RailTrack BD", "https://railtrack.pickedbd.com/stations"], ["app.rail.bd", "https://app.rail.bd/stations"], ["railway.gov.bd", "https://railway.gov.bd/"]], "tables": ["railway-stations"]}, {"bn": {"limit": "কক্সবাজারের আন্তর্জাতিক মর্যাদা বদলেছে, আবার যাচাই দরকার; বন্ধ/সামরিক বিমানঘাঁটি নেই", "method": "CAAB তালিকা মূল; বিস্তারিত উইকিপিডিয়া যাচাই করে", "name": "বিমানবন্দর", "src": "বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) — সরকারি মূল তালিকা; বিস্তারিতে সহায়ক উইকিপিডিয়া", "taken": "নাম, ধরন/অবস্থা, রানওয়ে, পরিচালক, অবস্থান", "update": "CAAB পৃষ্ঠা আবার দেখা; নতুন বিমানবন্দর/মর্যাদা বদলের গেজেট যাচাই করা", "year": "২০২৬"}, "en": {"limit": "Cox's Bazar international status changed, recheck needed; closed/military airfields excluded", "method": "CAAB list is base; details verified from Wikipedia", "name": "Airports", "src": "Civil Aviation Authority of Bangladesh (CAAB) — government base list; supporting Wikipedia for details", "taken": "Name, type/status, runway, operator, location", "update": "Re-check CAAB page; verify new airport/status gazettes", "year": "2026"}, "links": [["CAAB airports", "https://new.caab.gov.bd/airportsf.html"]], "tables": ["airports"]}, {"bn": {"limit": "ঘোষিত বন্দর মানেই চালু নয়; অবস্থা সময়ের সঙ্গে বদলায়; অবস্থান বেশিরভাগের নেই", "method": "কর্তৃপক্ষের তালিকা মিলিয়ে; বন্দর-নদী relation আলাদা junction-এ", "name": "নদী-বন্দর", "src": "সমুদ্রবন্দর কর্তৃপক্ষসমূহ, বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ (BLPA) বাজেট ২০২৫-২৬, BIWTA নদীবন্দর তালিকা", "taken": "নাম, ধরন, অবস্থা, নদী, সবচেয়ে ছোট parent", "update": "BLPA বাজেট ও BIWTA SRO নতুন হলে তালিকা diff করা; অবস্থা (চালু/বন্ধ/BOT) আবার যাচাই করা", "year": "২০২৫-২৬ / ২০২৬"}, "en": {"limit": "Declared does not mean operational; status changes over time; location missing for most", "method": "Authority lists merged; port-river relation in separate junction", "name": "River Ports", "src": "Sea port authorities, Bangladesh Land Port Authority (BLPA) Budget 2025-26, BIWTA river port list", "taken": "Name, type, status, river, smallest parent", "update": "Diff new BLPA budget and BIWTA SRO lists; re-verify status (operational/closed/BOT)", "year": "2025-26 / 2026"}, "links": [], "tables": ["ports"]}, {"bn": {"limit": "কিছু বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস/ঠিকানা নেই; অবস্থান সবার নেই", "method": "UGC তালিকাই মূল; UGC-তে নেই এমন প্রতিষ্ঠান বাদ", "name": "বিশ্ববিদ্যালয়", "src": "বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) তালিকা — সরকারি, বেসরকারি, আন্তর্জাতিক, CBHE", "taken": "নাম (বাংলা/ইংরেজি), ধরন, ঠিকানা থেকে সবচেয়ে ছোট parent, অবস্থান", "update": "UGC পৃষ্ঠার চার ধরনের সংখ্যা আবার মিলিয়ে দেখা; নতুন অনুমোদন যোগ করা", "year": "২০২৬"}, "en": {"limit": "Some universities lack permanent campus/address; location not for all", "method": "UGC list is base; institutions not in UGC removed", "name": "Universities", "src": "University Grants Commission (UGC) lists — public, private, international, CBHE", "taken": "Name (BN/EN), type, smallest parent from address, location", "update": "Re-check UGC counts for all four types; add new approvals", "year": "2026"}, "links": [["UGC universities", "https://www.ugc.gov.bd/universities"], ["UGC public universities", "https://www.ugc.gov.bd/universities/public-universities"]], "tables": ["universities"]}, {"bn": {"limit": "মূল তালিকা বদলালে junction আবার তৈরি না করলে পুরোনো থেকে যাবে", "method": "মূল row-র parent তথ্য থেকে program দিয়ে তৈরি; হাতে লেখা নয়", "name": "Relation (junction) তালিকা", "src": "উপরের মূল তালিকা থেকেই তৈরি — আলাদা সূত্র নেই", "taken": "নদী/হাওর/বিল/দ্বীপ/চর/পাহাড়/ঝরনা/বন/বন্দর/বিমানবন্দর/রেলস্টেশন/বিশ্ববিদ্যালয় কোন কোন বিভাগ-জেলা-উপজেলায়, বন্দর কোন নদীতে", "update": "যেকোনো মূল তালিকা হালনাগাদের পর junction rebuild + API/UI/sitemap একই change-এ", "year": "—"}, "en": {"limit": "If a main table changes without junction rebuild, relations go stale", "method": "Generated by program from main row parent data; not hand-written", "name": "Relation (junction) tables", "src": "Derived from the main tables above — no separate source", "taken": "Which divisions-districts-upazilas each river/haor/bil/island/char/hill/waterfall/forest/port/airport/station/university flows through or sits in; which river each port is on", "update": "After any main table update, rebuild junctions + API/UI/sitemap in the same change", "year": "—"}, "junctions": true, "links": []}];
+const SOURCES_RUNBOOK=[{"bn": {"limit": "নতুন জেলা/উপজেলা গেজেটে ঘোষণা হলে যোগ করতে হয়", "method": "সরকারি পোর্টাল থেকে সংগৃহীত; জনসংখ্যা census Excel-এর যোগফলে যাচাই", "name": "বিভাগ, জেলা, উপজেলা", "src": "সরকারি ওয়েবসাইট (বিভাগ/জেলা/উপজেলা পোর্টাল, gov.bd) + BBS জনশুমারি ২০২২", "taken": "নাম (বাংলা/ইংরেজি), গঠনের বছর, অবস্থান, ওয়েবসাইট", "update": "NICAR/গেজেটে নতুন বিভাগ-জেলা-উপজেলা ঘোষণা দেখা; census এলে জনসংখ্যা নতুন করে যোগ করা", "year": "২০২২"}, "en": {"limit": "New district/upazila must be added on gazette", "method": "Collected from government portals; population verified as census Excel sums", "name": "Divisions, Districts, Upazilas", "src": "Government websites (division/district/upazila portals, gov.bd) + BBS Census 2022", "taken": "Names (BN/EN), formed year, location, website", "update": "Check NICAR/gazette for new units; re-sum population on new census", "year": "2022"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"]], "tables": ["divisions", "districts", "upazilas"]}, {"bn": {"limit": "বাংলা নাম কিছু গ্রামে এখনো নেই; জিওকোড ২০১৭-এর, কিছু কোড বদলেছে", "method": "Excel মূল তালিকা; বাংলা নাম parent মিলিয়ে; অবস্থান GIS centroid", "name": "ইউনিয়ন, গ্রাম", "src": "BBS জনশুমারি ২০২২ Excel (৬৪ জেলা) + BBS জিওকোড PDF ২০১৭ + BBS GIS/ArcGIS", "taken": "ইংরেজি নাম, কোড, খানা, জনসংখ্যা (Excel); বাংলা নাম (জিওকোড PDF); অক্ষাংশ-দ্রাঘিমাংশ (GIS)", "update": "BBS পৃষ্ঠা থেকে নতুন census Excel ও জিওকোড PDF নামানো; তিনটাই একই সরকারি তালিকার রূপ, আলাদা corroboration নয়", "year": "২০২২ / ২০১৭"}, "en": {"limit": "Some villages still lack Bengali name; geocode is 2017, some codes changed", "method": "Excel is base list; Bengali names matched by parent; location from GIS centroid", "name": "Unions, Villages", "src": "BBS Census 2022 Excel (64 districts) + BBS Geocode PDF 2017 + BBS GIS/ArcGIS", "taken": "English name, code, households, population (Excel); Bengali name (geocode PDF); lat/long (GIS)", "update": "Download new census Excel and geocode PDFs from BBS pages; all three are one official list, not independent corroboration", "year": "2022 / 2017"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"], ["BBS Geocode", "https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d"], ["gis.gov.bd", "https://gis.gov.bd/geoportal-map"]], "tables": ["unions", "villages"]}, {"bn": {"limit": "মোকামতলা ও জৈন্তাপুর পৌরসভা (NICAR ২০২৬) এলাকার তথ্য না পাওয়ায় এখনো যোগ হয়নি; পৌরসভার গঠনের বছরের একক সরকারি তালিকা নেই", "method": "Excel থেকে parent মিলিয়ে; নতুন সিটি কর্পোরেশন গেজেট অনুযায়ী পৌরসভা থেকে সরানো", "name": "সিটি কর্পোরেশন, সিটি এলাকা, পৌরসভা, পৌর এলাকা, বিশেষ ইউনিট", "src": "BBS জনশুমারি ২০২২ Excel + গেজেট (বগুড়া সিটি কর্পোরেশন ২০২৬)", "taken": "নাম, ওয়ার্ড/এলাকা, খানা, জনসংখ্যা, অবস্থান; পৌরসভার গঠনের বছর সরকারি পাতা থেকে যাচাই করা ১২টির, বাকি null", "update": "NICAR/গেজেটে নতুন সিটি কর্পোরেশন-পৌরসভা দেখা; এলাকা/ওয়ার্ডের তালিকা পেলে যোগ করা", "year": "২০২২ / ২০২৬"}, "en": {"limit": "Mokamtola and Jaintapur municipalities (NICAR 2026) not yet added, ward data missing; no single government list of municipality formed years", "method": "From Excel matched by parent; new city corporation moved from municipality per gazette", "name": "City Corporations, City Areas, Municipalities, Municipality Areas, Special Units", "src": "BBS Census 2022 Excel + gazette (Bogura City Corporation 2026)", "taken": "Name, ward/area, households, population, location; municipality formed_year government-verified for 12, null for the rest", "update": "Check NICAR/gazette for new city corporations/municipalities; add when ward list found", "year": "2022 / 2026"}, "links": [["BBS Census 2022", "https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220"]], "tables": ["city-corporations", "city-areas", "municipalities", "municipality-areas", "special-units"]}, {"bn": {"limit": "মোট সংখ্যা নিয়ে মতভেদ (৬৩৯ বনাম ৬৪০ দাবি) যাচাই হয়নি; মেট্রো থানার ৯৯টির সিটি কর্পোরেশন parent আছে; বাকি ১১টি সিটি কর্পোরেশনের বাইরে, সবার উপজেলা parent আছে", "method": "তালিকা থেকে parent মিলিয়ে; নতুন থানা সরকারি অনুমোদন যাচাই করে", "name": "থানা", "src": "NICAR অনুমোদন (নতুন থানা, যেমন হালদা) — সরকারি; মূল তালিকা সহায়ক সূত্র বাংলা উইকিপিডিয়া (সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত পাওয়া যায়নি)", "taken": "নাম, জেলা, উপজেলা বা সিটি কর্পোরেশন (সবচেয়ে ছোট parent)", "update": "স্বরাষ্ট্র মন্ত্রণালয়/বাংলাদেশ পুলিশের সরকারি থানা-তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন NICAR অনুমোদন ও উইকিপিডিয়া মিলিয়ে দেখা", "year": "২০২৬"}, "en": {"limit": "Total disputed (639 vs claimed 640), unverified; 99 metro thanas have city corporation parent; the other 11 are outside a city corporation, all with upazila parent", "method": "From list matched by parent; new thana verified from official approval", "name": "Thanas", "src": "NICAR approvals for new thanas (e.g. Halda) — government; base list from supporting source Bengali Wikipedia (no published official complete list found)", "taken": "Name, district, upazila or city corporation (smallest parent)", "update": "Adopt an official Ministry of Home Affairs / Bangladesh Police thana list as base when found; until then compare NICAR approvals and Wikipedia", "year": "2026"}, "links": [["বাংলাদেশের থানার তালিকা", "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE"]], "tables": ["thanas"]}, {"bn": {"limit": "ekdak অনুযায়ী হালনাগাদ ১,৪০৪টি; bdpost-এ থাকা ৫৫০২ কুলাঘাট রাখা; ১৯টি পুরোনো কোড সরকারি পাতায় যাচাই বাকি", "method": "মূল তালিকা parent মিলিয়ে; পরে ekdak পোস্ট অফিস তালিকার সঙ্গে code-by-code যাচাই", "name": "পোস্টকোড", "src": "একডাক (ekdak.com) — ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম (সরকারি; bdpost.gov.bd থেকে link করা) মূল তালিকা; bdpost.gov.bd জেলাওয়ারী পাতা যাচাই; আনুমানিক অবস্থান সহায়ক GeoNames", "taken": "পোস্টকোড, পোস্ট অফিসের নাম, জেলা-উপজেলা, আনুমানিক অক্ষাংশ-দ্রাঘিমাংশ (GeoNames, CC BY 4.0; parent এলাকা দিয়ে যাচাই করা, ভুল point বাদ)", "update": "bdpost.gov.bd-র জেলাওয়ারী পোস্টকোড পাতা ও ekdak তালিকা ধরে diff দেখা; অমিল কোড সরকারি পাতায় যাচাই করে বদলানো/যোগ করা", "year": "—"}, "en": {"limit": "Updated to 1,404 per ekdak; 5502 Kulaghat kept from bdpost; 19 older codes still to verify on official pages", "method": "Base list matched by parent; later code-by-code check against ekdak post office list", "name": "Postcodes", "src": "ekdak.com — digital service platform of Bangladesh Post Office (government; linked from bdpost.gov.bd), base list; bdpost.gov.bd district pages for verification; approximate location from supporting GeoNames", "taken": "Postcode, post office name, district-upazila, approximate latitude-longitude (GeoNames, CC BY 4.0; validated against parent area, wrong points excluded)", "update": "Diff against bdpost.gov.bd district postcode pages and ekdak list; change/add codes only after official-page verification", "year": "—"}, "links": [["bdpost.gov.bd", "https://bdpost.gov.bd/pages/static-pages/6922e109933eb65569e29c2e"], ["ekdak.com", "https://ekdak.com/thikana/postcode/"], ["GeoNames", "https://www.geonames.org/"]], "tables": ["postcodes"]}, {"bn": {"limit": "ekdak-এ বাংলা নাম নেই; সঠিক অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) বেশিরভাগের নেই", "method": "ekdak API থেকে; বাংলা নাম যাচাই করা সূত্র ও নিজেদের নাম মিলিয়ে, বাকিগুলোর নাম জানা নেই", "name": "পোস্ট অফিস", "src": "একডাক (ekdak.com) — গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্মের পোস্ট অফিস তালিকা (৯,৭৮৮টি)", "taken": "ইংরেজি নাম, ধরন (GPO/HO/SO/TSO/UPO/EDSO/EDBO), পোস্টকোড, থানা-জেলা", "update": "ekdak তালিকা আবার নিয়ে সংখ্যা-diff দেখা; বাংলা নামের নতুন যাচাইযোগ্য সূত্র খোঁজা", "year": "২০২৬"}, "en": {"limit": "ekdak has no Bengali names; exact location missing for most", "method": "From ekdak API; Bengali names from verified sources and own names, for the rest name not known", "name": "Post Offices", "src": "ekdak.com — digital service platform of Bangladesh Post Office (Government of Bangladesh), post office list (9,788)", "taken": "English name, type (GPO/HO/SO/TSO/UPO/EDSO/EDBO), postcode, thana-district", "update": "Re-fetch ekdak list and diff counts; look for verifiable Bengali name source", "year": "2026"}, "links": [["ekdak.com", "https://ekdak.com/thikana/postcode/"]], "tables": ["post-offices"]}, {"bn": {"limit": "সঠিক অবস্থান প্রায় কোনোটারই নেই; duplicate প্রার্থী এখনো আছে; বেশিরভাগের ইংরেজি নাম নেই (৭৫টির আছে)", "method": "দুই তালিকা মিলিয়ে duplicate বাদ; parent যত ছোট পাওয়া যায়", "name": "বধ্যভূমি ও গণকবর", "src": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের তালিকা (PDF) — সরকারি; সহায়ক সূত্র সংগ্রামের নোটবুক", "taken": "নাম, ধরন, বিবরণ, অবস্থান", "update": "মন্ত্রণালয়ের নতুন তালিকা আগে দেখা; সংগ্রামের নোটবুকের নতুন post সহায়ক হিসেবে; duplicate জোড়া যাচাই করা", "year": "—"}, "en": {"limit": "Exact location almost none; duplicate candidates remain; most lack English names (75 have one)", "method": "Two lists merged, duplicates removed; smallest parent available", "name": "Killing Fields & Mass Graves", "src": "Ministry of Liberation War Affairs list (PDF) — government; supporting source Songramer Notebook", "taken": "Name, type, description, location", "update": "Check ministry list first; Songramer Notebook posts as supporting; verify duplicate pairs", "year": "—"}, "links": [["সংগ্রামের নোটবুক", "https://songramernotebook.com/killing-fields"]], "tables": ["mass-graves"]}, {"bn": {"limit": "অনেক জায়গার parent এখনো শুধু জেলা; অবস্থান সবার নেই; duplicate প্রার্থী আছে", "method": "সব তালিকা মিলিয়ে duplicate বাদ; নির্দিষ্ট জায়গা ছাড়া row নয়", "name": "ভ্রমণের জায়গা", "src": "বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), প্রত্নতত্ত্ব অধিদপ্তর, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — সরকারি; সহায়ক VromonGuide, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24, TravelerBD", "taken": "নাম, বিবরণ (উইকিপিডিয়া অগ্রাধিকার), সবচেয়ে ছোট parent, অবস্থান যেখানে যাচাই হয়েছে", "update": "parjatan.gov.bd ও beautifulbangladesh.gov.bd আগে দেখা; সহায়ক তালিকা পরে; নতুন জায়গা নির্দিষ্ট parent-সহ যাচাই করে যোগ করা", "year": "২০২৬"}, "en": {"limit": "Many parents still district-only; location not for all; duplicate candidates remain", "method": "All lists merged, duplicates removed; no row without a specific place", "name": "Tourist Places", "src": "Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — government; supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24, TravelerBD", "taken": "Name, description (Wikipedia preferred), smallest parent, location where verified", "update": "Check parjatan.gov.bd and beautifulbangladesh.gov.bd first, supporting lists after; add new places with specific parent after verification", "year": "2026"}, "links": [["parjatan.gov.bd", "https://parjatan.gov.bd/"], ["beautifulbangladesh.gov.bd", "https://beautifulbangladesh.gov.bd/"], ["vromonguide.com", "https://vromonguide.com/"], ["travelerbd.com", "https://travelerbd.com/places"]], "tables": ["tourist-places"]}, {"bn": {"limit": "তালিকা চূড়ান্ত নয় বলে সরকারি সূত্রেই বলা; ইংরেজি নাম বানানো হয়নি", "method": "সরকারি PDF মূল; উইকিপিডিয়া সহায়ক; অমিল চোখে যাচাই", "name": "নদী", "src": "সরকারি \"বাংলাদেশের নদ-নদীর তালিকা\" ১লা বৈশাখ ১৪৩২ (পানি সম্পদ ও নৌপরিবহন মন্ত্রণালয়, BWDB, জাতীয় নদী রক্ষা কমিশন) + BWDB/CEGIS খসড়া প্রতিবেদন এপ্রিল ২০২৪; সহায়ক Social Bangla (উপজেলা পূরণ, সরকারি PDF দিয়ে যাচাই করা)", "taken": "নাম, দৈর্ঘ্য, উৎস-মোহনা, প্রবাহিত জেলা-উপজেলা, মূল নদী", "update": "মন্ত্রণালয়/BWDB-র নতুন তালিকা প্রকাশ হলে PDF নিয়ে সংখ্যা ও নাম diff করা", "year": "১৪৩২ বঙ্গাব্দ / ২০২৪"}, "en": {"limit": "Official source says list is not final; English names not invented", "method": "Official PDF is base; Wikipedia supporting; mismatches checked visually", "name": "Rivers", "src": "Official List of Rivers of Bangladesh, 1 Boishakh 1432 (Ministries of Water Resources and Shipping, BWDB, National River Conservation Commission) + BWDB/CEGIS draft report April 2024; supporting Social Bangla (upazila fills, verified against official PDF)", "taken": "Name, length, source-mouth, flowing districts-upazilas, parent river", "update": "When ministry/BWDB publishes a new list, diff count and names from the PDF", "year": "1432 BS / 2024"}, "links": [], "tables": ["rivers"]}, {"bn": {"limit": "দুই সরকারি সংখ্যায় অমিল (৩১৩ বনাম Master Plan ৩৭৩); বাকিগুলো যাচাইাধীন", "method": "মৎস্য ছকের খণ্ডাংশ মিলিয়ে এক হাওর; Master Plan থেকে যাচাই করা ৫টি যোগ", "name": "হাওর", "src": "মৎস্য অধিদপ্তর \"হাওড় সংক্রান্ত তথ্য\" ছক + DBHWD Master Plan Annexure 2", "taken": "বাংলা নাম, উপজেলা-ইউনিয়ন, আয়তন (হেক্টর)", "update": "fisheries.gov.bd-র ছক আবার দেখা; Master Plan-এর বাকি হাওর অস্তিত্ব যাচাই করে যোগ করা", "year": "২০২৫ (হালনাগাদ ২৩ জুন) / ২০১৬"}, "en": {"limit": "Official counts differ (313 vs Master Plan 373); rest under verification", "method": "Fisheries segments merged into one haor; 5 verified from Master Plan added", "name": "Haors", "src": "Department of Fisheries haor table + DBHWD Master Plan Annexure 2", "taken": "Bengali name, upazila-union, area (hectare)", "update": "Re-check fisheries.gov.bd table; verify existence of remaining Master Plan haors", "year": "2025 (updated 23 June) / 2016"}, "links": [["fisheries.gov.bd", "https://fisheries.gov.bd/pages/static-pages/6922df4a933eb65569e21132"], ["DBHWD Annexure 2 PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/3a6ad7abdeb24865b3abadacd469c854.pdf"]], "tables": ["haors"]}, {"bn": {"limit": "দেশের সব বিল নয় (হাওর অঞ্চলেই প্রায় ৬,৩০০); বেশিরভাগের বাংলা নাম এখনো নেই", "method": "উপজেলা-খণ্ডাংশ মিলিয়ে এক বিল; যাচাই করা ১৯টি যোগ; বাংলা নাম নিজেদের নাম মিলিয়ে", "name": "বিল", "src": "DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD তথ্য) — সরকারি; সহায়ক উইকিপিডিয়া ও আদার ব্যাপারী (যাচাই করা ১৯টি)", "taken": "ইংরেজি নাম, উপজেলা-জেলা, আয়তন (হেক্টর)", "update": "DBHWD/WARPO-র নতুন Annexure এলে PDF diff করা; বাংলা নামের সূত্র খোঁজা", "year": "২০১৬"}, "en": {"limit": "Not all bils of the country (about 6,300 in haor region alone); most lack Bengali name", "method": "Upazila segments merged into one bil; 19 verified added; Bengali names matched from own names", "name": "Bils", "src": "DBHWD Classification of Wetlands Annexure 4 (WARPO NWRD data) — government; supporting Wikipedia and Adar Bepari (19 verified)", "taken": "English name, upazila-district, area (hectare)", "update": "Diff new DBHWD/WARPO annexure PDF when published; look for Bengali name source", "year": "2016"}, "links": [["DBHWD Annexure 4 PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dbhwd/2024/12/30232900a2ef493ea90cc5c8aff4fc46.pdf"]], "tables": ["bils"]}, {"bn": {"limit": "পুরোনো তথ্য, উপকূলীয় মাত্র; ভাঙন-পলিতে বদলায়; অভ্যন্তরীণ নদীর চর নেই", "method": "Inventory মূল; উইকিপিডিয়া থেকে যাচাই করা যোগ; বিলীন দ্বীপ চিহ্নিত", "name": "দ্বীপ, চর", "src": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars — সরকারি; সহায়ক বাংলা উইকিপিডিয়া (যাচাই করা যোগ)", "taken": "নাম, জেলা, ধরন, আয়তন যেখানে আছে", "update": "WARPO/ICZM-এর নতুন inventory খোঁজা; বিলীন/নতুন চরের খবর যাচাই করে হালনাগাদ", "year": "২০০২"}, "en": {"limit": "Old, coastal only; changes with erosion-accretion; inland river chars absent", "method": "Inventory is base; verified Wikipedia additions; vanished island marked", "name": "Islands, Chars", "src": "PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars — government; supporting Bengali Wikipedia (verified additions)", "taken": "Name, district, type, area where given", "update": "Look for new WARPO/ICZM inventory; update vanished/new chars after verification", "year": "2002"}, "links": [["WARPO Inventory PDF", "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-warpo/2024/12/08bd9cc64dd4460e9b774e21514a1607.PDF"]], "tables": ["islands", "chars"]}, {"bn": {"limit": "সরকারি পূর্ণাঙ্গ তালিকা নেই; সর্বোচ্চ চূড়া নিয়ে সরকারি ও GPS মাপে অমিল", "method": "তালিকা ও বিষয়শ্রেণীর article মিলিয়ে; অবস্থান ছাড়া নাম যোগ হয়নি", "name": "পাহাড়, ঝরনা", "src": "বাংলা উইকিপিডিয়া — পর্বতের তালিকা ও পাহাড়/জলপ্রপাত বিষয়শ্রেণী (সহায়ক; সরকারি পূর্ণাঙ্গ তালিকা পাওয়া যায়নি)", "taken": "নাম, উচ্চতা যেখানে সূত্রে আছে, উপজেলা-জেলা", "update": "জরিপ অধিদপ্তর (Survey of Bangladesh) বা ভূতাত্ত্বিক জরিপ অধিদপ্তরের সরকারি তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন উইকিপিডিয়া বিষয়শ্রেণী", "year": "২০২৬"}, "en": {"limit": "No official complete list; highest peak differs official vs GPS", "method": "List and category articles merged; names without location not added", "name": "Hills, Waterfalls", "src": "Bengali Wikipedia peak list and hill/waterfall categories (supporting; no official complete list found)", "taken": "Name, height where sourced, upazila-district", "update": "Adopt a Survey of Bangladesh / Geological Survey official list as base when found; until then Wikipedia categories", "year": "2026"}, "links": [], "tables": ["hills", "waterfalls"]}, {"bn": {"limit": "সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য নেই; সংরক্ষিত বনের পূর্ণ তালিকা পাওয়া যায়নি", "method": "দুই ভাষার তালিকা মিলিয়ে; স্থলভাগের বন মাত্র", "name": "বন ও জাতীয় উদ্যান", "src": "বন অধিদপ্তরের ঘোষণা (সরকারি) অনুযায়ী সংরক্ষিত এলাকার তালিকা; তালিকা সংকলনে সহায়ক উইকিপিডিয়া (বাংলা ও ইংরেজি)", "taken": "নাম, ধরন, আয়তন, ঘোষণার বছর, জেলা-উপজেলা", "update": "বন অধিদপ্তর (bforest.gov.bd) নতুন ঘোষণা ও উইকিপিডিয়া তালিকা diff করা", "year": "২০২৬"}, "en": {"limit": "Marine protected areas and dolphin sanctuaries excluded; no complete reserved forest list found", "method": "Both language lists merged; terrestrial forests only", "name": "Forests & National Parks", "src": "Protected areas per Forest Department declarations (government); list compiled with supporting Wikipedia (BN and EN)", "taken": "Name, type, area, declaration year, district-upazila", "update": "Diff Forest Department (bforest.gov.bd) new declarations and Wikipedia list", "year": "2026"}, "links": [], "tables": ["forests"]}, {"bn": {"limit": "সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত নেই; কিছু স্টেশনের অবস্থান/কোডে অমিল", "method": "নিষ্ক্রিয়/বন্ধ স্টেশনও অবস্থা চিহ্নিত করে রাখা; RailTrack থেকে বাংলাদেশি বাদ-পড়া যোগ, ভারতীয় বাদ", "name": "রেলস্টেশন", "src": "বাংলাদেশ রেলওয়ে (railway.gov.bd) — সরকারি; ট্রেন সংখ্যা সহায়ক স্বতন্ত্র app.rail.bd থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই)", "taken": "নাম, জেলা-উপজেলা, লাইন, পাশের স্টেশন, চালুর বছর, ট্রেন সংখ্যা", "update": "বাংলাদেশ রেলওয়ের সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা পেলে সেটাই মূল সূত্র করা; ততদিন app.rail.bd, উইকিপিডিয়া ও RailTrack diff করা", "year": "২০২৬"}, "en": {"limit": "No official complete list published; some locations/codes conflict", "method": "Inactive/closed stations kept with status marked; Bangladeshi missing from RailTrack added, Indian excluded", "name": "Railway Stations", "src": "Bangladesh Railway (railway.gov.bd) — government; train counts from supporting independent app.rail.bd; base list from supporting Bengali Wikipedia and RailTrack BD (no official complete station list published)", "taken": "Name, district-upazila, line, adjacent stations, opened year, train count", "update": "Adopt an official Bangladesh Railway complete station list as base when found; until then diff app.rail.bd, Wikipedia and RailTrack", "year": "2026"}, "links": [["railway.gov.bd", "https://railway.gov.bd/"], ["app.rail.bd", "https://app.rail.bd/stations"], ["RailTrack BD", "https://railtrack.pickedbd.com/stations"]], "tables": ["railway-stations"]}, {"bn": {"limit": "কক্সবাজারের আন্তর্জাতিক মর্যাদা বদলেছে, আবার যাচাই দরকার; সীমিত/সামরিক বিমানঘাঁটিও ধরন চিহ্নিত করে আছে", "method": "CAAB তালিকা মূল; বিস্তারিত উইকিপিডিয়া যাচাই করে", "name": "বিমানবন্দর", "src": "বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) — সরকারি মূল তালিকা; বিস্তারিতে সহায়ক উইকিপিডিয়া", "taken": "নাম, ধরন/অবস্থা, রানওয়ে, পরিচালক, অবস্থান", "update": "CAAB পৃষ্ঠা আবার দেখা; নতুন বিমানবন্দর/মর্যাদা বদলের গেজেট যাচাই করা", "year": "২০২৬"}, "en": {"limit": "Cox's Bazar international status changed, recheck needed; limited/military airfields included with type marked", "method": "CAAB list is base; details verified from Wikipedia", "name": "Airports", "src": "Civil Aviation Authority of Bangladesh (CAAB) — government base list; supporting Wikipedia for details", "taken": "Name, type/status, runway, operator, location", "update": "Re-check CAAB page; verify new airport/status gazettes", "year": "2026"}, "links": [["CAAB airports", "https://new.caab.gov.bd/airportsf.html"]], "tables": ["airports"]}, {"bn": {"limit": "ঘোষিত বন্দর মানেই চালু নয়; অবস্থা সময়ের সঙ্গে বদলায়; অবস্থান বেশিরভাগের নেই", "method": "কর্তৃপক্ষের তালিকা মিলিয়ে; বন্দর-নদী relation আলাদা junction-এ", "name": "নদী-বন্দর", "src": "সমুদ্রবন্দর কর্তৃপক্ষসমূহ, বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ (BLPA) বাজেট ২০২৫-২৬, BIWTA নদীবন্দর তালিকা", "taken": "নাম, ধরন, অবস্থা, নদী, সবচেয়ে ছোট parent", "update": "BLPA বাজেট ও BIWTA SRO নতুন হলে তালিকা diff করা; অবস্থা (চালু/বন্ধ/BOT) আবার যাচাই করা", "year": "২০২৫-২৬ / ২০২৬"}, "en": {"limit": "Declared does not mean operational; status changes over time; location missing for most", "method": "Authority lists merged; port-river relation in separate junction", "name": "River Ports", "src": "Sea port authorities, Bangladesh Land Port Authority (BLPA) Budget 2025-26, BIWTA river port list", "taken": "Name, type, status, river, smallest parent", "update": "Diff new BLPA budget and BIWTA SRO lists; re-verify status (operational/closed/BOT)", "year": "2025-26 / 2026"}, "links": [], "tables": ["ports"]}, {"bn": {"limit": "কিছু বিশ্ববিদ্যালয়ের স্থায়ী ক্যাম্পাস/ঠিকানা নেই; অবস্থান সবার নেই", "method": "UGC তালিকাই মূল; UGC-তে নেই এমন প্রতিষ্ঠান বাদ", "name": "বিশ্ববিদ্যালয়", "src": "বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) তালিকা — সরকারি, বেসরকারি, আন্তর্জাতিক, CBHE", "taken": "নাম (বাংলা/ইংরেজি), ধরন, ঠিকানা থেকে সবচেয়ে ছোট parent, অবস্থান", "update": "UGC পৃষ্ঠার চার ধরনের সংখ্যা আবার মিলিয়ে দেখা; নতুন অনুমোদন যোগ করা", "year": "২০২৬"}, "en": {"limit": "Some universities lack permanent campus/address; location not for all", "method": "UGC list is base; institutions not in UGC removed", "name": "Universities", "src": "University Grants Commission (UGC) lists — public, private, international, CBHE", "taken": "Name (BN/EN), type, smallest parent from address, location", "update": "Re-check UGC counts for all four types; add new approvals", "year": "2026"}, "links": [["UGC universities", "https://www.ugc.gov.bd/universities"], ["UGC public universities", "https://www.ugc.gov.bd/universities/public-universities"]], "tables": ["universities"]}, {"bn": {"limit": "মূল তালিকা বদলালে junction আবার তৈরি না করলে পুরোনো থেকে যাবে", "method": "মূল row-র parent তথ্য থেকে program দিয়ে তৈরি; হাতে লেখা নয়", "name": "Relation (junction) তালিকা", "src": "উপরের মূল তালিকা থেকেই তৈরি — আলাদা সূত্র নেই", "taken": "নদী/হাওর/বিল/দ্বীপ/চর/পাহাড়/ঝরনা/বন/বন্দর/বিমানবন্দর/রেলস্টেশন/বিশ্ববিদ্যালয় কোন কোন বিভাগ-জেলা-উপজেলায়, বন্দর কোন নদীতে", "update": "যেকোনো মূল তালিকা হালনাগাদের পর junction rebuild + API/UI/sitemap একই change-এ", "year": "—"}, "en": {"limit": "If a main table changes without junction rebuild, relations go stale", "method": "Generated by program from main row parent data; not hand-written", "name": "Relation (junction) tables", "src": "Derived from the main tables above — no separate source", "taken": "Which divisions-districts-upazilas each river/haor/bil/island/char/hill/waterfall/forest/port/airport/station/university flows through or sits in; which river each port is on", "update": "After any main table update, rebuild junctions + API/UI/sitemap in the same change", "year": "—"}, "junctions": true, "links": []}];
 
 // Trust pages (/privacy, /terms, /disclaimer, /editorial-policy), BN+EN.
 // Honest content only: the one third-party script in shell.html is Vercel
@@ -1092,25 +1419,25 @@ const TRUST_PAGES={
   bodyBn:`<p>Bangladesh Geo একটি উন্মুক্ত তথ্যের ওয়েবসাইট। এখানে কোনো অ্যাকাউন্ট খোলা যায় না, কোনো ফর্মে ব্যক্তিগত তথ্য নেওয়া হয় না, এবং বিজ্ঞাপন দেখানো হয় না।</p>
 <h3>যা সংরক্ষিত হয়</h3>
 <ul><li>ভাষার পছন্দ (বাংলা/English) আপনার ব্রাউজারের localStorage-এ থাকে, যাতে পরের বার একই ভাষায় সাইট খোলে। এটি আমাদের সার্ভারে পাঠানো হয় না।</li>
-<li>সাইটটি Vercel-এ হোস্ট করা। পেজের গতি মাপার জন্য Vercel Speed Insights-এর একটি ছোট script চলে, যা পেজ লোডের কর্মক্ষমতার তথ্য Vercel-কে পাঠায়। হোস্টিংয়ের স্বাভাবিক server log Vercel রাখতে পারে।</li>
+<li>সাইটটি Vercel-এ হোস্ট করা। পেজের গতি মাপার জন্য Vercel Speed Insights-এর একটি ছোট script চলে, যা পেজ লোডের কর্মক্ষমতার তথ্য Vercel-কে পাঠায়। হোস্টিংয়ের স্বাভাবিক server log Vercel রাখতে পারে, যাতে খোঁজার শব্দ ও ভাষার পছন্দ URL-এ থাকলে তাও থাকতে পারে।</li>
 <li>ফন্ট Google Fonts থেকে আসে এবং বিস্তারিত পেজে (JavaScript চালু থাকলে) OpenStreetMap-এর মানচিত্র embed হয় — এই সেবাগুলো তাদের নিজস্ব নীতি অনুযায়ী অনুরোধের তথ্য পেতে পারে।</li></ul>
 <p>আমরা কোনো ব্যক্তিগত তথ্য বিক্রি বা অন্য কারো সঙ্গে ভাগ করি না, কারণ আমরা তা সংগ্রহই করি না। প্রশ্ন থাকলে <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>-এ জানান।</p>`,
   bodyEn:`<p>Bangladesh Geo is an open-data website. There are no accounts, no forms collecting personal data, and no advertising.</p>
 <h3>What is stored</h3>
 <ul><li>Your language preference (Bengali/English) is kept in your browser's localStorage so the site opens in the same language next time. It is not sent to our server.</li>
-<li>The site is hosted on Vercel. A small Vercel Speed Insights script measures page performance and sends performance data to Vercel. Vercel may keep standard hosting server logs.</li>
+<li>The site is hosted on Vercel. A small Vercel Speed Insights script measures page performance and sends performance data to Vercel. Vercel may keep standard hosting server logs, which can include search terms and language choice when they appear in the URL.</li>
 <li>Fonts come from Google Fonts, and detail pages (with JavaScript on) embed an OpenStreetMap map — those services may receive request data under their own policies.</li></ul>
 <p>We do not sell or share personal data, because we do not collect it. Questions: <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p>`},
  terms:{bn:'ব্যবহারের শর্তাবলি',en:'Terms of Service',
   descBn:'Bangladesh Geo ব্যবহারের শর্তাবলি: তথ্য CC BY 4.0, code Apache 2.0।',
   descEn:'Bangladesh Geo terms of service: data CC BY 4.0, code Apache 2.0.',
   bodyBn:`<p>Bangladesh Geo-র তথ্য ও API সবার জন্য উন্মুক্ত। ব্যবহারের শর্ত শুধু licence-এর শর্ত:</p>
-<ul><li><strong>তথ্য:</strong> CC BY 4.0 — ব্যবহার, কপি ও বদলানো যাবে, credit দিতে হবে: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”।</li>
+<ul><li><strong>তথ্য:</strong> CC BY 4.0 — ব্যবহার, কপি ও বদলানো যাবে, credit দিতে হবে: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”। ব্যতিক্রম: উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors), GeoNames পোস্টকোড অবস্থান CC BY 4.0 (GeoNames)।</li>
 <li><strong>Code:</strong> Apache License 2.0 — repository-র LICENSE ফাইল অনুযায়ী।</li>
 <li><strong>API:</strong> যুক্তিসংগত হারে ব্যবহার করুন, যাতে সবার জন্য সেবা চালু থাকে। বড় আকারের তথ্যের জন্য <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> থেকে JSON/CSV নামিয়ে নেওয়াই ভালো।</li>
 <li>তথ্যের নির্ভুলতার কোনো গ্যারান্টি দেওয়া হয় না — <a href="/disclaimer">দাবিত্যাগ</a> দেখুন।</li></ul>`,
   bodyEn:`<p>Bangladesh Geo data and API are open to everyone. The only conditions are the licences:</p>
-<ul><li><strong>Data:</strong> CC BY 4.0 — use, copy and adapt with credit: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”.</li>
+<ul><li><strong>Data:</strong> CC BY 4.0 — use, copy and adapt with credit: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames).</li>
 <li><strong>Code:</strong> Apache License 2.0, per the LICENSE file in the repository.</li>
 <li><strong>API:</strong> please use it at a reasonable rate so the service stays up for everyone. For bulk data, download the JSON/CSV from the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>.</li>
 <li>No guarantee of accuracy is given — see the <a href="/disclaimer?lang=en">Disclaimer</a>.</li></ul>`},
@@ -1118,13 +1445,13 @@ const TRUST_PAGES={
   descBn:'Bangladesh Geo-র দাবিত্যাগ: তথ্যে ফাঁক থাকতে পারে, সরকারি কাজে মূল সূত্রে যাচাই করুন।',
   descEn:'Bangladesh Geo disclaimer: data may have gaps; verify with the original source for official use.',
   bodyBn:`<p>আমরা যাচাই ছাড়া কোনো তথ্য দেখাই না, তবু তথ্যে ফাঁক ও ভুল থাকতে পারে:</p>
-<ul><li>তালিকার সংখ্যা মানে “আমাদের কাছে তালিকাভুক্ত” — বাংলাদেশে এর বাইরে আরও থাকতে পারে। কোনো তালিকাই সম্পূর্ণ বলে দাবি করা হয় না, যেখানে সূত্র নিজেই অসম্পূর্ণ সেখানে তা <a href="/sources">তথ্যসূত্র</a> পেজে বলা আছে।</li>
+<ul><li>তালিকার সংখ্যা মানে “আমাদের কাছে তালিকাভুক্ত” — বাংলাদেশে এর বাইরে আরও থাকতে পারে। কোনো তালিকাই সম্পূর্ণ বলে দাবি করা হয় না; প্রতিটি তালিকার সূত্র <a href="/sources">তথ্যসূত্র</a> পেজে দেওয়া আছে।</li>
 <li>কিছু জায়গার বাংলা নাম, অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) বা ছোট parent এখনো পাওয়া যায়নি — সেগুলো ফাঁকা রাখা হয়েছে, অনুমান করে বসানো হয়নি। যেখানে অবস্থান আনুমানিক, সেখানে তা চিহ্নিত করা আছে।</li>
 <li>বন্দর, বিমানবন্দর ইত্যাদির অবস্থা (চালু/ঘোষিত/নির্মাণাধীন) সময়ের সঙ্গে বদলায়। ফুটারে সর্বশেষ হালনাগাদের তারিখ দেওয়া আছে।</li>
 <li>সরকারি, আইনি বা জমি-সংক্রান্ত কাজে এই সাইটের তথ্যের উপর নির্ভর না করে মূল সরকারি সূত্রে যাচাই করুন।</li></ul>
 <p>ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>-এ জানান — যাচাই করে ঠিক করা হবে।</p>`,
   bodyEn:`<p>We show no data without verification, yet gaps and errors can remain:</p>
-<ul><li>List counts mean “listed with us so far” — more may exist in Bangladesh beyond our list. No list is claimed complete; where a source itself is incomplete, the <a href="/sources?lang=en">Sources</a> page says so.</li>
+<ul><li>List counts mean “listed with us so far” — more may exist in Bangladesh beyond our list. No list is claimed complete; each list's source is named on the <a href="/sources?lang=en">Sources</a> page.</li>
 <li>Some places still lack a Bengali name, coordinates or a smaller parent — those are left blank, never guessed. Where a location is approximate, it is labelled as such.</li>
 <li>Status values (operational/declared/under construction) for ports, airports and the like change over time. The footer shows the last-updated date.</li>
 <li>For official, legal or land-related use, verify against the original government source instead of relying on this site.</li></ul>
@@ -1133,13 +1460,13 @@ const TRUST_PAGES={
   descBn:'Bangladesh Geo-র সম্পাদকীয় নীতি: সরকারি সূত্র আগে, যাচাই ছাড়া তথ্য নয়।',
   descEn:'Bangladesh Geo editorial policy: government source first, no data without verification.',
   bodyBn:`<p>এটি একটি সংবেদনশীল তথ্যের প্রকল্প। আমাদের নিয়ম:</p>
-<ul><li><strong>সরকারি সূত্র আগে:</strong> দেশভিত্তিক তালিকায় সরকারি সূত্রই মূল credit; বেসরকারি সূত্র সহায়ক হিসেবে স্পষ্টভাবে চিহ্নিত। প্রতিটি তালিকার সূত্র, বছর ও সীমা <a href="/sources">তথ্যসূত্র</a> পেজে দেওয়া আছে।</li>
+<ul><li><strong>সরকারি সূত্র আগে:</strong> দেশভিত্তিক তালিকায় সরকারি সূত্রই মূল credit; বেসরকারি সূত্র সহায়ক হিসেবে স্পষ্টভাবে চিহ্নিত। প্রতিটি তালিকার সূত্র ও বছর <a href="/sources">তথ্যসূত্র</a> পেজে দেওয়া আছে।</li>
 <li><strong>যাচাই ছাড়া তথ্য নয়:</strong> নাম, অবস্থান বা parent অনুমান করে বসানো হয় না। পাওয়া না গেলে ফাঁকা থাকে এবং ফাঁকটা স্বীকার করা হয়। সংখ্যা বাড়াতে গোঁজামিল দেওয়া হয় না।</li>
 <li><strong>সবচেয়ে ছোট parent:</strong> প্রতিটি জায়গা তার সবচেয়ে কাছের parent-এর সঙ্গে যুক্ত — গ্রাম/এলাকা থেকে ইউনিয়ন/থানা, উপজেলা, জেলা, বিভাগ পর্যন্ত chain ধরে।</li>
 <li><strong>সংশোধন:</strong> ভুলের খবর পেলে সূত্রে যাচাই করে ঠিক করা হয়। জানানোর জায়গা <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>।</li>
 <li>সর্বশেষ হালনাগাদের তারিখ প্রতিটি পেজের ফুটারে একবারই দেওয়া থাকে।</li></ul>`,
   bodyEn:`<p>This is a sensitive-data project. Our rules:</p>
-<ul><li><strong>Government source first:</strong> for country-wide lists the government source carries the primary credit; non-government sources are honestly labelled supporting. Each list's source, year and limits are on the <a href="/sources?lang=en">Sources</a> page.</li>
+<ul><li><strong>Government source first:</strong> for country-wide lists the government source carries the primary credit; non-government sources are honestly labelled supporting. Each list's source and year are on the <a href="/sources?lang=en">Sources</a> page.</li>
 <li><strong>No data without verification:</strong> names, locations and parents are never guessed. If something cannot be found it stays blank, and the gap is admitted. Counts are never padded.</li>
 <li><strong>Smallest parent:</strong> every place is linked to its nearest parent — village/area, then union/thana, upazila, district, division, chain-wise.</li>
 <li><strong>Corrections:</strong> reported errors are checked against the source and fixed. Report them in <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>.</li>
@@ -1157,7 +1484,8 @@ function sourcesPageHtml(){
   let count='';
   if(e.tables)count=e.tables.map(t=>bnNum(load(TABLES[t].file).length)).join(' + ');
   else count=bnNum(['river_divisions','river_districts','river_upazilas','haor_divisions','haor_districts','haor_upazilas','bil_divisions','bil_districts','bil_upazilas','island_divisions','island_districts','island_upazilas','char_divisions','char_districts','char_upazilas','hill_divisions','hill_districts','hill_upazilas','waterfall_divisions','waterfall_districts','waterfall_upazilas','forest_divisions','forest_districts','forest_upazilas','port_divisions','port_districts','port_upazilas','port_rivers','airport_divisions','airport_districts','airport_upazilas','railway_station_divisions','railway_station_districts','railway_station_upazilas','university_divisions','university_districts','university_upazilas'].reduce((a,f)=>a+load(f).length,0));
-  const links=(e.links||[]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener">'+esc(label)+'</a>').join(' · ');
+  const linkLabelEn={'বাংলাদেশের থানার তালিকা':'List of thanas in Bangladesh','সংগ্রামের নোটবুক':'Songramer Notebook'};
+  const links=(e.links||[]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join(' · ');
   const name=e.tables?e.tables.map(t=>'<a href="/'+t+(en?'?lang=en':'')+'">'+esc(en?TABLES[t].pluralEn:TABLES[t].pluralBn)+'</a>').join(', '):esc(d.name);
   // Public /sources shows only where the data came from (dataset, count,
   // source, year, links). Field lists, limits and update steps stay in the
@@ -1170,70 +1498,305 @@ function sourcesPageHtml(){
   +'<p>'+(en?'Where each Bangladesh Geo list came from.'
             :'Bangladesh Geo-র প্রতিটি তালিকা কোথা থেকে এসেছে।')+'</p>'
   +'<ol>'+items+'</ol>'
-  +'<p>'+(en?'Licence: code Apache 2.0, data CC BY 4.0 with credit to Bangladesh Geo by Sharif Uddin Jumman (Jummania).'
-            :'Licence: code Apache 2.0, data CC BY 4.0 — credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania)।')+'</p>'
-  +'<p>'+(en?'If you find an error in any data, let us know in the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> and it will be verified and corrected.'
-            :'কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>-তে জানালে যাচাই করে ঠিক করা হবে।')+'</p></section>';
+  +'<p>'+(en?'Licence: code Apache 2.0, data CC BY 4.0 with credit to Bangladesh Geo by Sharif Uddin Jumman (Jummania). Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0.'
+            :'Licence: code Apache 2.0, data CC BY 4.0 — credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania)। উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors); GeoNames পোস্টকোড অবস্থান CC BY 4.0।')+'</p>'
+  +'<p>'+(en?'If you find an error in any data, let us know in <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a> and it will be verified and corrected.'
+            :'কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>-এ জানালে যাচাই করে ঠিক করা হবে।')+'</p></section>';
 }
 const normCache=new WeakMap();
-const SEARCH_FIELDS=['name_bn','name_en','thana_bn','thana_en','postcode','mauza_en','ward','location_text'];
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','bbs_code','station_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
+// Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
+// were not search fields at all — universities q=সরকারি/public, thanas
+// q=মেট্রোপলিটন থানা, ports q=ঘোষিত/চালু, chars q=বিচ্ছিন্ন চর all
+// returned 0. Category values match EXACT label only (BN label, EN
+// label, raw enum, short alias): substring would trap — সরকারি is
+// inside বেসরকারি, মেট্রোপলিটন inside নন-মেট্রোপলিটন, চালু inside
+// চালু হয়নি. Aliases are stored '\n'-joined in the field's val slot.
+const CATEGORY_FIELDS=new Set(['type','type_bn','type_en','status','status_bn']);
+const TYPE_LABEL_BN={mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',cbhe:'সিবিএইচই',planned:'প্রস্তাবিত'};
+const TYPE_LABEL_EN={international:'International',domestic:'Domestic',public:'Public',private:'Private',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',boddhobhumi:'Killing field',forest:'Forest',torture_centre:'Torture centre',genocide_site:'Genocide site'};
+const STATUS_LABEL_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
+const STATUS_LABEL_EN={proposed:'Proposed',closed:'Closed',suspended:'Suspended',vanished:'Vanished (submerged)',existing:'Existing',declared:'Declared',operational:'Operational',operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
+const CATEGORY_SHORT={domestic_prior_approval:['অভ্যন্তরীণ','Domestic'],domestic_no_service:['অভ্যন্তরীণ','Domestic'],operational_bot:['চালু','Operational'],declared_not_operational:['ঘোষিত','Declared'],declared_awaiting_activation:['ঘোষিত','Declared'],declared_reconstruction:['ঘোষিত','Declared'],declared_closed_awaiting_reopening:['ঘোষিত','Declared','বন্ধ','Closed'],vanished:['হারিয়ে গেছে','নিমজ্জিত','Vanished'],'মেট্রোপলিটন থানা':['মেট্রোপলিটন','Metropolitan thana','Metropolitan'],'নন-মেট্রোপলিটন থানা':['নন-মেট্রোপলিটন','Non-metropolitan thana','Non-metropolitan'],'চালু':['Operational'],'নিস্ক্রিয়':['নিষ্ক্রিয়','Inactive'],'পুনঃনির্মানধীন':['পুনর্নির্মাণাধীন','Under reconstruction'],'পুনঃনির্মাণ':['পুনর্নির্মাণ','Under reconstruction'],'আন্তঃনগর চালু নাই':['আন্তঃনগর চালু নেই','No intercity service'],'বন্ধ':['Closed'],'সক্রিয় নয়':['Not active'],'তৃতীয় শ্রেণি':['Third class'],'সাময়িক বন্ধ':['Temporarily closed'],'শুরু হতে যাচ্ছে':['About to start'],'টার্মিনাল':['Terminal']};
+function categoryVals(row,f){
+ const raw=row[f];if(raw==null||raw==='')return '';
+ const vals=new Set();const add=v=>{if(v)vals.add(String(v).normalize('NFC').trim().toLowerCase());};
+ for(const v of (Array.isArray(raw)?raw:[raw])){
+  add(v);add(String(v).replace(/_/g,' '));
+  add(TYPE_LABEL_BN[v]);add(TYPE_LABEL_EN[v]);
+  add(STATUS_LABEL_BN[v]);add(STATUS_LABEL_EN[v]);
+  for(const a of (CATEGORY_SHORT[v]||[]))add(a);
+ }
+ return [...vals].join('\n');
+}
+
+// Round 41: code fields match exact only (mirrors lib/handler.js).
+const CODE_FIELDS=new Set(['bbs_code','station_code','iata','icao','ward_code','mauza_code','village_code','thana_code']);
 function normEntry(row){
  let e=normCache.get(row);
- if(!e){const vals=SEARCH_FIELDS.map(f=>String(row[f]||'').normalize('NFC').trim().toLowerCase());
-   const fvals=vals.map(foldBn);
+ if(!e){const vals=SEARCH_FIELDS.map(f=>CATEGORY_FIELDS.has(f)?categoryVals(row,f):String(row[f]||'').normalize('NFC').trim().toLowerCase());
+   const fvals=vals.map((v,i)=>CATEGORY_FIELDS.has(SEARCH_FIELDS[i])?v.split('\n').map(foldBn).join('\n'):foldBn(v));
    e={vals,fvals,joined:vals.join('\n'),fjoined:fvals.join('\n')};normCache.set(row,e);}
  return e;
 }
+// Shared error page (round 24): 400/404/405 all render BN/EN, noindex,
+// no-store (status!==200 below), with a way back — list (when a table is
+// involved), search and home. Previously 404 linked only one place and
+// bad filters had no error page at all (silent 0 / unfiltered list).
+function errorPage(status,headingBn,headingEn,msgBn,msgEn,table){
+ const cfg=table&&TABLES[table];
+ const links=[];
+ if(cfg)links.push(`<a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a>`);
+ links.push(`<a href="/search${langQ()}">${L('খুঁজুন','Search')}</a>`);
+ links.push(`<a href="/${langQ()}">${L('বাংলাদেশ জিও','Bangladesh Geo')}</a>`);
+ return render({title:L(headingBn+' — Bangladesh Geo',headingEn+' — Bangladesh Geo'),
+   description:L(msgBn,msgEn),canonical:SITE+'/'+(cfg?table:''),noindex:true,
+   tab:cfg?TABLE_TAB[table]:null},
+   `<section class="seo-prerender"><h2>${L(headingBn,headingEn)}</h2>`
+   +`<p>${esc(L(msgBn,msgEn))}</p><p>${links.join(' · ')}</p></section>`,status);
+}
+
+// Canonical URL redirect (round 39): case, trailing/double slash,
+// underscore slug (data-file name), non-canonical id form (leading
+// zero, +id, id.0, Bengali digits) and merged-away duplicate ids all
+// 301 to the one canonical /<table>/<id> URL instead of 404 or a
+// duplicate 200. MERGED_IDS: duplicate rows deleted in the tourist /
+// mass-grave dedupe rounds, mapped to the keeper row that absorbed
+// them, so old shared/indexed URLs keep working. Ids are never reused.
+const MERGED_IDS={'tourist-places':{255:248,594:376,611:907,680:675,731:762,816:849,868:771,876:681,880:819,884:619,929:907,934:699,975:681,998:667,1027:82,1028:1,1031:25,1033:49,1046:162,1075:131,1076:130,1077:132,1079:205,1082:206,1096:124,1120:1032,1130:332,1131:278,1192:339,1264:433,1270:428,1288:458,1295:467,1312:466,1332:499,1333:506,1345:516,1377:379,1384:830,1428:773,1464:226,1474:1467,1477:1470,1482:226,1496:628,1509:724,1523:700,1527:702,1539:703,1559:738,1567:735,1607:756,1608:281,1642:366,1659:514,1662:354,1668:416,1702:150,1716:110,1740:196,1743:202,1774:568,1785:588,1803:1406,1819:1798,1822:819,1833:829,1868:770,1883:636,1903:631,1907:933,1915:935,1963:532,1968:325,1970:278,1971:278,1979:303,1982:321,2011:490,2017:466,2030:441,2036:439,2039:1423,2056:1029,2070:1722,2082:60,2107:737,2128:639,2140:609,2168:82,2169:80,2175:570},'mass-graves':{377:821,1047:596,1154:627}};
+function canonId(s){
+ try{s=decodeURIComponent(s);}catch(e){return null;}
+ s=s.trim().replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
+ const m=s.match(/^\+?(\d+)(?:\.0+)?$/);
+ return m?m[1].replace(/^0+(?=\d)/,''):null;
+}
+function canonSlug(s){
+ try{s=decodeURIComponent(s);}catch(e){return null;}
+ return s.trim().toLowerCase().replace(/_/g,'-');
+}
+
+const SLUG_ALIAS={browse:'divisions',city:'city-corporations',
+ municipality:'municipalities',massgraves:'mass-graves',
+ tourist:'tourist-places',special:'special-units'};
+const PAGE_SLUGS=new Set([...Object.keys(TABLES),'search','sources',
+ 'analysis',...Object.keys(TRUST_PAGES)]);
+const TAB_TABLE={browse:'divisions',districts:'districts',upazilas:'upazilas',
+ unions:'unions',villages:'villages',city:'city-corporations',
+ 'city-areas':'city-areas',municipality:'municipalities',
+ 'municipality-areas':'municipality-areas',massgraves:'mass-graves',
+ postcodes:'postcodes',thanas:'thanas','post-offices':'post-offices',
+ tourist:'tourist-places',rivers:'rivers',haors:'haors',bils:'bils',
+ islands:'islands',chars:'chars',hills:'hills',waterfalls:'waterfalls',
+ forests:'forests','railway-stations':'railway-stations',airports:'airports',
+ ports:'ports',universities:'universities',special:'special-units'};
+// Canonical route for a raw path, or null when the shape is not a real
+// route (unknown slug, extra segment) — those stay 404, no redirect hop.
+function canonicalRoute(raw){
+ const segs=raw.split('/').filter(Boolean);
+ if(!segs.length)return '';
+ let slug=canonSlug(segs[0]); if(slug===null)return null;
+ slug=SLUG_ALIAS[slug]||slug;
+ if(!PAGE_SLUGS.has(slug))return null;
+ if(segs.length===1)return slug;
+ if(segs.length===2&&Object.hasOwn(TABLES,slug)){
+   const id=canonId(segs[1]); if(id===null)return null;
+   const keeper=MERGED_IDS[slug]&&MERGED_IDS[slug][id];
+   return slug+'/'+(keeper||id);
+ }
+ return null;
+}
+// Old SPA URLs (/?tab=&detail=&q=) server-side 301 to the route URLs —
+// mirrors app.js legacyRedirect, which only ran JS-on; JS-off and
+// crawlers got the home page with a home canonical (round 39).
+function legacyTarget(q){
+ const hasLegacy=['tab','detail','filter','division','district','upazila',
+   'union','city','municipality','city_filter','municipality_filter',
+   'massgraves_filter','postcodes_filter','thanas_filter']
+   .some(k=>q[k]!==undefined)
+   ||Object.keys(q).some(k=>k.endsWith('_shown'));
+ if(!hasLegacy&&q.q===undefined)return null;
+ const out=new URLSearchParams();
+ if((q.lang||'').toLowerCase()==='en')out.set('lang','en');
+ const shownKey={browse:'browse_shown',city:'city_shown',
+   municipality:'municipality_shown',massgraves:'massgraves_shown',
+   postcodes:'postcodes_shown',thanas:'thanas_shown'};
+ const tab=q.tab||'browse';
+ if(shownKey[tab]&&+q[shownKey[tab]]>10)
+   out.set('page',Math.ceil(+q[shownKey[tab]]/10));
+ let path='/',term=q.q||'';
+ const det=q.detail;
+ if(det&&det.includes(':')){
+   const [tb0,id0]=det.split(':');
+   let tb=canonSlug(tb0||''); tb=tb&&(SLUG_ALIAS[tb]||tb);
+   const id=id0?canonId(id0):null;
+   if(tb&&Object.hasOwn(TABLES,tb)&&id){
+     const keeper=MERGED_IDS[tb]&&MERGED_IDS[tb][id];
+     path='/'+tb+'/'+(keeper||id);
+     term=term||q[tab+'_filter']||q.filter||'';
+   }
+ }else if(tab==='browse'){
+   if(q.union){path='/villages';out.set('union_id',q.union);}
+   else if(q.upazila){path='/unions';out.set('upazila_id',q.upazila);}
+   else if(q.district){path='/upazilas';out.set('district_id',q.district);}
+   else if(q.division){path='/districts';out.set('division_id',q.division);}
+   else path='/divisions';
+   term=term||q.filter||'';
+   if(term&&!q.union&&!q.upazila&&!q.district&&!q.division&&q.q!==undefined)
+     path='/search';
+ }else if(tab==='city'){
+   if(q.city){path='/city-areas';out.set('city_corporation_id',q.city);}
+   else path='/city-corporations';
+   term=term||q.city_filter||'';
+ }else if(tab==='municipality'){
+   if(q.municipality){path='/municipality-areas';
+     out.set('municipality_id',q.municipality);}
+   else path='/municipalities';
+   term=term||q.municipality_filter||'';
+ }else if(TAB_TABLE[tab]){
+   path='/'+TAB_TABLE[tab];term=term||q[tab+'_filter']||'';
+ }else if(term)path='/search';
+ if(term)out.set('q',term);
+ const qs=out.toString();
+ return path+(qs?'?'+qs:'');
+}
+function redirect301(req,res,target){
+ res.statusCode=301;
+ res.setHeader('Location',target);
+ res.setHeader('Cache-Control','public, max-age=86400');
+ res.setHeader('Content-Type','text/html; charset=utf-8');
+ res.end(req.method==='HEAD'?''
+   :`<!DOCTYPE html><title>Redirect</title><a href="${esc(target)}">${esc(target)}</a>`);
+}
 module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
- let parts=(url.searchParams.get('path')||url.pathname.replace(/^\//,'')).split('/').filter(Boolean);
+ // ?path= is the internal rewrite parameter: only honoured on the
+ // function path itself. On a pretty URL it used to override the route
+ // (/villages?path=districts served districts) — now stripped by 301.
+ const internal=url.pathname==='/api/page';
+ const raw=internal?(url.searchParams.get('path')||'')
+   :url.pathname.replace(/^\//,'');
+ let parts=raw.split('/').filter(Boolean);
  const q=Object.fromEntries(url.searchParams);delete q.path;
- currentLang=q.lang==='en'?'en':'bn';currentPath=url.pathname.startsWith('/api/page')?'/':url.pathname;
+ if(req.method==='GET'||req.method==='HEAD'){
+   const canon=canonicalRoute(raw);
+   const legacy=canon===''?legacyTarget(q):null;
+   if(legacy)return redirect301(req,res,legacy);
+   if(canon!==null){
+     const params=new URLSearchParams(url.searchParams);
+     params.delete('path');
+     let changed=(!internal&&url.searchParams.has('path'));
+     if(params.has('lang')){
+       if(params.get('lang').toLowerCase()==='en'){
+         if(params.get('lang')!=='en'){params.set('lang','en');changed=true;}
+       }else{params.delete('lang');changed=true;}
+     }
+     const target='/'+canon;
+     const current=internal?('/'+raw):url.pathname;
+     if(target!==current||changed){
+       const qs=params.toString();
+       return redirect301(req,res,target+(qs?'?'+qs:''));
+     }
+   }
+ }
+ currentLang=q.lang==='en'?'en':'bn';
+ // Route path, not the function path: through the production rewrite
+ // url.pathname is /api/page, which sent the JS-off language toggle
+ // home from every page (round 39).
+ currentPath='/'+parts.join('/');
  const cq=new URLSearchParams(url.searchParams);cq.delete('path');currentQuery=cq.toString();
  let out;
  try{
-  if(parts[0]==='analysis'){
+  // Round 24 validation (see ALL_FILTERS note): reject what would
+  // otherwise silently mislead, before any route renders.
+  const listTable=parts.length===1&&Object.hasOwn(TABLES,parts[0])?parts[0]:null;
+  // Combined post-offices/postcodes page: the primary table's filters
+  // rule (UI mirrors its API); the second list is filtered by whichever
+  // of them it also supports.
+  const supported=listTable?new Set(TABLES[listTable].filters):new Set();
+  const rangeSupported=listTable?new Set(rangeParams(listTable)):new Set();
+  const badFilter=Object.keys(q).find(k=>((ALL_FILTERS.has(k)||ALL_RANGE_PARAMS.has(k))&&!supported.has(k)&&!rangeSupported.has(k))
+    ||['id','limit','offset'].includes(k));
+  const badRange=listTable?validateRanges(listTable,q):null;
+  const emptyFilter=listTable&&[...supported].find(f=>q[f]==='');
+  const badSort=parts[0]!=='analysis'&&Object.keys(q).find(k=>
+    ((k==='sort'||k==='tsort'||k.startsWith('sort_'))&&!SORT_KEYS.has(q[k]))
+    ||((k==='order'||k==='torder'||k.startsWith('order_'))&&!['asc','desc'].includes(q[k])));
+  if(req.method!=='GET'&&req.method!=='HEAD')
+    out=errorPage(405,'পদ্ধতি চলবে না','Method not allowed',
+      'এই পৃষ্ঠা শুধু পড়ার জন্য।','This page is read-only.',listTable);
+  else if((q.q||'').length>200)
+    out=errorPage(400,'খোঁজার লেখা বড়','Search text too long',
+      'খোঁজার লেখা ২০০ অক্ষরের বেশি হতে পারবে না।',
+      'Search text must be at most 200 characters.',listTable);
+  else if(badFilter)
+    out=errorPage(400,'ভুল ফিল্টার','Unknown filter',
+      `“${badFilter}” ফিল্টার এই তালিকায় চলবে না। সমর্থিত ফিল্টার JSON API-তে দেখুন।`,
+      `The “${badFilter}” filter does not apply to this list. See the JSON API for supported filters.`,listTable);
+  else if(badRange)
+    out=errorPage(400,'ভুল পরিসর','Invalid range',
+      'সংখ্যার পরিসর ঠিক নয়: মান সংখ্যা হতে হবে এবং সর্বনিম্ন সর্বোচ্চের বেশি হতে পারবে না।',
+      'Invalid numeric range: values must be numbers and min must not exceed max.',listTable);
+  else if(emptyFilter)
+    out=errorPage(400,'ফাঁকা ফিল্টার','Empty filter',
+      `“${emptyFilter}” ফিল্টারের মান ফাঁকা রাখা যাবে না।`,
+      `The “${emptyFilter}” filter must not be empty.`,listTable);
+  else if(badSort)
+    out=errorPage(400,'ভুল সাজানো','Unknown sort',
+      `“${badSort}” দিয়ে এভাবে সাজানো যাবে না।`,
+      `Cannot sort by “${badSort}” that way.`,listTable);
+  else if(parts[0]==='analysis'&&parts.length===1){
     out=render({title:L('বিশ্লেষণ — Bangladesh Geo','Analysis — Bangladesh Geo'),
       description:L('বাংলাদেশের বিভাগ ও জেলার তুলনামূলক বিশ্লেষণ: জনসংখ্যা, গ্রাম, ইউনিয়ন, নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস ও বিশ্ববিদ্যালয়।',
         'Comparative analysis of the divisions and districts of Bangladesh: population, villages, unions, rivers, haors, tourist places, post offices and universities.'),
       canonical:SITE+'/analysis',tab:'analysis',
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L('বিশ্লেষণ','Analysis'),url:SITE+'/analysis',inLanguage:currentLang}},
       analysisHtml(q));
-  }else if(TRUST_PAGES[parts[0]]&&parts.length===1){
+  }else if(Object.hasOwn(TRUST_PAGES,parts[0])&&parts.length===1){
     const p=TRUST_PAGES[parts[0]];
     out=render({title:L(p.bn+' — Bangladesh Geo',p.en+' — Bangladesh Geo'),
       description:L(p.descBn,p.descEn),
       canonical:SITE+'/'+parts[0],tab:null,
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L(p.bn,p.en),url:SITE+'/'+parts[0],inLanguage:currentLang}},
       trustPageHtml(parts[0]));
-  }else if(parts[0]==='sources'){
+  }else if(parts[0]==='sources'&&parts.length===1){
     out=render({title:L('তথ্যসূত্র — Bangladesh Geo','Sources — Bangladesh Geo'),
       description:L('Bangladesh Geo-র প্রতিটি তালিকার তথ্যসূত্র: গ্রাম, ইউনিয়ন, থানা, নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস, বিশ্ববিদ্যালয় — সরকারি সূত্র আগে, সহায়ক সূত্র আলাদা করে বলা।',
         'Sources for every Bangladesh Geo list: villages, unions, thanas, rivers, haors, tourist places, post offices, universities — government sources first, supporting sources labelled.'),
       canonical:SITE+'/sources',tab:null,
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L('তথ্যসূত্র','Sources'),url:SITE+'/sources',inLanguage:currentLang}},
       sourcesPageHtml());
-  }else if(parts[0]==='search'){
+  }else if(parts[0]==='search'&&parts.length===1){
     const term=(q.q||'').trim();
-    let body=`<section class="seo-prerender"><h2>${L('খোঁজা হয়েছে','Searched')}${term?' “'+esc(term)+'”':''}</h2>`
+    let body=`<section class="seo-prerender"><h2>${L('খোঁজা হয়েছে','Results for')}${term?' “'+esc(term)+'”':''}</h2>`
       +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('সব টেবিলে খুঁজুন…','Search all tables…'));
+    if(!term){
+      body+=`<p>${L('খুঁজতে উপরে গ্রাম, নদী, ভ্রমণের জায়গা বা পোস্ট অফিসের নাম লিখুন।','Type a village, river, tourist place or post office name above to search.')}</p>`;
+    }
     if(term){
       const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
-      const nt=norm(term),ft=foldTerm(nt);const scored=[];
+      const nt=norm(term),ft=/[\p{L}\p{N}]/u.test(nt)?foldTerm(nt):null;const scored=[];
+      const wordQ=/[\p{L}\p{N}]/u.test(nt);
       for(const [table,cfg] of Object.entries(TABLES)){
         for(const row of load(cfg.file)){
           const entry=normEntry(row);
+          if(!wordQ)break;
           if(!nt.includes('\n')&&!entry.joined.includes(nt)&&!(ft&&entry.fjoined.includes(ft)))continue;
           let best=null;
           for(let i=0;i<SEARCH_FIELDS.length;i++){
             const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v)continue;
             const name=(f==='name_bn'||f==='name_en');
-            if(v.includes(nt)){
-              const sc=v===nt?0:v.startsWith(nt)?(name?1:3):(name?2:4);
+            if(CODE_FIELDS.has(f)){
+              if(v===nt)best=0;
+              else if(ft&&entry.fvals[i]===ft&&(best===null||5<best))best=5;
+            }else if(CATEGORY_FIELDS.has(f)){
+              if(v.split('\n').includes(nt)){if(best===null||3<best)best=3;}
+              else if(ft&&entry.fvals[i].split('\n').includes(ft)&&(best===null||8<best))best=8;
+            }else if(v.includes(nt)){
+              const sc=v===nt?(name?0:3):v.startsWith(nt)?(name?1:3):(name?2:4); // round57: exact non-name must not tie exact name
               if(best===null||sc<best)best=sc;
-            }else if(ft&&entry.fvals[i].includes(ft)){
+            }else if(ft&&(f==='ward'?wardFold(entry.fvals[i],ft):entry.fvals[i].includes(ft))){
               const fv=entry.fvals[i];
-              const sc=(fv===ft?0:fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+              const sc=(fv===ft?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
               if(best===null||sc<best)best=sc;
             }
           }
@@ -1241,42 +1804,43 @@ module.exports=async(req,res)=>{
             len:Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999)});
         }
       }
-      scored.sort((a,b)=>a.s-b.s||a.len-b.len);
+      scored.sort((a,b)=>boostScore(a.s,a.table,nt)-boostScore(b.s,b.table,nt)||tableRank(a.table)-tableRank(b.table)||a.len-b.len);
       const groups={};for(const x of scored)(groups[x.table]=groups[x.table]||[]).push(x.row);
       const sortParams={q:term,...(isEn()?{lang:'en'}:{}),...(q.perPage?{perPage:q.perPage}:{})};
       for(const t of Object.keys(groups)){
         if(q['page_'+t])sortParams['page_'+t]=q['page_'+t];
         if(sortState(q,'sort_'+t,'order_'+t).sort){sortParams['sort_'+t]=q['sort_'+t];sortParams['order_'+t]=sortState(q,'sort_'+t,'order_'+t).order;}
       }
-      body+=isEn()?`<p class="meta">Total <strong>${bnNum(scored.length)}</strong> results</p>`
+      body+=isEn()?`<p class="meta">Total <strong>${bnNum(scored.length)}</strong> ${scored.length===1?'result':'results'}</p>`
         :`<p class="meta">মোট <strong>${bnNum(scored.length)}টি</strong> ফলাফল</p>`;
+      if(!scored.length)body+=`<p>${L('কিছু পাওয়া যায়নি। বানান বদলে আবার খুঁজুন।','Nothing found. Try a different spelling.')}</p>`;
       for(const [table,rows] of Object.entries(groups)){
         const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
         body+=TR('search-'+table)+`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`
           +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table})+TRE;
       }
-      body+=`<p>${esc(sourceLine('villages'))}</p>`;
+      body+=`<p>${L('তথ্যসূত্র: প্রতিটি তালিকার সূত্র তথ্যসূত্র পেজে দেওয়া আছে।','Source: each list’s source is named on the Sources page.')}</p>`;
     }
     body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
     out=render({title:L(`খুঁজুন: ${term} — Bangladesh Geo`,`Search: ${term} — Bangladesh Geo`),
       description:L(`বাংলাদেশের গ্রাম, নদী, ভ্রমণের জায়গা, পোস্ট অফিস, বিশ্ববিদ্যালয়সহ সব তালিকায় খুঁজুন।`,
         `Search all Bangladesh Geo lists: villages, rivers, tourist places, post offices, universities and more.`),
       canonical:SITE+'/search',noindex:true,tab:null},body);
-  }else if(TABLES[parts[0]]&&parts.length===1){
+  }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
     let rows=load(cfg.file);
-    for(const f of ['division_id','district_id','upazila_id','union_id','thana_id','postcode_id','city_corporation_id','municipality_id','postcode'])
-      if(q[f]!==undefined)rows=rows.filter(r=>String(r[f])===String(q[f]));
+    for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f]);
+    rows=applyRanges(table,rows,q);
     rows=qFilter(rows,q.q);
     rows=sortRows(table,rows,q);
     const total=rows.length;
-    const parentHint=['division_id','district_id','upazila_id','union_id'].filter(f=>q[f])
-      .map(f=>{const t={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions'}[f];
-        const r=byId(t,q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');
-    const parentField=['union_id','upazila_id','district_id','division_id','city_corporation_id','municipality_id']
-      .find(f=>q[f]);
-    const parentTable=parentField?{union_id:'unions',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',city_corporation_id:'city-corporations',municipality_id:'municipalities'}[parentField]:null;
+    const PARENT_TABLE={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',city_corporation_id:'city-corporations',municipality_id:'municipalities',village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',special_unit_id:'special-units'};
+    const parentHint=Object.keys(PARENT_TABLE).filter(f=>cfg.filters.includes(f)&&q[f])
+      .map(f=>{const r=byId(PARENT_TABLE[f],q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');
+    const parentField=['village_id','city_area_id','municipality_area_id','union_id','thana_id','special_unit_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id']
+      .find(f=>cfg.filters.includes(f)&&q[f]);
+    const parentTable=parentField?PARENT_TABLE[parentField]:null;
     const parentRow=parentField?byId(parentTable,q[parentField]):null;
     const sentence=listSentence(table,total,parentRow);
     const title=isEn()
@@ -1286,7 +1850,7 @@ module.exports=async(req,res)=>{
       ?`${sentence.replace(/:$/,'')}. The list with Bengali and English names and sources is given here.`
       :`${sentence.replace(/:$/,'')}। বাংলা ও ইংরেজি নামসহ তালিকা ও তথ্যসূত্র এখানে দেওয়া আছে।`;
     const pg=pageInfo(q,total);
-    const filterParams={};for(const f of ['division_id','district_id','upazila_id','union_id','thana_id','postcode_id','city_corporation_id','municipality_id','postcode'])if(q[f]!==undefined)filterParams[f]=q[f];
+    const filterParams={};for(const f of [...cfg.filters,...rangeParams(table)])if(q[f]!==undefined)filterParams[f]=q[f];
     const sortParams=sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{};
     const canonParams=new URLSearchParams({...filterParams,...sortParams});
     if(pg.page>1)canonParams.set('page',pg.page);
@@ -1305,8 +1869,8 @@ module.exports=async(req,res)=>{
     let combinedHtml='',combinedState={};
     if(combined){
       let rows2=load(TABLES[combined].file);
-      for(const f of Object.keys(filterParams))
-        if(rows2.some(r=>f in r))rows2=rows2.filter(r=>String(r[f])===String(q[f]));
+      for(const f of TABLES[combined].filters)
+        if(q[f]!==undefined)rows2=applyFilter(rows2,f,q[f]);
       rows2=qFilter(rows2,q.q);
       const st2=sortState(q,'sort_'+combined,'order_'+combined);
       rows2=sortRows(combined,rows2,{sort:q['sort_'+combined],order:q['order_'+combined]});
@@ -1327,7 +1891,7 @@ module.exports=async(req,res)=>{
     }
     const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
       :(isEn()?cfg.pluralEn:cfg.pluralBn);
-    out=render({title:combined?`${heading} — Bangladesh Geo`:title,description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
+    out=render({title:(combined?`${heading} — Bangladesh Geo`:title)+(pg.page>1?L(` — পৃষ্ঠা ${bnNum(pg.page)}`,` — Page ${pg.page}`):''),description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),jsonld,tab:TABLE_TAB[table]},
       `<section class="seo-prerender"><h2>${esc(heading)}</h2>`
       +pageSearchHtml('/'+table,{...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})},q.q,
         combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
@@ -1340,13 +1904,11 @@ module.exports=async(req,res)=>{
       +`<p>${esc(sourceLine(table))}</p>`
       +(combined?`<p>${esc(sourceLine(combined))}</p>`:'')
       +`<p><a href="/api/${table}">JSON API</a>${combined?` · <a href="/api/${combined}">JSON API (${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)})</a>`:''}</p></section>`);
-  }else if(TABLES[parts[0]]&&parts.length===2){
+  }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
-      out=render({title:L('পাওয়া যায়নি — Bangladesh Geo','Not found — Bangladesh Geo'),
-        description:L('এই তথ্যটি পাওয়া যায়নি।','This data was not found.'),
-        canonical:SITE+'/'+table,noindex:true,tab:TABLE_TAB[table]},
-        `<section class="seo-prerender"><h2>${L('পাওয়া যায়নি','Not found')}</h2><p><a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`,404);
+      out=errorPage(404,'পাওয়া যায়নি','Not found',
+        'এই তথ্য পাওয়া যায়নি।','This record was not found.',table);
     }else{
       const chain=parents(table,row);
       const chainBn=chain.map(p=>nm(p.row)).filter(Boolean).join(', ');
@@ -1362,32 +1924,40 @@ module.exports=async(req,res)=>{
          ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:`${SITE}/${p.table}/${p.row.id}`}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
       ]};
-      // Every list that sits under this parent (direct foreign key):
-      // child table first, then the rest — districts, upazilas, unions,
-      // villages, city corporations/areas, municipalities/areas, thanas,
-      // postcodes, killing fields and mass graves, special units, tourist places.
+      // Every list that sits under this parent: child table first, then
+      // the rest. Round 42: RELATED mirrors the API parent filters
+      // exactly (every table whose API accepts this fk), and rows are
+      // matched with matchesParent — the same derived-chain rule as
+      // /api/<table>?<fk>= — so detail counts equal API filter counts.
+      // Before, division/district/upazila pages hid unions/villages/
+      // city-areas/municipality-areas/special-units, city-corporation
+      // and municipality pages hid most of their lists, and direct-fk
+      // matching undercounted derived rows (e.g. post offices under an
+      // upazila via their thana). Dead entries with no such filter or
+      // field (union/village/city-area -> postcodes/post-offices,
+      // thana -> postcodes) are gone.
       let relatedHtml='';const extraCounts=[];
       const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id','city-areas':'city_area_id','municipality-areas':'municipality_area_id'};
       const fk=FK[table];
       const RELATED={
-        division_id:['districts','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
-        district_id:['upazilas','city-corporations','municipalities','thanas','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
-        upazila_id:['unions','municipalities','thanas','postcodes','post-offices','mass-graves','special-units','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
-        union_id:['villages','mass-graves','tourist-places','universities','railway-stations','airports','ports','post-offices','postcodes'],
-        village_id:['mass-graves','tourist-places','universities','railway-stations','post-offices','postcodes'],
-        city_area_id:['tourist-places','mass-graves','universities','railway-stations','airports','post-offices','postcodes'],
-        thana_id:['tourist-places','post-offices','mass-graves','universities','railway-stations','airports','ports','postcodes'],
+        division_id:['districts','upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
+        district_id:['upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
+        upazila_id:['unions','villages','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities'],
+        union_id:['villages','mass-graves','tourist-places','universities','railway-stations','airports','ports'],
+        village_id:['mass-graves','tourist-places','universities','railway-stations','airports','ports'],
+        city_area_id:['tourist-places','mass-graves','universities','railway-stations','airports','ports'],
+        thana_id:['tourist-places','post-offices','mass-graves','universities','railway-stations','airports','ports'],
         postcode_id:['post-offices'],
-        city_corporation_id:['city-areas','thanas','mass-graves'],
-        municipality_id:['municipality-areas','mass-graves'],
-        municipality_area_id:['mass-graves'],
+        city_corporation_id:['city-areas','thanas','post-offices','mass-graves','tourist-places','railway-stations','airports','ports','universities'],
+        municipality_id:['municipality-areas','mass-graves','tourist-places','railway-stations','airports','ports','universities'],
+        municipality_area_id:['mass-graves','tourist-places','railway-stations','airports','ports','universities'],
         special_unit_id:['villages'],
       };
       const ch=CHILDREN[table];
       let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
       if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
       const relData=relTables
-        .map(t=>[t,load(TABLES[t].file).filter(r=>r[fk]===row.id||(Array.isArray(r[fk+'s'])&&r[fk+'s'].includes(row.id)))])
+        .map(t=>[t,load(TABLES[t].file).filter(r=>matchesParent(r,fk,row.id))])
         .filter(([,rows])=>rows.length);
       // Rivers are parents of their distributaries (parent_river_id):
       // reverse list শাখা নদীসমূহ, like every other parent-child relation.
@@ -1401,7 +1971,7 @@ module.exports=async(req,res)=>{
         if(riverPorts.length)relData.push(['ports',riverPorts]);
       }
       for(const [t,rows] of relData)
-        extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদী','Distributaries')
+        extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদীসমূহ','Distributaries')
           :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),rows.length]);
       // Each related table paginates/sorts independently; child keeps the
       // plain ?page=&sort= names, tourist its touristPage/tsort names.
@@ -1445,11 +2015,14 @@ module.exports=async(req,res)=>{
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
       out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld,tab:TABLE_TAB[table]},prerender);
     }
+  }else if(parts.length){
+    out=errorPage(404,'পাওয়া যায়নি','Not found',
+      'এই পৃষ্ঠাটি পাওয়া যায়নি।','This page was not found.',null);
   }else{
     out=render({title:L('বাংলাদেশ জিও — Bangladesh Geo | গ্রাম, নদী, ভ্রমণের জায়গাসহ বাংলাদেশের উন্মুক্ত তথ্য',
         'Bangladesh Geo — বাংলাদেশ জিও | Open data on Bangladesh: villages, rivers, tourist places and more'),
-      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,৩৪০ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭১ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
-        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,340 tourist places, 9,788 post offices, 571 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
+      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭১ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
+        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,248 tourist places, 9,788 post offices, 571 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
       canonical:SITE+'/'},
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>`
       +pageSearchHtml('/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})},q.q,L('এই তালিকায় খুঁজুন…','Search this list…'))
@@ -1459,9 +2032,9 @@ module.exports=async(req,res)=>{
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
-   out={html:getTemplate(),status:200};
+   out={html:getTemplate(),status:200,noCache:true};
  }
- if(q.fragment==='table'){
+ if(q.fragment==='table'&&out.status===200){
    const name=(q.region||'').replace(/[^a-z-]/g,'');
    const re=name?new RegExp('<!--table-region-start:'+name+'-->([\\s\\S]*?)<!--table-region-end-->')
                 :/<!--table-region-start:[a-z-]+-->([\s\S]*?)<!--table-region-end-->/;
@@ -1470,7 +2043,10 @@ module.exports=async(req,res)=>{
  }
  const etag='"'+crypto.createHash('sha1').update(out.html).digest('base64url')+'"';
  res.setHeader('Content-Type','text/html; charset=utf-8');
- res.setHeader('Cache-Control','public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+ // 404/fragment-miss/error-fallback must not be CDN-cached (round 9).
+ res.setHeader('Cache-Control',(out.status===200&&!out.noCache)
+   ?'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800'
+   :'no-store');
  res.setHeader('ETag',etag);
  if(req.headers['if-none-match']===etag){res.statusCode=304;return res.end();}
  res.statusCode=out.status;res.end(out.html);

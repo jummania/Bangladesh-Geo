@@ -1,14 +1,15 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for the administrative geography of Bangladesh: divisions, districts, upazilas, unions, villages, city corporations, municipalities, police stations (thanas), postcodes and 1971 mass graves.
+Open dataset, REST API and website for the administrative geography of Bangladesh: divisions, districts, upazilas, unions, villages, city corporations, municipalities, police stations (thanas), postcodes, 1971 mass graves, rivers and other nature lists, transport and universities.
 
-[![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://bangladesh-divisions-districts-and.vercel.app/)
-[![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://bangladesh-divisions-districts-and.vercel.app/api)
-[![License](https://img.shields.io/badge/license-Apache%202.0-555555?style=flat-square)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information?style=flat-square)](https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/stargazers)
+[![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
+[![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
+[![Code license](https://img.shields.io/badge/code-Apache%202.0-555555?style=flat-square)](LICENSE)
+[![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-555555?style=flat-square)](LICENSE-DATA)
+[![GitHub stars](https://img.shields.io/github/stars/jummania/Bangladesh-Geo?style=flat-square)](https://github.com/jummania/Bangladesh-Geo/stargazers)
 
-**Website:** https://bangladesh-divisions-districts-and.vercel.app/  
-**API base URL:** `https://bangladesh-divisions-districts-and.vercel.app/api`
+**Website:** https://geo.jummania.com/  
+**API base URL:** `https://geo.jummania.com/api`
 
 | 90,049 villages | BBS Census 2022 | Bilingual dataset | Relational structure |
 |---|---|---|---|
@@ -16,7 +17,7 @@ Open dataset, REST API and website for the administrative geography of Banglades
 
 ## Overview
 
-Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village, together with the urban and service geographies that sit alongside it: city corporations and their areas, municipalities and their areas, thanas, postcodes and documented 1971 mass graves (বধ্যভূমি / গণকবর).
+Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village, together with the urban and service geographies that sit alongside it: city corporations and their areas, municipalities and their areas, thanas, postcodes, documented 1971 mass graves (বধ্যভূমি / গণকবর), tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports and universities.
 
 The same data is published in three forms: downloadable JSON, CSV and SQL files in this repository; a free REST API with no key required; and a browsable website for searching and exploring the hierarchy in Bengali or English.
 
@@ -31,21 +32,37 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 
 ## Dataset structure
 
-| Table                | বাংলা             |   Rows | Parent                      |
-|----------------------|----------------|-------:|-----------------------------|
-| `divisions`          | বিভাগ            |      8 | —                           |
-| `districts`          | জেলা             |     64 | division                    |
-| `upazilas`           | উপজেলা           |    503 | district                    |
-| `unions`             | ইউনিয়ন          |  4,582 | upazila                     |
-| `villages`           | গ্রাম             | 90,049 | union                       |
-| `city_corporations`  | সিটি কর্পোরেশন       |     12 | district, division          |
-| `city_areas`         | সিটি এলাকা         |  4,307 | city corporation            |
-| `municipalities`     | পৌরসভা           |    327 | district, upazila           |
-| `municipality_areas` | পৌর এলাকা         | 10,846 | municipality                |
-| `thanas`             | থানা             |    638 | district, upazila           |
-| `postcodes`          | পোস্টকোড           |  1,349 | division, district, upazila |
-| `mass_graves`        | গণকবর          |  2,768 | district, upazila, village  |
-| `special_units`      | সেনানিবাস, সংরক্ষিত বন |     12 | district                    |
+| Table | বাংলা | Rows | Parent |
+|---|---|---:|---|
+| `divisions` | বিভাগ | 8 | — |
+| `districts` | জেলা | 64 | division |
+| `upazilas` | উপজেলা | 503 | district |
+| `unions` | ইউনিয়ন | 4,582 | upazila |
+| `villages` | গ্রাম | 90,049 | union |
+| `city_corporations` | সিটি কর্পোরেশন | 13 | district, division |
+| `city_areas` | সিটি এলাকা | 4,517 | city corporation |
+| `municipalities` | পৌরসভা | 325 | district, upazila |
+| `municipality_areas` | পৌর এলাকা | 10,636 | municipality |
+| `thanas` | থানা | 639 | district, upazila |
+| `postcodes` | পোস্টকোড | 1,404 | division, district, upazila |
+| `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 | district, upazila, village |
+| `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
+| `post_offices` | পোস্ট অফিস | 9,788 | thana, postcode |
+| `tourist_places` | ভ্রমণের জায়গা | 2,248 | smallest evidenced parent |
+| `rivers` | নদী | 1,415 | parent river, flowing districts/upazilas |
+| `haors` | হাওর | 313 | flowing upazilas |
+| `bils` | বিল | 2,844 | flowing upazilas |
+| `islands` | দ্বীপ | 108 | district, upazila |
+| `chars` | চর | 81 | district, upazila |
+| `hills` | পাহাড় | 35 | district, upazila |
+| `waterfalls` | ঝরনা | 40 | district, upazila |
+| `forests` | বন ও জাতীয় উদ্যান | 53 | district, upazila |
+| `railway_stations` | রেলস্টেশন | 571 | smallest evidenced parent |
+| `airports` | বিমানবন্দর | 15 | smallest evidenced parent |
+| `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
+| `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent |
+
+Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 
 Files are organised as follows:
 
@@ -53,7 +70,7 @@ Files are organised as follows:
 |---|---|---|
 | JSON | [`data/json/`](data/json/), one file per table | Applications, websites, APIs |
 | CSV | [`data/csv/`](data/csv/), one file per table | Spreadsheets and data analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import, with foreign keys |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import (64 tables, primary keys and parent indexes; relations by id columns) |
 | API and website | [`api-server/`](api-server/) | Source of the deployed API and UI |
 
 ### Schema
@@ -63,27 +80,51 @@ Field names are consistent across tables. Typical fields:
 | Field | Meaning |
 |---|---|
 | `id` | Primary key, sequential within the table |
-| `division_id`, `district_id`, `upazila_id`, `union_id`, … | Parent reference, `null` only where no parent could be verified |
-| `name_en`, `name_bn` | English and Bengali names |
-| `formed_year` | Year the unit was formed, where reliably documented |
+| `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `upazila_id`, `city_corporation_id`, `district_id`, `division_id`, … | Parent reference, smallest parent first, `null` only where no parent could be verified |
+| `name_bn`, `name_en` | Bengali and English names |
+| `formed_year` | Year the unit was formed, where reliably documented (villages and unions carry no `formed_year`; municipalities: 12 government-verified so far, the rest `null`) |
 | `bbs_code` | Official BBS / geocode identifier, where assigned |
 | `latitude`, `longitude` | Coordinates in decimal degrees |
 | `households`, `population` | Census 2022 counts |
 | `population_male`, `population_female`, `population_hijra` | Census 2022 population breakdown |
 
-Table-specific fields (for example `ward`, `thana_en`, `mauza_en`, `postcode`, `subdomain`) are documented by the data itself and returned unchanged by the API.
+Field order is the same everywhere (JSON, CSV, SQL and API): `id`
+first, then parent ids smallest-to-largest (for example a village's
+`union_id` before its derived `upazila_id`/`district_id`/`division_id`),
+then `name_bn`, `name_en` and the remaining fields. Junction tables
+are `id`, entity id, parent id.
+
+Table-specific fields (for example `ward`, `thana_en`, `mauza_en`, `postcode`, `subdomain`) are documented by the data itself.
+
+Parent-derivable values are not stored in the JSON/CSV/SQL files: a row
+keeps its smallest evidenced parent (and many-to-many relations live in
+the junction tables), so `division_id` is derived from `district_id`,
+`district_id` of municipalities/thanas from their upazila or city
+corporation, the `division_ids`/`district_ids`/`upazila_ids` arrays
+from the junction tables, a post office's `postcode` from its
+`postcode_id`, and a port's `type_bn`/`type_en` from its `type`. The
+API still returns these derived fields, and parent filters accept them
+as before; only the stored files are minimal. Where no smaller parent
+is evidenced (for example a mass grave known only by district), that
+ancestor id is stored — it is the only location information.
 
 ## API reference
 
-Base URL: `https://bangladesh-divisions-districts-and.vercel.app/api`
+Base URL: `https://geo.jummania.com/api`
 
 No authentication is required and CORS is open. List responses use a consistent envelope:
 
 ```json
-{ "data": [], "count": 0, "total": 0, "limit": 100, "offset": 0 }
+{ "data": [], "pagination": { "currentPage": 1, "perPage": 10, "total": 0, "totalPages": 0 } }
 ```
 
-All list endpoints accept `limit` and `offset` for pagination.
+All list endpoints accept `page` and `perPage` (5–100, default 10) for pagination; legacy `limit`/`offset` are also accepted.
+
+URLs are canonical and stable: ids are never reused or renumbered, and
+non-canonical forms (different case, trailing slash, underscore slug,
+leading-zero id, or the id of a duplicate row merged into another)
+answer `301` to the canonical `/<table>/<id>` (UI) or
+`/api/<table>/<id>` (API) URL.
 
 | Endpoint | Description |
 |---|---|
@@ -92,44 +133,79 @@ All list endpoints accept `limit` and `offset` for pagination.
 | `GET /api/districts?division_id=` | Districts, optionally within a division |
 | `GET /api/upazilas?district_id=` | Upazilas, optionally within a district |
 | `GET /api/unions?upazila_id=` | Unions, optionally within an upazila |
-| `GET /api/villages?union_id=` | Villages with census population, optionally within a union |
+| `GET /api/villages?union_id=` | Villages with census population, optionally within a union (also `upazila_id`, `district_id`, `division_id`, resolved through the parent chain) |
 | `GET /api/city-corporations` | City corporations |
 | `GET /api/city-areas?city_corporation_id=` | City corporation areas and wards |
 | `GET /api/municipalities?district_id=` | Municipalities |
 | `GET /api/municipality-areas?municipality_id=` | Municipality areas and wards |
 | `GET /api/thanas?district_id=` | Police stations (thanas) |
-| `GET /api/postcodes?postcode=` | Post offices and postcodes |
+| `GET /api/postcodes?postcode=` | Postcodes |
 | `GET /api/mass-graves?district_id=` | Documented 1971 mass graves |
 | `GET /api/special-units` | Cantonments and reserved forests |
+| `GET /api/post-offices?district_id=` | Post offices |
+| `GET /api/tourist-places?district_id=` | Tourist places |
+| `GET /api/rivers?district_ids=` | Rivers (also `haors`, `bils`, `islands`, `chars`, `hills`, `waterfalls`, `forests`) |
+| `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`, `universities`) |
+| `GET /api/river-districts?river_id=` | Junction tables: `<entity>-divisions/districts/upazilas` and `port-rivers` |
+| `GET /api/analysis` | Aggregate analysis |
 | `GET /api/<table>/<id>` | A single row by id |
 | `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
+
+Parent filters follow the parent chain: a table that stores only its
+smallest parent still accepts the larger ones — for example
+`/api/villages?district_id=` resolves village → union → upazila →
+district, `/api/unions?division_id=` and `/api/city-areas?district_id=`
+likewise, and singular `district_id` on many-to-many tables (rivers,
+haors, …) matches their `district_ids` list. The same filters work on
+the UI list URLs (e.g. `/villages?upazila_id=`).
+
+Tables with a type/status also accept it as a filter — `type` (e.g.
+`/api/universities?type=public`, `/api/forests?type=national_park`,
+`/api/mass-graves?type=mass_grave`), `status` (`/api/ports?status=
+operational`, `/api/islands?status=vanished`), `type_bn` on thanas and
+`status_bn` on railway stations. The value may be the raw code, its
+Bengali label or its English label (`type=public`, `type=সরকারি` and
+`type=Public` are the same filter); matching is exact-label, never
+substring, so `সরকারি` does not pull in `বেসরকারি`.
+
+Numeric fields also accept inclusive range filters — `min_<field>` and
+`max_<field>`: `population` and `households` on the administrative
+tables (derived totals where the row stores none), `formed_year`,
+`established_year`, `opened_year`, `length_km` (rivers), `area_ha`,
+`height_m`, `elevation_m` and `train_count` where the table carries the
+field. For example `/api/villages?min_population=10000`,
+`/api/districts?min_formed_year=1800&max_formed_year=1900` and
+`/api/rivers?min_length_km=100`. Rows with no value never match a
+range; Bengali digits are accepted. An inapplicable, non-numeric or
+inverted (`min` greater than `max`) range answers `400`, and the same
+parameters work on the UI list URLs.
 
 ## API examples
 
 Districts of a division:
 
 ```bash
-curl "https://bangladesh-divisions-districts-and.vercel.app/api/districts?division_id=1"
+curl "https://geo.jummania.com/api/districts?division_id=1"
 ```
 
 Villages of a union, paginated:
 
 ```bash
-curl "https://bangladesh-divisions-districts-and.vercel.app/api/villages?union_id=2969&limit=100&offset=0"
+curl "https://geo.jummania.com/api/villages?union_id=2969&limit=100&offset=0"
 ```
 
 Search in Bengali or English:
 
 ```bash
-curl "https://bangladesh-divisions-districts-and.vercel.app/api/search?q=গুলশান"
-curl "https://bangladesh-divisions-districts-and.vercel.app/api/search?q=gulshan"
+curl "https://geo.jummania.com/api/search?q=গুলশান"
+curl "https://geo.jummania.com/api/search?q=gulshan"
 ```
 
 JavaScript:
 
 ```js
 const response = await fetch(
-  "https://bangladesh-divisions-districts-and.vercel.app/api/search?q=তালশহর"
+  "https://geo.jummania.com/api/search?q=তালশহর"
 );
 const { data, total } = await response.json();
 ```
@@ -139,7 +215,7 @@ PHP:
 ```php
 <?php
 $json = file_get_contents(
-    "https://bangladesh-divisions-districts-and.vercel.app/api/postcodes?postcode=1000"
+    "https://geo.jummania.com/api/postcodes?postcode=1000"
 );
 $data = json_decode($json, true);
 ```
@@ -149,19 +225,16 @@ $data = json_decode($json, true);
 - Village, household and population figures reconcile exactly with the BBS Census 2022 district files: 90,049 union villages, 105,202 village and area rows in total, and a national population of 165,158,616.
 - Parent connections were checked against the census and GIS sources; same-name upazilas in different districts (for example Lohagara, Kaliganj, Daulatpur) were verified individually so that unions and villages sit under the correct district.
 - Bengali names come from the official BBS geocode list and verified local sources. Where no Bengali name could be confirmed, `name_bn` remains `null`; the same rule applies to unverified parents, coordinates and formed years.
-- Known limits are stated rather than hidden: the thana list currently holds 638 of the officially stated 654, metropolitan thanas and city post offices have no upazila parent, and a small number of village coordinates and BBS codes are not yet available.
+- Known limits are stated rather than hidden: the thana list currently holds 639 (a claimed total of 640 is unverified), and some places still have only a district-level parent, and a small number of village coordinates and BBS codes are not yet available.
 
 ## Roadmap
 
 - Fill remaining `name_bn` values from verified sources.
 - Complete the thana list to the official count, with upazila parents.
 - Add coordinates for the remaining villages and areas.
-- Move the API and website to a custom domain.
 - Publish versioned dataset releases with a changelog.
 
-Corrections are welcome, particularly with a source: please open
-an [issue](https://github.com/jummania/Bangladesh-Divisions-Districts-and-Upazilas-Information/issues)
-or a pull request.
+Corrections are welcome, particularly with a source: please open an [issue](https://github.com/jummania/Bangladesh-Geo/issues) or a pull request.
 
 ## Sources and attribution
 
@@ -170,16 +243,17 @@ or a pull request.
 | Villages, areas, households, population | Bangladesh Bureau of Statistics (BBS), Population and Housing Census 2022, district series |
 | Bengali names, geocodes | Bangladesh Bureau of Statistics (BBS), Geocode, 2017 |
 | Coordinates, boundary codes | GIS portal and ArcGIS services, gis.gov.bd |
-| Division, district, upazila and union structure | Government of Bangladesh administrative listings, compiled and maintained in this repository since 2024 |
-| Thanas | [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/বাংলাদেশের_থানার_তালিকা), Bengali Wikipedia |
-| Postcodes | [ifahimreza/bangladesh-geojson](https://github.com/ifahimreza/bangladesh-geojson) |
+| Division, district, upazila and union structure | Government of Bangladesh administrative portals (gov.bd) and BBS Census 2022 |
+| Thanas | NICAR approvals (government) for new thanas; base list from supporting source [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/বাংলাদেশের_থানার_তালিকা), Bengali Wikipedia — no published official complete list found |
+| Postcodes and post offices | Bangladesh Post Office (bdpost.gov.bd) and ekdak.com; approximate postcode coordinates from GeoNames (CC BY 4.0) |
 | Mass graves | Ministry of Liberation War Affairs, Government of Bangladesh; [Songramer Notebook](https://songramernotebook.com/killing-fields) |
+| Tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports, universities | Government sources first (Parjatan, official river list, Fisheries/DBHWD, WARPO, Forest Department, Bangladesh Railway, CAAB, BLPA/BIWTA, UGC), non-government sources labelled supporting — full per-dataset list in [docs/SOURCES.md](docs/SOURCES.md) and https://geo.jummania.com/sources |
 
-Original government data remains the property of its respective publishers. This project compiles, connects and republishes it in open formats with attribution.
+Original government data remains the property of its respective publishers. This project compiles, connects and republishes it in open formats with attribution. Description text taken from Wikipedia/Wikivoyage remains CC BY-SA 4.0, attributed to the respective Wikimedia contributors; approximate postcode coordinates from GeoNames are CC BY 4.0.
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE). You may use, share and build upon this dataset, including commercially, with attribution.
+Code is licensed under the [Apache License 2.0](LICENSE); data is licensed under [CC BY 4.0](LICENSE-DATA) with credit: "Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/".
 
 ---
 

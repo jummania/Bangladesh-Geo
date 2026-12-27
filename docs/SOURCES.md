@@ -4,7 +4,7 @@ How each Bangladesh Geo dataset was built and how to refresh it. Follow this fil
 
 Government source first: for country-wide lists the government source is the primary credit and update source wherever one exists; non-government sources are credited as supporting only, honestly. Where a government list exists but was not the base used, the update step names it as the future base.
 
-Licence: code Apache 2.0 (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`), credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/
+Licence: code Apache 2.0 (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`), credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames).
 
 Public summary: https://geo.jummania.com/sources (preview: /sources on preview-plain).
 
@@ -28,7 +28,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Link: [BBS Census 2022](https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220)
 - Link: [BBS Geocode](https://bbs.gov.bd/pages/static-pages/6922ded1933eb65569e1d95d)
 - Link: [gis.gov.bd](https://gis.gov.bd/geoportal-map)
-- Taken: English name, code, households, population (Excel); Bengali name (geocode PDF); lat/long (GIS)
+- Taken: English name, code, households, population (Excel); Bengali name (geocode PDF); lat/long (GIS). Villages/unions carry no `formed_year` field
 - Method: Excel is base list; Bengali names matched by parent; location from GIS centroid
 - Known limits: Some villages still lack Bengali name; geocode is 2017, some codes changed
 - Update step: Download new census Excel and geocode PDFs from BBS pages; all three are one official list, not independent corroboration
@@ -40,9 +40,9 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: BBS Census 2022 Excel + gazette (Bogura City Corporation 2026) (2022 / 2026)
 - সূত্র: BBS জনশুমারি ২০২২ Excel + গেজেট (বগুড়া সিটি কর্পোরেশন ২০২৬) (২০২২ / ২০২৬)
 - Link: [BBS Census 2022](https://bbs.gov.bd/pages/static-pages/6922e073933eb65569e27220)
-- Taken: Name, ward/area, households, population, location
+- Taken: Name, ward/area, households, population, location; municipality `formed_year` government-verified for 12 (gov.bd history pages / LGED reports), `null` for the rest — no single government year list exists
 - Method: From Excel matched by parent; new city corporation moved from municipality per gazette
-- Known limits: Mokamtola and Jaintapur municipalities (NICAR 2026) not yet added, ward data missing
+- Known limits: Mokamtola and Jaintapur municipalities (NICAR 2026) not yet added, ward data missing; municipality formed years need per-row gov.bd verification (town-committee year ≠ municipality year)
 - Update step: Check NICAR/gazette for new city corporations/municipalities; add when ward list found
 - হালনাগাদ: NICAR/গেজেটে নতুন সিটি কর্পোরেশন-পৌরসভা দেখা; এলাকা/ওয়ার্ডের তালিকা পেলে যোগ করা
 
@@ -52,9 +52,9 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: NICAR approvals for new thanas (government); base list supporting Bengali Wikipedia — no published official complete list found (2026). Future base: Ministry of Home Affairs / Bangladesh Police official thana list when found
 - সূত্র: NICAR অনুমোদন (সরকারি); মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া — সরকারি পূর্ণাঙ্গ তালিকা পাওয়া যায়নি (২০২৬)
 - Link: [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE)
-- Taken: Name, district, upazila (metro thanas have no upazila)
+- Taken: Name, district, upazila or city corporation (smallest parent)
 - Method: From list matched by parent; new thana verified from official approval
-- Known limits: Total disputed (639 vs claimed 640), unverified; metro thanas lack city corporation parent
+- Known limits: Total disputed (639 vs claimed 640), unverified; 99 metro thanas have a city corporation parent; 11 are outside a city corporation (8 upazila parent, 3 Khulna unresolved)
 - Update step: Compare Wikipedia list with NICAR approvals; add newly declared thanas
 - হালনাগাদ: উইকিপিডিয়া তালিকা ও NICAR অনুমোদন মিলিয়ে দেখা; নতুন থানা ঘোষণা হলে যোগ করা
 
@@ -66,7 +66,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Link: [bdpost.gov.bd](https://bdpost.gov.bd/pages/static-pages/6922e109933eb65569e29c2e), [ekdak.com](https://ekdak.com/thikana/postcode/), [GeoNames](https://www.geonames.org/), [GitHub repository](https://github.com/ifahimreza/bangladesh-geojson)
 - Taken: Postcode, post office name, district-upazila, approximate latitude/longitude from GeoNames postal codes (CC BY 4.0, https://www.geonames.org/ — credit required), validated against parent district/upazila centroid (<=25 km, Bangladesh bounds, known-wrong excluded); outliers stay null. Filled 1,128/1,404 on 2026-12-27; 186 outliers null, 90 new ekdak codes have no GeoNames point
 - Method: From list matched by parent; division errors corrected
-- Known limits: 59 of our codes absent in ekdak (3 confirmed on bdpost page), 90 ekdak 4-digit codes not in ours, ekdak anomalies 20001/20002; bdpost district pages old (e.g. Rangpur 2018); ekdak.com is the government digital service platform of Bangladesh Post Office (confirmed by Jumman 2026-12-27)
+- Known limits: updated to 1,404 per ekdak; 5502 Kulaghat kept from bdpost; 19 older codes still to verify on official pages; ekdak anomalies 20001/20002 excluded; bdpost district pages old (e.g. Rangpur 2018)
 - Update step: Diff bdpost.gov.bd district postcode pages + ekdak list; change/add codes only after official-page verification, per code
 - হালনাগাদ: bdpost.gov.bd জেলাওয়ারী পাতা ও ekdak তালিকা ধরে diff; সরকারি পাতায় যাচাই ছাড়া কোড বদল/যোগ নয়
 
@@ -84,7 +84,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Killing Fields & Mass Graves — বধ্যভূমি ও গণকবর
 
-- Tables / rows: `mass-graves` 3,030
+- Tables / rows: `mass-graves` 3,058
 - Source: Ministry of Liberation War Affairs list (PDF) — government primary; supporting Songramer Notebook (—)
 - সূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের তালিকা (PDF) — সরকারি মূল; সহায়ক সংগ্রামের নোটবুক (—)
 - Link: [সংগ্রামের নোটবুক](https://songramernotebook.com/killing-fields)
@@ -96,13 +96,13 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Tourist Places — ভ্রমণের জায়গা
 
-- Tables / rows: `tourist-places` 2,340
+- Tables / rows: `tourist-places` 2,248
 - Source: Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — government primary; supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24, TravelerBD (2026)
-- সূত্র: VromonGuide, প্রত্নতত্ত্ব অধিদপ্তর, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24, বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), TravelerBD (২০২৬)
-- Link: [vromonguide.com](https://vromonguide.com/)
+- সূত্র: বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), প্রত্নতত্ত্ব অধিদপ্তর, Beautiful Bangladesh (beautifulbangladesh.gov.bd) — সরকারি মূল; সহায়ক VromonGuide, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24, TravelerBD (২০২৬)
 - Link: [parjatan.gov.bd](https://parjatan.gov.bd/)
-- Link: [travelerbd.com](https://travelerbd.com/places)
 - Link: [beautifulbangladesh.gov.bd](https://beautifulbangladesh.gov.bd/)
+- Link: [vromonguide.com](https://vromonguide.com/)
+- Link: [travelerbd.com](https://travelerbd.com/places)
 - Taken: Name, description (Wikipedia preferred), smallest parent, location where verified
 - Method: All lists merged, duplicates removed; no row without a specific place
 - Known limits: Many parents still district-only; location not for all; duplicate candidates remain
@@ -112,8 +112,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 ## Rivers — নদী
 
 - Tables / rows: `rivers` 1,415
-- Source: Official List of Rivers of Bangladesh, 1 Boishakh 1432 (Ministries of Water Resources and Shipping, BWDB, National River Conservation Commission) + BWDB/CEGIS draft report April 2024 (1432 BS / 2024)
-- সূত্র: সরকারি "বাংলাদেশের নদ-নদীর তালিকা" ১লা বৈশাখ ১৪৩২ (পানি সম্পদ ও নৌপরিবহন মন্ত্রণালয়, BWDB, জাতীয় নদী রক্ষা কমিশন) + BWDB/CEGIS খসড়া প্রতিবেদন এপ্রিল ২০২৪ (১৪৩২ বঙ্গাব্দ / ২০২৪)
+- Source: Official List of Rivers of Bangladesh, 1 Boishakh 1432 (Ministries of Water Resources and Shipping, BWDB, National River Conservation Commission) + BWDB/CEGIS draft report April 2024 (1432 BS / 2024); supporting Social Bangla river pages for upazila fills, each verified against the official PDF (licence unstated)
+- সূত্র: সরকারি "বাংলাদেশের নদ-নদীর তালিকা" ১লা বৈশাখ ১৪৩২ (পানি সম্পদ ও নৌপরিবহন মন্ত্রণালয়, BWDB, জাতীয় নদী রক্ষা কমিশন) + BWDB/CEGIS খসড়া প্রতিবেদন এপ্রিল ২০২৪ (১৪৩২ বঙ্গাব্দ / ২০২৪); সহায়ক Social Bangla নদীর পাতা (উপজেলা পূরণে, সরকারি PDF দিয়ে যাচাই; licence বলা নেই)
 - Link: none verified in project reports — search the named source, verify, then add the URL here.
 - Taken: Name, length, source-mouth, flowing districts-upazilas, parent river
 - Method: Official PDF is base; Wikipedia supporting; mismatches checked visually
@@ -185,11 +185,11 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 ## Railway Stations — রেলস্টেশন
 
 - Tables / rows: `railway-stations` 571
-- Source: Bangladesh Railway app.rail.bd (train counts) and railway.gov.bd — government; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
-- সূত্র: বাংলা উইকিপিডিয়া রেলওয়ে স্টেশনের তালিকা + RailTrack BD + app.rail.bd (২০২৬)
-- Link: [RailTrack BD](https://railtrack.pickedbd.com/stations)
-- Link: [app.rail.bd](https://app.rail.bd/stations)
+- Source: Bangladesh Railway (railway.gov.bd) — government; train counts from supporting independent app.rail.bd; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
+- সূত্র: বাংলাদেশ রেলওয়ে (railway.gov.bd) — সরকারি; ট্রেন সংখ্যা সহায়ক স্বতন্ত্র app.rail.bd থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (২০২৬)
 - Link: [railway.gov.bd](https://railway.gov.bd/)
+- Link: [app.rail.bd](https://app.rail.bd/stations)
+- Link: [RailTrack BD](https://railtrack.pickedbd.com/stations)
 - Taken: Name, district-upazila, line, adjacent stations, opened year, train count
 - Method: Closed/proposed excluded; Bangladeshi missing from RailTrack added, Indian excluded
 - Known limits: No official complete list published; some locations/codes conflict
@@ -235,7 +235,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Relation (junction) tables — Relation (junction) তালিকা
 
-- Tables / rows: 36 junction tables (river/haor/bil/island/char/hill/waterfall/forest/port/airport/railway-station/university × division/district/upazila, plus `port_rivers`)
+- Tables / rows: 37 junction tables (river/haor/bil/island/char/hill/waterfall/forest/port/airport/railway-station/university × division/district/upazila, plus `port_rivers`)
 - Source: Derived from the main tables above — no separate source (—)
 - সূত্র: উপরের মূল তালিকা থেকেই তৈরি — আলাদা সূত্র নেই (—)
 - Link: none verified in project reports — search the named source, verify, then add the URL here.
