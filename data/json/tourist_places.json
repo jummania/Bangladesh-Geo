@@ -492,7 +492,7 @@
   "longitude": 91.8319444,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -918,7 +918,7 @@
   "longitude": 91.646895,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -1717,7 +1717,7 @@
   "longitude": 91.1794444,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -2654,7 +2654,7 @@
   "longitude": 92.4018,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -2993,7 +2993,7 @@
   "longitude": 92.1977168,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -6153,7 +6153,7 @@
   "longitude": 89.628335,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -6215,7 +6215,7 @@
   "district_id": 54,
   "upazila_id": 431,
   "thana_id": null,
-  "union_id": 3957,
+  "union_id": 3958,
   "name_bn": "ভিতরবন্দ জমিদার বাড়ি",
   "name_en": null,
   "parent_level": "village",
@@ -7268,7 +7268,7 @@
   "longitude": 90.39132,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -7458,7 +7458,7 @@
   "longitude": 90.4263889,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -7634,7 +7634,7 @@
   "longitude": 90.39132,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -7760,7 +7760,7 @@
   "longitude": 90.4020873,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -7785,7 +7785,7 @@
   "longitude": 90.41,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -8410,7 +8410,7 @@
   "longitude": 90.4128,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -11509,7 +11509,7 @@
   "longitude": 91.110876,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -13441,7 +13441,7 @@
   "id": 517,
   "division_id": 1,
   "district_id": 32,
-  "upazila_id": 219,
+  "upazila_id": 389,
   "thana_id": null,
   "union_id": 2577,
   "name_bn": "বুড়ির হাট জামে মসজিদ",
@@ -14087,7 +14087,7 @@
   "longitude": 89.26,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -15118,7 +15118,7 @@
   "longitude": 88.336178,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -17752,7 +17752,7 @@
   "district_id": 38,
   "upazila_id": 397,
   "thana_id": null,
-  "union_id": 2859,
+  "union_id": 2861,
   "name_bn": "ভোঁদড় দিয়ে মাছ শিকার",
   "name_en": null,
   "parent_level": "village",
@@ -19121,7 +19121,7 @@
   "longitude": 91.6369444,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -19364,7 +19364,7 @@
   "longitude": 91.8181,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -20596,7 +20596,7 @@
   "upazila_id": 320,
   "thana_id": null,
   "union_id": 4260,
-  "name_bn": "পাঁঁচগাও, নেত্রকোণা",
+  "name_bn": "পাঁচগাও, নেত্রকোণা",
   "name_en": null,
   "parent_level": "union",
   "source_url": "https://vromonguide.com/place/pachgaon-netrokona",
@@ -21327,7 +21327,7 @@
   "longitude": 90.2868,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -22510,7 +22510,7 @@
   "longitude": 90.784691,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -22585,7 +22585,7 @@
   "longitude": 89.3361389,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -22841,7 +22841,7 @@
   "longitude": 90.25027,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -25363,7 +25363,7 @@
   "longitude": 89.0291667,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -25703,14 +25703,14 @@
   "union_id": 2691,
   "name_bn": "কাশিপুর জমিদারবাড়ি",
   "name_en": null,
-  "parent_level": "village",
+  "parent_level": "union",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
    "bn.wikivoyage"
   ],
   "description": null,
-  "village_id": 13217,
+  "village_id": null,
   "city_area_id": null,
   "latitude": 23.4656425,
   "longitude": 88.878328,
@@ -28307,12 +28307,12 @@
   "id": 1110,
   "division_id": 2,
   "district_id": 42,
-  "upazila_id": null,
+  "upazila_id": 256,
   "thana_id": null,
   "union_id": null,
   "name_bn": "বীর কামলা দীঘি (কুতুবদিয়া উপজেলা)",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "upazila",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
@@ -28326,7 +28326,7 @@
   "municipality_id": null,
   "municipality_area_id": null,
   "coordinate_source": "local_parent_table_centroid",
-  "coordinate_precision": "district_centroid"
+  "coordinate_precision": "upazila_centroid"
  },
  {
   "id": 1111,
@@ -28457,12 +28457,12 @@
   "id": 1116,
   "division_id": 2,
   "district_id": 42,
-  "upazila_id": null,
+  "upazila_id": 260,
   "thana_id": null,
   "union_id": null,
   "name_bn": "লামাপাড়া বুদ্ধ খেয়াং (উখিয়া উপজেলা)",
   "name_en": null,
-  "parent_level": "district",
+  "parent_level": "upazila",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
@@ -28476,7 +28476,7 @@
   "municipality_id": null,
   "municipality_area_id": null,
   "coordinate_source": "local_parent_table_centroid",
-  "coordinate_precision": "district_centroid"
+  "coordinate_precision": "upazila_centroid"
  },
  {
   "id": 1117,
@@ -29362,7 +29362,7 @@
   "longitude": 90.375,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -29537,7 +29537,7 @@
   "longitude": 90.3738,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -30274,7 +30274,7 @@
   "longitude": 90.401944,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -32767,7 +32767,7 @@
   "longitude": 90.49635,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -34557,7 +34557,7 @@
   "longitude": 89.913479,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -35360,7 +35360,7 @@
   "longitude": 90.7853,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -35692,7 +35692,7 @@
   "longitude": 90.3951,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -39593,7 +39593,7 @@
   "longitude": 91.22,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -39732,7 +39732,7 @@
   "union_id": 3751,
   "name_bn": "শ্রীমঙ্গল",
   "name_en": null,
-  "parent_level": "village",
+  "parent_level": "union",
   "source_url": "https://bn.wikivoyage.org/wiki/বাংলাদেশের_দর্শনীয়_স্থানসমূহ",
   "parent_matched": true,
   "sources": [
@@ -39741,7 +39741,7 @@
    "bn.wikipedia"
   ],
   "description": "শ্রীমঙ্গল চায়ের রাজধানী নামে খ্যাত। এটি বাংলাদেশের উত্তর-পূর্ব প্রান্তে অবস্থিত একটি উপজেলা যা সিলেট বিভাগের মৌলভীবাজার জেলার দক্ষিণ-পশ্চিম প্রান্তের অন্তর্গত হাইল-হাওরের পাশে ৪২৫.১৫ বর্গকিলোমিটার এলাকাজুড়ে অবস্থান করছে। শ্রীমঙ্গল উপজেলার ৪৩.৩৪% জায়গা জুড়ে রয়েছে চা বাগান। ১৯৮১ সালের ১৮ জুলাই ৫২০ মিলিমিটার বৃষ্টিপাত রেকর্ড করা হয়েছিল শ্রীমঙ্গলে, যা দেশের সর্বোচ্চ বৃষ্টিপাতের রেকর্ড। শ্রীমঙ্গল",
-  "village_id": 50115,
+  "village_id": null,
   "city_area_id": null,
   "latitude": 24.3092,
   "longitude": 91.7314,
@@ -40225,7 +40225,7 @@
   "longitude": 91.6833333,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "area_point"
  },
  {
@@ -42139,7 +42139,7 @@
   "longitude": 91.1213082,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -47097,7 +47097,7 @@
   "longitude": 90.4024,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -48197,7 +48197,7 @@
   "longitude": 91.110876,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -48347,7 +48347,7 @@
   "longitude": 90.800884,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -49022,7 +49022,7 @@
   "longitude": 91.495,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -49197,7 +49197,7 @@
   "longitude": 91.1213082,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -49222,7 +49222,7 @@
   "longitude": 91.1292985,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -51422,7 +51422,7 @@
   "longitude": 89.138573,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_en",
+  "coordinate_source": "en.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -51622,7 +51622,7 @@
   "longitude": 92.5337,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -51722,7 +51722,7 @@
   "longitude": 90.3966667,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
@@ -51747,7 +51747,7 @@
   "longitude": 88.9773,
   "municipality_id": null,
   "municipality_area_id": null,
-  "coordinate_source": "wikipedia_bn",
+  "coordinate_source": "bn.wikipedia",
   "coordinate_precision": "exact_place"
  },
  {
