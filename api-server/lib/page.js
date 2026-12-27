@@ -96,10 +96,16 @@ function parents(table,row){
    if(row.municipality_id)add('municipalities',byId('municipalities',row.municipality_id));
    if(row.thana_id)add('thanas',byId('thanas',row.thana_id));
    if(row.city_corporation_id)add('city-corporations',byId('city-corporations',row.city_corporation_id));
-   const uid=(row.upazila_ids||[])[0],did=(row.district_ids||[])[0],vid=(row.division_ids||[])[0];
+   const uid=(row.upazila_ids||[])[0];
    if(uid)add('upazilas',byId('upazilas',uid));
+   // Sentence district must be the first upazila's own district, not
+   // district_ids[0] (58 rivers differed, e.g. sentence said one
+   // district while its upazila sits in another). Division likewise.
+   const u0=uid?byId('upazilas',uid):null;
+   const did=(u0&&u0.district_id)||(row.district_ids||[])[0];
    if(did)add('districts',byId('districts',did));
-   else if(uid){const u=byId('upazilas',uid);if(u)add('districts',byId('districts',u.district_id));}
+   const d0=did?byId('districts',did):null;
+   const vid=(d0&&d0.division_id)||(row.division_ids||[])[0];
    if(vid)add('divisions',byId('divisions',vid));
    return out;
  }
@@ -218,12 +224,32 @@ function rowTotals(table,row){
 }
 const parentEn=p=>{const n=String(nm(p.row)).split(',')[0].trim(),t=TABLES[p.table].en;
  return n.toLowerCase().includes(t.toLowerCase())?n:n+' '+t;};
+
+// Flowing many-to-many rows (rivers/haors/bils) spanning several
+// districts/upazilas: the sentence lists every flowing district with
+// প্রবাহিত instead of naming one upazila/district as if it were the
+// only parent (Jumman, 2026-12-27: ইছামতি-কালিন্দী sentence vs facts).
+function flowClause(table,row,html){
+ if(!['rivers','haors','bils'].includes(table))return null;
+ const dids=row.district_ids||[],uids=row.upazila_ids||[];
+ if(dids.length<2&&uids.length<2)return null;
+ if(!dids.length)return null;
+ const names=dids.map(id=>{const d=byId('districts',id);if(!d)return null;
+   const label=isEn()?nm(d):String(nm(d)).replace(/\s*জেলা$/,'');
+   return html?`<a href="/districts/${id}${langQ()}">${esc(label)}</a>`:label;}).filter(Boolean);
+ if(!names.length)return null;
+ if(isEn())return `, flowing through ${names.join(', ')}`;
+ const joined=names.length>1?names.slice(0,-1).join(', ')+' ও '+names[names.length-1]:names[0];
+ return `, যা ${joined} জেলায় প্রবাহিত`;
+}
 function describeParts(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
   let first=`${nm(row)} is ${/^[aeiou]/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
   const locEn=row.location_text_en?row.location_text_en+' area, ':'';
-  if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>parentEn(p)).join(', ')}`;
+  const flowEn=flowClause(table,row,false);
+  if(flowEn)first+=flowEn;
+  else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>parentEn(p)).join(', ')}`;
   first+='.';
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
   if(prEn)first+=` It is a distributary of ${nm(prEn)}.`;
@@ -240,7 +266,10 @@ function describeParts(table,row,chain){
   return [first,facts.length?facts.join(', ')+'.':''];
  }
  let first=`${nm(row)} একটি ${cfg.bn}`;
- const loc=row.location_text_bn?locative(row.location_text_bn+' এলাকা')+', ':''; if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
+ const loc=row.location_text_bn?locative(row.location_text_bn+' এলাকা')+', ':'';
+ const flowBn=flowClause(table,row,false);
+ if(flowBn)first+=flowBn;
+ else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
  first+='।';
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি ${nm(prBn)}-এর শাখা নদী।`;
@@ -267,14 +296,19 @@ function describeHtml(table,row,chain){
  if(isEn()){
   let first=`${esc(nm(row))} is ${/^[aeiou]/i.test(cfg.en)?'an':'a'} ${cfg.en.toLowerCase()}`;
   const locEn=row.location_text_en?esc(row.location_text_en)+' area, ':'';
-  if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="/${p.table}/${p.row.id}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
+  const flowEnH=flowClause(table,row,true);
+  if(flowEnH)first+=flowEnH;
+  else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="/${p.table}/${p.row.id}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
   first+='.';
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
   if(prEn)first+=` It is a distributary of <a href="/rivers/${prEn.id}?lang=en">${esc(nm(prEn))}</a>.`;
   return `<p class="detail-sentence">${first}</p>`;
  }
  let first=`${esc(nm(row))} একটি ${cfg.bn}`;
- const loc=row.location_text_bn?esc(locative(row.location_text_bn+' এলাকা'))+', ':''; if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
+ const loc=row.location_text_bn?esc(locative(row.location_text_bn+' এলাকা'))+', ':'';
+ const flowBnH=flowClause(table,row,true);
+ if(flowBnH)first+=flowBnH;
+ else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
  first+='।';
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি <a href="/rivers/${prBn.id}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
@@ -563,11 +597,14 @@ function detailFacts(table,row,extraCounts,chain){
   EDBO:L('EDBO (Extra Departmental Branch Office): অতিরিক্ত বিভাগীয় শাখা ডাকঘর।','EDBO: Extra Departmental Branch Office.')};
  if(typeof row.type==='string'&&TYPE_MEANING[row.type])add('ধরনের অর্থ',TYPE_MEANING[row.type]);
  if(table==='airports'&&row.type==='under_construction')add('ধরনের অর্থ',STATUS_MEANING.under_construction);
- const chainIds=t=>new Set((chain||[]).filter(p=>p.table===t).map(p=>p.row.id));
- const extraDistricts=(row.district_ids||[]).filter(id=>!chainIds('districts').has(id));
- if(extraDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',extraDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
- const extraUpazilas=(row.upazila_ids||[]).filter(id=>!chainIds('upazilas').has(id));
- if(extraUpazilas.length){const us=load('upazilas');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত উপজেলা':'অবস্থিত উপজেলা',extraUpazilas.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="/upazilas/${id}${langQ()}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ // Many-to-many rows: facts list EVERY flowing/located district and
+ // upazila, including the one named in the sentence. Excluding the
+ // sentence parent made the lists look incomplete and contradict the
+ // sentence (Jumman, 2026-12-27).
+ const allDistricts=row.district_ids||[];
+ if(allDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',allDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ const allUpazilas=row.upazila_ids||[];
+ if(allUpazilas.length){const us=load('upazilas');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত উপজেলা':'অবস্থিত উপজেলা',allUpazilas.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="/upazilas/${id}${langQ()}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
  add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
  add('মৌজা',row.mauza_en||row.mouza);add('মৌজা কোড',row.mauza_code);
