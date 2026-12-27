@@ -28,7 +28,7 @@ const I18N = {
     filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরো দেখুন", prev:"পূর্ববর্তী", next:"পরবর্তী", page:"পৃষ্ঠা", massgravesTitle:"বধ্যভূমি ও গণকবর",
     footer:"তথ্যসূত্র", lastUpdated:"সর্বশেষ হালনাগাদ: ২৭ ডিসেম্বর ২০২৬",
     cityAreas:"সিটি এলাকা", muniAreas:"পৌরসভা এলাকা",
-    footMission:"বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামো, সঙ্গে নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস, রেলস্টেশন ও বিশ্ববিদ্যালয় — relational কাঠামোতে, প্রতিটি জায়গা তার parent জায়গার সঙ্গে যুক্ত। যা আমাদের কাছে তালিকাভুক্ত আছে তাই দেখানো হয়; অনিশ্চিত তথ্য অনুমান করে বসানো হয় না।",
+    footMission:"বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামো, সঙ্গে নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস, রেলস্টেশন ও বিশ্ববিদ্যালয় — relational কাঠামোতে, প্রতিটি জায়গা তার parent জায়গার সঙ্গে যুক্ত। যা আমাদের কাছে তালিকাভুক্ত আছে তাই দেখানো হয়েছে; অনিশ্চিত কোনো তথ্য অনুমান করে বসানো হয় নি।",
     footQuick:"দ্রুত লিংক", footHome:"হোম", footSitemap:"সাইটম্যাপ", footLists:"তালিকা",
     footTrust:"বিশ্বাস ও আইনি তথ্য", footPrivacy:"গোপনীয়তা নীতি", footTerms:"ব্যবহারের শর্তাবলি",
     footDisclaimer:"দাবিত্যাগ", footEditorial:"সম্পাদকীয় ও যাচাই নীতি",
@@ -52,7 +52,7 @@ const I18N = {
     filterPh:"Search this list…", loadMore:"Load more", prev:"Previous", next:"Next", page:"Page", massgravesTitle:"Killing Fields & Mass Graves",
     footer:"Sources", lastUpdated:"Last updated: 27 December 2026",
     cityAreas:"City Area", muniAreas:"Municipality Area",
-    footMission:"The administrative structure of Bangladesh from division to village, plus rivers, haors, tourist places, post offices, railway stations and universities — relational, every place linked to its parent place. We show what is listed with us so far; uncertain data is never filled in by guessing.",
+    footMission:"The administrative structure of Bangladesh from division to village, plus rivers, haors, tourist places, post offices, railway stations and universities — relational, every place linked to its parent place. What is listed with us is what is shown; no uncertain information has been filled in by guessing.",
     footQuick:"Quick Links", footHome:"Home", footSitemap:"Sitemap", footLists:"Lists",
     footTrust:"Trust & Legal", footPrivacy:"Privacy Policy", footTerms:"Terms of Service",
     footDisclaimer:"Disclaimer", footEditorial:"Editorial & Fact-Checking Policy",
@@ -205,6 +205,10 @@ const nearestParentCell = (r, table) => {
   if (np) {
     const label = lang === "bn" ? (np.name_bn || np.name_en) : (np.name_en || np.name_bn);
     if (np.id != null) return placeLink(np.table, np.id, label);
+    if (Array.isArray(np.ids) && np.ids.length && parentMaps[np.table]) {
+      const links = np.ids.map(id => parentCell(np.table, np.table, id)).filter(Boolean);
+      if (links.length === np.ids.length) return links.join(", ");
+    }
     return textCell(label);
   }
   return parentCell("unions", "unions", r.union_id)
@@ -232,7 +236,8 @@ const TABLE_COLS = {
   unions: [upazilaCol, districtCol],
   villages: [mauzaCol, ["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en), "union"], upazilaCol, districtCol],
   "city-corporations": [districtCol, divisionCol, formedCol],
-  "city-areas": [wardCol, ["thana", r => textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn)), "thana"], mauzaCol,
+  "city-areas": [wardCol, ["thana", r => namedCell("thanas", r.thana_resolved_id, r.thana_bn, r.thana_en)
+    || textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn)), "thana"], mauzaCol,
     ["cityCorporation", r => namedCell("city-corporations", r.city_corporation_id, r.city_corporation_bn, r.city_corporation_en), "city_corporation"]],
   municipalities: [upazilaCol, districtCol],
   "municipality-areas": [wardCol, mauzaCol,

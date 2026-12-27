@@ -10,7 +10,7 @@ const TABLES={
  municipalities:{file:'municipalities',filters:['district_id','division_id','upazila_id']},
  'municipality-areas':{file:'municipality_areas',filters:['municipality_id']},
  'special-units':{file:'special_units',filters:['upazila_id']},
- 'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','thana_id','city_area_id','city_corporation_id']},
+ 'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','thana_id','city_area_id','city_corporation_id','municipality_id','municipality_area_id']},
  postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
  thanas:{file:'thanas',filters:['division_id','district_id','upazila_id','city_corporation_id']},
  'post-offices':{file:'post_offices',filters:['division_id','district_id','thana_id','upazila_id','postcode','postcode_id','type']},
@@ -168,6 +168,15 @@ function enrich(table,row,full){
  if(Array.isArray(row.river_ids)&&row.river_ids.length)out.rivers=row.river_ids.map(id=>{const x=parents('rivers')[id];return x?{id:x.id,name_bn:x.name_bn||null,name_en:x.name_en||null}:null;}).filter(Boolean);
  const th=row.thana_id?parents('thanas')[row.thana_id]:null;
  if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
+ // City areas: thana is text-only in data; expose exact evidenced
+ // resolution (unique thana, Bengali+English names exact, district of
+ // the row's city corporation) so the UI can link it. No guess when
+ // unresolved — field absent (Round5 R5-6, mirrors page.js).
+ if(table==='city-areas'&&row.thana_bn&&row.thana_en){
+   const ccRow=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
+   if(ccRow){const cands=load('thanas').filter(t=>t.district_id===ccRow.district_id
+     &&t.name_bn===row.thana_bn&&t.name_en===row.thana_en);
+     if(cands.length===1)out.thana_resolved_id=cands[0].id;}}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
  if(up&&out.district_id==null)out.district_id=up.district_id;
  const dist=out.district_id?parents('districts')[out.district_id]:null;
@@ -303,7 +312,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3030,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2340,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3069,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2340,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181}});
  }
 
  if(parts[0]==='analysis'){
@@ -318,18 +327,20 @@ module.exports=async(req,res)=>{
      waterfalls:load('waterfalls'),forests:load('forests')};
    const services={railway_stations:load('railway_stations'),airports:load('airports'),
      ports:load('ports'),universities:load('universities')};
-   const distDiv={},upaDist={},unionUpa={};
+   const distDiv={},upaDist={},unionUpa={},specUpa={};
    for(const d of dists)distDiv[d.id]=d.division_id;
    for(const u of upas)upaDist[u.id]=u.district_id;
    for(const u of unions)unionUpa[u.id]=u.upazila_id;
+   for(const u of load('special_units'))specUpa[u.id]=u.upazila_id;
+   const villageUpa=v=>unionUpa[v.union_id]||specUpa[v.special_unit_id];
    const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
    const stats=(level)=>{
      const K=level==='divisions'
        ?{district:d=>d.division_id,upazila:u=>distDiv[u.district_id],union:u=>distDiv[upaDist[u.upazila_id]],
-         village:v=>distDiv[upaDist[unionUpa[v.union_id]]],tourist:t=>t.division_id,grave:g=>g.division_id,
+         village:v=>distDiv[upaDist[villageUpa(v)]],tourist:t=>t.division_id,grave:g=>g.division_id,
          thana:t=>distDiv[t.district_id],postcode:t=>distDiv[t.district_id]}
        :{district:d=>d.id,upazila:u=>u.district_id,union:u=>upaDist[u.upazila_id],
-         village:v=>upaDist[unionUpa[v.union_id]],tourist:t=>t.district_id,grave:g=>g.district_id,
+         village:v=>upaDist[villageUpa(v)],tourist:t=>t.district_id,grave:g=>g.district_id,
          thana:t=>t.district_id,postcode:t=>t.district_id};
      const n={districts:count(dists,K.district),upazilas:count(upas,K.upazila),unions:count(unions,K.union),
        villages:count(villages,K.village),tourist_places:count(tourist,K.tourist),
@@ -364,7 +375,7 @@ module.exports=async(req,res)=>{
    const names={},nameDistricts={};
    for(const v of villages){const name=(v.name_bn||'').trim();if(!name)continue;
      names[name]=(names[name]||0)+1;
-     (nameDistricts[name]=nameDistricts[name]||new Set()).add(upaDist[unionUpa[v.union_id]]);}
+     (nameDistricts[name]=nameDistricts[name]||new Set()).add(upaDist[villageUpa(v)]);}
    const common_village_names=Object.entries(names).sort((a,b)=>b[1]-a[1]).slice(0,20)
      .map(([name,count])=>({name_bn:name,villages:count,districts:nameDistricts[name].size}));
    const decades={};
