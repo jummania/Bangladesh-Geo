@@ -282,7 +282,7 @@ id,district_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude
 281,49,Belkuchi Upazila,বেলকুচি উপজেলা,1983,11,24.2917,89.7
 282,49,Tarash Upazila,তাড়াশ উপজেলা,1983,89,24.433,89.375
 283,49,Ullapara Upazila,উল্লাপাড়া উপজেলা,1983,94,24.32,89.5667
-284,50,Ajmiriganj Upazila,আজমিরীগঞ্জ উপজেলা,1983,44,24.5467,91.25
+284,50,Ajmiriganj Upazila,আজমিরীগঞ্জ উপজেলা,1983,2,24.5467,91.25
 285,50,Chunarughat Upazila,চুনারুঘাট উপজেলা,1983,26,24.2083,91.5217
 286,50,Lakhai Upazila,লাখাই উপজেলা,1983,68,24.2889,91.2167
 287,50,Madhabpur Upazila,মাধবপুর উপজেলা,1983,71,24.1033,91.2917
@@ -455,7 +455,7 @@ id,district_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude
 454,15,Digholia Upazila,দিঘলিয়া উপজেলা,1987,40,22.9083,89.5333
 455,46,Manda Upazila,মান্দা উপজেলা,1987,47,24.775,88.6694
 456,51,Kulaura Upazila,কুলাউড়া উপজেলা,1992,65,24.5167,92.0333
-457,29,Bandar Upazila,বন্দর উপজেলা,1993,68,23.617,90.525
+457,29,Bandar Upazila,বন্দর উপজেলা,1993,6,23.617,90.525
 458,24,Tungipara Upazila,টুঙ্গিপাড়া উপজেলা,1995,91,22.9,89.883
 459,10,Meghna Upazila,মেঘনা উপজেলা,1998,75,23.62,90.68
 460,18,Dumki Upazila,দুমকী উপজেলা,2000,55,22.433,90.367
@@ -469,7 +469,7 @@ id,district_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude
 468,13,Shajahanpur Upazila,শাজাহানপুর উপজেলা,2003,85,24.767,89.4
 469,10,Titas Upazila,তিতাস উপজেলা,2004,94,23.6,90.767
 470,6,Dakshin Surma Upazila,দক্ষিণ সুরমা উপজেলা,2005,31,24.8194,91.8764
-471,10,"Adarsha Sadar Upazila , Cumilla",আদর্শ সদর উপজেলা,2005,33,23.467,91.183
+471,10,"Adarsha Sadar Upazila , Cumilla",আদর্শ সদর উপজেলা,2005,67,23.467,91.183
 472,10,Sadar South Upazila,সদর দক্ষিণ উপজেলা,2005,33,23.367,91.2
 473,10,Monohargonj Upazila,মনোহরগঞ্জ উপজেলা,2005,74,23.167,91.067
 474,12,Sonaimuri Upazila,সোনাইমুড়ী উপজেলা,2005,83,23.0383,91.1083
@@ -489,7 +489,7 @@ id,district_id,name_en,name_bn,formed_year,bbs_code,latitude,longitude
 488,6,Osmani Nagar Upazila,ওসমানী নগর উপজেলা,2014,95,24.7151,91.7456
 489,1,Karnafuli Upazila,কর্ণফুলী উপজেলা,2016,39,22.3,91.9
 490,10,Lalmai Upazila,লালমাই উপজেলা,2017,73,23.359,91.139
-491,50,Shayestaganj Upazila,শায়েস্তাগঞ্জ উপজেলা,2017,44,24.2733,91.4464
+491,50,Shayestaganj Upazila,শায়েস্তাগঞ্জ উপজেলা,2017,87,24.2733,91.4464
 492,21,Guimara Upazila,গুইমারা উপজেলা,2020,47,22.9597,91.8681
 493,26,Dasar Upazila,ডাসার উপজেলা,2021,18,23.09,90.13
 494,42,Eidgaon Upazila,ঈদগাঁও উপজেলা,2021,32,21.5529,92.0721

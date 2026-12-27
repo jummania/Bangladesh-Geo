@@ -2835,7 +2835,7 @@
   "name_en": "Ajmiriganj Upazila",
   "name_bn": "আজমিরীগঞ্জ উপজেলা",
   "formed_year": 1983,
-  "bbs_code": 44,
+  "bbs_code": 2,
   "latitude": 24.5467,
   "longitude": 91.25
  },
@@ -4565,7 +4565,7 @@
   "name_en": "Bandar Upazila",
   "name_bn": "বন্দর উপজেলা",
   "formed_year": 1993,
-  "bbs_code": 68,
+  "bbs_code": 6,
   "latitude": 23.617,
   "longitude": 90.525
  },
@@ -4705,7 +4705,7 @@
   "name_en": "Adarsha Sadar Upazila , Cumilla",
   "name_bn": "আদর্শ সদর উপজেলা",
   "formed_year": 2005,
-  "bbs_code": 33,
+  "bbs_code": 67,
   "latitude": 23.467,
   "longitude": 91.183
  },
@@ -4905,7 +4905,7 @@
   "name_en": "Shayestaganj Upazila",
   "name_bn": "শায়েস্তাগঞ্জ উপজেলা",
   "formed_year": 2017,
-  "bbs_code": 44,
+  "bbs_code": 87,
   "latitude": 24.2733,
   "longitude": 91.4464
  },

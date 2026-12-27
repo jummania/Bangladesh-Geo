@@ -3506,7 +3506,7 @@
   "bbs_code": "182",
   "latitude": 24.15606341,
   "longitude": 88.82160451,
-  "subdomain": "gorgoriup.rajshahi.gov.bd"
+  "subdomain": "chakrajapurup.rajshahi.gov.bd"
  },
  {
   "id": 320,
@@ -6663,7 +6663,7 @@
   "bbs_code": "310",
   "latitude": 23.56941738,
   "longitude": 89.93524653,
-  "subdomain": "charjahukandaup.faridpur.gov.bd"
+  "subdomain": "gazirtekup.faridpur.gov.bd"
  },
  {
   "id": 607,
@@ -7422,7 +7422,7 @@
   "bbs_code": "679",
   "latitude": 25.69151659,
   "longitude": 88.61671138,
-  "subdomain": "farakkabadup.dinajpur.gov.bd"
+  "subdomain": "rajarampurup.dinajpur.gov.bd"
  },
  {
   "id": 676,
@@ -9468,7 +9468,7 @@
   "bbs_code": "185",
   "latitude": 24.5481323,
   "longitude": 90.54264065,
-  "subdomain": "birbatagoirup.mymensingh.gov.bd"
+  "subdomain": "charbatagoirup.mymensingh.gov.bd"
  },
  {
   "id": 862,
@@ -11635,7 +11635,7 @@
   "bbs_code": "160",
   "latitude": 23.09102678,
   "longitude": 91.22010375,
-  "subdomain": "doulkhaup.comilla.gov.bd"
+  "subdomain": "battaliup.comilla.gov.bd"
  },
  {
   "id": 1059,
@@ -12680,7 +12680,7 @@
   "bbs_code": "212",
   "latitude": 22.8379658,
   "longitude": 90.60524647,
-  "subdomain": "northulaniaup.barisal.gov.bd"
+  "subdomain": "southulaniaup.barisal.gov.bd"
  },
  {
   "id": 1154,
@@ -14110,7 +14110,7 @@
   "bbs_code": "185",
   "latitude": 24.84058168,
   "longitude": 89.01309541,
-  "subdomain": "chapapurup.bogra.gov.bd"
+  "subdomain": "chhatiangramup.bogra.gov.bd"
  },
  {
   "id": 1284,
@@ -14319,7 +14319,7 @@
   "bbs_code": "176",
   "latitude": 24.75452029,
   "longitude": 89.56185526,
-  "subdomain": "chowkibariup.bogra.gov.bd"
+  "subdomain": "chikashiup.bogra.gov.bd"
  },
  {
   "id": 1303,
@@ -14429,7 +14429,7 @@
   "bbs_code": "939",
   "latitude": 24.93304315,
   "longitude": 89.10807822,
-  "subdomain": "taloraup.bogra.gov.bd"
+  "subdomain": "zianagarup.bogra.gov.bd"
  },
  {
   "id": 1313,
@@ -14440,7 +14440,7 @@
   "bbs_code": "732",
   "latitude": 24.92386297,
   "longitude": 89.48309332,
-  "subdomain": "nepaltaliup.bogra.gov.bd"
+  "subdomain": "sukhanpukurup.bogura.gov.bd"
  },
  {
   "id": 1314,
@@ -15034,7 +15034,7 @@
   "bbs_code": "511",
   "latitude": 24.62165621,
   "longitude": 89.4148596,
-  "subdomain": "kusumbiup.bogra.gov.bd"
+  "subdomain": "mirzapurup.bogra.gov.bd"
  },
  {
   "id": 1368,
@@ -15100,7 +15100,7 @@
   "bbs_code": "143",
   "latitude": 24.98637534,
   "longitude": 89.29290212,
-  "subdomain": "atmulup.bogra.gov.bd"
+  "subdomain": "biharup.bogra.gov.bd"
  },
  {
   "id": 1374,
@@ -18488,7 +18488,7 @@
   "bbs_code": "167",
   "latitude": 24.40197559,
   "longitude": 90.20378089,
-  "subdomain": "kaliaup.tangail.gov.bd"
+  "subdomain": "barachaonaup.tangail.gov.bd"
  },
  {
   "id": 1682,
@@ -22107,7 +22107,7 @@
   "bbs_code": "719",
   "latitude": 23.10098012,
   "longitude": 89.93630332,
-  "subdomain": "roghunathpurup.gopalganj.gov.bd"
+  "subdomain": "sahapurup.gopalganj.gov.bd"
  },
  {
   "id": 2011,
@@ -25990,7 +25990,7 @@
   "bbs_code": "118",
   "latitude": 23.48428083,
   "longitude": 90.431303,
-  "subdomain": "baligaonup.munshiganj.gov.bd"
+  "subdomain": "arialup.munshiganj.gov.bd"
  },
  {
   "id": 2364,
@@ -40515,7 +40515,7 @@
  {
   "id": 3684,
   "upazila_id": 491,
-  "name_en": "Brahmandora Union",
+  "name_en": "Nurpur Union",
   "name_bn": "নুরপুর ইউনিয়ন",
   "formed_year": null,
   "bbs_code": "187",
@@ -50190,7 +50190,7 @@
   "bbs_code": "176",
   "latitude": 22.41484079,
   "longitude": 89.9027893,
-  "subdomain": "baliparaup.pirojpur.gov.bd"
+  "subdomain": "chandipurup.pirojpur.gov.bd"
  },
  {
   "id": 4564,
@@ -50317,7 +50317,7 @@
   "id": 4575,
   "upazila_id": 21,
   "name_en": "Mirzapur Union",
-  "name_bn": "মির্জারচর ইউনিয়ন",
+  "name_bn": "মির্জাপুর ইউনিয়ন",
   "formed_year": null,
   "bbs_code": "531",
   "latitude": 24.03324043,
