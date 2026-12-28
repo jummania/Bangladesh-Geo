@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261228-light">
+<link rel="stylesheet" href="/styles.css?v=20261228-light2">
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="skipMain">মূল বিষয়ে যান</a>
@@ -64,15 +64,6 @@
 </section>
 
 <main class="container" id="main" tabindex="-1">
-  <section id="searchSection" class="panel hidden">
-    <div class="panel-head">
-      <h2 id="searchTitle"></h2>
-      <button class="ghost" id="closeSearch" type="button" aria-label="বন্ধ করুন">✕</button>
-    </div>
-    <div id="searchResults"></div>
-  </section>
-
-
   <nav class="tabs" aria-label="তথ্যের বিভাগ">
     <details class="tab-group" data-group="admin">
       <summary class="tab" data-group="admin"><span data-i18n="adminGroup">প্রশাসন</span> <span aria-hidden="true">▾</span></summary>
@@ -144,63 +135,6 @@
     <a class="tab" data-tab="analysis" href="/analysis#main"><span data-i18n="analysisTab">বিশ্লেষণ</span></a>
   </nav>
 
-  <section id="tab-browse" class="tabpane hidden">
-    <div id="breadcrumb" class="breadcrumb"></div>
-    <div class="list-tools">
-      <h2 id="browseTitle"></h2>
-      <input id="browseFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…">
-    </div>
-    <p id="browseMeta" class="meta"></p>
-    <div id="browseGrid" class="grid"></div>
-    <button id="browseMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-
-  <section id="tab-city" class="tabpane hidden">
-    <div id="cityCrumb" class="breadcrumb"></div>
-    <div class="list-tools"><h2 id="cityTitle"></h2>
-      <input id="cityFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…"></div>
-    <p id="cityMeta" class="meta"></p>
-    <div id="cityGrid" class="grid"></div>
-    <button id="cityMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-
-  <section id="tab-municipality" class="tabpane hidden">
-    <div id="muniCrumb" class="breadcrumb"></div>
-    <div class="list-tools"><h2 id="muniTitle"></h2>
-      <input id="muniFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…"></div>
-    <p id="muniMeta" class="meta"></p>
-    <div id="muniGrid" class="grid"></div>
-    <button id="muniMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-
-  <section id="tab-massgraves" class="tabpane hidden">
-    <div class="list-tools"><h2 data-i18n="massgravesTitle">বধ্যভূমি ও গণকবর</h2>
-      <input id="graveFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…"></div>
-    <p id="graveMeta" class="meta"></p>
-    <div id="graveGrid" class="grid"></div>
-    <button id="graveMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-  <section id="tab-postcodes" class="tabpane hidden">
-    <div class="list-tools"><h2 data-i18n="postcodesTitle">পোস্টকোড</h2>
-      <input id="postcodeFilter" type="search" data-i18n-ph="postcodePh" placeholder="পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: ১০০০" aria-label="পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: ১০০০"></div>
-    <p class="meta" id="postcodeMeta"></p>
-    <div id="postcodeGrid" class="grid"></div>
-    <button id="postcodeMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-  <section id="tab-thanas" class="tabpane hidden">
-    <div class="list-tools"><h2 data-i18n="thanasTitle">থানা (পুলিশ স্টেশন)</h2>
-      <input id="thanaFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…"></div>
-    <p class="meta" id="thanaMeta"></p>
-    <div id="thanaGrid" class="grid"></div>
-    <button id="thanaMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
-  <section id="tab-special" class="tabpane hidden">
-    <div class="list-tools"><h2 data-i18n="special-units">বিশেষ ইউনিট</h2>
-      <input id="specialFilter" type="search" data-i18n-ph="filterPh" placeholder="এই তালিকায় খুঁজুন…" aria-label="এই তালিকায় খুঁজুন…"></div>
-    <p class="meta" id="specialMeta"></p>
-    <div id="specialGrid" class="grid"></div>
-    <button id="specialMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
-  </section>
 <!--home-table-start--><section class="seo-prerender" id="table-main"><h2>বিভাগসমূহ</h2><p>আমাদের কাছে তালিকাভুক্ত <strong>৮টি</strong> বিভাগ:</p><div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col">#</th><th scope="col"><a class="sort-link" href="/?sort=name_bn&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">নাম (বাংলা)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=name_en&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">নাম (ইংরেজি)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=population&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">জনসংখ্যা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=households&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">খানা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=formed_year&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">গঠিত বছর<span aria-hidden="true"> ↕</span></a></th></tr></thead><tbody><tr><td class="num">১</td><td><a href="/divisions/1/dhaka">ঢাকা</a></td><td>Dhaka</td><td class="num">৪,৪২,১৫,৭৫৯</td><td class="num">১,১৬,১৮,৯৩২</td><td>১৮২৯</td></tr><tr><td class="num">২</td><td><a href="/divisions/2/chattogram">চট্টগ্রাম</a></td><td>Chattogram</td><td class="num">৩,৩২,০২,৩৫৭</td><td class="num">৭৫,২৩,৬০৯</td><td>১৮২৯</td></tr><tr><td class="num">৩</td><td><a href="/divisions/3/rajshahi">রাজশাহী</a></td><td>Rajshahi</td><td class="num">২,০৩,৫৩,১১৬</td><td class="num">৫৩,৭০,৫০৫</td><td>১৮২৯</td></tr><tr><td class="num">৪</td><td><a href="/divisions/4/khulna">খুলনা</a></td><td>Khulna</td><td class="num">১,৭৪,১৫,৯২৪</td><td class="num">৪৪,৯৯,৭৩৮</td><td>১৯৬০</td></tr><tr><td class="num">৫</td><td><a href="/divisions/5/barishal">বরিশাল</a></td><td>Barishal</td><td class="num">৯১,০০,১০৪</td><td class="num">২২,১৮,৬৩৫</td><td>১৯৯৩</td></tr><tr><td class="num">৬</td><td><a href="/divisions/6/sylhet">সিলেট</a></td><td>Sylhet</td><td class="num">১,১০,৩৪,৯৫২</td><td class="num">২২,১২,৮০১</td><td>১৯৯৫</td></tr><tr><td class="num">৭</td><td><a href="/divisions/7/rangpur">রংপুর</a></td><td>Rangpur</td><td class="num">১,৭৬,১০,৯৫৫</td><td class="num">৪৪,৮৭,৯৬৪</td><td>২০১০</td></tr><tr><td class="num">৮</td><td><a href="/divisions/8/mymensingh">ময়মনসিংহ</a></td><td>Mymensingh</td><td class="num">১,২২,২৫,৪৪৯</td><td class="num">৩০,৫৬,৮৯৯</td><td>২০১৫</td></tr></tbody></table></div><p>তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।</p><p><a href="/api/divisions">JSON API</a></p></section><!--home-table-end-->
 </main>
 
@@ -247,6 +181,6 @@
 </footer>
 
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-<script src="/app.js?v=20261228-light" defer></script>
+<script src="/app.js?v=20261228-light2" defer></script>
 </body>
 </html>
