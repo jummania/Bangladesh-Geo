@@ -1784,13 +1784,21 @@ module.exports=async(req,res)=>{
    :url.pathname.replace(/^\//,'');
  let parts=raw.split('/').filter(Boolean);
  const q=Object.fromEntries(url.searchParams);delete q.path;
+ // The detail rewrite's named :id segment is also injected into the
+ // query (/divisions/1?path=divisions/1&id=1). That injected id equal
+ // to the route id is not a user filter: the unknown-filter check
+ // below rejected it with 400, breaking every detail page on Vercel
+ // while list/search/API worked (preview, 2026-12-28). A differing
+ // ?id= stays and is still rejected as before.
+ const injectedId=parts.length===2&&q.id===parts[1];
+ if(injectedId)delete q.id;
  if(req.method==='GET'||req.method==='HEAD'){
    const canon=canonicalRoute(raw);
    const legacy=canon===''?legacyTarget(q):null;
    if(legacy)return redirect301(req,res,legacy);
    if(canon!==null){
      const params=new URLSearchParams(url.searchParams);
-     params.delete('path');
+     params.delete('path');if(injectedId)params.delete('id');
      // Vercel rewrites inject ?path=<route> into req.url while keeping
      // the pretty pathname (/search?path=search&q=…). That injected
      // value equals this route, so it is not a user override: stripping
@@ -1818,7 +1826,7 @@ module.exports=async(req,res)=>{
  // url.pathname is /api/page, which sent the JS-off language toggle
  // home from every page (round 39).
  currentPath='/'+parts.join('/');
- const cq=new URLSearchParams(url.searchParams);cq.delete('path');currentQuery=cq.toString();
+ const cq=new URLSearchParams(url.searchParams);cq.delete('path');if(injectedId)cq.delete('id');currentQuery=cq.toString();
  let out;
  try{
   // Round 24 validation (see ALL_FILTERS note): reject what would
