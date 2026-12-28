@@ -304,6 +304,42 @@ function embedDetailMap(){
   }
 }
 
+
+/* ---------- lazy related sections (lightweight, 2026-12-28) ----------
+   Detail pages render only the first related table inline; the rest
+   are placeholders (heading + count + list link, which is also the
+   JS-off path). As a placeholder nears the viewport its real section
+   is fetched (?fragment=table&region=…) and swapped in, so a
+   division detail no longer downloads/parses 35 tables up front. */
+function initLazyRegions(){
+  const els=document.querySelectorAll(".table-region[data-lazy]");
+  if(!els.length)return;
+  const load=async el=>{
+    if(el.dataset.lazyLoading||!el.isConnected)return;
+    el.dataset.lazyLoading="1";
+    const u=new URL(location.href);
+    u.searchParams.set("fragment","table");
+    u.searchParams.set("region",el.dataset.region);
+    try{
+      const res=await fetchT(u.pathname+u.search,{cache:"no-cache",headers:{"Accept":"text/html"}});
+      if(!res.ok)throw new Error("HTTP "+res.status);
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const region=doc.querySelector(".table-region");
+      if(region&&el.isConnected)el.replaceWith(document.importNode(region,true));
+      else delete el.dataset.lazyLoading;
+    }catch(e){delete el.dataset.lazyLoading;}
+  };
+  if(!("IntersectionObserver" in window)){els.forEach(load);return;}
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{
+    if(e.isIntersecting){io.unobserve(e.target);load(e.target);}
+  });},{rootMargin:"800px"});
+  els.forEach(el=>io.observe(el));
+  if(location.hash){
+    const t=document.getElementById(location.hash.slice(1));
+    if(t&&t.dataset&&t.dataset.lazy)load(t);
+  }
+}
+
 /* ---------- SPA navigation (JS on): same-page sort/pager/filter fetches
    only the table fragment; other navigation fetches server HTML, swaps main
    content, pushState — no full page refresh. JS-off: normal links/forms.
@@ -585,6 +621,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY: 0 }, "", path + target.hash); }
     spaRenderedPath = path;
     embedDetailMap();
+    initLazyRegions();
     if(push && scrollToHash(target.hash)){
       const h = node.querySelector("h2");
       if(h){ h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
@@ -644,4 +681,5 @@ history.replaceState({ spa: true, scrollY: window.scrollY }, "",
   location.pathname + location.search + location.hash); // keep #anchor
 
 embedDetailMap();
+initLazyRegions();
 applyURL().catch(()=>{}); // server-rendered page stands even if init fails

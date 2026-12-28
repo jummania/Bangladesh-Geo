@@ -269,47 +269,73 @@ function score(row,term,ft,table){
 }
 function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
 
-// Precomputed search index (2026-12-28): cold search used to load all
-// 27 tables and norm+fold 730k field values (~11s, Vercel timeout).
-// data/search_index.json.gz holds each searchable row's joined +
-// folded haystack (the exact strings searchEntry builds). A query
-// scans two big strings with indexOf, then only candidate rows are
-// loaded and scored by the same score() — results are unchanged.
-// Regenerate after any data change: node api-server/scripts/build-search-index.js
-// (same rule as totals). Missing/corrupt index falls back to full scan.
+// Precomputed search index v2 (lightweight, 2026-12-28): cold search
+// used to gunzip+JSON-parse a 90MB index (9.3MB gz) holding BOTH the
+// exact and folded haystack of all 287k rows. v2 keeps the same file
+// name but a compact binary payload: folded haystack blob only, plus
+// an exact-haystack supplement for rows whose fold transforms the
+// text (st. -> saint, comilla -> cumilla, ward no. 51 -> ward51,
+// ড় -> র ...), where a folded scan alone could miss an exact
+// fragment. Candidate rows are then scored exactly as before, so
+// results are unchanged. A v1 JSON index (preview before the v2 zip
+// lands) is still read. Regenerate after any data change:
+// node api-server/scripts/build-search-index.js
+// Missing/corrupt index falls back to full scan.
 let _searchIndex=null,_searchIndexBad=false;
 function searchIndex(){
  if(_searchIndex||_searchIndexBad)return _searchIndex;
  try{
-  const raw=load('search_index');
-  const rows=raw.rows,n=rows.length;
-  const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
-  const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
-  const jParts=new Array(n),fParts=new Array(n);
-  for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
-    jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
-  _searchIndex={tables:raw.tables,tableIdx,ids,jOff,fOff,
-    joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
-  delete cache.search_index; // free the parsed row arrays
+  const dir=path.join(__dirname,'..','data');
+  const raw=zlib.gunzipSync(fs.readFileSync(path.join(dir,'search_index.json.gz')));
+  if(raw.subarray(0,6).toString('latin1')==='BGIX2\n'){
+   const nl=raw.indexOf(10,6),head=JSON.parse(raw.subarray(6,nl).toString('utf8'));
+   const n=head.n,sup=head.sup||0;let p=nl+1;
+   const ids=new Int32Array(n);
+   for(let i=0;i<n;i++){ids[i]=raw.readInt32LE(p);p+=4;}
+   const fOff=new Int32Array(n+1);
+   for(let i=0;i<n;i++){fOff[i+1]=fOff[i]+raw.readUInt16LE(p)+1;p+=2;}
+   const supIdx=new Int32Array(sup);
+   for(let i=0;i<sup;i++){supIdx[i]=raw.readInt32LE(p);p+=4;}
+   const supOff=new Int32Array(sup+1);
+   for(let i=0;i<sup;i++){supOff[i+1]=supOff[i]+raw.readUInt16LE(p)+1;p+=2;}
+   const fjoinedAll=raw.subarray(p,p+head.fBytes).toString('utf8');p+=head.fBytes;
+   const supAll=sup?raw.subarray(p,p+head.supBytes).toString('utf8'):'';
+   const tables=[],tableIdx=new Uint8Array(n);let at=0;
+   head.tables.forEach(([name,count],ti)=>{tables.push(name);tableIdx.fill(ti,at,at+count);at+=count;});
+   _searchIndex={tables,tableIdx,ids,fOff,fjoinedAll,supIdx,supOff,supAll};
+  }else{ // v1 JSON index
+   const parsed=JSON.parse(raw.toString('utf8')),rows=parsed.rows,n=rows.length;
+   const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
+   const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
+   const jParts=new Array(n),fParts=new Array(n);
+   for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
+     jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
+   _searchIndex={tables:parsed.tables,tableIdx,ids,jOff,fOff,
+     joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
+  }
  }catch(e){_searchIndexBad=true;}
  return _searchIndex;
 }
 function indexCandidates(term,ft){
- // Row indexes (index order) whose haystack contains term or ft.
+ // Row indexes (index order) whose haystack may contain term/ft;
+ // scoring the candidates decides the real matches.
  const idx=searchIndex();if(!idx)return null;
  const found=new Set();
- const scan=(hay,off,needle)=>{
+ const scan=(hay,off,needle,map)=>{
    if(!needle)return;
    let pos=hay.indexOf(needle);
    while(pos!==-1){
      let lo=0,hi=off.length-2;
      while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
-     found.add(lo);
+     found.add(map?map[lo]:lo);
      pos=hay.indexOf(needle,off[lo+1]); // one hit per row is enough
    }
  };
- scan(idx.joinedAll,idx.jOff,term);
- if(ft)scan(idx.fjoinedAll,idx.fOff,ft);
+ if(idx.joinedAll){scan(idx.joinedAll,idx.jOff,term);if(ft)scan(idx.fjoinedAll,idx.fOff,ft);}
+ else{
+   scan(idx.fjoinedAll,idx.fOff,ft||foldBn(term));
+   if(idx.supAll)scan(idx.supAll,idx.supOff,term,idx.supIdx);
+ }
  return [...found].sort((a,b)=>a-b);
 }
 function searchSingle(term,ft){
@@ -1294,3 +1320,4 @@ module.exports=async(req,res)=>{
 module.exports._load=load;
 module.exports._TABLES=TABLES;
 module.exports._searchEntry=searchEntry;
+module.exports._foldBn=foldBn;
