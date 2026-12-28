@@ -115,10 +115,10 @@ Base URL: `https://geo.jummania.com/api`
 No authentication is required and CORS is open. List responses use a consistent envelope:
 
 ```json
-{ "data": [], "pagination": { "currentPage": 1, "perPage": 10, "total": 0, "totalPages": 0 } }
+{ "data": [], "pagination": { "currentPage": 1, "perPage": 10, "total": 0, "totalPages": 1 } }
 ```
 
-All list endpoints accept `page` and `perPage` (5–100, default 10) for pagination; legacy `limit`/`offset` are also accepted.
+All list endpoints accept `page` and `perPage` (5–100, default 10) for pagination; legacy `limit`/`offset` are also accepted. An empty result is page 1 of 1 (`totalPages: 1`). Invalid numeric parameters — a non-integer or negative `page`/`perPage`/`limit`/`offset`, a non-numeric id filter such as `district_id=abc`, a duplicate parameter, or conflicting `perPage`+`limit` / `page`+`offset` — answer `400` instead of a silently clamped or empty list. Bengali digits are accepted in numeric parameters.
 
 URLs are canonical and stable: ids are never reused or renumbered, and
 non-canonical forms (different case, trailing slash, underscore slug,
@@ -149,7 +149,7 @@ answer `301` to the canonical `/<table>/<id>` (UI) or
 | `GET /api/river-districts?river_id=` | Junction tables: `<entity>-divisions/districts/upazilas` and `port-rivers` |
 | `GET /api/analysis` | Aggregate analysis |
 | `GET /api/<table>/<id>` | A single row by id |
-| `GET /api/search?q=` | Contains-search across all tables, in Bengali or English |
+| `GET /api/search?q=` | Search across all tables, in Bengali or English: contains-matching, multiword place+parent (`তালশহর ব্রাহ্মণবাড়িয়া`), generic table words (`নদী`, `রেলস্টেশন`, `পোস্ট অফিস`, `waterfall`, `বিশ্ববিদ্যালয়`) returning that table first, and curated major-river aliases (`padma` finds পদ্মা) |
 
 Parent filters follow the parent chain: a table that stores only its
 smallest parent still accepts the larger ones — for example
