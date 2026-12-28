@@ -57,10 +57,13 @@ const STATIC = new Map([
 const SITEMAP_RE = /^\/sitemaps\/[a-z]+-\d+\.xml$/;
 
 function liteSpeedTtl(req, status) {
-  // Cache only deterministic answers. no-store (exception fallback,
-  // health, purge) and 5xx/304/OPTIONS never enter LiteSpeed Cache.
+  // Cache ONLY 200. Redirects/errors must never enter LiteSpeed
+  // Cache: a cached 301 /api/ -> /api (30 days) kept the /api
+  // redirect loop alive on geo.jummania.com even after the code
+  // fix, restart and purge (2026-12-28). no-store (exception
+  // fallback, health, purge) and 5xx/304/OPTIONS likewise.
   if (req.method !== 'GET' && req.method !== 'HEAD') return 0;
-  if (![200, 301, 400, 404, 405].includes(status)) return 0;
+  if (status !== 200) return 0;
   const pathname = req.url.split('?')[0];
   // Search results: 1 day is plenty (data changes only on deploy,
   // and deploy purges); detail/list/API keep the full 30 days.
@@ -81,11 +84,18 @@ function decorate(req, res) {
       }
       const cc = String(res.getHeader('Cache-Control') || '');
       const ttl = cc.includes('no-store') ? 0 : liteSpeedTtl(req, res.statusCode);
-      if (ttl > 0 && !res.hasHeader('X-LiteSpeed-Cache-Control')) {
-        // no-vary: no cookies, no per-visitor content; the query
-        // string is part of the cache key, so ?lang=en / ?page=2 /
-        // ?q= each cache separately, exactly as needed.
-        res.setHeader('X-LiteSpeed-Cache-Control', `public, max-age=${ttl}, no-vary`);
+      if (!res.hasHeader('X-LiteSpeed-Cache-Control')) {
+        if (ttl > 0) {
+          // no-vary: no cookies, no per-visitor content; the query
+          // string is part of the cache key, so ?lang=en / ?page=2 /
+          // ?q= each cache separately, exactly as needed.
+          res.setHeader('X-LiteSpeed-Cache-Control', `public, max-age=${ttl}, no-vary`);
+        } else {
+          // Explicit no-cache: the account .htaccess enables
+          // LiteSpeed cache for / by default, so silence would
+          // still cache redirects/errors. Never again.
+          res.setHeader('X-LiteSpeed-Cache-Control', 'no-cache');
+        }
       }
     }
     return end(...args);
@@ -123,13 +133,13 @@ function serveStatic(req, res, pathname) {
   res.setHeader('Cache-Control', versioned
     ? 'public, max-age=31536000, immutable'
     : 'public, max-age=3600, s-maxage=2592000, stale-while-revalidate=604800');
-  // Set before streaming starts (headers are sent with the first chunk).
-  res.setHeader('X-LiteSpeed-Cache-Control', `public, max-age=${MONTH}, no-vary`);
   if (req.headers['if-none-match'] === etag) {
     res.statusCode = 304;
     res.end();
     return true;
   }
+  // Set before streaming starts (headers are sent with the first chunk).
+  res.setHeader('X-LiteSpeed-Cache-Control', `public, max-age=${MONTH}, no-vary`);
   res.statusCode = 200;
   res.setHeader('Content-Length', stat.size);
   if (req.method === 'HEAD') { res.end(); return true; }
