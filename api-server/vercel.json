@@ -14,15 +14,15 @@
       "destination": "/api/page"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)",
       "destination": "/api/page?path=$1"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations)/:id/:slug",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations)/:id/:slug",
       "destination": "/api/page?path=$1/$2/$3"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)/:id",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)/:id",
       "destination": "/api/page?path=$1/$2"
     },
     {
@@ -107,7 +107,7 @@
       ]
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)(/.*)?",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)(/.*)?",
       "headers": [
         {
           "key": "Cache-Control",

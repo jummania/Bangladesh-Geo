@@ -17,7 +17,7 @@ Open dataset, REST API and website for the administrative geography of Banglades
 
 ## Overview
 
-Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village, together with the urban and service geographies that sit alongside it: city corporations and their areas, municipalities and their areas, thanas, postcodes, documented 1971 mass graves (বধ্যভূমি / গণকবর), tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports and universities.
+Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village, together with the urban and service geographies that sit alongside it: city corporations and their areas, municipalities and their areas, thanas, postcodes, documented 1971 mass graves (বধ্যভূমি / গণকবর), tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports, universities and government primary schools.
 
 The same data is published in three forms: downloadable JSON, CSV and SQL files in this repository; a free REST API with no key required; and a browsable website for searching and exploring the hierarchy in Bengali or English.
 
@@ -60,9 +60,11 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `railway_stations` | রেলস্টেশন | 571 | smallest evidenced parent |
 | `airports` | বিমানবন্দর | 15 | smallest evidenced parent |
 | `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
-| `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent |
+| `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent; EIIN (BANBEIS 2024) for 155 |
 | `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
-| `medical_colleges` | মেডিকেল কলেজ | 115 | smallest evidenced parent (thana/upazila/district) |
+| `education_institutions` | শিক্ষা প্রতিষ্ঠান | 36,534 | smallest matched parent (thana 33,621, upazila 2,795, district-only 118); BANBEIS 2024, English names only, EIIN |
+| `primary_schools` | সরকারি প্রাথমিক বিদ্যালয় | 65,569 | smallest matched parent (union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194); IPEMIS/DPE government 39,160, nationalized 26,344, experimental 65; code, teachers, students, cluster; private/kindergarten not included |
+| `medical_colleges` | মেডিকেল কলেজ | 115 | smallest evidenced parent (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1) |
 | `gas_fields` | গ্যাসক্ষেত্র | 29 | smallest evidenced parent (union/upazila/district) |
 | `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (union 2, thana 1, upazila 13, district 42, division 4); nationwide products (5) have no parent; name is product only, full registered name in `registered_name_bn/en` |
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (union/thana/upazila/district) |
@@ -76,7 +78,7 @@ Files are organised as follows:
 |---|---|---|
 | JSON | [`data/json/`](data/json/), one file per table | Applications, websites, APIs |
 | CSV | [`data/csv/`](data/csv/), one file per table | Spreadsheets and data analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import (70 tables, primary keys and parent indexes; relations by id columns) |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import (72 tables, primary keys and parent indexes; relations by id columns) |
 | API and website | [`api-server/`](api-server/) | Source of the deployed API and UI |
 
 ### Schema
@@ -152,6 +154,7 @@ answer `301` to the canonical `/<table>/<id>` (UI) or
 | `GET /api/tourist-places?district_id=` | Tourist places |
 | `GET /api/rivers?district_ids=` | Rivers (also `haors`, `bils`, `islands`, `chars`, `hills`, `waterfalls`, `forests`) |
 | `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`, `universities`) |
+| `GET /api/primary-schools?code=&type=` | Govt. primary schools (IPEMIS; also `education-institutions`, `health-facilities`, `medical-colleges`) |
 | `GET /api/river-districts?river_id=` | Junction tables: `<entity>-divisions/districts/upazilas` and `port-rivers` |
 | `GET /api/analysis` | Aggregate analysis |
 | `GET /api/<table>/<id>` | A single row by id |
@@ -253,6 +256,7 @@ Corrections are welcome, particularly with a source: please open an [issue](http
 | Thanas | NICAR approvals (government) for new thanas; base list from supporting source [বাংলাদেশের থানার তালিকা](https://bn.wikipedia.org/wiki/বাংলাদেশের_থানার_তালিকা), Bengali Wikipedia — no published official complete list found |
 | Postcodes and post offices | Bangladesh Post Office (bdpost.gov.bd) and ekdak.com; approximate postcode coordinates from GeoNames (CC BY 4.0) |
 | Mass graves | Ministry of Liberation War Affairs, Government of Bangladesh; [Songramer Notebook](https://songramernotebook.com/killing-fields) |
+| Govt. primary schools | Directorate of Primary Education (DPE), IPEMIS school directory (ipemis.dpe.gov.bd/search-school), collected 28 December 2026; teacher/student totals verified against official IPEMIS totals |
 | Tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports, universities | Government sources first (Parjatan, official river list, Fisheries/DBHWD, WARPO, Forest Department, Bangladesh Railway, CAAB, BLPA/BIWTA, UGC), non-government sources labelled supporting — full per-dataset list in [docs/SOURCES.md](docs/SOURCES.md) and https://geo.jummania.com/sources |
 
 Original government data remains the property of its respective publishers. This project compiles, connects and republishes it in open formats with attribution. Description text taken from Wikipedia/Wikivoyage remains CC BY-SA 4.0, attributed to the respective Wikimedia contributors; approximate postcode coordinates from GeoNames are CC BY 4.0.

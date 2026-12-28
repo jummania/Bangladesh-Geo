@@ -29,6 +29,8 @@
 <url><loc>https://geo.jummania.com/ports</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/universities</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/health-facilities</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/education-institutions</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/primary-schools</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/medical-colleges</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/gas-fields</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/gi-products</loc><changefreq>monthly</changefreq></url>
@@ -12998,6 +13000,4 @@
 <url><loc>https://geo.jummania.com/municipality-areas/2944/padmapukur-area</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2945/pashchim-govt-high-school-area</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2946/sheikh-hasina-high-school-area</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2947/udayan-road</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2948/dakkhin-chenchanikandi</loc><changefreq>monthly</changefreq></url>
 </urlset>

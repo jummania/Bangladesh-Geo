@@ -227,8 +227,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - সূত্র: বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) তালিকা — সরকারি, বেসরকারি, আন্তর্জাতিক, CBHE (২০২৬)
 - Link: [UGC universities](https://www.ugc.gov.bd/universities)
 - Link: [UGC public universities](https://www.ugc.gov.bd/universities/public-universities)
-- Taken: Name (BN/EN), type, smallest parent from address, location
-- Method: UGC list is base; institutions not in UGC removed
+- Taken: Name (BN/EN), type, smallest parent from address, location; EIIN from BANBEIS list of educational institutions 2024 (155 of 181; renamed universities matched under their BANBEIS old names, e.g. Sheikh-family renames, Dr. Momtaz Begum, Brahmaputra International)
+- Method: UGC list is base; institutions not in UGC removed; 9 smallest parents filled from BANBEIS thana/upazila (IBAIS Dhanmondi thana, Rupayan Narayanganj Sadar Model thana, Justice Abu Zafar Siddiquie Kumarkhali thana, Dr. Momtaz Begum Bhairab thana; Metropolitan Sylhet Sadar, Trust Barishal Sadar, IUT/National/Open Gazipur Sadar upazila)
 - Known limits: Some universities lack permanent campus/address; location not for all
 - Update step: Re-check UGC counts for all four types; add new approvals
 - হালনাগাদ: UGC পৃষ্ঠার চার ধরনের সংখ্যা আবার মিলিয়ে দেখা; নতুন অনুমোদন যোগ করা
@@ -251,7 +251,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Directorate General of Medical Education (DGME) portal, public/private medical college list with seats (2026)
 - সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজ ও আসনের তালিকা (২০২৬)
 - Link: [DGME portal](https://portal.dgme.gov.bd/public?tab=student-summary)
-- Taken: Name (BN from supporting Bengali Wikipedia), type (public/private), seats, district; thana/upazila only where the DGME location named it
+- Taken: Name (BN from supporting Bengali Wikipedia), type, seats; smallest verified parent from DGHS Facility Registry / DGME / official college addresses (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1 where smaller parent was conflicting or unevidenced)
 - Known limits: Seats at 8 public colleges include dental-unit seats; 3 new public (2026-27, 50 seats each) + 7 armed-forces colleges added from Medical Education & Family Welfare Division seat list 25 Nov 2026 (via BSS); older seat counts not yet refreshed
 
 ## Gas Fields — গ্যাসক্ষেত্র
@@ -300,3 +300,23 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Known limits: If a main table changes without junction rebuild, relations go stale
 - Update step: After any main table update, rebuild junctions + API/UI/sitemap in the same change
 - হালনাগাদ: যেকোনো মূল তালিকা হালনাগাদের পর junction rebuild + API/UI/sitemap একই change-এ
+
+## Education institutions (BANBEIS)
+
+- Tables / rows: `education_institutions` 36,534 (school 19,718, madrasa 9,259, college 3,362, school & college 1,514, technical 2,353, professional 173, public university 47, private university 108)
+- Source: Bangladesh Bureau of Educational Information and Statistics (BANBEIS), list of educational institutions 2024 Excel files (banbeis.gov.bd): school, college/school & college, madrasa, government technical, independent technical, public/private university, professional
+- Method: 8 Excel files merged; 328 duplicate EIIN rows removed (government technical list is a subset of independent technical); parent matched by district + thana/upazila name with spelling-variant folding and verified aliases (thana 33,621, upazila 2,795, district-only 118); names English only as in source (title-cased), email not published
+- Limits: no separate primary-school list in BANBEIS Excel (primary/CCESD files are statistics chapters) — government primary schools are in `primary_schools` (IPEMIS, below); BANBEIS university names are older (155) than the UGC list in `universities` (181) — renamed universities appear under old names here
+- Update: re-download the BANBEIS Excel files and re-run the merge when a new survey year is published
+
+## Govt. Primary Schools (IPEMIS) — সরকারি প্রাথমিক বিদ্যালয়
+
+- Tables / rows: `primary_schools` 65,569 (government 39,160, nationalized 26,344, experimental 65)
+- Source: Directorate of Primary Education (DPE), IPEMIS public school directory, collected district by district on 28 December 2026
+- সূত্র: প্রাথমিক শিক্ষা অধিদপ্তর (DPE), IPEMIS বিদ্যালয় তালিকা, ২৮ ডিসেম্বর ২০২৬ জেলাওয়ারী সংগৃহীত
+- Link: [IPEMIS school directory](https://ipemis.dpe.gov.bd/search-school)
+- Taken: Name (Bengali/English as in source), school code, type, teachers (total 372,980), students (total 10,002,204; missing for 10 schools), cluster (Bengali/English), smallest matched parent
+- Method: District-wise paginated collection from the public directory; school code/id unique for all 65,569; teacher and student totals match the official IPEMIS school-stat totals exactly. Parent matched by name with spelling-variant folding and documented aliases, unique matches only (never guessed): union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194 (Matlab and Cumilla Sadar split upazilas and Khulna Sadar, where no smaller parent could be verified)
+- Known limits: Private and kindergarten schools are not in the IPEMIS directory and are not included; English names are sometimes short or ALL-CAPS as in the source; no coordinates in the source
+- Update step: Re-collect the IPEMIS directory, diff by school code, and verify teacher/student totals against the official totals before publishing
+- হালনাগাদ: IPEMIS তালিকা আবার সংগ্রহ করে school code দিয়ে diff; প্রকাশের আগে শিক্ষক/শিক্ষার্থী মোট সরকারি মোটের সঙ্গে মিলিয়ে দেখা
