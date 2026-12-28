@@ -154,7 +154,7 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 .section-head .copy-link{flex:none;margin-left:auto}
 .copy-link{display:inline-block;border:1.5px solid var(--green);background:#fff;color:var(--green);
   border-radius:999px;padding:2px 10px;font-size:12.5px;line-height:1.5;font-weight:700;white-space:nowrap}
-.copy-link:hover{background:var(--green);color:#fff;text-decoration:none}
+.copy-link:hover,a.copy-link:hover,.seo-prerender a.copy-link:hover{background:var(--green);color:#fff;text-decoration:none}
 @media(max-width:560px){.section-head{gap:8px}.copy-link{padding:2px 8px;font-size:12px}}
 .pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 24px;flex-wrap:nowrap}
 .pager>*{white-space:nowrap}
