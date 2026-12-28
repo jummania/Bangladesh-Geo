@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain135: binary gzip bundle, remove base64" />
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain136: revert binary bundle, restore base64 gzip" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -91,6 +91,8 @@
     <MESSAGE value="plain132: remove log/provenance fields, minimal data" />
     <MESSAGE value="plain134: verified data fixes, search/API improvements, minimal relational data" />
     <MESSAGE value="plain135: binary gzip bundle, remove base64" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain135: binary gzip bundle, remove base64" />
+    <MESSAGE value="plain135: base64 data files, remove binary gzip" />
+    <MESSAGE value="plain136: revert binary bundle, restore base64 gzip" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain136: revert binary bundle, restore base64 gzip" />
   </component>
 </project>

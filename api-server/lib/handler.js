@@ -67,7 +67,7 @@ const TABLES={
 };
 const cache={};
 const collator=new Intl.Collator('bn',{numeric:true});
-function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
+function norm(v){if(v==null||v==='')return '';const s=String(v);return (/^[\x00-\x7F]*$/.test(s)?s:s.normalize('NFC')).trim().toLowerCase();}
 // Bengali spelling-variant folding for search (Jumman, 2026-12-27):
 // searching পুথাই must find পূথাই. Fold term and haystack alike:
 // উ/ূ, ই/ী, ণ/ন, শ/ষ/স, ড়/ঢ়/র, য়/য, chandrabindu optional.
@@ -77,20 +77,32 @@ function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
 // Round 40: also fold Bengali digits (১০০০ postcode), curly quotes and
 // punctuation (cox’s / dhaka! / ঢাকা।), spaces (কক্স বাজার = কক্সবাজার)
 // and old English spellings (comilla/chittagong/barisal/dacca).
-function foldBn(s){return String(s||'')
- .replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)])
- .replace(/(?:ward\s*(?:no\.?)?|ওয়ার্ড\s*(?:নং)?)\s*0*(\d+)/g,'ward$1')
- .replace(/ড়/g,'র').replace(/ঢ়/g,'র').replace(/য়/g,'য')
- .replace(/ঊ/g,'উ').replace(/ূ/g,'ু')
- .replace(/ঈ/g,'ই').replace(/ী/g,'ি')
- .replace(/ণ/g,'ন').replace(/[শষ]/g,'স')
- .replace(/[\u0981\u200c\u200d]/g,'')
- .replace(/chittagong|chottogram/g,'chattogram').replace(/comilla/g,'cumilla')
- .replace(/barisal/g,'barishal').replace(/dacca/g,'dhaka')
- .replace(/coxbazar/g,'coxsbazar').replace(/\bst\.?\s/g,'saint')
- .replace(/jessore/g,'jashore').replace(/bogra/g,'bogura').replace(/shylet/g,'sylhet')
- .replace(/[\s'’‘"“”.,!?।;:\-–—()\[\]\/\\*_+&%#@~`^=<>|]+/g,'')
- .replace(/coxbazar/g,'coxsbazar');} // round57: 'cox bazar' (space) folded to coxbazar, missed coxsbazar
+// Speed (2026-12-28): cold search folded every field of every row
+// (152k rows x 22 fields, mostly null) and timed out on Vercel.
+// Empty fields are skipped in the entry builders below, and foldBn
+// is one pass with a char map instead of ~20 regex replaces.
+// Output is identical to the old chain (verified over all values).
+const FOLD_MAP={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9','ড়':'র','ঢ়':'র','য়':'য','ঊ':'উ','ূ':'ু','ঈ':'ই','ী':'ি','ণ':'ন','শ':'স','ষ':'স'};
+function foldBn(s){
+ if(!s)return '';
+ s=String(s);
+ if(s.includes('ward')||s.includes('ওয়ার্ড'))
+   s=s.replace(/[০-৯]/g,d=>FOLD_MAP[d])
+      .replace(/(?:ward\s*(?:no\.?)?|ওয়ার্ড\s*(?:নং)?)\s*0*(\d+)/g,'ward$1');
+ if(/[a-z]/.test(s)){
+   if(s.includes('chittagong')||s.includes('chottogram'))s=s.replace(/chittagong|chottogram/g,'chattogram');
+   if(s.includes('comilla'))s=s.replace(/comilla/g,'cumilla');
+   if(s.includes('barisal'))s=s.replace(/barisal/g,'barishal');
+   if(s.includes('dacca'))s=s.replace(/dacca/g,'dhaka');
+   if(s.includes('coxbazar'))s=s.replace(/coxbazar/g,'coxsbazar');
+   if(s.includes('st'))s=s.replace(/\bst\.?\s/g,'saint');
+   if(s.includes('jessore'))s=s.replace(/jessore/g,'jashore');
+   if(s.includes('bogra'))s=s.replace(/bogra/g,'bogura');
+   if(s.includes('shylet'))s=s.replace(/shylet/g,'sylhet');
+ }
+ s=s.replace(/ড়|ঢ়|য়|[০-৯ঊূঈীণশষ\u0981\u200c\u200d\s'’‘"“”.,!?।;:\-–—()\[\]\/\\*_+&%#@~`^=<>|]/g,ch=>FOLD_MAP[ch]||'');
+ return s.includes('coxbazar')?s.replace(/coxbazar/g,'coxsbazar'):s;
+}
 // Round 59: all-digit folded terms fold at any length — thana_code ৫১
 // returned 0 while 51 returned 803 (folded '51' is <3 chars); Bengali
 // and Latin digit queries must give the same set.
@@ -150,8 +162,11 @@ const TYPE_LABEL_EN={international:'International',domestic:'Domestic',public:'P
 const STATUS_LABEL_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
 const STATUS_LABEL_EN={proposed:'Proposed',closed:'Closed',suspended:'Suspended',vanished:'Vanished (submerged)',existing:'Existing',declared:'Declared',operational:'Operational',operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
 const CATEGORY_SHORT={domestic_prior_approval:['অভ্যন্তরীণ','Domestic'],domestic_no_service:['অভ্যন্তরীণ','Domestic'],operational_bot:['চালু','Operational'],declared_not_operational:['ঘোষিত','Declared'],declared_awaiting_activation:['ঘোষিত','Declared'],declared_reconstruction:['ঘোষিত','Declared'],declared_closed_awaiting_reopening:['ঘোষিত','Declared','বন্ধ','Closed'],vanished:['হারিয়ে গেছে','নিমজ্জিত','Vanished'],'মেট্রোপলিটন থানা':['মেট্রোপলিটন','Metropolitan thana','Metropolitan'],'নন-মেট্রোপলিটন থানা':['নন-মেট্রোপলিটন','Non-metropolitan thana','Non-metropolitan'],'চালু':['Operational'],'নিস্ক্রিয়':['নিষ্ক্রিয়','Inactive'],'পুনঃনির্মানধীন':['পুনর্নির্মাণাধীন','Under reconstruction'],'পুনঃনির্মাণ':['পুনর্নির্মাণ','Under reconstruction'],'আন্তঃনগর চালু নাই':['আন্তঃনগর চালু নেই','No intercity service'],'বন্ধ':['Closed'],'সক্রিয় নয়':['Not active'],'তৃতীয় শ্রেণি':['Third class'],'সাময়িক বন্ধ':['Temporarily closed'],'শুরু হতে যাচ্ছে':['About to start'],'টার্মিনাল':['Terminal']};
+const categoryCache=new Map();
 function categoryVals(row,f){
  const raw=row[f];if(raw==null||raw==='')return '';
+ const ck=Array.isArray(raw)?null:f+'\0'+raw;
+ if(ck!==null&&categoryCache.has(ck))return categoryCache.get(ck);
  const vals=new Set();const add=v=>{if(v)vals.add(String(v).normalize('NFC').trim().toLowerCase());};
  for(const v of (Array.isArray(raw)?raw:[raw])){
   add(v);add(String(v).replace(/_/g,' '));
@@ -159,7 +174,9 @@ function categoryVals(row,f){
   add(STATUS_LABEL_BN[v]);add(STATUS_LABEL_EN[v]);
   for(const a of (CATEGORY_SHORT[v]||[]))add(a);
  }
- return [...vals].join('\n');
+ const out=[...vals].join('\n');
+ if(ck!==null)categoryCache.set(ck,out);
+ return out;
 }
 
 // Round 41: code fields match exact only — substring would flood
@@ -167,22 +184,34 @@ function categoryVals(row,f){
 const CODE_FIELDS=new Set(['bbs_code','station_code','iata','icao','ward_code','mauza_code','village_code','thana_code']);
 const normCache=new WeakMap();
 let _wt=null,_wv=false;
-function score(row,term,ft){
- // Symbol-only query (*, () matched mauza "(Part)"/* suffixes: 105k flood.
- if(term!==_wt){_wt=term;_wv=/[\p{L}\p{N}]/u.test(term);}
- if(!_wv)return null;
- let best=null;
+function searchEntry(row){
  let entry=normCache.get(row);
  if(!entry){
-   const vals=SEARCH_FIELDS.map(f=>CATEGORY_FIELDS.has(f)?categoryVals(row,f):norm(row[f]));
-   const fvals=vals.map((v,i)=>CATEGORY_FIELDS.has(SEARCH_FIELDS[i])?v.split('\n').map(foldBn).join('\n'):foldBn(v));
+   // Skip null/empty fields: most of the 22 are empty per row, and
+   // norm+fold on each was the cold-search timeout (2026-12-28).
+   const vals=new Array(SEARCH_FIELDS.length).fill('');
+   const fvals=new Array(SEARCH_FIELDS.length).fill('');
+   for(let i=0;i<SEARCH_FIELDS.length;i++){
+     const f=SEARCH_FIELDS[i],raw=row[f];
+     if(raw==null||raw==='')continue;
+     vals[i]=CATEGORY_FIELDS.has(f)?categoryVals(row,f):norm(raw);
+     if(vals[i])fvals[i]=CATEGORY_FIELDS.has(f)?vals[i].split('\n').map(foldBn).join('\n'):foldBn(vals[i]);
+   }
    // Joined haystack (own fields only) for one includes() reject: most
    // rows don't match, so avoid 17 field checks per row. Round 56:
    // parent-name matching removed — API search counted every row under
    // a matching parent (ঢাকা: API 3,759 vs page 140); page semantics
    // (own fields) now govern both, so counts unify.
-   entry={vals,fvals,joined:vals.join('\n'),fjoined:fvals.join('\n')};normCache.set(row,entry);
+   entry={vals,fvals,joined:vals.filter(Boolean).join('\n'),fjoined:fvals.filter(Boolean).join('\n')};normCache.set(row,entry);
  }
+ return entry;
+}
+function score(row,term,ft){
+ // Symbol-only query (*, () matched mauza "(Part)"/* suffixes: 105k flood.
+ if(term!==_wt){_wt=term;_wv=/[\p{L}\p{N}]/u.test(term);}
+ if(!_wv)return null;
+ let best=null;
+ const entry=searchEntry(row);
  if(!term.includes('\n')&&!entry.joined.includes(term)&&!(ft&&entry.fjoined.includes(ft)))return null;
  const vals=entry.vals;
  for(let i=0;i<SEARCH_FIELDS.length;i++){
@@ -206,12 +235,101 @@ function score(row,term,ft){
  return best;
 }
 function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
+
+// Precomputed search index (2026-12-28): cold search used to load all
+// 27 tables and norm+fold 730k field values (~11s, Vercel timeout).
+// data/search_index.json.gz holds each searchable row's joined +
+// folded haystack (the exact strings searchEntry builds). A query
+// scans two big strings with indexOf, then only candidate rows are
+// loaded and scored by the same score() — results are unchanged.
+// Regenerate after any data change: node api-server/scripts/build-search-index.js
+// (same rule as totals). Missing/corrupt index falls back to full scan.
+let _searchIndex=null,_searchIndexBad=false;
+function searchIndex(){
+ if(_searchIndex||_searchIndexBad)return _searchIndex;
+ try{
+  const raw=load('search_index');
+  const rows=raw.rows,n=rows.length;
+  const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
+  const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
+  const jParts=new Array(n),fParts=new Array(n);
+  for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
+    jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
+  _searchIndex={tables:raw.tables,tableIdx,ids,jOff,fOff,
+    joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
+  delete cache.search_index; // free the parsed row arrays
+ }catch(e){_searchIndexBad=true;}
+ return _searchIndex;
+}
+function indexCandidates(term,ft){
+ // Row indexes (index order) whose haystack contains term or ft.
+ const idx=searchIndex();if(!idx)return null;
+ const found=new Set();
+ const scan=(hay,off,needle)=>{
+   if(!needle)return;
+   let pos=hay.indexOf(needle);
+   while(pos!==-1){
+     let lo=0,hi=off.length-2;
+     while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
+     found.add(lo);
+     pos=hay.indexOf(needle,off[lo+1]); // one hit per row is enough
+   }
+ };
+ scan(idx.joinedAll,idx.jOff,term);
+ if(ft)scan(idx.fjoinedAll,idx.fOff,ft);
+ return [...found].sort((a,b)=>a-b);
+}
+function searchAll(term,ft){
+ if(!/[\p{L}\p{N}]/u.test(term))return [];
+ const cand=term.includes('\n')?null:indexCandidates(term,ft);
+ const scored=[];
+ if(cand===null){ // fallback: original full scan
+   for(const [table,cfg] of Object.entries(TABLES)){
+     if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+     for(const row of load(cfg.file)){
+       const s=score(row,term,ft);
+       if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+     }
+   }
+   return scored;
+ }
+ const idx=_searchIndex,byTable=new Map();
+ for(const i of cand){
+   const table=idx.tables[idx.tableIdx[i]];
+   if(!byTable.has(table))byTable.set(table,[]);
+   byTable.get(table).push(idx.ids[i]);
+ }
+ const rowByTable=new Map();
+ for(const [table,idList] of byTable){
+   const want=new Set(idList),map=new Map();
+   for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);
+   rowByTable.set(table,map);
+ }
+ for(const i of cand){
+   const table=idx.tables[idx.tableIdx[i]];
+   const row=rowByTable.get(table).get(idx.ids[i]);
+   if(!row)continue; // stale index id; regeneration is the fix
+   const s=score(row,term,ft);
+   if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+ }
+ return scored;
+}
+function candidateIdSet(table,term,ft){
+ // For single-table ?q= filters: ids that can match, or null = scan all.
+ if(term.includes('\n'))return null;
+ const cand=indexCandidates(term,ft);if(cand===null)return null;
+ const idx=_searchIndex,ti=idx.tables.indexOf(table);
+ if(ti===-1)return null;
+ const set=new Set();
+ for(const i of cand)if(idx.tableIdx[i]===ti)set.add(idx.ids[i]);
+ return set;
+}
 function load(name){
  if(cache[name])return cache[name];
  const dir=path.join(__dirname,'..','data');
- const parts=fs.readdirSync(dir).filter(f=>f.startsWith(name+'.json.gz.b64.part')).sort();
- const b64=parts.length?parts.map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join(''):fs.readFileSync(path.join(dir,name+'.json.gz.b64'),'utf8');
- const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
+ const parts=(load._files||(load._files=fs.readdirSync(dir))).filter(f=>f.startsWith(name+'.json.gz.part')).sort();
+ const gz=parts.length?Buffer.concat(parts.map(f=>fs.readFileSync(path.join(dir,f)))):fs.readFileSync(path.join(dir,name+'.json.gz'));
+ const data=JSON.parse(zlib.gunzipSync(gz).toString('utf8'));
  cache[name]=data;hydrate(name,data);return data;
 }
 // Field order (Jumman, 2026-12-27): id first, then parent ids
@@ -222,6 +340,12 @@ function load(name){
 const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','type','type_bn','type_en'];
 const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
 function reorderRow(row){
+ // Stored rows already follow the order; sorting 90k villages on
+ // every cold load was pure waste. Stable sort would keep a
+ // rank-sorted row as-is, so skipping is identical.
+ let prev=-1,ordered=true;
+ for(const k of Object.keys(row)){const r=FIELD_RANK.get(k)??100;if(r<prev){ordered=false;break;}prev=r;}
+ if(ordered)return row;
  const entries=Object.entries(row).sort((a,b)=>(FIELD_RANK.get(a[0])??100)-(FIELD_RANK.get(b[0])??100));
  for(const k of Object.keys(row))delete row[k];
  for(const [k,v] of entries)row[k]=v;
@@ -279,7 +403,7 @@ function hydrate(name,data){
 let totalsCache=null;
 function totals(){
  if(totalsCache)return totalsCache;
- // Precomputed totals (data/totals.json.gz.b64, regenerate when data changes):
+ // Precomputed totals (data/totals.json.gz, regenerate when data changes):
  // avoids decoding villages/city/municipality areas just for parent totals.
  try{const raw=load('totals');const T={};
    for(const [k,v] of Object.entries(raw))T[k]={population_total:v[0],households_total:v[1],
@@ -756,17 +880,9 @@ module.exports=async(req,res)=>{
    const term=norm(q.q);
    if(!term)return send(res,400,{error:'q parameter required'});
    const ft=foldTerm(term);
-   const scored=[];
-   for(const [table,cfg] of Object.entries(TABLES)){
-     // Junction rows have no name; parent-name matching pulled them into
-     // results (ঢাকা: bil-divisions 447 nameless rows) and forced loading
-     // all 37 junction bundles on cold search (round 9).
-     if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
-     for(const row of load(cfg.file)){
-       const s=score(row,term,ft);
-       if(s!==null)scored.push({s,table,row,len:nameLen(row)});
-     }
-   }
+   // Junction rows are not in the index (no name; parent-name matching
+   // pulled them into results, round 9).
+   const scored=searchAll(term,ft);
    scored.sort((a,b)=>boostScore(a.s,a.table,term)-boostScore(b.s,b.table,term)||tableRank(a.table)-tableRank(b.table)||a.len-b.len);
    if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
      const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
@@ -822,6 +938,8 @@ module.exports=async(req,res)=>{
  filtered=applyRanges(parts[0],filtered,q);
  if(q.q&&norm(q.q)){
    const term=norm(q.q),ft=foldTerm(term);
+   const candIds=/[\p{L}\p{N}]/u.test(term)?candidateIdSet(parts[0],term,ft):new Set();
+   if(candIds)filtered=filtered.filter(r=>candIds.has(r.id));
    filtered=filtered.map(r=>({s:score(r,term,ft),r})).filter(x=>x.s!==null)
      .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
  }
@@ -830,3 +948,7 @@ module.exports=async(req,res)=>{
  const data=filtered.slice(page.offset,page.offset+page.perPage).map(r=>enrich(parts[0],r));
  return send(res,200,{data,pagination:page});
 };
+// For api-server/scripts/build-search-index.js only (not HTTP).
+module.exports._load=load;
+module.exports._TABLES=TABLES;
+module.exports._searchEntry=searchEntry;

@@ -1,6 +1,6 @@
 # Sources and update runbook
 
-How each Bangladesh Geo dataset was built and how to refresh it. Follow this file source by source: open the link, compare count and names, verify changes, then update JSON data, API bundle, UI and sitemap in the same change. Never invent names, coordinates or parents; uncertain values stay null. After any main-table change, rebuild junction tables. Footer last-updated date is a single constant; update it when data changes.
+How each Bangladesh Geo dataset was built and how to refresh it. Follow this file source by source: open the link, compare count and names, verify changes, then update JSON data, API bundle, UI and sitemap in the same change. Never invent names, coordinates or parents; uncertain values stay null. After any main-table change, rebuild junction tables. Footer last-updated date is a single constant; update it when data changes. The API bundle in `api-server/data/` is binary gzip (`*.json.gz`, villages in 4 `.part` chunks); after any data change also regenerate the search index with `node api-server/scripts/build-search-index.js`, or search will miss new/changed rows.
 
 Government source first: for country-wide lists the government source is the primary credit and update source wherever one exists; non-government sources are credited as supporting only, honestly. Where a government list exists but was not the base used, the update step names it as the future base.
 
