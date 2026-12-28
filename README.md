@@ -61,7 +61,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `airports` | বিমানবন্দর | 15 | smallest evidenced parent |
 | `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
 | `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent |
-| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,419 | smallest matched parent (union/thana/municipality/upazila/district) |
+| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 

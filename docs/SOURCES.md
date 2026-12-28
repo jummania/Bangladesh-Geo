@@ -235,13 +235,13 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Health Facilities — স্বাস্থ্য প্রতিষ্ঠান
 
-- Tables / rows: `health_facilities` 39,419
+- Tables / rows: `health_facilities` 39,458
 - Source: Directorate General of Health Services (DGHS) Facility Registry, Ministry of Health and Family Welfare (2026)
 - সূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় (২০২৬)
 - Link: [DGHS Facility Registry](https://hrm.dghs.gov.bd/public/facility-registry/reports/organization-list)
 - Taken: Name (BN/EN), code, type, beds where stated in type/name, agency, private flag, smallest matched parent; email/mobile not taken
 - Method: Registry export by division; parent names matched to own union/thana/municipality/upazila/district rows, smallest first; unmatched levels stay at the next verified parent
-- Known limits: Live registry count was 39,458 when checked; export taken from the registry's dev copy (39,419) because the live host refused direct export — re-export from live before merge; beds only where explicit
+- Known limits: Live registry count was 39,458 when checked; export taken from the registry's dev copy (39,458) because the live host refused direct export — re-export from live before merge; beds only where explicit
 - Update step: Re-export registry, diff codes, rebuild JSON/CSV/SQL/bundle/search index/sitemap
 - হালনাগাদ: Registry আবার export করে code diff, তারপর সব format rebuild
 

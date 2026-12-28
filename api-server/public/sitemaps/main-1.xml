@@ -28,6 +28,7 @@
 <url><loc>https://geo.jummania.com/airports</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/ports</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/universities</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/health-facilities</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/sources</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/analysis</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/privacy</loc><changefreq>monthly</changefreq></url>
@@ -12999,5 +13000,4 @@
 <url><loc>https://geo.jummania.com/municipality-areas/2951/tegharia</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2952/uttar-chenchanikandi</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2953/markas-mahalla</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2954/nabinbag</loc><changefreq>monthly</changefreq></url>
 </urlset>
