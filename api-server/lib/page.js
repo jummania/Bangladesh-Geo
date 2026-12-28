@@ -375,7 +375,7 @@ const SOURCES={
  hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
  waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
  forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: ট্রেন সংখ্যা বাংলাদেশ রেলওয়ের app.rail.bd (সরকারি) থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে ৫৭১টি — সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই; নিষ্ক্রিয়/বন্ধ স্টেশনও তালিকায় আছে, অবস্থা detail-এ চিহ্নিত।',
+ 'railway-stations':'বিশেষ দ্রষ্টব্য: ট্রেন সংখ্যা বাংলাদেশ রেলওয়ের app.rail.bd (সরকারি) থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে ৫৭২টি — সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই; নিষ্ক্রিয়/বন্ধ স্টেশনও তালিকায় আছে, অবস্থা detail-এ চিহ্নিত।',
  airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, পূর্বানুমতি ৩, সেবা নেই ৩, প্রস্তাবিত ১।',
  ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
@@ -394,7 +394,7 @@ const SOURCES_EN={
  hills:'Note: no official complete hill list exists; this follows Bengali Wikipedia peak list and categories. Heights are GPS-based; officially recognised highest is Tazing Dong (Bijoy), by GPS Saka Haphong is highest.',
  waterfalls:'Note: no official complete waterfall list exists; this follows the Bengali Wikipedia waterfall category with verified locations.',
  forests:'Note: terrestrial protected forests — 19 national parks, 19 wildlife sanctuaries, 10 ecoparks, 2 safari parks, 3 others; per Forest Department declarations (Wikipedia list). Marine protected areas and dolphin sanctuaries are not included.',
- 'railway-stations':'Note: train counts from Bangladesh Railway app.rail.bd (government); base list of 571 from supporting Bengali Wikipedia and RailTrack BD — no official complete station list is published; inactive/closed stations are included, with status marked on the detail page.',
+ 'railway-stations':'Note: train counts from Bangladesh Railway app.rail.bd (government); base list of 572 from supporting Bengali Wikipedia and RailTrack BD — no official complete station list is published; inactive/closed stations are included, with status marked on the detail page.',
  airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, 3 prior approval, 3 no service, 1 planned.',
  ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
@@ -968,7 +968,7 @@ function render(meta,prerender,status){
    // Footer internal links keep English; /api and /sitemap.xml stay plain.
    html=html.replace(/<footer>[\s\S]*?<\/footer>/,f=>f.replace(/href="\/(?!api"|sitemap\.xml")([^"]*)"/g,
      (m,p)=>{const [pp,ph]=p.split('#');return 'href="/'+pp+'?lang=en'+(ph?'#'+ph:'')+'"';}));
-   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,248','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['571','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
+   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,248','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['572','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -1103,7 +1103,7 @@ const showArea=table=>!NO_AREA.has(table);
 // IS the district, the জেলা column beside it already shows that value —
 // repeating it under এলাকা is the শাহবাগ-thana-twice duplication Jumman
 // banned. Dash there honestly marks "no smaller parent known yet"
-// (tourist 1,259/2,248, mass-graves 1,305/3,058, railway 213/571).
+// (tourist 1,259/2,248, mass-graves 1,305/3,058, railway 213/572).
 // The column stays: for the other rows it is the only place the
 // smallest parent (village/union/thana/upazila) is visible in the list.
 function areaCell(table,r){
@@ -1172,7 +1172,7 @@ const statusCol=['অবস্থা',r=>textCell(r.status?(isEn()?(STATUS_EN[r.
 // '—' is useless in the list; the value stays on the detail page and in
 // the API. Removed: mass-graves মৌজা (dash 2,842/3,030 = 93.8%) and
 // অবস্থান (location_text mostly repeats এলাকা/জেলা), waterfalls উচ্চতা
-// (dash 38/40), railway অবস্থা (status dash 571/571; status_bn on detail),
+// (dash 38/40), railway অবস্থা (status dash 572/572; status_bn on detail),
 // islands আয়তন (dash 58/108 = 53.7%). Rivers মূল নদী kept despite 62.3%
 // dash: parent relation Jumman explicitly asked for (534 filled).
 const TABLE_COLS={
@@ -2405,8 +2405,8 @@ module.exports=async(req,res)=>{
   }else{
     out=render({title:L('বাংলাদেশ জিও — Bangladesh Geo | গ্রাম, নদী, ভ্রমণের জায়গাসহ বাংলাদেশের উন্মুক্ত তথ্য',
         'Bangladesh Geo — বাংলাদেশ জিও | Open data on Bangladesh: villages, rivers, tourist places and more'),
-      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭১ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
-        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,248 tourist places, 9,788 post offices, 571 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
+      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭২ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
+        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,248 tourist places, 9,788 post offices, 572 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
       canonical:SITE+'/',noindex:dirtyParams(q).length>0},
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>`
       +pageSearchHtml('/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})},q.q,L('এই তালিকায় খুঁজুন…','Search this list…'))
