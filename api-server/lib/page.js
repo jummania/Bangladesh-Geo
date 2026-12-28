@@ -2496,7 +2496,11 @@ module.exports=async(req,res)=>{
         const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদীসমূহ','Distributaries')
           :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),
-          `<a href="#table-${region}">${isEn()?bnNum(rows.length):bnNum(rows.length)+'টি'}</a>`]);}
+          // Explicit detail path (not bare #anchor): the count must
+          // land on this page's related section even when copied,
+          // middle-clicked, or clicked from a ?q=-filtered detail
+          // where that section is hidden (Jumman, 2026-12-28).
+          `<a href="${detailPath(table,row)}${langQ()}#table-${region}">${isEn()?bnNum(rows.length):bnNum(rows.length)+'টি'}</a>`]);}
       // Each related table paginates/sorts independently; child keeps the
       // plain ?page=&sort= names, tourist its touristPage/tsort names.
       const paramNames=t=>ch&&t===ch[0]?['page','sort','order']

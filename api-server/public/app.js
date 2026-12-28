@@ -394,7 +394,7 @@ document.addEventListener("click", async e => {
   const a = e.target.closest && e.target.closest("a[data-copy-link]");
   if (!a) return;
   e.preventDefault(); e.stopPropagation();
-  const url = new URL(a.getAttribute("href"), location.origin).href;
+  const url = new URL(a.getAttribute("href"), location.href).href;
   let ok = false;
   try { await navigator.clipboard.writeText(url); ok = true; }
   catch (err) {
@@ -1012,7 +1012,7 @@ function embedDetailMap(){
 const spaCache = new Map();
 let spaSeq = 0, spaAbort = null;
 function spaUpdateRoute(url){
-  const u = new URL(url, location.origin);
+  const u = new URL(url, location.href);
   const urlLang = u.searchParams.get("lang") === "en" ? "en" : "bn";
   if (urlLang !== lang) { lang = urlLang; storeSet("geo-lang", lang); }
   const segs = u.pathname.split("/").filter(Boolean).map(safeDecode);
@@ -1053,7 +1053,7 @@ function updateApiLinks(target){
   });
 }
 async function spaNavigate(url, push = true, regionName = null, restoreY = null){
-  const target = new URL(url, location.origin);
+  const target = new URL(url, location.href);
   const path = target.pathname + target.search;
   if(push && path === location.pathname + location.search && !target.hash) return;
   if((target.searchParams.get("lang") === "en" ? "en" : "bn") !== lang){
@@ -1133,7 +1133,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
             .filter(k => oldP.get(k) !== newP.get(k));
           if(changed.length) main.querySelectorAll("a[href]").forEach(link => {
             if(newRegion.contains(link)) return;
-            const u = new URL(link.getAttribute("href"), location.origin);
+            const u = new URL(link.getAttribute("href"), location.href);
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
               if(v === null) u.searchParams.delete(k); else u.searchParams.set(k, v); });
@@ -1322,7 +1322,10 @@ document.addEventListener("click", e => {
   // content both switch). Intercepting it here (capture phase) stopped that
   // handler from ever running — JS-on language change silently did nothing.
   if(a.id === "langToggle") return;
-  const url = new URL(a.getAttribute("href"), location.origin);
+  // Base is location.href, never location.origin: a hash-only href
+  // (#table-child detail counts, #main skip link) resolved against
+  // the origin becomes /#… and navigates home (Jumman, 2026-12-28).
+  const url = new URL(a.getAttribute("href"), location.href);
   if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api" || /\.(?:xml|txt|svg|css|js)$/.test(url.pathname)) return;
   if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
   e.preventDefault(); e.stopPropagation();
@@ -1332,7 +1335,7 @@ document.addEventListener("click", e => {
 document.addEventListener("submit", e => {
   const form = e.target;
   if(!form || (form.method || "get").toLowerCase() !== "get") return;
-  const action = new URL(form.getAttribute("action") || location.pathname, location.origin);
+  const action = new URL(form.getAttribute("action") || location.pathname, location.href);
   if(action.origin !== location.origin || action.pathname.startsWith("/api")) return;
   e.preventDefault();
   const p = new URLSearchParams();
