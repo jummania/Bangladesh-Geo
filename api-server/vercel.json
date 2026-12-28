@@ -18,6 +18,10 @@
       "destination": "/api/page?path=$1"
     },
     {
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities)/:id/:slug",
+      "destination": "/api/page?path=$1/$2/$3"
+    },
+    {
       "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)/:id",
       "destination": "/api/page?path=$1/$2"
     },

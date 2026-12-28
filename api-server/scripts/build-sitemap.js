@@ -1,0 +1,81 @@
+// Regenerate api-server/public/sitemap.xml + sitemaps/*.xml from
+// data/json. Run after any data change (rows added/removed/renamed):
+//   node api-server/scripts/build-sitemap.js
+// Detail URLs carry the name-en slug (/divisions/6/sylhet), same rule
+// as lib/page.js slugOf — keep the three copies in sync. Rows with no
+// name_en keep the plain /<table>/<id> URL. The JSON API is not listed
+// (robots.txt blocks /api/ on purpose; pages are what get indexed).
+const fs = require('fs'), path = require('path');
+const SITE = 'https://geo.jummania.com';
+const root = path.join(__dirname, '..', '..');
+const slugOf = row => {
+  if (!row || !row.name_en) return null;
+  const slug = String(row.name_en).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/&/g, ' and ').replace(/['\u2019]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  return slug || null;
+};
+// UI slug -> data file (main tables only; junctions have no pages).
+const TABLES = {
+  divisions: 'divisions', districts: 'districts', upazilas: 'upazilas',
+  unions: 'unions', villages: 'villages',
+  'city-corporations': 'city_corporations', 'city-areas': 'city_areas',
+  municipalities: 'municipalities', 'municipality-areas': 'municipality_areas',
+  'special-units': 'special_units', 'mass-graves': 'mass_graves',
+  postcodes: 'postcodes', thanas: 'thanas', 'post-offices': 'post_offices',
+  'tourist-places': 'tourist_places', rivers: 'rivers', haors: 'haors',
+  bils: 'bils', islands: 'islands', chars: 'chars', hills: 'hills',
+  waterfalls: 'waterfalls', forests: 'forests',
+  'railway-stations': 'railway_stations', airports: 'airports',
+  ports: 'ports', universities: 'universities',
+};
+// Detail order in the main sitemaps (villages get their own files).
+const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
+  'city-corporations', 'city-areas', 'municipalities', 'municipality-areas',
+  'thanas', 'special-units', 'mass-graves', 'postcodes', 'post-offices',
+  'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'hills',
+  'waterfalls', 'forests', 'railway-stations', 'airports', 'ports',
+  'universities'];
+const rowsOf = t => JSON.parse(fs.readFileSync(
+  path.join(root, 'data', 'json', TABLES[t] + '.json'), 'utf8'));
+const detailUrl = (t, r) => '/' + t + '/' + r.id + (slugOf(r) ? '/' + slugOf(r) : '');
+
+const main = ['/', ...Object.keys(TABLES).map(t => '/' + t),
+  '/sources', '/analysis', '/privacy', '/terms', '/disclaimer',
+  '/editorial-policy'];
+for (const t of DETAIL_ORDER)
+  for (const r of rowsOf(t)) main.push(detailUrl(t, r));
+const villages = rowsOf('villages').map(r => detailUrl('villages', r));
+
+const chunk = (arr, n) => {
+  const out = [];
+  for (let i = 0; i < arr.length; i += n) out.push(arr.slice(i, i + n));
+  return out;
+};
+const xml = urls => '<?xml version="1.0" encoding="UTF-8"?>\n'
+  + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+  + urls.map(u => `<url><loc>${SITE}${u}</loc><changefreq>monthly</changefreq></url>`).join('\n')
+  + '\n</urlset>\n';
+const dir = path.join(__dirname, '..', 'public', 'sitemaps');
+fs.mkdirSync(dir, { recursive: true });
+const files = [];
+chunk(main, 13000).forEach((urls, i) => {
+  const name = `main-${i + 1}.xml`;
+  fs.writeFileSync(path.join(dir, name), xml(urls));
+  files.push(name);
+});
+chunk(villages, 23000).forEach((urls, i) => {
+  const name = `villages-${i + 1}.xml`;
+  fs.writeFileSync(path.join(dir, name), xml(urls));
+  files.push(name);
+});
+// Remove stale chunk files from a previous, larger run.
+for (const f of fs.readdirSync(dir))
+  if (/^(main|villages)-\d+\.xml$/.test(f) && !files.includes(f))
+    fs.unlinkSync(path.join(dir, f));
+fs.writeFileSync(path.join(__dirname, '..', 'public', 'sitemap.xml'),
+  '<?xml version="1.0" encoding="UTF-8"?>\n'
+  + '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+  + files.map(f => `<sitemap><loc>${SITE}/sitemaps/${f}</loc></sitemap>`).join('\n')
+  + '\n</sitemapindex>\n');
+console.log(`sitemap: ${main.length + villages.length} URLs in ${files.length} files (${files.join(', ')})`);

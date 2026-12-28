@@ -141,6 +141,32 @@ const idCache={};
 const byId=(table,id)=>{if(id==null)return null;
  if(!idCache[table]){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);}
  return idCache[table].get(Number(id))||null;};
+// Detail URL slug (Jumman, 2026-12-28): /<table>/<id>/<name-en-slug>,
+// e.g. /divisions/6/sylhet. The id stays the identity (same-name places
+// never collide); the slug is name_en lowercased, hyphenated, derived
+// only from the stored English name — never transliterated/guessed.
+// Rows with no name_en (rivers, waterfalls, most haors/mass-graves/
+// tourist places) keep the plain /<table>/<id> canonical URL. Any
+// wrong/missing/extra slug 301s to the one canonical form; the JSON
+// API URL (/api/<table>/<id>) is unchanged.
+const slugOf=row=>{
+ if(!row||!row.name_en)return null;
+ const slug=String(row.name_en).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+  .toLowerCase().replace(/&/g,' and ').replace(/['\u2019]/g,'')
+  .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+ return slug||null;};
+const detailPath=(table,row)=>row?'/'+table+'/'+row.id+(slugOf(row)?'/'+slugOf(row):''):null;
+const detailPathById=(table,id)=>{const r=byId(table,id);
+ return r?detailPath(table,r):'/'+table+'/'+id;};
+// Copy-link button for every table section (Jumman, 2026-12-28): a plain
+// anchor link to this section's URL (current path+query, fragment-fetch
+// params stripped) — JS-off it jumps to the section with the URL in the
+// address bar; JS-on app.js intercepts and copies it to the clipboard.
+const copyLinkHtml=anchor=>{
+ const p=new URLSearchParams(currentQuery);
+ p.delete('fragment');p.delete('region');
+ const url=currentPath+(p.toString()?'?'+p.toString():'')+'#'+anchor;
+ return `<p class="copy-link-row"><a class="copy-link" href="${esc(url)}" data-copy-link>${L('লিংক কপি করুন','Copy link')}</a></p>`;};
 
 // Derived parent filters (round 23, mirrors handler.js): UI URL mirrors
 // API, so /villages?upazila_id= must resolve village -> union/special
@@ -384,12 +410,12 @@ function listSentenceHtml(table,total,parentRow,parentTable){
  const cfg=TABLES[table];
  if(isEn()){
    const where=parentRow&&parentTable
-     ?` in <a href="/${parentTable}/${parentRow.id}?lang=en">${esc(nm(parentRow))}</a>`
+     ?` in <a href="${detailPath(parentTable,parentRow)}?lang=en">${esc(nm(parentRow))}</a>`
      :(parentRow?' in '+esc(nm(parentRow)):'');
    return `<strong>${bnNum(total)}</strong> ${total===1?cfg.en:cfg.pluralEn} listed with us so far${where}:`;
  }
  const where=parentRow&&parentTable
-   ?`<a href="/${parentTable}/${parentRow.id}">${esc(locative(nm(parentRow)))}</a> `
+   ?`<a href="${detailPath(parentTable,parentRow)}">${esc(locative(nm(parentRow)))}</a> `
    :(parentRow?esc(locative(nm(parentRow)))+' ':'');
  return `${where}আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(total)}টি</strong> ${cfg.bn}:`;
 }
@@ -437,7 +463,7 @@ function flowClause(table,row,html){
  if(!dids.length)return null;
  const names=dids.map(id=>{const d=byId('districts',id);if(!d)return null;
    const label=isEn()?nm(d):String(nm(d)).replace(/\s*জেলা$/,'');
-   return html?`<a href="/districts/${id}${langQ()}">${esc(label)}</a>`:label;}).filter(Boolean);
+   return html?`<a href="${detailPathById('districts',id)}${langQ()}">${esc(label)}</a>`:label;}).filter(Boolean);
  if(!names.length)return null;
  if(isEn())return `, flowing through ${names.join(', ')}`;
  const joined=names.length>1?names.slice(0,-1).join(', ')+' ও '+names[names.length-1]:names[0];
@@ -499,20 +525,20 @@ function describeHtml(table,row,chain){
   const locEn=row.location_text_en?esc(row.location_text_en)+' area, ':'';
   const flowEnH=flowClause(table,row,true);
   if(flowEnH)first+=flowEnH;
-  else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="/${p.table}/${p.row.id}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
+  else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
   first+='.';
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
-  if(prEn)first+=` It is a distributary of <a href="/rivers/${prEn.id}?lang=en">${esc(nm(prEn))}</a>.`;
+  if(prEn)first+=` It is a distributary of <a href="${detailPath('rivers',prEn)}?lang=en">${esc(nm(prEn))}</a>.`;
   return `<p class="detail-sentence">${first}</p>`;
  }
  let first=`${esc(nm(row))} একটি ${cfg.bn}`;
  const loc=row.location_text_bn?esc(locative(row.location_text_bn+' এলাকা'))+', ':'';
  const flowBnH=flowClause(table,row,true);
  if(flowBnH)first+=flowBnH;
- else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="/${p.table}/${p.row.id}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
+ else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
  first+='।';
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
- if(prBn)first+=` এটি <a href="/rivers/${prBn.id}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
+ if(prBn)first+=` এটি <a href="${detailPath('rivers',prBn)}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
  return `<p class="detail-sentence">${first}</p>`;
 }
 // JS-on embedded map placeholder: empty with JS off (no heading, no iframe
@@ -527,7 +553,7 @@ function detailMapPlaceholder(row,chain){
  const approx=par||(row.coordinate_precision&&row.coordinate_precision!=='exact_place');
  return `<div class="detail-map" data-lat="${lat}" data-lon="${lon}"`
   +(approx?' data-approx="1"':'')
-  +(par?` data-approx-name="${esc(nm(par.row))}" data-approx-href="/${par.table}/${par.row.id}${langQ()}"`:'')
+  +(par?` data-approx-name="${esc(nm(par.row))}" data-approx-href="${detailPath(par.table,par.row)}${langQ()}"`:'')
   +'></div>';
 }
 
@@ -604,9 +630,9 @@ function compareTable(stats,cols,sortKey,param,linkTable,q,anchor){
  const head='<tr><th scope="col" class="num">#</th><th scope="col">'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>{
    const active=k===sortKey;
    return `<th scope="col" class="num"${active?' aria-sort="descending"':''}><a class="sort-link${active?' active':''}" href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}#${anchor}" title="${L('বড় থেকে ছোট সাজান','Sort descending')}">${esc(isEn()?en:bn)}<span aria-hidden="true">${active?' ↓':' ↕'}</span></a></th>`;}).join('')+'</tr>';
- const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
+ const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>`<td class="num">${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
- return `<div class="table-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ return copyLinkHtml(anchor)+`<div class="table-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function extremesHtml(){
  const dists=areaStats('district');
@@ -626,7 +652,7 @@ function extremesHtml(){
  const largestHaor=maxBy(load('haors'),'area_ha');
  const largestBil=maxBy(load('bils'),'area_ha');
  const highestHill=maxBy(load('hills'),'height_m');
- const link=(t,r)=>`<a href="/${t}/${r.id}${langQ()}">${esc(nm(r))}</a>`;
+ const link=(t,r)=>`<a href="${detailPath(t,r)}${langQ()}">${esc(nm(r))}</a>`;
  const rows=[
   [L('সবচেয়ে জনবহুল জেলা','Most populous district'),link('districts',byPop[0].d),bnNum(byPop[0].population)],
   [L('সবচেয়ে কম জনসংখ্যার জেলা','Least populous district'),link('districts',byPop[byPop.length-1].d),bnNum(byPop[byPop.length-1].population)],
@@ -647,7 +673,8 @@ function extremesHtml(){
   [L('সর্বোচ্চ পাহাড়','Highest hill'),link('hills',highestHill),bnNum(highestHill.height_m)+' '+L('মিটার','m')],
  ];
  return `<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`
-  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
+  +copyLinkHtml('analysis-extremes')
+  +`<div class="table-wrap" id="analysis-extremes" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
   +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
@@ -666,7 +693,8 @@ function commonNamesHtml(){
  }
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
  return `<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
-  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
+  +copyLinkHtml('analysis-common-names')
+  +`<div class="table-wrap" id="analysis-common-names" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
   +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}#results">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
@@ -678,7 +706,8 @@ function formedDecadeHtml(){
  add(load('districts'),'districts');add(load('upazilas'),'upazilas');
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
  return `<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`
-  +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
+  +copyLinkHtml('analysis-formed-decades')
+  +`<div class="table-wrap" id="analysis-formed-decades" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
   +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td class="num">${bnNum(decades[d].districts||0)}</td><td class="num">${bnNum(decades[d].upazilas||0)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
@@ -762,7 +791,7 @@ function detailFacts(table,row,extraCounts,chain){
    add('জনসংখ্যার অবস্থান',L(`জনসংখ্যায় ${bnNum(rows.length)}টির মধ্যে ${bnNum(rank)} নম্বর, দেশের ${sharePct(share)}%`,
      `rank ${bnNum(rank)} of ${bnNum(rows.length)} by population, ${sharePct(share)}% of the country`));
  }
- if(row.postcode&&row.postcode_id)addHtml('পোস্টকোড',`<a href="/postcodes/${row.postcode_id}${langQ()}">${esc(row.postcode)}</a>`);
+ if(row.postcode&&row.postcode_id)addHtml('পোস্টকোড',`<a href="${detailPathById('postcodes',row.postcode_id)}${langQ()}">${esc(row.postcode)}</a>`);
  else if(row.postcode)add('পোস্টকোড',row.postcode);
  if(row.upazila_en&&!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_en);
  if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
@@ -819,15 +848,15 @@ function detailFacts(table,row,extraCounts,chain){
  // sentence parent made the lists look incomplete and contradict the
  // sentence (Jumman, 2026-12-27).
  const allDistricts=row.district_ids||[];
- if(allDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',allDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="/districts/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ if(allDistricts.length){const ds=load('districts');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত জেলা':'অবস্থিত জেলা',allDistricts.map(id=>{const d=ds.find(x=>x.id===id);return d?`<a href="${detailPath('districts',d)}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  const allUpazilas=row.upazila_ids||[];
- if(allUpazilas.length){const us=load('upazilas');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত উপজেলা':'অবস্থিত উপজেলা',allUpazilas.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="/upazilas/${id}${langQ()}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ if(allUpazilas.length){const us=load('upazilas');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত উপজেলা':'অবস্থিত উপজেলা',allUpazilas.map(id=>{const u=us.find(x=>x.id===id);return u?`<a href="${detailPath('upazilas',u)}${langQ()}">${esc(isEn()?(u.name_en||u.name_bn):u.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  const allDivisions=row.division_ids||[];
- if(allDivisions.length>1){const vs=load('divisions');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত বিভাগ':'অবস্থিত বিভাগ',allDivisions.map(id=>{const d=vs.find(x=>x.id===id);return d?`<a href="/divisions/${id}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
+ if(allDivisions.length>1){const vs=load('divisions');addHtml(['rivers','haors','bils'].includes(table)?'প্রবাহিত বিভাগ':'অবস্থিত বিভাগ',allDivisions.map(id=>{const d=vs.find(x=>x.id===id);return d?`<a href="${detailPath('divisions',d)}${langQ()}">${esc(isEn()?(d.name_en||d.name_bn):d.name_bn)}</a>`:''}).filter(Boolean).join(', '));}
  // Spanning ports: singular union/thana/municipality in the chain hides
  // the rest (Payra spans 5 unions, Ashuganj-Bhairab 2 thanas).
  for(const [ids,tbl,label] of [[row.union_ids,'unions','অবস্থিত ইউনিয়ন'],[row.thana_ids,'thanas','অবস্থিত থানা'],[row.municipality_ids,'municipalities','অবস্থিত পৌরসভা']])
-  if(Array.isArray(ids)&&ids.length>1){const rs=load(tbl);addHtml(label,ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/${tbl}/${id}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
+  if(Array.isArray(ids)&&ids.length>1){const rs=load(tbl);addHtml(label,ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="${detailPath(tbl,x)}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
  if(table==='city-areas'&&cityThanaId(row))addHtml('থানা',cityThanaCell(row));
  else add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
@@ -844,7 +873,7 @@ function detailFacts(table,row,extraCounts,chain){
  const stnHtml=v=>{if(!v)return null;const id=typeof v==='object'?v.station_id:null;
    const st=id!=null?byId('railway-stations',id):null;
    const label=st?nm(st):(typeof v==='object'?v.name:v);
-   return id!=null&&label?`<a href="/railway-stations/${id}${langQ()}">${esc(label)}</a>`:esc(label||'');};
+   return id!=null&&label?`<a href="${detailPathById('railway-stations',id)}${langQ()}">${esc(label)}</a>`:esc(label||'');};
  addHtml('আগের স্টেশন',stnHtml(row.previous_station));addHtml('পরের স্টেশন',stnHtml(row.next_station));
  if(row.opened_year)add('চালু',isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে');
  if(row.closed_year)add('বন্ধ',isEn()?String(row.closed_year):bnYear(row.closed_year)+' সালে');
@@ -871,14 +900,14 @@ function detailFacts(table,row,extraCounts,chain){
  add('ঘোষণার তারিখ',row.declared_date?(isEn()?row.declared_date:bnYear(row.declared_date)):null);
  const AUTHORITY_BN={'Bangladesh Inland Water Transport Authority (BIWTA)':'বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (বিআইডব্লিউটিএ)','Bangladesh Land Port Authority (BLPA)':'বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ','Chattogram Port Authority':'চট্টগ্রাম বন্দর কর্তৃপক্ষ','Mongla Port Authority':'মোংলা বন্দর কর্তৃপক্ষ','Payra Port Authority':'পায়রা বন্দর কর্তৃপক্ষ','Chattogram Port Authority / BIWTA (inland container terminal)':'চট্টগ্রাম বন্দর কর্তৃপক্ষ / বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (অভ্যন্তরীণ কন্টেইনার টার্মিনাল)'};
  if(row.authority)add('কর্তৃপক্ষ',isEn()?row.authority:(AUTHORITY_BN[row.authority]||row.authority));
- if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="/rivers/${id}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
+ if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="${detailPath('rivers',x)}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  const STATUS_BN_EN={'সক্রিয়':'Active','চালু':'Operational','সচল':'Active','নিস্ক্রিয়':'Inactive','পুনঃনির্মানধীন':'Under reconstruction','পুনঃনির্মাণ':'Under reconstruction','আন্তঃনগর চালু নাই':'No intercity service','কার্যকর':'Operational','চলমান':'Operational','সক্রিয় নয়':'Not active','নির্মাণাধীন':'Under construction','খোলা':'Open','তৃতীয় শ্রেণি':'Third class','সাময়িক বন্ধ':'Temporarily closed','শুরু হতে যাচ্ছে':'About to start','বন্ধ':'Closed','টার্মিনাল':'Terminal','ফ্ল্যাগ স্টেশন':'Flag station'};
  if(row.status_bn)add('অবস্থা',isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):({'নিস্ক্রিয়':'নিষ্ক্রিয়','পুনঃনির্মানধীন':'পুনর্নির্মাণাধীন','পুনঃনির্মাণ':'পুনর্নির্মাণ','আন্তঃনগর চালু নাই':'আন্তঃনগর চালু নেই'}[row.status_bn]||row.status_bn));
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
  if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
  let html='';
- if(items.length)html+='<div class="table-wrap" tabindex="0"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
+ if(items.length)html+=copyLinkHtml('detail-facts')+'<div class="table-wrap" id="detail-facts" tabindex="0"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  const desc=isEn()?(row.description_en||row.description||row.description_bn):(row.description_bn||row.description||row.description_en); if(desc)html+=`<h3>${L('বিবরণ','Description')}</h3><p>${esc(desc)}</p>`;
  return html;
 }
@@ -1026,7 +1055,7 @@ const typeLabel=row=>isEn()
  :(row.type_bn||(Array.isArray(row.type)
  ?row.type.map(t=>TYPE_BN[t]||t).join(', '):(TYPE_BN[row.type]||row.type))||null);
 const placeCell=(table,id)=>{const r=byId(table,id);
- return r?`<a href="/${table}/${r.id}${langQ()}">${esc(nm(r))}</a>`:null;};
+ return r?`<a href="${detailPath(table,r)}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
 // City areas carry thana as text only (no thana_id in data). Link it
 // only on exact evidenced resolution: a unique thana whose Bengali AND
@@ -1049,7 +1078,7 @@ function cityThanaId(r){
 }
 const cityThanaCell=r=>{const id=cityThanaId(r);
  const label=isEn()?(r.thana_en||r.thana_bn):(r.thana_bn||r.thana_en);
- return id?`<a href="/thanas/${id}${langQ()}">${esc(label)}</a>`:textCell(label);};
+ return id?`<a href="${detailPathById('thanas',id)}${langQ()}">${esc(label)}</a>`:textCell(label);};
 // এলাকা column (Jumman, 2026-12-26): only when needed. Fixed-hierarchy
 // tables show their exact parent column instead (জেলা→বিভাগ, উপজেলা→জেলা…),
 // and tables whose own ইউনিয়ন/থানা/উপজেলা/জেলা columns already cover the
@@ -1269,9 +1298,9 @@ function dataTable(table,rows,pg,basePath,params,opts){
     // Secondary name: value only when BOTH names exist — with one name
     // missing it is already the primary (fallback); dash otherwise.
     // The column itself is standard on every table.
-    +(en?`<td><a href="/${table}/${r.id}?lang=en">${esc(r.name_en||r.name_bn||'—')}</a></td>`
+    +(en?`<td><a href="${detailPath(table,r)}?lang=en">${esc(r.name_en||r.name_bn||'—')}</a></td>`
         +`<td>${esc(r.name_bn&&r.name_en?r.name_bn:'—')}</td>`
-       :`<td><a href="/${table}/${r.id}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
+       :`<td><a href="${detailPath(table,r)}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
         +`<td>${esc(r.name_bn&&r.name_en?r.name_en:'—')}</td>`)
    +(table==='ports'?`<td>${(r.river_ids||[]).map(id=>placeCell('rivers',id)).filter(Boolean).join(', ')||'—'}</td>`:'')
    +(showArea(table)?`<td>${areaCell(table,r)||'—'}</td>`:'')
@@ -1308,7 +1337,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
 const linkList=dataTable;
 // Table region: the only part re-fetched on SPA sort/pager/filter, so the
 // rest of the page (hero, detail facts, embedded map) is never reloaded.
-const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
+const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}">${copyLinkHtml('table-'+(name||'main'))}`,TRE='</div><!--table-region-end-->';
 // One search, own boxed section above the tables (Jumman, 2026-12-26):
 // a single ?q= filters EVERY table on the page, not just the first.
 // The box sits outside every table region, so a JS-on fragment swap of
@@ -1431,7 +1460,7 @@ function itemListLd(table,rows,total,name,pg){
  const start=pg?pg.offset:0;
  return {'@type':'ItemList',name,numberOfItems:total,
   itemListElement:slice.map((r,i)=>({'@type':'ListItem',position:start+i+1,
-   name:nm(r),url:`${SITE}/${table}/${r.id}`}))};
+   name:nm(r),url:SITE+detailPath(table,r)}))};
 }
 
 // Sources runbook: per-dataset source, year, method, limits and refresh step,
@@ -1675,7 +1704,7 @@ function errorPage(status,headingBn,headingEn,msgBn,msgEn,table){
 // Canonical URL redirect (round 39): case, trailing/double slash,
 // underscore slug (data-file name), non-canonical id form (leading
 // zero, +id, id.0, Bengali digits) and merged-away duplicate ids all
-// 301 to the one canonical /<table>/<id> URL instead of 404 or a
+// 301 to the one canonical /<table>/<id>[/<name-en-slug>] URL instead of 404 or a
 // duplicate 200. MERGED_IDS: duplicate rows deleted in the tourist /
 // mass-grave dedupe rounds, mapped to the keeper row that absorbed
 // them, so old shared/indexed URLs keep working. Ids are never reused.
@@ -1714,10 +1743,13 @@ function canonicalRoute(raw){
  slug=SLUG_ALIAS[slug]||slug;
  if(!PAGE_SLUGS.has(slug))return null;
  if(segs.length===1)return slug;
- if(segs.length===2&&Object.hasOwn(TABLES,slug)){
+ if((segs.length===2||segs.length===3)&&Object.hasOwn(TABLES,slug)){
    const id=canonId(segs[1]); if(id===null)return null;
    const keeper=MERGED_IDS[slug]&&MERGED_IDS[slug][id];
-   return slug+'/'+(keeper||id);
+   const row=byId(slug,keeper||id);
+   // Unknown id: keep plain form so the detail branch 404s (no slug
+   // redirect hop for a record that does not exist).
+   return row?detailPath(slug,row).slice(1):(segs.length===3?null:slug+'/'+(keeper||id));
  }
  return null;
 }
@@ -1747,7 +1779,7 @@ function legacyTarget(q){
    const id=id0?canonId(id0):null;
    if(tb&&Object.hasOwn(TABLES,tb)&&id){
      const keeper=MERGED_IDS[tb]&&MERGED_IDS[tb][id];
-     path='/'+tb+'/'+(keeper||id);
+     path=detailPathById(tb,keeper||id);
      term=term||q[tab+'_filter']||q.filter||'';
    }
  }else if(tab==='browse'){
@@ -1799,15 +1831,20 @@ module.exports=async(req,res)=>{
  // below rejected it with 400, breaking every detail page on Vercel
  // while list/search/API worked (preview, 2026-12-28). A differing
  // ?id= stays and is still rejected as before.
- const injectedId=parts.length===2&&q.id===parts[1];
+ const injectedId=(parts.length===2||parts.length===3)&&q.id===parts[1];
  if(injectedId)delete q.id;
+ // Same for the slug rewrite's named :slug segment (injected ?slug=):
+ // equal to the route slug it is rewrite plumbing, not a user param —
+ // left in, it polluted canonical redirects and copy-link URLs.
+ const injectedSlug=parts.length===3&&q.slug===parts[2];
+ if(injectedSlug)delete q.slug;
  if(req.method==='GET'||req.method==='HEAD'){
    const canon=canonicalRoute(raw);
    const legacy=canon===''?legacyTarget(q):null;
    if(legacy)return redirect301(req,res,legacy);
    if(canon!==null){
      const params=new URLSearchParams(url.searchParams);
-     params.delete('path');if(injectedId)params.delete('id');
+     params.delete('path');if(injectedId)params.delete('id');if(injectedSlug)params.delete('slug');
      // Vercel rewrites inject ?path=<route> into req.url while keeping
      // the pretty pathname (/search?path=search&q=…). That injected
      // value equals this route, so it is not a user override: stripping
@@ -1835,7 +1872,7 @@ module.exports=async(req,res)=>{
  // url.pathname is /api/page, which sent the JS-off language toggle
  // home from every page (round 39).
  currentPath='/'+parts.join('/');
- const cq=new URLSearchParams(url.searchParams);cq.delete('path');if(injectedId)cq.delete('id');currentQuery=cq.toString();
+ const cq=new URLSearchParams(url.searchParams);cq.delete('path');if(injectedId)cq.delete('id');if(injectedSlug)cq.delete('slug');currentQuery=cq.toString();
  let out;
  try{
   // Round 24 validation (see ALL_FILTERS note): reject what would
@@ -1950,7 +1987,19 @@ module.exports=async(req,res)=>{
       body+=isEn()?`<p class="meta">Total <strong>${bnNum(scored.length)}</strong> ${scored.length===1?'result':'results'}</p>`
         :`<p class="meta">মোট <strong>${bnNum(scored.length)}টি</strong> ফলাফল</p>`;
       if(!scored.length)body+=`<p>${L('কিছু পাওয়া যায়নি। বানান বদলে আবার খুঁজুন।','Nothing found. Try a different spelling.')}</p>`;
-      for(const [table,rows] of Object.entries(groups)){
+      // Grouped search order (Jumman, 2026-12-28): relevance first —
+      // best score in the group, table rank breaking score ties (so
+      // পদ্মা puts rivers before same-name villages) — then result
+      // count descending. Zero-result tables never appear (groups
+      // come from scored rows).
+      const bestScore={};
+      for(const x of scored){const b=boostScore(x.s,x.table,nt);
+        if(bestScore[x.table]===undefined||b<bestScore[x.table])bestScore[x.table]=b;}
+      const groupEntries=Object.entries(groups).filter(([,rows])=>rows.length)
+        .sort((a,b)=>bestScore[a[0]]-bestScore[b[0]]
+          ||tableRank(a[0])-tableRank(b[0])
+          ||b[1].length-a[1].length);
+      for(const [table,rows] of groupEntries){
         const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
         body+=TR('search-'+table)+`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`
@@ -2019,7 +2068,9 @@ module.exports=async(req,res)=>{
       combinedApiParams={...Object.fromEntries(Object.entries(filterParams).filter(([k])=>combinedFilters.has(k))),
         ...(q.q?{q:q.q}:{}),...(st2.sort?{sort:st2.sort,order:st2.order}:{}),
         ...(pg2.page>1?{page:pg2.page}:{}),...(pg2.perPage!==10?{perPage:pg2.perPage}:{})};
-      combinedHtml=TR('rel-'+combined)
+      // Empty second list (search/filter matched nothing) is hidden,
+      // not shown as a 0-count section (Jumman, 2026-12-28).
+      combinedHtml=total2?TR('rel-'+combined)
         +`<h3>${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)}</h3>`
         +`<p>${listSentenceHtml(combined,total2,parentRow,parentTable)}</p>`
         +(isEn()
@@ -2027,7 +2078,7 @@ module.exports=async(req,res)=>{
           :`<p class="meta">মোট <strong>${bnNum(total2)}টি</strong> · পৃষ্ঠা ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · দেখানো হচ্ছে ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`)
         +dataTable(combined,rows2,pg2,'/'+table,params2,
           {pageParam:'page_'+combined,sortParam:'sort_'+combined,orderParam:'order_'+combined,anchor:'table-rel-'+combined})
-        +TRE;
+        +TRE:'';
     }
     const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
       :(isEn()?cfg.pluralEn:cfg.pluralBn);
@@ -2044,7 +2095,7 @@ module.exports=async(req,res)=>{
       +`<p>${esc(sourceLine(table))}</p>`
       +(combined?`<p>${esc(sourceLine(combined))}</p>`:'')
       +`<p>${apiLink(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...(pg.page>1?{page:pg.page}:{}),...(pg.perPage!==10?{perPage:pg.perPage}:{})})}${combined?` · ${apiLink(combined,combinedApiParams,'JSON API ('+(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)+')')}`:''}</p></section>`);
-  }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===2){
+  }else if(Object.hasOwn(TABLES,parts[0])&&(parts.length===2||parts.length===3)){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
       out=errorPage(404,'পাওয়া যায়নি','Not found',
@@ -2056,12 +2107,12 @@ module.exports=async(req,res)=>{
       const title=`${nm(row)}${otherName&&nm(row)!==otherName?' ('+otherName+')':''} — ${isEn()?cfg.en:cfg.bn}${chainBn?', '+chainBn:''} | Bangladesh Geo`;
       const desc=describe(table,row,chain);
       const crumbs=[{table:null,row:null,label:L('বাংলাদেশ জিও','Bangladesh Geo'),href:'/'+langQ()}]
-        .concat(chain.slice().reverse().map(p=>({label:nm(p.row),href:`/${p.table}/${p.row.id}${langQ()}`})))
-        .concat([{label:nm(row),href:`/${table}/${row.id}${langQ()}`}]);
+        .concat(chain.slice().reverse().map(p=>({label:nm(p.row),href:detailPath(p.table,p.row)+langQ()})))
+        .concat([{label:nm(row),href:detailPath(table,row)+langQ()}]);
       const jsonld={'@context':'https://schema.org','@graph':[
         {'@type':'BreadcrumbList',itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.label,item:SITE+c.href}))},
-        {'@type':'Place',name:nmEn(row),alternateName:nm(row),description:desc,url:`${SITE}/${table}/${row.id}`,
-         ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:`${SITE}/${p.table}/${p.row.id}`}))}:{}),
+        {'@type':'Place',name:nmEn(row),alternateName:nm(row),description:desc,url:SITE+detailPath(table,row),
+         ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:SITE+detailPath(p.table,p.row)}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
       ]};
       // Every list that sits under this parent: child table first, then
@@ -2124,18 +2175,25 @@ module.exports=async(req,res)=>{
       for(const [t] of relData){const [pp,sp,op]=paramNames(t);
         if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
         if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
+      let shownRelated=0;
       for(const [t,rows0] of relData){const [pp,sp,op]=paramNames(t);
         const rows=sortRows(t,qFilter(rows0,q.q,t),{sort:q[sp],order:q[op]});
+        // Search-filtered empty related lists are hidden, not shown as
+        // 0-count sections (Rajshahi detail with ?q= showed districts 0,
+        // villages 0 … — Jumman, 2026-12-28). Genuinely empty lists
+        // were already dropped from relData above.
+        if(q.q&&!rows.length)continue;
+        shownRelated++;
         const pg=pageInfo(q,rows.length,pp);
         const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         const isKids=table==='rivers'&&t==='rivers';
         relatedHtml+=TR(region)
           +`<h3>${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
           +`<p>${isKids?(isEn()
-            ?`<strong>${bnNum(rows.length)}</strong> distributaries listed with us so far of <a href="/rivers/${row.id}?lang=en">${esc(nm(row))}</a>:`
-            :`<a href="/rivers/${row.id}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(rows.length)}টি</strong> শাখা নদী:`)
+            ?`<strong>${bnNum(rows.length)}</strong> distributaries listed with us so far of <a href="${detailPath('rivers',row)}?lang=en">${esc(nm(row))}</a>:`
+            :`<a href="${detailPath('rivers',row)}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(rows.length)}টি</strong> শাখা নদী:`)
             :listSentenceHtml(t,rows.length,row,table)}</p>`
-          +dataTable(t,rows,pg,`/${table}/${row.id}`,detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
+          +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
           +TRE;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));
       }
@@ -2145,15 +2203,17 @@ module.exports=async(req,res)=>{
         +describeHtml(table,row,chain)
         +detailFacts(table,row,extraCounts,chain)
         +detailMapPlaceholder(row,chain)
-        +(relData.length?pageSearchHtml(`/${table}/${row.id}`,
+        +(relData.length?pageSearchHtml(detailPath(table,row),
           {...Object.fromEntries(Object.entries(detailParams).filter(([k])=>k!=='q'&&!k.startsWith('page')&&k!=='touristPage')),
            ...(isEn()?{lang:'en'}:{})},q.q,L('সব টেবিলে খুঁজুন…','Search all tables…')):'')
+        +(q.q&&relData.length&&!shownRelated
+          ?`<p>${L('কিছু পাওয়া যায়নি। বানান বদলে আবার খুঁজুন।','Nothing found. Try a different spelling.')}</p>`:'')
         +relatedHtml
         // Table-level note (বিশেষ দ্রষ্টব্য / তথ্যসূত্র) belongs under the
         // list only, once at its end — never on a detail page (Jumman,
         // 2026-12-27). Row-specific facts above stay.
         +`<p><a href="/api/${table}/${row.id}">JSON API</a> · <a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a></p></section>`;
-      out=render({title,description:desc,canonical:`${SITE}/${table}/${row.id}`,jsonld,tab:TABLE_TAB[table]},prerender);
+      out=render({title,description:desc,canonical:SITE+detailPath(table,row),jsonld,tab:TABLE_TAB[table]},prerender);
     }
   }else if(parts.length){
     out=errorPage(404,'পাওয়া যায়নি','Not found',
