@@ -154598,7 +154598,7 @@ CREATE TABLE `medical_colleges` (`id` INT NOT NULL, `union_id` TEXT NULL, `thana
 INSERT INTO `medical_colleges` (`id`,`union_id`,`thana_id`,`upazila_id`,`district_id`,`division_id`,`name_bn`,`name_en`,`type`,`seats`) VALUES
 (1,NULL,NULL,NULL,41,NULL,'চাঁদপুর মেডিকেল কলেজ','Chandpur Medical College','public',50),
 (2,NULL,NULL,NULL,1,NULL,'চট্টগ্রাম মেডিকেল কলেজ','Chittagong Medical College','public',285),
-(3,NULL,NULL,NULL,42,NULL,'কক্সবাজার মেডিকেল কলেজ','Cox''s Bazar Medical College','public',100),
+(3,NULL,NULL,NULL,42,NULL,'কক্সবাজার মেডিকেল কলেজ','Cox\'s Bazar Medical College','public',100),
 (4,NULL,NULL,NULL,10,NULL,'কুমিল্লা মেডিকেল কলেজ','Cumilla Medical College','public',200),
 (5,NULL,NULL,NULL,3,NULL,'ঢাকা মেডিকেল কলেজ','Dhaka Medical College','public',225),
 (6,NULL,NULL,NULL,8,NULL,'দিনাজপুর মেডিকেল কলেজ','Dinajpur Medical College','public',200),
@@ -154635,8 +154635,8 @@ INSERT INTO `medical_colleges` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (37,NULL,NULL,NULL,17,NULL,'টাঙ্গাইল মেডিকেল কলেজ','Tangail Medical College','public',125),
 (38,NULL,NULL,NULL,15,NULL,'আদ্-দ্বীন আকিজ মেডিকেল কলেজ','Ad din Akij Medical College','private',60),
 (39,NULL,NULL,57,NULL,NULL,'আদ্-দ্বীন মোমিন মেডিকেল কলেজ','Ad din Momin Medical College','private',50),
-(40,NULL,NULL,NULL,5,NULL,'আদ্-দ্বীন সকিনা উইমেন্স মেডিকেল কলেজ','Ad din Sakina Women''s Medical College','private',75),
-(41,NULL,NULL,NULL,3,NULL,'আদ্-দ্বীন উইমেন্স মেডিকেল কলেজ','Ad-din Women''s Medical College','private',100),
+(40,NULL,NULL,NULL,5,NULL,'আদ্-দ্বীন সকিনা উইমেন্স মেডিকেল কলেজ','Ad din Sakina Women\'s Medical College','private',75),
+(41,NULL,NULL,NULL,3,NULL,'আদ্-দ্বীন উইমেন্স মেডিকেল কলেজ','Ad-din Women\'s Medical College','private',100),
 (42,NULL,NULL,NULL,3,NULL,'আহছানিয়া মিশন মেডিকেল কলেজ','Ahsania Mission Medical College','private',50),
 (43,NULL,NULL,NULL,3,NULL,'আনোয়ার খান মডার্ন মেডিকেল কলেজ','Anwer Khan Modern Medical College','private',147),
 (44,NULL,NULL,NULL,3,NULL,'আশিয়ান মেডিকেল কলেজ','Ashiyan Medical College','private',50),
@@ -154644,7 +154644,7 @@ INSERT INTO `medical_colleges` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (46,NULL,NULL,NULL,4,NULL,'বারিন্দ মেডিকেল কলেজ','Barind Medical College','private',105),
 (47,NULL,NULL,NULL,3,NULL,'ব্যারিস্টার রফিক-উল হক মেডিকেল কলেজ','Barister Rafiq-ul-Haq Medical College','private',50),
 (48,NULL,NULL,NULL,1,NULL,'বিজিসি ট্রাস্ট মেডিকেল কলেজ','BGC Trust Medical College','private',100),
-(49,NULL,NULL,210,NULL,NULL,'বিক্রমপুর ভূইয়া মেডিকেল কলেজ','Bikrampur Bhuiyan''s Medical College','private',57),
+(49,NULL,NULL,210,NULL,NULL,'বিক্রমপুর ভূইয়া মেডিকেল কলেজ','Bikrampur Bhuiyan\'s Medical College','private',57),
 (50,NULL,NULL,NULL,40,NULL,'ব্রাহ্মণবাড়িয়া মেডিকেল কলেজ','Brahmanbaria Medical College','private',60),
 (51,NULL,NULL,NULL,10,NULL,'সেন্ট্রাল মেডিকেল কলেজ','Central Medical College','private',80),
 (52,NULL,NULL,NULL,1,NULL,'চট্টগ্রাম ইন্টারন্যাশনাল মেডিকেল কলেজ','Chattogram International Medical College','private',80),
@@ -154674,7 +154674,7 @@ INSERT INTO `medical_colleges` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (76,NULL,NULL,NULL,6,NULL,'জালালাবাদ রাগীব-রাবেয়া মেডিকেল কলেজ','Jalalabad Ragib-Rabeya Medical College','private',130),
 (77,NULL,NULL,NULL,49,NULL,'খাজা ইউনুস আলী মেডিকেল কলেজ','Khawja Younus Ali Medical College','private',125),
 (78,NULL,NULL,NULL,15,NULL,'খুলনা সিটি মেডিকেল কলেজ','Khulna City Medical College','private',55),
-(79,NULL,NULL,NULL,17,NULL,'কুমুদিনী উইমেন্স মেডিকেল কলেজ','Kumudini Women''s Medical College','private',160),
+(79,NULL,NULL,NULL,17,NULL,'কুমুদিনী উইমেন্স মেডিকেল কলেজ','Kumudini Women\'s Medical College','private',160),
 (80,NULL,NULL,NULL,1,NULL,'মেরিন সিটি মেডিকেল কলেজ','Marine City Medical College','private',65),
 (81,NULL,NULL,NULL,3,NULL,'মার্কস মেডিকেল কলেজ','Marks Medical College','private',120),
 (82,NULL,NULL,NULL,3,NULL,'মেডিকেল কলেজ ফর উইমেন অ্যান্ড হসপিটাল','Medical College for Women','private',95),
@@ -154700,7 +154700,17 @@ INSERT INTO `medical_colleges` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (102,NULL,NULL,NULL,3,NULL,'ইউনিভার্সেল মেডিকেল কলেজ','Universal Medical College','private',60),
 (103,NULL,NULL,NULL,29,NULL,'ইউএস-বাংলা মেডিকেল কলেজ','US Bangla Medical College','private',60),
 (104,NULL,NULL,NULL,3,NULL,'উত্তরা আধুনিক মেডিকেল কলেজ','Uttara Adhunik Medical College','private',90),
-(105,NULL,NULL,NULL,3,NULL,'জেড. এইচ. শিকদার উইমেন্স মেডিকেল কলেজ','Zainul Haque Sikder Women''s Medical College','private',100);
+(105,NULL,NULL,NULL,3,NULL,'জেড. এইচ. শিকদার উইমেন্স মেডিকেল কলেজ','Zainul Haque Sikder Women\'s Medical College','private',100),
+(106,NULL,NULL,NULL,3,NULL,'সরকারি কর্মচারী মেডিকেল কলেজ','Government Employees Medical College','public',50),
+(107,NULL,NULL,NULL,30,NULL,'নরসিংদী মেডিকেল কলেজ','Narsingdi Medical College','public',50),
+(108,NULL,NULL,NULL,58,NULL,'ঠাকুরগাঁও মেডিকেল কলেজ','Thakurgaon Medical College','public',50),
+(109,NULL,41,NULL,NULL,NULL,'আর্মড ফোর্সেস মেডিকেল কলেজ','Armed Forces Medical College','armed_forces',125),
+(110,NULL,NULL,NULL,13,NULL,'আর্মি মেডিকেল কলেজ, বগুড়া','Army Medical College, Bogura','armed_forces',60),
+(111,NULL,NULL,NULL,1,NULL,'আর্মি মেডিকেল কলেজ, চট্টগ্রাম','Army Medical College, Chattogram','armed_forces',50),
+(112,NULL,NULL,NULL,10,NULL,'আর্মি মেডিকেল কলেজ, কুমিল্লা','Army Medical College, Cumilla','armed_forces',60),
+(113,NULL,NULL,NULL,5,NULL,'আর্মি মেডিকেল কলেজ, যশোর','Army Medical College, Jashore','armed_forces',50),
+(114,NULL,NULL,NULL,2,NULL,'আর্মি মেডিকেল কলেজ, রংপুর','Army Medical College, Rangpur','armed_forces',50),
+(115,NULL,NULL,NULL,1,NULL,'নেভি মেডিকেল কলেজ, চট্টগ্রাম','Navy Medical College, Chattogram','armed_forces',50);
 DROP TABLE IF EXISTS `gas_fields`;
 CREATE TABLE `gas_fields` (`id` INT NOT NULL, `union_id` INT NULL, `thana_id` TEXT NULL, `upazila_id` INT NULL, `district_id` INT NULL, `division_id` TEXT NULL, `name_bn` TEXT NULL, `name_en` TEXT NULL, `status` TEXT NULL, `discovery_year` INT NULL, PRIMARY KEY (`id`), KEY `idx_gas_fields_district` (`district_id`));
 INSERT INTO `gas_fields` (`id`,`union_id`,`thana_id`,`upazila_id`,`district_id`,`division_id`,`name_bn`,`name_en`,`status`,`discovery_year`) VALUES
@@ -154815,7 +154825,11 @@ INSERT INTO `export_processing_zones` (`id`,`union_id`,`thana_id`,`upazila_id`,`
 (7,NULL,75,NULL,NULL,NULL,'আদমজী রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Adamjee Export Processing Zone','epz','operating',2006,292.62),
 (8,NULL,NULL,NULL,1,NULL,'কর্ণফুলী রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Karnaphuli Export Processing Zone','epz','operating',2006,209.06),
 (9,NULL,NULL,47,NULL,NULL,NULL,'BEPZA Economic Zone - 01','economic_zone','operating',2018,640.257),
-(10,NULL,NULL,47,NULL,NULL,NULL,'BEPZA Economic Zone - 02','economic_zone','operating',2026,498.293);
+(10,NULL,NULL,47,NULL,NULL,NULL,'BEPZA Economic Zone - 02','economic_zone','operating',2026,498.293),
+(11,NULL,NULL,353,NULL,NULL,'যশোর রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Jashore Export Processing Zone','epz','under_development',NULL,NULL),
+(12,NULL,NULL,NULL,18,NULL,'পটুয়াখালী রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Patuakhali Export Processing Zone','epz','under_development',NULL,NULL),
+(13,NULL,NULL,427,NULL,NULL,'রংপুর রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Rangpur Export Processing Zone','epz','planned',NULL,450),
+(14,NULL,NULL,NULL,49,NULL,'সিরাজগঞ্জ রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Sirajganj Export Processing Zone','epz','planned',NULL,NULL);
 DROP TABLE IF EXISTS `weather_stations`;
 CREATE TABLE `weather_stations` (`id` INT NOT NULL, `union_id` TEXT NULL, `thana_id` TEXT NULL, `upazila_id` INT NULL, `district_id` INT NULL, `division_id` INT NULL, `name_bn` TEXT NULL, `name_en` TEXT NULL, `latitude` DOUBLE NULL, `longitude` DOUBLE NULL, `altitude_m` DOUBLE NULL, `established_year` INT NULL, `wmo_id` INT NULL, PRIMARY KEY (`id`), KEY `idx_weather_stations_district` (`district_id`));
 INSERT INTO `weather_stations` (`id`,`union_id`,`thana_id`,`upazila_id`,`district_id`,`division_id`,`name_bn`,`name_en`,`latitude`,`longitude`,`altitude_m`,`established_year`,`wmo_id`) VALUES
@@ -154826,7 +154840,7 @@ INSERT INTO `weather_stations` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (5,NULL,NULL,NULL,26,NULL,'মাদারীপুর','Madaripur',23.17,90.18,7.0,1976,41939),
 (6,NULL,NULL,NULL,1,NULL,'চট্টগ্রাম','Chattogram Ambagan',22.35,91.82,33.2,1937,41977),
 (7,NULL,NULL,NULL,1,NULL,'চট্টগ্রাম','Chattogram Patenga',22.22,91.8,5.5,1937,41978),
-(8,NULL,NULL,NULL,42,NULL,'কক্সবাজার','Cox''s Bazar',21.45,91.97,2.1,1908,41992),
+(8,NULL,NULL,NULL,42,NULL,'কক্সবাজার','Cox\'s Bazar',21.45,91.97,2.1,1908,41992),
 (9,NULL,NULL,NULL,41,NULL,'চাঁদপুর','Chandpur',23.23,90.7,4.9,1964,41941),
 (10,NULL,NULL,NULL,10,NULL,'কুমিল্লা','Cumilla',23.43,91.18,7.5,1883,41933),
 (11,NULL,NULL,NULL,43,NULL,'ফেনী','Feni',23.03,91.42,6.4,1973,41943),
@@ -154853,4 +154867,20 @@ INSERT INTO `weather_stations` (`id`,`union_id`,`thana_id`,`upazila_id`,`distric
 (32,NULL,NULL,NULL,8,NULL,'দিনাজপুর','Dinajpur',25.65,88.68,37.6,1883,41863),
 (33,NULL,NULL,NULL,56,NULL,'সৈয়দপুর','Sayedpur',25.75,88.92,39.6,1980,41858),
 (34,NULL,NULL,NULL,6,NULL,'সিলেট','Sylhet',24.9,91.88,33.5,1952,41891),
-(35,NULL,NULL,NULL,51,NULL,'শ্রীমঙ্গল','Srimangal',24.3,91.73,22.0,1905,41915);
+(35,NULL,NULL,NULL,51,NULL,'শ্রীমঙ্গল','Srimangal',24.3,91.73,22.0,1905,41915),
+(36,NULL,NULL,NULL,24,NULL,'গোপালগঞ্জ','Gopalganj',23.02,89.84,NULL,NULL,NULL),
+(37,NULL,NULL,199,NULL,NULL,'নিকলী','Nikli',24.33,90.94,NULL,NULL,NULL),
+(38,NULL,NULL,206,NULL,NULL,'আরিচা','Aricha',23.84,89.78,NULL,NULL,NULL),
+(39,NULL,NULL,NULL,30,NULL,'নরসিংদী','Narsingdi',23.92,90.72,NULL,NULL,NULL),
+(40,NULL,NULL,NULL,29,NULL,'নারায়ণগঞ্জ','Narayanganj',NULL,NULL,NULL,NULL,NULL),
+(41,NULL,NULL,276,NULL,NULL,'বদলগাছী','Badalgachhi',24.97,88.92,NULL,NULL,NULL),
+(42,NULL,NULL,282,NULL,NULL,'তাড়াশ','Tarash',24.44,89.37,NULL,NULL,NULL),
+(43,NULL,NULL,29,NULL,NULL,'বাঘাবাড়ি','Baghabari',24.14,89.58,NULL,NULL,NULL),
+(44,NULL,NULL,312,NULL,NULL,'তেঁতুলিয়া','Tetulia',26.49,88.47,NULL,NULL,NULL),
+(45,NULL,NULL,302,NULL,NULL,'রাজারহাট','Rajarhat',25.8,89.54,NULL,NULL,NULL),
+(46,NULL,NULL,309,NULL,NULL,'ডিমলা','Dimla',26.15,88.92,NULL,NULL,NULL),
+(47,NULL,NULL,NULL,59,NULL,'নেত্রকোণা','Netrokona',24.89,90.73,NULL,NULL,NULL),
+(48,NULL,NULL,NULL,20,NULL,'বান্দরবান','Bandarban',22.2,92.22,NULL,NULL,NULL),
+(49,NULL,NULL,267,NULL,NULL,'রামগতি','Ramgati',22.67,90.91,NULL,NULL,NULL),
+(50,NULL,NULL,147,NULL,NULL,'কুমারখালী','Kumarkhali',23.92,89.23,NULL,NULL,NULL),
+(51,NULL,NULL,140,NULL,NULL,'কয়রা','Koyra',22.11,89.1,NULL,NULL,NULL);

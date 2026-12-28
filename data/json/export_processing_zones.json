@@ -138,5 +138,61 @@
     "status": "operating",
     "established_year": 2026,
     "area_acres": 498.293
+  },
+  {
+    "id": 11,
+    "union_id": null,
+    "thana_id": null,
+    "upazila_id": 353,
+    "district_id": null,
+    "division_id": null,
+    "name_bn": "যশোর রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
+    "name_en": "Jashore Export Processing Zone",
+    "type": "epz",
+    "status": "under_development",
+    "established_year": null,
+    "area_acres": null
+  },
+  {
+    "id": 12,
+    "union_id": null,
+    "thana_id": null,
+    "upazila_id": null,
+    "district_id": 18,
+    "division_id": null,
+    "name_bn": "পটুয়াখালী রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
+    "name_en": "Patuakhali Export Processing Zone",
+    "type": "epz",
+    "status": "under_development",
+    "established_year": null,
+    "area_acres": null
+  },
+  {
+    "id": 13,
+    "union_id": null,
+    "thana_id": null,
+    "upazila_id": 427,
+    "district_id": null,
+    "division_id": null,
+    "name_bn": "রংপুর রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
+    "name_en": "Rangpur Export Processing Zone",
+    "type": "epz",
+    "status": "planned",
+    "established_year": null,
+    "area_acres": 450
+  },
+  {
+    "id": 14,
+    "union_id": null,
+    "thana_id": null,
+    "upazila_id": null,
+    "district_id": 49,
+    "division_id": null,
+    "name_bn": "সিরাজগঞ্জ রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
+    "name_en": "Sirajganj Export Processing Zone",
+    "type": "epz",
+    "status": "planned",
+    "established_year": null,
+    "area_acres": null
   }
 ]

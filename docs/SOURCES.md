@@ -247,12 +247,12 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Medical Colleges — মেডিকেল কলেজ
 
-- Tables / rows: `medical_colleges` 105 (public 37, private 68)
+- Tables / rows: `medical_colleges` 115 (public 40, private 68, armed forces 7)
 - Source: Directorate General of Medical Education (DGME) portal, public/private medical college list with seats (2026)
 - সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজ ও আসনের তালিকা (২০২৬)
 - Link: [DGME portal](https://portal.dgme.gov.bd/public?tab=student-summary)
 - Taken: Name (BN from supporting Bengali Wikipedia), type (public/private), seats, district; thana/upazila only where the DGME location named it
-- Known limits: Seats at 8 public colleges include dental-unit seats; 3 new public colleges announced for 2026-27 and 7 armed-forces colleges are not in the DGME table and not included
+- Known limits: Seats at 8 public colleges include dental-unit seats; 3 new public (2026-27, 50 seats each) + 7 armed-forces colleges added from Medical Education & Family Welfare Division seat list 25 Nov 2026 (via BSS); older seat counts not yet refreshed
 
 ## Gas Fields — গ্যাসক্ষেত্র
 
@@ -273,20 +273,20 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
 
-- Tables / rows: `export_processing_zones` 10 (8 operating EPZs + 2 BEPZA economic zones)
+- Tables / rows: `export_processing_zones` 14 (8 operating EPZs + 2 BEPZA economic zones + 2 under development + 2 planned)
 - Source: Bangladesh Export Processing Zones Authority (BEPZA) zone pages and brochure
 - সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
 - Link: [BEPZA](https://bepza.gov.bd/)
 - Taken: Name, type, status, established year, area (acres), smallest evidenced parent
-- Known limits: Under-development (Patuakhali, Jashore) and planned (Rangpur, Sirajganj) zones not included; Bengali names for the 2 economic zones not verified, left null
+- Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names for the 2 economic zones not verified, left null
 
 ## Weather Stations — আবহাওয়া কেন্দ্র
 
-- Tables / rows: `weather_stations` 35
+- Tables / rows: `weather_stations` 51
 - Source: Bangladesh Meteorological Department (BMD), Changing Climate of Bangladesh (2024), Table 1.1
 - সূত্র: BMD, Changing Climate of Bangladesh (২০২৪), সারণি ১.১
 - Taken: Name, latitude, longitude, altitude, established year, WMO id, district/upazila where matched to own geo data
-- Known limits: Classic observatory network only (automatic weather stations not in the table); Maijdee Court and Khepupara district not matched, division parent only
+- Known limits: 35 classic observatories (BMD 2024) + 16 daily-reporting stations from BMD forecast table, coordinates from BAMIS (gov) where listed (Narayanganj coordinates not found, null); wider AWS network (300+) not included; Maijdee Court and Khepupara district not matched, division parent only
 
 
 ## Relation (junction) tables — Relation (junction) তালিকা
