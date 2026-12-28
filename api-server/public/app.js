@@ -197,8 +197,19 @@ function toast(msg) {
 }
 const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("loading")}</div>`;
 
-const placeLink = (table, id, label) => id != null && label
-  ? `<a class="place-link" href="/${table}/${id}" data-place-table="${table}" data-place-id="${id}">${esc(label)}</a>`
+// Detail URL slug mirrors lib/page.js: /<table>/<id>/<name-en-slug>;
+// no name_en -> plain /<table>/<id> (never transliterated).
+const slugOf = nameEn => {
+  if (!nameEn) return null;
+  const slug = String(nameEn).normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/&/g, " and ").replace(/['\u2019]/g, "")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  return slug || null;
+};
+const detailPath = (table, id, nameEn) =>
+  "/" + table + "/" + id + (slugOf(nameEn) ? "/" + slugOf(nameEn) : "");
+const placeLink = (table, id, label, nameEn) => id != null && label
+  ? `<a class="place-link" href="${detailPath(table, id, nameEn)}" data-place-table="${table}" data-place-id="${id}">${esc(label)}</a>`
   : esc(label || "");
 // Dynamic table columns: no generic "তথ্য" column — each table shows the
 // fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…),
@@ -232,10 +243,10 @@ const textCell = v => { if (Array.isArray(v)) v = v.join(", ");
   if (v && typeof v === "object") v = Object.values(v).filter(x => x != null && typeof x !== "object").join(" · ");
   return v ? esc(v) : null; };
 const parentCell = (map, table, id) => id != null && parentName(map, id)
-  ? placeLink(table, id, parentName(map, id)) : null;
+  ? placeLink(table, id, parentName(map, id), parentMaps[map][id] && parentMaps[map][id].name_en) : null;
 const namedCell = (table, id, bn, en) => {
   const label = lang === "bn" ? (bn || en) : (en || bn);
-  return id != null && label ? placeLink(table, id, label) : null;
+  return id != null && label ? placeLink(table, id, label, en) : null;
 };
 // এলাকা column only when needed (Jumman, 2026-12-26): no এলাকা where the
 // table's own parent columns already cover the smallest parent
@@ -260,7 +271,7 @@ const nearestParentCell = (r, table) => {
   if (np && np.table === "districts") return null;
   if (np) {
     const label = lang === "bn" ? (np.name_bn || np.name_en) : (np.name_en || np.name_bn);
-    if (np.id != null) return placeLink(np.table, np.id, label);
+    if (np.id != null) return placeLink(np.table, np.id, label, np.name_en);
     if (Array.isArray(np.ids) && np.ids.length && parentMaps[np.table]) {
       const links = np.ids.map(id => parentCell(np.table, np.table, id)).filter(Boolean);
       if (links.length === np.ids.length) return links.join(", ");
@@ -329,13 +340,13 @@ function cardHTML(table, r, clickableLabel) {
   return `<tr class="card" data-table="${table}" data-id="${r.id}">`
     + `<td class="num rownum"></td>`
     + (lang === "bn"
-      // Secondary name value only when BOTH names exist; dash otherwise,
-      // column always present.
-      ? `<td><a href="/${table}/${r.id}">${esc(r.name_bn || r.name_en || "—")}</a></td>`
-        + `<td>${esc(r.name_bn && r.name_en ? r.name_en : "—")}</td>`
-      : `<td><a href="/${table}/${r.id}">${esc(r.name_en || r.name_bn || "—")}</a></td>`
-        + `<td>${esc(r.name_bn && r.name_en ? r.name_bn : "—")}</td>`)
-    + (table === "ports" ? `<td>${(r.rivers || []).map(x => placeLink("rivers", x.id, lang === "bn" ? (x.name_bn || x.name_en) : (x.name_en || x.name_bn))).join(", ") || "—"}</td>` : "")
+      // Name columns never fall back to the other language: own name
+      // only, dash if missing (Jumman, 2026-12-28).
+      ? `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`
+        + `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
+      : `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
+        + `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`)
+    + (table === "ports" ? `<td>${(r.rivers || []).map(x => placeLink("rivers", x.id, lang === "bn" ? (x.name_bn || x.name_en) : (x.name_en || x.name_bn), x.name_en)).join(", ") || "—"}</td>` : "")
     + (showArea(table) ? `<td>${nearestParentCell(r, table) || "—"}</td>` : "")
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
@@ -349,6 +360,28 @@ document.addEventListener("click", e => {
   const a = e.target.closest && e.target.closest(".place-link");
   if (!a) return;
   e.stopPropagation(); // let the link open that place's detail page
+}, true);
+// Copy-link button on every table section: JS-on copies the section's
+// absolute anchor URL to the clipboard; JS-off the same element is a
+// plain link to that URL. Capture phase so SPA navigation never sees it.
+document.addEventListener("click", async e => {
+  const a = e.target.closest && e.target.closest("a[data-copy-link]");
+  if (!a) return;
+  e.preventDefault(); e.stopPropagation();
+  const url = new URL(a.getAttribute("href"), location.origin).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; }
+  catch (err) {
+    const ta = document.createElement("textarea");
+    ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+    ta.remove();
+  }
+  const original = a.textContent;
+  a.textContent = ok ? (lang === "bn" ? "কপি হয়েছে" : "Copied")
+                     : (lang === "bn" ? "কপি হয়নি" : "Copy failed");
+  setTimeout(() => { a.textContent = original; }, 2000);
 }, true);
 // Per-list note/source line, same text as server lib/page.js SOURCES
 // (round 48: JS-on showed the BBS census line under every list —
@@ -411,7 +444,7 @@ function sortTh(label, key) {
     ? (nextOrder === "asc" ? "ছোট থেকে বড় সাজান" : "বড় থেকে ছোট সাজান")
     : (nextOrder === "asc" ? "Sort ascending" : "Sort descending");
   const numCls = (key === "population" || key === "households" || NUM_COLS.has(key)) ? ' class="num"' : "";
-  return `<th scope="col"${numCls}${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p)}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+  return `<th scope="col"${numCls}${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p + "#main")}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
 }
 function tableWrap(rows, withSource=true, start=1, table=null) {
   const cols = TABLE_COLS[table] || [];
@@ -531,7 +564,7 @@ async function browseRender() {
     else showDetail(LEVELS[d].table, browseStack[d].id);
   });
   $("browseTitle").innerHTML = depth === 0 ? esc(t(level.table))
-    : `${placeLink(LEVELS[depth - 1].table, browseStack[depth - 1].id, browseStack[depth - 1].name)} — ${esc(t(level.table))}`;
+    : `${placeLink(LEVELS[depth - 1].table, browseStack[depth - 1].id, browseStack[depth - 1].name, browseStack[depth - 1].name_en)} — ${esc(t(level.table))}`;
   // re-point list endpoint/table/label
   Object.assign(browseList, {});
   browseList.state.params = depth === 0 ? {} : { [LEVELS[depth - 1].filter]: browseStack[depth - 1].id };
@@ -579,7 +612,7 @@ function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
     } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
   }
   function render() {
-    title.innerHTML = parent ? `${placeLink(parentTable, parent.id, parent.name)} — ${esc(t(childTable))}` : esc(t(parentTable));
+    title.innerHTML = parent ? `${placeLink(parentTable, parent.id, parent.name, parent.name_en)} — ${esc(t(childTable))}` : esc(t(parentTable));
     crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
       (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
     crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; setRoute(parentTable); render(); };
@@ -670,7 +703,10 @@ async function fetchOne(table, id) {
   }
   return detailCache.get(key);
 }
-function showDetail(table, id) { spaNavigate(`/${table}/${id}`); }
+async function showDetail(table, id) {
+  const rec = await fetchOne(table, id).catch(() => null);
+  spaNavigate(detailPath(table, id, rec && rec.name_en));
+}
 
 /* ---------- search ---------- */
 // Bengali spelling variants (পুথাই -> পূথাই: উ/ূ, ই/ী, ণ/ন, শ/ষ/স,
@@ -691,9 +727,16 @@ async function doSearch(q, preservePage=false) {
     if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
     const groups = {};
     d.data.forEach(r => (groups[r.table] ||= []).push(r));
+    // Relevance first: API order is relevance-ranked, so a group's
+    // first occurrence is its top score; then result count. Zero-result
+    // tables never appear. Mirrors lib/page.js grouped search.
+    const firstAt = {};
+    d.data.forEach((r, i) => { if (firstAt[r.table] === undefined) firstAt[r.table] = i; });
+    const groupEntries = Object.entries(groups).filter(([, rows]) => rows.length)
+      .sort((a, b) => firstAt[a[0]] - firstAt[b[0]] || b[1].length - a[1].length);
     $("searchResults").innerHTML =
       `<p class="meta">${resultsCount(d.pagination.total)}</p>` +
-      Object.entries(groups).map(([table, rows]) =>
+      groupEntries.map(([table, rows]) =>
         `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false, 1, table)}`
       ).join("") + pagerHTML(d.pagination) + `<p class="source-line">${lang === "bn" ? "তথ্যসূত্র: প্রতিটি তালিকার সূত্র তথ্যসূত্র পেজে দেওয়া আছে।" : "Source: each list\u2019s source is named on the Sources page."}</p>`;
     const sp = $("searchResults").querySelector(".pager");
@@ -821,13 +864,13 @@ async function buildBrowseStack(table, params){
   for(const [i,id] of chain){
     // fetch ancestors first when only a deep parent id is given
     let rec=await fetchOne(LEVELS[i].table,+id); if(!rec) break;
-    const nodes=[{level:LEVELS[i].table,id:+id,name:nameOf(rec)}];
+    const nodes=[{level:LEVELS[i].table,id:+id,name:nameOf(rec),name_en:rec.name_en}];
     let cur=rec, idx=i;
     while(idx>0){
       const parentKey=["division_id","district_id","upazila_id"][idx-1];
       const pid=cur[parentKey]; if(!pid) break;
       const prec=await fetchOne(LEVELS[idx-1].table,+pid); if(!prec) break;
-      nodes.unshift({level:LEVELS[idx-1].table,id:+pid,name:nameOf(prec)});
+      nodes.unshift({level:LEVELS[idx-1].table,id:+pid,name:nameOf(prec),name_en:prec.name_en});
       cur=prec; idx--;
     }
     browseStack=nodes;
@@ -861,7 +904,7 @@ async function applyURL(){
   }
   if (!unifiedMode) { // legacy panes only; unified content is server-rendered
     await buildBrowseStack(routeTable, routeParams);
-    async function setDrill(list,table,id){ if(!id){list.setParent(null);return;} const rec=await fetchOne(table,+id); list.setParent(rec?{id:+id,name:nameOf(rec)}:null); }
+    async function setDrill(list,table,id){ if(!id){list.setParent(null);return;} const rec=await fetchOne(table,+id); list.setParent(rec?{id:+id,name:nameOf(rec),name_en:rec.name_en}:null); }
     await setDrill(cityList,"city-corporations",routeTable==="city-areas"?routeParams.city_corporation_id:null);
     await setDrill(muniList,"municipalities",routeTable==="municipality-areas"?routeParams.municipality_id:null);
   }
@@ -949,6 +992,28 @@ function spaUpdateRoute(url){
   const si = $("searchInput");
   if(si) si.value = segs[0] === "search" ? currentSearch : "";
 }
+// JSON API link sits outside the swapped table region; refresh it from
+// the target URL so it keeps mirroring filter/sort/page after SPA swaps.
+function updateApiLinks(target){
+  document.querySelectorAll("a[data-api-table]").forEach(a => {
+    const table = a.dataset.apiTable, src = target.searchParams;
+    const p = new URLSearchParams();
+    if(table === "search"){
+      if(src.get("q")) p.set("q", src.get("q"));
+      if(src.get("perPage")) p.set("perPage", src.get("perPage"));
+    } else {
+      (a.dataset.apiFilters || "").split(",").filter(Boolean)
+        .forEach(k => { if(src.has(k)) p.set(k, src.get(k)); });
+      if(src.get("q")) p.set("q", src.get("q"));
+      const suf = (target.pathname !== "/" && target.pathname.slice(1) !== table) ? "_" + table : "";
+      const sort = src.get("sort" + suf), page = src.get("page" + suf);
+      if(sort){ p.set("sort", sort); p.set("order", src.get("order" + suf) === "desc" ? "desc" : "asc"); }
+      if(page && +page > 1) p.set("page", page);
+      if(src.get("perPage") && +src.get("perPage") !== 10) p.set("perPage", src.get("perPage"));
+    }
+    a.setAttribute("href", "/api/" + table + (p.toString() ? "?" + p : ""));
+  });
+}
 async function spaNavigate(url, push = true, regionName = null, restoreY = null){
   const target = new URL(url, location.origin);
   const path = target.pathname + target.search;
@@ -987,7 +1052,11 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
         + (regionName ? "&region=" + encodeURIComponent(regionName) : "");
       let frag = spaCache.get("frag:" + (regionName || "") + ":" + path);
       if(!frag){
-        const res = await fetchT(fragPath, { headers: { "Accept": "text/html" },
+        // cache:"no-cache": revalidate instead of trusting a stored
+        // response — a pre-fix self-redirect 301 (max-age=86400) cached
+        // for this exact URL looped the fetch into the error toast
+        // while a fresh direct /search worked (preview, 2026-12-28).
+        const res = await fetchT(fragPath, { cache: "no-cache", headers: { "Accept": "text/html" },
           signal: spaAbort ? spaAbort.signal : undefined });
         if(res.ok){
           frag = await res.text();
@@ -1030,9 +1099,10 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
               if(v === null) u.searchParams.delete(k); else u.searchParams.set(k, v); });
-            link.setAttribute("href", u.pathname + u.search);
+            link.setAttribute("href", u.pathname + u.search + u.hash);
           });
           spaUpdateRoute(path);
+          updateApiLinks(target);
           if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY }, "", path + target.hash); }
           spaRenderedPath = path;
           document.querySelectorAll("details.tab-group[open]").forEach(d=>d.removeAttribute("open"));
@@ -1094,7 +1164,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
           if(lt){
             const lp = new URLSearchParams(target.searchParams);
             if(lang === "bn") lp.set("lang", "en"); else lp.delete("lang");
-            lt.setAttribute("href", target.pathname + (lp.toString() ? "?" + lp : ""));
+            lt.setAttribute("href", target.pathname + (lp.toString() ? "?" + lp : "") + target.hash);
           }
           if(focusKey){
             let fel = null;
@@ -1123,7 +1193,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     }
     let html = spaCache.get(path);
     if(!html){
-      const res = await fetchT(path, { headers: { "Accept": "text/html" },
+      const res = await fetchT(path, { cache: "no-cache", headers: { "Accept": "text/html" },
         signal: spaAbort ? spaAbort.signal : undefined });
       if(!res.ok && res.status !== 404){
         const err = new Error("HTTP " + res.status); err.network = true; throw err;
@@ -1229,7 +1299,7 @@ document.addEventListener("submit", e => {
   e.preventDefault();
   const p = new URLSearchParams();
   new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
-  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""));
+  spaNavigate(action.pathname + (p.toString() ? "?" + p : "") + action.hash);
 }, true);
 history.replaceState({ spa: true, scrollY: window.scrollY }, "",
   location.pathname + location.search + location.hash); // keep #anchor

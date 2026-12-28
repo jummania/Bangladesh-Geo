@@ -15,7 +15,7 @@
 html{scroll-behavior:smooth}
 [id]{scroll-margin-top:76px} /* anchor target clear of sticky topbar */
 button,input,select,textarea{font-family:inherit}
-body{margin:0;font-family:"NumDigits","Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body{margin:0;font-family:"NumDigits","Noto Sans","Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--green);text-decoration:none}
 .hidden{display:none!important}
 .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;
@@ -39,6 +39,16 @@ a{color:var(--green);text-decoration:none}
 .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:13px;opacity:.92;margin:0}
 .hero h1{font-size:clamp(30px,5.4vw,54px);line-height:1.3;margin:12px 0 8px;font-weight:600;letter-spacing:.01em}
 .hero-sub{font-size:clamp(16px,2.4vw,20px);opacity:.92;margin:0 0 26px}
+/* English hero text is longer: wider measure, slightly smaller type so
+   heading and subheading each fit one line on desktop (Jumman, 2026-12-28).
+   Bengali hero unchanged. */
+html[lang="en"] .hero-inner{max-width:1180px}
+html[lang="en"] .hero h1{font-size:clamp(28px,4.1vw,46px);text-wrap:balance}
+html[lang="en"] .hero-sub{font-size:clamp(15.5px,1.55vw,18px);text-wrap:balance}
+@media(max-width:760px){
+  html[lang="en"] .hero h1{font-size:clamp(25px,6.8vw,30px)}
+  html[lang="en"] .hero-sub{font-size:15.5px;line-height:1.55}
+}
 .searchbox{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:6px 6px 6px 18px;
   box-shadow:0 16px 40px rgba(0,0,0,.25);max-width:680px;margin:0 auto}
 .search-icon{font-size:24px;color:var(--green)}
@@ -118,10 +128,10 @@ footer{background:#053d2c;color:#dcebe2;border-top:3px solid var(--red);margin-t
   .data-table th,.data-table td{padding:9px 8px}
   .searchbox button{padding:11px 18px}
 }
-body{font-family:"NumDigits","Hind Siliguri",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
-h1,h2,h3,.brand strong{font-family:"NumDigits","Hind Siliguri",sans-serif;font-weight:600;letter-spacing:0;line-height:1.35}
+body{font-family:"NumDigits","Noto Sans","Hind Siliguri",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em}
+h1,h2,h3,.brand strong{font-family:"NumDigits","Noto Sans","Hind Siliguri",sans-serif;font-weight:600;letter-spacing:0;line-height:1.35}
 .hero h1{font-weight:600;line-height:1.3;letter-spacing:.01em}
-.stat b,.meta{font-family:"NumDigits","Hind Siliguri",sans-serif;font-variant-numeric:tabular-nums}
+.stat b,.meta{font-family:"NumDigits","Noto Sans","Hind Siliguri",sans-serif;font-variant-numeric:tabular-nums}
 .detail-section{margin:22px 0}
 .detail-section>h3{margin:0 0 12px;font-size:18px;color:var(--green)}
 .map-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
@@ -141,6 +151,21 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 .source-line{color:var(--muted);margin-top:14px}
 
 /* Prev/Next pagination below lists */
+/* Copy-link: small, right end of the section heading row (heading
+   left); sentence variant where a section has no h3. Heading/sentence
+   margins move to the row so spacing is otherwise unchanged. */
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:36px 0 10px}
+.section-title{margin:36px 0 0} /* h3 above its subtitle row; copy-link sits on the subtitle row, right (Jumman, 2026-12-28) */
+.section-title+.section-head-sentence{margin-top:8px}
+.section-head>h3{margin:0;min-width:0}
+.section-head-sentence,.section-head-detail{align-items:flex-start;margin:16px 0}
+.section-head-detail{margin:18px 0} /* detail sentence is 18px; its old 1em margin */
+.section-head-sentence>p,.section-head-detail>p{margin:0;min-width:0}
+.section-head .copy-link{flex:none;margin-left:auto}
+.copy-link{display:inline-flex;align-items:center;border:1.5px solid var(--green);background:#fff;color:var(--green);
+  border-radius:999px;padding:6px 10px 3px;font-size:12.5px;line-height:1.3;font-weight:700;white-space:nowrap}
+.copy-link:hover,a.copy-link:hover,.seo-prerender a.copy-link:hover{background:var(--green);color:#fff;text-decoration:none}
+@media(max-width:560px){.section-head{gap:8px}.copy-link{padding:5px 8px 2px;font-size:12px}}
 .pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 24px;flex-wrap:nowrap}
 .pager>*{white-space:nowrap}
 .pager-btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:7px 18px;
@@ -155,6 +180,7 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 a.tab,a.chip{text-decoration:none;display:inline-block}
 .seo-prerender{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--radius,12px);padding:22px;margin:22px 0;line-height:1.7}
 .seo-prerender h2{margin-top:0;color:var(--green)}
+.seo-prerender h2.detail-title{margin-top:14px}
 .seo-prerender a{color:var(--green);font-weight:600;text-decoration:none}
 .seo-prerender a:hover{color:var(--red);text-decoration:underline}
 .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff;margin:10px 0}
@@ -247,7 +273,7 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 
 /* print (recheck round 32): content only, tables fit page, no dark chrome */
 @media print{
-  header,.tabs,.searchbox,.pager,.skip-link,.toast,footer,.map-wrap{display:none!important}
+  header,.tabs,.searchbox,.pager,.skip-link,.toast,footer,.map-wrap,.copy-link{display:none!important}
   body{background:#fff;color:#000}
   main,.seo-prerender,.sources-page{box-shadow:none;border:0;margin:0;padding:0}
   .table-wrap{overflow:visible;border:0}

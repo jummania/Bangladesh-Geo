@@ -25,8 +25,8 @@
 <link rel="icon" href="/favicon.svg?v=20261226-plain123" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261227-r53">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=20261228-en-hero">
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="skipMain">মূল বিষয়ে যান</a>
@@ -46,20 +46,20 @@
     <p class="eyebrow" data-i18n="eyebrow">উন্মুক্ত তথ্য · Open Data</p>
     <h1 data-i18n="heroTitle">বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়</h1>
     <p class="hero-sub" data-i18n="heroSub">বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য। আরও আছে প্রকৃতি ও ভ্রমণ।</p>
-    <form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search">
+    <form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results">
       <span class="search-icon" aria-hidden="true">⌕</span>
       <input id="searchInput" name="q" type="search" data-i18n-ph="searchPh" placeholder="গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর" aria-label="গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর">
       <button type="submit" data-i18n="search">খুঁজুন</button>
     </form>
     <div class="quick">
       <span data-i18n="try">চেষ্টা করুন:</span>
-      <a class="chip" href="/search?q=তালশহর">তালশহর</a>
-      <a class="chip" href="/search?q=ঢাকা">ঢাকা</a>
-      <a class="chip" href="/search?q=Sajek">Sajek</a>
-      <a class="chip" href="/search?q=কক্সবাজার">কক্সবাজার</a>
+      <a class="chip" href="/search?q=তালশহর#results">তালশহর</a>
+      <a class="chip" href="/search?q=ঢাকা#results">ঢাকা</a>
+      <a class="chip" href="/search?q=Sajek#results">Sajek</a>
+      <a class="chip" href="/search?q=কক্সবাজার#results">কক্সবাজার</a>
     </div>
     <div id="stats" class="stats"><div class="stat"><b>৮</b><span>বিভাগ</span></div><div class="stat"><b>৬৪</b><span>জেলা</span></div><div class="stat"><b>৫০৩</b><span>উপজেলা</span></div><div class="stat"><b>৪,৫৮২</b><span>ইউনিয়ন</span></div><div class="stat"><b>৯০,০৪৯</b><span>গ্রাম</span></div><div class="stat"><b>১৩</b><span>সিটি কর্পোরেশন</span></div><div class="stat"><b>৩২৫</b><span>পৌরসভা</span></div><div class="stat"><b>৩,০৫৮</b><span>বধ্যভূমি ও গণকবর</span></div><div class="stat"><b>১,৪০৪</b><span>পোস্টকোড</span></div><div class="stat"><b>৬৩৯</b><span>থানা</span></div><div class="stat"><b>৯,৭৮৮</b><span>পোস্ট অফিস</span></div><div class="stat"><b>২,২৪৮</b><span>ভ্রমণের জায়গা</span></div><div class="stat"><b>১,৪১৫</b><span>নদী</span></div><div class="stat"><b>৩১৩</b><span>হাওর</span></div><div class="stat"><b>২,৮৪৪</b><span>বিল</span></div><div class="stat"><b>১০৮</b><span>দ্বীপ</span></div><div class="stat"><b>৮১</b><span>চর</span></div><div class="stat"><b>৩৫</b><span>পাহাড়</span></div><div class="stat"><b>৪০</b><span>ঝরনা</span></div><div class="stat"><b>৫৩</b><span>বন ও জাতীয় উদ্যান</span></div><div class="stat"><b>৫৭১</b><span>রেলস্টেশন</span></div><div class="stat"><b>১৫</b><span>বিমানবন্দর</span></div><div class="stat"><b>৮৪</b><span>নদী-বন্দর</span></div><div class="stat"><b>১৮১</b><span>বিশ্ববিদ্যালয়</span></div></div>
-    <p class="hero-note">আমাদের কাছে তালিকাভুক্ত ৯০,০৪৯ গ্রাম, ১,৪১৫ নদী, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিসসহ আরও অনেক তালিকা। API: <a href="/api">/api</a> · <a href="/search?q=তালশহর">তালশহর খুঁজুন</a></p>
+    <p class="hero-note">আমাদের কাছে তালিকাভুক্ত ৯০,০৪৯ গ্রাম, ১,৪১৫ নদী, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিসসহ আরও অনেক তালিকা। API: <a href="/api">/api</a> · <a href="/search?q=তালশহর#results">তালশহর খুঁজুন</a></p>
   </div>
 </section>
 
@@ -77,45 +77,45 @@
     <details class="tab-group" data-group="admin">
       <summary class="tab" data-group="admin"><span data-i18n="adminGroup">প্রশাসন</span> <span aria-hidden="true">▾</span></summary>
       <div class="tab-menu">
-        <a class="tab-sub active" data-tab="browse" href="/divisions"><span data-i18n="browse">বিভাগ</span></a>
-        <a class="tab-sub" data-tab="districts" href="/districts"><span data-i18n="districts">জেলা</span></a>
-        <a class="tab-sub" data-tab="upazilas" href="/upazilas"><span data-i18n="upazilas">উপজেলা</span></a>
-        <a class="tab-sub" data-tab="unions" href="/unions"><span data-i18n="unions">ইউনিয়ন</span></a>
-        <a class="tab-sub" data-tab="villages" href="/villages"><span data-i18n="villages">গ্রাম</span></a>
-        <a class="tab-sub" data-tab="city" href="/city-corporations"><span data-i18n="city">সিটি কর্পোরেশন</span></a>
-        <a class="tab-sub" data-tab="city-areas" href="/city-areas"><span data-i18n="cityAreas">সিটি এলাকা</span></a>
-        <a class="tab-sub" data-tab="municipality" href="/municipalities"><span data-i18n="municipality">পৌরসভা</span></a>
-        <a class="tab-sub" data-tab="municipality-areas" href="/municipality-areas"><span data-i18n="muniAreas">পৌর এলাকা</span></a>
-        <a class="tab-sub" data-tab="thanas" href="/thanas"><span data-i18n="thanasTab">থানা</span></a>
-        <a class="tab-sub" data-tab="special" href="/special-units"><span data-i18n="specialTab">বিশেষ ইউনিট</span></a>
+        <a class="tab-sub active" data-tab="browse" href="/divisions#main"><span data-i18n="browse">বিভাগ</span></a>
+        <a class="tab-sub" data-tab="districts" href="/districts#main"><span data-i18n="districts">জেলা</span></a>
+        <a class="tab-sub" data-tab="upazilas" href="/upazilas#main"><span data-i18n="upazilas">উপজেলা</span></a>
+        <a class="tab-sub" data-tab="unions" href="/unions#main"><span data-i18n="unions">ইউনিয়ন</span></a>
+        <a class="tab-sub" data-tab="villages" href="/villages#main"><span data-i18n="villages">গ্রাম</span></a>
+        <a class="tab-sub" data-tab="city" href="/city-corporations#main"><span data-i18n="city">সিটি কর্পোরেশন</span></a>
+        <a class="tab-sub" data-tab="city-areas" href="/city-areas#main"><span data-i18n="cityAreas">সিটি এলাকা</span></a>
+        <a class="tab-sub" data-tab="municipality" href="/municipalities#main"><span data-i18n="municipality">পৌরসভা</span></a>
+        <a class="tab-sub" data-tab="municipality-areas" href="/municipality-areas#main"><span data-i18n="muniAreas">পৌর এলাকা</span></a>
+        <a class="tab-sub" data-tab="thanas" href="/thanas#main"><span data-i18n="thanasTab">থানা</span></a>
+        <a class="tab-sub" data-tab="special" href="/special-units#main"><span data-i18n="specialTab">বিশেষ ইউনিট</span></a>
       </div>
     </details>
     <details class="tab-group" data-group="nature">
       <summary class="tab" data-group="nature"><span data-i18n="natureGroup">প্রকৃতি ও জল</span> <span aria-hidden="true">▾</span></summary>
       <div class="tab-menu">
-        <a class="tab-sub" data-tab="rivers" href="/rivers"><span data-i18n="riversTab">নদী</span></a>
-        <a class="tab-sub" data-tab="haors" href="/haors"><span data-i18n="haorsTab">হাওর</span></a>
-        <a class="tab-sub" data-tab="bils" href="/bils"><span data-i18n="bilsTab">বিল</span></a>
-        <a class="tab-sub" data-tab="islands" href="/islands"><span data-i18n="islandsTab">দ্বীপ</span></a>
-        <a class="tab-sub" data-tab="chars" href="/chars"><span data-i18n="charsTab">চর</span></a>
-        <a class="tab-sub" data-tab="hills" href="/hills"><span data-i18n="hillsTab">পাহাড়</span></a>
-        <a class="tab-sub" data-tab="waterfalls" href="/waterfalls"><span data-i18n="waterfallsTab">ঝরনা</span></a>
-        <a class="tab-sub" data-tab="forests" href="/forests"><span data-i18n="forestsTab">বন ও জাতীয় উদ্যান</span></a>
+        <a class="tab-sub" data-tab="rivers" href="/rivers#main"><span data-i18n="riversTab">নদী</span></a>
+        <a class="tab-sub" data-tab="haors" href="/haors#main"><span data-i18n="haorsTab">হাওর</span></a>
+        <a class="tab-sub" data-tab="bils" href="/bils#main"><span data-i18n="bilsTab">বিল</span></a>
+        <a class="tab-sub" data-tab="islands" href="/islands#main"><span data-i18n="islandsTab">দ্বীপ</span></a>
+        <a class="tab-sub" data-tab="chars" href="/chars#main"><span data-i18n="charsTab">চর</span></a>
+        <a class="tab-sub" data-tab="hills" href="/hills#main"><span data-i18n="hillsTab">পাহাড়</span></a>
+        <a class="tab-sub" data-tab="waterfalls" href="/waterfalls#main"><span data-i18n="waterfallsTab">ঝরনা</span></a>
+        <a class="tab-sub" data-tab="forests" href="/forests#main"><span data-i18n="forestsTab">বন ও জাতীয় উদ্যান</span></a>
       </div>
     </details>
     <details class="tab-group" data-group="places">
       <summary class="tab" data-group="places"><span data-i18n="placesGroup">জায়গা ও সেবা</span> <span aria-hidden="true">▾</span></summary>
       <div class="tab-menu">
-        <a class="tab-sub" data-tab="tourist" href="/tourist-places"><span data-i18n="touristTab">ভ্রমণের জায়গা</span></a>
-        <a class="tab-sub" data-tab="postcodes" href="/post-offices"><span data-i18n="postcodesTab">পোস্ট অফিস ও পোস্টকোড</span></a>
-        <a class="tab-sub" data-tab="massgraves" href="/mass-graves"><span data-i18n="massgraves">বধ্যভূমি ও গণকবর</span></a>
-        <a class="tab-sub" data-tab="railway-stations" href="/railway-stations"><span data-i18n="railwayStationsTab">রেলস্টেশন</span></a>
-        <a class="tab-sub" data-tab="airports" href="/airports"><span data-i18n="airportsTab">বিমানবন্দর</span></a>
-        <a class="tab-sub" data-tab="ports" href="/ports"><span data-i18n="portsTab">নদী-বন্দর</span></a>
-        <a class="tab-sub" data-tab="universities" href="/universities"><span data-i18n="universitiesTab">বিশ্ববিদ্যালয়</span></a>
+        <a class="tab-sub" data-tab="tourist" href="/tourist-places#main"><span data-i18n="touristTab">ভ্রমণের জায়গা</span></a>
+        <a class="tab-sub" data-tab="postcodes" href="/post-offices#main"><span data-i18n="postcodesTab">পোস্ট অফিস ও পোস্টকোড</span></a>
+        <a class="tab-sub" data-tab="massgraves" href="/mass-graves#main"><span data-i18n="massgraves">বধ্যভূমি ও গণকবর</span></a>
+        <a class="tab-sub" data-tab="railway-stations" href="/railway-stations#main"><span data-i18n="railwayStationsTab">রেলস্টেশন</span></a>
+        <a class="tab-sub" data-tab="airports" href="/airports#main"><span data-i18n="airportsTab">বিমানবন্দর</span></a>
+        <a class="tab-sub" data-tab="ports" href="/ports#main"><span data-i18n="portsTab">নদী-বন্দর</span></a>
+        <a class="tab-sub" data-tab="universities" href="/universities#main"><span data-i18n="universitiesTab">বিশ্ববিদ্যালয়</span></a>
       </div>
     </details>
-    <a class="tab" data-tab="analysis" href="/analysis"><span data-i18n="analysisTab">বিশ্লেষণ</span></a>
+    <a class="tab" data-tab="analysis" href="/analysis#main"><span data-i18n="analysisTab">বিশ্লেষণ</span></a>
   </nav>
 
   <section id="tab-browse" class="tabpane hidden">
@@ -175,7 +175,7 @@
     <div id="specialGrid" class="grid"></div>
     <button id="specialMore" class="more hidden" type="button" data-i18n="loadMore">আরও দেখুন</button>
   </section>
-<!--home-table-start--><section class="seo-prerender"><h2>বিভাগসমূহ</h2><p>আমাদের কাছে তালিকাভুক্ত <strong>৮টি</strong> বিভাগ:</p><div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col">#</th><th scope="col"><a class="sort-link" href="/?sort=name_bn&amp;order=asc" title="ছোট থেকে বড় সাজান">নাম (বাংলা)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=name_en&amp;order=asc" title="ছোট থেকে বড় সাজান">নাম (ইংরেজি)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=population&amp;order=asc" title="ছোট থেকে বড় সাজান">জনসংখ্যা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=households&amp;order=asc" title="ছোট থেকে বড় সাজান">খানা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=formed_year&amp;order=asc" title="ছোট থেকে বড় সাজান">গঠিত বছর<span aria-hidden="true"> ↕</span></a></th></tr></thead><tbody><tr><td class="num">১</td><td><a href="/divisions/1">ঢাকা</a></td><td>Dhaka</td><td class="num">৪,৪২,১৫,৭৫৯</td><td class="num">১,১৬,১৮,৯৩২</td><td>১৮২৯</td></tr><tr><td class="num">২</td><td><a href="/divisions/2">চট্টগ্রাম</a></td><td>Chattogram</td><td class="num">৩,৩২,০২,৩৫৭</td><td class="num">৭৫,২৩,৬০৯</td><td>১৮২৯</td></tr><tr><td class="num">৩</td><td><a href="/divisions/3">রাজশাহী</a></td><td>Rajshahi</td><td class="num">২,০৩,৫৩,১১৬</td><td class="num">৫৩,৭০,৫০৫</td><td>১৮২৯</td></tr><tr><td class="num">৪</td><td><a href="/divisions/4">খুলনা</a></td><td>Khulna</td><td class="num">১,৭৪,১৫,৯২৪</td><td class="num">৪৪,৯৯,৭৩৮</td><td>১৯৬০</td></tr><tr><td class="num">৫</td><td><a href="/divisions/5">বরিশাল</a></td><td>Barishal</td><td class="num">৯১,০০,১০৪</td><td class="num">২২,১৮,৬৩৫</td><td>১৯৯৩</td></tr><tr><td class="num">৬</td><td><a href="/divisions/6">সিলেট</a></td><td>Sylhet</td><td class="num">১,১০,৩৪,৯৫২</td><td class="num">২২,১২,৮০১</td><td>১৯৯৫</td></tr><tr><td class="num">৭</td><td><a href="/divisions/7">রংপুর</a></td><td>Rangpur</td><td class="num">১,৭৬,১০,৯৫৫</td><td class="num">৪৪,৮৭,৯৬৪</td><td>২০১০</td></tr><tr><td class="num">৮</td><td><a href="/divisions/8">ময়মনসিংহ</a></td><td>Mymensingh</td><td class="num">১,২২,২৫,৪৪৯</td><td class="num">৩০,৫৬,৮৯৯</td><td>২০১৫</td></tr></tbody></table></div><p>তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।</p><p><a href="/api/divisions">JSON API</a></p></section><!--home-table-end-->
+<!--home-table-start--><section class="seo-prerender" id="table-main"><h2>বিভাগসমূহ</h2><p>আমাদের কাছে তালিকাভুক্ত <strong>৮টি</strong> বিভাগ:</p><div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col">#</th><th scope="col"><a class="sort-link" href="/?sort=name_bn&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">নাম (বাংলা)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=name_en&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">নাম (ইংরেজি)<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=population&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">জনসংখ্যা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=households&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">খানা<span aria-hidden="true"> ↕</span></a></th><th scope="col"><a class="sort-link" href="/?sort=formed_year&amp;order=asc#table-main" title="ছোট থেকে বড় সাজান">গঠিত বছর<span aria-hidden="true"> ↕</span></a></th></tr></thead><tbody><tr><td class="num">১</td><td><a href="/divisions/1/dhaka">ঢাকা</a></td><td>Dhaka</td><td class="num">৪,৪২,১৫,৭৫৯</td><td class="num">১,১৬,১৮,৯৩২</td><td>১৮২৯</td></tr><tr><td class="num">২</td><td><a href="/divisions/2/chattogram">চট্টগ্রাম</a></td><td>Chattogram</td><td class="num">৩,৩২,০২,৩৫৭</td><td class="num">৭৫,২৩,৬০৯</td><td>১৮২৯</td></tr><tr><td class="num">৩</td><td><a href="/divisions/3/rajshahi">রাজশাহী</a></td><td>Rajshahi</td><td class="num">২,০৩,৫৩,১১৬</td><td class="num">৫৩,৭০,৫০৫</td><td>১৮২৯</td></tr><tr><td class="num">৪</td><td><a href="/divisions/4/khulna">খুলনা</a></td><td>Khulna</td><td class="num">১,৭৪,১৫,৯২৪</td><td class="num">৪৪,৯৯,৭৩৮</td><td>১৯৬০</td></tr><tr><td class="num">৫</td><td><a href="/divisions/5/barishal">বরিশাল</a></td><td>Barishal</td><td class="num">৯১,০০,১০৪</td><td class="num">২২,১৮,৬৩৫</td><td>১৯৯৩</td></tr><tr><td class="num">৬</td><td><a href="/divisions/6/sylhet">সিলেট</a></td><td>Sylhet</td><td class="num">১,১০,৩৪,৯৫২</td><td class="num">২২,১২,৮০১</td><td>১৯৯৫</td></tr><tr><td class="num">৭</td><td><a href="/divisions/7/rangpur">রংপুর</a></td><td>Rangpur</td><td class="num">১,৭৬,১০,৯৫৫</td><td class="num">৪৪,৮৭,৯৬৪</td><td>২০১০</td></tr><tr><td class="num">৮</td><td><a href="/divisions/8/mymensingh">ময়মনসিংহ</a></td><td>Mymensingh</td><td class="num">১,২২,২৫,৪৪৯</td><td class="num">৩০,৫৬,৮৯৯</td><td>২০১৫</td></tr></tbody></table></div><p>তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।</p><p><a href="/api/divisions">JSON API</a></p></section><!--home-table-end-->
 </main>
 
 <footer>
@@ -187,32 +187,32 @@
     <nav class="footer-col" aria-label="দ্রুত লিংক">
       <h3 data-i18n="footQuick">দ্রুত লিংক</h3>
       <a href="/" data-i18n="footHome">হোম</a>
-      <a href="/divisions" data-i18n="browse">বিভাগ</a>
-      <a href="/analysis" data-i18n="analysisTab">বিশ্লেষণ</a>
-      <a href="/sources" data-i18n="footer">তথ্যসূত্র</a>
+      <a href="/divisions#main" data-i18n="browse">বিভাগ</a>
+      <a href="/analysis#main" data-i18n="analysisTab">বিশ্লেষণ</a>
+      <a href="/sources#main" data-i18n="footer">তথ্যসূত্র</a>
       <a id="apiLink2" href="/api">API</a>
       <a href="/sitemap.xml" data-i18n="footSitemap">সাইটম্যাপ</a>
     </nav>
     <nav class="footer-col" aria-label="তালিকা">
       <h3 data-i18n="footLists">তালিকা</h3>
       <span class="footer-sub" data-i18n="adminGroup">প্রশাসন</span>
-      <a href="/villages" data-i18n="villages">গ্রাম</a>
-      <a href="/unions" data-i18n="unions">ইউনিয়ন</a>
-      <a href="/thanas" data-i18n="thanasTab">থানা</a>
+      <a href="/villages#main" data-i18n="villages">গ্রাম</a>
+      <a href="/unions#main" data-i18n="unions">ইউনিয়ন</a>
+      <a href="/thanas#main" data-i18n="thanasTab">থানা</a>
       <span class="footer-sub" data-i18n="natureGroup">প্রকৃতি ও জল</span>
-      <a href="/rivers" data-i18n="riversTab">নদী</a>
-      <a href="/haors" data-i18n="haorsTab">হাওর</a>
+      <a href="/rivers#main" data-i18n="riversTab">নদী</a>
+      <a href="/haors#main" data-i18n="haorsTab">হাওর</a>
       <span class="footer-sub" data-i18n="placesGroup">জায়গা ও সেবা</span>
-      <a href="/tourist-places" data-i18n="touristTab">ভ্রমণের জায়গা</a>
-      <a href="/post-offices" data-i18n="postcodesTab">পোস্ট অফিস ও পোস্টকোড</a>
-      <a href="/universities" data-i18n="universitiesTab">বিশ্ববিদ্যালয়</a>
+      <a href="/tourist-places#main" data-i18n="touristTab">ভ্রমণের জায়গা</a>
+      <a href="/post-offices#main" data-i18n="postcodesTab">পোস্ট অফিস ও পোস্টকোড</a>
+      <a href="/universities#main" data-i18n="universitiesTab">বিশ্ববিদ্যালয়</a>
     </nav>
     <nav class="footer-col" aria-label="বিশ্বাস ও যোগাযোগ">
       <h3 data-i18n="footTrust">বিশ্বাস ও আইনি তথ্য</h3>
-      <a href="/privacy" data-i18n="footPrivacy">গোপনীয়তা নীতি</a>
-      <a href="/terms" data-i18n="footTerms">ব্যবহারের শর্তাবলি</a>
-      <a href="/disclaimer" data-i18n="footDisclaimer">দাবিত্যাগ</a>
-      <a href="/editorial-policy" data-i18n="footEditorial">সম্পাদকীয় ও যাচাই নীতি</a>
+      <a href="/privacy#main" data-i18n="footPrivacy">গোপনীয়তা নীতি</a>
+      <a href="/terms#main" data-i18n="footTerms">ব্যবহারের শর্তাবলি</a>
+      <a href="/disclaimer#main" data-i18n="footDisclaimer">দাবিত্যাগ</a>
+      <a href="/editorial-policy#main" data-i18n="footEditorial">সম্পাদকীয় ও যাচাই নীতি</a>
       <span class="footer-sub" data-i18n="footContact">যোগাযোগ</span>
       <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub</a>
       <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener" data-i18n="footIssues">ভুল জানান (GitHub Issues)</a>
@@ -226,7 +226,7 @@
 </footer>
 
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-<script src="/app.js?v=20261227-namecols" defer></script>
+<script src="/app.js?v=20261228-name-dash" defer></script>
 <script defer src="https://va.vercel-scripts.com/v1/speed-insights/script.js"></script>
 </body>
 </html>
