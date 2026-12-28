@@ -259,8 +259,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Tables / rows: `gas_fields` 29 (producing 20, not started 4, postponed 5)
 - Source: NCTB Class 9-10 Geography table based on Bangladesh Economic Survey 2024; Hydrocarbon Unit (EMRD) reserve table corroborates 26
 - সূত্র: বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৪-ভিত্তিক NCTB পাঠ্যবইয়ের তালিকা; হাইড্রোকার্বন ইউনিটের তালিকায় ২৬টি মিলেছে
-- Taken: Name (BN/EN), status, discovery year and smallest verified parent (union 5, upazila 21, district 3) from supporting sources
-- Known limits: No ready Petrobangla web list found; Chhatak spans two upazilas and Kutubdia/Sangu are offshore, so district is their smallest reliable parent; Fenchuganj well site is Baramchal Union, Kulaura, Moulvibazar
+- Taken: Name (BN/EN), status, discovery year, smallest verified parent (union 5, upazila 22, district 2) and location description for Chhatak/Kutubdia/Sangu from supporting sources
+- Known limits: No ready Petrobangla web list found; Chhatak parent is Dowarabazar Upazila (Tengratila/Chhatak West, with Chhatak East adjoining); Kutubdia and Sangu are offshore, so their nearest district remains the parent and the offshore location is stated in the description; Fenchuganj well site is Baramchal Union, Kulaura, Moulvibazar
 
 ## GI Products — ভৌগোলিক নির্দেশক পণ্য
 
@@ -268,8 +268,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Department of Patents, Designs and Trademarks (DPDT) granted GI list, registration nos. 1-67 (updated 4 Nov 2026)
 - সূত্র: DPDT-এর মঞ্জুরকৃত GI পণ্যের তালিকা, নিবন্ধন নং ১–৬৭
 - Link: [DPDT GI list](https://dpdt.gov.bd/pages/static-pages/6922dff0933eb65569e24bcf)
-- Taken: Name (BN exact DPDT, EN supporting), registration no., application year; certificate year supporting Bengali Wikipedia
-- Known limits: DPDT gives application date only, not registration date; nationwide products have no parent; upazila parent only where production/deposit is contained in one upazila (9), otherwise district (50)
+- Taken: Name (BN exact DPDT, EN supporting), registration no., application year, smallest verified parent (union 2, thana 1, upazila 13, district 42, division 4, none 5); certificate year supporting Bengali Wikipedia
+- Known limits: DPDT gives application date only, not registration date and no production-area field; parent is the smallest area production is verified confined to — origin town alone does not shrink a district-wide product. Multi-district products whose districts share one division carry that division (Fazli mango Rajshahi, Manipuri saree Sylhet, Sundarbans honey Khulna, Barishal hog plum Barishal); nationwide products (hilsa, Kalijira, bagda shrimp, shital pati, Black Bengal goat) have no parent. A gi_product_districts junction would be needed to list every district of multi-district products — not yet built, decision pending
 
 ## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
 
@@ -277,7 +277,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Bangladesh Export Processing Zones Authority (BEPZA) zone pages and brochure
 - সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
 - Link: [BEPZA](https://bepza.gov.bd/)
-- Taken: Name, type, status, established year, area (acres), smallest evidenced parent (union 5, thana 3, upazila 4, district 2)
+- Taken: Name, type, status, established year, area (acres), smallest evidenced parent (union 6, thana 4, upazila 4)
 - Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names for the 2 economic zones not verified, left null
 
 ## Weather Stations — আবহাওয়া কেন্দ্র

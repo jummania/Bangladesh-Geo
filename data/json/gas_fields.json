@@ -9,19 +9,23 @@
     "name_bn": "সিলেট",
     "name_en": "Sylhet",
     "status": "producing",
-    "discovery_year": 1955
+    "discovery_year": 1955,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 2,
     "union_id": null,
     "thana_id": null,
-    "upazila_id": null,
-    "district_id": 52,
+    "upazila_id": 451,
+    "district_id": null,
     "division_id": null,
     "name_bn": "ছাতক",
     "name_en": "Chhatak",
     "status": "postponed",
-    "discovery_year": 1959
+    "discovery_year": 1959,
+    "description_bn": "মূলত দোয়ারাবাজার উপজেলার টেংরাটিলা (ছাতক পশ্চিম) এলাকায়; ছাতক পূর্ব অংশ সংলগ্ন ছাতক এলাকায়।",
+    "description_en": "Mainly at Tengratila (Chhatak West) in Dowarabazar Upazila, with the Chhatak East part in the adjoining Chhatak area."
   },
   {
     "id": 3,
@@ -33,7 +37,9 @@
     "name_bn": "রশিদপুর",
     "name_en": "Rashidpur",
     "status": "producing",
-    "discovery_year": 1960
+    "discovery_year": 1960,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 4,
@@ -45,7 +51,9 @@
     "name_bn": "কৈলাশটিলা",
     "name_en": "Kailashtila",
     "status": "producing",
-    "discovery_year": 1962
+    "discovery_year": 1962,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 5,
@@ -57,7 +65,9 @@
     "name_bn": "তিতাস",
     "name_en": "Titas",
     "status": "producing",
-    "discovery_year": 1962
+    "discovery_year": 1962,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 6,
@@ -69,7 +79,9 @@
     "name_bn": "হবিগঞ্জ",
     "name_en": "Habiganj",
     "status": "producing",
-    "discovery_year": 1963
+    "discovery_year": 1963,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 7,
@@ -81,7 +93,9 @@
     "name_bn": "সেমুতাং",
     "name_en": "Semutang",
     "status": "producing",
-    "discovery_year": 1969
+    "discovery_year": 1969,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 8,
@@ -93,7 +107,9 @@
     "name_bn": "বাখরাবাদ",
     "name_en": "Bakhrabad",
     "status": "producing",
-    "discovery_year": 1969
+    "discovery_year": 1969,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 9,
@@ -105,7 +121,9 @@
     "name_bn": "কুতুবদিয়া",
     "name_en": "Kutubdia",
     "status": "not_started",
-    "discovery_year": 1977
+    "discovery_year": 1977,
+    "description_bn": "কক্সবাজার জেলার উপকূলবর্তী বঙ্গোপসাগরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।",
+    "description_en": "An offshore gas field in the Bay of Bengal off the coast of Cox's Bazar District."
   },
   {
     "id": 10,
@@ -117,7 +135,9 @@
     "name_bn": "বেগমগঞ্জ",
     "name_en": "Begumganj",
     "status": "producing",
-    "discovery_year": 1977
+    "discovery_year": 1977,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 11,
@@ -129,7 +149,9 @@
     "name_bn": "বিয়ানীবাজার",
     "name_en": "Beanibazar",
     "status": "producing",
-    "discovery_year": 1981
+    "discovery_year": 1981,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 12,
@@ -141,7 +163,9 @@
     "name_bn": "ফেনী",
     "name_en": "Feni",
     "status": "postponed",
-    "discovery_year": 1981
+    "discovery_year": 1981,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 13,
@@ -153,7 +177,9 @@
     "name_bn": "কামতা",
     "name_en": "Kamta",
     "status": "postponed",
-    "discovery_year": 1981
+    "discovery_year": 1981,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 14,
@@ -165,7 +191,9 @@
     "name_bn": "জালালাবাদ",
     "name_en": "Jalalabad",
     "status": "producing",
-    "discovery_year": 1989
+    "discovery_year": 1989,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 15,
@@ -177,7 +205,9 @@
     "name_bn": "ফেঞ্চুগঞ্জ",
     "name_en": "Fenchuganj",
     "status": "producing",
-    "discovery_year": 1989
+    "discovery_year": 1989,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 16,
@@ -189,7 +219,9 @@
     "name_bn": "মেঘনা",
     "name_en": "Meghna",
     "status": "producing",
-    "discovery_year": 1990
+    "discovery_year": 1990,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 17,
@@ -201,7 +233,9 @@
     "name_bn": "নরসিংদী",
     "name_en": "Narsingdi",
     "status": "producing",
-    "discovery_year": 1990
+    "discovery_year": 1990,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 18,
@@ -213,7 +247,9 @@
     "name_bn": "শাহবাজপুর",
     "name_en": "Shahbazpur",
     "status": "producing",
-    "discovery_year": 1995
+    "discovery_year": 1995,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 19,
@@ -225,7 +261,9 @@
     "name_bn": "সাঙ্গু",
     "name_en": "Sangu",
     "status": "postponed",
-    "discovery_year": 1996
+    "discovery_year": 1996,
+    "description_bn": "বঙ্গোপসাগরের ১৬ নম্বর ব্লকে, চট্টগ্রামের সলিমপুরের কাছাকাছি স্থলভাগ থেকে প্রায় ৫০ কিলোমিটার দূরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।",
+    "description_en": "An offshore gas field in Block 16 of the Bay of Bengal, about 50 kilometres from land near Salimpur, Chattogram."
   },
   {
     "id": 20,
@@ -237,7 +275,9 @@
     "name_bn": "সালদানদী",
     "name_en": "Salda Nadi",
     "status": "producing",
-    "discovery_year": 1996
+    "discovery_year": 1996,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 21,
@@ -249,7 +289,9 @@
     "name_bn": "মৌলভীবাজার",
     "name_en": "Moulvibazar",
     "status": "producing",
-    "discovery_year": 1997
+    "discovery_year": 1997,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 22,
@@ -261,7 +303,9 @@
     "name_bn": "বিবিয়ানা",
     "name_en": "Bibiyana",
     "status": "producing",
-    "discovery_year": 1998
+    "discovery_year": 1998,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 23,
@@ -273,7 +317,9 @@
     "name_bn": "বাঙ্গুরা",
     "name_en": "Bangura",
     "status": "producing",
-    "discovery_year": 2005
+    "discovery_year": 2005,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 24,
@@ -285,7 +331,9 @@
     "name_bn": "সুন্দলপুর",
     "name_en": "Sundalpur",
     "status": "producing",
-    "discovery_year": 2011
+    "discovery_year": 2011,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 25,
@@ -297,7 +345,9 @@
     "name_bn": "শ্রীকাইল",
     "name_en": "Srikail",
     "status": "producing",
-    "discovery_year": 2012
+    "discovery_year": 2012,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 26,
@@ -309,7 +359,9 @@
     "name_bn": "রূপগঞ্জ",
     "name_en": "Rupganj",
     "status": "postponed",
-    "discovery_year": 2014
+    "discovery_year": 2014,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 27,
@@ -321,7 +373,9 @@
     "name_bn": "ভোলা নর্থ",
     "name_en": "Bhola North",
     "status": "not_started",
-    "discovery_year": 2017
+    "discovery_year": 2017,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 28,
@@ -333,7 +387,9 @@
     "name_bn": "জকিগঞ্জ",
     "name_en": "Zakiganj",
     "status": "not_started",
-    "discovery_year": 2021
+    "discovery_year": 2021,
+    "description_bn": null,
+    "description_en": null
   },
   {
     "id": 29,
@@ -345,6 +401,8 @@
     "name_bn": "ইলিশা",
     "name_en": "Ilisha",
     "status": "not_started",
-    "discovery_year": 2023
+    "discovery_year": 2023,
+    "description_bn": null,
+    "description_en": null
   }
 ]
