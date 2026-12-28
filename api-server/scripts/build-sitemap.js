@@ -31,6 +31,9 @@ const TABLES = {
   'health-facilities': 'health_facilities',
   'education-institutions': 'education_institutions',
   'primary-schools': 'primary_schools',
+  'power-plants': 'power_plants',
+  cantonments: 'cantonments',
+  'bank-branches': 'bank_branches',
   'medical-colleges': 'medical_colleges', 'gas-fields': 'gas_fields',
   'gi-products': 'gi_products',
   'export-processing-zones': 'export_processing_zones',
@@ -42,7 +45,7 @@ const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
   'thanas', 'special-units', 'mass-graves', 'postcodes', 'post-offices',
   'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'hills',
   'waterfalls', 'forests', 'railway-stations', 'airports', 'ports',
-  'universities', 'health-facilities', 'education-institutions', 'primary-schools', 'medical-colleges', 'gas-fields',
+  'universities', 'health-facilities', 'education-institutions', 'primary-schools', 'power-plants', 'cantonments', 'bank-branches', 'medical-colleges', 'gas-fields',
   'gi-products', 'export-processing-zones', 'weather-stations'];
 const rowsOf = t => JSON.parse(fs.readFileSync(
   path.join(root, 'data', 'json', TABLES[t] + '.json'), 'utf8'));

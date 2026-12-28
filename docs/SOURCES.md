@@ -320,3 +320,35 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Known limits: Private and kindergarten schools are not in the IPEMIS directory and are not included; English names are sometimes short or ALL-CAPS as in the source; no coordinates in the source
 - Update step: Re-collect the IPEMIS directory, diff by school code, and verify teacher/student totals against the official totals before publishing
 - হালনাগাদ: IPEMIS তালিকা আবার সংগ্রহ করে school code দিয়ে diff; প্রকাশের আগে শিক্ষক/শিক্ষার্থী মোট সরকারি মোটের সঙ্গে মিলিয়ে দেখা
+
+## Bank branches (Bangladesh Bank) — ব্যাংক শাখা
+
+- Tables / rows: `bank_branches` 11,533 (61 scheduled banks, including 60 head offices)
+- Source: Bangladesh Bank, Banking Statistics Division, Statistics Department — List of Reporting Branches and their Code Numbers of All Scheduled Banks in Bangladesh as on 31 August 2026
+- সূত্র: বাংলাদেশ ব্যাংক, Banking Statistics Division — ৩১ আগস্ট ২০২৬ পর্যন্ত সব তফসিলি ব্যাংকের reporting branch তালিকা
+- Link: [geo_bank.pdf](https://www.bb.org.bd/econdata/bs/geo_bank.pdf)
+- Taken: Bank name, bank ID, branch name, FI branch ID, division/district/thana as in source; head-office flag from branch name
+- Method: PDF parsed by word coordinates (script); serial and FI branch ID unique for all 11,533; two overlapping/wrapped source rows (3482/3483, 5425/5426) read from the PDF text layer. Parent matched by district + thana/upazila name with spelling-variant folding and documented aliases, unique matches only (thana 11,227, upazila 304, district-only 2 — Pagla, Mymensingh)
+- Known limits: Names English only as in source (title-cased); sub-branches and agent outlets are separate lists and are not included; no coordinates or addresses in the source
+- Update step: Re-download geo_bank.pdf when Bangladesh Bank publishes a newer list, re-parse, and diff by FI branch ID
+
+## Cantonments (Bangladesh Army) — সেনানিবাস
+
+- Tables / rows: `cantonments` 34
+- Source: Bangladesh Army, Cantonment Locations (join.army.mil.bd/home/page/cantonment-locations) — 27 cantonments, old spellings (Bogra/Comilla/Jessore) modernised to Bogura/Cumilla/Jashore; the list also names BMA, Bhatiary, which is an academy and is not counted as a cantonment
+- সূত্র: বাংলাদেশ সেনাবাহিনীর Cantonment Locations তালিকা মূল সূত্র (২৭টি); ভাটিয়ারীর বাংলাদেশ সামরিক একাডেমি শিক্ষাপ্রতিষ্ঠান বলে সেনানিবাস ধরা হয়নি
+- Added beyond the Army list, each verified separately: Jamuna (Bhuapur), Mithamoin, Barishal (Lebukhali) and Padma (Zajira) per Ministry of Defence renaming notification, 12 March 2025 (former names kept in `former_name_bn/en`); Lalmonirhat and Sylhet cantonments per official ISPR releases; Guimara Cantonment per supporting sources (24th Artillery Brigade garrison)
+- Taken: Name (BN/EN), former name where renamed, smallest verified parent (thana 2, upazila 26, district 5, division 1)
+- Method: Army list as base; completeness cross-checked against the 2025 renaming notification, ISPR and supporting cantonment lists; Majhira (= Bogura Cantonment area) and Mawa (unverified as a cantonment) not added
+- Known limits: The Army list is old and incomplete (newer cantonments absent), so the 34 are those listed with us, not a claimed national total; Barishal Cantonment spans Bakerganj (Barishal District) and Dumki-Mirzaganj (Patuakhali District), so it carries a division parent only; no established year or coordinates without a verified source
+- Update step: Re-check the Army Cantonment Locations page and Ministry of Defence/ISPR announcements; add new cantonments only with a verified parent
+
+## Power Plants (BPDB) — বিদ্যুৎকেন্দ্র
+
+- Tables / rows: `power_plants` 136 (135 operating, 1 test run), 27,645 MW total installed capacity
+- Source: Bangladesh Power Development Board (BPDB), Daily Electricity Generation Report, 21 November 2026 (misc.bpdb.gov.bd/storage/daily_archive/summary_20261121_20261125120625.pdf) — section "(A) Plants in operation", installed capacity (MW), fuel and owner tag per register entry
+- সূত্র: BPDB-এর ২১ নভেম্বর ২০২৬ দৈনিক বিদ্যুৎ উৎপাদন প্রতিবেদনের “Plants in operation” রেজিস্টার মূল সূত্র; অবস্থান সহায়ক সূত্রে যাচাই করা
+- Taken: Name (English; Bengali only where verified — 10), fuel, owner/operator, ownership (government 56, private 77, joint venture 3), installed capacity MW, status, smallest verified parent (upazila 116, thana 6, municipality 5, union 1, district 8)
+- Method: One row per BPDB register entry/block (distinct blocks at one site stay separate, matching official APSCL/EGCB/NWPGCL plant counts); a/b sub-units under one serial merged (Ghorasal TPP Units 3–5 = 680 MW, Baghabari GTPP = 171 MW). Capacity checksum: BPDB gross 30,793 MW − imports 2,696 (Adani Godda 1,496, Bheramara HVDC 1,000, Tripura 160, Nepal 40) − contract-expired Meghnaghat MPL 450 and Sirajganj wind 2 = 27,645 MW, verified zone by zone. Captive Malancha (14 MW) and Rupsha 800 MW commissioning (21 MW) are asterisk rows outside the BPDB totals and are excluded
+- Known limits: Imported power, captive, commissioning and contract-expired plants are not counted; Rooppur Unit 1 (1,200 MW) is on test run since November 2026, Unit 2 under construction and not counted; ownership follows the BPDB owner tag (joint venture = the 3 government joint-venture coal plants Payra, Maitree/Rampal, Patuakhali/RNPL), so counts differ from the April 2026 parliamentary plant count (136 operating: government 64, private 69, joint 3) which uses a different plant definition; 8 plants have district parent only (Tongi, Madanganj, Kamalaghat, Khulna ×2, Barishal solar, Rangpur ×2); no commissioned year or coordinates without a verified source
+- Update step: Re-check the latest BPDB daily report; add/remove plants and update capacity/status (especially Rooppur commercial operation) only from the register

@@ -42,6 +42,9 @@ const TABLES={
  'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private','beds']},
  'education-institutions':{file:'education_institutions',filters:['thana_id','upazila_id','district_id','division_id','eiin','type','level','management','is_mpo','post_office_en']},
  'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','teachers','students','cluster_en','cluster_bn']},
+ 'power-plants':{file:'power_plants',filters:['union_id','thana_id','municipality_id','upazila_id','district_id','division_id','fuel','owner_en','ownership','status','capacity_mw']},
+ cantonments:{file:'cantonments',filters:['union_id','thana_id','upazila_id','district_id','division_id']},
+ 'bank-branches':{file:'bank_branches',filters:['thana_id','upazila_id','district_id','division_id','bank_en','bank_code','branch_code','is_head_office']},
  'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','seats']},
  'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','status','discovery_year']},
  'gi-products':{file:'gi_products',filters:['union_id','thana_id','upazila_id','district_id','division_id','application_year','certificate_year']},
@@ -127,7 +130,7 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // boosts that table by 3: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
-const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26,'health-facilities':17,'medical-colleges':18,'gas-fields':15,'gi-products':20,'export-processing-zones':17,'weather-stations':17,'education-institutions':19,'primary-schools':19};
+const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26,'health-facilities':17,'medical-colleges':18,'gas-fields':15,'gi-products':20,'export-processing-zones':17,'weather-stations':17,'education-institutions':19,'primary-schools':19,'bank-branches':20,cantonments:17,'power-plants':16};
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -153,6 +156,9 @@ for(const [words,table] of [
  [['হাসপাতাল','হাসপাতালসমূহ','স্বাস্থ্য প্রতিষ্ঠান','ক্লিনিক','hospital','hospitals','health facility','health facilities','clinic'],'health-facilities'],
  [['প্রাথমিক বিদ্যালয়','প্রাথমিক বিদ্যালয়সমূহ','সরকারি প্রাথমিক বিদ্যালয়','সরকারি প্রাথমিক','প্রাথমিক স্কুল','primary school','primary schools','govt primary school','govt primary schools','govt primary','government primary school','government primary schools'],'primary-schools'],
  [['শিক্ষা প্রতিষ্ঠান','শিক্ষাপ্রতিষ্ঠান','স্কুল','কলেজ','মাদ্রাসা','কারিগরি প্রতিষ্ঠান','education institution','education institutions','school','schools','college','colleges','madrasa','madrasas'],'education-institutions'],
+ [['বিদ্যুৎকেন্দ্র','বিদ্যুৎ কেন্দ্র','power plant','power plants','power station'],'power-plants'],
+ [['সেনানিবাস','ক্যান্টনমেন্ট','cantonment','cantonments'],'cantonments'],
+ [['ব্যাংক শাখা','ব্যাংক','bank branch','bank branches','bank'],'bank-branches'],
  [['মেডিকেল কলেজ','মেডিকেল কলেজসমূহ','medical college','medical colleges'],'medical-colleges'],
  [['গ্যাসক্ষেত্র','গ্যাস ক্ষেত্র','gas field','gas fields'],'gas-fields'],
  [['জিআই পণ্য','ভৌগোলিক নির্দেশক পণ্য','gi product','gi products'],'gi-products'],
@@ -166,7 +172,7 @@ for(const [words,table] of [
 const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
 const tableRank=t=>TABLE_BOOST[t]??99;
 
-const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','eiin','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
+const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','eiin','branch_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
 // Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
 // were not search fields at all — universities q=সরকারি/public, thanas
 // q=মেট্রোপলিটন থানা, ports q=ঘোষিত/চালু, chars q=বিচ্ছিন্ন চর all
@@ -357,7 +363,7 @@ function candidateIdSet(table,term,ft){
 // (and no binary push) is needed: candidates still come from the
 // index, and this layer only re-scores / adds rows the index cannot
 // express (generic table words, parent names, curated river aliases).
-const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','medical-colleges':'মেডিকেল কলেজ medical college','gas-fields':'গ্যাসক্ষেত্র গ্যাস ক্ষেত্র gas field','gi-products':'জিআই পণ্য ভৌগোলিক নির্দেশক gi product','export-processing-zones':'রপ্তানি প্রক্রিয়াকরণ অঞ্চল ইপিজেড epz export processing zone','weather-stations':'আবহাওয়া কেন্দ্র আবহাওয়া স্টেশন weather station observatory','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school'};
+const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','medical-colleges':'মেডিকেল কলেজ medical college','gas-fields':'গ্যাসক্ষেত্র গ্যাস ক্ষেত্র gas field','gi-products':'জিআই পণ্য ভৌগোলিক নির্দেশক gi product','export-processing-zones':'রপ্তানি প্রক্রিয়াকরণ অঞ্চল ইপিজেড epz export processing zone','weather-stations':'আবহাওয়া কেন্দ্র আবহাওয়া স্টেশন weather station observatory','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school','bank-branches':'ব্যাংক শাখা ব্যাংক bank branch bank branches',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
 const TABLE_LABEL_FOLDED={};for(const [t,v] of Object.entries(TABLE_LABEL))TABLE_LABEL_FOLDED[t]=foldBn(v);
 // Rivers carry no name_en in the data (official list is Bengali), so a
 // Latin query cannot reach পদ্মা at all. Curated major-river aliases
@@ -771,7 +777,7 @@ const RANGE_FIELDS={
  waterfalls:['height_m'],forests:['area_ha','established_year'],
  'railway-stations':['opened_year','closed_year','train_count'],
  airports:['opened_year','elevation_m'],ports:['opened_year'],
- universities:['established_year'],'primary-schools':['teachers','students'],'medical-colleges':['seats'],'gas-fields':['discovery_year'],'gi-products':['registration_no','application_year','certificate_year'],'export-processing-zones':['established_year','area_acres'],'weather-stations':['established_year','altitude_m']};
+ universities:['established_year'],'primary-schools':['teachers','students'],'medical-colleges':['seats'],'gas-fields':['discovery_year'],'power-plants':['capacity_mw'],'gi-products':['registration_no','application_year','certificate_year'],'export-processing-zones':['established_year','area_acres'],'weather-stations':['established_year','altitude_m']};
 const rangeParams=table=>(RANGE_FIELDS[table]||[]).flatMap(f=>['min_'+f,'max_'+f]);
 const parseRangeValue=raw=>{
  const s=String(raw).replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)]).replace(/[,\s]/g,'');
@@ -1082,7 +1088,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2248,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569}});
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2248,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569,'bank-branches':11533,cantonments:34,'power-plants':136}});
  }
 
  if(parts[0]==='analysis'){
@@ -1100,6 +1106,9 @@ module.exports=async(req,res)=>{
    const services={railway_stations:load('railway_stations'),airports:load('airports'),
      ports:load('ports'),universities:load('universities')};
    const primarySchools=load('primary_schools');
+   const cantonments=load('cantonments');
+   const powerPlants=load('power_plants');
+   const bankBranches=load('bank_branches');
    const distDiv={},upaDist={},unionUpa={},specUpa={};
    for(const d of dists)distDiv[d.id]=d.division_id;
    for(const u of upas)upaDist[u.id]=u.district_id;
@@ -1133,6 +1142,12 @@ module.exports=async(req,res)=>{
        ||(r.city_corporation_id&&ccDist2[r.city_corporation_id])||null;
      n.primary_schools=count(primarySchools,r=>{const d=primaryDistrict(r);
        return level==='divisions'?(d?distDiv[d]:null):d;});
+     n.cantonments=count(cantonments,r=>{const d=primaryDistrict(r);
+       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
+     n.power_plants=count(powerPlants,r=>{const d=primaryDistrict(r);
+       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
+     n.bank_branches=count(bankBranches,r=>{const d=primaryDistrict(r);
+       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
      const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
        const pop=t.population_total||0,hh=t.households_total||0;
        return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
@@ -1145,7 +1160,7 @@ module.exports=async(req,res)=>{
          waterfalls:n.waterfalls[d.id]||0,forests:n.forests[d.id]||0,
          railway_stations:n.railway_stations[d.id]||0,airports:n.airports[d.id]||0,
          ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
-         post_offices:n.post_offices[d.id]||0,primary_schools:n.primary_schools[d.id]||0,
+         post_offices:n.post_offices[d.id]||0,primary_schools:n.primary_schools[d.id]||0,cantonments:n.cantonments[d.id]||0,power_plants:n.power_plants[d.id]||0,bank_branches:n.bank_branches[d.id]||0,
          mass_graves_share_percent:graves.length?round((n.mass_graves[d.id]||0)/graves.length*100,2):null,
          post_offices_per_lakh:pop?round((n.post_offices[d.id]||0)/pop*100000,2):null,
          avg_household_size:hh?round(pop/hh,2):null,
