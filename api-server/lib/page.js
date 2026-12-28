@@ -924,7 +924,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  add('ঠিকানা',row.address_bn);
  add('রেললাইন',isEn()?(row.line_en||row.line_bn):row.line_bn); // array joined by fmtVal
  add('স্টেশন কোড',row.station_code);
- if(table==='universities')add('EIIN',row.eiin);
+ if(table==='universities')add('EIIN',row.eiin||'—'); // always shown; dash when BANBEIS list has none (26 of 181)
  if(table==='education-institutions'){add('EIIN',row.eiin);add('স্তর',row.level?(isEn()?row.level.replace(/_/g,' '):(LEVEL_BN[row.level]||row.level)):null);add('পরিচালনা',row.management?(isEn()?row.management.replace(/_/g,' '):(MGMT_BN[row.management]||row.management)):null);add('এমপিওভুক্ত',row.is_mpo==null?null:(row.is_mpo?L('হ্যাঁ','Yes'):L('না','No')));add('ডাকঘর',row.post_office_en);}
  if(table==='primary-schools'){add('কোড',row.code);if(row.teachers!=null)add('শিক্ষক',bnNum(row.teachers));if(row.students!=null)add('শিক্ষার্থী',bnNum(row.students));add('ক্লাস্টার',isEn()?(row.cluster_en||row.cluster_bn):(row.cluster_bn||row.cluster_en));}
   if(table==='medical-colleges'&&row.seats!=null)add('আসন',bnNum(row.seats));
