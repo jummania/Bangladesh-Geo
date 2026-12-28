@@ -222,7 +222,7 @@ const TYPE_BN = { mass_grave:"গণকবর", killing_field:"বধ্যভ�
   river:"নদীবন্দর", land:"স্থলবন্দর", international:"আন্তর্জাতিক", domestic:"অভ্যন্তরীণ",
   domestic_prior_approval:"অভ্যন্তরীণ (পূর্বানুমতি)", domestic_no_service:"অভ্যন্তরীণ (সেবা নেই)",
   under_construction:"নির্মাণাধীন", railway_station:"রেলস্টেশন", public:"সরকারি",
-  private:"বেসরকারি", cbhe:"সিবিএইচই", planned:"প্রস্তাবিত" };
+  private:"বেসরকারি", cbhe:"সিবিএইচই", planned:"প্রস্তাবিত", epz:"রপ্তানি প্রক্রিয়াকরণ অঞ্চল", economic_zone:"অর্থনৈতিক অঞ্চল" };
 const TYPE_EN = { international:"International", domestic:"Domestic", public:"Public",
   private:"Private", cantonment:"Cantonment", ecopark:"Ecopark", other:"Other", planned:"Planned", cbhe:"CBHE", domestic_prior_approval:"Domestic (prior approval)",
   domestic_no_service:"Domestic (no service)", under_construction:"Under construction",
@@ -292,8 +292,8 @@ const divisionCol = ["division", r => parentCell("divisions", "divisions", r.div
 const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza), "mauza"];
 const wardCol = ["ward", r => textCell(r.ward), "ward"];
 const typeCol = ["type", r => textCell(typeLabel(r)), "type"];
-const STATUS_BN = {proposed:"প্রস্তাবিত", closed:"বন্ধ", suspended:"স্থগিত", vanished:"হারিয়ে গেছে (নিমজ্জিত)", existing:"বিদ্যমান", declared:"ঘোষিত", operational:"চালু", operational_bot:"চালু (BOT)", declared_not_operational:"ঘোষিত, চালু হয়নি", declared_awaiting_activation:"ঘোষিত, চালুর অপেক্ষায়", declared_reconstruction:"ঘোষিত (পুনর্গঠনাধীন)", declared_closed_awaiting_reopening:"ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়", under_construction:"নির্মাণাধীন", producing:"উৎপাদন চলছে", postponed:"স্থগিত", not_started:"শুরু হয়নি", operating:"চালু"};
-const STATUS_EN = {proposed:"Proposed", closed:"Closed", suspended:"Suspended", vanished:"Vanished (submerged)", existing:"Existing", declared:"Declared", operational:"Operational", operational_bot:"Operational (BOT)", declared_not_operational:"Declared, not operational", declared_awaiting_activation:"Declared, awaiting activation", declared_reconstruction:"Declared (under reconstruction)", declared_closed_awaiting_reopening:"Declared, closed — awaiting reopening", under_construction:"Under construction", producing:"Producing", postponed:"Postponed", not_started:"Not started", operating:"Operating"};
+const STATUS_BN = {proposed:"প্রস্তাবিত", closed:"বন্ধ", suspended:"স্থগিত", vanished:"হারিয়ে গেছে (নিমজ্জিত)", existing:"বিদ্যমান", declared:"ঘোষিত", operational:"চালু", operational_bot:"চালু (BOT)", declared_not_operational:"ঘোষিত, চালু হয়নি", declared_awaiting_activation:"ঘোষিত, চালুর অপেক্ষায়", declared_reconstruction:"ঘোষিত (পুনর্গঠনাধীন)", declared_closed_awaiting_reopening:"ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়", under_construction:"নির্মাণাধীন", producing:"উৎপাদন চলছে", postponed:"স্থগিত", not_started:"শুরু হয়নি", operating:"চালু", under_development:"উন্নয়নাধীন", planned:"প্রস্তাবিত"};
+const STATUS_EN = {proposed:"Proposed", closed:"Closed", suspended:"Suspended", vanished:"Vanished (submerged)", existing:"Existing", declared:"Declared", operational:"Operational", operational_bot:"Operational (BOT)", declared_not_operational:"Declared, not operational", declared_awaiting_activation:"Declared, awaiting activation", declared_reconstruction:"Declared (under reconstruction)", declared_closed_awaiting_reopening:"Declared, closed — awaiting reopening", under_construction:"Under construction", producing:"Producing", postponed:"Postponed", not_started:"Not started", operating:"Operating", under_development:"Under development", planned:"Planned"};
 const statusCol = ["status", r => textCell(r.status ? (lang === "en" ? (STATUS_EN[r.status] || r.status.replace(/_/g, " ")) : (STATUS_BN[r.status] || r.status.replace(/_/g, " "))) : "—"), "status"];
 const TABLE_COLS = {
   divisions: [formedCol],
