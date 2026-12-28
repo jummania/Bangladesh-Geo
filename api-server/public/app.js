@@ -411,7 +411,7 @@ function sortTh(label, key) {
     ? (nextOrder === "asc" ? "ছোট থেকে বড় সাজান" : "বড় থেকে ছোট সাজান")
     : (nextOrder === "asc" ? "Sort ascending" : "Sort descending");
   const numCls = (key === "population" || key === "households" || NUM_COLS.has(key)) ? ' class="num"' : "";
-  return `<th scope="col"${numCls}${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p)}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+  return `<th scope="col"${numCls}${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p + "#main")}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
 }
 function tableWrap(rows, withSource=true, start=1, table=null) {
   const cols = TABLE_COLS[table] || [];
@@ -949,6 +949,28 @@ function spaUpdateRoute(url){
   const si = $("searchInput");
   if(si) si.value = segs[0] === "search" ? currentSearch : "";
 }
+// JSON API link sits outside the swapped table region; refresh it from
+// the target URL so it keeps mirroring filter/sort/page after SPA swaps.
+function updateApiLinks(target){
+  document.querySelectorAll("a[data-api-table]").forEach(a => {
+    const table = a.dataset.apiTable, src = target.searchParams;
+    const p = new URLSearchParams();
+    if(table === "search"){
+      if(src.get("q")) p.set("q", src.get("q"));
+      if(src.get("perPage")) p.set("perPage", src.get("perPage"));
+    } else {
+      (a.dataset.apiFilters || "").split(",").filter(Boolean)
+        .forEach(k => { if(src.has(k)) p.set(k, src.get(k)); });
+      if(src.get("q")) p.set("q", src.get("q"));
+      const suf = (target.pathname !== "/" && target.pathname.slice(1) !== table) ? "_" + table : "";
+      const sort = src.get("sort" + suf), page = src.get("page" + suf);
+      if(sort){ p.set("sort", sort); p.set("order", src.get("order" + suf) === "desc" ? "desc" : "asc"); }
+      if(page && +page > 1) p.set("page", page);
+      if(src.get("perPage") && +src.get("perPage") !== 10) p.set("perPage", src.get("perPage"));
+    }
+    a.setAttribute("href", "/api/" + table + (p.toString() ? "?" + p : ""));
+  });
+}
 async function spaNavigate(url, push = true, regionName = null, restoreY = null){
   const target = new URL(url, location.origin);
   const path = target.pathname + target.search;
@@ -1034,9 +1056,10 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
               if(v === null) u.searchParams.delete(k); else u.searchParams.set(k, v); });
-            link.setAttribute("href", u.pathname + u.search);
+            link.setAttribute("href", u.pathname + u.search + u.hash);
           });
           spaUpdateRoute(path);
+          updateApiLinks(target);
           if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY }, "", path + target.hash); }
           spaRenderedPath = path;
           document.querySelectorAll("details.tab-group[open]").forEach(d=>d.removeAttribute("open"));
@@ -1098,7 +1121,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
           if(lt){
             const lp = new URLSearchParams(target.searchParams);
             if(lang === "bn") lp.set("lang", "en"); else lp.delete("lang");
-            lt.setAttribute("href", target.pathname + (lp.toString() ? "?" + lp : ""));
+            lt.setAttribute("href", target.pathname + (lp.toString() ? "?" + lp : "") + target.hash);
           }
           if(focusKey){
             let fel = null;
@@ -1233,7 +1256,7 @@ document.addEventListener("submit", e => {
   e.preventDefault();
   const p = new URLSearchParams();
   new FormData(form).forEach((v, k) => { if(String(v).trim() !== "") p.set(k, v); });
-  spaNavigate(action.pathname + (p.toString() ? "?" + p : ""));
+  spaNavigate(action.pathname + (p.toString() ? "?" + p : "") + action.hash);
 }, true);
 history.replaceState({ spa: true, scrollY: window.scrollY }, "",
   location.pathname + location.search + location.hash); // keep #anchor

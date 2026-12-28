@@ -588,7 +588,7 @@ function areaStats(level){
      avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
      villagesPerUnion:n.unions[d.id]?(n.villages[d.id]||0)/n.unions[d.id]:0};});
 }
-function compareTable(stats,cols,sortKey,param,linkTable,q){
+function compareTable(stats,cols,sortKey,param,linkTable,q,anchor){
  const total=stats.reduce((a,r)=>a+r.population,0);
  for(const r of stats)r.share=total?r.population/total*100:0;
  if(!cols.some(c=>c[0]===sortKey))sortKey=cols[0][0];
@@ -603,10 +603,10 @@ function compareTable(stats,cols,sortKey,param,linkTable,q){
  // lacked the num class every list table has.
  const head='<tr><th scope="col" class="num">#</th><th scope="col">'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>{
    const active=k===sortKey;
-   return `<th scope="col" class="num"${active?' aria-sort="descending"':''}><a class="sort-link${active?' active':''}" href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}" title="${L('বড় থেকে ছোট সাজান','Sort descending')}">${esc(isEn()?en:bn)}<span aria-hidden="true">${active?' ↓':' ↕'}</span></a></th>`;}).join('')+'</tr>';
+   return `<th scope="col" class="num"${active?' aria-sort="descending"':''}><a class="sort-link${active?' active':''}" href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}#${anchor}" title="${L('বড় থেকে ছোট সাজান','Sort descending')}">${esc(isEn()?en:bn)}<span aria-hidden="true">${active?' ↓':' ↕'}</span></a></th>`;}).join('')+'</tr>';
  const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/${linkTable}/${r.d.id}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>`<td class="num">${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
- return `<div class="table-wrap" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ return `<div class="table-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function extremesHtml(){
  const dists=areaStats('district');
@@ -667,7 +667,7 @@ function commonNamesHtml(){
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
  return `<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`
   +`<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
-  +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
+  +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}#results">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
 function formedDecadeHtml(){
@@ -707,18 +707,18 @@ function analysisHtml(q){
  const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
    +`<h3>${L('বিভাগীয় তুলনা','Divisional comparison')}</h3>`
-   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions',q)
+   +compareTable(areaStats('division'),divCols,q.sort,'sort','divisions',q,'analysis-divisions')
    +`<h3>${L('জেলার তুলনা','District comparison')}</h3>`
-   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts',q)
+   +compareTable(areaStats('district'),distCols,q.dsort,'dsort','districts',q,'analysis-districts')
    +basis
    +`<h3>${L('প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division')}</h3>`
-   +compareTable(areaStats('division'),natureCols,q.nsort,'nsort','divisions',q)
+   +compareTable(areaStats('division'),natureCols,q.nsort,'nsort','divisions',q,'analysis-nature-divisions')
    +`<h3>${L('প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district')}</h3>`
-   +compareTable(areaStats('district'),natureCols,q.ndsort,'ndsort','districts',q)
+   +compareTable(areaStats('district'),natureCols,q.ndsort,'ndsort','districts',q,'analysis-nature-districts')
    +`<h3>${L('জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division')}</h3>`
-   +compareTable(areaStats('division'),placeCols,q.psort,'psort','divisions',q)
+   +compareTable(areaStats('division'),placeCols,q.psort,'psort','divisions',q,'analysis-places-divisions')
    +`<h3>${L('জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district')}</h3>`
-   +compareTable(areaStats('district'),placeCols,q.pdsort,'pdsort','districts',q)
+   +compareTable(areaStats('district'),placeCols,q.pdsort,'pdsort','districts',q,'analysis-places-districts')
    +extremesHtml()+commonNamesHtml()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
@@ -913,7 +913,7 @@ function render(meta,prerender,status){
  html=html.replace('<html lang="bn">',`<html lang="${en?'en':'bn'}">`);
  const lp=new URLSearchParams(currentQuery);
  if(en)lp.delete('lang');else lp.set('lang','en');
- const langHref=currentPath+(lp.toString()?'?'+lp.toString():'');
+ const langHref=currentPath+(lp.toString()?'?'+lp.toString():'')+'#main';
  html=html.replace(/<a id="langToggle"[^>]*>[^<]*<\/a>/,
    `<a id="langToggle" class="lang-btn" href="${esc(langHref)}" hreflang="${en?'bn':'en'}">${en?'বাংলা':'EN'}</a>`);
  if(en){
@@ -926,21 +926,21 @@ function render(meta,prerender,status){
    html=html.replace('aria-label="তালিকা"','aria-label="Lists"');
    html=html.replace('aria-label="বিশ্বাস ও যোগাযোগ"','aria-label="Trust and contact"');
    html=html.replace(/<p class="hero-note">[\s\S]*?<\/p>/,
-     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en">Search Talshahar</a></p>');
+     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en#results">Search Talshahar</a></p>');
    html=html.split('<small class="brand-alt">Bangladesh Geo</small>').join('<small class="brand-alt">বাংলাদেশ জিও</small>');
    html=html.split('<span class="brand-alt">Bangladesh Geo</span>').join('<span class="brand-alt">বাংলাদেশ জিও</span>');
    html=html.replace(/<a class="chip" href="\/search\?q=[^"]*">[^<]*<\/a>/g,'');
    html=html.replace('<div class="quick">','<div class="quick">');
    html=html.replace(/(<span data-i18n="try">[^<]*<\/span>)/,
-     '$1<a class="chip" href="/search?q=Talshahar&amp;lang=en">Talshahar</a><a class="chip" href="/search?q=Dhaka&amp;lang=en">Dhaka</a><a class="chip" href="/search?q=Sajek&amp;lang=en">Sajek</a><a class="chip" href="/search?q=Cox%27s+Bazar&amp;lang=en">Cox\'s Bazar</a>');
-   html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search">',
-     '<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search"><input type="hidden" name="lang" value="en">');
+     '$1<a class="chip" href="/search?q=Talshahar&amp;lang=en#results">Talshahar</a><a class="chip" href="/search?q=Dhaka&amp;lang=en#results">Dhaka</a><a class="chip" href="/search?q=Sajek&amp;lang=en#results">Sajek</a><a class="chip" href="/search?q=Cox%27s+Bazar&amp;lang=en#results">Cox\'s Bazar</a>');
+   html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results">',
+     '<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results"><input type="hidden" name="lang" value="en">');
    html=html.replace(/<a class="(tab|tab-sub)( active)?" data-tab="([^"]+)" href="([^"]+)"/g,
-     (m,c,a,n,h)=>`<a class="${c}${a||''}" data-tab="${n}" href="${h}?lang=en"`);
+     (m,c,a,n,h)=>{const [hp,hh]=h.split('#');return `<a class="${c}${a||''}" data-tab="${n}" href="${hp}?lang=en${hh?'#'+hh:''}"`;});
    html=html.replace('<a class="brand" href="/" id="brandHome">','<a class="brand" href="/?lang=en" id="brandHome">');
    // Footer internal links keep English; /api and /sitemap.xml stay plain.
    html=html.replace(/<footer>[\s\S]*?<\/footer>/,f=>f.replace(/href="\/(?!api"|sitemap\.xml")([^"]*)"/g,
-     (m,p)=>'href="/'+p+(p?'?lang=en':'?lang=en')+'"'));
+     (m,p)=>{const [pp,ph]=p.split('#');return 'href="/'+pp+'?lang=en'+(ph?'#'+ph:'')+'"';}));
    const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,248','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['571','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats">'
@@ -993,13 +993,22 @@ function pageInfo(q,total,pageParam){
  const page=Math.min(totalPages,Math.max(1,parseInt(q[pageParam||'page'],10)||1));
  return {page,perPage,totalPages,offset:(page-1)*perPage};
 }
-function pagerHtml(basePath,params,pg,pageParam){
+// JSON API link mirrors the current list state (filter/sort/page/q),
+// so it opens the same rows the page shows — not the bare table.
+// data-api-* lets app.js refresh it after a JS-on fragment swap.
+function apiLink(table,params,label){
+ const u=new URLSearchParams();
+ for(const [k,v] of Object.entries(params||{}))if(v!==undefined&&v!==null&&v!=='')u.set(k,v);
+ const filters=TABLES[table]?[...TABLES[table].filters,...rangeParams(table)]:[];
+ return `<a href="${esc('/api/'+table+(u.toString()?'?'+u.toString():''))}" data-api-table="${table}" data-api-filters="${filters.join(',')}">${esc(label||'JSON API')}</a>`;
+}
+function pagerHtml(basePath,params,pg,pageParam,anchor){
  if(pg.totalPages<=1)return ''; // one page: no disabled buttons to click
  const pp=pageParam||'page';
  const href=p=>{const u=new URLSearchParams(params);
    if(p>1)u.set(pp,p);else u.delete(pp);
    if(pg.perPage!==10)u.set('perPage',pg.perPage);else u.delete('perPage');
-   const s=u.toString();return basePath+(s?'?'+s:'');};
+   const s=u.toString();return basePath+(s?'?'+s:'')+(anchor?'#'+anchor:'');};
  const prevLabel=L('পূর্ববর্তী','Previous'),nextLabel=L('পরবর্তী','Next');
  const prev=pg.page>1?`<a href="${esc(href(pg.page-1))}" rel="prev">${prevLabel}</a>`:`<span aria-disabled="true">${prevLabel}</span>`;
  const next=pg.page<pg.totalPages?`<a href="${esc(href(pg.page+1))}" rel="next">${nextLabel}</a>`:`<span aria-disabled="true">${nextLabel}</span>`;
@@ -1283,7 +1292,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
    const arrow=active?(st.order==='asc'?' ↑':' ↓'):' ↕';
    const aria=active?` aria-sort="${st.order==='asc'?'ascending':'descending'}"`:'';
    const title=isEn()?(nextOrder==='asc'?'Sort ascending':'Sort descending'):(nextOrder==='asc'?'ছোট থেকে বড় সাজান':'বড় থেকে ছোট সাজান');
-   return `<th scope="col"${numCls}${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString())}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
+   return `<th scope="col"${numCls}${aria}><a class="sort-link${active?' active':''}" href="${esc(basePath+'?'+u.toString()+(opts&&opts.anchor?'#'+opts.anchor:''))}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
  };
  return `<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr>`
   +`<th scope="col" class="num">#</th>`+(en?th('Name (English)','name_en')+th('Name (Bengali)','name_bn')
@@ -1294,19 +1303,19 @@ function dataTable(table,rows,pg,basePath,params,opts){
   +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode','মূল নদী':'Parent River','প্রবাহিত উপজেলা':'Flowing Upazilas','দৈর্ঘ্য (কিমি)':'Length (km)','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','আয়তন (হেক্টর)':'Area (hectares)','উচ্চতা (মিটার)':'Height (m)','স্টেশন কোড':'Station code','অবস্থা':'Status','প্রতিষ্ঠিত':'Established'}[label]||label):label,key)).join('')
   +`</tr></thead>`
   +`<tbody>${body}</tbody></table></div>`
-  +pagerHtml(basePath,params||{},pg,pageParam);
+  +pagerHtml(basePath,params||{},pg,pageParam,opts&&opts.anchor);
 }
 const linkList=dataTable;
 // Table region: the only part re-fetched on SPA sort/pager/filter, so the
 // rest of the page (hero, detail facts, embedded map) is never reloaded.
-const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
+const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
 // One search, own boxed section above the tables (Jumman, 2026-12-26):
 // a single ?q= filters EVERY table on the page, not just the first.
 // The box sits outside every table region, so a JS-on fragment swap of
 // one table never removes or resets it.
 function pageSearchHtml(action,hidden,term,placeholder){
- return `<div class="page-search-section"><h3 class="page-search-title">${L('সব টেবিলে খুঁজুন','Search all tables')}</h3>`
-  +`<form class="list-filter" method="get" action="${esc(action)}">`
+ return `<div class="page-search-section" id="page-search"><h3 class="page-search-title">${L('সব টেবিলে খুঁজুন','Search all tables')}</h3>`
+  +`<form class="list-filter" method="get" action="${esc(action)}#page-search">`
   +Object.entries(hidden||{}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
   +`<input type="search" name="q" value="${esc(term||'')}" placeholder="${esc(placeholder)}" aria-label="${L('সব টেবিলে খুঁজুন','Search all tables')}">`
   +`<button type="submit">${L('খুঁজুন','Search')}</button></form></div>`;
@@ -1653,8 +1662,8 @@ function scoreEntry(entry,nt,ft){
 function errorPage(status,headingBn,headingEn,msgBn,msgEn,table){
  const cfg=table&&TABLES[table];
  const links=[];
- if(cfg)links.push(`<a href="/${table}${langQ()}">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a>`);
- links.push(`<a href="/search${langQ()}">${L('খুঁজুন','Search')}</a>`);
+ if(cfg)links.push(`<a href="/${table}${langQ()}#main">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</a>`);
+ links.push(`<a href="/search${langQ()}#results">${L('খুঁজুন','Search')}</a>`);
  links.push(`<a href="/${langQ()}">${L('বাংলাদেশ জিও','Bangladesh Geo')}</a>`);
  return render({title:L(headingBn+' — Bangladesh Geo',headingEn+' — Bangladesh Geo'),
    description:L(msgBn,msgEn),canonical:SITE+'/'+(cfg?table:''),noindex:true,
@@ -1890,7 +1899,7 @@ module.exports=async(req,res)=>{
       sourcesPageHtml());
   }else if(parts[0]==='search'&&parts.length===1){
     const term=(q.q||'').trim();
-    let body=`<section class="seo-prerender"><h2>${L('খোঁজা হয়েছে','Results for')}${term?' “'+esc(term)+'”':''}</h2>`
+    let body=`<section class="seo-prerender" id="results"><h2>${L('খোঁজা হয়েছে','Results for')}${term?' “'+esc(term)+'”':''}</h2>`
       +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('সব টেবিলে খুঁজুন…','Search all tables…'));
     if(!term){
       body+=`<p>${L('খুঁজতে উপরে গ্রাম, নদী, ভ্রমণের জায়গা বা পোস্ট অফিসের নাম লিখুন।','Type a village, river, tourist place or post office name above to search.')}</p>`;
@@ -1945,11 +1954,11 @@ module.exports=async(req,res)=>{
         const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
         body+=TR('search-'+table)+`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`
-          +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table})+TRE;
+          +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table,anchor:'table-search-'+table})+TRE;
       }
       body+=`<p>${L('তথ্যসূত্র: প্রতিটি তালিকার সূত্র তথ্যসূত্র পেজে দেওয়া আছে।','Source: each list’s source is named on the Sources page.')}</p>`;
     }
-    body+=`<p><a href="/api/search?q=${encodeURIComponent(term)}">JSON API</a></p></section>`;
+    body+=`<p>${apiLink('search',{...(term?{q:term}:{}),...(q.perPage?{perPage:q.perPage}:{})})}</p></section>`;
     out=render({title:L(`খুঁজুন: ${term} — Bangladesh Geo`,`Search: ${term} — Bangladesh Geo`),
       description:L(`বাংলাদেশের গ্রাম, নদী, ভ্রমণের জায়গা, পোস্ট অফিস, বিশ্ববিদ্যালয়সহ সব তালিকায় খুঁজুন।`,
         `Search all Bangladesh Geo lists: villages, rivers, tourist places, post offices, universities and more.`),
@@ -1993,7 +2002,7 @@ module.exports=async(req,res)=>{
     // (and the reverse on /postcodes). One search filters both; each list
     // paginates/sorts independently (page_postcodes / sort_postcodes …).
     const combined=table==='post-offices'?'postcodes':table==='postcodes'?'post-offices':null;
-    let combinedHtml='',combinedState={};
+    let combinedHtml='',combinedState={},combinedApiParams=null;
     if(combined){
       let rows2=load(TABLES[combined].file);
       for(const f of TABLES[combined].filters)
@@ -2006,6 +2015,10 @@ module.exports=async(req,res)=>{
       if(st2.sort){combinedState['sort_'+combined]=st2.sort;combinedState['order_'+combined]=st2.order;}
       const params2={...filterParams,...sortParams,...(q.q?{q:q.q}:{}),
         ...(q.perPage?{perPage:q.perPage}:{}),...(pg.page>1?{page:pg.page}:{}),...combinedState};
+      const combinedFilters=new Set([...TABLES[combined].filters,...rangeParams(combined)]);
+      combinedApiParams={...Object.fromEntries(Object.entries(filterParams).filter(([k])=>combinedFilters.has(k))),
+        ...(q.q?{q:q.q}:{}),...(st2.sort?{sort:st2.sort,order:st2.order}:{}),
+        ...(pg2.page>1?{page:pg2.page}:{}),...(pg2.perPage!==10?{perPage:pg2.perPage}:{})};
       combinedHtml=TR('rel-'+combined)
         +`<h3>${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)}</h3>`
         +`<p>${listSentenceHtml(combined,total2,parentRow,parentTable)}</p>`
@@ -2013,7 +2026,7 @@ module.exports=async(req,res)=>{
           ?`<p class="meta">Total <strong>${bnNum(total2)}</strong> · Page ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · Showing ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`
           :`<p class="meta">মোট <strong>${bnNum(total2)}টি</strong> · পৃষ্ঠা ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · দেখানো হচ্ছে ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`)
         +dataTable(combined,rows2,pg2,'/'+table,params2,
-          {pageParam:'page_'+combined,sortParam:'sort_'+combined,orderParam:'order_'+combined})
+          {pageParam:'page_'+combined,sortParam:'sort_'+combined,orderParam:'order_'+combined,anchor:'table-rel-'+combined})
         +TRE;
     }
     const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
@@ -2026,11 +2039,11 @@ module.exports=async(req,res)=>{
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
-      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...combinedState,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})}${TRE}`
+      +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...combinedState,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})},{anchor:'table-main'})}${TRE}`
       +combinedHtml
       +`<p>${esc(sourceLine(table))}</p>`
       +(combined?`<p>${esc(sourceLine(combined))}</p>`:'')
-      +`<p><a href="/api/${table}">JSON API</a>${combined?` · <a href="/api/${combined}">JSON API (${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)})</a>`:''}</p></section>`);
+      +`<p>${apiLink(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...(pg.page>1?{page:pg.page}:{}),...(pg.perPage!==10?{perPage:pg.perPage}:{})})}${combined?` · ${apiLink(combined,combinedApiParams,'JSON API ('+(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)+')')}`:''}</p></section>`);
   }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===2){
     const table=parts[0],cfg=TABLES[table],row=byId(table,parts[1]);
     if(!row){
@@ -2122,7 +2135,7 @@ module.exports=async(req,res)=>{
             ?`<strong>${bnNum(rows.length)}</strong> distributaries listed with us so far of <a href="/rivers/${row.id}?lang=en">${esc(nm(row))}</a>:`
             :`<a href="/rivers/${row.id}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(rows.length)}টি</strong> শাখা নদী:`)
             :listSentenceHtml(t,rows.length,row,table)}</p>`
-          +dataTable(t,rows,pg,`/${table}/${row.id}`,detailParams,{pageParam:pp,sortParam:sp,orderParam:op})
+          +dataTable(t,rows,pg,`/${table}/${row.id}`,detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
           +TRE;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));
       }
@@ -2154,8 +2167,8 @@ module.exports=async(req,res)=>{
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>`
       +pageSearchHtml('/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})},q.q,L('এই তালিকায় খুঁজুন…','Search this list…'))
       +`${TR()}<p>${listSentenceHtml('divisions',qFilter(load('divisions'),q.q,'divisions').length,null,null)}</p>`
-      +dataTable('divisions',sortRows('divisions',qFilter(load('divisions'),q.q,'divisions'),q),pageInfo(q,qFilter(load('divisions'),q.q,'divisions').length),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})})
-      +TRE+`<p>${esc(sourceLine('divisions'))}</p><p><a href="/api/divisions">JSON API</a></p></section>`);
+      +dataTable('divisions',sortRows('divisions',qFilter(load('divisions'),q.q,'divisions'),q),pageInfo(q,qFilter(load('divisions'),q.q,'divisions').length),'/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})},{anchor:'table-main'})
+      +TRE+`<p>${esc(sourceLine('divisions'))}</p><p>${apiLink('divisions',{...(q.q?{q:q.q}:{}),...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...((parseInt(q.page,10)||1)>1?{page:parseInt(q.page,10)}:{}),...(q.perPage&&parseInt(q.perPage,10)!==10?{perPage:q.perPage}:{})})}</p></section>`);
   }
  }catch(e){
    // Never break the UI for SEO: fall back to plain shell.
