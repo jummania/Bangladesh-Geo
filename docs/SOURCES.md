@@ -278,7 +278,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
 - Link: [BEPZA](https://bepza.gov.bd/)
 - Taken: Name, type, status, established year, area (acres), smallest evidenced parent (union 6, thana 4, upazila 4)
-- Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names for the 2 economic zones not verified, left null
+- Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names বেপজা অর্থনৈতিক অঞ্চল-১/-২ (TBS/UNB); Jashore area 503 acres + Patuakhali 410.78 acres (BEPZA zone pages), established year not yet declared for under-development/planned zones, left null; Sirajganj row is the BEPZA planned EPZ, not the private Sirajganj Economic Zone (Saydabad) — parent conflation flagged
 
 ## Weather Stations — আবহাওয়া কেন্দ্র
 

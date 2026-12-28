@@ -4,20 +4,18 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain164: complete medical, weather and EPZ lists">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain167: gas fields descriptions and parent location updates for gas, GI, EPZ, weather">
       <change beforePath="$PROJECT_DIR$/api-server/data/export_processing_zones.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/export_processing_zones.json.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/gas_fields.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/gas_fields.json.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/gi_products.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/gi_products.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/data/search_index.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/search_index.json.gz" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api-server/data/weather_stations.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/weather_stations.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api-server/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/shell.html" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/shell.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/data/csv/export_processing_zones.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/export_processing_zones.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/csv/gas_fields.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/gas_fields.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/csv/gi_products.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/gi_products.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/csv/weather_stations.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/weather_stations.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/data/json/export_processing_zones.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/export_processing_zones.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/json/gas_fields.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/gas_fields.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/json/gi_products.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/gi_products.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/json/weather_stations.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/weather_stations.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/data/jummania_bd_geo.sql" beforeDir="false" afterPath="$PROJECT_DIR$/data/jummania_bd_geo.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/SOURCES.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
     </list>
@@ -113,6 +111,7 @@
     <MESSAGE value="plain162: health facilities columns and parent fixes" />
     <MESSAGE value="plain163: add medical colleges, gas fields, GI, EPZ, weather stations" />
     <MESSAGE value="plain164: complete medical, weather and EPZ lists" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain164: complete medical, weather and EPZ lists" />
+    <MESSAGE value="plain167: gas fields descriptions and parent location updates for gas, GI, EPZ, weather" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain167: gas fields descriptions and parent location updates for gas, GI, EPZ, weather" />
   </component>
 </project>

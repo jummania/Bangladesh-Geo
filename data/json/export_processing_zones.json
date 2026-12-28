@@ -118,7 +118,7 @@
     "upazila_id": null,
     "district_id": null,
     "division_id": null,
-    "name_bn": null,
+    "name_bn": "বেপজা অর্থনৈতিক অঞ্চল-১",
     "name_en": "BEPZA Economic Zone - 01",
     "type": "economic_zone",
     "status": "operating",
@@ -132,7 +132,7 @@
     "upazila_id": 47,
     "district_id": null,
     "division_id": null,
-    "name_bn": null,
+    "name_bn": "বেপজা অর্থনৈতিক অঞ্চল-২",
     "name_en": "BEPZA Economic Zone - 02",
     "type": "economic_zone",
     "status": "operating",
@@ -151,7 +151,7 @@
     "type": "epz",
     "status": "under_development",
     "established_year": null,
-    "area_acres": null
+    "area_acres": 503
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
     "type": "epz",
     "status": "under_development",
     "established_year": null,
-    "area_acres": null
+    "area_acres": 410.78
   },
   {
     "id": 13,
