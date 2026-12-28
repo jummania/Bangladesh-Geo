@@ -60,7 +60,7 @@ html[lang="en"] .hero-sub{font-size:clamp(15.5px,1.55vw,18px);text-wrap:balance}
 .chip{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.4);
   border-radius:999px;padding:4px 14px;cursor:pointer;font-family:inherit;font-size:14px}
 .chip:hover{background:rgba(255,255,255,.10);text-decoration:underline}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:8px;margin-top:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin-top:18px}
 .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:8px 6px}
 .stat b{display:block;font-size:clamp(18px,2.4vw,23px);line-height:1.1}
 .stat span{font-size:12.5px;line-height:1.25;display:block}
