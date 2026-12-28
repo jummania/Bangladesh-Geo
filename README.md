@@ -57,7 +57,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `hills` | পাহাড় | 35 | district, upazila |
 | `waterfalls` | ঝরনা | 40 | district, upazila |
 | `forests` | বন ও জাতীয় উদ্যান | 53 | district, upazila |
-| `railway_stations` | রেলস্টেশন | 572 | smallest evidenced parent |
+| `railway_stations` | রেলস্টেশন | 571 | smallest evidenced parent |
 | `airports` | বিমানবন্দর | 15 | smallest evidenced parent |
 | `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
 | `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent |
