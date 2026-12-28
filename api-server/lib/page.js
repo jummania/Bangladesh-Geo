@@ -14,41 +14,41 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
  return isEn()?`Last updated: ${d} ${enM[m-1]} ${y}`:`সর্বশেষ হালনাগাদ: ${bn(d)} ${bnM[m-1]} ${bn(y)}`;};
 const TABLES={
- divisions:{file:'divisions',filters:[],bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
- districts:{file:'districts',filters:['division_id'],bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
- upazilas:{file:'upazilas',filters:['district_id','division_id'],bn:'উপজেলা',en:'Upazila',pluralBn:'উপজেলাসমূহ',pluralEn:'Upazilas'},
+ divisions:{file:'divisions',filters:['formed_year'],bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
+ districts:{file:'districts',filters:['division_id','formed_year'],bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
+ upazilas:{file:'upazilas',filters:['district_id','division_id','formed_year'],bn:'উপজেলা',en:'Upazila',pluralBn:'উপজেলাসমূহ',pluralEn:'Upazilas'},
  unions:{file:'unions',filters:['upazila_id','district_id','division_id'],bn:'ইউনিয়ন',en:'Union',pluralBn:'ইউনিয়নসমূহ',pluralEn:'Unions'},
  villages:{file:'villages',filters:['union_id','special_unit_id','upazila_id','district_id','division_id'],bn:'গ্রাম',en:'Village',pluralBn:'গ্রামসমূহ',pluralEn:'Villages'},
- 'city-corporations':{file:'city_corporations',filters:['district_id','division_id'],bn:'সিটি কর্পোরেশন',en:'City Corporation',pluralBn:'সিটি কর্পোরেশনসমূহ',pluralEn:'City Corporations'},
- 'city-areas':{file:'city_areas',filters:['city_corporation_id','district_id','division_id'],bn:'সিটি এলাকা',en:'City Area',pluralBn:'সিটি এলাকাসমূহ',pluralEn:'City Areas'},
+ 'city-corporations':{file:'city_corporations',filters:['district_id','division_id','formed_year'],bn:'সিটি কর্পোরেশন',en:'City Corporation',pluralBn:'সিটি কর্পোরেশনসমূহ',pluralEn:'City Corporations'},
+ 'city-areas':{file:'city_areas',filters:['city_corporation_id','district_id','division_id','ward'],bn:'সিটি এলাকা',en:'City Area',pluralBn:'সিটি এলাকাসমূহ',pluralEn:'City Areas'},
  municipalities:{file:'municipalities',filters:['upazila_id','district_id','division_id'],bn:'পৌরসভা',en:'Municipality',pluralBn:'পৌরসভাসমূহ',pluralEn:'Municipalities'},
- 'municipality-areas':{file:'municipality_areas',filters:['municipality_id','upazila_id','district_id','division_id'],bn:'পৌর এলাকা',en:'Municipality Area',pluralBn:'পৌর এলাকাসমূহ',pluralEn:'Municipality Areas'},
+ 'municipality-areas':{file:'municipality_areas',filters:['municipality_id','upazila_id','district_id','division_id','ward'],bn:'পৌর এলাকা',en:'Municipality Area',pluralBn:'পৌর এলাকাসমূহ',pluralEn:'Municipality Areas'},
  'special-units':{file:'special_units',filters:['upazila_id','district_id','division_id','type'],bn:'বিশেষ ইউনিট',en:'Special Unit',pluralBn:'বিশেষ ইউনিটসমূহ',pluralEn:'Special Units'},
  'mass-graves':{file:'mass_graves',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type'],bn:'বধ্যভূমি ও গণকবর',en:'Killing Field & Mass Grave',pluralBn:'বধ্যভূমি ও গণকবর',pluralEn:'Killing Fields & Mass Graves'},
  postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode'],bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
  thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn'],bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
  'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type'],bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
  'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
- rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id'],bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
- haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
- bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
- islands:{file:'islands',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','status'],bn:'দ্বীপ',en:'Island',pluralBn:'দ্বীপসমূহ',pluralEn:'Islands'},
- chars:{file:'chars',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type'],bn:'চর',en:'Char',pluralBn:'চরসমূহ',pluralEn:'Chars'},
- hills:{file:'hills',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'পাহাড়',en:'Hill',pluralBn:'পাহাড়সমূহ',pluralEn:'Hills'},
+ rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id','length_km','source_mouth','outfall_mouth'],bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
+ haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
+ bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
+ islands:{file:'islands',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','status','area_ha'],bn:'দ্বীপ',en:'Island',pluralBn:'দ্বীপসমূহ',pluralEn:'Islands'},
+ chars:{file:'chars',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type','area_ha'],bn:'চর',en:'Char',pluralBn:'চরসমূহ',pluralEn:'Chars'},
+ hills:{file:'hills',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','height_m'],bn:'পাহাড়',en:'Hill',pluralBn:'পাহাড়সমূহ',pluralEn:'Hills'},
  waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'ঝরনা',en:'Waterfall',pluralBn:'ঝরনাসমূহ',pluralEn:'Waterfalls'},
- forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type'],bn:'বন ও জাতীয় উদ্যান',en:'Forest & National Park',pluralBn:'বন ও জাতীয় উদ্যানসমূহ',pluralEn:'Forests & National Parks'},
- 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn'],bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
- airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type'],bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
+ forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type','area_ha','established_year'],bn:'বন ও জাতীয় উদ্যান',en:'Forest & National Park',pluralBn:'বন ও জাতীয় উদ্যানসমূহ',pluralEn:'Forests & National Parks'},
+ 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn','train_count','platforms','tracks','parking','bicycle','disabled_access','line_en','line_bn','opened_year','closed_year'],bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
+ airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','operator_en','elevation_m','authority'],bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
  ports:{file:'ports',filters:['village_id','city_area_id','municipality_area_id','union_id','union_ids','thana_id','thana_ids','municipality_id','municipality_ids','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','river_ids','type','status'],bn:'নদী-বন্দর',en:'River Port',pluralBn:'নদী-বন্দরসমূহ',pluralEn:'River Ports'},
- 'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private'],bn:'স্বাস্থ্য প্রতিষ্ঠান',en:'Health Facility',pluralBn:'স্বাস্থ্য প্রতিষ্ঠানসমূহ',pluralEn:'Health Facilities'},
- 'education-institutions':{file:'education_institutions',filters:['thana_id','upazila_id','district_id','division_id','eiin','type','level','management','is_mpo'],bn:'শিক্ষা প্রতিষ্ঠান',en:'Education Institution',pluralBn:'শিক্ষা প্রতিষ্ঠানসমূহ',pluralEn:'Education Institutions'},
- 'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type'],bn:'সরকারি প্রাথমিক বিদ্যালয়',en:'Govt. Primary School',pluralBn:'সরকারি প্রাথমিক বিদ্যালয়সমূহ',pluralEn:'Govt. Primary Schools'},
- 'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type'],bn:'মেডিকেল কলেজ',en:'Medical College',pluralBn:'মেডিকেল কলেজসমূহ',pluralEn:'Medical Colleges'},
- 'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','status'],bn:'গ্যাসক্ষেত্র',en:'Gas Field',pluralBn:'গ্যাসক্ষেত্রসমূহ',pluralEn:'Gas Fields'},
- 'gi-products':{file:'gi_products',filters:['union_id','thana_id','upazila_id','district_id','division_id'],bn:'ভৌগোলিক নির্দেশক পণ্য',en:'GI Product',pluralBn:'ভৌগোলিক নির্দেশক পণ্যসমূহ',pluralEn:'GI Products'},
- 'export-processing-zones':{file:'export_processing_zones',filters:['union_id','thana_id','upazila_id','district_id','division_id','type','status'],bn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',en:'Export Processing Zone',pluralBn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চলসমূহ',pluralEn:'Export Processing Zones'},
- 'weather-stations':{file:'weather_stations',filters:['union_id','thana_id','upazila_id','district_id','division_id'],bn:'আবহাওয়া কেন্দ্র',en:'Weather Station',pluralBn:'আবহাওয়া কেন্দ্রসমূহ',pluralEn:'Weather Stations'},
- universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','eiin'],bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
+ 'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private','beds'],bn:'স্বাস্থ্য প্রতিষ্ঠান',en:'Health Facility',pluralBn:'স্বাস্থ্য প্রতিষ্ঠানসমূহ',pluralEn:'Health Facilities'},
+ 'education-institutions':{file:'education_institutions',filters:['thana_id','upazila_id','district_id','division_id','eiin','type','level','management','is_mpo','post_office_en'],bn:'শিক্ষা প্রতিষ্ঠান',en:'Education Institution',pluralBn:'শিক্ষা প্রতিষ্ঠানসমূহ',pluralEn:'Education Institutions'},
+ 'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','teachers','students','cluster_en','cluster_bn'],bn:'সরকারি প্রাথমিক বিদ্যালয়',en:'Govt. Primary School',pluralBn:'সরকারি প্রাথমিক বিদ্যালয়সমূহ',pluralEn:'Govt. Primary Schools'},
+ 'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','seats'],bn:'মেডিকেল কলেজ',en:'Medical College',pluralBn:'মেডিকেল কলেজসমূহ',pluralEn:'Medical Colleges'},
+ 'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','status','discovery_year'],bn:'গ্যাসক্ষেত্র',en:'Gas Field',pluralBn:'গ্যাসক্ষেত্রসমূহ',pluralEn:'Gas Fields'},
+ 'gi-products':{file:'gi_products',filters:['union_id','thana_id','upazila_id','district_id','division_id','application_year','certificate_year'],bn:'ভৌগোলিক নির্দেশক পণ্য',en:'GI Product',pluralBn:'ভৌগোলিক নির্দেশক পণ্যসমূহ',pluralEn:'GI Products'},
+ 'export-processing-zones':{file:'export_processing_zones',filters:['union_id','thana_id','upazila_id','district_id','division_id','type','status','established_year','area_acres'],bn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',en:'Export Processing Zone',pluralBn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চলসমূহ',pluralEn:'Export Processing Zones'},
+ 'weather-stations':{file:'weather_stations',filters:['union_id','thana_id','upazila_id','district_id','division_id','established_year','altitude_m'],bn:'আবহাওয়া কেন্দ্র',en:'Weather Station',pluralBn:'আবহাওয়া কেন্দ্রসমূহ',pluralEn:'Weather Stations'},
+ universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','eiin','established_year'],bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
 };
 const TABLE_TAB={divisions:'browse',districts:'districts',upazilas:'upazilas',unions:'unions',villages:'villages',
  'city-corporations':'city','city-areas':'city-areas',municipalities:'municipality','municipality-areas':'municipality-areas',
@@ -849,7 +849,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  if(row.postcode&&row.postcode_id)addHtml('পোস্টকোড',`<a href="${detailPathById('postcodes',row.postcode_id)}${langQ()}">${esc(row.postcode)}</a>`);
  else if(row.postcode)add('পোস্টকোড',row.postcode);
  if(row.upazila_en&&!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_en);
- if(row.formed_year)add('গঠিত',isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`);
+ if(row.formed_year)addHtml('গঠিত',filterCell(table,'formed_year',row.formed_year,isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`));
  if(row.latitude!=null&&row.longitude!=null)addHtml('অবস্থান',
    `${row.latitude}, ${row.longitude}${row.coordinate_precision&&row.coordinate_precision!=='exact_place'?L(' (আনুমানিক অবস্থান)',' (approximate location)'):''} · <a href="https://www.openstreetmap.org/?mlat=${row.latitude}&amp;mlon=${row.longitude}#map=13/${row.latitude}/${row.longitude}" target="_blank" rel="noopener">${L('মানচিত্রে দেখুন','View on map')}</a>`);
  const typeBn={government:'সরকারি প্রাথমিক বিদ্যালয়',nationalized:'সদ্য জাতীয়করণকৃত বিদ্যালয়',experimental:'পরীক্ষণ বিদ্যালয়',mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',armed_forces:'সশস্ত্র বাহিনী',private:'বেসরকারি',international:'আন্তর্জাতিক',cbhe:'সিবিএইচই',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',planned:'প্রস্তাবিত',epz:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',economic_zone:'অর্থনৈতিক অঞ্চল'};
@@ -859,12 +859,12 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  else if(row.type)addHtml('ধরন',filterCell(table,'type',row.type,typeTxt(row.type)));
  if(row.type_bn&&!row.type)addHtml('ধরন',filterCell(table,'type_bn',row.type_bn,isEn()?({'মেট্রোপলিটন থানা':'Metropolitan thana','নন-মেট্রোপলিটন থানা':'Non-metropolitan thana'}[row.type_bn]||row.type_bn):row.type_bn));
  else if(!isEn()&&row.type_bn&&row.type_bn!==typeTxt(row.type))addHtml('ধরন',filterCell(table,'type_bn',row.type_bn,row.type_bn));
- if(row.area_ha!=null)add('আয়তন',isEn()?bnNum(row.area_ha)+' hectares':bnNum(row.area_ha)+' হেক্টর');
- if(row.established_year)add('প্রতিষ্ঠিত',isEn()?String(row.established_year):bnYear(row.established_year)+' সালে');
- if(row.height_m!=null)add('উচ্চতা',isEn()?bnNum(row.height_m)+' m':bnNum(row.height_m)+' মিটার');
- if(row.length_km!=null)add('দৈর্ঘ্য',isEn()?bnNum(row.length_km)+' km':bnNum(row.length_km)+' কিলোমিটার');
- if(row.source_mouth)addHtml('উৎস মুখ',mouthCell(row.source_mouth,row.id));
- if(row.outfall_mouth)addHtml('পতিত মুখ',mouthCell(row.outfall_mouth,row.id));
+ if(row.area_ha!=null)addHtml('আয়তন',filterCell(table,'area_ha',row.area_ha,isEn()?bnNum(row.area_ha)+' hectares':bnNum(row.area_ha)+' হেক্টর'));
+ if(row.established_year)addHtml('প্রতিষ্ঠিত',filterCell(table,'established_year',row.established_year,isEn()?String(row.established_year):bnYear(row.established_year)+' সালে'));
+ if(row.height_m!=null)addHtml('উচ্চতা',filterCell(table,'height_m',row.height_m,isEn()?bnNum(row.height_m)+' m':bnNum(row.height_m)+' মিটার'));
+ if(row.length_km!=null)addHtml('দৈর্ঘ্য',filterCell(table,'length_km',row.length_km,isEn()?bnNum(row.length_km)+' km':bnNum(row.length_km)+' কিলোমিটার'));
+ if(row.source_mouth)addHtml('উৎস মুখ',mouthCell(row.source_mouth,row.id,'source_mouth'));
+ if(row.outfall_mouth)addHtml('পতিত মুখ',mouthCell(row.outfall_mouth,row.id,'outfall_mouth'));
  if(row.local_name)add('স্থানীয় নাম',row.local_name);
  if(table==='rivers'&&row.parent_river_id)addHtml('মূল নদী',placeCell('rivers',row.parent_river_id));
  const STATUS_TXT={vanished:L('হারিয়ে গেছে (নিমজ্জিত)','Vanished (submerged)'),proposed:L('প্রস্তাবিত','Proposed'),closed:L('বন্ধ','Closed'),suspended:L('স্থগিত','Suspended'),declared:L('ঘোষিত','Declared'),operational:L('চালু','Operational'),operational_bot:L('চালু (BOT)','Operational (BOT)'),declared_not_operational:L('ঘোষিত, চালু হয়নি','Declared, not operational'),declared_awaiting_activation:L('ঘোষিত, চালুর অপেক্ষায়','Declared, awaiting activation'),declared_reconstruction:L('ঘোষিত (পুনর্গঠনাধীন)','Declared (under reconstruction)'),declared_closed_awaiting_reopening:L('ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়','Declared, closed — awaiting reopening'),under_construction:L('নির্মাণাধীন','Under construction'),operating:L('চালু','Operating'),under_development:L('উন্নয়নাধীন','Under development'),planned:L('প্রস্তাবিত','Planned'),producing:L('উৎপাদন চলছে','Producing'),postponed:L('স্থগিত','Postponed'),not_started:L('শুরু হয়নি','Not started')};
@@ -912,7 +912,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  // the rest (Payra spans 5 unions, Ashuganj-Bhairab 2 thanas).
  for(const [ids,tbl,label] of [[row.union_ids,'unions','অবস্থিত ইউনিয়ন'],[row.thana_ids,'thanas','অবস্থিত থানা'],[row.municipality_ids,'municipalities','অবস্থিত পৌরসভা']])
   if(Array.isArray(ids)&&ids.length>1){const rs=load(tbl);addHtml(label,ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="${detailPath(tbl,x)}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
- add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
+ addHtml('ওয়ার্ড',filterCell(table,'ward',row.ward,row.ward));add('ওয়ার্ড কোড',row.ward_code);
  if(table==='city-areas'&&cityThanaId(row))addHtml('থানা',cityThanaCell(row));
  else add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
  addHtml('মৌজা',mauzaCell(row.mauza_en||row.mouza));add('মৌজা কোড',row.mauza_code);
@@ -922,33 +922,33 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  const locDesc=isEn()?(row.location_text_en||row.location_text):(row.location_text||row.location_text_bn);
  if(locDesc&&locDesc!==row.location_text_bn&&locDesc!==row.location_text_en)add('অবস্থান (বিবরণ)',locDesc);
  add('ঠিকানা',row.address_bn);
- add('রেললাইন',isEn()?(row.line_en||row.line_bn):row.line_bn); // array joined by fmtVal
+ addHtml('রেললাইন',Array.isArray(row.line_bn)||Array.isArray(row.line_en)?esc(fmtVal(isEn()?(row.line_en||row.line_bn):row.line_bn)):filterCell(table,isEn()?'line_en':'line_bn',isEn()?row.line_en:row.line_bn,isEn()?(row.line_en||row.line_bn):row.line_bn));
  add('স্টেশন কোড',row.station_code);
  if(table==='universities')add('EIIN',row.eiin||'—'); // always shown; dash when BANBEIS list has none (26 of 181)
- if(table==='education-institutions'){add('EIIN',row.eiin);add('স্তর',row.level?(isEn()?row.level.replace(/_/g,' '):(LEVEL_BN[row.level]||row.level)):null);add('পরিচালনা',row.management?(isEn()?row.management.replace(/_/g,' '):(MGMT_BN[row.management]||row.management)):null);add('এমপিওভুক্ত',row.is_mpo==null?null:(row.is_mpo?L('হ্যাঁ','Yes'):L('না','No')));add('ডাকঘর',row.post_office_en);}
- if(table==='primary-schools'){add('কোড',row.code);if(row.teachers!=null)add('শিক্ষক',bnNum(row.teachers));if(row.students!=null)add('শিক্ষার্থী',bnNum(row.students));add('ক্লাস্টার',isEn()?(row.cluster_en||row.cluster_bn):(row.cluster_bn||row.cluster_en));}
-  if(table==='medical-colleges'&&row.seats!=null)add('আসন',bnNum(row.seats));
- if(table==='gas-fields'){if(row.discovery_year)add('আবিষ্কার',isEn()?String(row.discovery_year):bnYear(row.discovery_year)+' সালে');}
- if(table==='gi-products'){const reg=isEn()?row.registered_name_en:row.registered_name_bn;const prod=isEn()?row.name_en:row.name_bn;if(reg&&reg!==prod)add('নিবন্ধিত নাম',reg);if(row.registration_no!=null)add('নিবন্ধন নং',bnNum(row.registration_no));if(row.application_year)add('আবেদন',isEn()?String(row.application_year):bnYear(row.application_year)+' সালে');if(row.certificate_year)add('সনদ',isEn()?String(row.certificate_year):bnYear(row.certificate_year)+' সালে');}
- if(table==='export-processing-zones'){if(row.area_acres!=null)add('আয়তন',bnNum(row.area_acres)+' '+L('একর','acres'));}
- if(table==='weather-stations'){if(row.altitude_m!=null)add('উচ্চতা (সমুদ্রপৃষ্ঠ)',bnNum(row.altitude_m)+' '+L('মিটার','m'));if(row.wmo_id)add('WMO কোড',String(row.wmo_id));}
- if(table==='health-facilities'){add('কোড',row.code);if(row.beds!=null)add('শয্যা',bnNum(row.beds));addHtml('সংস্থা',filterCell(table,'agency',row.agency,row.agency));add('সরকারি',row.is_private==null?null:(row.is_private?L('না','No'):L('হ্যাঁ','Yes')));}
- if(row.train_count!=null)add('ট্রেন চলাচল',isEn()?bnNum(row.train_count)+' trains':bnNum(row.train_count)+'টি ট্রেন');
+ if(table==='education-institutions'){add('EIIN',row.eiin);addHtml('স্তর',filterCell(table,'level',row.level,row.level?(isEn()?row.level.replace(/_/g,' '):(LEVEL_BN[row.level]||row.level)):null));addHtml('পরিচালনা',filterCell(table,'management',row.management,row.management?(isEn()?row.management.replace(/_/g,' '):(MGMT_BN[row.management]||row.management)):null));addHtml('এমপিওভুক্ত',row.is_mpo==null?null:filterCell(table,'is_mpo',row.is_mpo,row.is_mpo?L('হ্যাঁ','Yes'):L('না','No')));addHtml('ডাকঘর',filterCell(table,'post_office_en',row.post_office_en,row.post_office_en));}
+ if(table==='primary-schools'){add('কোড',row.code);if(row.teachers!=null)addHtml('শিক্ষক',filterCell(table,'teachers',row.teachers,bnNum(row.teachers)));if(row.students!=null)addHtml('শিক্ষার্থী',filterCell(table,'students',row.students,bnNum(row.students)));addHtml('ক্লাস্টার',filterCell(table,isEn()?'cluster_en':'cluster_bn',isEn()?row.cluster_en:row.cluster_bn,isEn()?(row.cluster_en||row.cluster_bn):(row.cluster_bn||row.cluster_en)));}
+  if(table==='medical-colleges'&&row.seats!=null)addHtml('আসন',filterCell(table,'seats',row.seats,bnNum(row.seats)));
+ if(table==='gas-fields'){if(row.discovery_year)addHtml('আবিষ্কার',filterCell(table,'discovery_year',row.discovery_year,isEn()?String(row.discovery_year):bnYear(row.discovery_year)+' সালে')); }
+ if(table==='gi-products'){const reg=isEn()?row.registered_name_en:row.registered_name_bn;const prod=isEn()?row.name_en:row.name_bn;if(reg&&reg!==prod)add('নিবন্ধিত নাম',reg);if(row.registration_no!=null)add('নিবন্ধন নং',bnNum(row.registration_no));if(row.application_year)addHtml('আবেদন',filterCell(table,'application_year',row.application_year,isEn()?String(row.application_year):bnYear(row.application_year)+' সালে'));if(row.certificate_year)addHtml('সনদ',filterCell(table,'certificate_year',row.certificate_year,isEn()?String(row.certificate_year):bnYear(row.certificate_year)+' সালে'));}
+ if(table==='export-processing-zones'){if(row.area_acres!=null)addHtml('আয়তন',filterCell(table,'area_acres',row.area_acres,bnNum(row.area_acres)+' '+L('একর','acres'))); }
+ if(table==='weather-stations'){if(row.altitude_m!=null)addHtml('উচ্চতা (সমুদ্রপৃষ্ঠ)',filterCell(table,'altitude_m',row.altitude_m,bnNum(row.altitude_m)+' '+L('মিটার','m')));if(row.wmo_id)add('WMO কোড',String(row.wmo_id));}
+ if(table==='health-facilities'){add('কোড',row.code);if(row.beds!=null)addHtml('শয্যা',filterCell(table,'beds',row.beds,bnNum(row.beds)));addHtml('সংস্থা',filterCell(table,'agency',row.agency,row.agency));addHtml('সরকারি',row.is_private==null?null:filterCell(table,'is_private',row.is_private,row.is_private?L('না','No'):L('হ্যাঁ','Yes'))); }
+ if(row.train_count!=null)addHtml('ট্রেন চলাচল',filterCell(table,'train_count',row.train_count,isEn()?bnNum(row.train_count)+' trains':bnNum(row.train_count)+'টি ট্রেন'));
  const stnHtml=v=>{if(!v)return null;const id=typeof v==='object'?v.station_id:null;
    const st=id!=null?byId('railway-stations',id):null;
    const label=st?nm(st):(typeof v==='object'?v.name:v);
    return id!=null&&label?`<a href="${detailPathById('railway-stations',id)}${langQ()}">${esc(label)}</a>`:esc(label||'');};
  addHtml('আগের স্টেশন',stnHtml(row.previous_station));addHtml('পরের স্টেশন',stnHtml(row.next_station));
- if(row.opened_year)add('চালু',isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে');
- if(row.closed_year)add('বন্ধ',isEn()?String(row.closed_year):bnYear(row.closed_year)+' সালে');
- if(row.platforms!=null)add('প্ল্যাটফর্ম',bnNum(row.platforms));
- if(row.tracks!=null)add('ট্র্যাক',bnNum(row.tracks));
- if(row.parking!=null)add('পার্কিং',row.parking?L('আছে','Yes'):L('নেই','No'));
- if(row.bicycle!=null)add('সাইকেল সুবিধা',row.bicycle?L('আছে','Yes'):L('নেই','No'));
- if(row.disabled_access!=null)add('প্রতিবন্ধী প্রবেশাধিকার',row.disabled_access?L('আছে','Yes'):L('নেই','No'));
+ if(row.opened_year)addHtml('চালু',filterCell(table,'opened_year',row.opened_year,isEn()?String(row.opened_year):bnYear(row.opened_year)+' সালে'));
+ if(row.closed_year)addHtml('বন্ধ',filterCell(table,'closed_year',row.closed_year,isEn()?String(row.closed_year):bnYear(row.closed_year)+' সালে'));
+ if(row.platforms!=null)addHtml('প্ল্যাটফর্ম',filterCell(table,'platforms',row.platforms,bnNum(row.platforms)));
+ if(row.tracks!=null)addHtml('ট্র্যাক',filterCell(table,'tracks',row.tracks,bnNum(row.tracks)));
+ if(row.parking!=null)addHtml('পার্কিং',filterCell(table,'parking',row.parking,row.parking?L('আছে','Yes'):L('নেই','No')));
+ if(row.bicycle!=null)addHtml('সাইকেল সুবিধা',filterCell(table,'bicycle',row.bicycle,row.bicycle?L('আছে','Yes'):L('নেই','No')));
+ if(row.disabled_access!=null)addHtml('প্রতিবন্ধী প্রবেশাধিকার',filterCell(table,'disabled_access',row.disabled_access,row.disabled_access?L('আছে','Yes'):L('নেই','No')));
  add('IATA কোড',row.iata);add('ICAO কোড',row.icao);
  const OPERATOR_BN={'Civil Aviation Authority of Bangladesh':'বেসামরিক বিমান চলাচল কর্তৃপক্ষ','Civil Aviation Authority, Bangladesh':'বেসামরিক বিমান চলাচল কর্তৃপক্ষ','Bangladesh Air Force':'বাংলাদেশ বিমান বাহিনী'};
- if(row.operator_en)add('পরিচালক',isEn()?(row.operator_en==='Civil Aviation Authority, Bangladesh'?'Civil Aviation Authority of Bangladesh':row.operator_en):(OPERATOR_BN[row.operator_en]||row.operator_en));
+ if(row.operator_en)addHtml('পরিচালক',filterCell(table,'operator_en',row.operator_en,isEn()?(row.operator_en==='Civil Aviation Authority, Bangladesh'?'Civil Aviation Authority of Bangladesh':row.operator_en):(OPERATOR_BN[row.operator_en]||row.operator_en)));
  if(row.runway){const rw=row.runway;
    if(typeof rw==='string')add('রানওয়ে',rw);
    else{const surfBn={Asphalt:'অ্যাসফল্ট',Concrete:'কংক্রিট',Grass:'ঘাস'};
@@ -960,10 +960,10 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
      if(surf)parts.push(surf);
      if(rw.planned)parts.push(L('পরিকল্পিত','Planned'));
      add('রানওয়ে',parts.join(' · '));}}
- if(row.elevation_m!=null)add('উচ্চতা (সমুদ্রপৃষ্ঠ)',bnNum(row.elevation_m)+' '+L('মিটার','m'));
+ if(row.elevation_m!=null)addHtml('উচ্চতা (সমুদ্রপৃষ্ঠ)',filterCell(table,'elevation_m',row.elevation_m,bnNum(row.elevation_m)+' '+L('মিটার','m')));
  add('ঘোষণার তারিখ',row.declared_date?(isEn()?row.declared_date:bnYear(row.declared_date)):null);
  const AUTHORITY_BN={'Bangladesh Inland Water Transport Authority (BIWTA)':'বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (বিআইডব্লিউটিএ)','Bangladesh Land Port Authority (BLPA)':'বাংলাদেশ স্থলবন্দর কর্তৃপক্ষ','Chattogram Port Authority':'চট্টগ্রাম বন্দর কর্তৃপক্ষ','Mongla Port Authority':'মোংলা বন্দর কর্তৃপক্ষ','Payra Port Authority':'পায়রা বন্দর কর্তৃপক্ষ','Chattogram Port Authority / BIWTA (inland container terminal)':'চট্টগ্রাম বন্দর কর্তৃপক্ষ / বাংলাদেশ অভ্যন্তরীণ নৌপরিবহন কর্তৃপক্ষ (অভ্যন্তরীণ কন্টেইনার টার্মিনাল)'};
- if(row.authority)add('কর্তৃপক্ষ',isEn()?row.authority:(AUTHORITY_BN[row.authority]||row.authority));
+ if(row.authority)addHtml('কর্তৃপক্ষ',filterCell(table,'authority',row.authority,isEn()?row.authority:(AUTHORITY_BN[row.authority]||row.authority)));
  if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="${detailPath('rivers',x)}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  const STATUS_BN_EN={'সক্রিয়':'Active','চালু':'Operational','সচল':'Active','নিস্ক্রিয়':'Inactive','পুনঃনির্মানধীন':'Under reconstruction','পুনঃনির্মাণ':'Under reconstruction','আন্তঃনগর চালু নাই':'No intercity service','কার্যকর':'Operational','চলমান':'Operational','সক্রিয় নয়':'Not active','নির্মাণাধীন':'Under construction','খোলা':'Open','তৃতীয় শ্রেণি':'Third class','সাময়িক বন্ধ':'Temporarily closed','শুরু হতে যাচ্ছে':'About to start','বন্ধ':'Closed','টার্মিনাল':'Terminal','ফ্ল্যাগ স্টেশন':'Flag station'};
  if(row.status_bn)addHtml('অবস্থা',filterCell(table,'status_bn',row.status_bn,isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):({'নিস্ক্রিয়':'নিষ্ক্রিয়','পুনঃনির্মানধীন':'পুনর্নির্মাণাধীন','পুনঃনির্মাণ':'পুনর্নির্মাণ','আন্তঃনগর চালু নাই':'আন্তঃনগর চালু নেই'}[row.status_bn]||row.status_bn)));
@@ -1132,14 +1132,14 @@ const textCell=v=>v?esc(v):null;
 // outfall 671/1,382 — clickable audit 2026-12-28). Ambiguous or
 // descriptive mouths (নিম্নাঞ্চল, parenthetical) stay plain text.
 let riverNameMap=null;
-function mouthCell(v,selfId){
+function mouthCell(v,selfId,field){
  if(!v)return null;
  if(!riverNameMap){riverNameMap=new Map();const counts={};
   for(const r of load('rivers')){if(!r.name_bn)continue;const k=r.name_bn.trim();
    counts[k]=(counts[k]||0)+1;riverNameMap.set(k,r.id);}
   for(const k of Object.keys(counts))if(counts[k]>1)riverNameMap.delete(k);}
  const id=riverNameMap.get(String(v).trim());
- return id&&id!==selfId?placeCell('rivers',id):textCell(v);
+ return id&&id!==selfId?placeCell('rivers',id):(field?filterCell('rivers',field,v,v):textCell(v));
 }
 // Type/status values link to the same list filtered by that value,
 // where the table supports the filter (clickable audit 2026-12-28).
@@ -1344,7 +1344,7 @@ const TABLE_COLS={
  universities:[junctionDistrictCol,typeCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
  rivers:[['মূল নদী',r=>placeCell('rivers',r.parent_river_id),'parent_river'],
   ['প্রবাহিত উপজেলা',r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'],
-  ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>mouthCell(r.source_mouth,r.id)||'—','source_mouth'],['পতিত মুখ',r=>mouthCell(r.outfall_mouth,r.id)||'—','outfall_mouth']],
+  ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>mouthCell(r.source_mouth,r.id,'source_mouth')||'—','source_mouth'],['পতিত মুখ',r=>mouthCell(r.outfall_mouth,r.id,'outfall_mouth')||'—','outfall_mouth']],
 };
 // Tables with no population/households of their own get no such columns.
 // Numeric/code list columns (round 53): rendered without the num
@@ -1458,6 +1458,18 @@ function dataTable(table,rows,pg,basePath,params,opts){
          :filterCell(table,r.type?'type':'type_bn',r.type||r.type_bn,cell);
      if(key==='status'&&cell&&cell!=='—'&&!cell.includes('<a ')&&r.status)
        cell=filterCell(table,'status',r.status,cell);
+     // Repeated column values are clickable filters (Jumman, 2026-12-28):
+     // level/ward/year/number/yes-no cells link to the same list with
+     // only that value. Unique codes (station/IATA/registration) stay plain.
+     const REPEAT={level:'level',ward:'ward',formed_year:'formed_year',
+       established_year:'established_year',discovery_year:'discovery_year',
+       application_year:'application_year',beds:'beds',seats:'seats',
+       teachers:'teachers',students:'students',area_ha:'area_ha',
+       area_acres:'area_acres',height_m:'height_m',length_km:'length_km'};
+     if(REPEAT[key]&&cell&&cell!=='—'&&!cell.includes('<a ')&&r[REPEAT[key]]!=null)
+       cell=filterCell(table,REPEAT[key],r[REPEAT[key]],cell);
+     if(key==='is_government'&&cell&&cell!=='—'&&r.is_private!=null)
+       cell=filterCell(table,'is_private',r.is_private,cell);
      return `<td${NUM_COLS.has(key)?' class="num"':''}>${cell||'—'}</td>`;}).join('')
    +`</tr>`;}).join('');
  const sortParam=(opts&&opts.sortParam)||'sort',orderParam=(opts&&opts.orderParam)||'order';

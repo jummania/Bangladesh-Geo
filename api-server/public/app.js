@@ -244,14 +244,21 @@ const typeLabel = r => (lang === "bn"
 const mouthCell = v => v && v !== "—"
   ? `<a href="/search?q=${encodeURIComponent(v)}#results">${esc(v)}</a>` : "—";
 const FILTERABLE = {"special-units":["type"],"mass-graves":["type"],thanas:["type_bn"],
-  "post-offices":["type"],chars:["type"],forests:["type"],"railway-stations":["type"],
-  airports:["type"],ports:["type","status"],islands:["status"],"health-facilities":["type"],
-  "education-institutions":["type","level","management"], "primary-schools":["type"],"medical-colleges":["type"],"gas-fields":["status"],"export-processing-zones":["type","status"],
-  universities:["type"]};
+  "post-offices":["type"],chars:["type","area_ha"],forests:["type","area_ha","established_year"],"railway-stations":["type"],
+  airports:["type"],ports:["type","status"],islands:["status","area_ha"],"health-facilities":["type","is_private","beds"],
+  "education-institutions":["type","level","management","is_mpo","post_office_en"],
+  "primary-schools":["type","teachers","students"],"medical-colleges":["type","seats"],
+  "gas-fields":["status","discovery_year"],"gi-products":["application_year","certificate_year"],
+  "export-processing-zones":["type","status","established_year","area_acres"],
+  "weather-stations":["established_year","altitude_m"],
+  divisions:["formed_year"],districts:["formed_year"],upazilas:["formed_year"],
+  "city-corporations":["formed_year"],"city-areas":["ward"],"municipality-areas":["ward"],
+  rivers:["length_km","source_mouth","outfall_mouth"],haors:["area_ha"],bils:["area_ha"],
+  hills:["height_m"],universities:["type","established_year"]};
 const filterCell = (table, field, value, label) => {
   if (value == null || label == null) return null;
   if (!(FILTERABLE[table] || []).includes(field)) return esc(label);
-  return `<a href="/${table}?${field}=${encodeURIComponent(value)}#table-main">${esc(label)}</a>`;
+  return `<a href="/${table}?${field}=${encodeURIComponent(value)}${lang === "en" ? "&lang=en" : ""}#table-main">${esc(label)}</a>`;
 };
 const textCell = v => { if (Array.isArray(v)) v = v.join(", ");
   if (typeof v === "boolean") v = v ? (lang === "bn" ? "হ্যাঁ" : "Yes") : (lang === "bn" ? "না" : "No");
@@ -380,6 +387,16 @@ function cardHTML(table, r, clickableLabel) {
             : filterCell(table, r.type ? "type" : "type_bn", r.type || r.type_bn, cell);
         if (key === "status" && cell && cell !== "—" && !cell.includes("<a ") && r.status)
           cell = filterCell(table, "status", r.status, cell);
+        // Repeated column values are clickable filters (Jumman, 2026-12-28).
+        const REPEAT = {level:"level", ward:"ward", formed_year:"formed_year",
+          established_year:"established_year", discovery_year:"discovery_year",
+          application_year:"application_year", beds:"beds", seats:"seats",
+          teachers:"teachers", students:"students", area_ha:"area_ha",
+          area_acres:"area_acres", height_m:"height_m", length_km:"length_km"};
+        if (REPEAT[key] && cell && cell !== "—" && !cell.includes("<a ") && r[REPEAT[key]] != null)
+          cell = filterCell(table, REPEAT[key], r[REPEAT[key]], cell);
+        if (key === "is_government" && cell && cell !== "—" && r.is_private != null)
+          cell = filterCell(table, "is_private", r.is_private, cell);
         return `<td${NUM_COLS.has(key) ? ' class="num"' : ""}>${cell || "—"}</td>`; }).join("")
     + `</tr>`;
 }
