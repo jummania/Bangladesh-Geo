@@ -2069,8 +2069,8 @@ module.exports=async(req,res)=>{
       // Empty second list (search/filter matched nothing) is hidden,
       // not shown as a 0-count section (Jumman, 2026-12-28).
       combinedHtml=total2?TR('rel-'+combined)
-        +sectionHead(`<h3>${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)}</h3>`,'table-rel-'+combined)
-        +`<p>${listSentenceHtml(combined,total2,parentRow,parentTable)}</p>`
+        +`<h3 class="section-title">${esc(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)}</h3>`
+        +sectionHead(`<p>${listSentenceHtml(combined,total2,parentRow,parentTable)}</p>`,'table-rel-'+combined,'sentence')
         +(isEn()
           ?`<p class="meta">Total <strong>${bnNum(total2)}</strong> · Page ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · Showing ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`
           :`<p class="meta">মোট <strong>${bnNum(total2)}টি</strong> · পৃষ্ঠা ${bnNum(pg2.page)}/${bnNum(pg2.totalPages)} · দেখানো হচ্ছে ${bnNum(total2?pg2.offset+1:0)}–${bnNum(Math.min(pg2.offset+pg2.perPage,total2))}</p>`)
@@ -2084,7 +2084,7 @@ module.exports=async(req,res)=>{
       `<section class="seo-prerender"><h2>${esc(heading)}</h2>`
       +pageSearchHtml('/'+table,{...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})},q.q,
         combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
-      +`${TR()}${combined?sectionHead(`<h3>${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`,'table-main')+`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`:sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`,'table-main','sentence')}`
+      +`${TR()}${combined?`<h3 class="section-title">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`+sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`,'table-main','sentence'):sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`,'table-main','sentence')}`
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
@@ -2186,11 +2186,11 @@ module.exports=async(req,res)=>{
         const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         const isKids=table==='rivers'&&t==='rivers';
         relatedHtml+=TR(region)
-          +sectionHead(`<h3>${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`,'table-'+region)
-          +`<p>${isKids?(isEn()
+          +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
+          +sectionHead(`<p>${isKids?(isEn()
             ?`<strong>${bnNum(rows.length)}</strong> distributaries listed with us so far of <a href="${detailPath('rivers',row)}?lang=en">${esc(nm(row))}</a>:`
             :`<a href="${detailPath('rivers',row)}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(rows.length)}টি</strong> শাখা নদী:`)
-            :listSentenceHtml(t,rows.length,row,table)}</p>`
+            :listSentenceHtml(t,rows.length,row,table)}</p>`,'table-'+region,'sentence')
           +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
           +TRE;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));

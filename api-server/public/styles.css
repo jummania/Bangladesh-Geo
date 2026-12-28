@@ -145,6 +145,8 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
    left); sentence variant where a section has no h3. Heading/sentence
    margins move to the row so spacing is otherwise unchanged. */
 .section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:36px 0 10px}
+.section-title{margin:36px 0 0} /* h3 above its subtitle row; copy-link sits on the subtitle row, right (Jumman, 2026-12-28) */
+.section-title+.section-head-sentence{margin-top:8px}
 .section-head>h3{margin:0;min-width:0}
 .section-head-sentence,.section-head-detail{align-items:flex-start;margin:16px 0}
 .section-head-detail{margin:18px 0} /* detail sentence is 18px; its old 1em margin */
