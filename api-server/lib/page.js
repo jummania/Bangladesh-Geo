@@ -1791,7 +1791,15 @@ module.exports=async(req,res)=>{
    if(canon!==null){
      const params=new URLSearchParams(url.searchParams);
      params.delete('path');
-     let changed=(!internal&&url.searchParams.has('path'));
+     // Vercel rewrites inject ?path=<route> into req.url while keeping
+     // the pretty pathname (/search?path=search&q=…). That injected
+     // value equals this route, so it is not a user override: stripping
+     // it by 301 looped forever, because the rewrite re-injected it on
+     // the redirected request (preview /search loop, 2026-12-28). Only
+     // a path value that differs from the route is an override attempt.
+     const injected=url.searchParams.get('path');
+     let changed=(!internal&&injected!==null
+       &&injected!==raw&&injected!==canon);
      if(params.has('lang')){
        if(params.get('lang').toLowerCase()==='en'){
          if(params.get('lang')!=='en'){params.set('lang','en');changed=true;}
