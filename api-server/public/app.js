@@ -100,11 +100,13 @@ function saveScroll(y = window.scrollY){
   try{ history.replaceState({ spa: true, scrollY: y }, "",
     location.pathname + location.search + location.hash); }catch(e){}
 }
-let scrollSaveQueued = false;
+// Lightweight (2026-12-28): replaceState on every animation frame
+// while scrolling churned the main thread on low-end phone/PC.
+// Save once scrolling settles; navigation saves explicitly anyway.
+let scrollSaveTimer = null;
 window.addEventListener("scroll", () => {
-  if(scrollSaveQueued) return;
-  scrollSaveQueued = true;
-  requestAnimationFrame(() => { scrollSaveQueued = false; saveScroll(); });
+  if(scrollSaveTimer) return;
+  scrollSaveTimer = setTimeout(() => { scrollSaveTimer = null; saveScroll(); }, 250);
 }, { passive: true });
 // CSS scroll-behavior:smooth would animate history scroll restoration
 // (a long glide on Back); programmatic jumps must be instant.
@@ -1026,9 +1028,11 @@ function embedDetailMap(){
   // heaviest thing on a detail page — load only on tap.
   const reducedData=(navigator.connection&&navigator.connection.saveData)||
     (window.matchMedia&&matchMedia("(prefers-reduced-data: reduce)").matches);
+  // Lightweight (2026-12-28): OSM iframe (tiles + its own JS) loads
+  // only when scrolled near, not on every detail page open.
   const mapHtml=reducedData
     ?`<div class="map-wrap"><button type="button" class="btn map-load">${esc(t("loadMap"))}</button></div>`
-    :`<div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe></div>`;
+    :`<div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="${src}"></iframe></div>`;
   el.innerHTML=`<section class="detail-section"><h3>${t("mapTitle")}</h3>${approxNote}
     ${mapHtml}
     <p class="map-coords">📍 ${t("coordinates")}: ${lat}, ${lon}</p>
@@ -1039,6 +1043,14 @@ function embedDetailMap(){
   if(loadBtn)loadBtn.addEventListener("click",()=>{
     loadBtn.parentElement.innerHTML=`<iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe>`;
   },{once:true});
+  const frame=el.querySelector("iframe[data-src]");
+  if(frame){
+    const loadFrame=()=>{ if(frame.dataset.src){ frame.src=frame.dataset.src; delete frame.dataset.src; } };
+    if("IntersectionObserver" in window){
+      const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ io.disconnect(); loadFrame(); } },{rootMargin:"300px"});
+      io.observe(frame);
+    }else loadFrame();
+  }
 }
 
 /* ---------- SPA navigation (JS on): same-page sort/pager/filter fetches

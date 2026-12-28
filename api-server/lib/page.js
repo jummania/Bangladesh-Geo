@@ -63,6 +63,11 @@ const CHILDREN={ // table -> [childTable, foreignKey]
  municipalities:['municipality-areas','municipality_id'],
 };
 const cache={};
+// Lightweight (2026-12-28): detail related lists filter ~38 tables
+// (287k rows) per request. Data only changes on redeploy (new
+// process), so memoize per detail page, capped; rows are references
+// into the already-loaded tables, sort/filter never mutate them.
+const relCache=new Map();
 const collator=new Intl.Collator('bn',{numeric:true});
 const bnFmt=new Intl.NumberFormat('bn-BD');
 function load(name){
@@ -702,10 +707,10 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
  const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>{const t=COUNT_TABLE[k],v=r[k]||0;
      return `<td class="num">${t&&v?`<a href="/${t}?${linkTable==='divisions'?'division_id':'district_id'}=${r.d.id}${isEn()?'&lang=en':''}#table-main">${fmt(k,v)}</a>`:fmt(k,v)}</td>`;}).join('')+'</tr>').join('');
- return sectionHead(`<h3>${heading}</h3>`,anchor)+`<div class="table-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ return sectionHead(`<h3>${heading}</h3>`,anchor)+`<div class="table-wrap analysis-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
-function extremesHtml(){
- const dists=areaStats('district');
+function extremesHtml(dists){
+ dists=dists||areaStats('district');
  const byPop=[...dists].sort((a,b)=>b.population-a.population);
  const upas=load('upazilas').map(u=>({d:u,population:(rowTotals('upazilas',u)||{}).population||0}))
    .sort((a,b)=>b.population-a.population);
@@ -743,7 +748,7 @@ function extremesHtml(){
   [L('সর্বোচ্চ পাহাড়','Highest hill'),link('hills',highestHill),bnNum(highestHill.height_m)+' '+L('মিটার','m')],
  ];
  return sectionHead(`<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`,'analysis-extremes')
-  +`<div class="table-wrap" id="analysis-extremes" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
+  +`<div class="table-wrap analysis-wrap" id="analysis-extremes" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
   +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
@@ -762,7 +767,7 @@ function commonNamesHtml(){
  }
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
  return sectionHead(`<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`,'analysis-common-names')
-  +`<div class="table-wrap" id="analysis-common-names" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
+  +`<div class="table-wrap analysis-wrap" id="analysis-common-names" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
   +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}#results">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
   +'</tbody></table></div>';
 }
@@ -774,7 +779,7 @@ function formedDecadeHtml(){
  add(load('districts'),'districts');add(load('upazilas'),'upazilas');
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
  return sectionHead(`<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`,'analysis-formed-decades')
-  +`<div class="table-wrap" id="analysis-formed-decades" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
+  +`<div class="table-wrap analysis-wrap" id="analysis-formed-decades" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
   +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td>`
    +['districts','upazilas'].map(k=>{const v=decades[d][k]||0;
      return `<td class="num">${v?`<a href="/${k}?min_formed_year=${d}&max_formed_year=${d+9}${isEn()?'&lang=en':''}#table-main">${bnNum(v)}</a>`:bnNum(v)}</td>`;}).join('')
@@ -804,15 +809,19 @@ function analysisHtml(q){
   ['postOffices','পোস্ট অফিস','Post offices'],
   ['postOfficesPerLakh','প্রতি লাখ জনে পোস্ট অফিস','Post offices per lakh people']];
  const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
+ // Lightweight (2026-12-28): areaStats scans ~287k rows; it ran
+ // 7x per analysis request (6 tables + extremes). Compute once per
+ // request, reuse — still fully dynamic, nothing cached across requests.
+ const divStats=areaStats('division'),distStats=areaStats('district');
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
-   +compareTable(L('বিভাগীয় তুলনা','Divisional comparison'),areaStats('division'),divCols,q.sort,'sort','divisions',q,'analysis-divisions')
-   +compareTable(L('জেলার তুলনা','District comparison'),areaStats('district'),distCols,q.dsort,'dsort','districts',q,'analysis-districts')
+   +compareTable(L('বিভাগীয় তুলনা','Divisional comparison'),divStats,divCols,q.sort,'sort','divisions',q,'analysis-divisions')
+   +compareTable(L('জেলার তুলনা','District comparison'),distStats,distCols,q.dsort,'dsort','districts',q,'analysis-districts')
    +basis
-   +compareTable(L('প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division'),areaStats('division'),natureCols,q.nsort,'nsort','divisions',q,'analysis-nature-divisions')
-   +compareTable(L('প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district'),areaStats('district'),natureCols,q.ndsort,'ndsort','districts',q,'analysis-nature-districts')
-   +compareTable(L('জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division'),areaStats('division'),placeCols,q.psort,'psort','divisions',q,'analysis-places-divisions')
-   +compareTable(L('জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district'),areaStats('district'),placeCols,q.pdsort,'pdsort','districts',q,'analysis-places-districts')
-   +extremesHtml()+commonNamesHtml()+formedDecadeHtml()+analysisNote()
+   +compareTable(L('প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division'),divStats,natureCols,q.nsort,'nsort','divisions',q,'analysis-nature-divisions')
+   +compareTable(L('প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district'),distStats,natureCols,q.ndsort,'ndsort','districts',q,'analysis-nature-districts')
+   +compareTable(L('জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division'),divStats,placeCols,q.psort,'psort','divisions',q,'analysis-places-divisions')
+   +compareTable(L('জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district'),distStats,placeCols,q.pdsort,'pdsort','districts',q,'analysis-places-districts')
+   +extremesHtml(distStats)+commonNamesHtml()+formedDecadeHtml()+analysisNote()
    +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
@@ -2532,9 +2541,14 @@ module.exports=async(req,res)=>{
       const ch=CHILDREN[table];
       let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
       if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
-      const relData=relTables
-        .map(t=>[t,load(TABLES[t].file).filter(r=>matchesParent(r,fk,row.id))])
-        .filter(([,rows])=>rows.length);
+      const relKey=fk?table+':'+row.id:null;
+      let relData=relKey?relCache.get(relKey):null;
+      if(!relData){
+        relData=relTables
+          .map(t=>[t,load(TABLES[t].file).filter(r=>matchesParent(r,fk,row.id))])
+          .filter(([,rows])=>rows.length);
+        if(relKey){ if(relCache.size>=48)relCache.clear(); relCache.set(relKey,relData); }
+      }
       // Rivers are parents of their distributaries (parent_river_id):
       // reverse list শাখা নদীসমূহ, like every other parent-child relation.
       if(table==='rivers'){

@@ -19,7 +19,7 @@ body{margin:0;font-family:"NumDigits","Noto Sans","Hind Siliguri",system-ui,sans
 a{color:var(--green);text-decoration:none}
 .hidden{display:none!important}
 .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;
-  padding:6px clamp(16px,4vw,44px);background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  padding:6px clamp(16px,4vw,44px);background:#fff;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink)}
 .brand-mark{font-size:30px}
 .brand strong{display:block;font-size:19px;line-height:1.1}
@@ -313,3 +313,10 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
   .topbar{backdrop-filter:none}
 }
 .map-wrap .map-load{margin:18px}
+/* Lightweight (2026-12-28): division/district detail carries ~35 related
+   tables (~11k DOM nodes); browsers skip layout/paint of offscreen
+   sections until scrolled near. Same content, same design. */
+.table-region{content-visibility:auto;contain-intrinsic-size:auto 560px}
+.map-wrap{min-height:280px}
+@media(max-width:480px){.map-wrap{min-height:230px}}
+.analysis-wrap{content-visibility:auto;contain-intrinsic-size:auto 720px}
