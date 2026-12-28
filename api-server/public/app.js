@@ -987,7 +987,11 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
         + (regionName ? "&region=" + encodeURIComponent(regionName) : "");
       let frag = spaCache.get("frag:" + (regionName || "") + ":" + path);
       if(!frag){
-        const res = await fetchT(fragPath, { headers: { "Accept": "text/html" },
+        // cache:"no-cache": revalidate instead of trusting a stored
+        // response — a pre-fix self-redirect 301 (max-age=86400) cached
+        // for this exact URL looped the fetch into the error toast
+        // while a fresh direct /search worked (preview, 2026-12-28).
+        const res = await fetchT(fragPath, { cache: "no-cache", headers: { "Accept": "text/html" },
           signal: spaAbort ? spaAbort.signal : undefined });
         if(res.ok){
           frag = await res.text();
@@ -1123,7 +1127,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     }
     let html = spaCache.get(path);
     if(!html){
-      const res = await fetchT(path, { headers: { "Accept": "text/html" },
+      const res = await fetchT(path, { cache: "no-cache", headers: { "Accept": "text/html" },
         signal: spaAbort ? spaAbort.signal : undefined });
       if(!res.ok && res.status !== 404){
         const err = new Error("HTTP " + res.status); err.network = true; throw err;

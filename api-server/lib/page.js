@@ -1769,7 +1769,7 @@ function legacyTarget(q){
 function redirect301(req,res,target){
  res.statusCode=301;
  res.setHeader('Location',target);
- res.setHeader('Cache-Control','public, max-age=86400');
+ res.setHeader('Cache-Control','no-store'); // never cache a canonical redirect: a cached self-redirect loops for a day (preview, 2026-12-28)
  res.setHeader('Content-Type','text/html; charset=utf-8');
  res.end(req.method==='HEAD'?''
    :`<!DOCTYPE html><title>Redirect</title><a href="${esc(target)}">${esc(target)}</a>`);
