@@ -768,17 +768,20 @@ function applyRanges(table,rows,q){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','code','iata']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','code','iata','beds']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
  const muni=row.municipality_id?parents('municipalities')[row.municipality_id]:null;
  const cc=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
- const upazila_id=row.upazila_id||(union&&union.upazila_id)||(muni&&muni.upazila_id)||null;
+ // Thana parent (health facilities): district/division derive through
+ // the thana, same as enrich() — sort must not treat them as missing.
+ const th=row.thana_id?parents('thanas')[row.thana_id]:null;
+ const upazila_id=row.upazila_id||(union&&union.upazila_id)||(muni&&muni.upazila_id)||(th&&th.upazila_id)||null;
  const up=upazila_id?parents('upazilas')[upazila_id]:null;
- const district_id=row.district_id||(muni&&muni.district_id)||(cc&&cc.district_id)||(up&&up.district_id)||null;
+ const district_id=row.district_id||(muni&&muni.district_id)||(cc&&cc.district_id)||(th&&th.district_id)||(up&&up.district_id)||null;
  const dist=district_id?parents('districts')[district_id]:null;
- const division_id=row.division_id||(cc&&cc.division_id)||(dist&&dist.division_id)||null;
+ const division_id=row.division_id||(cc&&cc.division_id)||(th&&th.division_id)||(dist&&dist.division_id)||null;
  const total=f=>row[f]!=null?row[f]:((totals()[table+':'+row.id]||{})[f+'_total']??null);
  switch(key){
   case 'name_bn':return row.name_bn||row.name_en||null;
@@ -807,6 +810,8 @@ function sortValue(table,row,key){
   case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'established_year':return row.established_year!=null?Number(row.established_year):null;
   case 'station_code':return row.station_code||null;
+  case 'beds':return row.beds!=null?Number(row.beds):null;
+  case 'code':return row.code||null;
   case 'iata':return row.iata||null;
   case 'source_mouth':return row.source_mouth||null;
   case 'outfall_mouth':return row.outfall_mouth||null;
