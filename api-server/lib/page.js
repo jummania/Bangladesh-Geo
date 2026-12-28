@@ -1215,11 +1215,11 @@ const TABLE_COLS={
  'railway-stations':[junctionDistrictCol,['স্টেশন কোড',r=>textCell(r.station_code),'station_code']],
  airports:[typeCol,junctionDistrictCol,['IATA',r=>textCell(r.iata),'iata']],
  ports:[typeCol,statusCol,junctionDistrictCol],
- // Health list (Jumman, 2026-12-28): no জেলা column (এলাকা smallest
- // parent already shows it derivable) and no কোড column (code stays on
- // detail + API). Label is স্বাস্থ্য প্রতিষ্ঠান, not হাসপাতাল — registry
- // includes offices, not only hospitals.
- 'health-facilities':[typeCol,['শয্যা',r=>textCell(r.beds!=null?bnNum(r.beds):'—'),'beds']],
+ // Health list (Jumman, 2026-12-28): জেলা column kept, derived from
+ // smallest parent (thana included — parentIds); no কোড column (code
+ // stays on detail + API). Label is স্বাস্থ্য প্রতিষ্ঠান, not হাসপাতাল —
+ // registry includes offices, not only hospitals.
+ 'health-facilities':[typeCol,districtCol,['শয্যা',r=>textCell(r.beds!=null?bnNum(r.beds):'—'),'beds']],
  universities:[typeCol,junctionDistrictCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
  rivers:[['মূল নদী',r=>placeCell('rivers',r.parent_river_id),'parent_river'],
   ['প্রবাহিত উপজেলা',r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'],
