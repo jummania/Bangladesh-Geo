@@ -184,7 +184,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Railway Stations — রেলস্টেশন
 
-- Tables / rows: `railway-stations` 571
+- Tables / rows: `railway-stations` 572
 - Source: Bangladesh Railway (railway.gov.bd) — government; train counts from supporting independent app.rail.bd; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
 - সূত্র: বাংলাদেশ রেলওয়ে (railway.gov.bd) — সরকারি; ট্রেন সংখ্যা সহায়ক স্বতন্ত্র app.rail.bd থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (২০২৬)
 - Link: [railway.gov.bd](https://railway.gov.bd/)
