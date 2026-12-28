@@ -1115,57 +1115,67 @@ module.exports=async(req,res)=>{
    for(const u of unions)unionUpa[u.id]=u.upazila_id;
    for(const u of load('special_units'))specUpa[u.id]=u.upazila_id;
    const villageUpa=v=>unionUpa[v.union_id]||specUpa[v.special_unit_id];
-   const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
+   // Division + district counts in ONE pass (was: stats(level) twice,
+   // scanning every row twice per /api/analysis request; lightweight
+   // 2026-12-28). Still computed fresh per request.
+   const count=(rows,fd,ft)=>{const cd={},ct={};
+     for(const r of rows){const a=fd(r);if(a!=null)cd[a]=(cd[a]||0)+1;
+       const b=ft(r);if(b!=null)ct[b]=(ct[b]||0)+1;}
+     return {divisions:cd,districts:ct};};
+   const n={};
+   n.districts=count(dists,d=>d.division_id,d=>d.id);
+   n.upazilas=count(upas,u=>distDiv[u.district_id],u=>u.district_id);
+   n.unions=count(unions,u=>distDiv[upaDist[u.upazila_id]],u=>upaDist[u.upazila_id]);
+   n.villages=count(villages,v=>distDiv[upaDist[villageUpa(v)]],v=>upaDist[villageUpa(v)]);
+   n.tourist_places=count(tourist,t=>t.division_id,t=>t.district_id);
+   n.mass_graves=count(graves,g=>g.division_id,g=>g.district_id);
+   n.thanas=count(thanas,t=>distDiv[t.district_id],t=>t.district_id);
+   n.postcodes=count(postcodes,t=>distDiv[t.district_id],t=>t.district_id);
+   n.post_offices=count(postOffices,r=>r.division_id,r=>r.district_id);
+   const countIds=rows=>{const cd={},ct={};
+     for(const r of rows){
+       for(const k of new Set(r.division_ids||[]))cd[k]=(cd[k]||0)+1;
+       for(const k of new Set(r.district_ids||[]))ct[k]=(ct[k]||0)+1;}
+     return {divisions:cd,districts:ct};};
+   for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
+   for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
+   const thanaDist={},muniDist={},ccDist2={};
+   for(const t of thanas)thanaDist[t.id]=t.district_id;
+   for(const m of load('municipalities'))muniDist[m.id]=upaDist[m.upazila_id];
+   for(const c of load('city_corporations'))ccDist2[c.id]=c.district_id;
+   const primaryDistrict=r=>r.district_id||(r.upazila_id&&upaDist[r.upazila_id])
+     ||(r.union_id&&upaDist[unionUpa[r.union_id]])||(r.thana_id&&thanaDist[r.thana_id])
+     ||(r.municipality_id&&muniDist[r.municipality_id])
+     ||(r.city_corporation_id&&ccDist2[r.city_corporation_id])||null;
+   const countNewer=(rows,divFallback)=>{const cd={},ct={};
+     for(const r of rows){const d=primaryDistrict(r);
+       if(d){ct[d]=(ct[d]||0)+1;const dv=distDiv[d];if(dv!=null)cd[dv]=(cd[dv]||0)+1;}
+       else if(divFallback&&r.division_id)cd[r.division_id]=(cd[r.division_id]||0)+1;}
+     return {divisions:cd,districts:ct};};
+   n.primary_schools=countNewer(primarySchools,false);
+   n.cantonments=countNewer(cantonments,true);
+   n.power_plants=countNewer(powerPlants,true);
+   n.bank_branches=countNewer(bankBranches,true);
    const stats=(level)=>{
-     const K=level==='divisions'
-       ?{district:d=>d.division_id,upazila:u=>distDiv[u.district_id],union:u=>distDiv[upaDist[u.upazila_id]],
-         village:v=>distDiv[upaDist[villageUpa(v)]],tourist:t=>t.division_id,grave:g=>g.division_id,
-         thana:t=>distDiv[t.district_id],postcode:t=>distDiv[t.district_id]}
-       :{district:d=>d.id,upazila:u=>u.district_id,union:u=>upaDist[u.upazila_id],
-         village:v=>upaDist[villageUpa(v)],tourist:t=>t.district_id,grave:g=>g.district_id,
-         thana:t=>t.district_id,postcode:t=>t.district_id};
-     const n={districts:count(dists,K.district),upazilas:count(upas,K.upazila),unions:count(unions,K.union),
-       villages:count(villages,K.village),tourist_places:count(tourist,K.tourist),
-       mass_graves:count(graves,K.grave),thanas:count(thanas,K.thana),postcodes:count(postcodes,K.postcode),
-       post_offices:count(postOffices,r=>level==='divisions'?r.division_id:r.district_id)};
-     const idField=level==='divisions'?'division_ids':'district_ids';
-     const countIds=rows=>{const c={};for(const r of rows)for(const k of new Set(r[idField]||[]))c[k]=(c[k]||0)+1;return c;};
-     for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
-     for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
-     const thanaDist={},muniDist={},ccDist2={};
-     for(const t of thanas)thanaDist[t.id]=t.district_id;
-     for(const m of load('municipalities'))muniDist[m.id]=upaDist[m.upazila_id];
-     for(const c of load('city_corporations'))ccDist2[c.id]=c.district_id;
-     const primaryDistrict=r=>r.district_id||(r.upazila_id&&upaDist[r.upazila_id])
-       ||(r.union_id&&upaDist[unionUpa[r.union_id]])||(r.thana_id&&thanaDist[r.thana_id])
-       ||(r.municipality_id&&muniDist[r.municipality_id])
-       ||(r.city_corporation_id&&ccDist2[r.city_corporation_id])||null;
-     n.primary_schools=count(primarySchools,r=>{const d=primaryDistrict(r);
-       return level==='divisions'?(d?distDiv[d]:null):d;});
-     n.cantonments=count(cantonments,r=>{const d=primaryDistrict(r);
-       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
-     n.power_plants=count(powerPlants,r=>{const d=primaryDistrict(r);
-       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
-     n.bank_branches=count(bankBranches,r=>{const d=primaryDistrict(r);
-       return level==='divisions'?(d?distDiv[d]:r.division_id||null):d;});
+     const c=k=>n[k][level];
      const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
        const pop=t.population_total||0,hh=t.households_total||0;
        return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
          population_male:t.population_male_total||0,population_female:t.population_female_total||0,
-         districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
-         villages:n.villages[d.id]||0,mass_graves:n.mass_graves[d.id]||0,thanas:n.thanas[d.id]||0,
-         postcodes:n.postcodes[d.id]||0,tourist_places:n.tourist_places[d.id]||0,
-         rivers:n.rivers[d.id]||0,haors:n.haors[d.id]||0,bils:n.bils[d.id]||0,
-         islands:n.islands[d.id]||0,chars:n.chars[d.id]||0,hills:n.hills[d.id]||0,
-         waterfalls:n.waterfalls[d.id]||0,forests:n.forests[d.id]||0,
-         railway_stations:n.railway_stations[d.id]||0,airports:n.airports[d.id]||0,
-         ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
-         post_offices:n.post_offices[d.id]||0,primary_schools:n.primary_schools[d.id]||0,cantonments:n.cantonments[d.id]||0,power_plants:n.power_plants[d.id]||0,bank_branches:n.bank_branches[d.id]||0,
-         mass_graves_share_percent:graves.length?round((n.mass_graves[d.id]||0)/graves.length*100,2):null,
-         post_offices_per_lakh:pop?round((n.post_offices[d.id]||0)/pop*100000,2):null,
+         districts:c('districts')[d.id]||0,upazilas:c('upazilas')[d.id]||0,unions:c('unions')[d.id]||0,
+         villages:c('villages')[d.id]||0,mass_graves:c('mass_graves')[d.id]||0,thanas:c('thanas')[d.id]||0,
+         postcodes:c('postcodes')[d.id]||0,tourist_places:c('tourist_places')[d.id]||0,
+         rivers:c('rivers')[d.id]||0,haors:c('haors')[d.id]||0,bils:c('bils')[d.id]||0,
+         islands:c('islands')[d.id]||0,chars:c('chars')[d.id]||0,hills:c('hills')[d.id]||0,
+         waterfalls:c('waterfalls')[d.id]||0,forests:c('forests')[d.id]||0,
+         railway_stations:c('railway_stations')[d.id]||0,airports:c('airports')[d.id]||0,
+         ports:c('ports')[d.id]||0,universities:c('universities')[d.id]||0,
+         post_offices:c('post_offices')[d.id]||0,primary_schools:c('primary_schools')[d.id]||0,cantonments:c('cantonments')[d.id]||0,power_plants:c('power_plants')[d.id]||0,bank_branches:c('bank_branches')[d.id]||0,
+         mass_graves_share_percent:graves.length?round((c('mass_graves')[d.id]||0)/graves.length*100,2):null,
+         post_offices_per_lakh:pop?round((c('post_offices')[d.id]||0)/pop*100000,2):null,
          avg_household_size:hh?round(pop/hh,2):null,
          females_per_100_males:t.population_male_total?round(t.population_female_total/t.population_male_total*100,1):null,
-         villages_per_union:n.unions[d.id]?round((n.villages[d.id]||0)/n.unions[d.id],1):null};});
+         villages_per_union:c('unions')[d.id]?round((c('villages')[d.id]||0)/c('unions')[d.id],1):null};});
      const total=rows.reduce((a,r)=>a+r.population,0);
      for(const r of rows)r.population_share_percent=total?round(r.population/total*100,2):0;
      return rows.sort((a,b)=>b.population-a.population);
