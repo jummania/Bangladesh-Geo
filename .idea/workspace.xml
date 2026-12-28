@@ -4,50 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain185: cantonments data and parent locations update">
-      <change afterPath="$PROJECT_DIR$/api-server/data/mouzas.json.gz.part1" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/mouzas.json.gz.part2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/data/related_counts.json.gz" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-17.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-18.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-19.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-20.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-21.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api-server/scripts/build-related-counts.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/csv/mouzas.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/json/mouzas.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/search_index.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/search_index.json.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/lib/sources-trust.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/sources-trust.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/app.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/shell.html" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/shell.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemap.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemap.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-10.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-10.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-11.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-11.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-12.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-12.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-13.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-13.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-14.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-14.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-15.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-15.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-16.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-16.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-6.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-7.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-7.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-8.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-8.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-9.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-9.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/scripts/build-search-index.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-search-index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/scripts/build-sitemap.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-sitemap.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/vercel.json" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/vercel.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/csv/villages.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/json/villages.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/SOURCES.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
-    </list>
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain190: mouzas 63238, Bengali names matched" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -146,6 +103,7 @@
     <MESSAGE value="plain180: EIIN always in detail, EN level header, Tentulia spelling" />
     <MESSAGE value="plain184: cantonments 34, power plants 136, bank branches" />
     <MESSAGE value="plain185: cantonments data and parent locations update" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain185: cantonments data and parent locations update" />
+    <MESSAGE value="plain190: mouzas 63238, Bengali names matched" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain190: mouzas 63238, Bengali names matched" />
   </component>
 </project>
