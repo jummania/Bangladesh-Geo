@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain136: revert binary bundle, restore base64 gzip" />
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain157: add health facilities from DGHS registry">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/data/health_facilities.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/health_facilities.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/csv/health_facilities.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/health_facilities.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/json/health_facilities.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/health_facilities.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/jummania_bd_geo.sql" beforeDir="false" afterPath="$PROJECT_DIR$/data/jummania_bd_geo.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/SOURCES.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,21 +55,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;preview-plain&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "#2 on preview-plain",
+    "kotlin-language-version-configured": "true",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="" />
@@ -93,6 +102,7 @@
     <MESSAGE value="plain135: binary gzip bundle, remove base64" />
     <MESSAGE value="plain135: base64 data files, remove binary gzip" />
     <MESSAGE value="plain136: revert binary bundle, restore base64 gzip" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain136: revert binary bundle, restore base64 gzip" />
+    <MESSAGE value="plain157: add health facilities from DGHS registry" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain157: add health facilities from DGHS registry" />
   </component>
 </project>

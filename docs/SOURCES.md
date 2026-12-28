@@ -240,8 +240,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - সূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় (২০২৬)
 - Link: [DGHS Facility Registry](https://hrm.dghs.gov.bd/public/facility-registry/reports/organization-list)
 - Taken: Name (BN/EN), code, type, beds where stated in type/name, agency, private flag, smallest matched parent; email/mobile not taken
-- Method: Registry export by division; parent names matched to own union/thana/municipality/upazila/district rows, smallest first; unmatched levels stay at the next verified parent
-- Known limits: Live registry count was 39,458 when checked; export taken from the registry's dev copy (39,458) because the live host refused direct export — re-export from live before merge; beds only where explicit
+- Method: Live registry Excel export; parent names matched to own union/thana/municipality/upazila/district rows, smallest first; 34 district-only major facilities (medical colleges/hospitals) enriched to thana/upazila parent where Wikipedia (bn hospital list as guide) or medic.bd address explicitly verified it; unmatched levels stay at the next verified parent
+- Known limits: Live registry count 39,458 (2026-12-28 live Excel export); beds only where explicit; district-only parent remains for 2,705 rows without verified smaller parent
 - Update step: Re-export registry, diff codes, rebuild JSON/CSV/SQL/bundle/search index/sitemap
 - হালনাগাদ: Registry আবার export করে code diff, তারপর সব format rebuild
 

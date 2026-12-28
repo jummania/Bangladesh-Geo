@@ -44,7 +44,7 @@
 43,,33,,,,,,মোহাম্মদপুর (রায়েরবাজার) আরবান ডিসপেনসারি,Mohammadpur (rayar Bazar) Urban Dispensary,10000047,Urban Dispensary,আরবান ডিসপেনসারি,,DGHS,false
 44,,40,,,,,,নয়াটোলা আরবান ডিসপেনসারি,Nayatola Urban Dispensary,10000048,Urban Dispensary,আরবান ডিসপেনসারি,,DGHS,false
 45,,26,,,,,,পলাশী ব্যারাক আরবান ডিসপেনসারি,Palashi Barac Urban Dispensary,10000049,Urban Dispensary,আরবান ডিসপেনসারি,,DGHS,false
-46,,,,,,3,,শহীদ সোহরাওয়ার্দী মেডিকেল কলেজ,Shaheed Suhrawardy Medical College,10000050,Medical College,মেডিকেল কলেজ,,DGHS,false
+46,,37,,,,,,শহীদ সোহরাওয়ার্দী মেডিকেল কলেজ,Shaheed Suhrawardy Medical College,10000050,Medical College,মেডিকেল কলেজ,,DGHS,false
 47,,,,,7,,,শহীদ সোহরাওয়ার্দী মেডিকেল কলেজ হাসপাতাল।,Shaheed Suhrawardy Medical College Hospital,10000051,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 48,,37,,,,,,শের-ই-বাংলা নগর স্কুল হেলথ ক্লিনিক,Sher-e-bangla Nagar School Health Clinic,10000052,School Health Clinic,স্কুল হেলথ ক্লিনিক,,DGHS,false
 49,,37,,,,,,শের-ই-বাংলা নগর ডিসপেনসারি,Sher-e-bangla Nagor Urban Dispensary,10000053,Urban Dispensary,আরবান ডিসপেনসারি,,DGHS,false
@@ -1092,7 +1092,7 @@
 1091,,,,124,,,,বগুড়া স্কুল হেলথ ক্লিনিক,Bogura School Health Clinic,10001106,School Health Clinic,স্কুল হেলথ ক্লিনিক,,DGHS,false
 1092,,,,124,,,,বগুড়া বক্ষব্যাধি ক্লিনিক,Bogura Chest Disease Clinic,10001107,Chest Disease Clinic,বক্ষব্যাধি ক্লিনিক,,DGHS,false
 1093,,,,124,,,,বগুড়া বক্ষব্যাধি হাসপাতাল,Bogra Chest Disease Hospital,10001108,Chest Disease Hospital,বক্ষব্যাধি হাসপাতাল,,DGHS,false
-1094,,,,,,13,,বগুড়া ২৫০ শয্যা বিশিষ্ট মোহাম্মদ আলী  হাসপাতাল,Bogra 250 bed Mohammad Ali District Hospital,10001109,District/General Hospital,জেলা/জেনারেল হাসপাতাল,250,DGHS,false
+1094,,299,,,,,,বগুড়া ২৫০ শয্যা বিশিষ্ট মোহাম্মদ আলী  হাসপাতাল,Bogra 250 bed Mohammad Ali District Hospital,10001109,District/General Hospital,জেলা/জেনারেল হাসপাতাল,250,DGHS,false
 1095,,,,124,,,,"শহীদ জিয়াউর রহমান মেডিকেল কলেজ, বগুড়া",Shaheed Ziaur Rahman Medical College,10001110,Medical College,মেডিকেল কলেজ,,DGHS,false
 1096,,,,124,,,,শহীদ জিয়াউর রহমান মেডিকেল কলেজ হাসপাতাল,"Shaheed Ziaur Rahman Medical College Hospital, Bogra",10001111,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 1097,,,,,,13,,ভান্ডারবাড়ী ইউনিয়ন উপ-স্বাস্থ্য কেন্দ্র,Bhandarbari Union Health Sub Center,10001112,Union Health Sub Center,ইউনিয়ন স্বাস্থ্য উপকেন্দ্র,,DGHS,false
@@ -1595,7 +1595,7 @@
 1594,,,,53,,,,হারাগাছা ৩১ শয্যা হাসপাতাল,"Haragacha 31 Bed Hospital, Kaunia, Rangpur",10001615,31-bed Hospital,৩১ শয্যা হাসপাতাল,31,DGHS,false
 1595,,,,345,,,,রংপুর সিভিল সার্জন অফিস,Rangpur Civil Surgeon Office,10001616,District Level Office,জেলা পর্যায়ের অফিস,,DGHS,false
 1596,,,,345,,,,রংপুর মেডিকেল কলেজ,Rangpur Medical College,10001617,Medical College,মেডিকেল কলেজ,,DGHS,false
-1597,,,,,,2,,রংপুর মেডিকেল কলেজ হাসপাতাল,Rangpur Medical College Hospital,10001618,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
+1597,,,,345,,,,রংপুর মেডিকেল কলেজ হাসপাতাল,Rangpur Medical College Hospital,10001618,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 1598,,,,345,,,,রংপুর স্কুল হেলথ ক্লিনিক,Rangpur School Health Clinic,10001619,School Health Clinic,স্কুল হেলথ ক্লিনিক,,DGHS,false
 1599,,,,345,,,,রংপুর বক্ষব্যাধি ক্লিনিক,Rangpur Chest Disease Clinic,10001620,Chest Disease Clinic,বক্ষব্যাধি ক্লিনিক,,DGHS,false
 1600,,,,345,,,,রংপুর বক্ষব্যাধি হাসপাতাল,Rangpur Chest Disease Hospital,10001621,Chest Disease Hospital,বক্ষব্যাধি হাসপাতাল,,DGHS,false
@@ -2200,7 +2200,7 @@
 2199,,,,438,,,,বালিয়া ইউনিয়ন উপ-স্বাস্থ্য কেন্দ্র,Balia Union Health Sub Center,10002289,Union Health Sub Center,ইউনিয়ন স্বাস্থ্য উপকেন্দ্র,,DGHS,false
 2200,,,,369,,,,পাবনা মেডিকেল কলেজ,Pabna Medical College,10002291,Medical College,মেডিকেল কলেজ,,DGHS,false
 2201,,,110,,,,,গোপালগঞ্জ মেডিকেল কলেজ,Gopalganj Medical College,10002292,Medical College,মেডিকেল কলেজ,,DGHS,false
-2202,,,,,,5,,যশোর মেডিকেল কলেজ,Jashore Medical College,10002293,Medical College,মেডিকেল কলেজ,,DGHS,false
+2202,,,,354,,,,যশোর মেডিকেল কলেজ,Jashore Medical College,10002293,Medical College,মেডিকেল কলেজ,,DGHS,false
 2203,,,,118,,,,নোয়াখালী মেডিকেল কলেজ,Noakhali Medical College,10002294,Medical College,মেডিকেল কলেজ,,DGHS,false
 2204,,,168,,,,,কুষ্টিয়া মেডিকেল কলেজ,Kushtia Medical College,10002295,Medical College,মেডিকেল কলেজ,,DGHS,false
 2205,,,,377,,,,শহীদ সৈয়দ নজরুল ইসলাম মেডিকেল কলেজ,Shahid Syed Nazrul Islam Medical College,10002296,Medical College,মেডিকেল কলেজ,,DGHS,false
@@ -2208,7 +2208,7 @@
 2207,,,,,,3,,বাংলাদেশ কোরিয়া মৈত্রী হাসপাতালে,Bangladesh Korea Moitree Hospital,10002298,30-bed Hospital,৩০ শয্যা হাসপাতাল,30,DGHS,false
 2208,168,,,,,,,"বাংলাদেশ ইনস্টিটিউট অব ট্রপিক্যাল এন্ড ইনফেকশাস ডিজিজেস (বিআইটিআইডি), ফৌজদারহাট , চট্টগ্রাম।",Bangladesh Institute of Tropical and Infectious Disease (Fouzderhat),10002301,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,DGHS,false
 2209,,,,,,3,,"জাতীয় স্বাস্থ্য গ্রন্থাগার এন্ড ডকুমেন্টেশন সেন্টার-ঢাকা, মহাখালী","National Health Library And Documentation Center-Dhaka, Mohakhali",10002302,Knowledge Management,জ্ঞান ব্যবস্থাপনা,,DGHS,false
-2210,,,,,,3,,"শিশু ও মাতৃ স্বাস্থ্য ইনষ্টিটিউট, মাতুয়াইল","Institute of Child and Mother Health, Matuail",10002303,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,Directly under MOHFW,false
+2210,,7,,,,,,"শিশু ও মাতৃ স্বাস্থ্য ইনষ্টিটিউট, মাতুয়াইল","Institute of Child and Mother Health, Matuail",10002303,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,Directly under MOHFW,false
 2211,4248,,,,,,,দুর্গাপুর উপজেলা স্বাস্থ্য কমপ্লেক্স,Durgapur Upazila Health Complex,10002304,Upazila Health Complex,উপজেলা স্বাস্থ্য কমপ্লেক্স,,DGHS,false
 2212,,26,,,,,,সরকারী ইউনানী ও আয়ুর্বেদিক- মেডিকেল কলেজ হাসপাতাল,Govt. Unani & Ayurvedic Medical College Hospital,10002305,Hospital of Alternative Medicine,বিকল্প চিকিৎসা হাসপাতাল,,DGHS,false
 2213,,,,398,,,,সাতক্ষীরা মেডিকেল কলেজ,Satkhira Medical College,10002307,Medical College,মেডিকেল কলেজ,,DGHS,false
@@ -16199,7 +16199,7 @@
 16198,,,,114,,,,বরিশাল ইনস্টিটিউট অফ হেলথ টেকনোলজি,Barishal Institute of Health Technology,10017205,Institute of Health Technology,ইনস্টিটিউট অব হেলথ টেকনোলজি,,DGHS,false
 16199,,,,77,,,,"এম সি কলেজ ডিসপেনসারি , সিলেট",M. C. College Dispensary,10017206,Urban Dispensary,আরবান ডিসপেনসারি,,DGHS,false
 16200,,,,,7,,,"100 বেড বার্ন ইউনিট, ঢাকা মেডিকেল কলেজ হাসপাতাল।",100 bed Burn Unit at DMCH,10017207,Specialized Hospital,বিশেষায়িত হাসপাতাল,100,DGHS,false
-16201,,,,,,3,,ন্যাশনাল ইনস্টিটিউট অব ইএনটি,National Institute of ENT,10017208,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,DGHS,false
+16201,,34,,,,,,ন্যাশনাল ইনস্টিটিউট অব ইএনটি,National Institute of ENT,10017208,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,DGHS,false
 16202,,41,,,,,,কুর্মিটোলা মাল্টিকেয়ার স্পেশালাইজড হাসপাতাল,Kurmitola Multicare Specialized Hospital,10017209,General Hospital (Non District Hospital),জেনারেল হাসপাতাল,,DGHS,false
 16203,,37,,,,,,ন্যাশনাল ইন্সষ্টিটিউট অব নিউরো সাইন্সেস এন্ড হাসপাতাল।,National Institute of Neuro Sciences & Hospital (NINS & H),10017210,Postgraduate Institute & Hospital,স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল,,DGHS,false
 16204,,41,,,,,,আর্মড ফোর্সেস মেডিকেল কলেজ,Armed Forces Medical College,10017212,Medical College,মেডিকেল কলেজ,,,false
@@ -16210,37 +16210,37 @@
 16209,,190,,,,,,কুমিল্লা মেডিকেল কলেজ,Moynamoti Medical College,10017218,Medical College,মেডিকেল কলেজ,,,true
 16210,,,,,1,,,সাউদার্ন মেডিকেল কলেজ,Southern Medical College,10017219,Medical College,মেডিকেল কলেজ,,,true
 16211,,,,,,3,,আদ-দীনের ইসলাম 'মেডিকেল কলেজ,Ad-Din Womens' Medical College,10017220,Medical College,মেডিকেল কলেজ,,,true
-16212,,,,,,3,,বাংলাদেশ মেডিকেল কলেজ,Bangladesh Medical College,10017221,Medical College,মেডিকেল কলেজ,,DGHS,true
-16213,,,,,,3,,ঢাকা ন্যাশনাল মেডিকেল কলেজ,Dhaka National Medical College,10017222,Medical College,মেডিকেল কলেজ,,DGHS,true
-16214,,,,,,3,,ইস্ট ওয়েস্ট মেডিকেল কলেজ,East West Medical College,10017223,Medical College,মেডিকেল কলেজ,,DGHS,true
+16212,,22,,,,,,বাংলাদেশ মেডিকেল কলেজ,Bangladesh Medical College,10017221,Medical College,মেডিকেল কলেজ,,DGHS,true
+16213,,5,,,,,,ঢাকা ন্যাশনাল মেডিকেল কলেজ,Dhaka National Medical College,10017222,Medical College,মেডিকেল কলেজ,,DGHS,true
+16214,,48,,,,,,ইস্ট ওয়েস্ট মেডিকেল কলেজ,East West Medical College,10017223,Medical College,মেডিকেল কলেজ,,DGHS,true
 16215,,,,59,,,,এনাম মেডিকেল কলেজ,Enam Medical College,10017224,Medical College,মেডিকেল কলেজ,,DGHS,true
 16216,,,,82,,,,ফরিদপুর ডায়াবেটিক এসোসিয়েশন মেডিকেল কলেজ,Faridpur Diabetic Association Medical College,10017225,Medical College,মেডিকেল কলেজ,,DGHS,true
 16217,,23,,,,,,গ্রিন লাইফ মেডিকেল কলেজ,Green Life Medical College,10017226,Medical College,মেডিকেল কলেজ,,DGHS,true
-16218,,,,,,3,,হলি ফ্যামিলি রেড ক্রিসেন্ট মেডিকেল কলেজ,Holy Family Red Crescent Medical College,10017227,Medical College,মেডিকেল কলেজ,,DGHS,true
+16218,,20,,,,,,হলি ফ্যামিলি রেড ক্রিসেন্ট মেডিকেল কলেজ,Holy Family Red Crescent Medical College,10017227,Medical College,মেডিকেল কলেজ,,DGHS,true
 16219,3431,,,,,,,গফুরাবাদ কমিউনিটি ক্লিনিকি,"Gofurabad Community Clinic , Bagatipara",10017228,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 16220,3429,,,,,,,বিলগোপালহাটি কমিউনিটি ক্লিনিকি,"Bilgopalhati Community Clinic ,bagatipara",10017229,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
-16221,,,,,,3,,ইবনে সিনা মেডিকেল কলেজ,IBN Sina Medical College,10017230,Medical College,মেডিকেল কলেজ,,DGHS,true
+16221,,26,,,,,,ইবনে সিনা মেডিকেল কলেজ,IBN Sina Medical College,10017230,Medical College,মেডিকেল কলেজ,,DGHS,true
 16222,,,,192,,,,জহুরুল ইসলাম মেডিকেল কলেজ,Jahurul Islam Medical College,10017231,Medical College,মেডিকেল কলেজ,,DGHS,true
 16223,,,,371,,,,কুমুদিনী মেডিকেল কলেজ,Kumudini Medical College,10017232,Medical College,মেডিকেল কলেজ,,DGHS,true
 16224,,,,,,3,,নারী ও হাসপাতাল মেডিকেল কলেজ,Medical College For Women & Hospital,10017234,Medical College,মেডিকেল কলেজ,,DGHS,true
 16225,,,,,8,,,শহীদ মনসুর আলী মেডিকেল কলেজ,Shaheed Monsur Ali Medical College,10017235,Medical College,মেডিকেল কলেজ,,DGHS,true
-16226,,,,,,3,,সাহাবুদ্দিন মেডিকেল কলেজ,Sahabuddin Medical College,10017236,Medical College,মেডিকেল কলেজ,,DGHS,true
-16227,,,,,,3,,জনপ্রিয় মেডিকেল কলেজ,Popular Medical College,10017237,Medical College,মেডিকেল কলেজ,,DGHS,true
-16228,,,,,,3,,এমএইচ শমরিতা মেডিকেল কলেজ,MH Shamarita Medical College,10017238,Medical College,মেডিকেল কলেজ,,DGHS,true
+16226,,39,,,,,,সাহাবুদ্দিন মেডিকেল কলেজ,Sahabuddin Medical College,10017236,Medical College,মেডিকেল কলেজ,,DGHS,true
+16227,,22,,,,,,জনপ্রিয় মেডিকেল কলেজ,Popular Medical College,10017237,Medical College,মেডিকেল কলেজ,,DGHS,true
+16228,,34,,,,,,এমএইচ শমরিতা মেডিকেল কলেজ,MH Shamarita Medical College,10017238,Medical College,মেডিকেল কলেজ,,DGHS,true
 16229,,,,382,,,,মুন্নু মেডিকেল কলেজ,Monno Medical College,10017239,Medical College,মেডিকেল কলেজ,,DGHS,true
-16230,,,,,,3,,সেন্ট্রাল ইন্টারন্যাশনাল মেডিকেল কলেজ,Central International Medical College,10017240,Medical College,মেডিকেল কলেজ,,DGHS,true
+16230,,33,,,,,,সেন্ট্রাল ইন্টারন্যাশনাল মেডিকেল কলেজ,Central International Medical College,10017240,Medical College,মেডিকেল কলেজ,,DGHS,true
 16231,,,,,,3,,ডঃ সিরাজুল ইসলাম মেডিকেল কলেজ,Dr. Sirajul Islam Medical College,10017241,Medical College,মেডিকেল কলেজ,,DGHS,true
-16232,,,,,,3,,মার্কস মেডিকেল কলেজ,Marks Medical College,10017242,Medical College,মেডিকেল কলেজ,,DGHS,true
+16232,,26,,,,,,মার্কস মেডিকেল কলেজ,Marks Medical College,10017242,Medical College,মেডিকেল কলেজ,,DGHS,true
 16233,,,,185,,,,সিটি মেডিকেল কলেজ,City Medical College,10017243,Medical College,মেডিকেল কলেজ,,DGHS,true
 16234,,,,,8,,,উত্তরা আধুনিক মেডিকেল কলেজ,Uttara Adhunik Medical College,10017244,Medical College,মেডিকেল কলেজ,,DGHS,true
 16235,,,,,,3,,জেড. এইচ.  সিকদার নারী মেডিকেল কলেজ,Z.H. Sikder Women Medical College,10017245,Medical College,মেডিকেল কলেজ,,DGHS,true
 16236,,,,365,,,,কমিউনিটি ভিত্তিক মেডিকেল কলেজ,Community Based Medical College,10017246,Medical College,মেডিকেল কলেজ,,DGHS,true
-16237,,,,,,3,,ইব্রাহিম মেডিকেল কলেজ,Ibrahim Medical College,10017248,Medical College,মেডিকেল কলেজ,,DGHS,true
+16237,,21,,,,,,ইব্রাহিম মেডিকেল কলেজ,Ibrahim Medical College,10017248,Medical College,মেডিকেল কলেজ,,DGHS,true
 16238,,,,185,,,,ইন্টারন্যাশনাল মেডিকেল কলেজ,International Medical College,10017249,Medical College,মেডিকেল কলেজ,,DGHS,true
 16239,,,,59,,,,পাপিয়া মেডিকেল কলেজ,Nightingale Medical College,10017250,Medical College,মেডিকেল কলেজ,,DGHS,true
-16240,,,,,,3,,উত্তর ইন্টারন্যাশনাল মেডিকেল কলেজ,Northern International Medical College,10017251,Medical College,মেডিকেল কলেজ,,DGHS,true
-16241,,,,,,3,,গণস্বাস্থ্য সমাজ ভি্তিতক মেডিকেল কলেজ,Gonoshasthaya Samaj Vittik Medical College,10017252,Medical College,মেডিকেল কলেজ,,DGHS,true
-16242,,,,,,3,,আনোয়ার খান মডার্ন মেডিকেল কলেজ,Anwar Khan Modern Medical College,10017253,Medical College,মেডিকেল কলেজ,,DGHS,true
+16240,,22,,,,,,উত্তর ইন্টারন্যাশনাল মেডিকেল কলেজ,Northern International Medical College,10017251,Medical College,মেডিকেল কলেজ,,DGHS,true
+16241,,,,59,,,,গণস্বাস্থ্য সমাজ ভি্তিতক মেডিকেল কলেজ,Gonoshasthaya Samaj Vittik Medical College,10017252,Medical College,মেডিকেল কলেজ,,DGHS,true
+16242,,22,,,,,,আনোয়ার খান মডার্ন মেডিকেল কলেজ,Anwar Khan Modern Medical College,10017253,Medical College,মেডিকেল কলেজ,,DGHS,true
 16243,,,,,,3,,ঢাকা কমিউনিটি মেডিকেল কলেজ,Dhaka Community Medical College,10017254,Medical College,মেডিকেল কলেজ,,,true
 16244,,39,,,,,,আশিয়ান মেডিকেল কলেজ,Ashiyan Medical College,10017255,Medical College,মেডিকেল কলেজ,,DGHS,true
 16245,,,,185,,,,তায়রু্নেছা মেডিকেল কলেজ,Tairunnessa Medical College,10017257,Medical College,মেডিকেল কলেজ,,DGHS,true
@@ -17830,7 +17830,7 @@
 17829,,,,83,,,,কামালদিয়া কমিউনিটি ক্লিনিক - মধুখালী,"Kamaldia Community Clinic , Madhukhali",10019196,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 17830,3438,,,,,,,চরগোবিন্দপুর কমিউনিটি ক্লিনিক,"Char Gobindapur Community Clinic , Baraigram",10019202,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 17831,2047,,,,,,,বামনডাঙ্গা কমিউনিটি ক্লিনিক,"Bamondhanga Community Clinic , Mukshedpur",10019203,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
-17832,,,,,,17,,টাঙ্গাইল মেডিকেল কলেজ,Tangail Medical College,10019204,Medical College,মেডিকেল কলেজ,,DGHS,false
+17832,,,,371,,,,টাঙ্গাইল মেডিকেল কলেজ,Tangail Medical College,10019204,Medical College,মেডিকেল কলেজ,,DGHS,false
 17833,,,181,,,,,মানিকগঞ্জ মেডিকেল কলেজ,Manikganj Medical College,10019207,Medical College,মেডিকেল কলেজ,,DGHS,false
 17834,,,,418,,,,সিরাজগঞ্জ মেডিকেল কলেজ,Sirajganj Medical College,10019208,Medical College,মেডিকেল কলেজ,,DGHS,false
 17835,,,124,,,,,জামালপুর মেডিকেল কলেজ,Jamalpur Medical College,10019209,Medical College,মেডিকেল কলেজ,,DGHS,false
@@ -18436,7 +18436,7 @@
 18435,,,,,,6,,পার্কভিউ মেডিকেল কলেজ,Parkview Medical College,10019874,Medical College,মেডিকেল কলেজ,,DGHS,true
 18436,,,,,1,,,সামুদ্রিক সিটি মেডিকেল কলেজ,Marine City Medical College,10019875,Medical College,মেডিকেল কলেজ,,DGHS,true
 18437,,290,,,,,,শাহ মখদুম মেডিকেল কলেজ,Shah Makhdum Medical College,10019876,Medical College,মেডিকেল কলেজ,,DGHS,true
-18438,,,,,,3,,কেয়ার মেডিকেল কলেজ,Care Medical College,10019877,Medical College,মেডিকেল কলেজ,,DGHS,true
+18438,,33,,,,,,কেয়ার মেডিকেল কলেজ,Care Medical College,10019877,Medical College,মেডিকেল কলেজ,,DGHS,true
 18439,,,,465,,,,ব্র্যাক (বিএইচপি) -পেকুয়া,BRAC (BHP) -Pakua,10019878,NGO Hospital/Clinic,এনজিও হাসপাতাল/ক্লিনিক,,,true
 18440,3173,,,,,,,ব্র্যাক (বিএইচপি) -রামু,BRAC (BHP) -Ramu,10019879,NGO Hospital/Clinic,এনজিও হাসপাতাল/ক্লিনিক,,DGHS,true
 18441,3133,,,,,,,ব্র্যাক (বিএইচপি) -চকরিয়া,BRAC (BHP) -Chakaria,10019880,NGO Hospital/Clinic,এনজিও হাসপাতাল/ক্লিনিক,,DGHS,true
@@ -23070,9 +23070,9 @@
 23069,3544,,,,,,,"সিরাজগঞ্জ ইনস্টিটিউট অব হেলথ টেকনোলজি, কাজিপুর, সিরাজগঞ্জ।","Sirajganj Institute of Health Technology, Kazipur, Sirajganj",10024588,Institute of Health Technology,ইনস্টিটিউট অব হেলথ টেকনোলজি,,DGHS,false
 23070,,,,185,,,,গাজীপুর ইনস্টিটিউট অফ হেলথ টেকনোলজি,Gazipur Institute of Health Technology,10024589,Institute of Health Technology,ইনস্টিটিউট অব হেলথ টেকনোলজি,,DGHS,false
 23071,,,,376,,,,গোপালগঞ্জ ইনস্টিটিউট অব হেলথ টেকনোলজি,Gopalganj Institute of Health Technology,10024590,Institute of Health Technology,ইনস্টিটিউট অব হেলথ টেকনোলজি,,DGHS,false
-23072,,,,,,39,,"সাতক্ষীরা মেডিকেল কলেজ হাসপাতাল, সাতক্ষীরা",Satkhira Medical College Hospital,10024591,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
+23072,,402,,,,,,"সাতক্ষীরা মেডিকেল কলেজ হাসপাতাল, সাতক্ষীরা",Satkhira Medical College Hospital,10024591,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 23073,,,,393,,,,আল শেফা ক্লিনিক,AL-SHEFA CLINIC,10024592,Private Hospital / Clinic,বেসরকারি হাসপাতাল / ক্লিনিক,,,true
-23074,,,,,,17,,টাঙ্গাইল মেডিকেল কলেজ হাসপাতাল,Tangail Medical College Hospital,10024593,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
+23074,,,,371,,,,টাঙ্গাইল মেডিকেল কলেজ হাসপাতাল,Tangail Medical College Hospital,10024593,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 23075,,,,,,15,,"চান্নির চক কমিউনিটি ক্লিনিক, দাকোপ।","Channir Chak Community Clinic ,Dacope",10024594,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23076,,,,,,15,,"রমনী স্মৃতি কমিনিটি ক্লিনিক, দাকোপ।","Ramoni Smreety Community Clinic ,Dacope",10024595,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23077,,,,,,15,,"সুবোধ স্মৃতি কমিউনিটি ক্লিনিক, দাকোপ।","Subodh Smreety Community Clinic ,Dacope",10024596,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
@@ -23455,7 +23455,7 @@
 23454,1365,,,,,,,"শুবলী কমিউনিটি ক্লিনিক, শেরপুর।","Shubly Community Clinic , Sherpur",10024985,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23455,4544,,,,,,,"বুড়িখালী কমিউনিটি ক্লিনিক, নাজিরপুর।","Burikhali Community Clinic , Nazirpur",10024986,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23456,,,,377,,,,শহীদ সৈয়দ নজরুল ইসলাম মেডিকেল কলেজ হাসপাতাল,Shahid Syed Nazrul Islam Medical College Hospital,10024987,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
-23457,,,,,,59,,নেত্রকোনা মেডিকেল কলেজ।,Netrokona Medical College,10024988,Medical College,মেডিকেল কলেজ,,DGHS,false
+23457,,618,,,,,,নেত্রকোনা মেডিকেল কলেজ।,Netrokona Medical College,10024988,Medical College,মেডিকেল কলেজ,,DGHS,false
 23458,,,,400,,,,চাঁদপুর মেডিকেল কলেজ।,Chandpur Medical College,10024989,Medical College,মেডিকেল কলেজ,,DGHS,false
 23459,,,,406,,,,নওগাঁ মেডিকেল কলেজ।,Naogaon Medical College,10024990,Medical College,মেডিকেল কলেজ,,DGHS,false
 23460,,,,237,,,,মাগুরা মেডিকেল কলেজ,Magura Medical College,10024991,Medical College,মেডিকেল কলেজ,,DGHS,false
@@ -23519,7 +23519,7 @@
 23518,1647,,,,,,,"হাগুড়াকুড়ী কমিউনিটি ক্লিনিক, মধুপুর।","Hagurakuri Community Clinic , Madhupur",10025055,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23519,,,,,3,,,রাজশাহী বিশ্ববিদ্যালয়,Rajshahi University,10025056,Other,অন্যান্য,,No Agency,false
 23520,,41,,,,,,"সম্মিলিত সামরিক হাসপাতাল, ঢাকা","Combined Military Hospital, Dhaka",10025057,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
-23521,,,,,,5,,"সম্মিলিত সামরিক হাসপাতাল, যশোর","Combined Military Hospital, Jashore",10025058,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+23521,,,,354,,,,"সম্মিলিত সামরিক হাসপাতাল, যশোর","Combined Military Hospital, Jashore",10025058,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 23522,,,,51,,,,"সম্মিলিত সামরিক হাসপাতাল, চট্টগ্রাম","Combined Military Hospital, Chattogram",10025059,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 23523,,,,468,,,,"সম্মিলিত সামরিক হাসপাতাল, বগুড়া","Combined Military Hospital, Bogura",10025060,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 23524,,,,,6,,,"সম্মিলিত সামরিক হাসপাতাল, কুমিল্লা","Combined Military Hospital, Cumilla",10025061,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
@@ -23972,7 +23972,7 @@
 23971,2268,,,,,,,প্রফেসর. ডাঃ মোঃ লুতফর রহমান,"Prof. Dr. Md. Lutfor Rahman Khan Community Clinic , Harirampur",10025521,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23972,,,,205,,,,ভগবান চর কমিউনিটি ক্লিনিক - হরিরামপুর,"Vogoban Char Community Clinic , Harirampur",10025522,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23973,2265,,,,,,,গরিবপুর উপেন্দ্রা বৈরাগী কমিউনিটি ক্লিনিক - হরিরামপুর,"Goribpur Upendra Boiragy Community Clinic , Harirampur",10025523,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
-23974,,,,,,5,,যশোর মেডিকেল কলেজ হাসপাতাল,Jashore Medical College Hospital,10025524,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
+23974,,,,354,,,,যশোর মেডিকেল কলেজ হাসপাতাল,Jashore Medical College Hospital,10025524,Medical College Hospital,মেডিকেল কলেজ হাসপাতাল,,DGHS,false
 23975,3050,,,,,,,"কাশরা কমিউনিটি ক্লিনিক, ফরিদ্গঞ্জ","Khanshara Community Clinic, Faridganj",10025525,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23976,1097,,,,,,,খাজুরিয়া কমিউনিটি ক্লিনিক,"Khajuria Community Clinic , Agailjhara",10025526,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
 23977,4285,,,,,,,মদন দক্ষিণ পাড়া কমিউনিটি ক্লিনিক - মদন,"Madan Dakkin Para Community Clinic , Madan",10025527,Community Clinic,কমিউনিটি ক্লিনিক,,DGHS,false
@@ -33823,7 +33823,7 @@
 33822,,,,59,,,,"সম্মিলিত সামরিক হাসপাতাল, সাভার ক্যান্ট, সাভার, ঢাকা।","Combined Military Hospital, Savar Cantt, Savar, Dhaka",10035382,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33823,,,,111,,,,"সম্মিলিত সামরিক হাসপাতাল, শেখ হাসিনা ক্যান্ট, বরিশাল।","Combined Military Hospital, Sheikh Hasina Cantt, Barishal",10035383,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33824,,,,258,,,,"সম্মিলিত সামরিক হাসপাতাল, রামু ক্যান্ট, রামু, কক্সবাজার।","Combined Military Hospital, Ramu Cantt, Ramu, Cox's Bazar",10035384,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
-33825,,,,,,56,,"সম্মিলিত সামরিক হাসপাতাল, সৈয়দপুর ক্যান্ট, নিলফামারী।","Combined Military Hospital, Saidpur Cantt, Nilphamari",10035385,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
+33825,,511,,,,,,"সম্মিলিত সামরিক হাসপাতাল, সৈয়দপুর ক্যান্ট, নিলফামারী।","Combined Military Hospital, Saidpur Cantt, Nilphamari",10035385,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33826,,284,,,,,,"সম্মিলিত সামরিক হাসপাতাল, রাজশাহী।","Combined Military Hospital, Rajshahi",10035386,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33827,,,,408,,,,"সম্মিলিত সামরিক হাসপাতাল, কাদেরাবাদ ক্যান্ট, নাটোর।","Combined Military Hospital, Quadirabad Cantt, Natore",10035387,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33828,,,,185,,,,"সম্মিলিত সামরিক হাসপাতাল, রাজেন্দ্রপুর ক্যান্ট, গাজীপুর।","Combined Military Hospital, Rajendrapur Cantt, Gazipur",10035388,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
@@ -33831,22 +33831,22 @@
 33830,,,,,,22,,"সম্মিলিত সামরিক হাসপাতাল, রুমা, রাঙ্গামাটি।","Combined Military Hospital, Ruma, Rangamati",10035390,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33831,,,,172,,,,"সম্মিলিত সামরিক হাসপাতাল, আলীকদম, বান্দরবন।","Combined Military Hospital, Alikadam, Bandarban",10035391,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
 33832,,,,,,15,,"সম্মিলিত সামরিক হাসপাতাল, জাহানাবাদ ক্যান্ট, খুলনা।","Combined Military Hospital, Jahanabad Cantt, Khulna",10035392,Combined Military Hospital,সম্মিলিত সামরিক হাসপাতাল,,No Agency,false
-33833,,,,,,8,,"এডহক সিএমএইচ বিইউএমএস, খোলাহাতি, দিনাজপুর।","Adhoc CMH BUSMS, Kholahati, Dinajpur",10035393,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
-33834,,,,,,1,,"ওপিসি ভাটিয়ারী, বিএমএ, চট্টগ্রাম।","OPC Bhatiary, BMA, Chattogram",10035394,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33833,,,,88,,,,"এডহক সিএমএইচ বিইউএমএস, খোলাহাতি, দিনাজপুর।","Adhoc CMH BUSMS, Kholahati, Dinajpur",10035393,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33834,,180,,,,,,"ওপিসি ভাটিয়ারী, বিএমএ, চট্টগ্রাম।","OPC Bhatiary, BMA, Chattogram",10035394,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33835,,,,,,21,,"এমডিএস, ৫ এফডি এএমবি, খাগড়াছড়ি।","MDS, 5 Fd Amb, Khagrachari",10035395,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
-33836,,,,,,20,,"এমডিএস, ৭ এফডি এএমবি, বান্দরবন।","MDS, 7 Fd Amb, Bandarban",10035396,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33836,,,,372,,,,"এমডিএস, ৭ এফডি এএমবি, বান্দরবন।","MDS, 7 Fd Amb, Bandarban",10035396,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33837,,,,390,,,,"এমডিএস, জাজিরা, ১১ এফডি এএমবি, শরিয়তপুর।","MDS Jajira, 11 Fd Amb, Shariatpur",10035397,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33838,,,,,,17,,"এমডিএস, ১৫ এফডি এএমবি, যমুনা ব্রিজ, টাঙ্গাইল।","MDS, 15 Fd Amb, Jamuna Bridge, Tangail",10035398,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33839,,163,,,,,,"বিএনএস, পতেঙ্গা, চট্টগ্রাম।","BNS, Patenga, Chattogram",10035399,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33840,,,,,,15,,"বিএনএস উপশম, খুলনা।","BNS Upasham, Khulna",10035400,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
-33841,,,,,,3,,"বিএনএস হাজী মহসিন, ঢাকা।","BNS Haji Mohsin, Dhaka",10035401,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33841,,41,,,,,,"বিএনএস হাজী মহসিন, ঢাকা।","BNS Haji Mohsin, Dhaka",10035401,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33842,,,,179,,,,"বিএনএস শহীদ মোওয়াজ্জেম, কাপ্তাই, রাঙ্গামাটি।","BNS Shaheed Moajjem, Kaptai, Rangamati",10035402,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
-33843,,,,,,33,,"বিএনএস মংলা, বাগেরহাট।","BNS Mongla, Bagerhat",10035403,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33843,,397,,,,,,"বিএনএস মংলা, বাগেরহাট।","BNS Mongla, Bagerhat",10035403,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33844,,,,,,3,,"মেড এসকিউএন, বিএএফ বাশার, ঢাকা ক্যান্ট","Med Sqn, BAF Bashar, Dhaka Cantt.",10035404,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33845,,,,,,5,,"মেড এসকিউএন, বিএএফ মতিউর, যশোর।","Med Sqn, BAF Matiur, Jeshore",10035405,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33846,,,,,,3,,"মেড এসকিউএন, বিএএফ বঙ্গবন্ধু, ঢাকা ক্যান্ট।","Med Sqn, BAF Bangabandhu, Dhaka Cantt.",10035406,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33847,,,,,,1,,"মেড এসকিউএন, বিএএফ জহুর, চট্টগ্রাম।","Med Sqn, BAF Johur, Chattogram",10035407,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
-33848,,,,,,17,,"মেড এসকিউএন, বিএএফ পাহাড় কাঞ্চনপুর, টাঙ্গাইল।","Med Sqn, BAF Pahar Kanchanpur, Tangail",10035408,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
+33848,,,,158,,,,"মেড এসকিউএন, বিএএফ পাহাড় কাঞ্চনপুর, টাঙ্গাইল।","Med Sqn, BAF Pahar Kanchanpur, Tangail",10035408,Other Hospital,অন্যান্য হাসপাতাল,,No Agency,false
 33849,,,,430,,,,ফ্রেন্ডশিপ কুড়িগ্রাম সদর,Friendship Kurigram Sadar,10035409,NGO for Government Health Service support,সরকারি স্বাস্থ্যসেবা সহায়তায় এনজিও,,,true
 33850,,,,432,,,,আলেকজান মা ও শিশু কল্যাণ কেন্দ্র উলিপুর,Alekjan Maternity & Child Welfare Center Ulipur,10035410,NGO for Government Health Service support,সরকারি স্বাস্থ্যসেবা সহায়তায় এনজিও,,,true
 33851,,,,300,,,,ফ্রেন্ডশিপ চিলমারী,Friendship Chilmary,10035411,NGO for Government Health Service support,সরকারি স্বাস্থ্যসেবা সহায়তায় এনজিও,,,true
