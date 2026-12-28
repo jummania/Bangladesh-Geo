@@ -141,10 +141,19 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 .source-line{color:var(--muted);margin-top:14px}
 
 /* Prev/Next pagination below lists */
-.copy-link-row{text-align:right;margin:0 0 8px}
+/* Copy-link: small, right end of the section heading row (heading
+   left); sentence variant where a section has no h3. Heading/sentence
+   margins move to the row so spacing is otherwise unchanged. */
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:36px 0 10px}
+.section-head>h3{margin:0;min-width:0}
+.section-head-sentence,.section-head-detail{align-items:flex-start;margin:16px 0}
+.section-head-detail{margin:18px 0} /* detail sentence is 18px; its old 1em margin */
+.section-head-sentence>p,.section-head-detail>p{margin:0;min-width:0}
+.section-head .copy-link{flex:none;margin-left:auto}
 .copy-link{display:inline-block;border:1.5px solid var(--green);background:#fff;color:var(--green);
-  border-radius:999px;padding:3px 14px;font-size:13.5px;font-weight:700}
+  border-radius:999px;padding:2px 10px;font-size:12.5px;line-height:1.5;font-weight:700;white-space:nowrap}
 .copy-link:hover{background:var(--green);color:#fff;text-decoration:none}
+@media(max-width:560px){.section-head{gap:8px}.copy-link{padding:2px 8px;font-size:12px}}
 .pager{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 24px;flex-wrap:nowrap}
 .pager>*{white-space:nowrap}
 .pager-btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:7px 18px;
@@ -251,7 +260,7 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 
 /* print (recheck round 32): content only, tables fit page, no dark chrome */
 @media print{
-  header,.tabs,.searchbox,.pager,.skip-link,.toast,footer,.map-wrap,.copy-link-row{display:none!important}
+  header,.tabs,.searchbox,.pager,.skip-link,.toast,footer,.map-wrap,.copy-link{display:none!important}
   body{background:#fff;color:#000}
   main,.seo-prerender,.sources-page{box-shadow:none;border:0;margin:0;padding:0}
   .table-wrap{overflow:visible;border:0}
