@@ -1,0 +1,46 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"NONE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"b9581880-61d6-4ac0-960c-c0e6f75ee2f5\" name=\"Changes\" comment=\"plain136: revert binary bundle, restore base64 gzip\" />\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"ClangdSettings\">\n    <option name=\"formatViaClangd\" value=\"false\" />\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\n      <map>\n        <entry key=\"$PROJECT_DIR$\" value=\"main\" />\n      </map>\n    </option>\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitHubPullRequestSearchHistory\">{\n  &quot;lastFilter&quot;: {\n    &quot;state&quot;: &quot;OPEN&quot;,\n    &quot;assignee&quot;: &quot;jummania&quot;\n  }\n}</component>\n  <component name=\"GithubPullRequestsUISettings\">{\n  &quot;selectedUrlAndAccountId&quot;: {\n    &quot;url&quot;: &quot;https://github.com/jummania/Bangladesh-Geo.git&quot;,\n    &quot;accountId&quot;: &quot;a8bbfc35-ebab-4d87-955a-9d42c55bab33&quot;\n  }\n}</component>\n  <component name=\"KmpPackageLockUpdaterState\">{\n  &quot;jsModulesKotlinGradlePluginVersion&quot;: {},\n  &quot;wasmModulesKotlinGradlePluginVersion&quot;: {}\n}</component>\n  <component name=\"ProjectColorInfo\">{\n  &quot;associatedIndex&quot;: 0,\n  &quot;fromUser&quot;: false\n}</component>\n  <component name=\"ProjectId\" id=\"3O387pzEbCQhFj3RodInJBq6Luz\" />\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\">{\n  &quot;keyToString&quot;: {\n    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,\n    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,\n    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,\n    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,\n    &quot;git-widget-placeholder&quot;: &quot;preview-plain&quot;,\n    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,\n    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;\n  }\n}</component>\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"b9581880-61d6-4ac0-960c-c0e6f75ee2f5\" name=\"Changes\" comment=\"\" />\n      <created>1798360726527</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1798360726527</updated>\n    </task>\n    <servers />\n  </component>\n  <component name=\"TrajectoryHostState\">\n    <option name=\"hosts\">\n      <list>\n        <HostState>\n          <option name=\"agentId\" value=\"android-studio-agent-v2\" />\n          <option name=\"conversationId\" value=\"43c83521-de57-4f22-8ee5-2bad9057dc74\" />\n          <option name=\"hostId\" value=\"TOOL_WINDOW\" />\n          <option name=\"wasEmpty\" value=\"true\" />\n        </HostState>\n      </list>\n    </option>\n  </component>\n  <component name=\"VcsManagerConfiguration\">\n    <option name=\"CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT\" value=\"false\" />\n    <option name=\"CHECK_CODE_CLEANUP_BEFORE_PROJECT_COMMIT_PROFILE\" value=\"Default\" />\n    <option name=\"CHECK_NEW_TODO\" value=\"false\" />\n    <MESSAGE value=\"plain131: mass graves 3069, audit fixes, footer, sources trim, complete SQL\" />\n    <MESSAGE value=\"plain132: remove log/provenance fields, minimal data\" />\n    <MESSAGE value=\"plain134: verified data fixes, search/API improvements, minimal relational data\" />\n    <MESSAGE value=\"plain135: binary gzip bundle, remove base64\" />\n    <MESSAGE value=\"plain135: base64 data files, remove binary gzip\" />\n    <MESSAGE value=\"plain136: revert binary bundle, restore base64 gzip\" />\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"plain136: revert binary bundle, restore base64 gzip\" />\n  </component>\n</project>
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 4557529ea0e55581e83f346394067c455f84d348)
++++ b/.idea/workspace.xml	(date 1798442201734)
+@@ -4,7 +4,7 @@
+     <option name="autoReloadType" value="NONE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain136: revert binary bundle, restore base64 gzip" />
++    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain155: railway stations data" />
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+@@ -81,6 +81,17 @@
+           <option name="wasEmpty" value="true" />
+         </HostState>
+       </list>
++    </option>
++  </component>
++  <component name="Vcs.Log.Tabs.Properties">
++    <option name="TAB_STATES">
++      <map>
++        <entry key="MAIN">
++          <value>
++            <State />
++          </value>
++        </entry>
++      </map>
+     </option>
+   </component>
+   <component name="VcsManagerConfiguration">
+@@ -93,6 +104,8 @@
+     <MESSAGE value="plain135: binary gzip bundle, remove base64" />
+     <MESSAGE value="plain135: base64 data files, remove binary gzip" />
+     <MESSAGE value="plain136: revert binary bundle, restore base64 gzip" />
+-    <option name="LAST_COMMIT_MESSAGE" value="plain136: revert binary bundle, restore base64 gzip" />
++    <MESSAGE value="plain155: search fixes, slug URLs, copy link, station alias fix" />
++    <MESSAGE value="plain155: railway stations data" />
++    <option name="LAST_COMMIT_MESSAGE" value="plain155: railway stations data" />
+   </component>
+ </project>
+\ No newline at end of file

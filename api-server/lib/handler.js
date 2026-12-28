@@ -2,58 +2,705 @@ const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require(
 const TABLES={
  divisions:{file:'divisions',filters:[]},
  districts:{file:'districts',filters:['division_id']},
- upazilas:{file:'upazilas',filters:['district_id']},
- unions:{file:'unions',filters:['upazila_id']},
- villages:{file:'villages',filters:['union_id','special_unit_id']},
+ upazilas:{file:'upazilas',filters:['district_id','division_id']},
+ unions:{file:'unions',filters:['upazila_id','district_id','division_id']},
+ villages:{file:'villages',filters:['union_id','special_unit_id','upazila_id','district_id','division_id']},
  'city-corporations':{file:'city_corporations',filters:['district_id','division_id']},
- 'city-areas':{file:'city_areas',filters:['city_corporation_id']},
- municipalities:{file:'municipalities',filters:['district_id','division_id','upazila_id']},
- 'municipality-areas':{file:'municipality_areas',filters:['municipality_id']},
- 'special-units':{file:'special_units',filters:['upazila_id']},
- 'mass-graves':{file:'mass_graves',filters:['district_id','division_id','upazila_id','union_id','village_id','city_corporation_id']},
- postcodes:{file:'postcodes',filters:['division_id','district_id','upazila_id','postcode']},
- thanas:{file:'thanas',filters:['division_id','district_id','upazila_id']},
+ 'city-areas':{file:'city_areas',filters:['city_corporation_id','district_id','division_id']},
+ municipalities:{file:'municipalities',filters:['upazila_id','district_id','division_id']},
+ 'municipality-areas':{file:'municipality_areas',filters:['municipality_id','upazila_id','district_id','division_id']},
+ 'special-units':{file:'special_units',filters:['upazila_id','district_id','division_id','type']},
+ 'mass-graves':{file:'mass_graves',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type']},
+ postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode']},
+ thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn']},
+ 'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type']},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id']},
+ rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id']},
+ haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
+ bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
+ islands:{file:'islands',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','status']},
+ chars:{file:'chars',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type']},
+ hills:{file:'hills',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
+ 'hill-divisions':{file:'hill_divisions',filters:['division_id','hill_id']},
+ 'hill-districts':{file:'hill_districts',filters:['district_id','division_id','hill_id']},
+ 'hill-upazilas':{file:'hill_upazilas',filters:['upazila_id','district_id','division_id','hill_id']},
+ waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
+ forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type']},
+ 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn']},
+ 'railway-station-divisions':{file:'railway_station_divisions',filters:['division_id','railway_station_id']},
+ 'railway-station-districts':{file:'railway_station_districts',filters:['district_id','division_id','railway_station_id']},
+ 'railway-station-upazilas':{file:'railway_station_upazilas',filters:['upazila_id','district_id','division_id','railway_station_id']},
+ airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type']},
+ 'airport-divisions':{file:'airport_divisions',filters:['division_id','airport_id']},
+ 'airport-districts':{file:'airport_districts',filters:['district_id','division_id','airport_id']},
+ 'airport-upazilas':{file:'airport_upazilas',filters:['upazila_id','district_id','division_id','airport_id']},
+ ports:{file:'ports',filters:['village_id','city_area_id','municipality_area_id','union_id','union_ids','thana_id','thana_ids','municipality_id','municipality_ids','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','river_ids','type','status']},
+ 'port-rivers':{file:'port_rivers',filters:['river_id','port_id']},
+ 'port-divisions':{file:'port_divisions',filters:['division_id','port_id']},
+ 'port-districts':{file:'port_districts',filters:['district_id','division_id','port_id']},
+ 'port-upazilas':{file:'port_upazilas',filters:['upazila_id','district_id','division_id','port_id']},
+ universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type']},
+ 'university-divisions':{file:'university_divisions',filters:['division_id','university_id']},
+ 'university-districts':{file:'university_districts',filters:['district_id','division_id','university_id']},
+ 'university-upazilas':{file:'university_upazilas',filters:['upazila_id','district_id','division_id','university_id']},
+ 'forest-divisions':{file:'forest_divisions',filters:['division_id','forest_id']},
+ 'forest-districts':{file:'forest_districts',filters:['district_id','division_id','forest_id']},
+ 'forest-upazilas':{file:'forest_upazilas',filters:['upazila_id','district_id','division_id','forest_id']},
+ 'waterfall-divisions':{file:'waterfall_divisions',filters:['division_id','waterfall_id']},
+ 'waterfall-districts':{file:'waterfall_districts',filters:['district_id','division_id','waterfall_id']},
+ 'waterfall-upazilas':{file:'waterfall_upazilas',filters:['upazila_id','district_id','division_id','waterfall_id']},
+ 'island-divisions':{file:'island_divisions',filters:['division_id','island_id']},
+ 'island-districts':{file:'island_districts',filters:['district_id','division_id','island_id']},
+ 'island-upazilas':{file:'island_upazilas',filters:['upazila_id','district_id','division_id','island_id']},
+ 'char-divisions':{file:'char_divisions',filters:['division_id','char_id']},
+ 'char-districts':{file:'char_districts',filters:['district_id','division_id','char_id']},
+ 'char-upazilas':{file:'char_upazilas',filters:['upazila_id','district_id','division_id','char_id']},
+ 'bil-divisions':{file:'bil_divisions',filters:['division_id','bil_id']},
+ 'bil-districts':{file:'bil_districts',filters:['district_id','division_id','bil_id']},
+ 'bil-upazilas':{file:'bil_upazilas',filters:['upazila_id','district_id','division_id','bil_id']},
+ 'river-divisions':{file:'river_divisions',filters:['division_id','river_id']},
+ 'river-districts':{file:'river_districts',filters:['district_id','division_id','river_id']},
+ 'river-upazilas':{file:'river_upazilas',filters:['upazila_id','district_id','division_id','river_id']},
+ 'haor-divisions':{file:'haor_divisions',filters:['division_id','haor_id']},
+ 'haor-districts':{file:'haor_districts',filters:['district_id','division_id','haor_id']},
+ 'haor-upazilas':{file:'haor_upazilas',filters:['upazila_id','district_id','division_id','haor_id']},
 };
 const cache={};
-function norm(v){return String(v||'').normalize('NFC').trim().toLowerCase();}
-const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','wiki_title','mauza_en','ward','location_text'];
-const PARENT_TABLES={division_id:'divisions',district_id:'districts',upazila_id:'upazilas'};
-let parentNames=null;
-function parentScore(row,term){
- if(!parentNames){parentNames={};for(const [f,t] of Object.entries(PARENT_TABLES)){parentNames[f]={};for(const r of load(t))parentNames[f][r.id]=[norm(r.name_bn),norm(r.name_en)];}}
+const collator=new Intl.Collator('bn',{numeric:true});
+function norm(v){if(v==null||v==='')return '';const s=String(v);return (/^[\x00-\x7F]*$/.test(s)?s:s.normalize('NFC')).trim().toLowerCase();}
+// Bengali spelling-variant folding for search (Jumman, 2026-12-27):
+// searching পুথাই must find পূথাই. Fold term and haystack alike:
+// উ/ূ, ই/ী, ণ/ন, শ/ষ/স, ড়/ঢ়/র, য়/য, chandrabindu optional.
+// Exact (unfolded) matches keep their scores and always rank first;
+// folded-only matches score +5. Folded matching needs a >=3-char term
+// so 1-2 letter queries do not flood with variant hits.
+// Round 40: also fold Bengali digits (১০০০ postcode), curly quotes and
+// punctuation (cox’s / dhaka! / ঢাকা।), spaces (কক্স বাজার = কক্সবাজার)
+// and old English spellings (comilla/chittagong/barisal/dacca).
+// Speed (2026-12-28): cold search folded every field of every row
+// (152k rows x 22 fields, mostly null) and timed out on Vercel.
+// Empty fields are skipped in the entry builders below, and foldBn
+// is one pass with a char map instead of ~20 regex replaces.
+// Output is identical to the old chain (verified over all values).
+const FOLD_MAP={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9','ড়':'র','ঢ়':'র','য়':'য','ঊ':'উ','ূ':'ু','ঈ':'ই','ী':'ি','ণ':'ন','শ':'স','ষ':'স'};
+function foldBn(s){
+ if(!s)return '';
+ s=String(s);
+ // Shahid Nagar station is also written বড়ই পটল (rail.bd) / বারইপটল (news, village).
+ if(s.includes('বড়ই'))s=s.replace(/বড়ই(?=\s*পটল|\s|$)/g,'বারই');
+ if(s.includes('ward')||s.includes('ওয়ার্ড'))
+   s=s.replace(/[০-৯]/g,d=>FOLD_MAP[d])
+      .replace(/(?:ward\s*(?:no\.?)?|ওয়ার্ড\s*(?:নং)?)\s*0*(\d+)/g,'ward$1');
+ if(/[a-z]/.test(s)){
+   if(s.includes('chittagong')||s.includes('chottogram'))s=s.replace(/chittagong|chottogram/g,'chattogram');
+   if(s.includes('comilla'))s=s.replace(/comilla/g,'cumilla');
+   if(s.includes('barisal'))s=s.replace(/barisal/g,'barishal');
+   if(s.includes('dacca'))s=s.replace(/dacca/g,'dhaka');
+   if(s.includes('coxbazar'))s=s.replace(/coxbazar/g,'coxsbazar');
+   if(s.includes('st'))s=s.replace(/\bst\.?\s/g,'saint');
+   if(s.includes('jessore'))s=s.replace(/jessore/g,'jashore');
+   if(s.includes('bogra'))s=s.replace(/bogra/g,'bogura');
+   if(s.includes('shylet'))s=s.replace(/shylet/g,'sylhet');
+ }
+ s=s.replace(/ড়|ঢ়|য়|[০-৯ঊূঈীণশষ\u0981\u200c\u200d\s'’‘"“”.,!?।;:\-–—()\[\]\/\\*_+&%#@~`^=<>|]/g,ch=>FOLD_MAP[ch]||'');
+ return s.includes('coxbazar')?s.replace(/coxbazar/g,'coxsbazar'):s;
+}
+// Round 59: all-digit folded terms fold at any length — thana_code ৫১
+// returned 0 while 51 returned 803 (folded '51' is <3 chars); Bengali
+// and Latin digit queries must give the same set.
+const foldTerm=term=>{const f=foldBn(term);return f.length>=3||/^\d+$/.test(f)?f:null;};
+// Ward folds to 'ward51': a bare digit term (51/৫১) must match its number
+// part, as exact substring does on 'Ward No. 51' (round 59).
+const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').includes(ft));
+// Round 58: table-boost relevance. Same-score ties used name length
+// only, so exact পদ্মা river ranked after villages named পদ্মা and
+// বিশ্ববিদ্যালয় postcodes interleaved universities. Major tables win
+// ties. A generic query naming a table (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…)
+// boosts that table by 3: thana names only *contain* থানা (score 2)
+// while villages থানাপাড়া *start* with it (score 1), so the first
+// page of a থানা search held no thana at all.
+const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26};
+const GENERIC_TABLE={};
+for(const [words,table] of [
+ [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
+ [['জেলা','জেলাসমূহ','district','districts'],'districts'],
+ [['উপজেলা','উপজেলাসমূহ','upazila','upazilas'],'upazilas'],
+ [['ইউনিয়ন','ইউনিয়নসমূহ','union','unions'],'unions'],
+ [['গ্রাম','গ্রামসমূহ','village','villages'],'villages'],
+ [['থানা','থানাসমূহ','thana','thanas','police station','police stations'],'thanas'],
+ [['নদী','নদীসমূহ','river','rivers'],'rivers'],
+ [['হাওর','হাওড়','হাওরসমূহ','haor','haors'],'haors'],
+ [['বিল','বিলসমূহ','bil','bils','beel'],'bils'],
+ [['দ্বীপ','দ্বীপসমূহ','island','islands'],'islands'],
+ [['চর','চরসমূহ','char','chars'],'chars'],
+ [['পাহাড়','পাহাড়সমূহ','hill','hills'],'hills'],
+ [['ঝর্ণা','ঝরনা','জলপ্রপাত','ঝর্ণাসমূহ','জলপ্রপাতসমূহ','waterfall','waterfalls'],'waterfalls'],
+ [['বন','বনসমূহ','forest','forests'],'forests'],
+ [['বিশ্ববিদ্যালয়','বিশ্ববিদ্যালয়সমূহ','ইউনিভার্সিটি','ইউনিভার্সিটিসমূহ','university','universities'],'universities'],
+ [['বিমানবন্দর','বিমানবন্দরসমূহ','airport','airports'],'airports'],
+ [['বন্দর','নদী-বন্দর','port','ports'],'ports'],
+ [['রেলওয়ে স্টেশন','রেলস্টেশন','রেলস্টেশনসমূহ','স্টেশন','railway station','railway stations','rail station','train station','station','stations'],'railway-stations'],
+ [['পোস্ট অফিস','পোস্টঅফিস','ডাকঘর','post office','post offices','postoffice'],'post-offices'],
+ [['পোস্টকোড','postcode','postcodes'],'postcodes'],
+ [['পৌরসভা','পৌরসভাসমূহ','municipality','municipalities'],'municipalities'],
+ [['সিটি কর্পোরেশন','city corporation'],'city-corporations'],
+ [['গণকবর','বধ্যভূমি','mass grave','mass graves'],'mass-graves'],
+ [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
+])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
+const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
+const tableRank=t=>TABLE_BOOST[t]??99;
+
+const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
+// Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
+// were not search fields at all — universities q=সরকারি/public, thanas
+// q=মেট্রোপলিটন থানা, ports q=ঘোষিত/চালু, chars q=বিচ্ছিন্ন চর all
+// returned 0. Category values match EXACT label only (BN label, EN
+// label, raw enum, short alias): substring would trap — সরকারি is
+// inside বেসরকারি, মেট্রোপলিটন inside নন-মেট্রোপলিটন, চালু inside
+// চালু হয়নি. Aliases are stored '\n'-joined in the field's val slot.
+const CATEGORY_FIELDS=new Set(['type','type_bn','type_en','status','status_bn']);
+const TYPE_LABEL_BN={mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',railway_station:'রেলস্টেশন',public:'সরকারি',private:'বেসরকারি',cbhe:'সিবিএইচই',planned:'প্রস্তাবিত'};
+const TYPE_LABEL_EN={international:'International',domestic:'Domestic',public:'Public',private:'Private',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',boddhobhumi:'Killing field',forest:'Forest',torture_centre:'Torture centre',genocide_site:'Genocide site'};
+const STATUS_LABEL_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন'};
+const STATUS_LABEL_EN={proposed:'Proposed',closed:'Closed',suspended:'Suspended',vanished:'Vanished (submerged)',existing:'Existing',declared:'Declared',operational:'Operational',operational_bot:'Operational (BOT)',declared_not_operational:'Declared, not operational',declared_awaiting_activation:'Declared, awaiting activation',declared_reconstruction:'Declared (under reconstruction)',declared_closed_awaiting_reopening:'Declared, closed — awaiting reopening',under_construction:'Under construction'};
+const CATEGORY_SHORT={domestic_prior_approval:['অভ্যন্তরীণ','Domestic'],domestic_no_service:['অভ্যন্তরীণ','Domestic'],operational_bot:['চালু','Operational'],declared_not_operational:['ঘোষিত','Declared'],declared_awaiting_activation:['ঘোষিত','Declared'],declared_reconstruction:['ঘোষিত','Declared'],declared_closed_awaiting_reopening:['ঘোষিত','Declared','বন্ধ','Closed'],vanished:['হারিয়ে গেছে','নিমজ্জিত','Vanished'],'মেট্রোপলিটন থানা':['মেট্রোপলিটন','Metropolitan thana','Metropolitan'],'নন-মেট্রোপলিটন থানা':['নন-মেট্রোপলিটন','Non-metropolitan thana','Non-metropolitan'],'চালু':['Operational'],'নিস্ক্রিয়':['নিষ্ক্রিয়','Inactive'],'পুনঃনির্মানধীন':['পুনর্নির্মাণাধীন','Under reconstruction'],'পুনঃনির্মাণ':['পুনর্নির্মাণ','Under reconstruction'],'আন্তঃনগর চালু নাই':['আন্তঃনগর চালু নেই','No intercity service'],'বন্ধ':['Closed'],'সক্রিয় নয়':['Not active'],'তৃতীয় শ্রেণি':['Third class'],'সাময়িক বন্ধ':['Temporarily closed'],'শুরু হতে যাচ্ছে':['About to start'],'টার্মিনাল':['Terminal']};
+const categoryCache=new Map();
+function categoryVals(row,f){
+ const raw=row[f];if(raw==null||raw==='')return '';
+ const ck=Array.isArray(raw)?null:f+'\0'+raw;
+ if(ck!==null&&categoryCache.has(ck))return categoryCache.get(ck);
+ const vals=new Set();const add=v=>{if(v)vals.add(String(v).normalize('NFC').trim().toLowerCase());};
+ for(const v of (Array.isArray(raw)?raw:[raw])){
+  add(v);add(String(v).replace(/_/g,' '));
+  add(TYPE_LABEL_BN[v]);add(TYPE_LABEL_EN[v]);
+  add(STATUS_LABEL_BN[v]);add(STATUS_LABEL_EN[v]);
+  for(const a of (CATEGORY_SHORT[v]||[]))add(a);
+ }
+ const out=[...vals].join('\n');
+ if(ck!==null)categoryCache.set(ck,out);
+ return out;
+}
+
+// Round 41: code fields match exact only — substring would flood
+// (every long bbs_code containing "15"); exact code ranks first (0).
+const CODE_FIELDS=new Set(['bbs_code','station_code','iata','icao','ward_code','mauza_code','village_code','thana_code']);
+const normCache=new WeakMap();
+let _wt=null,_wv=false;
+function searchEntry(row){
+ let entry=normCache.get(row);
+ if(!entry){
+   // Skip null/empty fields: most of the 22 are empty per row, and
+   // norm+fold on each was the cold-search timeout (2026-12-28).
+   const vals=new Array(SEARCH_FIELDS.length).fill('');
+   const fvals=new Array(SEARCH_FIELDS.length).fill('');
+   for(let i=0;i<SEARCH_FIELDS.length;i++){
+     const f=SEARCH_FIELDS[i],raw=row[f];
+     if(raw==null||raw==='')continue;
+     vals[i]=CATEGORY_FIELDS.has(f)?categoryVals(row,f):norm(raw);
+     if(vals[i])fvals[i]=CATEGORY_FIELDS.has(f)?vals[i].split('\n').map(foldBn).join('\n'):foldBn(vals[i]);
+   }
+   // Joined haystack (own fields only) for one includes() reject: most
+   // rows don't match, so avoid 17 field checks per row. Round 56:
+   // parent-name matching removed — API search counted every row under
+   // a matching parent (ঢাকা: API 3,759 vs page 140); page semantics
+   // (own fields) now govern both, so counts unify.
+   entry={vals,fvals,joined:vals.filter(Boolean).join('\n'),fjoined:fvals.filter(Boolean).join('\n')};normCache.set(row,entry);
+ }
+ return entry;
+}
+function score(row,term,ft,table){
+ // Symbol-only query (*, () matched mauza "(Part)"/* suffixes: 105k flood.
+ if(term!==_wt){_wt=term;_wv=/[\p{L}\p{N}]/u.test(term);}
+ if(!_wv)return null;
  let best=null;
- for(const f of Object.keys(PARENT_TABLES)){
-   const names=row[f]!=null&&parentNames[f][row[f]]; if(!names)continue;
-   for(const v of names){ if(v&&v.includes(term)){const sc=v===term?3:4; if(best===null||sc<best)best=sc;} }
+ const entry=searchEntry(row);
+ if(!term.includes('\n')&&!entry.joined.includes(term)&&!(ft&&entry.fjoined.includes(ft)))return null;
+ const vals=entry.vals;
+ for(let i=0;i<SEARCH_FIELDS.length;i++){
+   const f=SEARCH_FIELDS[i],v=vals[i]; if(!v)continue;
+   const name=(f==='name_bn'||f==='name_en');
+   if(CODE_FIELDS.has(f)){
+     if(v===term)best=0;
+     else if(ft&&entry.fvals[i]===ft&&(best===null||5<best))best=5;
+   }else if(CATEGORY_FIELDS.has(f)){
+     if(v.split('\n').includes(term)){if(best===null||3<best)best=3;}
+     else if(ft&&entry.fvals[i].split('\n').includes(ft)&&(best===null||8<best))best=8;
+   }else if(isExactTextField(table,f)){
+     // plain153: city/municipality-area thana/mauza are parent text, not
+     // the row's own name. Substring matching flooded থানা/thana with
+     // all 4,517 city areas (every thana_bn ends in থানা) and Sylhet
+     // with 134 areas via mauza_en 'Sylhet Municipality (Part)*'.
+     // Exact (or suffix-stripped exact) only: কোতোয়ালী / Kaunia still
+     // find their areas, the generic word alone does not.
+     if(exactTextMatch(v,term)){if(best===null||3<best)best=3;}
+     else if(ft&&exactTextMatch(entry.fvals[i],ft,true)&&(best===null||8<best))best=8;
+   }else if(v.includes(term)){
+     const s=v===term?(name?0:3):v.startsWith(term)?(name?1:3):(name?2:4); // round57: exact non-name (location_text) must not tie exact name
+     if(best===null||s<best)best=s;
+   }else if(ft&&(f==='ward'?wardFold(entry.fvals[i],ft):entry.fvals[i].includes(ft))){
+     const fv=entry.fvals[i];
+     const s=(fv===ft?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+     if(best===null||s<best)best=s;
+   }
  }
  return best;
 }
-function score(row,term){
- let best=null;
- for(const f of SEARCH_FIELDS){
-   const v=norm(row[f]); if(!v||!v.includes(term))continue;
-   const name=(f==='name_bn'||f==='name_en');
-   const s=v===term?0:v.startsWith(term)?(name?1:3):(name?2:4);
-   if(best===null||s<best)best=s;
- }
- const ps=parentScore(row,term);
- return best===null?ps:(ps===null?best:Math.min(best,ps));
-}
 function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
+
+// Precomputed search index (2026-12-28): cold search used to load all
+// 27 tables and norm+fold 730k field values (~11s, Vercel timeout).
+// data/search_index.json.gz holds each searchable row's joined +
+// folded haystack (the exact strings searchEntry builds). A query
+// scans two big strings with indexOf, then only candidate rows are
+// loaded and scored by the same score() — results are unchanged.
+// Regenerate after any data change: node api-server/scripts/build-search-index.js
+// (same rule as totals). Missing/corrupt index falls back to full scan.
+let _searchIndex=null,_searchIndexBad=false;
+function searchIndex(){
+ if(_searchIndex||_searchIndexBad)return _searchIndex;
+ try{
+  const raw=load('search_index');
+  const rows=raw.rows,n=rows.length;
+  const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
+  const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
+  const jParts=new Array(n),fParts=new Array(n);
+  for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
+    jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
+  _searchIndex={tables:raw.tables,tableIdx,ids,jOff,fOff,
+    joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
+  delete cache.search_index; // free the parsed row arrays
+ }catch(e){_searchIndexBad=true;}
+ return _searchIndex;
+}
+function indexCandidates(term,ft){
+ // Row indexes (index order) whose haystack contains term or ft.
+ const idx=searchIndex();if(!idx)return null;
+ const found=new Set();
+ const scan=(hay,off,needle)=>{
+   if(!needle)return;
+   let pos=hay.indexOf(needle);
+   while(pos!==-1){
+     let lo=0,hi=off.length-2;
+     while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
+     found.add(lo);
+     pos=hay.indexOf(needle,off[lo+1]); // one hit per row is enough
+   }
+ };
+ scan(idx.joinedAll,idx.jOff,term);
+ if(ft)scan(idx.fjoinedAll,idx.fOff,ft);
+ return [...found].sort((a,b)=>a-b);
+}
+function searchSingle(term,ft){
+ if(!/[\p{L}\p{N}]/u.test(term))return [];
+ const cand=term.includes('\n')?null:indexCandidates(term,ft);
+ const scored=[];
+ if(cand===null){ // fallback: original full scan
+   for(const [table,cfg] of Object.entries(TABLES)){
+     if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+     for(const row of load(cfg.file)){
+       const s=score(row,term,ft,table);
+       if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+     }
+   }
+   return scored;
+ }
+ const idx=_searchIndex,byTable=new Map();
+ for(const i of cand){
+   const table=idx.tables[idx.tableIdx[i]];
+   if(!byTable.has(table))byTable.set(table,[]);
+   byTable.get(table).push(idx.ids[i]);
+ }
+ const rowByTable=new Map();
+ for(const [table,idList] of byTable){
+   const want=new Set(idList),map=new Map();
+   for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);
+   rowByTable.set(table,map);
+ }
+ for(const i of cand){
+   const table=idx.tables[idx.tableIdx[i]];
+   const row=rowByTable.get(table).get(idx.ids[i]);
+   if(!row)continue; // stale index id; regeneration is the fix
+   const s=score(row,term,ft,table);
+   if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+ }
+ return scored;
+}
+function candidateIdSet(table,term,ft){
+ // For single-table ?q= filters: ids that can match, or null = scan all.
+ if(term.includes('\n'))return null;
+ const cand=indexCandidates(term,ft);if(cand===null)return null;
+ const idx=_searchIndex,ti=idx.tables.indexOf(table);
+ if(ti===-1)return null;
+ const set=new Set();
+ for(const i of cand)if(idx.tableIdx[i]===ti)set.add(idx.ids[i]);
+ return set;
+}
+
+// ---- plain153 search layer (mirrors lib/page.js; index unchanged) ----
+// The precomputed index haystacks are untouched, so no index rebuild
+// (and no binary push) is needed: candidates still come from the
+// index, and this layer only re-scores / adds rows the index cannot
+// express (generic table words, parent names, curated river aliases).
+const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university'};
+const TABLE_LABEL_FOLDED={};for(const [t,v] of Object.entries(TABLE_LABEL))TABLE_LABEL_FOLDED[t]=foldBn(v);
+// Rivers carry no name_en in the data (official list is Bengali), so a
+// Latin query cannot reach পদ্মা at all. Curated major-river aliases
+// only — never a guessed transliteration of all 1,415 names.
+const RIVER_ALIAS={padma:'পদ্মা',jamuna:'যমুনা',meghna:'মেঘনা',brahmaputra:'ব্রহ্মপুত্র',surma:'সুরমা',kushiyara:'কুশিয়ারা',teesta:'তিস্তা',tista:'তিস্তা',karnaphuli:'কর্ণফুলী',buriganga:'বুড়িগঙ্গা',shitalakshya:'শীতলক্ষ্যা',turag:'তুরাগ',balu:'বালু',dhaleshwari:'ধলেশ্বরী',gorai:'গড়াই',madhumati:'মধুমতি',payra:'পায়রা',halda:'হালদা',sangu:'সাঙ্গু',matamuhuri:'মাতামুহুরী',feni:'ফেনী',gomti:'গোমতী',gumti:'গোমতী',kumar:'কুমার',bhairab:'ভৈরব',rupsha:'রূপসা',pashur:'পশুর',bangshi:'বংশী',lakhya:'লক্ষ্যা',old_brahmaputra:'পুরাতন ব্রহ্মপুত্র'};
+const isExactTextField=(table,f)=>
+  (table==='city-areas'&&(f==='thana_en'||f==='thana_bn'||f==='mauza_en'))
+  ||(table==='municipality-areas'&&f==='mauza_en');
+const stripExactText=v=>v.replace(/\s*\(part\)\*?$/,'').replace(/\s+(থানা|thana)$/,'');
+function exactTextMatch(v,term,folded){
+  const strip=folded?(x=>x.replace(/thana$/,'')):stripExactText;
+  return v===term||strip(v)===term;
+}
+const STOPWORDS=new Set(['of','the','and','in','at','for','ও','এবং']);
+function queryTokens(term){
+  return term.split(/[\s,;|/\\-]+/).filter(t=>t&&/[\p{L}\p{N}]/u.test(t)&&!STOPWORDS.has(t));
+}
+// Parent-name haystack for multiword place+parent queries only
+// (তালশহর ব্রাহ্মণবাড়িয়া). Single-word search never touches parents,
+// so ঢাকা cannot explode into every child row (round 56 rule kept).
+const SEARCH_PARENT_LINKS={village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',union_id:'unions',special_unit_id:'special-units',thana_id:'thanas',municipality_id:'municipalities',city_corporation_id:'city-corporations',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',parent_river_id:'rivers',postcode_id:'postcodes',union_ids:'unions',thana_ids:'thanas',municipality_ids:'municipalities',upazila_ids:'upazilas',district_ids:'districts',division_ids:'divisions',river_ids:'rivers'};
+const parentHayCache=new WeakMap();
+function parentHaystack(table,row){
+  let hay=parentHayCache.get(row);
+  if(hay)return hay;
+  const names=[],seen=new Set();
+  const walk=(t,r,depth)=>{
+    if(!r||depth>6)return;
+    for(const [field,pt] of Object.entries(SEARCH_PARENT_LINKS)){
+      if(r[field]==null||!TABLES[pt])continue;
+      for(const id of (Array.isArray(r[field])?r[field]:[r[field]])){
+        const key=pt+':'+id;if(seen.has(key))continue;seen.add(key);
+        const pr=parents(pt)[id];if(!pr)continue;
+        if(pr.name_bn)names.push(norm(pr.name_bn));
+        if(pr.name_en)names.push(norm(pr.name_en));
+        walk(pt,pr,depth+1);
+      }
+    }
+  };
+  walk(table,row,0);
+  const joined=names.join('\n');
+  hay={joined,fjoined:foldBn(joined)};
+  parentHayCache.set(row,hay);
+  return hay;
+}
+// One token against one row: 1 = in own name, 2 = in own other fields
+// (category/code exact-label rules kept), 3 = parent name / table
+// label / river alias only, null = no match.
+function tokenLevel(table,row,token,ftok){
+  const entry=searchEntry(row);let level=null;
+  for(let i=0;i<SEARCH_FIELDS.length;i++){
+    const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v)continue;
+    const name=(f==='name_bn'||f==='name_en');
+    let hit=false;
+    if(CODE_FIELDS.has(f))hit=token.length>=3&&(v===token||(ftok&&entry.fvals[i]===ftok)); // 51 must not pull every thana_code=51 into 'Ward No. 51'
+    else if(CATEGORY_FIELDS.has(f))hit=v.split('\n').includes(token)||(ftok&&entry.fvals[i].split('\n').includes(ftok));
+    else if(isExactTextField(table,f))hit=exactTextMatch(v,token)||(ftok&&exactTextMatch(entry.fvals[i],ftok,true));
+    else if(/^[a-z]{1,2}$/.test(token))
+      // Short Latin tokens (no/or/in) substring-match half the
+      // dictionary; whole-word only (Ward No. 51, not every 'no').
+      hit=v.split(/[^a-z0-9]+/).includes(token);
+    else hit=v.includes(token)||(ftok&&(f==='ward'?wardFold(entry.fvals[i],ftok):entry.fvals[i].includes(ftok)));
+    if(hit){let l=name?1:2;
+      if(name&&v===token)l=-1; // exact full name beats whole-word-in-name
+      else if(name&&v.split(/[\s,()\/-]+/).includes(token))l=0;
+      if(level===null||l<level)level=l;if(level===-1)break;}
+  }
+  if(level!==null)return level;
+  if(table==='rivers'&&RIVER_ALIAS[token]&&(row.name_bn||'').includes(RIVER_ALIAS[token]))return 1;
+  const hay=parentHaystack(table,row);
+  if(hay.joined.includes(token)||(ftok&&hay.fjoined.includes(ftok)))return 3;
+  if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))return 3;
+  return null;
+}
+function matchScoreMulti(table,row,tokens){
+  // Sum of token levels: an exact-name token (তালশহর village) beats a
+  // contains-name token (তালশহর ইউনিয়ন) even when both need the
+  // parent token (ব্রাহ্মণবাড়িয়া) at level 3.
+  let sum=0;
+  for(const token of tokens){
+    const l=tokenLevel(table,row,token,foldTerm(token));
+    if(l===null)return null;
+    sum+=l;
+  }
+  return sum;
+}
+// Candidate ids for a multiword query within one table: union of the
+// per-token index candidates (a row matching only via its parent is
+// still a candidate through its own-name token), plus every row of a
+// generic-label table named by a token/bigram (Sylhet waterfall: the
+// waterfall row itself contains neither word), plus alias rivers.
+// Huge tables are never injected whole.
+const NO_INJECT=new Set(['villages','city-areas','municipality-areas']);
+function multiCandidateIds(table,tokens){
+  const set=new Set();let any=false;
+  for(const token of tokens){
+    const ids=candidateIdSet(table,token,foldTerm(token));
+    if(ids===null)return null;
+    any=true;for(const id of ids)set.add(id);
+    if(table==='rivers'&&RIVER_ALIAS[token])
+      for(const r of load('rivers'))if((r.name_bn||'').includes(RIVER_ALIAS[token]))set.add(r.id);
+  }
+  const genericTables=new Set();
+  for(const token of tokens){const g=GENERIC_TABLE[foldBn(token)];if(g)genericTables.add(g);}
+  for(let i=0;i+1<tokens.length;i++){
+    const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
+  }
+  if(genericTables.has(table)&&!NO_INJECT.has(table))
+    for(const r of load(TABLES[table].file))set.add(r.id);
+  return any?set:null;
+}
+function searchMulti(tokens){
+  const byTable=new Map();
+  const add=(table,id)=>{if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
+  let indexOk=true;
+  for(const token of tokens){
+    const cand=indexCandidates(token,foldTerm(token));
+    if(cand===null){indexOk=false;break;}
+    const idx=_searchIndex;
+    for(const i of cand)add(idx.tables[idx.tableIdx[i]],idx.ids[i]);
+    if(RIVER_ALIAS[token])
+      for(const r of load('rivers'))if((r.name_bn||'').includes(RIVER_ALIAS[token]))add('rivers',r.id);
+  }
+  if(indexOk){
+    const genericTables=new Set();
+    for(const token of tokens){const g=GENERIC_TABLE[foldBn(token)];if(g)genericTables.add(g);}
+    for(let i=0;i+1<tokens.length;i++){
+      const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
+    }
+    for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])
+      for(const r of load(TABLES[g].file))add(g,r.id);
+  }
+  const scored=[];
+  const consider=(table,row)=>{
+    const s=matchScoreMulti(table,row,tokens);
+    if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+  };
+  if(!indexOk){ // index missing/corrupt: full scan, same semantics
+    for(const [table,cfg] of Object.entries(TABLES)){
+      if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+      for(const row of load(cfg.file))consider(table,row);
+    }
+    return scored;
+  }
+  for(const [table,idSet] of byTable){
+    if(!TABLES[table])continue;
+    for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
+  }
+  return scored;
+}
+function searchAll(term,ft){
+  if(!/[\p{L}\p{N}]/u.test(term))return [];
+  // Generic table word (নদী/river, রেলস্টেশন, পোস্ট অফিস, waterfall,
+  // বিশ্ববিদ্যালয়/ইউনিভার্সিটি, থানা…): the whole own table first —
+  // most river/post-office/waterfall names do not contain the generic
+  // word, so substring search alone hid them — then other tables'
+  // normal matches. Villages (90,049) keep boost-only behaviour.
+  const generic=GENERIC_TABLE[foldBn(term)];
+  if(generic&&generic!=='villages'&&TABLES[generic]){
+    // Fractional score keeps the table's own (id) order on the first
+    // page instead of shortest-name-first obscurities.
+    const own=load(TABLES[generic].file).map((row,i)=>({s:i/100000,table:generic,row,len:nameLen(row)}));
+    const others=searchSingle(term,ft).filter(x=>x.table!==generic)
+      .map(x=>({s:x.s+10,table:x.table,row:x.row,len:x.len}));
+    return own.concat(others);
+  }
+  const tokens=queryTokens(term);
+  if(tokens.length>=2)return searchMulti(tokens);
+  if(tokens.length===1&&tokens[0]!==term){term=tokens[0];ft=foldTerm(term);}
+  const scored=searchSingle(term,ft);
+  const alias=RIVER_ALIAS[term];
+  if(alias){
+    const seen=new Set(scored.map(x=>x.table+':'+x.row.id));
+    for(const row of load('rivers')){
+      if(!(row.name_bn||'').includes(alias)||seen.has('rivers:'+row.id))continue;
+      scored.push({s:row.name_bn===alias?0:1,table:'rivers',row,len:nameLen(row)});
+    }
+  }
+  return scored;
+}
 function load(name){
  if(cache[name])return cache[name];
  const dir=path.join(__dirname,'..','data');
- const parts=fs.readdirSync(dir).filter(f=>f.startsWith(name+'.json.gz.b64.part')).sort();
- const b64=parts.length?parts.map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join(''):fs.readFileSync(path.join(dir,name+'.json.gz.b64'),'utf8');
- const data=JSON.parse(zlib.gunzipSync(Buffer.from(b64,'base64')).toString('utf8'));
- cache[name]=data;return data;
+ const parts=(load._files||(load._files=fs.readdirSync(dir))).filter(f=>f.startsWith(name+'.json.gz.part')).sort();
+ const gz=parts.length?Buffer.concat(parts.map(f=>fs.readFileSync(path.join(dir,f)))):fs.readFileSync(path.join(dir,name+'.json.gz'));
+ const data=JSON.parse(zlib.gunzipSync(gz).toString('utf8'));
+ cache[name]=data;hydrate(name,data);return data;
+}
+// Field order (Jumman, 2026-12-27): id first, then parent ids
+// smallest-to-largest (village/city-area/municipality-area -> union/
+// thana/municipality -> upazila -> city corporation -> district ->
+// division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
+// already follow it; derived/enriched fields are placed by this too.
+const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','type','type_bn','type_en'];
+const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
+function reorderRow(row){
+ // Stored rows already follow the order; sorting 90k villages on
+ // every cold load was pure waste. Stable sort would keep a
+ // rank-sorted row as-is, so skipping is identical.
+ let prev=-1,ordered=true;
+ for(const k of Object.keys(row)){const r=FIELD_RANK.get(k)??100;if(r<prev){ordered=false;break;}prev=r;}
+ if(ordered)return row;
+ const entries=Object.entries(row).sort((a,b)=>(FIELD_RANK.get(a[0])??100)-(FIELD_RANK.get(b[0])??100));
+ for(const k of Object.keys(row))delete row[k];
+ for(const [k,v] of entries)row[k]=v;
+ return row;
+}
+// Parent-derivable fields are not stored in the data files (Jumman,
+// 2026-12-27): division_id where district_id is stored, district_id
+// where upazila/city-corporation determines it, *_ids arrays (the 37
+// junction tables are canonical), post_offices.postcode (via
+// postcode_id) and ports type_bn/type_en (via type). They are derived
+// here at load so API/UI/search/detail keep the same fields; raw
+// JSON/CSV/SQL carry only the smallest parent + junction rows.
+const JUNCTION_ENTITY={airports:'airport',bils:'bil',chars:'char',forests:'forest',haors:'haor',hills:'hill',islands:'island',ports:'port',railway_stations:'railway_station',rivers:'river',universities:'university',waterfalls:'waterfall'};
+const PORT_TYPE_LABEL={sea:['সমুদ্রবন্দর','Sea port'],river:['নদীবন্দর','River port'],land:['স্থলবন্দর','Land port']};
+function hydrate(name,data){
+ if(!Array.isArray(data))return data;
+ const sing=JUNCTION_ENTITY[name];
+ if(sing){
+  for(const level of ['division','district','upazila']){
+   const map=new Map();
+   for(const j of load(`${sing}_${level}s`)){
+    if(!map.has(j[sing+'_id']))map.set(j[sing+'_id'],[]);
+    map.get(j[sing+'_id']).push(j[level+'_id']);}
+   for(const r of data)r[level+'_ids']=map.get(r.id)||[];
+  }
+  if(name==='ports'){
+   const map=new Map();
+   for(const j of load('port_rivers')){
+    if(!map.has(j.port_id))map.set(j.port_id,[]);
+    map.get(j.port_id).push(j.river_id);}
+   for(const r of data){
+    r.river_ids=map.get(r.id)||[];
+    r.municipality_ids=r.municipality_id?[r.municipality_id]:[];
+    const lab=PORT_TYPE_LABEL[r.type];r.type_bn=lab?lab[0]:null;r.type_en=lab?lab[1]:null;}
+  }
+ }
+ if(['city_corporations','municipalities','thanas','post_offices','postcodes','mass_graves','tourist_places'].includes(name)){
+  if(name==='municipalities'||name==='thanas'){
+   const up=new Map(load('upazilas').map(r=>[r.id,r]));
+   const cc=name==='thanas'?new Map(load('city_corporations').map(r=>[r.id,r])):null;
+   for(const r of data)r.district_id=(r.upazila_id&&up.get(r.upazila_id)?.district_id)
+    ||(cc&&r.city_corporation_id&&cc.get(r.city_corporation_id)?.district_id)||null;
+  }
+  const dist=new Map(load('districts').map(r=>[r.id,r]));
+  for(const r of data)r.division_id=r.district_id?dist.get(r.district_id)?.division_id??null:null;
+ }
+ if(name==='post_offices'){
+  const pc=new Map(load('postcodes').map(r=>[r.id,r]));
+  for(const r of data)r.postcode=pc.get(r.postcode_id)?.postcode??null;
+ }
+ for(const r of data)reorderRow(r);
+ return data;
+}
+
+let totalsCache=null;
+function totals(){
+ if(totalsCache)return totalsCache;
+ // Precomputed totals (data/totals.json.gz, regenerate when data changes):
+ // avoids decoding villages/city/municipality areas just for parent totals.
+ try{const raw=load('totals');const T={};
+   for(const [k,v] of Object.entries(raw))T[k]={population_total:v[0],households_total:v[1],
+     population_male_total:v[2],population_female_total:v[3],population_hijra_total:v[4]};
+   totalsCache=T;return T;}catch(e){/* fall through to compute */}
+ const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population_total:0,households_total:0,population_male_total:0,population_female_total:0,population_hijra_total:0});
+  o.population_total+=Number(r.population)||0;o.households_total+=Number(r.households)||0;
+  o.population_male_total+=Number(r.population_male)||0;o.population_female_total+=Number(r.population_female)||0;
+  o.population_hijra_total+=Number(r.population_hijra)||0;};
+ const unionUp={},muniUp={},upDist={},distDiv={},ccDist={},specUp={};
+ for(const u of load('upazilas'))upDist[u.id]=u.district_id;
+ for(const d of load('districts'))distDiv[d.id]=d.division_id;
+ for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
+ for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
+ for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
+ for(const s of load('special_units'))specUp[s.id]=s.upazila_id;
+ const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
+ for(const r of load('villages')){add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id]||specUp[r.special_unit_id],r);}
+ for(const r of load('city_areas')){add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
+ for(const r of load('municipality_areas')){add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
+ totalsCache=T;return T;
+}
+const parentCache={};
+function parents(table){
+ if(table){ if(!parentCache[table]){parentCache[table]={};for(const r of load(TABLES[table].file))parentCache[table][r.id]=r;} return parentCache[table]; }
+ const byId={};for(const t of Object.keys(TABLES))byId[t]=parents(t);return byId;
+}
+// Add resolved ancestor ids/names so list tables can show dynamic columns
+// (ইউনিয়ন/উপজেলা/জেলা/বিভাগ/সিটি কর্পোরেশন/পৌরসভা) without extra requests.
+function enrich(table,row,full){
+ if(!row)return row;
+ const P={unions:row.union_id?parents('unions'):{},municipalities:row.municipality_id?parents('municipalities'):{},'city-corporations':row.city_corporation_id?parents('city-corporations'):{},upazilas:{},districts:{},divisions:{}};const out={...row};
+ const union=row.union_id?P.unions[row.union_id]:null;
+ if(union){out.union_bn=union.name_bn;out.union_en=union.name_en;
+   if(out.upazila_id==null)out.upazila_id=union.upazila_id;}
+ const muni=row.municipality_id?P.municipalities[row.municipality_id]:null;
+ if(muni){out.municipality_bn=muni.name_bn;out.municipality_en=muni.name_en;
+   if(out.upazila_id==null)out.upazila_id=muni.upazila_id;
+   if(out.district_id==null)out.district_id=muni.district_id;}
+ const cc=row.city_corporation_id?P['city-corporations'][row.city_corporation_id]:null;
+ if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
+   if(out.district_id==null)out.district_id=cc.district_id;
+   if(out.division_id==null)out.division_id=cc.division_id;}
+ const pr=row.parent_river_id?parents('rivers')[row.parent_river_id]:null;
+ if(pr){out.parent_river_bn=pr.name_bn;out.parent_river_en=pr.name_en;}
+ // Port rivers (port_rivers junction): resolved names for the list নদী column.
+ if(Array.isArray(row.river_ids)&&row.river_ids.length)out.rivers=row.river_ids.map(id=>{const x=parents('rivers')[id];return x?{id:x.id,name_bn:x.name_bn||null,name_en:x.name_en||null}:null;}).filter(Boolean);
+ const th=row.thana_id?parents('thanas')[row.thana_id]:null;
+ if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;}
+ // City areas: thana is text-only in data; expose exact evidenced
+ // resolution (unique thana, Bengali+English names exact, district of
+ // the row's city corporation) so the UI can link it. No guess when
+ // unresolved — field absent (Round5 R5-6, mirrors page.js).
+ if(table==='city-areas'&&row.thana_bn&&row.thana_en){
+   const ccRow=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
+   if(ccRow){const cands=load('thanas').filter(t=>t.district_id===ccRow.district_id
+     &&t.name_bn===row.thana_bn&&t.name_en===row.thana_en);
+     if(cands.length===1)out.thana_resolved_id=cands[0].id;}}
+ const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
+ if(up&&out.district_id==null)out.district_id=up.district_id;
+ const dist=out.district_id?parents('districts')[out.district_id]:null;
+ if(dist&&out.division_id==null)out.division_id=dist.division_id;
+ // Nearest parent (Jumman, 2026-12-26): always the closest known parent —
+ // union/thana/upazila before district/division, so the chain upward can
+ // always be derived; a big parent alone hides the smaller ones.
+ const np=nearestParent(table,out);
+ if(np)out.nearest_parent=np;
+ if(!full){delete out.description;delete out.description_bn;delete out.description_en;}
+ if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
+ return reorderRow(out);
+}
+function nearestParent(table,row){
+ const one=(t,id)=>{const r=id!=null&&TABLES[t]?parents(t)[id]:null;
+   return r?{table:t,id:r.id,name_bn:r.name_bn||null,name_en:r.name_en||null}:null;};
+ const many=(t,ids)=>{const list=(ids||[]).map(id=>one(t,id)).filter(Boolean);
+   return list.length?{table:t,ids:list.map(x=>x.id),
+     name_bn:list.map(x=>x.name_bn||x.name_en).join(', '),
+     name_en:list.map(x=>x.name_en||x.name_bn).join(', ')}:null;};
+ if(table==='divisions')return null;
+ return one('villages',row.village_id)||one('municipality-areas',row.municipality_area_id)||one('city-areas',row.city_area_id)||one('unions',row.union_id)
+  ||one('thanas',row.thana_id)||one('municipalities',row.municipality_id)
+  ||one('city-corporations',row.city_corporation_id)
+  ||one('rivers',row.parent_river_id)
+  ||many('upazilas',row.upazila_ids)||one('upazilas',row.upazila_id)
+  ||many('districts',row.district_ids)||one('districts',row.district_id)
+  ||many('divisions',row.division_ids)||one('divisions',row.division_id);
 }
 let currentReq=null;
 function send(res,code,obj){
  const body=code===204?'':JSON.stringify(obj);
  res.setHeader('Access-Control-Allow-Origin','*');
  res.setHeader('Access-Control-Allow-Methods','GET,OPTIONS');
- res.setHeader('Cache-Control','public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800');
+ res.setHeader('Access-Control-Allow-Headers','*');
+ res.setHeader('Access-Control-Max-Age','86400');
+ // Errors must never sit in the CDN for a day (round 9): a cached 404
+ // would outlive the data fix that makes the row exist.
+ res.setHeader('Cache-Control',code===200
+   ?'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800'
+   :'no-store');
  if(code===200&&body){
    const etag='"'+crypto.createHash('sha1').update(body).digest('base64url')+'"';
    res.setHeader('ETag',etag);
@@ -64,67 +711,502 @@ function send(res,code,obj){
  res.end(body);
 }
 
+
+// Numeric range filters (round 62): ?min_population=&max_population=,
+// ?min_formed_year=, ?max_length_km= ... Bounds are inclusive; a row
+// whose value is null never matches a range. Population/households use
+// the same derived totals the list shows (divisions/districts/... carry
+// no stored population). Bengali digits and thousand commas are accepted.
+// An inapplicable, non-numeric, empty or inverted (min>max) range is a
+// 400, never a silently unfiltered list.
+const RANGE_FIELDS={
+ divisions:['population','households','formed_year'],
+ districts:['population','households','formed_year'],
+ upazilas:['population','households','formed_year'],
+ unions:['population','households'],
+ villages:['population','households'],
+ 'city-corporations':['population','households','formed_year'],
+ 'city-areas':['population','households'],
+ municipalities:['population','households','formed_year'],
+ 'municipality-areas':['population','households'],
+ 'special-units':['population','households'],
+ rivers:['length_km'],haors:['area_ha'],bils:['area_ha'],
+ islands:['area_ha'],chars:['area_ha'],hills:['height_m'],
+ waterfalls:['height_m'],forests:['area_ha','established_year'],
+ 'railway-stations':['opened_year','closed_year','train_count'],
+ airports:['opened_year','elevation_m'],ports:['opened_year'],
+ universities:['established_year']};
+const rangeParams=table=>(RANGE_FIELDS[table]||[]).flatMap(f=>['min_'+f,'max_'+f]);
+const parseRangeValue=raw=>{
+ const s=String(raw).replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)]).replace(/[,\s]/g,'');
+ return /^-?\d+(\.\d+)?$/.test(s)?Number(s):null;};
+function rangeValue(table,row,f){
+ if(f==='population'||f==='households'){
+   if(row[f]!=null)return Number(row[f]);
+   const t=totals()[table+':'+row.id];return t?t[f+'_total']:null;}
+ return row[f]!=null?Number(row[f]):null;}
+function validateRanges(table,q){
+ for(const f of RANGE_FIELDS[table]||[]){
+   const lo=q['min_'+f],hi=q['max_'+f];
+   for(const [k,v] of [['min_'+f,lo],['max_'+f,hi]])
+     if(v!==undefined&&parseRangeValue(v)===null)
+       return {error:'invalid range value',parameter:k,value:v};
+   if(lo!==undefined&&hi!==undefined&&parseRangeValue(lo)>parseRangeValue(hi))
+     return {error:'min greater than max',parameters:['min_'+f,'max_'+f]};}
+ return null;}
+function applyRanges(table,rows,q){
+ for(const f of RANGE_FIELDS[table]||[]){
+   const lo=q['min_'+f]!==undefined?parseRangeValue(q['min_'+f]):null;
+   const hi=q['max_'+f]!==undefined?parseRangeValue(q['max_'+f]):null;
+   if(lo===null&&hi===null)continue;
+   rows=rows.filter(r=>{const v=rangeValue(table,r,f);
+     return v!==null&&(lo===null||v>=lo)&&(hi===null||v<=hi);});}
+ return rows;}
+
+// ?sort=<column>&order=asc|desc — same keys as the UI table headers.
+const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
+ 'division','district','upazila','union','mauza','ward','thana','city_corporation',
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata']);
+function sortValue(table,row,key){
+ const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
+ const union=row.union_id?parents('unions')[row.union_id]:null;
+ const muni=row.municipality_id?parents('municipalities')[row.municipality_id]:null;
+ const cc=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
+ const upazila_id=row.upazila_id||(union&&union.upazila_id)||(muni&&muni.upazila_id)||null;
+ const up=upazila_id?parents('upazilas')[upazila_id]:null;
+ const district_id=row.district_id||(muni&&muni.district_id)||(cc&&cc.district_id)||(up&&up.district_id)||null;
+ const dist=district_id?parents('districts')[district_id]:null;
+ const division_id=row.division_id||(cc&&cc.division_id)||(dist&&dist.division_id)||null;
+ const total=f=>row[f]!=null?row[f]:((totals()[table+':'+row.id]||{})[f+'_total']??null);
+ switch(key){
+  case 'name_bn':return row.name_bn||row.name_en||null;
+  case 'name_en':return row.name_en||row.name_bn||null;
+  case 'population':return total('population');
+  case 'households':return total('households');
+  case 'formed_year':return row.formed_year!=null?Number(row.formed_year):null;
+  case 'division':return place('divisions',division_id);
+  case 'district':return place('districts',district_id);
+  case 'upazila':return place('upazilas',upazila_id);
+  case 'union':return place('unions',row.union_id);
+  case 'city_corporation':return place('city-corporations',row.city_corporation_id);
+  case 'municipality':return place('municipalities',row.municipality_id);
+  case 'mauza':return row.mauza_en||row.mouza||null;
+  case 'ward':return row.ward||null;
+  case 'thana':return row.thana_bn||row.thana_en||null;
+  case 'type':return row.type_bn||(Array.isArray(row.type)?row.type.join(', '):row.type)||null;
+  case 'status':return row.status||null;
+  case 'location':return row.location_text||null;
+  case 'postcode':return row.postcode?Number(row.postcode):null;
+  case 'area_ha':return row.area_ha!=null?Number(row.area_ha):null;
+  case 'length_km':return row.length_km!=null?Number(row.length_km):null;
+  case 'nearest_parent':{const np=nearestParent(table,row);return np?(np.name_bn||np.name_en):null;}
+  case 'parent_river':return place('rivers',row.parent_river_id);
+  case 'river':return place('rivers',(row.river_ids||[])[0]);
+  case 'height_m':return row.height_m!=null?Number(row.height_m):null;
+  case 'established_year':return row.established_year!=null?Number(row.established_year):null;
+  case 'station_code':return row.station_code||null;
+  case 'iata':return row.iata||null;
+  case 'source_mouth':return row.source_mouth||null;
+  case 'outfall_mouth':return row.outfall_mouth||null;
+  default:return null;
+ }
+}
+const sortCache=new WeakMap(); // full-table sort order, rows are immutable
+function sortRows(table,rows,q){
+ if(!SORT_KEYS.has(q.sort))return rows;
+ const cacheKey=table+'|'+q.sort+'|'+(q.order==='desc'?'desc':'asc');
+ let byKey=sortCache.get(rows);
+ if(byKey&&byKey.has(cacheKey))return byKey.get(cacheKey);
+ const dir=q.order==='desc'?-1:1;
+ const sorted=rows.map((r,i)=>[r,i,sortValue(table,r,q.sort)]).sort((a,b)=>{
+   const x=a[2],y=b[2];
+   if(x==null&&y==null)return a[1]-b[1];
+   if(x==null)return 1;
+   if(y==null)return -1;
+   const c=(typeof x==='number'&&typeof y==='number')?x-y
+     :collator.compare(String(x),String(y));
+   return c!==0?c*dir:a[1]-b[1];
+ }).map(x=>x[0]);
+ if(!byKey){byKey=new Map();sortCache.set(rows,byKey);}
+ byKey.set(cacheKey,sorted);
+ return sorted;
+}
 function pagination(q,total){
- const perPage=Math.max(1,Math.min(parseInt(q.perPage||q.limit)||100,1000));
+ // 10 per page by default; ?perPage= adjusts it, minimum 5, maximum 100.
+ const rawPer=q.perPage!==undefined?q.perPage:q.limit;
+ const parsedPer=parseInt(rawPer);
+ const perPage=Number.isNaN(parsedPer)?10:Math.max(5,Math.min(parsedPer,100));
  let currentPage,offset;
  if(q.page!==undefined){currentPage=Math.max(1,parseInt(q.page)||1);offset=(currentPage-1)*perPage;}
  else{offset=Math.max(0,parseInt(q.offset)||0);currentPage=Math.floor(offset/perPage)+1;}
- const totalPages=total===0?0:Math.ceil(total/perPage);
- const hasPrevious=currentPage>1&&totalPages>0;
+ const totalPages=Math.max(1,Math.ceil(total/perPage)); // plain153: empty result is page 1 of 1, not 0
+ // Clamp overflow to the last page, like the HTML pager (round 54):
+ // ?page=999999 used to return empty data with currentPage beyond
+ // totalPages and a meta range past the total in the JS UI.
+ if(currentPage>totalPages){currentPage=totalPages;offset=(currentPage-1)*perPage;}
+ const hasPrevious=currentPage>1;
  const hasNext=currentPage<totalPages;
  return {currentPage,perPage,total,totalPages,
    previousPage:hasPrevious?currentPage-1:null,
    nextPage:hasNext?currentPage+1:null,
    hasPrevious,hasNext,offset};
 }
+
+// Derived parent filters (round 23): a row matches division/district/
+// upazila/... through its parent chain, not only a stored field --
+// villages carry union_id only, so ?upazila_id=/?district_id=/
+// ?division_id= resolve village -> union (or special unit) -> upazila
+// -> district -> division. Singular district_id also matches the
+// district_ids arrays of many-to-many tables. Only geographic parent
+// links are followed: river_ids/parent_river_id and junction entity
+// ids are NOT location parents (a port's river flowing through a
+// district does not put the port in that district).
+const CHAIN_LINKS={village_id:'villages',city_area_id:'city-areas',
+ municipality_area_id:'municipality-areas',union_id:'unions',
+ special_unit_id:'special-units',municipality_id:'municipalities',
+ city_corporation_id:'city-corporations',thana_id:'thanas',
+ upazila_id:'upazilas',district_id:'districts',postcode_id:'postcodes',
+ union_ids:'unions',thana_ids:'thanas',municipality_ids:'municipalities'};
+const CHAIN_ENTRIES=Object.entries(CHAIN_LINKS); // hoisted: villages filter scans 90,049 rows
+const PARENT_FILTERS=new Set(['division_id','district_id','upazila_id',
+ 'union_id','thana_id','city_corporation_id','municipality_id',
+ 'village_id','city_area_id','municipality_area_id','special_unit_id']);
+const PLURAL_FIELD={division_id:'division_ids',district_id:'district_ids',
+ upazila_id:'upazila_ids',union_id:'union_ids',thana_id:'thana_ids',
+ municipality_id:'municipality_ids'};
+const parentMatchCache=new WeakMap(); // shared parent rows (one union -> ~20 villages)
+function matchesParent(row,field,value,depth){
+ depth=depth||0;
+ let cacheKey=null,cached=null;
+ if(depth>0){cacheKey=field+'='+value;cached=parentMatchCache.get(row);
+   if(cached&&cached.has(cacheKey))return cached.get(cacheKey);}
+ let result=false;
+ if(row[field]!=null&&String(row[field])===String(value))result=true;
+ else{
+   const plural=PLURAL_FIELD[field]&&row[PLURAL_FIELD[field]];
+   if(Array.isArray(plural)&&plural.map(String).includes(String(value)))result=true;
+   else if(depth<6){
+     for(const [link,table] of CHAIN_ENTRIES){
+       if(link===field||row[link]==null)continue;
+       const ids=Array.isArray(row[link])?row[link]:[row[link]];
+       for(const id of ids){
+         const parent=parents(table)[id];
+         if(parent&&matchesParent(parent,field,value,depth+1)){result=true;break;}
+       }
+       if(result)break;
+     }
+   }
+ }
+ if(cacheKey){if(!cached){cached=new Map();parentMatchCache.set(row,cached);}cached.set(cacheKey,result);}
+ return result;
+}
+
+// Canonical URL redirect (round 39): case, trailing/double slash,
+// underscore slug (data-file name), non-canonical id form (leading
+// zero, +id, id.0, Bengali digits) and merged-away duplicate ids all
+// 301 to the one canonical /<table>/<id> URL instead of 404 or a
+// duplicate 200. MERGED_IDS: duplicate rows deleted in the tourist /
+// mass-grave dedupe rounds, mapped to the keeper row that absorbed
+// them, so old shared/indexed URLs keep working. Ids are never reused.
+const MERGED_IDS={'tourist-places':{255:248,594:376,611:907,680:675,731:762,816:849,868:771,876:681,880:819,884:619,929:907,934:699,975:681,998:667,1027:82,1028:1,1031:25,1033:49,1046:162,1075:131,1076:130,1077:132,1079:205,1082:206,1096:124,1120:1032,1130:332,1131:278,1192:339,1264:433,1270:428,1288:458,1295:467,1312:466,1332:499,1333:506,1345:516,1377:379,1384:830,1428:773,1464:226,1474:1467,1477:1470,1482:226,1496:628,1509:724,1523:700,1527:702,1539:703,1559:738,1567:735,1607:756,1608:281,1642:366,1659:514,1662:354,1668:416,1702:150,1716:110,1740:196,1743:202,1774:568,1785:588,1803:1406,1819:1798,1822:819,1833:829,1868:770,1883:636,1903:631,1907:933,1915:935,1963:532,1968:325,1970:278,1971:278,1979:303,1982:321,2011:490,2017:466,2030:441,2036:439,2039:1423,2056:1029,2070:1722,2082:60,2107:737,2128:639,2140:609,2168:82,2169:80,2175:570},'mass-graves':{377:821,1047:596,1154:627}};
+function canonId(s){
+ try{s=decodeURIComponent(s);}catch(e){return null;}
+ s=s.trim().replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
+ const m=s.match(/^\+?(\d+)(?:\.0+)?$/);
+ return m?m[1].replace(/^0+(?=\d)/,''):null;
+}
+function canonSlug(s){
+ try{s=decodeURIComponent(s);}catch(e){return null;}
+ return s.trim().toLowerCase().replace(/_/g,'-');
+}
+
+const API_SLUGS=new Set([...Object.keys(TABLES),'search','analysis']);
+function canonicalRoute(raw){
+ const segs=raw.split('/').filter(Boolean);
+ if(!segs.length)return '';
+ let slug=canonSlug(segs[0]); if(slug===null)return null;
+ // universitie-* was the live spelling until round 6 fixed it.
+ slug=slug.replace(/^universitie-/,'university-');
+ if(!API_SLUGS.has(slug))return null;
+ if(segs.length===1)return slug;
+ if(segs.length===2&&Object.hasOwn(TABLES,slug)){
+   const id=canonId(segs[1]); if(id===null)return null;
+   const keeper=MERGED_IDS[slug]&&MERGED_IDS[slug][id];
+   return slug+'/'+(keeper||id);
+ }
+ return null;
+}
+function redirect301(req,res,target){
+ res.statusCode=301;
+ res.setHeader('Location',target);
+ res.setHeader('Access-Control-Allow-Origin','*');
+ res.setHeader('Cache-Control','no-store'); // never cache a canonical redirect: a cached self-redirect loops for a day (preview, 2026-12-28)
+ res.setHeader('Content-Type','application/json; charset=utf-8');
+ res.end(req.method==='HEAD'?'':JSON.stringify({redirect:target}));
+}
 module.exports=async(req,res)=>{
  currentReq=req;
  if(req.method==='OPTIONS')return send(res,204,{});
+ if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,{error:'method not allowed'});
+ if((new URL(req.url,'http://x')).searchParams.get('q')?.length>200)return send(res,400,{error:'q too long'});
  const url=new URL(req.url,'http://x');
- let parts=url.pathname.replace(/^\/api\/?/,'').split('/').filter(Boolean);
- if(url.searchParams.get('path'))parts=url.searchParams.get('path').split('/').filter(Boolean);
- const q=Object.fromEntries(url.searchParams);
- if(parts.length===0){
-   return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
-     endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর']),
-     counts:Object.fromEntries(Object.entries(TABLES).map(([k,v])=>[k,load(v.file).length]))});
- }
- if(parts[0]==='search'){
-   const term=norm(q.q);
-   if(!term)return send(res,400,{error:'q parameter required'});
-   const scored=[];
-   for(const [table,cfg] of Object.entries(TABLES)){
-     for(const row of load(cfg.file)){
-       const s=score(row,term);
-       if(s!==null)scored.push({s,table,row});
+ // plain153: duplicate parameters are a 400, never last-one-wins —
+ // ?page=1&page=2 silently served page 2. The Vercel rewrite injects
+ // ?path= exactly once, so a duplicate is always the client's.
+ {const seen=new Set(),dups=[];
+  for(const k of url.searchParams.keys()){if(seen.has(k)&&!dups.includes(k))dups.push(k);seen.add(k);}
+  if(dups.length)return send(res,400,{error:'duplicate parameter',parameters:dups});}
+ // ?path= is the internal rewrite parameter: only honoured on the
+ // function path itself; on a pretty /api/<table> URL it used to
+ // override the endpoint — now stripped by 301 (round 39).
+ const internal=url.pathname==='/api/index';
+ const raw=internal?(url.searchParams.get('path')||'')
+   :url.pathname.replace(/^\/api\/?/,'');
+ let parts=raw.split('/').filter(Boolean);
+ if(req.method==='GET'||req.method==='HEAD'){
+   const canon=canonicalRoute(raw);
+   if(canon!==null){
+     const params=new URLSearchParams(url.searchParams);
+     params.delete('path');
+     // Vercel rewrites inject ?path=<route> into req.url while keeping
+     // the pretty pathname (/api/search?path=search&q=…). That injected
+     // value equals this route, so it is not a user override: stripping
+     // it by 301 looped forever, because the rewrite re-injected it on
+     // the redirected request (preview search loop, 2026-12-28). Only
+     // a path value that differs from the route is an override attempt.
+     const injected=url.searchParams.get('path');
+     let changed=(!internal&&injected!==null
+       &&injected!==raw&&injected!==canon);
+     if(params.has('lang')){
+       if(params.get('lang').toLowerCase()==='en'){
+         if(params.get('lang')!=='en'){params.set('lang','en');changed=true;}
+       }else{params.delete('lang');changed=true;}
+     }
+     const target='/api'+(canon?'/'+canon:'');
+     const current=internal?('/api'+(raw?'/'+raw:'')):url.pathname;
+     if(target!==current||changed){
+       const qs=params.toString();
+       return redirect301(req,res,target+(qs?'?'+qs:''));
      }
    }
-   scored.sort((a,b)=>a.s-b.s||nameLen(a.row)-nameLen(b.row));
+ }
+ const q=Object.fromEntries(url.searchParams);
+ // Unknown parameters must not silently return unfiltered data (round 22):
+ // /api/villages?upazila_id=1 used to return all 90,049 villages.
+ const COMMON=['q','page','perPage','limit','offset','sort','order','id','path','lang'];
+ const COMMON_SEARCH=['q','page','perPage','limit','offset','sort','order','path','lang'];
+ // plain153 API validation: numeric parameters must be integers in
+ // range (Bengali digits accepted, as in ranges/canonical ids).
+ // Before, ?district_id=abc / ?page=-1 / ?perPage=abc silently
+ // returned an empty or clamped list. perPage/limit above 100 still
+ // clamp (documented max); page beyond the end still clamps to the
+ // last page. Internal params (path/id/lang) never leak into the
+ // supported list of an error response.
+ const bnDigits=v=>String(v).replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
+ const validate=(allowed,numericFilters)=>{
+   const bad=Object.keys(q).filter(k=>!allowed.includes(k));
+   if(bad.length){send(res,400,{error:'unknown parameter',parameters:bad,
+     supported:allowed.filter(k=>!['path','id','lang'].includes(k))});return true;}
+   if(q.sort!==undefined&&!SORT_KEYS.has(q.sort)){send(res,400,{error:'unknown sort',sort:q.sort});return true;}
+   if(q.order!==undefined&&!['asc','desc'].includes(q.order)){send(res,400,{error:'unknown order',order:q.order});return true;}
+   if(q.perPage!==undefined&&q.limit!==undefined)
+     {send(res,400,{error:'conflicting parameters',parameters:['perPage','limit']});return true;}
+   if(q.page!==undefined&&q.offset!==undefined)
+     {send(res,400,{error:'conflicting parameters',parameters:['page','offset']});return true;}
+   const intParam=(k,min)=>{
+     if(q[k]===undefined)return null;
+     const v=bnDigits(q[k].trim());
+     if(!/^\d+$/.test(v)||Number(v)<min||v.length>12)
+       {send(res,400,{error:'invalid numeric parameter',parameter:k,value:q[k]});return true;}
+     q[k]=String(Number(v));return null;};
+   for(const [k,min] of [['page',1],['perPage',1],['limit',1],['offset',0],['id',1]]){
+     const r=intParam(k,min);if(r)return r;}
+   for(const f of numericFilters||[]){
+     if(q[f]===undefined)continue;
+     const v=bnDigits(q[f].trim());
+     const ok=f==='postcode'?/^\d{4}$/.test(v):/^[1-9]\d*$/.test(v);
+     if(!ok){send(res,400,{error:'invalid numeric filter value',parameter:f,value:q[f]});return true;}
+     q[f]=f==='postcode'?v:String(Number(v));}
+   return null;
+ };
+ if(parts.length===0){
+   const badRoot=validate(['path','lang']);if(badRoot)return badRoot;
+   return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
+     endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
+     pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100},
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2248,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181}});
+ }
+
+ if(parts[0]==='analysis'){
+   if(parts.length>1)return send(res,404,{error:'not found'});
+   const bad=validate(['path','lang']);if(bad)return bad;
+   const T=totals();
+   const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
+     villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),
+     thanas=load('thanas'),postcodes=load('postcodes'),postOffices=load('post_offices');
+   // Newer datasets: many-to-many rows counted in each district/division
+   // they span (same basis as the /analysis page note).
+   const nature={rivers:load('rivers'),haors:load('haors'),bils:load('bils'),
+     islands:load('islands'),chars:load('chars'),hills:load('hills'),
+     waterfalls:load('waterfalls'),forests:load('forests')};
+   const services={railway_stations:load('railway_stations'),airports:load('airports'),
+     ports:load('ports'),universities:load('universities')};
+   const distDiv={},upaDist={},unionUpa={},specUpa={};
+   for(const d of dists)distDiv[d.id]=d.division_id;
+   for(const u of upas)upaDist[u.id]=u.district_id;
+   for(const u of unions)unionUpa[u.id]=u.upazila_id;
+   for(const u of load('special_units'))specUpa[u.id]=u.upazila_id;
+   const villageUpa=v=>unionUpa[v.union_id]||specUpa[v.special_unit_id];
+   const count=(rows,fn)=>{const c={};for(const r of rows){const k=fn(r);if(k!=null)c[k]=(c[k]||0)+1;}return c;};
+   const stats=(level)=>{
+     const K=level==='divisions'
+       ?{district:d=>d.division_id,upazila:u=>distDiv[u.district_id],union:u=>distDiv[upaDist[u.upazila_id]],
+         village:v=>distDiv[upaDist[villageUpa(v)]],tourist:t=>t.division_id,grave:g=>g.division_id,
+         thana:t=>distDiv[t.district_id],postcode:t=>distDiv[t.district_id]}
+       :{district:d=>d.id,upazila:u=>u.district_id,union:u=>upaDist[u.upazila_id],
+         village:v=>upaDist[villageUpa(v)],tourist:t=>t.district_id,grave:g=>g.district_id,
+         thana:t=>t.district_id,postcode:t=>t.district_id};
+     const n={districts:count(dists,K.district),upazilas:count(upas,K.upazila),unions:count(unions,K.union),
+       villages:count(villages,K.village),tourist_places:count(tourist,K.tourist),
+       mass_graves:count(graves,K.grave),thanas:count(thanas,K.thana),postcodes:count(postcodes,K.postcode),
+       post_offices:count(postOffices,r=>level==='divisions'?r.division_id:r.district_id)};
+     const idField=level==='divisions'?'division_ids':'district_ids';
+     const countIds=rows=>{const c={};for(const r of rows)for(const k of new Set(r[idField]||[]))c[k]=(c[k]||0)+1;return c;};
+     for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
+     for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
+     const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
+       const pop=t.population_total||0,hh=t.households_total||0;
+       return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
+         population_male:t.population_male_total||0,population_female:t.population_female_total||0,
+         districts:n.districts[d.id]||0,upazilas:n.upazilas[d.id]||0,unions:n.unions[d.id]||0,
+         villages:n.villages[d.id]||0,mass_graves:n.mass_graves[d.id]||0,thanas:n.thanas[d.id]||0,
+         postcodes:n.postcodes[d.id]||0,tourist_places:n.tourist_places[d.id]||0,
+         rivers:n.rivers[d.id]||0,haors:n.haors[d.id]||0,bils:n.bils[d.id]||0,
+         islands:n.islands[d.id]||0,chars:n.chars[d.id]||0,hills:n.hills[d.id]||0,
+         waterfalls:n.waterfalls[d.id]||0,forests:n.forests[d.id]||0,
+         railway_stations:n.railway_stations[d.id]||0,airports:n.airports[d.id]||0,
+         ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
+         post_offices:n.post_offices[d.id]||0,
+         mass_graves_share_percent:graves.length?round((n.mass_graves[d.id]||0)/graves.length*100,2):null,
+         post_offices_per_lakh:pop?round((n.post_offices[d.id]||0)/pop*100000,2):null,
+         avg_household_size:hh?round(pop/hh,2):null,
+         females_per_100_males:t.population_male_total?round(t.population_female_total/t.population_male_total*100,1):null,
+         villages_per_union:n.unions[d.id]?round((n.villages[d.id]||0)/n.unions[d.id],1):null};});
+     const total=rows.reduce((a,r)=>a+r.population,0);
+     for(const r of rows)r.population_share_percent=total?round(r.population/total*100,2):0;
+     return rows.sort((a,b)=>b.population-a.population);
+   };
+   // Intl rounding to match the /analysis page (toFixed rounds 17.15 down
+   // to 17.1 from binary float; page showed 17.2 for Madaripur, round 28).
+   const round=(v,d)=>Number(new Intl.NumberFormat('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}).format(v));
+   const names={},nameDistricts={};
+   for(const v of villages){const name=(v.name_bn||'').trim();if(!name)continue;
+     names[name]=(names[name]||0)+1;
+     (nameDistricts[name]=nameDistricts[name]||new Set()).add(upaDist[villageUpa(v)]);}
+   const common_village_names=Object.entries(names).sort((a,b)=>b[1]-a[1]).slice(0,20)
+     .map(([name,count])=>({name_bn:name,villages:count,districts:nameDistricts[name].size}));
+   const decades={};
+   const addDecade=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
+     const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{decade:d,districts:0,upazilas:0})[key]++;}};
+   // Unions omitted: villages/unions carry no formed_year field.
+   addDecade(dists,'districts');addDecade(upas,'upazilas');
+   return send(res,200,{data:{divisions:stats('divisions'),districts:stats('districts'),
+     common_village_names,formed_by_decade:Object.values(decades).sort((a,b)=>a.decade-b.decade)}});
+ }
+ if(parts[0]==='search'){
+   if(parts.length>1)return send(res,404,{error:'not found'});
+   const bad=validate(COMMON_SEARCH);if(bad)return bad;
+   const term=norm(q.q);
+   if(!term)return send(res,400,{error:'q parameter required'});
+   const ft=foldTerm(term);
+   // Junction rows are not in the index (no name; parent-name matching
+   // pulled them into results, round 9).
+   const scored=searchAll(term,ft);
+   scored.sort((a,b)=>boostScore(a.s,a.table,term)-boostScore(b.s,b.table,term)||tableRank(a.table)-tableRank(b.table)||a.len-b.len);
+   if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
+     const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
+     for(const [t,xs] of Object.entries(byTable)){
+       const sorted=sortRows(t,xs.map(x=>x.row),q);
+       const pos=new Map(sorted.map((r,i)=>[r.id,i]));
+       xs.sort((a,b)=>pos.get(a.row.id)-pos.get(b.row.id));
+     }
+     const seen=[];for(const x of scored)if(!seen.includes(x.table))seen.push(x.table);
+     scored.length=0;for(const t of seen)scored.push(...byTable[t]);
+   }
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
    const page=pagination(q,scored.length);
-   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...x.row}));
+   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...enrich(x.table,x.row)}));
    return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
  }
- const cfg=TABLES[parts[0]];
+ const cfg=Object.hasOwn(TABLES,parts[0])?TABLES[parts[0]]:null;
  if(!cfg)return send(res,404,{error:'unknown endpoint',endpoints:Object.keys(TABLES)});
+ if(parts.length>2)return send(res,404,{error:'not found'});
+ {const bad=validate([...COMMON,...cfg.filters,...rangeParams(parts[0])],
+    cfg.filters.filter(f=>/_ids?$/.test(f)||f==='postcode'));if(bad)return bad;
+  for(const f of cfg.filters)if(q[f]==='')return send(res,400,{error:'empty filter value',parameter:f});
+  const badRange=validateRanges(parts[0],q);if(badRange)return send(res,400,badRange);}
  const rows=load(cfg.file);
  const id=parts[1]||q.id;
+ // A filter beside an id was silently ignored (round 24): the row came
+ // back whether or not it matched. Reject instead of misleading.
+ if(id&&[...cfg.filters,...rangeParams(parts[0])].some(f=>q[f]!==undefined))
+   return send(res,400,{error:'filter not supported with id',parameters:[...cfg.filters,...rangeParams(parts[0])].filter(f=>q[f]!==undefined)});
  if(id){
    const row=rows.find(r=>String(r.id)===String(id));
    if(!row)return send(res,404,{error:'not found',id});
-   return send(res,200,{data:row});
+   return send(res,200,{data:enrich(parts[0],row,true)});
  }
  let filtered=rows;
  for(const f of cfg.filters){
-   if(q[f]!==undefined)filtered=filtered.filter(r=>String(r[f])===String(q[f]));
+   if(q[f]===undefined)continue;
+   // Round 61: type/status filter params on every table that carries
+   // the field (only ports/post-offices had one; universities?type=
+   // public was 400, UI ?status= silently showed the unfiltered list).
+   // Category filters match like category search (round 60): exact
+   // BN/EN label, raw enum or short alias, case/spelling folded --
+   // never substring (সরকারি must not pull in বেসরকারি). This also
+   // fixes ports?type=সমুদ্রবন্দর (was 0) and post-offices?type=edbo.
+   if(CATEGORY_FIELDS.has(f)){
+     const term=norm(q[f]),ft=foldTerm(term);
+     filtered=filtered.filter(r=>{const v=categoryVals(r,f);
+       return v.split('\n').includes(term)
+         ||(ft&&v.split('\n').map(foldBn).includes(ft));});
+   }else filtered=filtered.filter(r=>PARENT_FILTERS.has(f)?matchesParent(r,f,q[f])
+     :Array.isArray(r[f])?r[f].map(String).includes(String(q[f])):String(r[f])===String(q[f]));
  }
- if(q.q){
-   const term=norm(q.q);
-   filtered=filtered.map(r=>({s:score(r,term),r})).filter(x=>x.s!==null)
-     .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
+ filtered=applyRanges(parts[0],filtered,q);
+ if(q.q&&norm(q.q)){
+   const term=norm(q.q),ft=foldTerm(term);
+   const generic=GENERIC_TABLE[foldBn(term)];
+   const tokens=queryTokens(term);
+   if(generic===parts[0]&&generic!=='villages'){
+     // Generic word for this very table: every (otherwise filtered)
+     // row belongs, even when its name lacks the generic word.
+   }else if(tokens.length>=2){
+     const candIds=multiCandidateIds(parts[0],tokens);
+     if(candIds)filtered=filtered.filter(r=>candIds.has(r.id));
+     filtered=filtered.map(r=>({s:matchScoreMulti(parts[0],r,tokens),r}))
+       .filter(x=>x.s!==null)
+       .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
+   }else{
+     const candIds=/[\p{L}\p{N}]/u.test(term)?candidateIdSet(parts[0],term,ft):new Set();
+     const alias=parts[0]==='rivers'?RIVER_ALIAS[term]:null;
+     // Alias rivers are not index candidates for the Latin term, so
+     // score the pre-q filtered set for them, not the candidate subset.
+     const pool=alias?filtered:(candIds?filtered.filter(r=>candIds.has(r.id)):filtered);
+     filtered=pool.map(r=>{let sc=candIds&&!candIds.has(r.id)?null:score(r,term,ft,parts[0]);
+         if(sc===null&&alias&&(r.name_bn||'').includes(alias))sc=r.name_bn===alias?0:1;
+         return {s:sc,r};}).filter(x=>x.s!==null)
+       .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
+   }
  }
+ filtered=sortRows(parts[0],filtered,q);
  const page=pagination(q,filtered.length);
- const data=filtered.slice(page.offset,page.offset+page.perPage);
+ const data=filtered.slice(page.offset,page.offset+page.perPage).map(r=>enrich(parts[0],r));
  return send(res,200,{data,pagination:page});
 };
+// For api-server/scripts/build-search-index.js only (not HTTP).
+module.exports._load=load;
+module.exports._TABLES=TABLES;
+module.exports._searchEntry=searchEntry;
