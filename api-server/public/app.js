@@ -238,6 +238,20 @@ const typeLabel = r => (lang === "bn"
   : (Array.isArray(r.type) ? r.type.map(x => TYPE_EN[x] || x.replace(/_/g, " ")).join(", ")
      : r.type ? (TYPE_EN[r.type] || r.type.replace(/_/g, " "))
      : ({"মেট্রোপলিটন থানা":"Metropolitan thana","নন-মেট্রোপলিটন থানা":"Non-metropolitan thana"}[r.type_bn] || null))) || null;
+// River mouth text links to search for that name (server links the
+// exact-unique river detail directly; JS rows carry no river index).
+const mouthCell = v => v && v !== "—"
+  ? `<a href="/search?q=${encodeURIComponent(v)}#results">${esc(v)}</a>` : "—";
+const FILTERABLE = {"special-units":["type"],"mass-graves":["type"],thanas:["type_bn"],
+  "post-offices":["type"],chars:["type"],forests:["type"],"railway-stations":["type"],
+  airports:["type"],ports:["type","status"],islands:["status"],"health-facilities":["type"],
+  "medical-colleges":["type"],"gas-fields":["status"],"export-processing-zones":["type","status"],
+  universities:["type"]};
+const filterCell = (table, field, value, label) => {
+  if (value == null || label == null) return null;
+  if (!(FILTERABLE[table] || []).includes(field)) return esc(label);
+  return `<a href="/${table}?${field}=${encodeURIComponent(value)}#table-main">${esc(label)}</a>`;
+};
 const textCell = v => { if (Array.isArray(v)) v = v.join(", ");
   if (typeof v === "boolean") v = v ? (lang === "bn" ? "হ্যাঁ" : "Yes") : (lang === "bn" ? "না" : "No");
   if (v && typeof v === "object") v = Object.values(v).filter(x => x != null && typeof x !== "object").join(" · ");
@@ -289,7 +303,7 @@ const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigi
 const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en), "upazila"];
 const districtCol = ["district", r => parentCell("districts", "districts", r.district_id), "district"];
 const divisionCol = ["division", r => parentCell("divisions", "divisions", r.division_id), "division"];
-const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza), "mauza"];
+const mauzaCol = ["mauza", r => (r.mauza_en || r.mouza) ? `<a href="/search?q=${encodeURIComponent(String(r.mauza_en || r.mouza).replace(/\*$/, ""))}#results">${esc(r.mauza_en || r.mouza)}</a>` : null, "mauza"];
 const wardCol = ["ward", r => textCell(r.ward), "ward"];
 const typeCol = ["type", r => textCell(typeLabel(r)), "type"];
 const STATUS_BN = {proposed:"প্রস্তাবিত", closed:"বন্ধ", suspended:"স্থগিত", vanished:"হারিয়ে গেছে (নিমজ্জিত)", existing:"বিদ্যমান", declared:"ঘোষিত", operational:"চালু", operational_bot:"চালু (BOT)", declared_not_operational:"ঘোষিত, চালু হয়নি", declared_awaiting_activation:"ঘোষিত, চালুর অপেক্ষায়", declared_reconstruction:"ঘোষিত (পুনর্গঠনাধীন)", declared_closed_awaiting_reopening:"ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়", under_construction:"নির্মাণাধীন", producing:"উৎপাদন চলছে", postponed:"স্থগিত", not_started:"শুরু হয়নি", operating:"চালু", under_development:"উন্নয়নাধীন", planned:"প্রস্তাবিত"};
@@ -310,14 +324,14 @@ const TABLE_COLS = {
     ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en), "municipality"]],
   "special-units": [upazilaCol, districtCol, typeCol],
   "mass-graves": [districtCol, typeCol],
-  postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
+  postcodes: [["postcode", r => r.postcode ? `<a href="${detailPath("postcodes", r.id, r.name_en)}">${esc(r.postcode)}</a>` : null, "postcode"], upazilaCol, districtCol],
   thanas: [districtCol, typeCol],
-  "post-offices": [["postcode", r => textCell(r.postcode), "postcode"], typeCol,
-    ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
+  "post-offices": [["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol,
+    ["postcode", r => r.postcode_id && r.postcode ? `<a href="${detailPath("postcodes", r.postcode_id, null)}">${esc(r.postcode)}</a>` : textCell(r.postcode), "postcode"], typeCol],
   "tourist-places": [districtCol],
   rivers: [["parentRiver", r => namedCell("rivers", r.parent_river_id, r.parent_river_bn, r.parent_river_en), "parent_river"],
     ["flowingUpazilas", r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"],
-    ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
+    ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => mouthCell(r.source_mouth), "source_mouth"], ["outfallMouth", r => mouthCell(r.outfall_mouth), "outfall_mouth"]],
   haors: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
   bils: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
   islands: [junctionUpazilaCol("upazila"), junctionDistrictCol, statusCol],
@@ -357,7 +371,13 @@ function cardHTML(table, r, clickableLabel) {
     + (NO_POP.has(table) ? ""
       : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
         + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
-    + cols.map(([, fn, key]) => `<td${NUM_COLS.has(key) ? ' class="num"' : ""}>${fn(r) || "—"}</td>`).join("")
+    + cols.map(([, fn, key]) => { let cell = fn(r);
+        if (key === "type" && cell && cell !== "—" && !cell.includes("<a "))
+          cell = Array.isArray(r.type) ? r.type.map(x => filterCell(table, "type", x, typeLabel({type: x}))).join(", ")
+            : filterCell(table, r.type ? "type" : "type_bn", r.type || r.type_bn, cell);
+        if (key === "status" && cell && cell !== "—" && !cell.includes("<a ") && r.status)
+          cell = filterCell(table, "status", r.status, cell);
+        return `<td${NUM_COLS.has(key) ? ' class="num"' : ""}>${cell || "—"}</td>`; }).join("")
     + `</tr>`;
 }
 // Place names mentioned inside info (card parent, titles, map note) open

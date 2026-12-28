@@ -347,6 +347,7 @@ function parents(table,row){
    else if(r.municipality_area_id&&cur.table!=='municipality-areas'&&!seen.has('municipality-areas:'+r.municipality_area_id))next=['municipality-areas',byId('municipality-areas',r.municipality_area_id)];
    else if(r.city_area_id&&cur.table!=='city-areas')next=['city-areas',byId('city-areas',r.city_area_id)];
    else if(r.union_id&&cur.table!=='unions'&&!seen.has('unions:'+r.union_id))next=['unions',byId('unions',r.union_id)];
+   else if(r.special_unit_id&&cur.table!=='special-units'&&!seen.has('special-units:'+r.special_unit_id))next=['special-units',byId('special-units',r.special_unit_id)];
    else if(row.thana_id&&cur.table!=='thanas'&&!seen.has('thanas:'+row.thana_id)&&(cur.table==='unions'||cur.table===table))next=['thanas',byId('thanas',row.thana_id)];
    else if(r.city_corporation_id&&cur.table!=='city-corporations')next=['city-corporations',byId('city-corporations',r.city_corporation_id)];
    else if(r.municipality_id&&cur.table!=='municipalities')next=['municipalities',byId('municipalities',r.municipality_id)];
@@ -595,7 +596,8 @@ function areaStats(level){
    waterfalls:load('waterfalls'),forests:load('forests')};
  const services={railway:load('railway_stations'),airports:load('airports'),
    ports:load('ports'),universities:load('universities')};
- const distDiv={},upaDist={},unionUpa={},specUpa={};
+ const distDiv={},upaDist={},unionUpa={},specUpa={},ccDist={};
+ for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
  for(const d of dists)distDiv[d.id]=d.division_id;
  for(const u of upas)upaDist[u.id]=u.district_id;
  for(const u of unions)unionUpa[u.id]=u.upazila_id;
@@ -619,6 +621,21 @@ function areaStats(level){
  const countIds=rows=>{const c={};for(const r of rows)for(const k of new Set(r[idField]||[]))c[k]=(c[k]||0)+1;return c;};
  for(const [k,rows] of Object.entries(nature))n[k]=countIds(rows);
  for(const [k,rows] of Object.entries(services))n[k]=countIds(rows);
+ // Newer single-parent tables (clickable audit 2026-12-28): placeCols
+ // listed them but areaStats never counted them — analysis showed 0.
+ // District/division derive from the smallest parent, same as lists.
+ const thanaDist={};for(const t of load('thanas'))thanaDist[t.id]=t.district_id;
+ const muniDist={};for(const m of load('municipalities'))muniDist[m.id]=upaDist[m.upazila_id];
+ const districtOf=r=>r.district_id||(r.upazila_id&&upaDist[r.upazila_id])
+   ||(r.union_id&&upaDist[unionUpa[r.union_id]])||(r.thana_id&&thanaDist[r.thana_id])
+   ||(r.municipality_id&&muniDist[r.municipality_id])
+   ||(r.city_corporation_id&&ccDist[r.city_corporation_id])||null;
+ const newer={'health-facilities':load('health_facilities'),'medical-colleges':load('medical_colleges'),
+   'gas-fields':load('gas_fields'),'gi-products':load('gi_products'),
+   'export-processing-zones':load('export_processing_zones'),'weather-stations':load('weather_stations')};
+ for(const [k,rows] of Object.entries(newer))
+   n[k]=count(rows,r=>{const d=districtOf(r);
+     return level==='division'?(d?distDiv[d]:r.division_id||null):d;});
  const rows=level==='division'?divs:dists;
  const table=level==='division'?'divisions':'districts';
  return rows.map(d=>{const t=rowTotals(table,d)||{};
@@ -633,6 +650,9 @@ function areaStats(level){
      railway:n.railway[d.id]||0,airports:n.airports[d.id]||0,
      ports:n.ports[d.id]||0,universities:n.universities[d.id]||0,
      postOffices:n.postOffices[d.id]||0,
+     'health-facilities':n['health-facilities'][d.id]||0,'medical-colleges':n['medical-colleges'][d.id]||0,
+     'gas-fields':n['gas-fields'][d.id]||0,'gi-products':n['gi-products'][d.id]||0,
+     'export-processing-zones':n['export-processing-zones'][d.id]||0,'weather-stations':n['weather-stations'][d.id]||0,
      gravesShare:graves.length?(n.graves[d.id]||0)/graves.length*100:0,
      postOfficesPerLakh:pop?(n.postOffices[d.id]||0)/pop*100000:0,
      avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
@@ -654,8 +674,19 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
  const head='<tr><th scope="col" class="num">#</th><th scope="col">'+L('নাম','Name')+'</th>'+cols.map(([k,bn,en])=>{
    const active=k===sortKey;
    return `<th scope="col" class="num"${active?' aria-sort="descending"':''}><a class="sort-link${active?' active':''}" href="/analysis?${param}=${k}${keep}${isEn()?'&lang=en':''}#${anchor}" title="${L('বড় থেকে ছোট সাজান','Sort descending')}">${esc(isEn()?en:bn)}<span aria-hidden="true">${active?' ↓':' ↕'}</span></a></th>`;}).join('')+'</tr>';
+ // Count cells link to that list filtered by this division/district
+ // (clickable audit 2026-12-28); derived ratios stay plain numbers.
+ const COUNT_TABLE={districts:'districts',upazilas:'upazilas',unions:'unions',villages:'villages',
+   graves:'mass-graves',thanas:'thanas',postcodes:'postcodes',tourist:'tourist-places',
+   rivers:'rivers',haors:'haors',bils:'bils',islands:'islands',chars:'chars',hills:'hills',
+   waterfalls:'waterfalls',forests:'forests',railway:'railway-stations',airports:'airports',
+   ports:'ports',universities:'universities','health-facilities':'health-facilities',
+   'medical-colleges':'medical-colleges','gas-fields':'gas-fields','gi-products':'gi-products',
+   'export-processing-zones':'export-processing-zones','weather-stations':'weather-stations',
+   postOffices:'post-offices'};
  const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
-   +cols.map(([k])=>`<td class="num">${fmt(k,r[k]||0)}</td>`).join('')+'</tr>').join('');
+   +cols.map(([k])=>{const t=COUNT_TABLE[k],v=r[k]||0;
+     return `<td class="num">${t&&v?`<a href="/${t}?${linkTable==='divisions'?'division_id':'district_id'}=${r.d.id}${isEn()?'&lang=en':''}#table-main">${fmt(k,v)}</a>`:fmt(k,v)}</td>`;}).join('')+'</tr>').join('');
  return sectionHead(`<h3>${heading}</h3>`,anchor)+`<div class="table-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function extremesHtml(){
@@ -729,7 +760,10 @@ function formedDecadeHtml(){
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
  return sectionHead(`<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`,'analysis-formed-decades')
   +`<div class="table-wrap" id="analysis-formed-decades" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
-  +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td><td class="num">${bnNum(decades[d].districts||0)}</td><td class="num">${bnNum(decades[d].upazilas||0)}</td></tr>`).join('')
+  +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td>`
+   +['districts','upazilas'].map(k=>{const v=decades[d][k]||0;
+     return `<td class="num">${v?`<a href="/${k}?min_formed_year=${d}&max_formed_year=${d+9}${isEn()?'&lang=en':''}#table-main">${bnNum(v)}</a>`:bnNum(v)}</td>`;}).join('')
+   +'</tr>').join('')
   +'</tbody></table></div>';
 }
 const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ দ্রষ্টব্য:','Note:')}</strong> ${L('এই তথ্যগুলো আমাদের ডাটাবেজে থাকা তথ্য অনুযায়ী হিসাব করা।','These figures are calculated from the data in our database.')}</p>`;
@@ -815,20 +849,20 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  const typeBn={mass_grave:'গণকবর',boddhobhumi:'বধ্যভূমি',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached:'বিচ্ছিন্ন চর',attached:'সংলগ্ন চর',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',killing_field:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',railway_station:'রেলস্টেশন',public:'সরকারি',armed_forces:'সশস্ত্র বাহিনী',private:'বেসরকারি',international:'আন্তর্জাতিক',cbhe:'সিবিএইচই',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',planned:'প্রস্তাবিত',epz:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',economic_zone:'অর্থনৈতিক অঞ্চল'};
  const typeEn={international:'International',domestic:'Domestic',public:'Public',armed_forces:'Armed Forces',private:'Private',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',torture_centre:'Torture centre',genocide_site:'Genocide site',boddhobhumi:'Killing field',forest:'Forest',detached:'Detached char',attached:'Attached char',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned'};
  const typeTxt=t=>isEn()?(typeEn[t]||String(t).replace(/_/g,' ')):(typeBn[t]||t);
- if(Array.isArray(row.type))add('ধরন',row.type.map(typeTxt).join(', '));
- else if(row.type)add('ধরন',typeTxt(row.type));
- if(row.type_bn&&!row.type)add('ধরন',isEn()?({'মেট্রোপলিটন থানা':'Metropolitan thana','নন-মেট্রোপলিটন থানা':'Non-metropolitan thana'}[row.type_bn]||row.type_bn):row.type_bn);
- else if(!isEn()&&row.type_bn&&row.type_bn!==typeTxt(row.type))add('ধরন',row.type_bn);
+ if(Array.isArray(row.type))addHtml('ধরন',row.type.map(t=>filterCell(table,'type',t,typeTxt(t))).join(', '));
+ else if(row.type)addHtml('ধরন',filterCell(table,'type',row.type,typeTxt(row.type)));
+ if(row.type_bn&&!row.type)addHtml('ধরন',filterCell(table,'type_bn',row.type_bn,isEn()?({'মেট্রোপলিটন থানা':'Metropolitan thana','নন-মেট্রোপলিটন থানা':'Non-metropolitan thana'}[row.type_bn]||row.type_bn):row.type_bn));
+ else if(!isEn()&&row.type_bn&&row.type_bn!==typeTxt(row.type))addHtml('ধরন',filterCell(table,'type_bn',row.type_bn,row.type_bn));
  if(row.area_ha!=null)add('আয়তন',isEn()?bnNum(row.area_ha)+' hectares':bnNum(row.area_ha)+' হেক্টর');
  if(row.established_year)add('প্রতিষ্ঠিত',isEn()?String(row.established_year):bnYear(row.established_year)+' সালে');
  if(row.height_m!=null)add('উচ্চতা',isEn()?bnNum(row.height_m)+' m':bnNum(row.height_m)+' মিটার');
  if(row.length_km!=null)add('দৈর্ঘ্য',isEn()?bnNum(row.length_km)+' km':bnNum(row.length_km)+' কিলোমিটার');
- if(row.source_mouth)add('উৎস মুখ',row.source_mouth);
- if(row.outfall_mouth)add('পতিত মুখ',row.outfall_mouth);
+ if(row.source_mouth)addHtml('উৎস মুখ',mouthCell(row.source_mouth,row.id));
+ if(row.outfall_mouth)addHtml('পতিত মুখ',mouthCell(row.outfall_mouth,row.id));
  if(row.local_name)add('স্থানীয় নাম',row.local_name);
  if(table==='rivers'&&row.parent_river_id)addHtml('মূল নদী',placeCell('rivers',row.parent_river_id));
  const STATUS_TXT={vanished:L('হারিয়ে গেছে (নিমজ্জিত)','Vanished (submerged)'),proposed:L('প্রস্তাবিত','Proposed'),closed:L('বন্ধ','Closed'),suspended:L('স্থগিত','Suspended'),declared:L('ঘোষিত','Declared'),operational:L('চালু','Operational'),operational_bot:L('চালু (BOT)','Operational (BOT)'),declared_not_operational:L('ঘোষিত, চালু হয়নি','Declared, not operational'),declared_awaiting_activation:L('ঘোষিত, চালুর অপেক্ষায়','Declared, awaiting activation'),declared_reconstruction:L('ঘোষিত (পুনর্গঠনাধীন)','Declared (under reconstruction)'),declared_closed_awaiting_reopening:L('ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়','Declared, closed — awaiting reopening'),under_construction:L('নির্মাণাধীন','Under construction'),operating:L('চালু','Operating'),under_development:L('উন্নয়নাধীন','Under development'),planned:L('প্রস্তাবিত','Planned'),producing:L('উৎপাদন চলছে','Producing'),postponed:L('স্থগিত','Postponed'),not_started:L('শুরু হয়নি','Not started')};
- if(row.status&&row.status!=='existing'&&!row.status_bn)add('অবস্থা',STATUS_TXT[row.status]||String(row.status).replace(/_/g,' '));
+ if(row.status&&row.status!=='existing'&&!row.status_bn)addHtml('অবস্থা',filterCell(table,'status',row.status,STATUS_TXT[row.status]||String(row.status).replace(/_/g,' ')));
  // Plain-language meaning of status terms (Jumman, 2026-12-26: what does
  // চালু (BOT) / ঘোষিত mean?). Plain 'declared' river ports are gazette-
  // declared and may operate, so only declared_not_operational says
@@ -875,7 +909,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  add('ওয়ার্ড',row.ward);add('ওয়ার্ড কোড',row.ward_code);
  if(table==='city-areas'&&cityThanaId(row))addHtml('থানা',cityThanaCell(row));
  else add('থানা',isEn()?(row.thana_en||row.thana_bn):(row.thana_bn||row.thana_en));add('থানা কোড',row.thana_code);
- add('মৌজা',row.mauza_en||row.mouza);add('মৌজা কোড',row.mauza_code);
+ addHtml('মৌজা',mauzaCell(row.mauza_en||row.mouza));add('মৌজা কোড',row.mauza_code);
  add('গ্রাম কোড',row.village_code);
  add('BBS কোড',row.bbs_code);
  if(row.subdomain)addHtml('ওয়েবসাইট',`<a href="https://${esc(row.subdomain)}" target="_blank" rel="noopener">${esc(row.subdomain)}</a>`);
@@ -889,7 +923,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  if(table==='gi-products'){if(row.registration_no!=null)add('নিবন্ধন নং',bnNum(row.registration_no));if(row.application_year)add('আবেদন',isEn()?String(row.application_year):bnYear(row.application_year)+' সালে');if(row.certificate_year)add('সনদ',isEn()?String(row.certificate_year):bnYear(row.certificate_year)+' সালে');}
  if(table==='export-processing-zones'){if(row.area_acres!=null)add('আয়তন',bnNum(row.area_acres)+' '+L('একর','acres'));}
  if(table==='weather-stations'){if(row.altitude_m!=null)add('উচ্চতা (সমুদ্রপৃষ্ঠ)',bnNum(row.altitude_m)+' '+L('মিটার','m'));if(row.wmo_id)add('WMO কোড',String(row.wmo_id));}
- if(table==='health-facilities'){add('কোড',row.code);if(row.beds!=null)add('শয্যা',bnNum(row.beds));add('সংস্থা',row.agency);add('সরকারি',row.is_private==null?null:(row.is_private?L('না','No'):L('হ্যাঁ','Yes')));}
+ if(table==='health-facilities'){add('কোড',row.code);if(row.beds!=null)add('শয্যা',bnNum(row.beds));addHtml('সংস্থা',filterCell(table,'agency',row.agency,row.agency));add('সরকারি',row.is_private==null?null:(row.is_private?L('না','No'):L('হ্যাঁ','Yes')));}
  if(row.train_count!=null)add('ট্রেন চলাচল',isEn()?bnNum(row.train_count)+' trains':bnNum(row.train_count)+'টি ট্রেন');
  const stnHtml=v=>{if(!v)return null;const id=typeof v==='object'?v.station_id:null;
    const st=id!=null?byId('railway-stations',id):null;
@@ -923,10 +957,10 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  if(row.authority)add('কর্তৃপক্ষ',isEn()?row.authority:(AUTHORITY_BN[row.authority]||row.authority));
  if(Array.isArray(row.river_ids)&&row.river_ids.length){const rs=load('rivers');addHtml('নদী',row.river_ids.map(id=>{const x=rs.find(y=>y.id===id);return x?`<a href="${detailPath('rivers',x)}${langQ()}">${esc(isEn()?(x.name_en||x.name_bn):(x.name_bn||x.name_en))}</a>`:''}).filter(Boolean).join(', '));}
  const STATUS_BN_EN={'সক্রিয়':'Active','চালু':'Operational','সচল':'Active','নিস্ক্রিয়':'Inactive','পুনঃনির্মানধীন':'Under reconstruction','পুনঃনির্মাণ':'Under reconstruction','আন্তঃনগর চালু নাই':'No intercity service','কার্যকর':'Operational','চলমান':'Operational','সক্রিয় নয়':'Not active','নির্মাণাধীন':'Under construction','খোলা':'Open','তৃতীয় শ্রেণি':'Third class','সাময়িক বন্ধ':'Temporarily closed','শুরু হতে যাচ্ছে':'About to start','বন্ধ':'Closed','টার্মিনাল':'Terminal','ফ্ল্যাগ স্টেশন':'Flag station'};
- if(row.status_bn)add('অবস্থা',isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):({'নিস্ক্রিয়':'নিষ্ক্রিয়','পুনঃনির্মানধীন':'পুনর্নির্মাণাধীন','পুনঃনির্মাণ':'পুনর্নির্মাণ','আন্তঃনগর চালু নাই':'আন্তঃনগর চালু নেই'}[row.status_bn]||row.status_bn));
+ if(row.status_bn)addHtml('অবস্থা',filterCell(table,'status_bn',row.status_bn,isEn()?(STATUS_BN_EN[row.status_bn]||row.status_bn):({'নিস্ক্রিয়':'নিষ্ক্রিয়','পুনঃনির্মানধীন':'পুনর্নির্মাণাধীন','পুনঃনির্মাণ':'পুনর্নির্মাণ','আন্তঃনগর চালু নাই':'আন্তঃনগর চালু নেই'}[row.status_bn]||row.status_bn)));
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
- if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,isEn()?bnNum(count):bnNum(count)+'টি']);
+ if(extraCounts)for(const [label,count] of extraCounts)if(count!=null)items.push([label,typeof count==='string'?count:(isEn()?bnNum(count):bnNum(count)+'টি')]);
  let html='';
  if(items.length)html+=sectionHead(sentenceHtml||'','detail-facts','detail')+'<div class="table-wrap" id="detail-facts" tabindex="0"><table class="data-table facts-table"><tbody>'+items.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${v}</td></tr>`).join('')+'</tbody></table></div>';
  if(!items.length&&sentenceHtml)html=sentenceHtml+html;
@@ -1079,24 +1113,54 @@ const typeLabel=row=>isEn()
 const placeCell=(table,id)=>{const r=byId(table,id);
  return r?`<a href="${detailPath(table,r)}${langQ()}">${esc(nm(r))}</a>`:null;};
 const textCell=v=>v?esc(v):null;
+// River source/outfall mouths are place text; when the text is exactly
+// one river's Bengali name it links to that river (source 450/1,379,
+// outfall 671/1,382 — clickable audit 2026-12-28). Ambiguous or
+// descriptive mouths (নিম্নাঞ্চল, parenthetical) stay plain text.
+let riverNameMap=null;
+function mouthCell(v,selfId){
+ if(!v)return null;
+ if(!riverNameMap){riverNameMap=new Map();const counts={};
+  for(const r of load('rivers')){if(!r.name_bn)continue;const k=r.name_bn.trim();
+   counts[k]=(counts[k]||0)+1;riverNameMap.set(k,r.id);}
+  for(const k of Object.keys(counts))if(counts[k]>1)riverNameMap.delete(k);}
+ const id=riverNameMap.get(String(v).trim());
+ return id&&id!==selfId?placeCell('rivers',id):textCell(v);
+}
+// Type/status values link to the same list filtered by that value,
+// where the table supports the filter (clickable audit 2026-12-28).
+const filterCell=(table,field,value,label)=>{
+ if(value==null||label==null)return null;
+ if(!TABLES[table]||!TABLES[table].filters.includes(field))return textCell(label);
+ return `<a href="/${table}?${field}=${encodeURIComponent(value)}${isEn()?'&lang=en':''}#table-main">${esc(label)}</a>`;};
 // City areas carry thana as text only (no thana_id in data). Link it
-// only on exact evidenced resolution: a unique thana whose Bengali AND
-// English names both match the row text exactly, in the district of the
-// row's city corporation (2,944/4,517 rows). The rest stay plain text —
-// never guessed (Round5 R5-6). Handler enrich exposes the same
-// resolution as thana_resolved_id for JS-on parity.
+// only on evidenced resolution in the district of the row's city
+// corporation: exact Bengali name unique in that district (English
+// spelling variants like Bangshal/Bangsal, Kotwali vs Sadar are the
+// same thana — clickable audit 2026-12-28: 2,944 exact bn+en, +1,459
+// bn-unique), or bn+en equal after dropping the word মডেল/Model
+// (নারায়ণগঞ্জ সদর মডেল থানা, +114). All 4,517 rows resolve; anything
+// ambiguous would stay plain text — never guessed. Handler enrich
+// exposes the same resolution as thana_resolved_id for JS-on parity.
 let cityThanaMap=null;
+const thanaKeyBn=s=>String(s||'').replace(/\s*মডেল(?=\s*থানা$)/,'').trim();
+const thanaKeyEn=s=>String(s||'').toLowerCase().replace(/\s*model(?=\s*thana$)/,'').trim();
 function cityThanaId(r){
  if(!cityThanaMap){cityThanaMap=new Map();
   const ccDist={};for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
-  const counts={};
-  for(const t of load('thanas')){const k=t.district_id+'|'+t.name_bn+'|'+t.name_en;
-   counts[k]=(counts[k]||0)+1;cityThanaMap.set(k,t.id);}
+  const counts={},bnCounts={};
+  for(const t of load('thanas')){
+   const k=t.district_id+'|'+thanaKeyBn(t.name_bn)+'|'+thanaKeyEn(t.name_en);
+   counts[k]=(counts[k]||0)+1;cityThanaMap.set(k,t.id);
+   const bk='bn|'+t.district_id+'|'+t.name_bn;
+   bnCounts[bk]=(bnCounts[bk]||0)+1;cityThanaMap.set(bk,t.id);}
   for(const k of Object.keys(counts))if(counts[k]>1)cityThanaMap.delete(k);
+  for(const k of Object.keys(bnCounts))if(bnCounts[k]>1)cityThanaMap.delete(k);
   cityThanaMap.ccDist=ccDist;}
  const d=cityThanaMap.ccDist[r.city_corporation_id];
- return (d!=null&&r.thana_bn&&r.thana_en)
-  ?(cityThanaMap.get(d+'|'+r.thana_bn+'|'+r.thana_en)||null):null;
+ if(d==null||!r.thana_bn)return null;
+ return cityThanaMap.get('bn|'+d+'|'+r.thana_bn)
+  ||cityThanaMap.get(d+'|'+thanaKeyBn(r.thana_bn)+'|'+thanaKeyEn(r.thana_en))||null;
 }
 const cityThanaCell=r=>{const id=cityThanaId(r);
  const label=isEn()?(r.thana_en||r.thana_bn):(r.thana_bn||r.thana_en);
@@ -1172,6 +1236,20 @@ function parentIds(row){
      district_id=row.district_id||(row.district_ids||[])[0],
      division_id=row.division_id||(row.division_ids||[])[0];
  if(union_id&&!upazila_id){const u=byId('unions',union_id);if(u)upazila_id=u.upazila_id;}
+ // Smallest-parent derivation (clickable audit, 2026-12-28): special-unit
+ // villages (21) showed dash upazila/district beside a known parent;
+ // village/city-area/municipality-area parents likewise derive upward.
+ if(row.special_unit_id&&!upazila_id){const u=byId('special-units',row.special_unit_id);if(u)upazila_id=u.upazila_id;}
+ if(row.village_id){const v=byId('villages',row.village_id);
+   if(v){union_id=union_id||v.union_id;
+     if(!upazila_id&&v.union_id){const u=byId('unions',v.union_id);if(u)upazila_id=u.upazila_id;}
+     if(!upazila_id&&v.special_unit_id){const u=byId('special-units',v.special_unit_id);if(u)upazila_id=u.upazila_id;}}}
+ if(row.city_area_id&&!row.city_corporation_id){const a=byId('city-areas',row.city_area_id);
+   if(a&&a.city_corporation_id){const c=byId('city-corporations',a.city_corporation_id);
+     if(c){district_id=district_id||c.district_id;division_id=division_id||c.division_id;}}}
+ if(row.municipality_area_id&&!row.municipality_id){const a=byId('municipality-areas',row.municipality_area_id);
+   if(a&&a.municipality_id){const m=byId('municipalities',a.municipality_id);
+     if(m){upazila_id=upazila_id||m.upazila_id;district_id=district_id||m.district_id;}}}
  // Thana parent (health facilities 2,864 rows): district/division derive
  // through the thana's upazila or city corporation — without this the
  // জেলা column/sort showed dash beside a known এলাকা (Jumman, 2026-12-28).
@@ -1194,7 +1272,8 @@ const districtCol=['জেলা',(r,p)=>placeCell('districts',p.district_id),'d
 const divisionCol=['বিভাগ',(r,p)=>placeCell('divisions',p.division_id),'division'];
 const junctionUpazilaCol=label=>[label,r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'];
 const junctionDistrictCol=['জেলা',r=>(r.district_ids||[]).map(id=>placeCell('districts',id)).filter(Boolean).join(', ')||null,'district'];
-const mauzaCol=['মৌজা',r=>textCell(r.mauza_en||r.mouza),'mauza'];
+const mauzaCell=v=>v?`<a href="/search?q=${encodeURIComponent(String(v).replace(/\*$/,''))}${isEn()?'&lang=en':''}#results">${esc(v)}</a>`:null;
+const mauzaCol=['মৌজা',r=>mauzaCell(r.mauza_en||r.mouza),'mauza'];
 const wardCol=['ওয়ার্ড',r=>textCell(r.ward),'ward'];
 const typeCol=['ধরন',r=>textCell(typeLabel(r)),'type'];
 const STATUS_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন',producing:'উৎপাদন চলছে',postponed:'স্থগিত',not_started:'শুরু হয়নি',operating:'চালু',under_development:'উন্নয়নাধীন',planned:'প্রস্তাবিত'};
@@ -1221,9 +1300,9 @@ const TABLE_COLS={
    ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id),'municipality']],
  'special-units':[upazilaCol,districtCol,typeCol],
  'mass-graves':[districtCol,typeCol],
- postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
+ postcodes:[['পোস্টকোড',r=>r.postcode?`<a href="${detailPath('postcodes',r)}${langQ()}">${esc(r.postcode)}</a>`:null,'postcode'],upazilaCol,districtCol],
  thanas:[districtCol,typeCol],
- 'post-offices':[['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol,['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol],
+ 'post-offices':[['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol,['পোস্টকোড',r=>r.postcode_id&&r.postcode?`<a href="${detailPathById('postcodes',r.postcode_id)}${langQ()}">${esc(r.postcode)}</a>`:textCell(r.postcode),'postcode'],typeCol],
  'tourist-places':[districtCol],
  haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
@@ -1249,7 +1328,7 @@ const TABLE_COLS={
  universities:[junctionDistrictCol,typeCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
  rivers:[['মূল নদী',r=>placeCell('rivers',r.parent_river_id),'parent_river'],
   ['প্রবাহিত উপজেলা',r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'],
-  ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
+  ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>mouthCell(r.source_mouth,r.id)||'—','source_mouth'],['পতিত মুখ',r=>mouthCell(r.outfall_mouth,r.id)||'—','outfall_mouth']],
 };
 // Tables with no population/households of their own get no such columns.
 // Numeric/code list columns (round 53): rendered without the num
@@ -1354,7 +1433,13 @@ function dataTable(table,rows,pg,basePath,params,opts){
    +(NO_POP.has(table)?''
      :`<td class="num">${t&&t.population!=null?bnNum(t.population):'—'}</td>`
       +`<td class="num">${t&&t.households!=null?bnNum(t.households):'—'}</td>`)
-   +cols.map(([,fn,key])=>`<td${NUM_COLS.has(key)?' class="num"':''}>${fn(r,p)||'—'}</td>`).join('')
+   +cols.map(([,fn,key])=>{let cell=fn(r,p);
+     if(key==='type'&&cell&&cell!=='—'&&!cell.includes('<a '))
+       cell=Array.isArray(r.type)?r.type.map(t=>filterCell(table,'type',t,typeLabel({type:t}))).join(', ')
+         :filterCell(table,r.type?'type':'type_bn',r.type||r.type_bn,cell);
+     if(key==='status'&&cell&&cell!=='—'&&!cell.includes('<a ')&&r.status)
+       cell=filterCell(table,'status',r.status,cell);
+     return `<td${NUM_COLS.has(key)?' class="num"':''}>${cell||'—'}</td>`;}).join('')
    +`</tr>`;}).join('');
  const sortParam=(opts&&opts.sortParam)||'sort',orderParam=(opts&&opts.orderParam)||'order';
  const st=sortState(params,sortParam,orderParam);
@@ -2245,7 +2330,7 @@ module.exports=async(req,res)=>{
       for(const [table,rows] of groupEntries){
         const gpg=pageInfo(q,rows.length,'page_'+table);
         const grows=sortRows(table,rows,{sort:q['sort_'+table],order:q['order_'+table]});
-        body+=TR('search-'+table)+sectionHead(`<h3>${esc(isEn()?TABLES[table].en:TABLES[table].bn)} (${bnNum(rows.length)})</h3>`,'table-search-'+table)
+        body+=TR('search-'+table)+sectionHead(`<h3><a href="/${table}${langQ()}#table-main">${esc(isEn()?TABLES[table].en:TABLES[table].bn)}</a> (${bnNum(rows.length)})</h3>`,'table-search-'+table)
           +dataTable(table,grows,gpg,'/search',sortParams,{pageParam:'page_'+table,sortParam:'sort_'+table,orderParam:'order_'+table,anchor:'table-search-'+table})+TRE;
       }
       body+=`<p>${L('তথ্যসূত্র: প্রতিটি তালিকার সূত্র তথ্যসূত্র পেজে দেওয়া আছে।','Source: each list’s source is named on the Sources page.')}</p>`;
@@ -2404,9 +2489,11 @@ module.exports=async(req,res)=>{
         const riverPorts=load('ports').filter(r=>Array.isArray(r.river_ids)&&r.river_ids.includes(row.id));
         if(riverPorts.length)relData.push(['ports',riverPorts]);
       }
-      for(const [t,rows] of relData)
+      for(const [t,rows] of relData){
+        const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
         extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদীসমূহ','Distributaries')
-          :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),rows.length]);
+          :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),
+          `<a href="#table-${region}">${isEn()?bnNum(rows.length):bnNum(rows.length)+'টি'}</a>`]);}
       // Each related table paginates/sorts independently; child keeps the
       // plain ?page=&sort= names, tourist its touristPage/tsort names.
       const paramNames=t=>ch&&t===ch[0]?['page','sort','order']

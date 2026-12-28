@@ -649,11 +649,27 @@ function enrich(table,row,full){
  const union=row.union_id?P.unions[row.union_id]:null;
  if(union){out.union_bn=union.name_bn;out.union_en=union.name_en;
    if(out.upazila_id==null)out.upazila_id=union.upazila_id;}
- const muni=row.municipality_id?P.municipalities[row.municipality_id]:null;
+ // Smallest-parent derivation parity with page.js (clickable audit
+ // 2026-12-28): special-unit villages and village/city-area/
+ // municipality-area parents derive upazila/district/division upward.
+ if(row.special_unit_id&&out.upazila_id==null){const u=parents('special-units')[row.special_unit_id];
+   if(u)out.upazila_id=u.upazila_id;}
+ if(row.village_id){const v=parents('villages')[row.village_id];
+   if(v){if(out.union_id==null&&v.union_id){out.union_id=v.union_id;
+       const u=parents('unions')[v.union_id];
+       if(u){out.union_bn=u.name_bn;out.union_en=u.name_en;
+         if(out.upazila_id==null)out.upazila_id=u.upazila_id;}}
+     if(out.upazila_id==null&&v.special_unit_id){const u=parents('special-units')[v.special_unit_id];
+       if(u)out.upazila_id=u.upazila_id;}}}
+ if(row.city_area_id&&out.city_corporation_id==null){const a=parents('city-areas')[row.city_area_id];
+   if(a&&a.city_corporation_id)out.city_corporation_id=a.city_corporation_id;}
+ if(row.municipality_area_id&&out.municipality_id==null){const a=parents('municipality-areas')[row.municipality_area_id];
+   if(a&&a.municipality_id)out.municipality_id=a.municipality_id;}
+ const muni=out.municipality_id?parents('municipalities')[out.municipality_id]:null;
  if(muni){out.municipality_bn=muni.name_bn;out.municipality_en=muni.name_en;
    if(out.upazila_id==null)out.upazila_id=muni.upazila_id;
    if(out.district_id==null)out.district_id=muni.district_id;}
- const cc=row.city_corporation_id?P['city-corporations'][row.city_corporation_id]:null;
+ const cc=out.city_corporation_id?parents('city-corporations')[out.city_corporation_id]:null;
  if(cc){out.city_corporation_bn=cc.name_bn;out.city_corporation_en=cc.name_en;
    if(out.district_id==null)out.district_id=cc.district_id;
    if(out.division_id==null)out.division_id=cc.division_id;}
@@ -663,14 +679,18 @@ function enrich(table,row,full){
  if(Array.isArray(row.river_ids)&&row.river_ids.length)out.rivers=row.river_ids.map(id=>{const x=parents('rivers')[id];return x?{id:x.id,name_bn:x.name_bn||null,name_en:x.name_en||null}:null;}).filter(Boolean);
  const th=row.thana_id?parents('thanas')[row.thana_id]:null;
  if(th){out.thana_bn=th.name_bn;out.thana_en=th.name_en;if(out.upazila_id==null&&th.upazila_id)out.upazila_id=th.upazila_id;if(out.city_corporation_id==null&&th.city_corporation_id)out.city_corporation_id=th.city_corporation_id;if(out.district_id==null&&th.district_id)out.district_id=th.district_id;}
- // City areas: thana is text-only in data; expose exact evidenced
- // resolution (unique thana, Bengali+English names exact, district of
- // the row's city corporation) so the UI can link it. No guess when
- // unresolved — field absent (Round5 R5-6, mirrors page.js).
- if(table==='city-areas'&&row.thana_bn&&row.thana_en){
+ // City areas: thana is text-only in data; expose evidenced resolution
+ // in the city corporation's district — exact Bengali name unique in
+ // that district, or bn+en equal after dropping মডেল/Model (clickable
+ // audit 2026-12-28, all 4,517 resolve; mirrors page.js). Ambiguous
+ // would stay absent — never guessed.
+ if(table==='city-areas'&&row.thana_bn){
    const ccRow=row.city_corporation_id?parents('city-corporations')[row.city_corporation_id]:null;
-   if(ccRow){const cands=load('thanas').filter(t=>t.district_id===ccRow.district_id
-     &&t.name_bn===row.thana_bn&&t.name_en===row.thana_en);
+   if(ccRow){const inDist=load('thanas').filter(t=>t.district_id===ccRow.district_id);
+     let cands=inDist.filter(t=>t.name_bn===row.thana_bn);
+     if(cands.length!==1){const kb=s=>String(s||'').replace(/\s*মডেল(?=\s*থানা$)/,'').trim();
+       const ke=s=>String(s||'').toLowerCase().replace(/\s*model(?=\s*thana$)/,'').trim();
+       cands=inDist.filter(t=>kb(t.name_bn)===kb(row.thana_bn)&&ke(t.name_en)===ke(row.thana_en));}
      if(cands.length===1)out.thana_resolved_id=cands[0].id;}}
  const up=out.upazila_id?parents('upazilas')[out.upazila_id]:null;
  if(up&&out.district_id==null)out.district_id=up.district_id;
