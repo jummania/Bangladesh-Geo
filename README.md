@@ -64,7 +64,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
 | `medical_colleges` | মেডিকেল কলেজ | 115 | smallest evidenced parent (thana/upazila/district) |
 | `gas_fields` | গ্যাসক্ষেত্র | 29 | smallest evidenced parent (union/upazila/district) |
-| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (union 2, thana 1, upazila 13, district 42, division 4); nationwide products (5) have no parent |
+| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (union 2, thana 1, upazila 13, district 42, division 4); nationwide products (5) have no parent; name is product only, full registered name in `registered_name_bn/en` |
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (union/thana/upazila/district) |
 | `weather_stations` | আবহাওয়া কেন্দ্র | 51 | smallest evidenced parent (thana/upazila) |
 

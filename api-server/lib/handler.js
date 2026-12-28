@@ -162,7 +162,7 @@ for(const [words,table] of [
 const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
 const tableRank=t=>TABLE_BOOST[t]??99;
 
-const SEARCH_FIELDS=['name_bn','name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
+const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','status','status_bn'];
 // Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
 // were not search fields at all — universities q=সরকারি/public, thanas
 // q=মেট্রোপলিটন থানা, ports q=ঘোষিত/চালু, chars q=বিচ্ছিন্ন চর all
@@ -547,7 +547,7 @@ function load(name){
 // thana/municipality -> upazila -> city corporation -> district ->
 // division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
 // already follow it; derived/enriched fields are placed by this too.
-const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','type','type_bn','type_en'];
+const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','registered_name_bn','registered_name_en','type','type_bn','type_en'];
 const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
 function reorderRow(row){
  // Stored rows already follow the order; sorting 90k villages on

@@ -268,7 +268,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Department of Patents, Designs and Trademarks (DPDT) granted GI list, registration nos. 1-67 (updated 4 Nov 2026)
 - সূত্র: DPDT-এর মঞ্জুরকৃত GI পণ্যের তালিকা, নিবন্ধন নং ১–৬৭
 - Link: [DPDT GI list](https://dpdt.gov.bd/pages/static-pages/6922dff0933eb65569e24bcf)
-- Taken: Name (BN exact DPDT, EN supporting), registration no., application year, smallest verified parent (union 2, thana 1, upazila 13, district 42, division 4, none 5); certificate year supporting Bengali Wikipedia
+- Taken: Product name only in `name_bn/en` (place part removed — place is the parent columns), full official designation preserved in `registered_name_bn` (exact DPDT) / `registered_name_en` (supporting), shown on detail and searchable; registration no., application year, smallest verified parent (union 2, thana 1, upazila 13, district 42, division 4, none 5); certificate year supporting Bengali Wikipedia
 - Known limits: DPDT gives application date only, not registration date and no production-area field; parent is the smallest area production is verified confined to — origin town alone does not shrink a district-wide product. Multi-district products whose districts share one division carry that division (Fazli mango Rajshahi, Manipuri saree Sylhet, Sundarbans honey Khulna, Barishal hog plum Barishal); nationwide products (hilsa, Kalijira, bagda shrimp, shital pati, Black Bengal goat) have no parent. A gi_product_districts junction would be needed to list every district of multi-district products — not yet built, decision pending
 
 ## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
