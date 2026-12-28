@@ -338,9 +338,9 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Bangladesh Army, Cantonment Locations (join.army.mil.bd/home/page/cantonment-locations) — 27 cantonments, old spellings (Bogra/Comilla/Jessore) modernised to Bogura/Cumilla/Jashore; the list also names BMA, Bhatiary, which is an academy and is not counted as a cantonment
 - সূত্র: বাংলাদেশ সেনাবাহিনীর Cantonment Locations তালিকা মূল সূত্র (২৭টি); ভাটিয়ারীর বাংলাদেশ সামরিক একাডেমি শিক্ষাপ্রতিষ্ঠান বলে সেনানিবাস ধরা হয়নি
 - Added beyond the Army list, each verified separately: Jamuna (Bhuapur), Mithamoin, Barishal (Lebukhali) and Padma (Zajira) per Ministry of Defence renaming notification, 12 March 2025 (former names kept in `former_name_bn/en`); Lalmonirhat and Sylhet cantonments per official ISPR releases; Guimara Cantonment per supporting sources (24th Artillery Brigade garrison)
-- Taken: Name (BN/EN), former name where renamed, smallest verified parent (thana 2, upazila 26, district 5, division 1)
+- Taken: Name (BN/EN), former name where renamed, smallest verified parent (union 12, thana 18, upazila 4)
 - Method: Army list as base; completeness cross-checked against the 2025 renaming notification, ISPR and supporting cantonment lists; Majhira (= Bogura Cantonment area) and Mawa (unverified as a cantonment) not added
-- Known limits: The Army list is old and incomplete (newer cantonments absent), so the 34 are those listed with us, not a claimed national total; Barishal Cantonment spans Bakerganj (Barishal District) and Dumki-Mirzaganj (Patuakhali District), so it carries a division parent only; no established year or coordinates without a verified source
+- Known limits: The Army list is old and incomplete (newer cantonments absent), so the 34 are those listed with us, not a claimed national total; Barishal Cantonment is mainly in Bakerganj Upazila, Barishal District (Lebukhali), with part extending toward Dumki-Mirzaganj, Patuakhali District; Kaptai, Kholahati and Mithamoin keep upazila parents (no single union/thana verified online); no established year or coordinates without a verified source
 - Update step: Re-check the Army Cantonment Locations page and Ministry of Defence/ISPR announcements; add new cantonments only with a verified parent
 
 ## Power Plants (BPDB) — বিদ্যুৎকেন্দ্র
