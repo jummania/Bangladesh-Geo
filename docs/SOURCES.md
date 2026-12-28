@@ -245,6 +245,50 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Update step: Re-export registry, diff codes, rebuild JSON/CSV/SQL/bundle/search index/sitemap
 - হালনাগাদ: Registry আবার export করে code diff, তারপর সব format rebuild
 
+## Medical Colleges — মেডিকেল কলেজ
+
+- Tables / rows: `medical_colleges` 105 (public 37, private 68)
+- Source: Directorate General of Medical Education (DGME) portal, public/private medical college list with seats (2026)
+- সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজ ও আসনের তালিকা (২০২৬)
+- Link: [DGME portal](https://portal.dgme.gov.bd/public?tab=student-summary)
+- Taken: Name (BN from supporting Bengali Wikipedia), type (public/private), seats, district; thana/upazila only where the DGME location named it
+- Known limits: Seats at 8 public colleges include dental-unit seats; 3 new public colleges announced for 2026-27 and 7 armed-forces colleges are not in the DGME table and not included
+
+## Gas Fields — গ্যাসক্ষেত্র
+
+- Tables / rows: `gas_fields` 29 (producing 20, not started 4, postponed 5)
+- Source: NCTB Class 9-10 Geography table based on Bangladesh Economic Survey 2024; Hydrocarbon Unit (EMRD) reserve table corroborates 26
+- সূত্র: বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৪-ভিত্তিক NCTB পাঠ্যবইয়ের তালিকা; হাইড্রোকার্বন ইউনিটের তালিকায় ২৬টি মিলেছে
+- Taken: Name (BN/EN), status, discovery year and district from supporting sources
+- Known limits: No ready Petrobangla web list found; Meghna field district unresolved (Brahmanbaria vs Narsingdi), left null
+
+## GI Products — ভৌগোলিক নির্দেশক পণ্য
+
+- Tables / rows: `gi_products` 67
+- Source: Department of Patents, Designs and Trademarks (DPDT) granted GI list, registration nos. 1-67 (updated 4 Nov 2026)
+- সূত্র: DPDT-এর মঞ্জুরকৃত GI পণ্যের তালিকা, নিবন্ধন নং ১–৬৭
+- Link: [DPDT GI list](https://dpdt.gov.bd/pages/static-pages/6922dff0933eb65569e24bcf)
+- Taken: Name (BN exact DPDT, EN supporting), registration no., application year; certificate year supporting Bengali Wikipedia
+- Known limits: DPDT gives application date only, not registration date; nationwide products have no district parent
+
+## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
+
+- Tables / rows: `export_processing_zones` 10 (8 operating EPZs + 2 BEPZA economic zones)
+- Source: Bangladesh Export Processing Zones Authority (BEPZA) zone pages and brochure
+- সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
+- Link: [BEPZA](https://bepza.gov.bd/)
+- Taken: Name, type, status, established year, area (acres), smallest evidenced parent
+- Known limits: Under-development (Patuakhali, Jashore) and planned (Rangpur, Sirajganj) zones not included; Bengali names for the 2 economic zones not verified, left null
+
+## Weather Stations — আবহাওয়া কেন্দ্র
+
+- Tables / rows: `weather_stations` 35
+- Source: Bangladesh Meteorological Department (BMD), Changing Climate of Bangladesh (2024), Table 1.1
+- সূত্র: BMD, Changing Climate of Bangladesh (২০২৪), সারণি ১.১
+- Taken: Name, latitude, longitude, altitude, established year, WMO id, district/upazila where matched to own geo data
+- Known limits: Classic observatory network only (automatic weather stations not in the table); Maijdee Court and Khepupara district not matched, division parent only
+
+
 ## Relation (junction) tables — Relation (junction) তালিকা
 
 - Tables / rows: 37 junction tables (river/haor/bil/island/char/hill/waterfall/forest/port/airport/railway-station/university × division/district/upazila, plus `port_rivers`)

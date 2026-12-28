@@ -62,6 +62,11 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
 | `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent |
 | `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
+| `medical_colleges` | মেডিকেল কলেজ | 105 | smallest evidenced parent (thana/upazila/district) |
+| `gas_fields` | গ্যাসক্ষেত্র | 29 | smallest evidenced parent (union/upazila/district) |
+| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | district where regional; nationwide products have no parent |
+| `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 10 | smallest evidenced parent (thana/upazila/district) |
+| `weather_stations` | আবহাওয়া কেন্দ্র | 35 | smallest evidenced parent (upazila/district/division) |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 
@@ -71,7 +76,7 @@ Files are organised as follows:
 |---|---|---|
 | JSON | [`data/json/`](data/json/), one file per table | Applications, websites, APIs |
 | CSV | [`data/csv/`](data/csv/), one file per table | Spreadsheets and data analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import (65 tables, primary keys and parent indexes; relations by id columns) |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL / MariaDB import (70 tables, primary keys and parent indexes; relations by id columns) |
 | API and website | [`api-server/`](api-server/) | Source of the deployed API and UI |
 
 ### Schema

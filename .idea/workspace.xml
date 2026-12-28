@@ -4,13 +4,37 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain157: add health facilities from DGHS registry">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api-server/data/health_facilities.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/health_facilities.json.gz" afterDir="false" />
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain162: health facilities columns and parent fixes">
+      <change afterPath="$PROJECT_DIR$/api-server/data/export_processing_zones.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/gas_fields.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/gi_products.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/medical_colleges.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/weather_stations.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/export_processing_zones.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/gas_fields.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/gi_products.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/medical_colleges.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/weather_stations.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/export_processing_zones.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/gas_fields.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/gi_products.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/medical_colleges.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/weather_stations.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/data/search_index.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/search_index.json.gz" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api-server/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/api-server/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/csv/health_facilities.csv" beforeDir="false" afterPath="$PROJECT_DIR$/data/csv/health_facilities.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/json/health_facilities.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/json/health_facilities.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/shell.html" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/shell.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-1.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-5.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-6.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/public/sitemaps/main-7.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-7.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/scripts/build-sitemap.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-sitemap.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-server/vercel.json" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/vercel.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/data/jummania_bd_geo.sql" beforeDir="false" afterPath="$PROJECT_DIR$/data/jummania_bd_geo.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/SOURCES.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
     </list>
@@ -103,6 +127,7 @@
     <MESSAGE value="plain135: base64 data files, remove binary gzip" />
     <MESSAGE value="plain136: revert binary bundle, restore base64 gzip" />
     <MESSAGE value="plain157: add health facilities from DGHS registry" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain157: add health facilities from DGHS registry" />
+    <MESSAGE value="plain162: health facilities columns and parent fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain162: health facilities columns and parent fixes" />
   </component>
 </project>
