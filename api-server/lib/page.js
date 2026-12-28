@@ -1199,11 +1199,11 @@ const TABLE_COLS={
  municipalities:[upazilaCol,districtCol],
  'municipality-areas':[wardCol,mauzaCol,
    ['পৌরসভা',r=>placeCell('municipalities',r.municipality_id),'municipality']],
- 'special-units':[typeCol,upazilaCol,districtCol],
- 'mass-graves':[typeCol,districtCol],
+ 'special-units':[upazilaCol,districtCol,typeCol],
+ 'mass-graves':[districtCol,typeCol],
  postcodes:[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],upazilaCol,districtCol],
- thanas:[typeCol,districtCol],
- 'post-offices':[['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol,['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol],
+ thanas:[districtCol,typeCol],
+ 'post-offices':[['থানা',r=>placeCell('thanas',r.thana_id),'thana'],upazilaCol,districtCol,['পোস্টকোড',r=>textCell(r.postcode),'postcode'],typeCol],
  'tourist-places':[districtCol],
  haors:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  bils:[junctionUpazilaCol('প্রবাহিত উপজেলা'),junctionDistrictCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
@@ -1213,14 +1213,15 @@ const TABLE_COLS={
  waterfalls:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol],
  forests:[junctionUpazilaCol('উপজেলা'),junctionDistrictCol,typeCol,['আয়তন (হেক্টর)',r=>textCell(r.area_ha!=null?bnNum(r.area_ha):'—'),'area_ha']],
  'railway-stations':[junctionDistrictCol,['স্টেশন কোড',r=>textCell(r.station_code),'station_code']],
- airports:[typeCol,junctionDistrictCol,['IATA',r=>textCell(r.iata),'iata']],
- ports:[typeCol,statusCol,junctionDistrictCol],
- // Health list (Jumman, 2026-12-28): জেলা column kept, derived from
+ airports:[junctionDistrictCol,typeCol,['IATA',r=>textCell(r.iata),'iata']],
+ ports:[junctionDistrictCol,typeCol,statusCol],
+ // Column order (Jumman, 2026-12-28): location together — এলাকা, জেলা,
+// then ধরন/অবস্থা/other (all tables checked). Health: জেলা kept, derived from
  // smallest parent (thana included — parentIds); no কোড column (code
  // stays on detail + API). Label is স্বাস্থ্য প্রতিষ্ঠান, not হাসপাতাল —
  // registry includes offices, not only hospitals.
- 'health-facilities':[typeCol,districtCol,['শয্যা',r=>textCell(r.beds!=null?bnNum(r.beds):'—'),'beds']],
- universities:[typeCol,junctionDistrictCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
+ 'health-facilities':[districtCol,typeCol,['শয্যা',r=>textCell(r.beds!=null?bnNum(r.beds):'—'),'beds']],
+ universities:[junctionDistrictCol,typeCol,['প্রতিষ্ঠিত',r=>textCell(r.established_year!=null?bnYear(r.established_year):'—'),'established_year']],
  rivers:[['মূল নদী',r=>placeCell('rivers',r.parent_river_id),'parent_river'],
   ['প্রবাহিত উপজেলা',r=>(r.upazila_ids||[]).map(id=>placeCell('upazilas',id)).filter(Boolean).join(', ')||null,'nearest_parent'],
   ['দৈর্ঘ্য (কিমি)',r=>textCell(r.length_km!=null?bnNum(r.length_km):'—'),'length_km'],['উৎস মুখ',r=>textCell(r.source_mouth||'—'),'source_mouth'],['পতিত মুখ',r=>textCell(r.outfall_mouth||'—'),'outfall_mouth']],
