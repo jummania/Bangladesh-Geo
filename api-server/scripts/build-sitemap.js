@@ -28,6 +28,7 @@ const TABLES = {
   waterfalls: 'waterfalls', forests: 'forests',
   'railway-stations': 'railway_stations', airports: 'airports',
   ports: 'ports', universities: 'universities',
+  'health-facilities': 'health_facilities',
 };
 // Detail order in the main sitemaps (villages get their own files).
 const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
@@ -35,7 +36,7 @@ const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
   'thanas', 'special-units', 'mass-graves', 'postcodes', 'post-offices',
   'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'hills',
   'waterfalls', 'forests', 'railway-stations', 'airports', 'ports',
-  'universities'];
+  'universities', 'health-facilities'];
 const rowsOf = t => JSON.parse(fs.readFileSync(
   path.join(root, 'data', 'json', TABLES[t] + '.json'), 'utf8'));
 const detailUrl = (t, r) => '/' + t + '/' + r.id + (slugOf(r) ? '/' + slugOf(r) : '');
