@@ -259,8 +259,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Tables / rows: `gas_fields` 29 (producing 20, not started 4, postponed 5)
 - Source: NCTB Class 9-10 Geography table based on Bangladesh Economic Survey 2024; Hydrocarbon Unit (EMRD) reserve table corroborates 26
 - সূত্র: বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৪-ভিত্তিক NCTB পাঠ্যবইয়ের তালিকা; হাইড্রোকার্বন ইউনিটের তালিকায় ২৬টি মিলেছে
-- Taken: Name (BN/EN), status, discovery year and district from supporting sources
-- Known limits: No ready Petrobangla web list found; Meghna field district unresolved (Brahmanbaria vs Narsingdi), left null
+- Taken: Name (BN/EN), status, discovery year and smallest verified parent (union 5, upazila 21, district 3) from supporting sources
+- Known limits: No ready Petrobangla web list found; Chhatak spans two upazilas and Kutubdia/Sangu are offshore, so district is their smallest reliable parent; Fenchuganj well site is Baramchal Union, Kulaura, Moulvibazar
 
 ## GI Products — ভৌগোলিক নির্দেশক পণ্য
 
@@ -269,7 +269,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - সূত্র: DPDT-এর মঞ্জুরকৃত GI পণ্যের তালিকা, নিবন্ধন নং ১–৬৭
 - Link: [DPDT GI list](https://dpdt.gov.bd/pages/static-pages/6922dff0933eb65569e24bcf)
 - Taken: Name (BN exact DPDT, EN supporting), registration no., application year; certificate year supporting Bengali Wikipedia
-- Known limits: DPDT gives application date only, not registration date; nationwide products have no district parent
+- Known limits: DPDT gives application date only, not registration date; nationwide products have no parent; upazila parent only where production/deposit is contained in one upazila (9), otherwise district (50)
 
 ## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
 
@@ -277,7 +277,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Bangladesh Export Processing Zones Authority (BEPZA) zone pages and brochure
 - সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
 - Link: [BEPZA](https://bepza.gov.bd/)
-- Taken: Name, type, status, established year, area (acres), smallest evidenced parent
+- Taken: Name, type, status, established year, area (acres), smallest evidenced parent (union 5, thana 3, upazila 4, district 2)
 - Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names for the 2 economic zones not verified, left null
 
 ## Weather Stations — আবহাওয়া কেন্দ্র
@@ -285,8 +285,8 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Tables / rows: `weather_stations` 51
 - Source: Bangladesh Meteorological Department (BMD), Changing Climate of Bangladesh (2024), Table 1.1
 - সূত্র: BMD, Changing Climate of Bangladesh (২০২৪), সারণি ১.১
-- Taken: Name, latitude, longitude, altitude, established year, WMO id, district/upazila where matched to own geo data
-- Known limits: 35 classic observatories (BMD 2024) + 16 daily-reporting stations from BMD forecast table, coordinates from BAMIS (gov) where listed (Narayanganj coordinates not found, null); wider AWS network (300+) not included; Maijdee Court and Khepupara district not matched, division parent only
+- Taken: Name, latitude, longitude, altitude, established year, WMO id, smallest verified parent (thana 9, upazila 42)
+- Known limits: 35 classic observatories (BMD 2024) + 16 daily-reporting stations from BMD forecast table, coordinates from BAMIS (gov) where listed (Narayanganj coordinates not found, null); wider AWS network (300+) not included; Maijdee Court (Noakhali Sadar) and Khepupara (Kalapara, Patuakhali) resolved to upazila; Jashore stored longitude conflicts with airport location
 
 
 ## Relation (junction) tables — Relation (junction) তালিকা

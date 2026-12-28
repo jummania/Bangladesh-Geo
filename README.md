@@ -64,9 +64,9 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
 | `medical_colleges` | মেডিকেল কলেজ | 115 | smallest evidenced parent (thana/upazila/district) |
 | `gas_fields` | গ্যাসক্ষেত্র | 29 | smallest evidenced parent (union/upazila/district) |
-| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | district where regional; nationwide products have no parent |
-| `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (thana/upazila/district) |
-| `weather_stations` | আবহাওয়া কেন্দ্র | 51 | smallest evidenced parent (upazila/district/division) |
+| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (upazila/district); nationwide products have no parent |
+| `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (union/thana/upazila/district) |
+| `weather_stations` | আবহাওয়া কেন্দ্র | 51 | smallest evidenced parent (thana/upazila) |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 

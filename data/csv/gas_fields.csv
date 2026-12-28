@@ -1,30 +1,30 @@
 ﻿id,union_id,thana_id,upazila_id,district_id,division_id,name_bn,name_en,status,discovery_year
-1,,,,6,,সিলেট,Sylhet,producing,1955
+1,,,75,,,সিলেট,Sylhet,producing,1955
 2,,,,52,,ছাতক,Chhatak,postponed,1959
-3,,,,50,,রশিদপুর,Rashidpur,producing,1960
-4,,,,6,,কৈলাশটিলা,Kailashtila,producing,1962
-5,,,,40,,তিতাস,Titas,producing,1962
-6,,,,50,,হবিগঞ্জ,Habiganj,producing,1963
-7,,,,21,,সেমুতাং,Semutang,producing,1969
-8,,,,10,,বাখরাবাদ,Bakhrabad,producing,1969
+3,3614,,,,,রশিদপুর,Rashidpur,producing,1960
+4,,,73,,,কৈলাশটিলা,Kailashtila,producing,1962
+5,,,399,,,তিতাস,Titas,producing,1962
+6,,,287,,,হবিগঞ্জ,Habiganj,producing,1963
+7,,,173,,,সেমুতাং,Semutang,producing,1969
+8,,,107,,,বাখরাবাদ,Bakhrabad,producing,1969
 9,,,,42,,কুতুবদিয়া,Kutubdia,not_started,1977
-10,,,,12,,বেগমগঞ্জ,Begumganj,producing,1977
-11,,,,6,,বিয়ানীবাজার,Beanibazar,producing,1981
-12,,,,43,,ফেনী,Feni,postponed,1981
+10,,,118,,,বেগমগঞ্জ,Begumganj,producing,1977
+11,,,71,,,বিয়ানীবাজার,Beanibazar,producing,1981
+12,,,402,,,ফেনী,Feni,postponed,1981
 13,,,187,,,কামতা,Kamta,postponed,1981
-14,,,,6,,জালালাবাদ,Jalalabad,producing,1989
-15,,,,6,,ফেঞ্চুগঞ্জ,Fenchuganj,producing,1989
-16,,,,,,মেঘনা,Meghna,producing,1990
-17,,,,30,,নরসিংদী,Narsingdi,producing,1990
+14,,,77,,,জালালাবাদ,Jalalabad,producing,1989
+15,3711,,,,,ফেঞ্চুগঞ্জ,Fenchuganj,producing,1989
+16,,,247,,,মেঘনা,Meghna,producing,1990
+17,,,216,,,নরসিংদী,Narsingdi,producing,1990
 18,,,331,,,শাহবাজপুর,Shahbazpur,producing,1995
 19,,,,1,,সাঙ্গু,Sangu,postponed,1996
-20,,,,40,,সালদানদী,Salda Nadi,producing,1996
-21,,,,51,,মৌলভীবাজার,Moulvibazar,producing,1997
+20,2980,,,,,সালদানদী,Salda Nadi,producing,1996
+21,,,290,,,মৌলভীবাজার,Moulvibazar,producing,1997
 22,,,288,,,বিবিয়ানা,Bibiyana,producing,1998
-23,,,,10,,বাঙ্গুরা,Bangura,producing,2005
-24,,,,12,,সুন্দলপুর,Sundalpur,producing,2011
-25,,,,10,,শ্রীকাইল,Srikail,producing,2012
+23,,,107,,,বাঙ্গুরা,Bangura,producing,2005
+24,,,120,,,সুন্দলপুর,Sundalpur,producing,2011
+25,,,107,,,শ্রীকাইল,Srikail,producing,2012
 26,,,214,,,রূপগঞ্জ,Rupganj,postponed,2014
-27,,,,62,,ভোলা নর্থ,Bhola North,not_started,2017
+27,4419,,,,,ভোলা নর্থ,Bhola North,not_started,2017
 28,,,78,,,জকিগঞ্জ,Zakiganj,not_started,2021
-29,4413,,,,,ইলিশা,Ilisha,not_started,2023
+29,4414,,,,,ইলিশা,Ilisha,not_started,2023
