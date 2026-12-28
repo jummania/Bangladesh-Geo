@@ -33,6 +33,7 @@
 <url><loc>https://geo.jummania.com/primary-schools</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/power-plants</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/cantonments</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/mouzas</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/bank-branches</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/medical-colleges</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/gas-fields</loc><changefreq>monthly</changefreq></url>
@@ -12999,5 +13000,4 @@
 <url><loc>https://geo.jummania.com/municipality-areas/2940/hirabari-road</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2941/mohammad-para</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2942/natun-school-road</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2943/nichupara-baishakhi-road</loc><changefreq>monthly</changefreq></url>
 </urlset>

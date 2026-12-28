@@ -45,6 +45,7 @@ const TABLES={
  'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','teachers','students','cluster_en','cluster_bn'],bn:'সরকারি প্রাথমিক বিদ্যালয়',en:'Govt. Primary School',pluralBn:'সরকারি প্রাথমিক বিদ্যালয়সমূহ',pluralEn:'Govt. Primary Schools'},
  'power-plants':{file:'power_plants',filters:['union_id','thana_id','municipality_id','upazila_id','district_id','division_id','fuel','owner_en','ownership','status','capacity_mw'],bn:'বিদ্যুৎকেন্দ্র',en:'Power Plant',pluralBn:'বিদ্যুৎকেন্দ্রসমূহ',pluralEn:'Power Plants'},
  cantonments:{file:'cantonments',filters:['union_id','thana_id','upazila_id','district_id','division_id'],bn:'সেনানিবাস',en:'Cantonment',pluralBn:'সেনানিবাসসমূহ',pluralEn:'Cantonments'},
+ mouzas:{file:'mouzas',filters:['union_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id','code','ward'],bn:'মৌজা',en:'Mouza',pluralBn:'মৌজাসমূহ',pluralEn:'Mouzas'},
  'bank-branches':{file:'bank_branches',filters:['thana_id','upazila_id','district_id','division_id','bank_en','bank_code','branch_code','is_head_office'],bn:'ব্যাংক শাখা',en:'Bank Branch',pluralBn:'ব্যাংক শাখাসমূহ',pluralEn:'Bank Branches'},
  'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','seats'],bn:'মেডিকেল কলেজ',en:'Medical College',pluralBn:'মেডিকেল কলেজসমূহ',pluralEn:'Medical Colleges'},
  'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','status','discovery_year'],bn:'গ্যাসক্ষেত্র',en:'Gas Field',pluralBn:'গ্যাসক্ষেত্রসমূহ',pluralEn:'Gas Fields'},
@@ -55,7 +56,7 @@ const TABLES={
 };
 const TABLE_TAB={divisions:'browse',districts:'districts',upazilas:'upazilas',unions:'unions',villages:'villages',
  'city-corporations':'city','city-areas':'city-areas',municipalities:'municipality','municipality-areas':'municipality-areas',
- 'special-units':'special','mass-graves':'massgraves',postcodes:'postcodes',thanas:'thanas','post-offices':'postcodes','tourist-places':'tourist',rivers:'rivers',haors:'haors',bils:'bils',islands:'islands',chars:'chars',hills:'hills',waterfalls:'waterfalls',forests:'forests','railway-stations':'railway-stations',airports:'airports',ports:'ports',universities:'universities','health-facilities':'health-facilities','medical-colleges':'medical-colleges','gas-fields':'gas-fields','gi-products':'gi-products','export-processing-zones':'export-processing-zones','weather-stations':'weather-stations','education-institutions':'education-institutions','primary-schools':'primary-schools','bank-branches':'bank-branches',cantonments:'cantonments','power-plants':'power-plants'};
+ 'special-units':'special','mass-graves':'massgraves',postcodes:'postcodes',thanas:'thanas','post-offices':'postcodes','tourist-places':'tourist',rivers:'rivers',haors:'haors',bils:'bils',islands:'islands',chars:'chars',hills:'hills',waterfalls:'waterfalls',forests:'forests','railway-stations':'railway-stations',airports:'airports',ports:'ports',universities:'universities','health-facilities':'health-facilities','medical-colleges':'medical-colleges','gas-fields':'gas-fields','gi-products':'gi-products','export-processing-zones':'export-processing-zones','weather-stations':'weather-stations','education-institutions':'education-institutions','primary-schools':'primary-schools','bank-branches':'bank-branches',cantonments:'cantonments','power-plants':'power-plants',mouzas:'mouzas'};
 const CHILDREN={ // table -> [childTable, foreignKey]
  divisions:['districts','division_id'],districts:['upazilas','district_id'],
  upazilas:['unions','upazila_id'],unions:['villages','union_id'],
@@ -399,6 +400,7 @@ const SOURCES={
  'primary-schools':'তথ্যসূত্র: প্রাথমিক শিক্ষা অধিদপ্তরের IPEMIS বিদ্যালয় তালিকা (ipemis.dpe.gov.bd/search-school), ২৮ ডিসেম্বর ২০২৬ সংগৃহীত — সরকারি প্রাথমিক বিদ্যালয় ৩৯,১৬০, সদ্য জাতীয়করণকৃত বিদ্যালয় ২৬,৩৪৪, পরীক্ষণ বিদ্যালয় ৬৫; মোট ৬৫,৫৬৯টি। শিক্ষক ৩,৭২,৯৮০ জন, শিক্ষার্থী ১,০০,০২,২০৪ জন (১০টি বিদ্যালয়ে শিক্ষার্থী সংখ্যা নেই) — IPEMIS-এর সরকারি মোটের সঙ্গে মিলেছে। বেসরকারি ও কিন্ডারগার্টেন বিদ্যালয় এই তালিকায় নেই। parent সবচেয়ে ছোট মিলানো স্তর (ইউনিয়ন ৫৫,১২৫, পৌরসভা ৩,৫২১, থানা ৬১৯, সিটি কর্পোরেশন ৮৩৬, উপজেলা ৫,২৭৪, শুধু জেলা ১৯৪)।',
  'power-plants':'তথ্যসূত্র: বাংলাদেশ বিদ্যুৎ উন্নয়ন বোর্ডের (BPDB) দৈনিক বিদ্যুৎ উৎপাদন প্রতিবেদন, ২১ নভেম্বর ২০২৬ — “Plants in operation” তালিকা মূল সূত্র। আমাদের কাছে তালিকাভুক্ত ১৩৬টি বিদ্যুৎকেন্দ্র/ব্লক (চালু ১৩৫টি, রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের প্রথম ইউনিট পরীক্ষামূলক চালু), মোট স্থাপিত ক্ষমতা ২৭,৬৪৫ মেগাওয়াট। এক সারি = BPDB রেজিস্টারের একটি এন্ট্রি/ব্লক; একই ক্রমিকের a/b উপ-ইউনিট একত্র করা হয়েছে। আমদানি করা বিদ্যুৎ (আদানি গোড্ডা, ভারত; ভেড়ামারা HVDC; ত্রিপুরা; নেপাল), ক্যাপটিভ কেন্দ্র (মালঞ্চ), কমিশনিং পর্যায়ের রূপসা ৮০০ মেগাওয়াট এবং চুক্তি-মেয়াদোত্তীর্ণ কেন্দ্র (মেঘনাঘাট MPL ৪৫০, সিরাজগঞ্জ ২ মেগাওয়াট বায়ু) ধরা হয়নি। বাংলা নাম শুধু যাচাই করা ক্ষেত্রে দেওয়া, বাকিগুলোতে নেই। অবস্থান (সবচেয়ে ছোট parent) সহায়ক সূত্রে যাচাই করা; যেখানে উপজেলার নিচে যাচাই হয়নি সেখানে জেলাই parent।',
  cantonments:'তথ্যসূত্র: বাংলাদেশ সেনাবাহিনীর অফিসিয়াল Cantonment Locations তালিকা (join.army.mil.bd) মূল সূত্র — ২৭টি; সেখানে না থাকা যমুনা, মিঠামইন, বরিশাল ও পদ্মা সেনানিবাস প্রতিরক্ষা মন্ত্রণালয়ের ১২ মার্চ ২০২৫ নাম-পরিবর্তন প্রজ্ঞাপন অনুযায়ী (পূর্বনামসহ), লালমনিরহাট ও সিলেট সেনানিবাস ISPR-এর সরকারি প্রকাশনা অনুযায়ী এবং গুইমারা সেনানিবাস সহায়ক সূত্রে যাচাই করে যোগ করা — আমাদের কাছে তালিকাভুক্ত মোট ৩৪টি। সেনাবাহিনীর তালিকাটি পুরনো (নতুন সেনানিবাসগুলো নেই), তাই তালিকা সম্পূর্ণ বলে দাবি করা হচ্ছে না; বাংলাদেশ সামরিক একাডেমি (ভাটিয়ারী) শিক্ষাপ্রতিষ্ঠান বলে সেনানিবাস হিসেবে ধরা হয়নি। বরিশাল সেনানিবাস মূলত বাকেরগঞ্জ উপজেলার লেবুখালীতে, অংশ দুমকি-মির্জাগঞ্জ দিকেও বিস্তৃত।',
+ mouzas:'তথ্যসূত্র: BBS GIS/ArcGIS মৌজা সীমানা তালিকা — আমাদের কাছে তালিকাভুক্ত ৬৩,২৩৮টি মৌজা (একই মৌজা একাধিক ইউনিয়ন/ওয়ার্ডে বিস্তৃত হলে (Part) আলাদা সারি); parent ইউনিয়ন ৫৫,৫৮৬, পৌরসভা ৫,৫৯০, সিটি কর্পোরেশন ১,২৮০, উপজেলা ৭৮২। সোর্সে বাংলা নাম নেই — ৫৪,১৭৮টির বাংলা নাম একই নামের গ্রাম/সিটি এলাকা/পৌর এলাকা বা parent এলাকার বাংলা নাম থেকে মিলিয়ে বসানো, বাকি ৯,০৬০টি dash (অনুমান করা হয়নি)।',
  'bank-branches':'তথ্যসূত্র: বাংলাদেশ ব্যাংক, Banking Statistics Division — List of Reporting Branches and their Code Numbers of All Scheduled Banks in Bangladesh as on 31 August 2026 (bb.org.bd/econdata/bs/geo_bank.pdf) — ৬১টি তফসিলি ব্যাংকের ১১,৫৩৩টি reporting branch, প্রধান কার্যালয় ৬০টি এর অন্তর্ভুক্ত। নাম শুধু ইংরেজিতে (সোর্সে বাংলা নাম নেই); sub-branch ও agent outlet এই তালিকায় নেই। parent থানা/উপজেলা নাম মিলিয়ে (থানা ১১,২২৭, উপজেলা ৩০৪, শুধু জেলা ২)।',
  'medical-colleges':'তথ্যসূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি ও বেসরকারি মেডিকেল কলেজ তালিকা — সরকারি ৪০, বেসরকারি ৬৮, সশস্ত্র বাহিনী ৭, মোট ১১৫টি; আসন DGME তালিকা অনুযায়ী (৮টি সরকারি কলেজে ডেন্টাল ইউনিটের আসনসহ); বাংলা নাম সহায়ক বাংলা উইকিপিডিয়া থেকে; সর্বনিম্ন প্যারেন্ট যাচাই করা ঠিকানা থেকে (ইউনিয়ন ৮, থানা ৫০, পৌরসভা ১৫, উপজেলা ৩০, সিটি কর্পোরেশন ১১, শুধু জেলা ১)।',
  'gas-fields':'তথ্যসূত্র: বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৪-ভিত্তিক NCTB পাঠ্যবইয়ের ২৯টি গ্যাসক্ষেত্রের তালিকা (উৎপাদন চলছে ২০, শুরু হয়নি ৪, স্থগিত ৫); আবিষ্কারের বছর ও সর্বনিম্ন অবস্থান সহায়ক সূত্র থেকে যাচাই করা; ছাতকের মূল অবস্থান দোয়ারাবাজার উপজেলার টেংরাটিলা; কুতুবদিয়া ও সাঙ্গু বঙ্গোপসাগরে সমুদ্রভিত্তিক ক্ষেত্র বলে নিকটবর্তী জেলাই parent, বিবরণে offshore অবস্থান দেওয়া।',
@@ -429,6 +431,7 @@ const SOURCES_EN={
  'primary-schools':'Source: Directorate of Primary Education IPEMIS school directory (ipemis.dpe.gov.bd/search-school), collected 28 December 2026 — Govt. Primary Schools 39,160, Newly Nationalized Schools 26,344, Experimental Schools 65; 65,569 total. Teachers 372,980, students 10,002,204 (student count missing for 10 schools) — matching the official IPEMIS totals. Private and kindergarten schools are not in this list. Smallest matched parent (union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194).',
  'power-plants':'Source: Bangladesh Power Development Board (BPDB) Daily Electricity Generation Report, 21 November 2026 — the “Plants in operation” register as base. 136 power plants/blocks listed with us (135 operating; Rooppur Nuclear Power Plant Unit 1 on test run), total installed capacity 27,645 MW. One row = one BPDB register entry/block; a/b sub-units under one serial are merged. Imported power (Adani Godda in India, Bheramara HVDC, Tripura, Nepal), the captive Malancha plant, the Rupsha 800 MW plant still commissioning, and contract-expired plants (Meghnaghat MPL 450 MW, Sirajganj 2 MW wind) are excluded. Bengali names are given only where verified. Location (smallest parent) verified from supporting sources; district is the parent where nothing smaller could be verified.',
  cantonments:'Source: Bangladesh Army official Cantonment Locations list (join.army.mil.bd) as base — 27; Jamuna, Mithamoin, Barishal and Padma cantonments, absent there, added per the Ministry of Defence renaming notification of 12 March 2025 (with former names), Lalmonirhat and Sylhet cantonments per official ISPR releases, and Guimara Cantonment verified from supporting sources — 34 listed with us. The Army list is old (newer cantonments missing), so completeness is not claimed; Bangladesh Military Academy (Bhatiari) is an academy, not counted as a cantonment. Barishal Cantonment is mainly in Bakerganj Upazila (Lebukhali), with part extending toward Dumki-Mirzaganj.',
+ mouzas:'Source: BBS GIS/ArcGIS mauza boundary list — 63,238 mouzas listed with us (a mouza spanning several unions/wards appears as separate (Part) rows); parent union 55,586, municipality 5,590, city corporation 1,280, upazila 782. The source has no Bengali names — Bengali names for 54,178 are matched from same-named villages/city areas/municipality areas or the parent area, the remaining 9,060 are dash (not guessed).',
  'bank-branches':'Source: Bangladesh Bank, Banking Statistics Division — List of Reporting Branches and their Code Numbers of All Scheduled Banks in Bangladesh as on 31 August 2026 (bb.org.bd/econdata/bs/geo_bank.pdf) — 11,533 reporting branches of 61 scheduled banks, including 60 head offices. Names are English only (the source has no Bengali names); sub-branches and agent outlets are not in this list. Parent matched by thana/upazila name (thana 11,227, upazila 304, district-only 2).',
  'medical-colleges':'Source: Directorate General of Medical Education (DGME) portal list of public and private medical colleges — 40 public, 68 private, 7 armed forces, 115 total; seats per DGME (including dental-unit seats at 8 public colleges); Bengali names from supporting Bengali Wikipedia; smallest parent from verified addresses (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1).',
  'gas-fields':'Source: 29 gas fields listed in the NCTB textbook based on Bangladesh Economic Survey 2024 (20 producing, 4 not started, 5 postponed); discovery year and smallest verified location from supporting sources; Chhatak is mainly at Tengratila in Dowarabazar Upazila; Kutubdia and Sangu are offshore in the Bay of Bengal, so the nearest district is the parent and the offshore location is stated in the description.',
@@ -661,7 +664,7 @@ function areaStats(){
    ||(r.city_corporation_id&&ccDist[r.city_corporation_id])||null;
  const newer={'health-facilities':load('health_facilities'),'medical-colleges':load('medical_colleges'),
    'gas-fields':load('gas_fields'),'gi-products':load('gi_products'),
-   'export-processing-zones':load('export_processing_zones'),'weather-stations':load('weather_stations'),'education-institutions':load('education_institutions'),'primary-schools':load('primary_schools'),'bank-branches':load('bank_branches'),cantonments:load('cantonments'),'power-plants':load('power_plants')};
+   'export-processing-zones':load('export_processing_zones'),'weather-stations':load('weather_stations'),'education-institutions':load('education_institutions'),'primary-schools':load('primary_schools'),'bank-branches':load('bank_branches'),cantonments:load('cantonments'),'power-plants':load('power_plants'),mouzas:load('mouzas')};
  for(const [k,rows] of Object.entries(newer)){
    const cd={},ct={};
    for(const r of rows){const d=districtOf(r);
@@ -683,7 +686,7 @@ function areaStats(){
      postOffices:c('postOffices'),
      'health-facilities':c('health-facilities'),'medical-colleges':c('medical-colleges'),
      'gas-fields':c('gas-fields'),'gi-products':c('gi-products'),
-     'export-processing-zones':c('export-processing-zones'),'weather-stations':c('weather-stations'),'education-institutions':c('education-institutions'),'primary-schools':c('primary-schools'),cantonments:c('cantonments'),'power-plants':c('power-plants'),'bank-branches':c('bank-branches'),
+     'export-processing-zones':c('export-processing-zones'),'weather-stations':c('weather-stations'),'education-institutions':c('education-institutions'),'primary-schools':c('primary-schools'),cantonments:c('cantonments'),'power-plants':c('power-plants'),'bank-branches':c('bank-branches'),mouzas:c('mouzas'),
      gravesShare:graves.length?c('graves')/graves.length*100:0,
      postOfficesPerLakh:pop?c('postOffices')/pop*100000:0,
      avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
@@ -716,7 +719,7 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
    ports:'ports',universities:'universities','health-facilities':'health-facilities',
    'medical-colleges':'medical-colleges','gas-fields':'gas-fields','gi-products':'gi-products',
    'export-processing-zones':'export-processing-zones','weather-stations':'weather-stations','education-institutions':'education-institutions','primary-schools':'primary-schools',
-   postOffices:'post-offices',cantonments:'cantonments','power-plants':'power-plants','bank-branches':'bank-branches'};
+   postOffices:'post-offices',cantonments:'cantonments','power-plants':'power-plants','bank-branches':'bank-branches',mouzas:'mouzas'};
  const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>{const t=COUNT_TABLE[k],v=r[k]||0;
      return `<td class="num">${t&&v?`<a href="/${t}?${linkTable==='divisions'?'division_id':'district_id'}=${r.d.id}${isEn()?'&lang=en':''}#table-main">${fmt(k,v)}</a>`:fmt(k,v)}</td>`;}).join('')+'</tr>').join('');
@@ -812,7 +815,7 @@ function analysisHtml(q){
   ['households','খানা','Households'],['avgHousehold','গড় খানার আকার','Avg household size'],
   ['sexRatio','নারী (প্রতি ১০০ পুরুষে)','Females per 100 males'],
   ['districts','জেলা','Districts'],['upazilas','উপজেলা','Upazilas'],
-  ['unions','ইউনিয়ন','Unions'],['villages','গ্রাম','Villages'],
+  ['unions','ইউনিয়ন','Unions'],['villages','গ্রাম','Villages'],['mouzas','মৌজা','Mouzas'],
   ['villagesPerUnion','প্রতি ইউনিয়নে গ্রাম','Villages per union'],
   ['graves','বধ্যভূমি ও গণকবর','Killing fields'],['thanas','থানা','Thanas'],
   ['postcodes','পোস্টকোড','Postcodes'],['tourist','ভ্রমণের জায়গা','Tourist places']];
@@ -966,6 +969,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  if(table==='education-institutions'){add('EIIN',row.eiin);addHtml('স্তর',filterCell(table,'level',row.level,row.level?(isEn()?row.level.replace(/_/g,' '):(LEVEL_BN[row.level]||row.level)):null));addHtml('পরিচালনা',filterCell(table,'management',row.management,row.management?(isEn()?row.management.replace(/_/g,' '):(MGMT_BN[row.management]||row.management)):null));addHtml('এমপিওভুক্ত',row.is_mpo==null?null:filterCell(table,'is_mpo',row.is_mpo,row.is_mpo?L('হ্যাঁ','Yes'):L('না','No')));addHtml('ডাকঘর',filterCell(table,'post_office_en',row.post_office_en,row.post_office_en));}
  if(table==='primary-schools'){add('কোড',row.code);if(row.teachers!=null)addHtml('শিক্ষক',filterCell(table,'teachers',row.teachers,bnNum(row.teachers)));if(row.students!=null)addHtml('শিক্ষার্থী',filterCell(table,'students',row.students,bnNum(row.students)));addHtml('ক্লাস্টার',filterCell(table,isEn()?'cluster_en':'cluster_bn',isEn()?row.cluster_en:row.cluster_bn,isEn()?(row.cluster_en||row.cluster_bn):(row.cluster_bn||row.cluster_en)));}
   if(table==='power-plants'){addHtml('জ্বালানি',filterCell(table,'fuel',row.fuel,isEn()?FUEL_EN[row.fuel]:FUEL_BN[row.fuel]));addHtml('মালিক/পরিচালক',filterCell(table,'owner_en',row.owner_en,row.owner_en));addHtml('মালিকানা',filterCell(table,'ownership',row.ownership,isEn()?OWN_EN[row.ownership]:OWN_BN[row.ownership]));if(row.capacity_mw!=null)add('স্থাপিত ক্ষমতা',bnNum(row.capacity_mw)+(isEn()?' MW':' মেগাওয়াট'));}
+ if(table==='mouzas'){add('কোড',row.code);if(row.ward)addHtml('ওয়ার্ড',filterCell(table,'ward',row.ward,row.ward));}
  if(table==='cantonments'&&(row.former_name_bn||row.former_name_en))add('পূর্বনাম',isEn()?(row.former_name_en||row.former_name_bn):(row.former_name_bn||row.former_name_en));
  if(table==='bank-branches'){addHtml('ব্যাংক',filterCell(table,'bank_en',row.bank_en,row.bank_en));add('ব্যাংক কোড',row.bank_code);add('শাখা কোড',row.branch_code);add('প্রধান কার্যালয়',row.is_head_office?L('হ্যাঁ','Yes'):L('না','No'));}
  if(table==='medical-colleges'&&row.seats!=null)addHtml('আসন',filterCell(table,'seats',row.seats,bnNum(row.seats)));
@@ -1024,7 +1028,7 @@ const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:
  municipality:'Municipalities',massgraves:'Killing Fields & Mass Graves',postcodesTab:'Post Offices & Postcodes',
  thanasTab:'Thanas',postOfficesTab:'Post Offices',touristTab:'Tourist Places',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
  postcodesTitle:'Postcodes',thanasTitle:'Thanas (Police Stations)',postOfficesTitle:'Post Offices',
- riversTab:'Rivers',haorsTab:'Haors',bilsTab:'Bils',islandsTab:'Islands',charsTab:'Chars',hillsTab:'Hills',waterfallsTab:'Waterfalls',forestsTab:'Forests & National Parks',railwayStationsTab:'Railway Stations',airportsTab:'Airports',portsTab:'River Ports',universitiesTab:'Universities',healthFacilitiesTab:'Health Facilities',educationInstitutionsTab:'Education Institutions',primarySchoolsTab:'Govt. Primary Schools',medicalCollegesTab:'Medical Colleges',gasFieldsTab:'Gas Fields',bankBranchesTab:'Bank Branches',giProductsTab:'GI Products',epzTab:'Export Processing Zones',weatherStationsTab:'Weather Stations',cantonmentsTab:'Cantonments',powerPlantsTab:'Power Plants',
+ riversTab:'Rivers',haorsTab:'Haors',bilsTab:'Bils',islandsTab:'Islands',charsTab:'Chars',hillsTab:'Hills',waterfallsTab:'Waterfalls',forestsTab:'Forests & National Parks',railwayStationsTab:'Railway Stations',airportsTab:'Airports',portsTab:'River Ports',universitiesTab:'Universities',healthFacilitiesTab:'Health Facilities',educationInstitutionsTab:'Education Institutions',primarySchoolsTab:'Govt. Primary Schools',medicalCollegesTab:'Medical Colleges',gasFieldsTab:'Gas Fields',bankBranchesTab:'Bank Branches',giProductsTab:'GI Products',epzTab:'Export Processing Zones',weatherStationsTab:'Weather Stations',cantonmentsTab:'Cantonments',mouzasTab:'Mouzas',powerPlantsTab:'Power Plants',
  'special-units':'Special Units',loadMore:'Load more',footer:'Sources',
  districts:'Districts',upazilas:'Upazilas',unions:'Unions',villages:'Villages',
  cityAreas:'City Areas',muniAreas:'Municipality Areas',
@@ -1088,7 +1092,7 @@ function render(meta,prerender,status){
   rivers:'nature',haors:'nature',bils:'nature',islands:'nature',chars:'nature',hills:'nature',waterfalls:'nature',forests:'nature','weather-stations':'nature',
   'railway-stations':'transport',airports:'transport',ports:'transport',
   universities:'eduhealth','education-institutions':'eduhealth','primary-schools':'eduhealth','medical-colleges':'eduhealth','health-facilities':'eduhealth',
-  tourist:'places',postcodes:'places',massgraves:'places',cantonments:'places',
+  mouzas:'admin',tourist:'places',postcodes:'places',massgraves:'places',cantonments:'places',
   'gi-products':'economy','export-processing-zones':'economy','gas-fields':'economy','bank-branches':'economy','power-plants':'economy'};
  const activeGroup=TAB_GROUP[activeTab];
  html=html.replace(/<summary class="tab( active)?" data-group="([^"]+)"/g,
@@ -1384,6 +1388,7 @@ const TABLE_COLS={
  'primary-schools':[districtCol,typeCol,['শিক্ষক',r=>textCell(r.teachers!=null?bnNum(r.teachers):'—'),'teachers'],['শিক্ষার্থী',r=>textCell(r.students!=null?bnNum(r.students):'—'),'students']],
  'power-plants':[districtCol,['জ্বালানি',r=>filterCell('power-plants','fuel',r.fuel,isEn()?FUEL_EN[r.fuel]:FUEL_BN[r.fuel]),'fuel'],['মালিক/পরিচালক',r=>filterCell('power-plants','owner_en',r.owner_en,r.owner_en),'owner_en'],['মালিকানা',r=>filterCell('power-plants','ownership',r.ownership,isEn()?OWN_EN[r.ownership]:OWN_BN[r.ownership]),'ownership'],statusCol,['ক্ষমতা (মেগাওয়াট)',r=>textCell(r.capacity_mw!=null?bnNum(r.capacity_mw):'—'),'capacity_mw']],
  cantonments:[districtCol],
+ mouzas:[districtCol],
  'bank-branches':[districtCol,['ব্যাংক',r=>filterCell('bank-branches','bank_en',r.bank_en,r.bank_en||'—'),'bank_en']],
  'medical-colleges':[districtCol,typeCol,['আসন',r=>textCell(r.seats!=null?bnNum(r.seats):'—'),'seats']],
  'gas-fields':[districtCol,statusCol,['আবিষ্কার',r=>textCell(r.discovery_year!=null?bnYear(r.discovery_year):'—'),'discovery_year']],
@@ -1400,7 +1405,7 @@ const TABLE_COLS={
 // class, so they wrapped like text and ballooned under auto layout
 // (postcode column 145px for "1000"); population/households/# had it.
 const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata','beds','seats','discovery_year','registration_no','application_year','area_acres','teachers','students']);
-const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','bank-branches','cantonments','power-plants']);
+const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','bank-branches','cantonments','power-plants','mouzas']);
 // Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
 // pagination so JS on/off show the same order. Header click toggles
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
@@ -1550,7 +1555,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
 const linkList=dataTable;
 // Table region: the only part re-fetched on SPA sort/pager/filter, so the
 // rest of the page (hero, detail facts, embedded map) is never reloaded.
-const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
+const TR=(name,lazy)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}"${lazy?' data-lazy="1"':''}>`,TRE='</div><!--table-region-end-->';
 // One search, own boxed section above the tables (Jumman, 2026-12-26):
 // a single ?q= filters EVERY table on the page, not just the first.
 // The box sits outside every table region, so a JS-on fragment swap of
@@ -1614,7 +1619,7 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // boosts that table by 3: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
-const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26,'health-facilities':17,'medical-colleges':18,'gas-fields':15,'gi-products':20,'export-processing-zones':17,'weather-stations':17,'education-institutions':19,'primary-schools':19,'bank-branches':20,cantonments:17,'power-plants':16};
+const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26,'health-facilities':17,'medical-colleges':18,'gas-fields':15,'gi-products':20,'export-processing-zones':17,'weather-stations':17,'education-institutions':19,'primary-schools':19,'bank-branches':20,cantonments:17,'power-plants':16,mouzas:7};
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -1642,6 +1647,7 @@ for(const [words,table] of [
  [['শিক্ষা প্রতিষ্ঠান','শিক্ষাপ্রতিষ্ঠান','স্কুল','কলেজ','মাদ্রাসা','কারিগরি প্রতিষ্ঠান','education institution','education institutions','school','schools','college','colleges','madrasa','madrasas'],'education-institutions'],
  [['বিদ্যুৎকেন্দ্র','বিদ্যুৎ কেন্দ্র','power plant','power plants','power station'],'power-plants'],
  [['সেনানিবাস','ক্যান্টনমেন্ট','cantonment','cantonments'],'cantonments'],
+ [['মৌজা','মৌজাসমূহ','mouza','mouzas','mauza'],'mouzas'],
  [['ব্যাংক শাখা','ব্যাংক','bank branch','bank branches','bank'],'bank-branches'],
  [['মেডিকেল কলেজ','মেডিকেল কলেজসমূহ','medical college','medical colleges'],'medical-colleges'],
  [['গ্যাসক্ষেত্র','গ্যাস ক্ষেত্র','gas field','gas fields'],'gas-fields'],
@@ -1796,44 +1802,73 @@ function normEntry(row){
  return e;
 }
 
-// Precomputed search index (2026-12-28, mirrors lib/handler.js):
-// data/search_index.json.gz holds each searchable row's joined +
-// folded haystack. Queries scan two big strings, then only candidate
-// rows are loaded and scored as before — results unchanged. Cold
-// search previously norm+folded 730k values and timed out on Vercel.
-// Regenerate after data changes: node api-server/scripts/build-search-index.js
+// Precomputed search index v2 (lightweight, 2026-12-28): cold search
+// used to gunzip+JSON-parse a 90MB index (9.3MB gz) holding BOTH the
+// exact and folded haystack of all 287k rows. v2 keeps the same file
+// name but a compact binary payload: folded haystack blob only, plus
+// an exact-haystack supplement for rows whose fold transforms the
+// text (st. -> saint, comilla -> cumilla, ward no. 51 -> ward51,
+// ড় -> র ...), where a folded scan alone could miss an exact
+// fragment. Candidate rows are then scored exactly as before, so
+// results are unchanged. A v1 JSON index (preview before the v2 zip
+// lands) is still read. Regenerate after any data change:
+// node api-server/scripts/build-search-index.js
+// Missing/corrupt index falls back to full scan.
 let _searchIndex=null,_searchIndexBad=false;
 function searchIndex(){
  if(_searchIndex||_searchIndexBad)return _searchIndex;
  try{
-  const raw=load('search_index');
-  const rows=raw.rows,n=rows.length;
-  const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
-  const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
-  const jParts=new Array(n),fParts=new Array(n);
-  for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
-    jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
-  _searchIndex={tables:raw.tables,tableIdx,ids,jOff,fOff,
-    joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
-  delete cache.search_index;
+  const dir=path.join(__dirname,'..','data');
+  const raw=zlib.gunzipSync(fs.readFileSync(path.join(dir,'search_index.json.gz')));
+  if(raw.subarray(0,6).toString('latin1')==='BGIX2\n'){
+   const nl=raw.indexOf(10,6),head=JSON.parse(raw.subarray(6,nl).toString('utf8'));
+   const n=head.n,sup=head.sup||0;let p=nl+1;
+   const ids=new Int32Array(n);
+   for(let i=0;i<n;i++){ids[i]=raw.readInt32LE(p);p+=4;}
+   const fOff=new Int32Array(n+1);
+   for(let i=0;i<n;i++){fOff[i+1]=fOff[i]+raw.readUInt16LE(p)+1;p+=2;}
+   const supIdx=new Int32Array(sup);
+   for(let i=0;i<sup;i++){supIdx[i]=raw.readInt32LE(p);p+=4;}
+   const supOff=new Int32Array(sup+1);
+   for(let i=0;i<sup;i++){supOff[i+1]=supOff[i]+raw.readUInt16LE(p)+1;p+=2;}
+   const fjoinedAll=raw.subarray(p,p+head.fBytes).toString('utf8');p+=head.fBytes;
+   const supAll=sup?raw.subarray(p,p+head.supBytes).toString('utf8'):'';
+   const tables=[],tableIdx=new Uint8Array(n);let at=0;
+   head.tables.forEach(([name,count],ti)=>{tables.push(name);tableIdx.fill(ti,at,at+count);at+=count;});
+   _searchIndex={tables,tableIdx,ids,fOff,fjoinedAll,supIdx,supOff,supAll};
+  }else{ // v1 JSON index
+   const parsed=JSON.parse(raw.toString('utf8')),rows=parsed.rows,n=rows.length;
+   const tableIdx=new Uint8Array(n),ids=new Int32Array(n);
+   const jOff=new Int32Array(n+1),fOff=new Int32Array(n+1);
+   const jParts=new Array(n),fParts=new Array(n);
+   for(let i=0;i<n;i++){const r=rows[i];tableIdx[i]=r[0];ids[i]=r[1];jParts[i]=r[2];fParts[i]=r[3];
+     jOff[i+1]=jOff[i]+r[2].length+1;fOff[i+1]=fOff[i]+r[3].length+1;}
+   _searchIndex={tables:parsed.tables,tableIdx,ids,jOff,fOff,
+     joinedAll:jParts.join('\n'),fjoinedAll:fParts.join('\n')};
+  }
  }catch(e){_searchIndexBad=true;}
  return _searchIndex;
 }
 function indexCandidates(term,ft){
+ // Row indexes (index order) whose haystack may contain term/ft;
+ // scoring the candidates decides the real matches.
  const idx=searchIndex();if(!idx)return null;
  const found=new Set();
- const scan=(hay,off,needle)=>{
+ const scan=(hay,off,needle,map)=>{
    if(!needle)return;
    let pos=hay.indexOf(needle);
    while(pos!==-1){
      let lo=0,hi=off.length-2;
      while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
-     found.add(lo);
-     pos=hay.indexOf(needle,off[lo+1]);
+     found.add(map?map[lo]:lo);
+     pos=hay.indexOf(needle,off[lo+1]); // one hit per row is enough
    }
  };
- scan(idx.joinedAll,idx.jOff,term);
- if(ft)scan(idx.fjoinedAll,idx.fOff,ft);
+ if(idx.joinedAll){scan(idx.joinedAll,idx.jOff,term);if(ft)scan(idx.fjoinedAll,idx.fOff,ft);}
+ else{
+   scan(idx.fjoinedAll,idx.fOff,ft||foldBn(term));
+   if(idx.supAll)scan(idx.supAll,idx.supOff,term,idx.supIdx);
+ }
  return [...found].sort((a,b)=>a-b);
 }
 function candidateIdSet(table,term,ft){
@@ -1872,7 +1907,7 @@ function scoreEntry(entry,nt,ft,table){
 }
 
 // ---- plain153 search layer (mirrors lib/handler.js; index unchanged) ----
-const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
+const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments',mouzas:'মৌজা mouza mauza','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
 const TABLE_LABEL_FOLDED={};for(const [t,v] of Object.entries(TABLE_LABEL))TABLE_LABEL_FOLDED[t]=foldBn(v);
 const RIVER_ALIAS={padma:'পদ্মা',jamuna:'যমুনা',meghna:'মেঘনা',brahmaputra:'ব্রহ্মপুত্র',surma:'সুরমা',kushiyara:'কুশিয়ারা',teesta:'তিস্তা',tista:'তিস্তা',karnaphuli:'কর্ণফুলী',buriganga:'বুড়িগঙ্গা',shitalakshya:'শীতলক্ষ্যা',turag:'তুরাগ',balu:'বালু',dhaleshwari:'ধলেশ্বরী',gorai:'গড়াই',madhumati:'মধুমতি',payra:'পায়রা',halda:'হালদা',sangu:'সাঙ্গু',matamuhuri:'মাতামুহুরী',feni:'ফেনী',gomti:'গোমতী',gumti:'গোমতী',kumar:'কুমার',bhairab:'ভৈরব',rupsha:'রূপসা',pashur:'পশুর',bangshi:'বংশী',lakhya:'লক্ষ্যা',old_brahmaputra:'পুরাতন ব্রহ্মপুত্র'};
 const isExactTextField=(table,f)=>
@@ -1949,7 +1984,7 @@ function matchScoreMulti(table,row,tokens){
   }
   return sum;
 }
-const NO_INJECT=new Set(['villages','city-areas','municipality-areas','primary-schools']);
+const NO_INJECT=new Set(['villages','city-areas','municipality-areas','primary-schools','mouzas']);
 function multiCandidateIds(table,tokens){
   const set=new Set();let any=false;
   for(const token of tokens){
@@ -2097,6 +2132,123 @@ function canonSlug(s){
  return s.trim().toLowerCase().replace(/_/g,'-');
 }
 
+
+// Related lists on a detail page (lightweight, 2026-12-28): a division
+// detail used to render 35 related tables inline (~271KB HTML, ~11k
+// tags) and cold-load every table to count them (~2.4s local). Now
+// counts come from precomputed data/related_counts.json.gz
+// (scripts/build-related-counts.js; regenerate after data changes),
+// only the first related section (child table first) renders inline,
+// and the rest are placeholders — heading, count sentence and a link
+// to the filtered list (JS-off) — that app.js swaps for the real
+// section (?fragment=table&region=…) as they near the viewport.
+// A section named by page/sort params renders inline so shared links
+// show the same page JS-off. ?q= search-filtered detail and a missing
+// counts file keep the old full render. RELATED mirrors the API
+// parent filters exactly; rows match with matchesParent, so detail
+// counts equal API filter counts.
+const DETAIL_FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id','city-areas':'city_area_id','municipality-areas':'municipality_area_id'};
+const RELATED={
+  division_id:['districts','upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches','mouzas'],
+  district_id:['upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches','mouzas'],
+  upazila_id:['unions','villages','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches','mouzas'],
+  union_id:['villages','mass-graves','tourist-places','universities','railway-stations','airports','ports','health-facilities','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','mouzas'],
+  village_id:['mass-graves','tourist-places','universities','railway-stations','airports','ports','health-facilities','medical-colleges','gi-products','export-processing-zones'],
+  city_area_id:['tourist-places','mass-graves','universities','railway-stations','airports','ports','health-facilities'],
+  thana_id:['tourist-places','post-offices','mass-graves','universities','railway-stations','airports','ports','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches'],
+  postcode_id:['post-offices'],
+  city_corporation_id:['city-areas','thanas','post-offices','mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities','primary-schools','power-plants','bank-branches','mouzas'],
+  municipality_id:['municipality-areas','mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities','primary-schools','power-plants','mouzas'],
+  municipality_area_id:['mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities'],
+  special_unit_id:['villages'],
+};
+function relatedTablesFor(table){
+ const fk=DETAIL_FK[table],ch=CHILDREN[table];
+ let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
+ if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
+ if(table==='rivers')relTables=['rivers','ports'];
+ return {fk,ch,relTables};
+}
+const relatedRegion=(ch,t)=>ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
+const relatedParamNames=(ch,t)=>ch&&t===ch[0]?['page','sort','order']
+  :t==='tourist-places'?['touristPage','tsort','torder']
+  :['page_'+t,'sort_'+t,'order_'+t];
+let _relatedCounts=null,_relatedCountsBad=false;
+function relatedCountsFor(table,row){
+ if(_relatedCountsBad)return null;
+ try{
+  if(!_relatedCounts)_relatedCounts=load('related_counts').counts;
+ }catch(e){_relatedCountsBad=true;return null;}
+ const fk=DETAIL_FK[table];
+ const byParent=table==='rivers'?_relatedCounts.rivers
+   :fk?_relatedCounts[fk]:null;
+ return byParent?byParent[row.id]||{}:null;
+}
+function relatedRowsFor(table,row,t){
+ if(table==='rivers'&&t==='rivers')
+   return load('rivers').filter(r=>r.parent_river_id===row.id);
+ if(table==='rivers'&&t==='ports')
+   return load('ports').filter(r=>Array.isArray(r.river_ids)&&r.river_ids.includes(row.id));
+ return load(TABLES[t].file).filter(r=>matchesParent(r,DETAIL_FK[table],row.id));
+}
+function relatedSentenceHtml(table,row,t,count){
+ const isKids=table==='rivers'&&t==='rivers';
+ return isKids?(isEn()
+   ?`<strong>${bnNum(count)}</strong> distributaries listed with us so far of <a href="${detailPath('rivers',row)}?lang=en">${esc(nm(row))}</a>:`
+   :`<a href="${detailPath('rivers',row)}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(count)}টি</strong> শাখা নদী:`)
+  :listSentenceHtml(t,count,row,table);
+}
+function relatedSectionHtml(table,row,t,rows0,q,detailParams){
+ const {ch}=relatedTablesFor(table);
+ const [pp,sp,op]=relatedParamNames(ch,t);
+ const rows=sortRows(t,qFilter(rows0,q.q,t),{sort:q[sp],order:q[op]});
+ if(q.q&&!rows.length)return null;
+ const pg=pageInfo(q,rows.length,pp);
+ const region=relatedRegion(ch,t);
+ const isKids=table==='rivers'&&t==='rivers';
+ const html=TR(region)
+  +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
+  +sectionHead(`<p>${relatedSentenceHtml(table,row,t,rows.length)}</p>`,'table-'+region,'sentence')
+  +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
+  +TRE;
+ return {html,rows,pg,region};
+}
+function relatedPlaceholderHtml(table,row,t,count){
+ const {fk,ch}=relatedTablesFor(table);
+ const region=relatedRegion(ch,t);
+ const isKids=table==='rivers'&&t==='rivers';
+ const filter=fk?`${fk}=${row.id}`:t==='rivers'?`parent_river_id=${row.id}`:`river_ids=${row.id}`;
+ return TR(region,true)
+  +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
+  +sectionHead(`<p>${relatedSentenceHtml(table,row,t,count)}</p>`,'table-'+region,'sentence')
+  +`<p><a href="/${t}?${filter}${isEn()?'&lang=en':''}#table-main">${L('তালিকা দেখুন','View list')}</a></p>`
+  +TRE;
+}
+function detailParamsFor(table,q,relTables){
+ const {ch}=relatedTablesFor(table);
+ const detailParams={};
+ if(q.perPage)detailParams.perPage=q.perPage;
+ if(q.q)detailParams.q=q.q; // one ?q= filters every related table below
+ for(const t of relTables){const [pp,sp,op]=relatedParamNames(ch,t);
+  if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
+  if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
+ return detailParams;
+}
+// One related section on its own (?fragment=table&region=…): lazy
+// placeholder swap and SPA sort/pager fetch only this section, so the
+// server loads one table instead of rendering the whole detail page
+// and regex-extracting the region from it.
+function detailFragmentHtml(parts,q){
+ if(!Object.hasOwn(TABLES,parts[0])||(parts.length!==2&&parts.length!==3))return null;
+ const table=parts[0],row=byId(table,parts[1]);
+ if(!row)return null;
+ const {ch,relTables}=relatedTablesFor(table);
+ const t=relTables.find(x=>relatedRegion(ch,x)===q.region);
+ if(!t)return null;
+ const section=relatedSectionHtml(table,row,t,relatedRowsFor(table,row,t),
+   q,detailParamsFor(table,q,relTables));
+ return section?section.html:null;
+}
 const SLUG_ALIAS={browse:'divisions',city:'city-corporations',
  municipality:'municipalities',massgraves:'mass-graves',
  tourist:'tourist-places',special:'special-units'};
@@ -2258,7 +2410,7 @@ module.exports=async(req,res)=>{
  // home from every page (round 39).
  currentPath='/'+parts.join('/');
  const cq=new URLSearchParams(url.searchParams);cq.delete('path');if(injectedId)cq.delete('id');if(injectedSlug)cq.delete('slug');currentQuery=cq.toString();
- let out;
+ let out,fragmentHtml=null;
  try{
   // Round 24 validation (see ALL_FILTERS note): reject what would
   // otherwise silently mislead, before any route renders.
@@ -2275,7 +2427,12 @@ module.exports=async(req,res)=>{
   const badSort=parts[0]!=='analysis'&&Object.keys(q).find(k=>
     ((k==='sort'||k==='tsort'||k.startsWith('sort_'))&&!SORT_KEYS.has(q[k]))
     ||((k==='order'||k==='torder'||k.startsWith('order_'))&&!['asc','desc'].includes(q[k])));
-  if(req.method!=='GET'&&req.method!=='HEAD')
+  fragmentHtml=(req.method==='GET'||req.method==='HEAD')
+    &&q.fragment==='table'&&q.region&&!badSort&&(q.q||'').length<=200
+    ?detailFragmentHtml(parts,q):null;
+  if(fragmentHtml!==null)
+    out={html:fragmentHtml,status:200};
+  else if(req.method!=='GET'&&req.method!=='HEAD')
     out=errorPage(405,'পদ্ধতি চলবে না','Method not allowed',
       'এই পৃষ্ঠা শুধু পড়ার জন্য।','This page is read-only.',listTable);
   else if((q.q||'').length>200)
@@ -2481,86 +2638,61 @@ module.exports=async(req,res)=>{
       // field (union/village/city-area -> postcodes/post-offices,
       // thana -> postcodes) are gone.
       let relatedHtml='';const extraCounts=[];
-      const FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id','city-areas':'city_area_id','municipality-areas':'municipality_area_id'};
-      const fk=FK[table];
-      const RELATED={
-        division_id:['districts','upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches'],
-        district_id:['upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches'],
-        upazila_id:['unions','villages','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches'],
-        union_id:['villages','mass-graves','tourist-places','universities','railway-stations','airports','ports','health-facilities','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants'],
-        village_id:['mass-graves','tourist-places','universities','railway-stations','airports','ports','health-facilities','medical-colleges','gi-products','export-processing-zones'],
-        city_area_id:['tourist-places','mass-graves','universities','railway-stations','airports','ports','health-facilities'],
-        thana_id:['tourist-places','post-offices','mass-graves','universities','railway-stations','airports','ports','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches'],
-        postcode_id:['post-offices'],
-        city_corporation_id:['city-areas','thanas','post-offices','mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities','primary-schools','power-plants','bank-branches'],
-        municipality_id:['municipality-areas','mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities','primary-schools','power-plants'],
-        municipality_area_id:['mass-graves','tourist-places','railway-stations','airports','ports','universities','health-facilities'],
-        special_unit_id:['villages'],
-      };
-      const ch=CHILDREN[table];
-      let relTables=fk?(RELATED[fk]||[]).filter(t=>t!==table):[];
-      if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
-      const relKey=fk?table+':'+row.id:null;
-      let relData=relKey?relCache.get(relKey):null;
-      if(!relData){
-        relData=relTables
-          .map(t=>[t,load(TABLES[t].file).filter(r=>matchesParent(r,fk,row.id))])
-          .filter(([,rows])=>rows.length);
-        if(relKey){ if(relCache.size>=48)relCache.clear(); relCache.set(relKey,relData); }
+      const {fk,ch,relTables}=relatedTablesFor(table);
+      // Precomputed counts + lazy sections (see RELATED note above);
+      // ?q= or a missing counts file keeps the full render below.
+      const counts=q.q?null:relatedCountsFor(table,row);
+      let relData;
+      if(counts){
+        relData=relTables.filter(t=>counts[t]>0).map(t=>[t,null,counts[t]]);
+      }else{
+        const relKey=fk?table+':'+row.id:null;
+        relData=relKey?relCache.get(relKey):null;
+        if(!relData){
+          relData=relTables.filter(t=>table!=='rivers')
+            .map(t=>[t,load(TABLES[t].file).filter(r=>matchesParent(r,fk,row.id))])
+            .filter(([,rows])=>rows.length)
+            .map(([t,rows])=>[t,rows,rows.length]);
+          if(table==='rivers'){
+            // Rivers are parents of their distributaries
+            // (parent_river_id) and of the ports on them
+            // (port_rivers junction; Jumman, 2026-12-26).
+            const kids=relatedRowsFor(table,row,'rivers');
+            if(kids.length)relData.push(['rivers',kids,kids.length]);
+            const riverPorts=relatedRowsFor(table,row,'ports');
+            if(riverPorts.length)relData.push(['ports',riverPorts,riverPorts.length]);
+          }
+          if(relKey){ if(relCache.size>=48)relCache.clear(); relCache.set(relKey,relData); }
+        }
       }
-      // Rivers are parents of their distributaries (parent_river_id):
-      // reverse list শাখা নদীসমূহ, like every other parent-child relation.
-      if(table==='rivers'){
-        const kids=load('rivers').filter(r=>r.parent_river_id===row.id);
-        if(kids.length)relData.unshift(['rivers',kids]);
-        // Ports on this river (port_rivers junction; Jumman, 2026-12-26:
-        // বন্দর এর মূল প্যারেন্ট তার নদী) — নদী-বন্দরসমূহ below শাখা নদীসমূহ,
-        // only when ports exist for this river.
-        const riverPorts=load('ports').filter(r=>Array.isArray(r.river_ids)&&r.river_ids.includes(row.id));
-        if(riverPorts.length)relData.push(['ports',riverPorts]);
-      }
-      for(const [t,rows] of relData){
-        const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
+      for(const [t,,count] of relData){
+        const region=relatedRegion(ch,t);
         extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদীসমূহ','Distributaries')
           :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),
           // Explicit detail path (not bare #anchor): the count must
           // land on this page's related section even when copied,
           // middle-clicked, or clicked from a ?q=-filtered detail
           // where that section is hidden (Jumman, 2026-12-28).
-          `<a href="${detailPath(table,row)}${langQ()}#table-${region}">${isEn()?bnNum(rows.length):bnNum(rows.length)+'টি'}</a>`]);}
-      // Each related table paginates/sorts independently; child keeps the
-      // plain ?page=&sort= names, tourist its touristPage/tsort names.
-      const paramNames=t=>ch&&t===ch[0]?['page','sort','order']
-        :t==='tourist-places'?['touristPage','tsort','torder']
-        :['page_'+t,'sort_'+t,'order_'+t];
-      const detailParams={};
-      if(q.perPage)detailParams.perPage=q.perPage;
-      if(q.q)detailParams.q=q.q; // one ?q= filters every related table below
-      for(const [t] of relData){const [pp,sp,op]=paramNames(t);
-        if(q[pp]&&q[pp]!=='1')detailParams[pp]=q[pp];
-        if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
+          `<a href="${detailPath(table,row)}${langQ()}#table-${region}">${isEn()?bnNum(count):bnNum(count)+'টি'}</a>`]);}
+      // Each related table paginates/sorts independently; child keeps
+      // the plain ?page=&sort= names, tourist its touristPage/tsort.
+      const detailParams=detailParamsFor(table,q,relData.map(([t])=>t));
       let shownRelated=0;
-      for(const [t,rows0] of relData){const [pp,sp,op]=paramNames(t);
-        const rows=sortRows(t,qFilter(rows0,q.q,t),{sort:q[sp],order:q[op]});
-        // Search-filtered empty related lists are hidden, not shown as
-        // 0-count sections (Rajshahi detail with ?q= showed districts 0,
-        // villages 0 … — Jumman, 2026-12-28). Genuinely empty lists
-        // were already dropped from relData above.
-        if(q.q&&!rows.length)continue;
+      relData.forEach(([t,rows0,count],idx)=>{
+        const [pp,sp,op]=relatedParamNames(ch,t);
+        // Inline: first section, any section a shared link pages or
+        // sorts, and every section on the full-render path.
+        const inline=!counts||idx===0||(q[pp]&&q[pp]!=='1')||sortState(q,sp,op).sort;
+        if(!inline){shownRelated++;relatedHtml+=relatedPlaceholderHtml(table,row,t,count);return;}
+        const section=relatedSectionHtml(table,row,t,
+          rows0||relatedRowsFor(table,row,t),q,detailParams);
+        // Search-filtered empty related lists are hidden, not shown
+        // as 0-count sections (Jumman, 2026-12-28).
+        if(!section)return;
         shownRelated++;
-        const pg=pageInfo(q,rows.length,pp);
-        const region=ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
-        const isKids=table==='rivers'&&t==='rivers';
-        relatedHtml+=TR(region)
-          +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
-          +sectionHead(`<p>${isKids?(isEn()
-            ?`<strong>${bnNum(rows.length)}</strong> distributaries listed with us so far of <a href="${detailPath('rivers',row)}?lang=en">${esc(nm(row))}</a>:`
-            :`<a href="${detailPath('rivers',row)}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(rows.length)}টি</strong> শাখা নদী:`)
-            :listSentenceHtml(t,rows.length,row,table)}</p>`,'table-'+region,'sentence')
-          +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
-          +TRE;
-        if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,rows,rows.length,listSentence(t,rows.length,row).replace(/:$/,''),pg));
-      }
+        relatedHtml+=section.html;
+        if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,section.rows,section.rows.length,listSentence(t,section.rows.length,row).replace(/:$/,''),section.pg));
+      });
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2 class="detail-title">${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
@@ -2597,7 +2729,7 @@ module.exports=async(req,res)=>{
    // Never break the UI for SEO: fall back to plain shell.
    out={html:getTemplate(),status:200,noCache:true};
  }
- if(q.fragment==='table'&&out.status===200){
+ if(q.fragment==='table'&&out.status===200&&fragmentHtml===null){
    const name=(q.region||'').replace(/[^a-z-]/g,'');
    const re=name?new RegExp('<!--table-region-start:'+name+'-->([\\s\\S]*?)<!--table-region-end-->')
                 :/<!--table-region-start:[a-z-]+-->([\s\S]*?)<!--table-region-end-->/;
@@ -2614,3 +2746,13 @@ module.exports=async(req,res)=>{
  if(req.headers['if-none-match']===etag){res.statusCode=304;return res.end();}
  res.statusCode=out.status;res.end(out.html);
 };
+
+// For api-server/scripts/build-related-counts.js only (not HTTP).
+module.exports._load=load;
+module.exports._TABLES=TABLES;
+module.exports._matchesParent=matchesParent;
+module.exports._RELATED=RELATED;
+module.exports._DETAIL_FK=DETAIL_FK;
+module.exports._byId=byId;
+module.exports._CHAIN_LINKS=CHAIN_LINKS;
+module.exports._PLURAL_FIELD=PLURAL_FIELD;

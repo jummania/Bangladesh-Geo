@@ -72,6 +72,7 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (union 2, thana 1, upazila 13, district 42, division 4); nationwide products (5) have no parent; name is product only, full registered name in `registered_name_bn/en` |
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (union/thana/upazila/district) |
 | `weather_stations` | আবহাওয়া কেন্দ্র | 51 | smallest evidenced parent (thana/upazila) |
+| `mouzas` | মৌজা | 63,238 | BBS GIS/ArcGIS mauza boundary list; smallest matched parent (union 55,586, municipality 5,590, city corporation 1,280, upazila 782); (Part) rows where a mouza spans several unions/wards; Bengali name matched from same-named village/city area/municipality area or parent area for 54,178, dash for 9,060 (not guessed) |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 

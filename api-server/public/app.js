@@ -45,7 +45,7 @@ const I18N = {
 let lang = new URLSearchParams(location.search).get("lang") || storeGet("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", applyingURL = false;
 const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","forests","railway-stations","airports","ports","universities","health-facilities","education-institutions","primary-schools","medical-colleges","gas-fields","gi-products","export-processing-zones","weather-stations","bank-branches","cantonments","power-plants"];
-const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities", "education-institutions":"education-institutions", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "bank-branches":"bank-branches", cantonments:"cantonments", "power-plants":"power-plants", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "primary-schools":"primary-schools", special:"special-units" };
+const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities", "education-institutions":"education-institutions", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "bank-branches":"bank-branches", cantonments:"cantonments",mouzas:"mouzas", "power-plants":"power-plants", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "primary-schools":"primary-schools", special:"special-units" };
 const TABLE_TAB = { divisions:"browse", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages",
   "city-corporations":"city", "city-areas":"city-areas", municipalities:"municipality", "municipality-areas":"municipality-areas",
   "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities" , "education-institutions":"education-institutions", "primary-schools":"primary-schools" , "bank-branches":"bank-branches", cantonments:"cantonments", "power-plants":"power-plants" };
@@ -137,7 +137,7 @@ document.addEventListener("click", async e => {
   setTimeout(() => { a.textContent = original; }, 2000);
 }, true);
 /* ---------- tabs / language / stats ---------- */
-const TAB_GROUP={browse:"admin",districts:"admin",upazilas:"admin",unions:"admin",villages:"admin",city:"admin","city-areas":"admin",municipality:"admin","municipality-areas":"admin",thanas:"admin",special:"admin",rivers:"nature",haors:"nature",bils:"nature",islands:"nature",chars:"nature",hills:"nature",waterfalls:"nature",forests:"nature","weather-stations":"nature","railway-stations":"transport",airports:"transport",ports:"transport",universities:"eduhealth","education-institutions":"eduhealth","primary-schools":"eduhealth","medical-colleges":"eduhealth","health-facilities":"eduhealth",tourist:"places",postcodes:"places","post-offices":"places",massgraves:"places",cantonments:"places","gi-products":"economy","export-processing-zones":"economy","gas-fields":"economy","bank-branches":"economy","power-plants":"economy"};
+const TAB_GROUP={browse:"admin",districts:"admin",upazilas:"admin",unions:"admin",villages:"admin",city:"admin","city-areas":"admin",municipality:"admin","municipality-areas":"admin",thanas:"admin",special:"admin",rivers:"nature",haors:"nature",bils:"nature",islands:"nature",chars:"nature",hills:"nature",waterfalls:"nature",forests:"nature","weather-stations":"nature","railway-stations":"transport",airports:"transport",ports:"transport",universities:"eduhealth","education-institutions":"eduhealth","primary-schools":"eduhealth","medical-colleges":"eduhealth","health-facilities":"eduhealth",tourist:"places",postcodes:"places","post-offices":"places",massgraves:"places",cantonments:"places",mouzas:"admin","gi-products":"economy","export-processing-zones":"economy","gas-fields":"economy","bank-branches":"economy","power-plants":"economy"};
 function markTabs(name){
   document.querySelectorAll(".tab-sub").forEach(b=>{const on=b.dataset.tab===name||(name==="post-offices"&&b.dataset.tab==="postcodes");b.classList.toggle("active",on);if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
   document.querySelectorAll("summary.tab").forEach(b=>b.classList.toggle("active",b.dataset.group===TAB_GROUP[name]));
@@ -301,6 +301,42 @@ function embedDetailMap(){
       const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ io.disconnect(); loadFrame(); } },{rootMargin:"300px"});
       io.observe(frame);
     }else loadFrame();
+  }
+}
+
+
+/* ---------- lazy related sections (lightweight, 2026-12-28) ----------
+   Detail pages render only the first related table inline; the rest
+   are placeholders (heading + count + list link, which is also the
+   JS-off path). As a placeholder nears the viewport its real section
+   is fetched (?fragment=table&region=…) and swapped in, so a
+   division detail no longer downloads/parses 35 tables up front. */
+function initLazyRegions(){
+  const els=document.querySelectorAll(".table-region[data-lazy]");
+  if(!els.length)return;
+  const load=async el=>{
+    if(el.dataset.lazyLoading||!el.isConnected)return;
+    el.dataset.lazyLoading="1";
+    const u=new URL(location.href);
+    u.searchParams.set("fragment","table");
+    u.searchParams.set("region",el.dataset.region);
+    try{
+      const res=await fetchT(u.pathname+u.search,{cache:"no-cache",headers:{"Accept":"text/html"}});
+      if(!res.ok)throw new Error("HTTP "+res.status);
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const region=doc.querySelector(".table-region");
+      if(region&&el.isConnected)el.replaceWith(document.importNode(region,true));
+      else delete el.dataset.lazyLoading;
+    }catch(e){delete el.dataset.lazyLoading;}
+  };
+  if(!("IntersectionObserver" in window)){els.forEach(load);return;}
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{
+    if(e.isIntersecting){io.unobserve(e.target);load(e.target);}
+  });},{rootMargin:"800px"});
+  els.forEach(el=>io.observe(el));
+  if(location.hash){
+    const t=document.getElementById(location.hash.slice(1));
+    if(t&&t.dataset&&t.dataset.lazy)load(t);
   }
 }
 
@@ -585,6 +621,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY: 0 }, "", path + target.hash); }
     spaRenderedPath = path;
     embedDetailMap();
+    initLazyRegions();
     if(push && scrollToHash(target.hash)){
       const h = node.querySelector("h2");
       if(h){ h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
@@ -644,4 +681,5 @@ history.replaceState({ spa: true, scrollY: window.scrollY }, "",
   location.pathname + location.search + location.hash); // keep #anchor
 
 embedDetailMap();
+initLazyRegions();
 applyURL().catch(()=>{}); // server-rendered page stands even if init fails
