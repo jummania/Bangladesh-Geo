@@ -39,6 +39,16 @@ a{color:var(--green);text-decoration:none}
 .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:13px;opacity:.92;margin:0}
 .hero h1{font-size:clamp(30px,5.4vw,54px);line-height:1.3;margin:12px 0 8px;font-weight:600;letter-spacing:.01em}
 .hero-sub{font-size:clamp(16px,2.4vw,20px);opacity:.92;margin:0 0 26px}
+/* English hero text is longer: wider measure, slightly smaller type so
+   heading and subheading each fit one line on desktop (Jumman, 2026-12-28).
+   Bengali hero unchanged. */
+html[lang="en"] .hero-inner{max-width:1180px}
+html[lang="en"] .hero h1{font-size:clamp(28px,4.1vw,46px);text-wrap:balance}
+html[lang="en"] .hero-sub{font-size:clamp(15.5px,1.55vw,18px);text-wrap:balance}
+@media(max-width:760px){
+  html[lang="en"] .hero h1{font-size:clamp(25px,6.8vw,30px)}
+  html[lang="en"] .hero-sub{font-size:15.5px;line-height:1.55}
+}
 .searchbox{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:6px 6px 6px 18px;
   box-shadow:0 16px 40px rgba(0,0,0,.25);max-width:680px;margin:0 auto}
 .search-icon{font-size:24px;color:var(--green)}
