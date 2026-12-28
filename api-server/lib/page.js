@@ -1229,8 +1229,8 @@ function sortValue(table,row,key){
  const p=parentIds(row);
  const place=(t,id)=>{const r=byId(t,id);return r?(r.name_bn||r.name_en):null;};
  switch(key){
-  case 'name_bn':return row.name_bn||row.name_en||null;
-  case 'name_en':return row.name_en||row.name_bn||null;
+  case 'name_bn':return row.name_bn||null;
+  case 'name_en':return row.name_en||null;
   case 'population':{const t=rowTotals(table,row);return t?t.population:null;}
   case 'households':{const t=rowTotals(table,row);return t?t.households:null;}
   case 'formed_year':return row.formed_year!=null?Number(row.formed_year):null;
@@ -1293,13 +1293,12 @@ function dataTable(table,rows,pg,basePath,params,opts){
  if(en)params={...(params||{}),lang:'en'}; // sort/pager keep the language
  const body=slice.map((r,i)=>{const t=rowTotals(table,r),p=parentIds(r);
   return `<tr><td class="num">${bnNum(start+i)}</td>`
-    // Secondary name: value only when BOTH names exist — with one name
-    // missing it is already the primary (fallback); dash otherwise.
-    // The column itself is standard on every table.
-    +(en?`<td><a href="${detailPath(table,r)}?lang=en">${esc(r.name_en||r.name_bn||'—')}</a></td>`
-        +`<td>${esc(r.name_bn&&r.name_en?r.name_bn:'—')}</td>`
-       :`<td><a href="${detailPath(table,r)}">${esc(r.name_bn||r.name_en||'—')}</a></td>`
-        +`<td>${esc(r.name_bn&&r.name_en?r.name_en:'—')}</td>`)
+    // Name columns never fall back to the other language (Jumman,
+    // 2026-12-28): each column shows only its own name, dash if missing.
+    +(en?`<td>${r.name_en?`<a href="${detailPath(table,r)}?lang=en">${esc(r.name_en)}</a>`:'—'}</td>`
+        +`<td>${r.name_bn?`<a href="${detailPath(table,r)}?lang=en">${esc(r.name_bn)}</a>`:'—'}</td>`
+       :`<td>${r.name_bn?`<a href="${detailPath(table,r)}">${esc(r.name_bn)}</a>`:'—'}</td>`
+        +`<td>${r.name_en?`<a href="${detailPath(table,r)}">${esc(r.name_en)}</a>`:'—'}</td>`)
    +(table==='ports'?`<td>${(r.river_ids||[]).map(id=>placeCell('rivers',id)).filter(Boolean).join(', ')||'—'}</td>`:'')
    +(showArea(table)?`<td>${areaCell(table,r)||'—'}</td>`:'')
    +(NO_POP.has(table)?''

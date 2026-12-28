@@ -340,12 +340,12 @@ function cardHTML(table, r, clickableLabel) {
   return `<tr class="card" data-table="${table}" data-id="${r.id}">`
     + `<td class="num rownum"></td>`
     + (lang === "bn"
-      // Secondary name value only when BOTH names exist; dash otherwise,
-      // column always present.
-      ? `<td><a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn || r.name_en || "—")}</a></td>`
-        + `<td>${esc(r.name_bn && r.name_en ? r.name_en : "—")}</td>`
-      : `<td><a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en || r.name_bn || "—")}</a></td>`
-        + `<td>${esc(r.name_bn && r.name_en ? r.name_bn : "—")}</td>`)
+      // Name columns never fall back to the other language: own name
+      // only, dash if missing (Jumman, 2026-12-28).
+      ? `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`
+        + `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
+      : `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
+        + `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`)
     + (table === "ports" ? `<td>${(r.rivers || []).map(x => placeLink("rivers", x.id, lang === "bn" ? (x.name_bn || x.name_en) : (x.name_en || x.name_bn), x.name_en)).join(", ") || "—"}</td>` : "")
     + (showArea(table) ? `<td>${nearestParentCell(r, table) || "—"}</td>` : "")
     + (NO_POP.has(table) ? ""
