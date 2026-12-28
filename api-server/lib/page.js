@@ -2197,7 +2197,7 @@ module.exports=async(req,res)=>{
       }
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
-        +`</nav><h2>${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
+        +`</nav><h2 class="detail-title">${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
         +detailFacts(table,row,extraCounts,chain,describeHtml(table,row,chain))
         +detailMapPlaceholder(row,chain)
         +(relData.length?pageSearchHtml(detailPath(table,row),
