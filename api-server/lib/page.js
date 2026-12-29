@@ -22,6 +22,47 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const enM=['January','February','March','April','May','June','July','August','September','October','November','December'];
  const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
  return isEn()?`Last updated: ${d} ${enM[m-1]} ${y}`:`সর্বশেষ হালনাগাদ: ${bn(d)} ${bnM[m-1]} ${bn(y)}`;};
+// Commit version (Jumman, 2026-12-29, plain225): footer shows which
+// commit rendered the page, so a stale LiteSpeed-cached page is
+// recognisable at a glance. Read from the deployed clone's .git
+// (repo root is one level above api-server/); plain label from the
+// commit message when reachable (reflog / loose object), short hash
+// always. Zip deploys have no .git: BUILD_VERSION fallback, bump it
+// with each plainNNN commit. Cached 60s; three tiny file reads.
+const BUILD_VERSION='plain225';
+let versionCache={at:0,text:''};
+function deployedVersion(){
+ const now=Date.now();
+ if(now-versionCache.at<60000&&versionCache.text)return versionCache.text;
+ let label='',hash='';
+ for(const gitDir of [path.join(__dirname,'..','..','.git'),path.join(__dirname,'..','.git')]){
+  try{
+   const head=fs.readFileSync(path.join(gitDir,'HEAD'),'utf8').trim();
+   if(/^[0-9a-f]{40}$/.test(head))hash=head;
+   else if(head.startsWith('ref:')){
+    const ref=head.slice(4).trim();
+    try{hash=fs.readFileSync(path.join(gitDir,ref),'utf8').trim();}catch(e){
+     const packed=fs.readFileSync(path.join(gitDir,'packed-refs'),'utf8');
+     for(const line of packed.split('\n'))if(line.endsWith(' '+ref))hash=line.slice(0,40);
+    }
+   }
+   if(!/^[0-9a-f]{40}$/.test(hash))continue;
+   try{ // loose commit object message
+    const raw=zlib.inflateSync(fs.readFileSync(path.join(gitDir,'objects',hash.slice(0,2),hash.slice(2)))).toString('utf8');
+    const m=raw.match(/\n\n(plain\d+)\b/);if(m)label=m[1];
+   }catch(e){}
+   if(!label)try{ // reflog last entry message
+    const log=fs.readFileSync(path.join(gitDir,'logs','HEAD'),'utf8').trimEnd().split('\n').pop()||'';
+    const m=log.match(/\b(plain\d+)\b/);if(m)label=m[1];
+   }catch(e){}
+   break;
+  }catch(e){}
+ }
+ const text=hash?(label?`${label} · ${hash.slice(0,7)}`:hash.slice(0,7)):BUILD_VERSION;
+ versionCache={at:now,text};
+ return text;
+}
+const versionText=()=>isEn()?`Version: ${deployedVersion()}`:`ভার্সন: ${deployedVersion()}`;
 const TABLES={
  divisions:{file:'divisions',filters:['formed_year'],bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
  districts:{file:'districts',filters:['division_id','formed_year'],bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
@@ -1224,6 +1265,8 @@ function render(meta,prerender,status){
  html=html.replace(/<!--home-table-start-->[\s\S]*?<!--home-table-end-->/,'');
  html=html.replace(/<p class="last-updated"[^>]*>[^<]*<\/p>/,
    `<p class="last-updated" data-i18n="lastUpdated">${esc(lastUpdatedText())}</p>`);
+ html=html.replace(/<p class="build-version">[^<]*<\/p>/,
+   `<p class="build-version">${esc(versionText())}</p>`);
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
