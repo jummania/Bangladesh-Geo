@@ -1,6 +1,6 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for the administrative geography of Bangladesh: divisions, districts, upazilas, unions, villages, city corporations, municipalities, police stations (thanas), postcodes, 1971 mass graves, rivers and other nature lists, transport, universities, health and education institutions, mouzas, hatbazars, fire stations and bus terminals — 42 main tables (359,482 listed rows) plus 37 junction tables.
+Open dataset, REST API and website for the administrative geography of Bangladesh: divisions, districts, upazilas, unions, villages, mouzas, city corporations, municipalities, police stations (thanas), rivers and other nature lists, transport, universities, education and health institutions, tourist places, post offices, postcodes, 1971 mass graves, fire stations, GI products, bank branches, hatbazars and power plants — 42 main tables (359,482 listed rows) plus 37 junction tables.
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
@@ -17,7 +17,7 @@ Open dataset, REST API and website for the administrative geography of Banglades
 
 ## Overview
 
-Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village, together with the urban and service geographies that sit alongside it: city corporations and their areas, municipalities and their areas, thanas, postcodes, documented 1971 mass graves (বধ্যভূমি / গণকবর), tourist places, rivers, haors, bils, islands, chars, hills, waterfalls, forests, railway stations, airports, ports, universities, health facilities, education institutions, government primary schools, bank branches, cantonments, power plants, mouzas, hatbazars, fire stations and bus terminals.
+Bangladesh Geo is a single, parent-connected dataset covering the full administrative hierarchy of Bangladesh, from division down to village and mouza, together with the urban and service geographies that sit alongside it, in the same order as the dataset structure below: city corporations and their areas, municipalities and their areas, thanas and special units; rivers, haors, bils, islands, chars, hills, waterfalls, forests and weather stations; railway stations, airports, ports and bus terminals; universities, education institutions, government primary schools, medical colleges and health facilities; tourist places, post offices, postcodes, documented 1971 mass graves (বধ্যভূমি / গণকবর), cantonments and fire stations; and GI products, export processing zones, gas fields, bank branches, hatbazars and power plants.
 
 The same data is published in three forms: downloadable JSON, CSV and SQL files in this repository; a free REST API with no key required; and a browsable website for searching and exploring the hierarchy in Bengali or English.
 
