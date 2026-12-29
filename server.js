@@ -68,6 +68,11 @@ function liteSpeedTtl(req, status) {
   // Search results: 1 day is plenty (data changes only on deploy,
   // and deploy purges); detail/list/API keep the full 30 days.
   if (pathname === '/search' || pathname === '/api/search') return DAY;
+  // API index lists endpoints+counts and changes on every data
+  // deploy; a 30-day LiteSpeed copy hid /api/hatbazars after the
+  // plain203 deploy (2026-12-29). It loads no table, so 5 minutes
+  // is cheap and a new table shows up without a manual purge.
+  if (pathname === '/api' || pathname === '/api/') return 300;
   return MONTH;
 }
 
