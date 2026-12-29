@@ -4,18 +4,8 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain193: shared hosting server, LiteSpeed cache">
-      <change afterPath="$PROJECT_DIR$/app.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/favicon.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/robots.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sitemap.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README-SHARED-HOSTING.md" beforeDir="false" afterPath="$PROJECT_DIR$/README-SHARED-HOSTING.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/page.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/lib/handler.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vercel.json" beforeDir="false" />
+    <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain198: shared hosting server, LiteSpeed cache">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,6 +107,7 @@
     <MESSAGE value="plain185: cantonments data and parent locations update" />
     <MESSAGE value="plain190: mouzas 63238, Bengali names matched" />
     <MESSAGE value="plain193: shared hosting server, LiteSpeed cache" />
-    <option name="LAST_COMMIT_MESSAGE" value="plain193: shared hosting server, LiteSpeed cache" />
+    <MESSAGE value="plain198: shared hosting server, LiteSpeed cache" />
+    <option name="LAST_COMMIT_MESSAGE" value="plain198: shared hosting server, LiteSpeed cache" />
   </component>
 </project>

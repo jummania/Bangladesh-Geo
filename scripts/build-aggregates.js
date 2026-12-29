@@ -41,6 +41,7 @@ const SPECS=[
  ['forests',[['area_ha','forest_area_ha']],['division_id','district_id','upazila_id']],
  ['islands',[['area_ha','island_area_ha']],['division_id','district_id','upazila_id']],
  ['chars',[['area_ha','char_area_ha']],['division_id','district_id','upazila_id']],
+ ['hatbazars',[['chandina_viti_count','hatbazar_chandina_viti'],['area_acres','hatbazar_area_acres']],null],
 ];
 const PARENT_TABLE={division_id:'divisions',district_id:'districts',
  upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',
