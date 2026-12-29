@@ -32,50 +32,50 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 
 ## Dataset structure
 
-| Table | বাংলা | Rows | Parent |
-|---|---|---:|---|
-| `divisions` | বিভাগ | 8 | — |
-| `districts` | জেলা | 64 | division |
-| `upazilas` | উপজেলা | 503 | district |
-| `unions` | ইউনিয়ন | 4,582 | upazila |
-| `villages` | গ্রাম | 90,049 | union |
-| `city_corporations` | সিটি কর্পোরেশন | 13 | district, division |
-| `city_areas` | সিটি এলাকা | 4,517 | city corporation |
-| `municipalities` | পৌরসভা | 325 | district, upazila |
-| `municipality_areas` | পৌর এলাকা | 10,636 | municipality |
-| `thanas` | থানা | 639 | district, upazila |
-| `postcodes` | পোস্টকোড | 1,404 | division, district, upazila |
-| `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 | district, upazila, village |
-| `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 | district |
-| `post_offices` | পোস্ট অফিস | 9,788 | thana, postcode |
-| `tourist_places` | ভ্রমণের জায়গা | 2,248 | smallest evidenced parent |
-| `rivers` | নদী | 1,415 | parent river, flowing districts/upazilas |
-| `haors` | হাওর | 313 | flowing upazilas |
-| `bils` | বিল | 2,844 | flowing upazilas |
-| `islands` | দ্বীপ | 108 | district, upazila |
-| `chars` | চর | 81 | district, upazila |
-| `hills` | পাহাড় | 35 | district, upazila |
-| `waterfalls` | ঝরনা | 40 | district, upazila |
-| `forests` | বন ও জাতীয় উদ্যান | 53 | district, upazila |
-| `railway_stations` | রেলস্টেশন | 571 | smallest evidenced parent |
-| `airports` | বিমানবন্দর | 15 | smallest evidenced parent |
-| `ports` | নদী-বন্দর | 84 | river, smallest evidenced parent |
-| `universities` | বিশ্ববিদ্যালয় | 181 | smallest evidenced parent; EIIN (BANBEIS 2024) for 155 |
-| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 | smallest matched parent (union/thana/municipality/upazila/district) |
-| `education_institutions` | শিক্ষা প্রতিষ্ঠান | 36,534 | smallest matched parent (thana 33,621, upazila 2,795, district-only 118); BANBEIS 2024, English names only, EIIN |
-| `primary_schools` | সরকারি প্রাথমিক বিদ্যালয় | 65,569 | smallest matched parent (union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194); IPEMIS/DPE government 39,160, nationalized 26,344, experimental 65; code, teachers, students, cluster; private/kindergarten not included |
-| `power_plants` | বিদ্যুৎকেন্দ্র | 136 | BPDB Daily Electricity Generation Report 21 Nov 2026, Plants in operation register (one row per register entry/block, a/b sub-units merged); 135 operating + Rooppur Unit 1 test run, 27,645 MW total installed; imports, captive, commissioning and contract-expired plants excluded; smallest verified parent (upazila 116, thana 6, municipality 5, union 1, district 8); Bengali name only where verified (10) |
-| `cantonments` | সেনানিবাস | 34 | smallest verified parent (union 12, thana 18, upazila 4); Bangladesh Army Cantonment Locations list (27) plus Jamuna, Mithamoin, Barishal, Padma (Ministry of Defence renaming notification, 12 Mar 2025, former names kept), Lalmonirhat and Sylhet (ISPR) and Guimara (supporting sources); Army list is old, completeness not claimed; Barishal mainly in Bakerganj Upazila (Lebukhali), part extending toward Dumki-Mirzaganj |
-| `bank_branches` | ব্যাংক শাখা | 11,533 | smallest matched parent (thana 11,227, upazila 304, district-only 2); Bangladesh Bank reporting branches of 61 scheduled banks as on 31 Aug 2026, incl. 60 head offices; English names only, bank/branch codes; sub-branches/agent outlets not included |
-| `hatbazars` | হাটবাজার | 8,489 | 4,230 from upazila gov.bd portal hatbazar lists (/pages/hatbazar) collected by script (structured lists for 500 of 503 upazilas, 149 declare 0; Adarsha Sadar 20 from its portal static list, 2014) plus 1,619 hatbazars matched from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) that were not in the government list, plus 2,788 from the SocialBangla hat-bazar list (socialbangla.com/hat-bazar; underlying data from upazila information portals and member submissions) matched with spelling-variant folding (120 variant duplicates matched instead of added, Bengali name filled for 95 rows; 16 probable variants and 82 same-name-different-upazila rows held back as suspects); latitude/longitude for 1,862 rows from OSM, including 326 government-list rows matched by name and area; government total about 10,265 (2022-23), so not a complete national list; smallest parent union 1,034 (only where address explicitly names the union), upazila 7,250, district 205 (city areas); address, lease value (year not stated on portals), area acres, chandina viti count where unambiguous; authority/info-officer personal details not published; OSM malls/plazas/complexes and unnamed marketplaces excluded; 148 duplicate rows merged away after pair-by-pair verification, final composition gov.bd 4,192 + OpenStreetMap 1,526 + SocialBangla 2,771 |
-| `fire_stations` | ফায়ার স্টেশন | 543 | Fire Service and Civil Defence Directorate official contact list (fireservice.gov.bd, 8 division PDFs, last updated 7 Oct 2026); office rows excluded, stations only; smallest matched parent (thana 418, municipality 46, upazila 11, union 8, city area 6, district-only 54); official phone verbatim (3 incomplete/over-length in source left blank); Kalyanpur duplicate and Chattogram Zone-3 Kaptai repeat removed |
-| `bus_terminals` | বাস টার্মিনাল | 86 | AllOfBD private bus directory (allofbd.com/bus) ‘Bus Terminals’ list — NOT a government list, every source detail page marked ‘Unverified’, some rows are highway hubs/counter areas, completeness not claimed; name BN/EN, address EN (BN only 8), approximate map-pin coordinates, type from name (central 60, inter-district 7, tourist 1, international 1, blank 17); smallest matched parent (thana 63, municipality 9, upazila 7, city area 2, district-only 5) |
-| `medical_colleges` | মেডিকেল কলেজ | 115 | smallest evidenced parent (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1) |
-| `gas_fields` | গ্যাসক্ষেত্র | 29 | smallest evidenced parent (union/upazila/district) |
-| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 | smallest evidenced parent (union 2, thana 1, upazila 13, district 42, division 4); nationwide products (5) have no parent; name is product only, full registered name in `registered_name_bn/en` |
-| `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 | smallest evidenced parent (union/thana/upazila/district) |
-| `weather_stations` | আবহাওয়া কেন্দ্র | 51 | smallest evidenced parent (thana/upazila) |
-| `mouzas` | মৌজা | 63,238 | BBS GIS/ArcGIS mauza boundary list; smallest matched parent (union 55,586, municipality 5,590, city corporation 1,280, upazila 782); (Part) rows where a mouza spans several unions/wards; Bengali name matched from same-named village/city area/municipality area or parent area for 54,178, dash for 9,060 (not guessed); villages/city areas/municipality areas carry `mouza_id` (89,848 / 4,514 / 10,620 linked by BBS geo code), so mouza population/households are the sum of its areas; detail pages of every parent also show numeric sums of listed children (primary teachers/students, health beds, medical seats, power capacity, EPZ/nature area, distributary length) in UI and API `aggregates` |
+| Table | বাংলা | Rows |
+|---|---|---:|
+| `divisions` | বিভাগ | 8 |
+| `districts` | জেলা | 64 |
+| `upazilas` | উপজেলা | 503 |
+| `unions` | ইউনিয়ন | 4,582 |
+| `villages` | গ্রাম | 90,049 |
+| `city_corporations` | সিটি কর্পোরেশন | 13 |
+| `city_areas` | সিটি এলাকা | 4,517 |
+| `municipalities` | পৌরসভা | 325 |
+| `municipality_areas` | পৌর এলাকা | 10,636 |
+| `thanas` | থানা | 639 |
+| `postcodes` | পোস্টকোড | 1,404 |
+| `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 |
+| `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 |
+| `post_offices` | পোস্ট অফিস | 9,788 |
+| `tourist_places` | ভ্রমণের জায়গা | 2,248 |
+| `rivers` | নদী | 1,415 |
+| `haors` | হাওর | 313 |
+| `bils` | বিল | 2,844 |
+| `islands` | দ্বীপ | 108 |
+| `chars` | চর | 81 |
+| `hills` | পাহাড় | 35 |
+| `waterfalls` | ঝরনা | 40 |
+| `forests` | বন ও জাতীয় উদ্যান | 53 |
+| `railway_stations` | রেলস্টেশন | 571 |
+| `airports` | বিমানবন্দর | 15 |
+| `ports` | নদী-বন্দর | 84 |
+| `universities` | বিশ্ববিদ্যালয় | 181 |
+| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 |
+| `education_institutions` | শিক্ষা প্রতিষ্ঠান | 36,534 |
+| `primary_schools` | সরকারি প্রাথমিক বিদ্যালয় | 65,569 |
+| `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
+| `cantonments` | সেনানিবাস | 34 |
+| `bank_branches` | ব্যাংক শাখা | 11,533 |
+| `hatbazars` | হাটবাজার | 8,489 |
+| `fire_stations` | ফায়ার স্টেশন | 543 |
+| `bus_terminals` | বাস টার্মিনাল | 86 |
+| `medical_colleges` | মেডিকেল কলেজ | 115 |
+| `gas_fields` | গ্যাসক্ষেত্র | 29 |
+| `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 |
+| `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 |
+| `weather_stations` | আবহাওয়া কেন্দ্র | 51 |
+| `mouzas` | মৌজা | 63,238 |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 
