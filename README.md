@@ -130,16 +130,19 @@ Common fields:
 
 | Field | Present in | Meaning |
 |---|---|---|
-| `id` | all 79 tables | Primary key, stable within the table; ids are not reused or renumbered |
-| `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Parent reference. The smallest evidenced parent is stored (village/city area/municipality area/mouza → union/thana/municipality/city corporation → upazila → district → division); alternative parent columns that do not apply to a row are `null`, and a larger ancestor is stored as the fallback where no smaller parent is evidenced |
-| `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | The river a branch flows into; the postcode a post office belongs to |
-| `name_bn`, `name_en` | all 42 main tables | Bengali and English names, either of which may be `null` |
-| `type`, `status`, `tags` | 17, 5 and 1 main tables | Category/status codes (for example forest `national_park`, port `sea`, university `public`); `mass_graves.type` and `tourist_places.tags` are arrays because a row can belong to several categories, stored as JSON text in CSV/SQL. `type_bn` is also stored on `thanas` and `health_facilities` |
-| `formed_year` | 8 administrative tables | Year formed where reliably documented: complete for divisions, districts, upazilas and city corporations, 12 of 325 municipalities so far, and still `null` throughout `city_areas`, `municipality_areas` and `special_units`. Other tables use their own year fields (`established_year`, `opened_year`, `discovery_year`, `application_year`, `certificate_year`, `closed_year`) |
-| `bbs_code` | 10 administrative tables | Official BBS/geocode identifier where assigned. Other official codes keep their own names: `code` (mouzas, health facilities, primary schools), `eiin`, `station_code`, `bank_code`/`branch_code`, `iata`/`icao`, `wmo_id`, `registration_no`, `postcode` |
-| `latitude`, `longitude` | 20 main tables | Coordinates in decimal degrees, `null` where unverified. `coordinate_precision` (postcodes, tourist places, hatbazars, bus terminals) says whether a point is the exact place, an approximate area point or a parent centroid — a centroid is never presented as an exact location |
-| `households`, `population`, `population_male`, `population_female`, `population_hijra` | `villages`, `city_areas`, `municipality_areas` | BBS Census 2022 counts at village/area level |
-| `description_bn`, `description_en`, `description` | 9 main tables | Longer text where a source provides it (`description` on mass graves and tourist places, the `_bn`/`_en` pair elsewhere); `address_bn`/`address_en` and `location_text*` carry address/location wording where that is all the source gives |
+| `id` | all 79 tables | Primary key; stable, never reused |
+| `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Smallest evidenced parent; unused alternatives `null` |
+| `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | Parent river; postcode |
+| `name_bn`, `name_en` | all 42 main tables | Bengali / English name; may be `null` |
+| `type`, `status`, `tags` | 17, 5 and 1 main tables | Category/status code; array if multi-category |
+| `formed_year` | 8 administrative tables | Year formed, where documented |
+| `bbs_code` | 10 administrative tables | Official BBS/geocode id |
+| `code`, `eiin`, `station_code`, `bank_code`, `branch_code`, `iata`, `icao`, `wmo_id`, `registration_no`, `postcode` | various | Official code |
+| `latitude`, `longitude` | 20 main tables | Decimal degrees; `null` if unverified |
+| `coordinate_precision` | 4 main tables | Exact / approximate / centroid |
+| `households`, `population`, `population_male`, `population_female`, `population_hijra` | `villages`, `city_areas`, `municipality_areas` | Census 2022 counts |
+| `description_bn`, `description_en`, `description` | 9 main tables | Source text |
+| `address_bn`, `address_en`, `location_text*` | various | Address / location text |
 
 Table-specific fields follow the same naming style, for example `ward` and
 `ward_code` (city/municipality areas), `mauza_en`/`mauza_code`/
