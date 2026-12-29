@@ -117,38 +117,59 @@ Files are organised as follows:
 
 ### Schema
 
-Field names are consistent across tables. Typical fields:
+The stored JSON, CSV and SQL files use the same table and field names.
+All 42 main tables carry `id`, `name_bn` and `name_en`; the 37 junction
+tables carry only `id` and the two ids they connect (for example
+`river_districts` is `id`, `river_id`, `district_id`). A field that is
+present in a table is present on every row: an unverified or inapplicable
+value is `null` in JSON/SQL and empty in CSV, never guessed. Either name
+may be `null` where that language's name has not been verified; names are
+never filled by falling back to the other language.
 
-| Field | Meaning |
-|---|---|
-| `id` | Primary key, sequential within the table |
-| `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `upazila_id`, `city_corporation_id`, `district_id`, `division_id`, … | Parent reference, smallest parent first, `null` only where no parent could be verified |
-| `name_bn`, `name_en` | Bengali and English names |
-| `formed_year` | Year the unit was formed, where reliably documented (villages and unions carry no `formed_year`; municipalities: 12 government-verified so far, the rest `null`) |
-| `bbs_code` | Official BBS / geocode identifier, where assigned |
-| `latitude`, `longitude` | Coordinates in decimal degrees |
-| `households`, `population` | Census 2022 counts |
-| `population_male`, `population_female`, `population_hijra` | Census 2022 population breakdown |
+Common fields:
 
-Field order is the same everywhere (JSON, CSV, SQL and API): `id`
-first, then parent ids smallest-to-largest (for example a village's
-`union_id` before its derived `upazila_id`/`district_id`/`division_id`),
-then `name_bn`, `name_en` and the remaining fields. Junction tables
-are `id`, entity id, parent id.
+| Field | Present in | Meaning |
+|---|---|---|
+| `id` | all 79 tables | Primary key, stable within the table; ids are not reused or renumbered |
+| `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Parent reference. The smallest evidenced parent is stored (village/city area/municipality area/mouza → union/thana/municipality/city corporation → upazila → district → division); alternative parent columns that do not apply to a row are `null`, and a larger ancestor is stored as the fallback where no smaller parent is evidenced |
+| `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | The river a branch flows into; the postcode a post office belongs to |
+| `name_bn`, `name_en` | all 42 main tables | Bengali and English names, either of which may be `null` |
+| `type`, `status`, `tags` | 17, 5 and 1 main tables | Category/status codes (for example forest `national_park`, port `sea`, university `public`); `mass_graves.type` and `tourist_places.tags` are arrays because a row can belong to several categories, stored as JSON text in CSV/SQL. `type_bn` is also stored on `thanas` and `health_facilities` |
+| `formed_year` | 8 administrative tables | Year formed where reliably documented: complete for divisions, districts, upazilas and city corporations, 12 of 325 municipalities so far, and still `null` throughout `city_areas`, `municipality_areas` and `special_units`. Other tables use their own year fields (`established_year`, `opened_year`, `discovery_year`, `application_year`, `certificate_year`, `closed_year`) |
+| `bbs_code` | 10 administrative tables | Official BBS/geocode identifier where assigned. Other official codes keep their own names: `code` (mouzas, health facilities, primary schools), `eiin`, `station_code`, `bank_code`/`branch_code`, `iata`/`icao`, `wmo_id`, `registration_no`, `postcode` |
+| `latitude`, `longitude` | 20 main tables | Coordinates in decimal degrees, `null` where unverified. `coordinate_precision` (postcodes, tourist places, hatbazars, bus terminals) says whether a point is the exact place, an approximate area point or a parent centroid — a centroid is never presented as an exact location |
+| `households`, `population`, `population_male`, `population_female`, `population_hijra` | `villages`, `city_areas`, `municipality_areas` | BBS Census 2022 counts at village/area level |
+| `description_bn`, `description_en`, `description` | 9 main tables | Longer text where a source provides it (`description` on mass graves and tourist places, the `_bn`/`_en` pair elsewhere); `address_bn`/`address_en` and `location_text*` carry address/location wording where that is all the source gives |
 
-Table-specific fields (for example `ward`, `thana_en`, `mauza_en`, `postcode`, `subdomain`) are documented by the data itself.
+Table-specific fields follow the same naming style, for example `ward` and
+`ward_code` (city/municipality areas), `mauza_en`/`mauza_code`/
+`village_code` (census areas), `length_km`, `source_mouth` and
+`outfall_mouth` (rivers), `area_ha`/`area_acres`, `height_m`,
+`elevation_m`/`altitude_m`, `segments` (haors/bils), `line_bn`/`line_en`,
+`platforms`, `tracks`, `train_count` (railway stations), `level`,
+`management`, `is_mpo` (education institutions), `beds`, `agency`,
+`is_private` (health facilities), `teachers`, `students` (primary
+schools), `seats` (medical colleges), `fuel`, `ownership`, `capacity_mw`
+(power plants), `lease_value_bdt`, `chandina_viti_count` (hatbazars),
+`registered_name_bn`/`registered_name_en` (GI products) and `phone`
+(fire stations).
 
-Parent-derivable values are not stored in the JSON/CSV/SQL files: a row
-keeps its smallest evidenced parent (and many-to-many relations live in
-the junction tables), so `division_id` is derived from `district_id`,
-`district_id` of municipalities/thanas from their upazila or city
-corporation, the `division_ids`/`district_ids`/`upazila_ids` arrays
-from the junction tables, a post office's `postcode` from its
-`postcode_id`, and a port's `type_bn`/`type_en` from its `type`. The
-API still returns these derived fields, and parent filters accept them
-as before; only the stored files are minimal. Where no smaller parent
-is evidenced (for example a mass grave known only by district), that
-ancestor id is stored — it is the only location information.
+Stored field order is generally `id` first, then parent ids smallest-to-largest,
+then `name_bn`, `name_en` and the remaining fields; junction tables are
+`id`, entity id, parent id. Many-to-many relations are canonical in the
+junction tables, not duplicated as id arrays in the stored rows (the one
+exception is `ports`, which also stores `union_ids`/`thana_ids`).
+
+The API returns a superset of the stored row. At load/response time it
+derives the ancestor ids and names (`upazila_id` … `division_id`,
+`union_bn`/`union_en` … `division_bn`/`division_en`), the many-to-many
+`*_ids` arrays from the junction tables, `nearest_parent` (the closest
+known parent, with its table and names), category labels where defined (`type_bn`/
+`type_en`, `tags_bn`/`tags_en`), a post office's `postcode`, and census
+totals/child aggregates (`population_total`, `households_total`,
+`aggregates`) on parent rows. List responses omit the long
+`description*` fields; detail responses include them. The stored
+JSON/CSV/SQL files remain the minimal form described above.
 
 ## API reference
 
