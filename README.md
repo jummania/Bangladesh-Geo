@@ -194,9 +194,12 @@ curl "https://geo.jummania.com/api/search?q=gulshan"
 
 ## Data quality
 
+- 42 main + 37 junction tables; JSON, CSV and SQL row counts match (378,190 rows).
 - Reconciles with BBS Census 2022: 90,049 villages, 105,202 village/area rows, population 165,158,616.
-- Same-name upazilas (Lohagara, Kaliganj, Daulatpur…) checked per district.
-- Known limits stated: thanas 639 (640 unverified); some district-only parents; some village coordinates/BBS codes missing.
+- Smallest evidenced parent on every row; where only the district is evidenced (e.g. 1,259 tourist places, 1,305 mass graves, 2,705 health facilities), the smaller parent stays `null`.
+- Unverified name/coordinate/code stays `null`, never guessed — e.g. bank branches and education institutions are English-only in their sources; 9,060 mouzas have no Bengali name yet; 2,756 villages have no coordinate.
+- Government/proper ready lists first; supporting sources labelled (see Sources). Completeness is not claimed where the source is partial: 8,489 hatbazars listed (official total ~10,265), 86 bus terminals from an unverified private directory, government primary schools only, thanas 639 (a 640th is unverified).
+- Same-name places (Lohagara, Kaliganj, Daulatpur…) are checked per district/upazila, not merged by name.
 
 ## Roadmap
 
