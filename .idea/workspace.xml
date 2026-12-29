@@ -5,7 +5,313 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b9581880-61d6-4ac0-960c-c0e6f75ee2f5" name="Changes" comment="plain198: shared hosting server, LiteSpeed cache">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE-DATA" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/.htaccess.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/api/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/api/page.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/bus_terminals.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/fire_stations.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/related_counts.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/data/tourist_places.json.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-server/vercel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/airport_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/airport_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/airport_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/airports.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bank_branches.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bil_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bil_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bil_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bils.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/bus_terminals.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/cantonments.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/char_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/char_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/char_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/chars.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/city_areas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/city_corporations.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/education_institutions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/export_processing_zones.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/fire_stations.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/forest_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/forest_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/forest_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/forests.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/gas_fields.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/gi_products.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/haor_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/haor_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/haor_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/haors.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/hatbazars.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/health_facilities.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/hill_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/hill_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/hill_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/hills.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/island_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/island_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/island_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/islands.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/mass_graves.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/medical_colleges.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/mouzas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/municipalities.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/municipality_areas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/port_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/port_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/port_rivers.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/port_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/ports.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/post_offices.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/postcodes.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/power_plants.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/primary_schools.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/railway_station_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/railway_station_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/railway_station_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/railway_stations.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/river_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/river_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/river_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/rivers.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/special_units.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/thanas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/tourist_places.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/unions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/universities.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/university_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/university_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/university_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/villages.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/waterfall_districts.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/waterfall_divisions.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/waterfall_upazilas.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/waterfalls.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/csv/weather_stations.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/airport_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/airport_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/airport_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/airports.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bank_branches.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bil_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bil_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bil_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bils.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/bus_terminals.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/cantonments.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/char_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/char_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/char_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/chars.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/city_areas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/city_corporations.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/education_institutions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/export_processing_zones.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/fire_stations.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/forest_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/forest_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/forest_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/forests.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/gas_fields.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/gi_products.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/haor_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/haor_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/haor_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/haors.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/hatbazars.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/health_facilities.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/hill_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/hill_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/hill_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/hills.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/island_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/island_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/island_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/islands.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/mass_graves.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/medical_colleges.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/mouzas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/municipalities.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/municipality_areas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/port_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/port_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/port_rivers.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/port_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/ports.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/post_offices.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/postcodes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/power_plants.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/primary_schools.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/railway_station_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/railway_station_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/railway_station_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/railway_stations.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/river_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/river_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/river_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/rivers.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/special_units.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/thanas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/tourist_places.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/unions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/universities.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/university_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/university_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/university_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/villages.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/waterfall_districts.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/waterfall_divisions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/waterfall_upazilas.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/waterfalls.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/json/weather_stations.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/jummania_bd_geo.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README-SHARED-HOSTING.md" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/README-SHARED-HOSTING.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/aggregates.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/aggregates.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/airport_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/airport_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/airport_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/airport_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/airport_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/airport_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/airports.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/airports.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bank_branches.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bank_branches.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bil_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bil_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bil_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bil_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bil_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bil_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bils.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bils.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bus_terminals.json" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/bus_terminals.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/cantonments.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/cantonments.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/char_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/char_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/char_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/char_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/char_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/char_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/chars.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/chars.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/city_areas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/city_areas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/city_corporations.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/city_corporations.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/education_institutions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/education_institutions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/export_processing_zones.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/export_processing_zones.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/fire_stations.json" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/fire_stations.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/forest_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/forest_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/forest_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/forest_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/forest_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/forest_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/forests.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/forests.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/gas_fields.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/gas_fields.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/gi_products.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/gi_products.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/haor_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/haor_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/haor_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/haor_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/haor_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/haor_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/haors.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/haors.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/hatbazars.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/hatbazars.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/health_facilities.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/health_facilities.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/hill_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/hill_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/hill_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/hill_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/hill_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/hill_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/hills.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/hills.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/island_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/island_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/island_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/island_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/island_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/island_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/islands.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/islands.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/mass_graves.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/mass_graves.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/medical_colleges.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/medical_colleges.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/mouzas.json.gz.part1" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/mouzas.json.gz.part1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/mouzas.json.gz.part2" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/mouzas.json.gz.part2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/municipalities.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/municipalities.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/municipality_areas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/municipality_areas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/port_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/port_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/port_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/port_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/port_rivers.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/port_rivers.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/port_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/port_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/ports.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/ports.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/post_offices.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/post_offices.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/postcodes.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/postcodes.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/power_plants.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/power_plants.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/primary_schools.json.gz.part1" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/primary_schools.json.gz.part1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/primary_schools.json.gz.part2" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/primary_schools.json.gz.part2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/railway_station_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/railway_station_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/railway_station_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/railway_station_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/railway_station_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/railway_station_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/railway_stations.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/railway_stations.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/related_counts.json.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/river_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/river_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/river_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/river_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/river_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/river_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/rivers.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/rivers.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/search_index.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/search_index.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/special_units.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/special_units.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/thanas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/thanas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/totals.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/totals.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/tourist_places.json.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/unions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/unions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/universities.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/universities.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/university_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/university_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/university_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/university_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/university_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/university_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/villages.json.gz.part1" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part1" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/villages.json.gz.part2" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/villages.json.gz.part3" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/villages.json.gz.part4" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/villages.json.gz.part4" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/waterfall_districts.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/waterfall_districts.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/waterfall_divisions.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/waterfall_divisions.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/waterfall_upazilas.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/waterfall_upazilas.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/waterfalls.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/waterfalls.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/weather_stations.json.gz" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/data/weather_stations.json.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/favicon.svg" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/favicon.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/handler.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/handler.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/page.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/page.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/shared-cache.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/shared-cache.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/sources-trust.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/sources-trust.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/tourist-type.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/lib/tourist-type.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/favicon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/robots.txt" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/robots.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/shell.html" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/shell.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemap.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemap.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-1.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-10.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-10.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-11.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-11.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-12.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-12.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-13.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-13.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-14.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-14.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-15.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-15.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-16.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-16.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-17.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-17.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-18.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-18.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-19.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-19.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-20.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-20.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-21.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-21.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-5.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-6.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-7.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-7.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-8.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-8.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/main-9.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/main-9.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/villages-1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/villages-1.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/villages-2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/villages-2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/villages-3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/villages-3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/sitemaps/villages-4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/sitemaps/villages-4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/public/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/robots.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build-aggregates.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-aggregates.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build-related-counts.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-related-counts.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build-search-index.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-search-index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build-sitemap.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/scripts/build-sitemap.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/api-server/server.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sitemap.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
