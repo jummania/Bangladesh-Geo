@@ -29,7 +29,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // commit message when reachable (reflog / loose object), short hash
 // always. Zip deploys have no .git: BUILD_VERSION fallback, bump it
 // with each plainNNN commit. Cached 60s; three tiny file reads.
-const BUILD_VERSION='plain225';
+const BUILD_VERSION='plain227';
 let versionCache={at:0,text:''};
 function deployedVersion(){
  const now=Date.now();
@@ -834,7 +834,7 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
  if(!cols.some(c=>c[0]===sortKey))sortKey=cols[0][0];
  const rows=[...stats].sort((a,b)=>b[sortKey]-a[sortKey]);
  const dec=k=>['share','avgHousehold','sexRatio','villagesPerUnion','gravesShare','postOfficesPerLakh'].includes(k);
- const keep=Object.entries(q||{}).filter(([k])=>k!==param&&k!=='lang')
+ const keep=Object.entries(q||{}).filter(([k])=>k!==param&&k!=='lang'&&k!=='page')
    .map(([k,v])=>'&'+k+'='+encodeURIComponent(v)).join('');
  const fmt=(k,v)=>k==='gravesShare'?fmtDec(v,(v>0&&v<0.1)?2:1)+'%':dec(k)?fmtDec(v,1)+(k==='share'?'%':''):bnNum(v);
  // Sort indicator parity with list tables (round 53): analysis tables
@@ -854,12 +854,29 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
    'medical-colleges':'medical-colleges','gas-fields':'gas-fields','gi-products':'gi-products',
    'export-processing-zones':'export-processing-zones','weather-stations':'weather-stations','education-institutions':'education-institutions','primary-schools':'primary-schools',
    postOffices:'post-offices',cantonments:'cantonments','power-plants':'power-plants','bank-branches':'bank-branches',mouzas:'mouzas',hatbazars:'hatbazars','fire-stations':'fire-stations','bus-terminals':'bus-terminals'};
- const body=rows.map((r,i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
+ const pg=analysisPage(q,rows.length);
+ const body=rows.slice((pg-1)*10,pg*10).map((r,i)=>`<tr><td class="num">${bnNum((pg-1)*10+i+1)}</td><td><a href="${detailPath(linkTable,r.d)}${langQ()}">${esc(nm(r.d))}</a></td>`
    +cols.map(([k])=>{const t=COUNT_TABLE[k],v=r[k]||0;
      return `<td class="num">${t&&v?`<a href="/${t}?${linkTable==='divisions'?'division_id':'district_id'}=${r.d.id}${isEn()?'&lang=en':''}#table-main">${fmt(k,v)}</a>`:fmt(k,v)}</td>`;}).join('')+'</tr>').join('');
- return sectionHead(`<h3>${heading}</h3>`,anchor)+`<div class="table-wrap analysis-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+ return sectionHead(`<h3>${heading}</h3>`,anchor)+`<div class="table-wrap analysis-wrap" id="${anchor}" tabindex="0"><table class="data-table"><thead>${head}</thead><tbody>${body}</tbody></table></div>`
+  +analysisPager(q,rows.length,anchor);
 }
-function extremesHtml(dists){
+// Analysis pagination (Jumman, 2026-12-29, plain227): 10 rows per
+// page, "আরও দেখুন" for the next page — district tables are 64 rows.
+const analysisPage=(q,total)=>Math.min(Math.max(1,parseInt(q&&q.page,10)||1),Math.max(1,Math.ceil(total/10)));
+function analysisPager(q,total,anchor){
+ const pages=Math.ceil(total/10);if(pages<=1)return '';
+ const pg=analysisPage(q,total);
+ const url=n=>{const p=new URLSearchParams(Object.entries(q||{}).filter(([k])=>k!=='lang'&&k!=='page'));
+   if(n>1)p.set('page',n);if(isEn())p.set('lang','en');
+   return '/analysis?'+p.toString()+'#'+anchor;};
+ return `<nav class="pager" aria-label="${L('পৃষ্ঠা','Pages')}">`
+  +(pg>1?`<a href="${url(pg-1)}">${L('পূর্ববর্তী','Previous')}</a>`:`<span aria-disabled="true">${L('পূর্ববর্তী','Previous')}</span>`)
+  +`<span>${L('পৃষ্ঠা','Page')} ${bnNum(pg)}/${bnNum(pages)}</span>`
+  +(pg<pages?`<a href="${url(pg+1)}">${L('আরও দেখুন','See more')}</a>`:`<span aria-disabled="true">${L('আরও দেখুন','See more')}</span>`)
+  +'</nav>';
+}
+function extremesHtml(dists,q){
  dists=dists||areaStats().district;
  const byPop=[...dists].sort((a,b)=>b.population-a.population);
  const upas=load('upazilas').map(u=>({d:u,population:(rowTotals('upazilas',u)||{}).population||0}))
@@ -906,10 +923,10 @@ function extremesHtml(dists){
  ];
  return sectionHead(`<h3>${L('সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest')}</h3>`,'analysis-extremes')
   +`<div class="table-wrap analysis-wrap" id="analysis-extremes" tabindex="0"><table class="data-table"><thead><tr><th scope="col">${L('বিষয়','Item')}</th><th scope="col">${L('নাম','Name')}</th><th scope="col" class="num">${L('মান','Value')}</th></tr></thead><tbody>`
-  +rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')
-  +'</tbody></table></div>';
+  +rows.slice((analysisPage(q,rows.length)-1)*10,analysisPage(q,rows.length)*10).map(r=>`<tr><td>${esc(r[0])}</td><td>${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')
+  +'</tbody></table></div>'+analysisPager(q,rows.length,'analysis-extremes');
 }
-function commonNamesHtml(){
+function commonNamesHtml(q){
  const counts={},districtsOf={};
  const unionUpa={},upaDist={},specUpa={};
  for(const u of load('upazilas'))upaDist[u.id]=u.district_id;
@@ -925,10 +942,10 @@ function commonNamesHtml(){
  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,20);
  return sectionHead(`<h3>${L('একই নামের গ্রাম','Villages with the same name')}</h3>`,'analysis-common-names')
   +`<div class="table-wrap analysis-wrap" id="analysis-common-names" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">#</th><th scope="col">${L('গ্রামের নাম','Village name')}</th><th scope="col" class="num">${L('কয়টি গ্রাম','Villages')}</th><th scope="col" class="num">${L('কয়টি জেলায়','Districts')}</th></tr></thead><tbody>`
-  +top.map(([name,n],i)=>`<tr><td class="num">${bnNum(i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}#results">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
-  +'</tbody></table></div>';
+  +top.slice((analysisPage(q,top.length)-1)*10,analysisPage(q,top.length)*10).map(([name,n],i)=>`<tr><td class="num">${bnNum((analysisPage(q,top.length)-1)*10+i+1)}</td><td><a href="/search?q=${encodeURIComponent(name)}${isEn()?'&lang=en':''}#results">${esc(name)}</a></td><td class="num">${bnNum(n)}</td><td class="num">${bnNum(districtsOf[name].size)}</td></tr>`).join('')
+  +'</tbody></table></div>'+analysisPager(q,top.length,'analysis-common-names');
 }
-function formedDecadeHtml(){
+function formedDecadeHtml(q){
  const decades={};
  const add=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
    const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{})[key]=((decades[d]||{})[key]||0)+1;}};
@@ -937,14 +954,39 @@ function formedDecadeHtml(){
  const rows=Object.keys(decades).map(Number).sort((a,b)=>a-b);
  return sectionHead(`<h3>${L('গঠিত বছর অনুযায়ী','By decade formed')}</h3>`,'analysis-formed-decades')
   +`<div class="table-wrap analysis-wrap" id="analysis-formed-decades" tabindex="0"><table class="data-table"><thead><tr><th scope="col" class="num">${L('দশক','Decade')}</th><th scope="col" class="num">${L('জেলা','Districts')}</th><th scope="col" class="num">${L('উপজেলা','Upazilas')}</th></tr></thead><tbody>`
-  +rows.map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td>`
+  +rows.slice((analysisPage(q,rows.length)-1)*10,analysisPage(q,rows.length)*10).map(d=>`<tr><td class="num">${bnYear(d)}${L('–','-')}${bnYear(d+9)}</td>`
    +['districts','upazilas'].map(k=>{const v=decades[d][k]||0;
      return `<td class="num">${v?`<a href="/${k}?min_formed_year=${d}&max_formed_year=${d+9}${isEn()?'&lang=en':''}#table-main">${bnNum(v)}</a>`:bnNum(v)}</td>`;}).join('')
    +'</tr>').join('')
-  +'</tbody></table></div>';
+  +'</tbody></table></div>'+analysisPager(q,rows.length,'analysis-formed-decades');
 }
 const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ দ্রষ্টব্য:','Note:')}</strong> ${L('এই তথ্যগুলো আমাদের ডাটাবেজে থাকা তথ্য অনুযায়ী হিসাব করা।','These figures are calculated from the data in our database.')}</p>`;
+// Link-based sections (Jumman, 2026-12-29, plain227): /analysis is
+// only the list of topics; each link opens one topic, its table
+// paginated 10 rows with "আরও দেখুন". Old sort-only URLs still land
+// on their section.
+const ANALYSIS_SECTIONS=[
+ ['divisions','বিভাগীয় তুলনা','Divisional comparison'],
+ ['districts','জেলার তুলনা','District comparison'],
+ ['nature-divisions','প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division'],
+ ['nature-districts','প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district'],
+ ['places-divisions','জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division'],
+ ['places-districts','জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district'],
+ ['extremes','সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest'],
+ ['common-names','একই নামের গ্রাম','Villages with the same name'],
+ ['formed-decades','গঠিত বছর অনুযায়ী','By decade formed']];
+const analysisSection=q=>q.section
+ ||(q.sort?'divisions':q.dsort?'districts':q.nsort?'nature-divisions'
+   :q.ndsort?'nature-districts':q.psort?'places-divisions':q.pdsort?'places-districts':null);
+const analysisLink=(id,anchor)=>`/analysis?section=${id}${isEn()?'&lang=en':''}#${anchor||'main'}`;
 function analysisHtml(q){
+ const section=analysisSection(q);
+ if(!section){
+  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
+   +`<p>${L('একটি বিষয় বেছে নিন:','Choose one topic:')}</p><ul class="analysis-index">`
+   +ANALYSIS_SECTIONS.map(([id,bn,en])=>`<li><a href="${analysisLink(id)}">${esc(isEn()?en:bn)}</a></li>`).join('')
+   +'</ul>'+analysisNote()+`<p>${esc(sourceLine('divisions'))}</p></section>`;
+ }
  const divCols=[['population','জনসংখ্যা','Population'],['share','অংশ','Share'],
   ['households','খানা','Households'],['avgHousehold','গড় খানার আকার','Avg household size'],
   ['sexRatio','নারী (প্রতি ১০০ পুরুষে)','Females per 100 males'],
@@ -966,20 +1008,34 @@ function analysisHtml(q){
   ['postOffices','পোস্ট অফিস','Post offices'],
   ['postOfficesPerLakh','প্রতি লাখ জনে পোস্ট অফিস','Post offices per lakh people']];
  const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। কিছু পোস্ট অফিসের থানা, উপজেলা বা পোস্টকোডের জেলা তার নিজের জেলা থেকে আলাদা থাকায় সেগুলো প্রতিটি জেলাতেই গণনা করা হয়েছে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. Some post offices are counted in each district their thana, upazila or postcode belongs to, where those differ from their own district. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
- // Lightweight (2026-12-28): areaStats scans ~287k rows once for both
- // levels (it ran 7x, then 2x, per analysis request). Still computed
- // fresh per request, nothing cached across requests.
- const {division:divStats,district:distStats}=areaStats();
+ // Only the chosen topic is computed: extremes/common/decades do
+ // not scan areaStats, the index scans nothing (lightweight).
+ const idx=ANALYSIS_SECTIONS.findIndex(x=>x[0]===section);
+ const name=isEn()?ANALYSIS_SECTIONS[idx][2]:ANALYSIS_SECTIONS[idx][1];
+ let body='';
+ if(section==='extremes')body=extremesHtml(null,q);
+ else if(section==='common-names')body=commonNamesHtml(q);
+ else if(section==='formed-decades')body=formedDecadeHtml(q);
+ else{
+  const {division:divStats,district:distStats}=areaStats();
+  const sq={...q,section};
+  if(section==='divisions')body=compareTable(name,divStats,divCols,q.sort,'sort','divisions',sq,'analysis-divisions');
+  else if(section==='districts')body=compareTable(name,distStats,distCols,q.dsort,'dsort','districts',sq,'analysis-districts')+basis;
+  else if(section==='nature-divisions')body=compareTable(name,divStats,natureCols,q.nsort,'nsort','divisions',sq,'analysis-nature-divisions')+basis;
+  else if(section==='nature-districts')body=compareTable(name,distStats,natureCols,q.ndsort,'ndsort','districts',sq,'analysis-nature-districts')+basis;
+  else if(section==='places-divisions')body=compareTable(name,divStats,placeCols,q.psort,'psort','divisions',sq,'analysis-places-divisions')+basis;
+  else body=compareTable(name,distStats,placeCols,q.pdsort,'pdsort','districts',sq,'analysis-places-districts')+basis;
+ }
+ const prev=ANALYSIS_SECTIONS[idx-1],next=ANALYSIS_SECTIONS[idx+1];
+ const nav=`<nav class="pager" aria-label="${L('বিষয়','Topics')}">`
+  +(prev?`<a href="${analysisLink(prev[0])}">${L('আগের বিষয়','Previous topic')}</a>`:`<span aria-disabled="true">${L('আগের বিষয়','Previous topic')}</span>`)
+  +`<a href="/analysis${isEn()?'?lang=en':''}#main">${L('সব বিশ্লেষণ','All analysis')}</a>`
+  +(next?`<a href="${analysisLink(next[0])}">${L('পরের বিষয়','Next topic')}</a>`:`<span aria-disabled="true">${L('পরের বিষয়','Next topic')}</span>`)
+  +'</nav>';
  return `<section class="seo-prerender"><h2>${L('বিশ্লেষণ','Analysis')}</h2>`
-   +compareTable(L('বিভাগীয় তুলনা','Divisional comparison'),divStats,divCols,q.sort,'sort','divisions',q,'analysis-divisions')
-   +compareTable(L('জেলার তুলনা','District comparison'),distStats,distCols,q.dsort,'dsort','districts',q,'analysis-districts')
-   +basis
-   +compareTable(L('প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division'),divStats,natureCols,q.nsort,'nsort','divisions',q,'analysis-nature-divisions')
-   +compareTable(L('প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district'),distStats,natureCols,q.ndsort,'ndsort','districts',q,'analysis-nature-districts')
-   +compareTable(L('জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division'),divStats,placeCols,q.psort,'psort','divisions',q,'analysis-places-divisions')
-   +compareTable(L('জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district'),distStats,placeCols,q.pdsort,'pdsort','districts',q,'analysis-places-districts')
-   +extremesHtml(distStats)+commonNamesHtml()+formedDecadeHtml()+analysisNote()
-   +`<p>${esc(sourceLine('divisions'))}</p></section>`;
+  +`<p><a href="/analysis${isEn()?'?lang=en':''}#main">← ${L('সব বিশ্লেষণ','All analysis')}</a></p>`
+  +body+analysisNote()+nav
+  +`<p>${esc(sourceLine('divisions'))}</p></section>`;
 }
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
@@ -2746,11 +2802,16 @@ module.exports=async(req,res)=>{
     out=errorPage(400,'ভুল সাজানো','Unknown sort',
       `“${badSort}” দিয়ে এভাবে সাজানো যাবে না।`,
       `Cannot sort by “${badSort}” that way.`,listTable);
-  else if(parts[0]==='analysis'&&parts.length===1){
-    out=render({title:L('বিশ্লেষণ — Bangladesh Geo','Analysis — Bangladesh Geo'),
+  else if(parts[0]==='analysis'&&parts.length===1&&q.section&&!ANALYSIS_SECTIONS.some(x=>x[0]===q.section)){
+    out=errorPage(400,'ভুল বিষয়','Unknown topic',
+      'এই বিশ্লেষণের বিষয়টি নেই।','This analysis topic does not exist.',null);
+  }else if(parts[0]==='analysis'&&parts.length===1){
+    const sec=ANALYSIS_SECTIONS.find(x=>x[0]===analysisSection(q));
+    out=render({title:(sec?L(sec[1]+' — বিশ্লেষণ — Bangladesh Geo',sec[2]+' — Analysis — Bangladesh Geo'):L('বিশ্লেষণ — Bangladesh Geo','Analysis — Bangladesh Geo')),
       description:L('বাংলাদেশের বিভাগ ও জেলার তুলনামূলক বিশ্লেষণ: জনসংখ্যা, গ্রাম, ইউনিয়ন, নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস ও বিশ্ববিদ্যালয়।',
         'Comparative analysis of the divisions and districts of Bangladesh: population, villages, unions, rivers, haors, tourist places, post offices and universities.'),
-      canonical:SITE+'/analysis',noindex:dirtyParams(q).length>0,tab:'analysis',
+      canonical:SITE+'/analysis'+(sec?'?section='+sec[0]+((parseInt(q.page,10)||1)>1?'&page='+(parseInt(q.page,10)):''):''),
+      noindex:Object.keys(q).some(k=>!['lang','section','page'].includes(k)),tab:'analysis',
       jsonld:{'@context':'https://schema.org','@type':'WebPage',name:L('বিশ্লেষণ','Analysis'),url:SITE+'/analysis',inLanguage:currentLang}},
       analysisHtml(q));
   }else if(TRUST_SLUGS.includes(parts[0])&&parts.length===1){
