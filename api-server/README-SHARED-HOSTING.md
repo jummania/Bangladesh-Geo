@@ -7,7 +7,7 @@ renders a URL the first time after a deploy.
 ## What runs
 
 - `server.js` — Passenger startup file, zero dependencies.
-- `lib/page.js` + `lib/handler.js` — same code as Vercel, one process.
+- `lib/page.js` + `lib/handler.js` — page + API in one process.
 - `lib/shared-cache.js` — one parsed copy of each table for page+API,
   LRU-capped (`GEO_DATA_CACHE_MB`, default 192MB of uncompressed JSON;
   measured working set ~120MB — do not set the cap below that,
@@ -32,8 +32,8 @@ renders a URL the first time after a deploy.
    - Application startup file: `server.js`
 3. Upload the runtime zip contents into the application root
    (server.js at the root of that folder), or use Git deploy below.
-   The runtime zip has NO `api/` folder and no `vercel.json`
-   (Vercel-only). If an earlier deploy left an `api/` folder in the
+   The repo has NO `api/` folder and no `vercel.json` (removed
+   plain231; own server only). If an earlier deploy left an `api/` folder in the
    app root, delete it in File Manager: LiteSpeed 301s `/api` to
    `/api/` for a physical folder before Node runs, and extracting
    a zip never deletes removed files.
@@ -101,8 +101,8 @@ or cPanel LiteSpeed plugin → Purge All.
 
 1. Day before: DNS TTL 300s.
 2. Point `geo.jummania.com` to the hosting account, AutoSSL on.
-3. Keep the Vercel deployment untouched as rollback (DNS back = back).
-4. Preview stays on Vercel — a second Node app would split the 1.5GB.
+3. Own server only (plain231): no Vercel/Cloudflare rollback.
+   A second Node app would split the 1.5GB, so none is run.
 
 ## Limits, honestly
 

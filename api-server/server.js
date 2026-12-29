@@ -35,7 +35,7 @@ const sharedCache = require('./lib/shared-cache');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const DAY = 86400, MONTH = 2592000;
 
-// Same security headers vercel.json sets on Vercel.
+// Security headers for every response.
 const SECURITY_HEADERS = {
   'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.openstreetmap.org; frame-src https://www.openstreetmap.org; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'",
   'Strict-Transport-Security': 'max-age=63072000; includeSubDomains',
@@ -214,6 +214,22 @@ server.keepAliveTimeout = 5000;
 const port = process.env.PORT || 3000;
 server.listen(port, process.env.HOST || undefined, () => {
   console.log(`Bangladesh Geo listening on ${port} (data cache cap ${process.env.GEO_DATA_CACHE_MB}MB)`);
+  // Lightweight cold start (plain231): villages+mouzas are the two
+  // big parses (~1.8s together local) behind village/mouza detail
+  // and their breadcrumbs. Parse them once at idle, a few seconds
+  // after start, one per tick, so the first real visitor after a
+  // restart+purge does not pay it. Same RAM/CPU as the first detail
+  // request would use anyway; GEO_WARMUP=0 disables.
+  if (process.env.GEO_WARMUP !== '0') {
+    const warm = ['villages', 'mouzas'];
+    const next = () => {
+      const name = warm.shift();
+      if (!name) return;
+      try { page._load(name); } catch (e) { console.error('warmup', name, e.message); }
+      setImmediate(next);
+    };
+    setTimeout(next, 3000).unref();
+  }
 });
 
 for (const signal of ['SIGTERM', 'SIGINT']) {
