@@ -1,1 +1,1 @@
-{"name":"bangladesh-geo-api","version":"1.0.0","private":true,"engines":{"node":">=18"}}
+{"engines":{"node":">=18"},"main":"server.js","name":"bangladesh-geo-api","private":true,"scripts":{"start":"node --max-old-space-size=768 server.js"},"version":"1.0.0"}

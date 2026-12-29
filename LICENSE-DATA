@@ -46,6 +46,16 @@ Notices:
     that text must be shared under the same licence.
   - Approximate postcode coordinates from GeoNames are CC BY 4.0,
     attributed to GeoNames (https://www.geonames.org/).
+  - Hatbazar rows added from the SocialBangla hat-bazar list
+    (2,771 rows, https://socialbangla.com/hat-bazar) are
+    attributed to SocialBangla; the underlying names come from
+    upazila information portals and member submissions.
+  - Hatbazar additions (1,526 rows) and hatbazar coordinates
+    (1,862 rows) taken from OpenStreetMap are available under the
+    Open Database License (ODbL) 1.0, © OpenStreetMap contributors
+    (https://www.openstreetmap.org/copyright). That portion of the
+    hatbazars table is a derivative database under ODbL share-alike,
+    not CC BY 4.0.
 
 Full legal code:
 https://creativecommons.org/licenses/by/4.0/legalcode

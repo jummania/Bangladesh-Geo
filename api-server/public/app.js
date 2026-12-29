@@ -16,80 +16,41 @@ if (unifiedMode && !new URLSearchParams(location.search).get("lang")
 }
 const PAGE = 10; // matches API default perPage (min 5, max 100)
 
+// Only the strings JS itself injects (map section, error toast). Shell
+// labels are server-rendered in the page language (BN and EN), so the
+// old 78-key-per-language table here only duplicated the shell, and
+// applyLang rewrote ~76 labels on every load (lightweight, 2026-12-28).
 const I18N = {
-  bn: { title:"বাংলাদেশ জিও", browse:"বিভাগ",adminGroup:"প্রশাসন",natureGroup:"প্রকৃতি ও জল",placesGroup:"জায়গা ও সেবা",analysisTab:"বিশ্লেষণ",specialTab:"বিশেষ ইউনিট", city:"সিটি কর্পোরেশন", municipality:"পৌরসভা", massgraves:"বধ্যভূমি ও গণকবর", postcodesTab:"পোস্ট অফিস ও পোস্টকোড", thanasTab:"থানা", touristTab:"ভ্রমণের জায়গা", riversTab:"নদী", haorsTab:"হাওর", bilsTab:"বিল", islandsTab:"দ্বীপ", charsTab:"চর", hillsTab:"পাহাড়", waterfallsTab:"ঝরনা", forestsTab:"বন ও জাতীয় উদ্যান", railwayStationsTab:"রেলস্টেশন", airportsTab:"বিমানবন্দর", portsTab:"নদী-বন্দর", universitiesTab:"বিশ্ববিদ্যালয়", thanasTitle:"থানা (পুলিশ স্টেশন)", postcodesTitle:"পোস্টকোড", postcodePh:"পোস্ট অফিস, উপজেলা বা কোড খুঁজুন… যেমন: ১০০০",
-    eyebrow:"উন্মুক্ত তথ্য · Open Data", heroTitle:"বাংলাদেশের প্রতিটি গ্রাম, এক জায়গায়",
-    heroSub:"বিভাগ থেকে গ্রাম পর্যন্ত — জনসংখ্যা, খানা, অবস্থানসহ সম্পূর্ণ প্রশাসনিক তথ্য। আরও আছে প্রকৃতি ও ভ্রমণ।",
-    searchPh:"গ্রাম, ইউনিয়ন, উপজেলা খুঁজুন… যেমন: তালশহর", search:"খুঁজুন", try:"চেষ্টা করুন:", skipMain:"মূল বিষয়ে যান", close:"বন্ধ করুন",
-    filterPh:"এই তালিকায় খুঁজুন…", loadMore:"আরও দেখুন", prev:"পূর্ববর্তী", next:"পরবর্তী", page:"পৃষ্ঠা", massgravesTitle:"বধ্যভূমি ও গণকবর",
-    footer:"তথ্যসূত্র", lastUpdated:"সর্বশেষ হালনাগাদ: ২৭ ডিসেম্বর ২০২৬",
-    cityAreas:"সিটি এলাকা", muniAreas:"পৌর এলাকা",
-    footMission:"বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামো, সঙ্গে নদী, হাওর, ভ্রমণের জায়গা, পোস্ট অফিস, রেলস্টেশন ও বিশ্ববিদ্যালয় — relational কাঠামোতে, প্রতিটি জায়গা তার parent জায়গার সঙ্গে যুক্ত। যা আমাদের কাছে তালিকাভুক্ত আছে তাই দেখানো হয়েছে; অনিশ্চিত কোনো তথ্য অনুমান করে বসানো হয়নি।",
-    footQuick:"দ্রুত লিংক", footHome:"হোম", footSitemap:"সাইটম্যাপ", footLists:"তালিকা",
-    footTrust:"বিশ্বাস ও আইনি তথ্য", footPrivacy:"গোপনীয়তা নীতি", footTerms:"ব্যবহারের শর্তাবলি",
-    footDisclaimer:"দাবিত্যাগ", footEditorial:"সম্পাদকীয় ও যাচাই নীতি",
-    footContact:"যোগাযোগ", footIssues:"ভুল জানান (GitHub Issues)",
-    footCopyright:"© ২০২৬ Bangladesh Geo — Sharif Uddin Jumman (Jummania)। সর্বস্বত্ব সংরক্ষিত।",
-    footLicence:"তথ্য CC BY 4.0 (credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/) · code Apache 2.0",
-    divisions:"বিভাগ", districts:"জেলা", upazilas:"উপজেলা", unions:"ইউনিয়ন", villages:"গ্রাম",
-    "city-corporations":"সিটি কর্পোরেশন", "city-areas":"সিটি এলাকা", municipalities:"পৌরসভা",
-    "municipality-areas":"পৌর এলাকা", "special-units":"বিশেষ ইউনিট", "mass-graves":"বধ্যভূমি ও গণকবর", postcodes:"পোস্টকোড", thanas:"থানা", "post-offices":"পোস্ট অফিস", "tourist-places":"ভ্রমণের জায়গা", rivers:"নদী", haors:"হাওর", bils:"বিল", islands:"দ্বীপ", chars:"চর", hills:"পাহাড়", waterfalls:"ঝরনা", forests:"বন ও জাতীয় উদ্যান", "railway-stations":"রেলস্টেশন", airports:"বিমানবন্দর", ports:"নদী-বন্দর", universities:"বিশ্ববিদ্যালয়",
-    population:"জনসংখ্যা", households:"খানা", formedYear:"গঠিত বছর", map:"মানচিত্রে দেখুন", osm:"OpenStreetMap",
-    results:"ফলাফল", total:"মোট", showing:"দেখানো হচ্ছে", loading:"লোড হচ্ছে…",
-    none:"কিছু পাওয়া যায়নি।", error:"তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
-    open:"খুলুন →", detail:"বিস্তারিত →", ward:"ওয়ার্ড", thana:"থানা", mauza:"মৌজা",
-    allDivisions:"সব বিভাগ", allCity:"সব সিটি কর্পোরেশন",
-    allMuni:"সব পৌরসভা", searchFor:"খোঁজা হয়েছে", mapTitle:"মানচিত্র", loadMap:"মানচিত্র লোড করুন", approxMap:"নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান", noLocation:"স্থানাঙ্ক পাওয়া যায়নি", division:"বিভাগ", district:"জেলা", upazila:"উপজেলা", union:"ইউনিয়ন", cityCorporation:"সিটি কর্পোরেশন", municipality:"পৌরসভা", river:"নদী", establishedYear:"প্রতিষ্ঠিত", postcode:"পোস্টকোড", status:"অবস্থা", type:"ধরন", coordinates:"স্থানাঙ্ক", lengthKm:"দৈর্ঘ্য (কিমি)", parentRiver:"মূল নদী", flowingUpazilas:"প্রবাহিত উপজেলা", areaHa:"আয়তন (হেক্টর)", heightM:"উচ্চতা (মিটার)", sourceMouth:"উৎস মুখ", outfallMouth:"পতিত মুখ", stationCode:"স্টেশন কোড", iata:"IATA" },
-  en: { title:"Bangladesh Geo", browse:"Divisions",adminGroup:"Administration",natureGroup:"Nature & Water",placesGroup:"Places & Services",analysisTab:"Analysis",specialTab:"Special Units", city:"City Corporations", municipality:"Municipalities", massgraves:"Killing Fields & Mass Graves", postcodesTab:"Post Offices & Postcodes", thanasTab:"Thanas", touristTab:"Tourist Places", riversTab:"Rivers", haorsTab:"Haors", bilsTab:"Bils", islandsTab:"Islands", charsTab:"Chars", hillsTab:"Hills", waterfallsTab:"Waterfalls", forestsTab:"Forests & National Parks", railwayStationsTab:"Railway Stations", airportsTab:"Airports", portsTab:"River Ports", universitiesTab:"Universities", thanasTitle:"Thanas (Police Stations)", postcodesTitle:"Postcodes", postcodePh:"Search post office, upazila or code… e.g. 1000",
-    eyebrow:"Open Data · উন্মুক্ত তথ্য", heroTitle:"Every village of Bangladesh, in one place",
-    heroSub:"From division to village — complete administrative information with population, households and location. Plus nature and travel.",
-    searchPh:"Search village, union, upazila… e.g. Talshahar", search:"Search", try:"Try:", skipMain:"Skip to main content", close:"Close",
-    filterPh:"Search this list…", loadMore:"Load more", prev:"Previous", next:"Next", page:"Page", massgravesTitle:"Killing Fields & Mass Graves",
-    footer:"Sources", lastUpdated:"Last updated: 27 December 2026",
-    cityAreas:"City Areas", muniAreas:"Municipality Areas",
-    footMission:"The administrative structure of Bangladesh from division to village, plus rivers, haors, tourist places, post offices, railway stations and universities — relational, every place linked to its parent place. What is listed with us is what is shown; no uncertain information has been filled in by guessing.",
-    footQuick:"Quick Links", footHome:"Home", footSitemap:"Sitemap", footLists:"Lists",
-    footTrust:"Trust & Legal", footPrivacy:"Privacy Policy", footTerms:"Terms of Service",
-    footDisclaimer:"Disclaimer", footEditorial:"Editorial & Fact-Checking Policy",
-    footContact:"Contact", footIssues:"Report an error (GitHub Issues)",
-    footCopyright:"© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania). All rights reserved.",
-    footLicence:"Data CC BY 4.0 (credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/) · Code Apache 2.0",
-    divisions:"Divisions", districts:"Districts", upazilas:"Upazilas", unions:"Unions", villages:"Villages",
-    "city-corporations":"City Corporations", "city-areas":"City Areas", municipalities:"Municipalities",
-    "municipality-areas":"Municipality Areas", "special-units":"Special Units", "mass-graves":"Killing Fields & Mass Graves", postcodes:"Postcodes", thanas:"Thanas", "post-offices":"Post Offices", "tourist-places":"Tourist Places", rivers:"Rivers", haors:"Haors", bils:"Bils", islands:"Islands", chars:"Chars", hills:"Hills", waterfalls:"Waterfalls", forests:"Forests & National Parks", "railway-stations":"Railway Stations", airports:"Airports", ports:"River Ports", universities:"Universities",
-    population:"Population", households:"Households", formedYear:"Formed year", map:"View on map", osm:"OpenStreetMap",
-    results:"results", total:"Total", showing:"Showing", loading:"Loading…",
-    none:"Nothing found.", error:"Could not load data. Please try again.",
-    open:"Open →", detail:"Details →", ward:"Ward", thana:"Thana", mauza:"Mauza",
-    allDivisions:"All divisions", allCity:"All city corporations",
-    allMuni:"All municipalities", searchFor:"Results for", mapTitle:"Map", loadMap:"Load map", approxMap:"No own coordinates — approximate parent-area location", noLocation:"Coordinates not available", division:"Division", district:"District", upazila:"Upazila", union:"Union", cityCorporation:"City Corporation", river:"River", establishedYear:"Established", postcode:"Postcode", status:"Status", type:"Type", coordinates:"Coordinates", lengthKm:"Length (km)", parentRiver:"Parent River", flowingUpazilas:"Flowing Upazilas", areaHa:"Area (hectares)", heightM:"Height (m)", sourceMouth:"Source mouth", outfallMouth:"Outfall mouth", stationCode:"Station code", iata:"IATA" }
+ "bn": {
+  "approxMap": "নিজস্ব স্থানাঙ্ক নেই — প্যারেন্ট এলাকার আনুমানিক অবস্থান",
+  "coordinates": "স্থানাঙ্ক",
+  "error": "তথ্য আনতে সমস্যা হয়েছে। আবার চেষ্টা করুন।",
+  "loadMap": "মানচিত্র লোড করুন",
+  "map": "মানচিত্রে দেখুন",
+  "mapTitle": "মানচিত্র",
+  "noLocation": "স্থানাঙ্ক পাওয়া যায়নি",
+  "osm": "OpenStreetMap"
+ },
+ "en": {
+  "approxMap": "No own coordinates — approximate parent-area location",
+  "coordinates": "Coordinates",
+  "error": "Could not load data. Please try again.",
+  "loadMap": "Load map",
+  "map": "View on map",
+  "mapTitle": "Map",
+  "noLocation": "Coordinates not available",
+  "osm": "OpenStreetMap"
+ }
 };
 let lang = new URLSearchParams(location.search).get("lang") || storeGet("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", applyingURL = false;
-const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","forests","railway-stations","airports","ports","universities"];
-const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", special:"special-units" };
+const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","forests","railway-stations","airports","ports","universities","health-facilities","education-institutions","primary-schools","medical-colleges","gas-fields","gi-products","export-processing-zones","weather-stations","bank-branches","cantonments","power-plants","hatbazars","fire-stations","bus-terminals"];
+const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities", "education-institutions":"education-institutions", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "bank-branches":"bank-branches", cantonments:"cantonments",mouzas:"mouzas",hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals", "power-plants":"power-plants", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "primary-schools":"primary-schools", special:"special-units" };
 const TABLE_TAB = { divisions:"browse", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages",
   "city-corporations":"city", "city-areas":"city-areas", municipalities:"municipality", "municipality-areas":"municipality-areas",
-  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities" };
+  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", forests:"forests", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities" , "education-institutions":"education-institutions", "primary-schools":"primary-schools" , "bank-branches":"bank-branches", cantonments:"cantonments", "power-plants":"power-plants", hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
 function clampPerPage(v){const n=parseInt(v,10);return Number.isNaN(n)?PAGE:Math.max(5,Math.min(n,100));} // perPage=0 -> 5, same as API
-function routeURL(){
-  let path = "/";
-  if(currentSearch && !routeTable) path = "/search";
-  else if(routeTable) path = "/" + routeTable + (routeId ? "/" + routeId : "");
-  const p = new URLSearchParams();
-  Object.entries(routeParams).forEach(([k,v])=>{ if(v!==null&&v!=="") p.set(k,v); });
-  const q = currentSearch && !routeTable ? currentSearch : activeFilter();
-  if(q) p.set("q", q);
-  if(routePage > 1) p.set("page", routePage);
-  if(routePerPage !== PAGE) p.set("perPage", routePerPage);
-  if(lang !== "bn") p.set("lang", lang);
-  return path + (p.toString() ? "?" + p : "");
-}
-function activeFilter(){
-  const map = { browse:"browseFilter", city:"cityFilter", municipality:"muniFilter", massgraves:"graveFilter", postcodes:"postcodeFilter", thanas:"thanaFilter", special:"specialFilter" };
-  const el = $(map[currentTab]); return el ? el.value.trim() : "";
-}
 /* History/scroll: SPA swaps are async, so the browser's automatic scroll
    restoration fires on the OLD content before the swap and the restored
    offset is then clamped/lost. Manual mode + scrollY saved in each
@@ -100,11 +61,13 @@ function saveScroll(y = window.scrollY){
   try{ history.replaceState({ spa: true, scrollY: y }, "",
     location.pathname + location.search + location.hash); }catch(e){}
 }
-let scrollSaveQueued = false;
+// Lightweight (2026-12-28): replaceState on every animation frame
+// while scrolling churned the main thread on low-end phone/PC.
+// Save once scrolling settles; navigation saves explicitly anyway.
+let scrollSaveTimer = null;
 window.addEventListener("scroll", () => {
-  if(scrollSaveQueued) return;
-  scrollSaveQueued = true;
-  requestAnimationFrame(() => { scrollSaveQueued = false; saveScroll(); });
+  if(scrollSaveTimer) return;
+  scrollSaveTimer = setTimeout(() => { scrollSaveTimer = null; saveScroll(); }, 250);
 }, { passive: true });
 // CSS scroll-behavior:smooth would animate history scroll restoration
 // (a long glide on Back); programmatic jumps must be instant.
@@ -115,54 +78,15 @@ function scrollToHash(hash){
   try{ id = decodeURIComponent(id); }catch(e){}
   const el = id && document.getElementById(id);
   if(!el) return false;
-  el.scrollIntoView();
+  el.scrollIntoView({ behavior: "instant" });
   return true;
-}
-function syncURL(push=true){
-  if(applyingURL) return;
-  const url = routeURL();
-  if(url !== location.pathname + location.search){
-    if(push) saveScroll();
-    history[push?"pushState":"replaceState"]({ spa: true, scrollY: push ? 0 : window.scrollY },"",url);
-    spaRenderedPath = url;
-  }
-}
-function setRoute(table, id=null, params={}, push=true){
-  routeTable = table; routeId = id; routeParams = {...params};
-  if(table) currentTab = TABLE_TAB[table] || currentTab;
-  routePage = 1; routePerPage = PAGE;
-  syncURL(push);
-}
-function pageSizeFor(table){ return routeTable===table ? routePerPage : PAGE; }
-function extraParams(table){
-  if(routeTable !== table) return {};
-  const out = {...routeParams}; delete out.q; return out;
 }
 const t = k => (I18N[lang] && I18N[lang][k]) || I18N.en[k] || k;
 const bnDigits = s => String(s).replace(/\d/g, d => "০১২৩৪৫৬৭৮৯"[d]);
 const numFmtIn=new Intl.NumberFormat("en-IN"),numFmtUs=new Intl.NumberFormat("en-US");
 const num = n => n == null ? "—" : (lang === "bn" ? bnDigits(numFmtIn.format(Number(n))) : numFmtUs.format(Number(n)));
-const bnNum = num; // TABLE_COLS numeric cells call bnNum (was undefined: JS-on river/haor tables crashed)
-const totalCount = total => `${t("total")} <strong>${num(total)}${lang === "bn" ? "টি" : ""}</strong>`;
-const resultsCount = total => lang === "bn"
-  ? `${t("total")} <strong>${num(total)}টি</strong> ${t("results")}`
-  : `${t("total")} <strong>${num(total)}</strong> ${t("results")}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const nameOf = r => lang === "bn" ? (r.name_bn || r.name_en || "—") : (r.name_en || r.name_bn || "—");
 const $ = id => document.getElementById(id);
-const parentMaps = { divisions: {}, districts: {}, upazilas: {} };
-async function loadParentMaps() {
-  try {
-    const [dv, d, ...upPages] = await Promise.all([
-      api("/divisions?perPage=100"), api("/districts?perPage=100"),
-      ...[1,2,3,4,5,6].map(pg => api(`/upazilas?perPage=100&page=${pg}`))]);
-    dv.data.forEach(r => parentMaps.divisions[r.id] = r);
-    d.data.forEach(r => parentMaps.districts[r.id] = r);
-    upPages.forEach(u => u.data.forEach(r => parentMaps.upazilas[r.id] = r));
-  } catch (e) { /* parent names are decorative */ }
-}
-const parentName = (map, id) => { const r = parentMaps[map][id]; return r ? nameOf(r) : ""; };
-
 // fetch with a deadline: on a stalled connection the promise rejects
 // (name "TimeoutError") instead of hanging the UI forever. Network-level
 // failures are marked err.network so navigation can stay on the current
@@ -186,181 +110,10 @@ async function fetchT(url, opts = {}, ms = 15000) {
     throw e;
   } finally { if (timer) clearTimeout(timer); }
 }
-async function api(path) {
-  const res = await fetchT(API_BASE + path);
-  if (!res.ok) throw new Error("API " + res.status);
-  return res.json();
-}
 function toast(msg) {
   const el = $("toast"); if (!el) return; el.textContent = msg; el.classList.remove("hidden");
   setTimeout(() => el.classList.add("hidden"), 4200);
 }
-const loadingHTML = () => `<div class="loading"><div class="spinner"></div>${t("loading")}</div>`;
-
-// Detail URL slug mirrors lib/page.js: /<table>/<id>/<name-en-slug>;
-// no name_en -> plain /<table>/<id> (never transliterated).
-const slugOf = nameEn => {
-  if (!nameEn) return null;
-  const slug = String(nameEn).normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase().replace(/&/g, " and ").replace(/['\u2019]/g, "")
-    .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-  return slug || null;
-};
-const detailPath = (table, id, nameEn) =>
-  "/" + table + "/" + id + (slugOf(nameEn) ? "/" + slugOf(nameEn) : "");
-const placeLink = (table, id, label, nameEn) => id != null && label
-  ? `<a class="place-link" href="${detailPath(table, id, nameEn)}" data-place-table="${table}" data-place-id="${id}">${esc(label)}</a>`
-  : esc(label || "");
-// Dynamic table columns: no generic "তথ্য" column — each table shows the
-// fields it actually has, under their own names (মৌজা, গঠিত বছর, ওয়ার্ড…),
-// matching the server-rendered table.
-const TYPE_BN = { mass_grave:"গণকবর", killing_field:"বধ্যভূমি", boddhobhumi:"বধ্যভূমি",
-  torture_centre:"নির্যাতন কেন্দ্র", genocide_site:"গণহত্যার স্থান",
-  forest_range:"বন রেঞ্জ", cantonment:"সেনানিবাস", forest:"বন", national_park:"জাতীয় উদ্যান",
-  wildlife_sanctuary:"বন্যপ্রাণী অভয়ারণ্য", ecopark:"ইকোপার্ক", safari_park:"সাফারি পার্ক",
-  other:"অন্যান্য", detached_char:"বিচ্ছিন্ন চর", attached_char:"সংলগ্ন চর", sea:"সমুদ্রবন্দর",
-  river:"নদীবন্দর", land:"স্থলবন্দর", international:"আন্তর্জাতিক", domestic:"অভ্যন্তরীণ",
-  domestic_prior_approval:"অভ্যন্তরীণ (পূর্বানুমতি)", domestic_no_service:"অভ্যন্তরীণ (সেবা নেই)",
-  under_construction:"নির্মাণাধীন", railway_station:"রেলস্টেশন", public:"সরকারি",
-  private:"বেসরকারি", cbhe:"সিবিএইচই", planned:"প্রস্তাবিত" };
-const TYPE_EN = { international:"International", domestic:"Domestic", public:"Public",
-  private:"Private", cantonment:"Cantonment", ecopark:"Ecopark", other:"Other", planned:"Planned", cbhe:"CBHE", domestic_prior_approval:"Domestic (prior approval)",
-  domestic_no_service:"Domestic (no service)", under_construction:"Under construction",
-  sea:"Sea port", river:"River port", land:"Land port", railway_station:"Railway station",
-  national_park:"National park", wildlife_sanctuary:"Wildlife sanctuary",
-  safari_park:"Safari park", forest_range:"Forest range", detached_char:"Detached char",
-  attached_char:"Attached char", mass_grave:"Mass grave", killing_field:"Killing field",
-  torture_centre:"Torture centre", genocide_site:"Genocide site",
-  boddhobhumi:"Killing field", forest:"Forest" };
-const typeLabel = r => (lang === "bn"
-  ? (r.type_bn || (Array.isArray(r.type) ? r.type.map(x => TYPE_BN[x] || x).join(", ")
-     : (TYPE_BN[r.type] || r.type)))
-  : (Array.isArray(r.type) ? r.type.map(x => TYPE_EN[x] || x.replace(/_/g, " ")).join(", ")
-     : r.type ? (TYPE_EN[r.type] || r.type.replace(/_/g, " "))
-     : ({"মেট্রোপলিটন থানা":"Metropolitan thana","নন-মেট্রোপলিটন থানা":"Non-metropolitan thana"}[r.type_bn] || null))) || null;
-const textCell = v => { if (Array.isArray(v)) v = v.join(", ");
-  if (typeof v === "boolean") v = v ? (lang === "bn" ? "হ্যাঁ" : "Yes") : (lang === "bn" ? "না" : "No");
-  if (v && typeof v === "object") v = Object.values(v).filter(x => x != null && typeof x !== "object").join(" · ");
-  return v ? esc(v) : null; };
-const parentCell = (map, table, id) => id != null && parentName(map, id)
-  ? placeLink(table, id, parentName(map, id), parentMaps[map][id] && parentMaps[map][id].name_en) : null;
-const namedCell = (table, id, bn, en) => {
-  const label = lang === "bn" ? (bn || en) : (en || bn);
-  return id != null && label ? placeLink(table, id, label, en) : null;
-};
-// এলাকা column only when needed (Jumman, 2026-12-26): no এলাকা where the
-// table's own parent columns already cover the smallest parent
-// (fixed hierarchy, special-units, postcodes, thanas, post-offices — it
-// only repeated the neighbouring value). Where the parent level truly
-// varies (tourist-places, mass-graves, railway, airports, ports,
-// universities) এলাকা is the ONE dynamic smallest-parent column, with a
-// জেলা column beside it — no dash-heavy ইউনিয়ন/থানা/উপজেলা columns.
-// Matches page.js.
-const NO_AREA = new Set(["divisions", "districts", "upazilas", "unions", "villages",
-  "city-corporations", "city-areas", "municipalities", "municipality-areas",
-  "special-units", "postcodes", "post-offices", "rivers",
-  "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests"]);
-const showArea = table => !NO_AREA.has(table);
-const nearestParentLabel = table => (lang === "bn" ? "এলাকা" : "Area");
-// Secondary-name column is standard on every table (name_bn + name_en,
-// Jumman 2026-12-27) — dash where the name is missing, column kept.
-const nearestParentCell = (r, table) => {
-  const np = r.nearest_parent;
-  // এলাকা=জেলা duplicate (round 52): district-level nearest parent is
-  // already in the জেলা column beside it — dash marks no smaller parent.
-  if (np && np.table === "districts") return null;
-  if (np) {
-    const label = lang === "bn" ? (np.name_bn || np.name_en) : (np.name_en || np.name_bn);
-    if (np.id != null) return placeLink(np.table, np.id, label, np.name_en);
-    if (Array.isArray(np.ids) && np.ids.length && parentMaps[np.table]) {
-      const links = np.ids.map(id => parentCell(np.table, np.table, id)).filter(Boolean);
-      if (links.length === np.ids.length) return links.join(", ");
-    }
-    return textCell(label);
-  }
-  return parentCell("unions", "unions", r.union_id)
-    || parentCell("thanas", "thanas", r.thana_id)
-    || parentCell("upazilas", "upazilas", r.upazila_id)
-    || parentCell("divisions", "divisions", r.division_id);
-};
-const junctionUpazilaCol = key => [key, r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"];
-const junctionDistrictCol = ["district", r => (r.district_ids || []).map(id => parentCell("districts", "districts", id)).filter(Boolean).join(", ") || null, "district"];
-const formedCol = ["formedYear", r => r.formed_year ? esc(lang === "bn" ? bnDigits(r.formed_year) : r.formed_year) : null, "formed_year"];
-const upazilaCol = ["upazila", r => parentCell("upazilas", "upazilas", r.upazila_id) || textCell(r.upazila_en), "upazila"];
-const districtCol = ["district", r => parentCell("districts", "districts", r.district_id), "district"];
-const divisionCol = ["division", r => parentCell("divisions", "divisions", r.division_id), "division"];
-const mauzaCol = ["mauza", r => textCell(r.mauza_en || r.mouza), "mauza"];
-const wardCol = ["ward", r => textCell(r.ward), "ward"];
-const typeCol = ["type", r => textCell(typeLabel(r)), "type"];
-const STATUS_BN = {proposed:"প্রস্তাবিত", closed:"বন্ধ", suspended:"স্থগিত", vanished:"হারিয়ে গেছে (নিমজ্জিত)", existing:"বিদ্যমান", declared:"ঘোষিত", operational:"চালু", operational_bot:"চালু (BOT)", declared_not_operational:"ঘোষিত, চালু হয়নি", declared_awaiting_activation:"ঘোষিত, চালুর অপেক্ষায়", declared_reconstruction:"ঘোষিত (পুনর্গঠনাধীন)", declared_closed_awaiting_reopening:"ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়", under_construction:"নির্মাণাধীন"};
-const STATUS_EN = {proposed:"Proposed", closed:"Closed", suspended:"Suspended", vanished:"Vanished (submerged)", existing:"Existing", declared:"Declared", operational:"Operational", operational_bot:"Operational (BOT)", declared_not_operational:"Declared, not operational", declared_awaiting_activation:"Declared, awaiting activation", declared_reconstruction:"Declared (under reconstruction)", declared_closed_awaiting_reopening:"Declared, closed — awaiting reopening", under_construction:"Under construction"};
-const statusCol = ["status", r => textCell(r.status ? (lang === "en" ? (STATUS_EN[r.status] || r.status.replace(/_/g, " ")) : (STATUS_BN[r.status] || r.status.replace(/_/g, " "))) : "—"), "status"];
-const TABLE_COLS = {
-  divisions: [formedCol],
-  districts: [divisionCol, formedCol],
-  upazilas: [districtCol, formedCol],
-  unions: [upazilaCol, districtCol],
-  villages: [mauzaCol, ["union", r => namedCell("unions", r.union_id, r.union_bn, r.union_en), "union"], upazilaCol, districtCol],
-  "city-corporations": [districtCol, divisionCol, formedCol],
-  "city-areas": [wardCol, ["thana", r => namedCell("thanas", r.thana_resolved_id, r.thana_bn, r.thana_en)
-    || textCell(lang === "bn" ? (r.thana_bn || r.thana_en) : (r.thana_en || r.thana_bn)), "thana"], mauzaCol,
-    ["cityCorporation", r => namedCell("city-corporations", r.city_corporation_id, r.city_corporation_bn, r.city_corporation_en), "city_corporation"]],
-  municipalities: [upazilaCol, districtCol],
-  "municipality-areas": [wardCol, mauzaCol,
-    ["municipality", r => namedCell("municipalities", r.municipality_id, r.municipality_bn, r.municipality_en), "municipality"]],
-  "special-units": [typeCol, upazilaCol, districtCol],
-  "mass-graves": [typeCol, districtCol],
-  postcodes: [["postcode", r => textCell(r.postcode), "postcode"], upazilaCol, districtCol],
-  thanas: [typeCol, districtCol],
-  "post-offices": [["postcode", r => textCell(r.postcode), "postcode"], typeCol,
-    ["thana", r => namedCell("thanas", r.thana_id, r.thana_bn, r.thana_en), "thana"], upazilaCol, districtCol],
-  "tourist-places": [districtCol],
-  rivers: [["parentRiver", r => namedCell("rivers", r.parent_river_id, r.parent_river_bn, r.parent_river_en), "parent_river"],
-    ["flowingUpazilas", r => (r.upazila_ids || []).map(id => parentCell("upazilas", "upazilas", id)).filter(Boolean).join(", ") || null, "nearest_parent"],
-    ["lengthKm", r => textCell(r.length_km != null ? bnNum(r.length_km) : "—"), "length_km"], ["sourceMouth", r => textCell(r.source_mouth || "—"), "source_mouth"], ["outfallMouth", r => textCell(r.outfall_mouth || "—"), "outfall_mouth"]],
-  haors: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  bils: [junctionUpazilaCol("flowingUpazilas"), junctionDistrictCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  islands: [junctionUpazilaCol("upazila"), junctionDistrictCol, statusCol],
-  chars: [junctionUpazilaCol("upazila"), junctionDistrictCol, typeCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  hills: [junctionUpazilaCol("upazila"), junctionDistrictCol, ["heightM", r => textCell(r.height_m != null ? bnNum(r.height_m) : "—"), "height_m"]],
-  waterfalls: [junctionUpazilaCol("upazila"), junctionDistrictCol],
-  forests: [junctionUpazilaCol("upazila"), junctionDistrictCol, typeCol, ["areaHa", r => textCell(r.area_ha != null ? bnNum(r.area_ha) : "—"), "area_ha"]],
-  "railway-stations": [junctionDistrictCol, ["stationCode", r => textCell(r.station_code), "station_code"]],
-  airports: [typeCol, junctionDistrictCol, ["iata", r => textCell(r.iata), "iata"]],
-  ports: [typeCol, statusCol, junctionDistrictCol],
-  universities: [typeCol, junctionDistrictCol, ["establishedYear", r => textCell(r.established_year != null ? (lang === "bn" ? bnDigits(r.established_year) : String(r.established_year)) : "—"), "established_year"]],
-};
-// Tables with no population/households of their own get no such columns.
-const NUM_COLS = new Set(["formed_year","ward","postcode","length_km","area_ha","height_m","established_year","station_code","iata"]); // round 53 parity
-const NO_POP = new Set(["mass-graves", "postcodes", "thanas", "post-offices", "tourist-places", "rivers", "haors", "bils", "islands", "chars", "hills", "waterfalls", "forests", "railway-stations", "airports", "ports", "universities"]);
-function cardHTML(table, r, clickableLabel) {
-  const pop = r.population != null ? r.population : r.population_total;
-  const hh = r.households != null ? r.households : r.households_total;
-  const cols = TABLE_COLS[table] || [];
-  return `<tr class="card" data-table="${table}" data-id="${r.id}">`
-    + `<td class="num rownum"></td>`
-    + (lang === "bn"
-      // Name columns never fall back to the other language: own name
-      // only, dash if missing (Jumman, 2026-12-28).
-      ? `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`
-        + `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
-      : `<td>${r.name_en ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_en)}</a>` : "—"}</td>`
-        + `<td>${r.name_bn ? `<a href="${detailPath(table, r.id, r.name_en)}">${esc(r.name_bn)}</a>` : "—"}</td>`)
-    + (table === "ports" ? `<td>${(r.rivers || []).map(x => placeLink("rivers", x.id, lang === "bn" ? (x.name_bn || x.name_en) : (x.name_en || x.name_bn), x.name_en)).join(", ") || "—"}</td>` : "")
-    + (showArea(table) ? `<td>${nearestParentCell(r, table) || "—"}</td>` : "")
-    + (NO_POP.has(table) ? ""
-      : `<td class="num">${pop != null ? num(pop) : "—"}</td>`
-        + `<td class="num">${hh != null ? num(hh) : "—"}</td>`)
-    + cols.map(([, fn, key]) => `<td${NUM_COLS.has(key) ? ' class="num"' : ""}>${fn(r) || "—"}</td>`).join("")
-    + `</tr>`;
-}
-// Place names mentioned inside info (card parent, titles, map note) open
-// that place's detail; capture phase so the card's own click does not fire.
-document.addEventListener("click", e => {
-  const a = e.target.closest && e.target.closest(".place-link");
-  if (!a) return;
-  e.stopPropagation(); // let the link open that place's detail page
-}, true);
 // Copy-link button on every table section: JS-on copies the section's
 // absolute anchor URL to the clipboard; JS-off the same element is a
 // plain link to that URL. Capture phase so SPA navigation never sees it.
@@ -368,7 +121,7 @@ document.addEventListener("click", async e => {
   const a = e.target.closest && e.target.closest("a[data-copy-link]");
   if (!a) return;
   e.preventDefault(); e.stopPropagation();
-  const url = new URL(a.getAttribute("href"), location.origin).href;
+  const url = new URL(a.getAttribute("href"), location.href).href;
   let ok = false;
   try { await navigator.clipboard.writeText(url); ok = true; }
   catch (err) {
@@ -383,395 +136,17 @@ document.addEventListener("click", async e => {
                      : (lang === "bn" ? "কপি হয়নি" : "Copy failed");
   setTimeout(() => { a.textContent = original; }, 2000);
 }, true);
-// Per-list note/source line, same text as server lib/page.js SOURCES
-// (round 48: JS-on showed the BBS census line under every list —
-// rivers, haors, ports all claimed census as source).
-const SOURCES_BN={
- postcodes:'তথ্যসূত্র: বাংলাদেশ ডাক বিভাগ (bdpost.gov.bd) ও ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্ম একডাক (ekdak.com) তালিকার সঙ্গে যাচাই করা পোস্টকোড; আনুমানিক অক্ষাংশ-দ্রাঘিমাংশ GeoNames (CC BY 4.0, geonames.org) থেকে যাচাই করে।',
- thanas:'তথ্যসূত্র: নতুন থানা NICAR অনুমোদন অনুযায়ী (সরকারি); মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া — সরকারি পূর্ণাঙ্গ তালিকা প্রকাশিত পাওয়া যায়নি।',
- 'post-offices':'তথ্যসূত্র: একডাক (ekdak.com) — গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের ডাক অধিদপ্তরের ডিজিটাল সেবা প্ল্যাটফর্মের পোস্ট অফিস তালিকা (৯,৭৮৮টি); বাংলা নাম যাচাই করা সূত্র থেকে; যাচাই হয়নি এমন নাম জানা নেই।',
- 'mass-graves':'তথ্যসূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের বধ্যভূমি ও গণকবরের তালিকা (সরকারি); সহায়ক সংগ্রামের নোটবুক।',
- 'tourist-places':'তথ্যসূত্র: বাংলাদেশ পর্যটন কর্পোরেশন (parjatan.gov.bd), প্রত্নতত্ত্ব অধিদপ্তর ও Beautiful Bangladesh (সরকারি); সহায়ক VromonGuide, বাংলা উইকিপিডিয়া, উইকিভ্রমণ, Unseen Bangladesh, Goofly24 ও TravelerBD।',
- haors:'বিশেষ দ্রষ্টব্য: এই তালিকা মৎস্য অধিদপ্তরের "হাওড় সংক্রান্ত তথ্য" ছক অনুযায়ী (হালনাগাদ ২৩ জুন ২০২৫, fisheries.gov.bd), ৭ জেলার ৩০৯টি হাওর, সঙ্গে হাওর বোর্ডের Master Plan (২০১২, DBHWD Dec 2016) থেকে সাম্প্রতিক অস্তিত্ব যাচাই করা আরও ৫টি — মোট ৩১৩টি। Master Plan অনুযায়ী হাওর ৩৭৩টি; দুই সরকারি তালিকার সংখ্যায় অমিল আছে, বাকিগুলো যাচাইাধীন।',
- bils:'বিশেষ দ্রষ্টব্য: এই তালিকা DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD তথ্য) অনুযায়ী চিহ্নিত ২,৮৪৪টি বিল (Annexure 4-এর ২,৮২৫ + উইকিপিডিয়া ও আদার ব্যাপারী থেকে যাচাই করা ১৯) — দেশের সব বিল নয়; সরকারি হিসাবে বিলের সংখ্যা অনেক বেশি (হাওর অঞ্চলেই প্রায় ৬,৩০০, FAP 6 1994)।',
- islands:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) অনুযায়ী উপকূলীয় দ্বীপ — পুরোনো তথ্য, ভাঙন ও পলিতে দ্বীপ-চর বদলায়; দেশের সব দ্বীপ নয়; একটি বিলীন দ্বীপ (পূর্বাশা) detail-এ চিহ্নিত আছে।',
- chars:'বিশেষ দ্রষ্টব্য: এই তালিকা PDO-ICZM/WARPO Inventory (Mar 2002) অনুযায়ী উপকূলীয় চর (বিচ্ছিন্ন ও সংলগ্ন) — পুরোনো তথ্য, চর ভাঙে ও গড়ে; অভ্যন্তরীণ নদীর চর এতে নেই, দেশের সব চর নয়।',
- hills:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ পাহাড়-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার পর্বতের তালিকা ও বিষয়শ্রেণী অনুযায়ী। উচ্চতা GPS-ভিত্তিক; সরকারিভাবে স্বীকৃত সর্বোচ্চ চূড়া তাজিং ডং (বিজয়), GPS মাপে সাকা হাফং সর্বোচ্চ।',
- waterfalls:'বিশেষ দ্রষ্টব্য: সরকারি পূর্ণাঙ্গ ঝরনা-তালিকা নেই; এই তালিকা বাংলা উইকিপিডিয়ার জলপ্রপাত বিষয়শ্রেণী অনুযায়ী, অবস্থান যাচাই করা।',
- forests:'বিশেষ দ্রষ্টব্য: স্থলভাগের সংরক্ষিত বনাঞ্চল — জাতীয় উদ্যান ১৯, বন্যপ্রাণী অভয়ারণ্য ১৯, ইকোপার্ক ১০, সাফারি পার্ক ২ ও অন্যান্য ৩; বন অধিদপ্তরের ঘোষণা অনুযায়ী (উইকিপিডিয়া তালিকা)। সামুদ্রিক সংরক্ষিত এলাকা ও ডলফিন অভয়ারণ্য এতে নেই।',
- 'railway-stations':'বিশেষ দ্রষ্টব্য: ট্রেন সংখ্যা বাংলাদেশ রেলওয়ের app.rail.bd (সরকারি) থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD মিলিয়ে ৫৭১টি — সরকারি পূর্ণাঙ্গ স্টেশন-তালিকা প্রকাশিত নেই; নিষ্ক্রিয়/বন্ধ স্টেশনও তালিকায় আছে, অবস্থা detail-এ চিহ্নিত।',
- airports:'বিশেষ দ্রষ্টব্য: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) অনুযায়ী; আন্তর্জাতিক ৩, অভ্যন্তরীণ চালু ৫, পূর্বানুমতি ৩, সেবা নেই ৩, প্রস্তাবিত ১।',
- ports:'বিশেষ দ্রষ্টব্য: সমুদ্রবন্দর ৪, স্থলবন্দর ২৪ (ঘোষিত; চিলাহাটি, দৌলতগঞ্জ ও তেগামুখ বন্ধ, বাল্লা স্থগিত — অবস্থা কলামে চিহ্নিত), নদীবন্দর ৫৬ — সংশ্লিষ্ট কর্তৃপক্ষের তালিকা অনুযায়ী।',
- universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি।',
- rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
-};
-const SOURCES_EN={
- postcodes:'Source: Postcodes cross-checked with Bangladesh Post (bdpost.gov.bd) and ekdak.com, the digital service platform of Bangladesh Post Office (Government of Bangladesh); approximate latitude-longitude from GeoNames (CC BY 4.0, geonames.org), validated.',
- thanas:'Source: new thanas per NICAR approvals (government); base list from supporting Bengali Wikipedia — no published official complete list found.',
- 'post-offices':'Source: ekdak.com — digital service platform of Bangladesh Post Office (Government of Bangladesh), post office list (9,788); Bengali names from verified sources; where unverified, name not known.',
- 'mass-graves':'Source: Ministry of Liberation War Affairs list of killing fields and mass graves (government); supporting Songramer Notebook.',
- 'tourist-places':'Source: Bangladesh Parjatan Corporation (parjatan.gov.bd), Department of Archaeology and Beautiful Bangladesh (government); supporting VromonGuide, Bengali Wikipedia, Wikivoyage, Unseen Bangladesh, Goofly24 and TravelerBD.',
- haors:'Note: this list follows the Department of Fisheries haor table (updated 23 June 2025, fisheries.gov.bd) — 309 haors in 7 districts, plus 5 from the Haor Board Master Plan (2012, DBHWD Dec 2016) whose recent existence was verified — 313 total. The Master Plan counts 373; the two official lists differ and the rest remain under verification.',
- bils:'Note: 2,844 identified bils (2,825 from Annexure 4 + 19 verified from Wikipedia and Adar Bepari) from DBHWD Classification of Wetlands Annexure 4 (Dec 2016, WARPO NWRD data) — not all bils of the country; official estimates are far higher (about 6,300 in the haor region alone, FAP 6 1994).',
- islands:'Note: coastal islands from the PDO-ICZM/WARPO Inventory of Coastal and Estuarine Islands & Chars (Mar 2002) — old data; islands and chars change with erosion and accretion; not all islands of the country; one vanished island (Purbasha) is marked on its detail page.',
- chars:'Note: coastal chars (detached and attached) from the PDO-ICZM/WARPO Inventory (Mar 2002) — old data; chars erode and form anew; inland river chars are not included; not all chars of the country.',
- hills:'Note: no official complete hill list exists; this follows Bengali Wikipedia peak list and categories. Heights are GPS-based; officially recognised highest is Tazing Dong (Bijoy), by GPS Saka Haphong is highest.',
- waterfalls:'Note: no official complete waterfall list exists; this follows the Bengali Wikipedia waterfall category with verified locations.',
- forests:'Note: terrestrial protected forests — 19 national parks, 19 wildlife sanctuaries, 10 ecoparks, 2 safari parks, 3 others; per Forest Department declarations (Wikipedia list). Marine protected areas and dolphin sanctuaries are not included.',
- 'railway-stations':'Note: train counts from Bangladesh Railway app.rail.bd (government); base list of 571 from supporting Bengali Wikipedia and RailTrack BD — no official complete station list is published; inactive/closed stations are included, with status marked on the detail page.',
- airports:'Note: per Civil Aviation Authority of Bangladesh (CAAB); 3 international, 5 domestic operational, 3 prior approval, 3 no service, 1 planned.',
- ports:'Note: 4 sea ports, 24 land ports (declared; Chilahati, Daulatganj and Tegamukh closed, Balla suspended — marked in the status column), 56 river ports — per respective authorities.',
- universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total.',
- rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
-};
-const sourceLine = table => {
-  const text = lang === "bn"
-    ? (SOURCES_BN[table] || "তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।")
-    : (SOURCES_EN[table] || "Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.");
-  return `<p class="source-line">${esc(text)}</p>`;
-};
-// Header click sorts via ?sort=&order= URL (server-side, JS on/off same):
-// first click ছোট থেকে বড় (asc), again বড় থেকে ছোট (desc).
-function sortTh(label, key) {
-  const p = new URLSearchParams(location.search);
-  const active = p.get("sort") === key;
-  const order = p.get("order") === "desc" ? "desc" : "asc";
-  const nextOrder = active && order === "asc" ? "desc" : "asc";
-  p.set("sort", key); p.set("order", nextOrder); p.delete("page");
-  const arrow = active ? (order === "asc" ? " ↑" : " ↓") : " ↕";
-  const aria = active ? ` aria-sort="${order === "asc" ? "ascending" : "descending"}"` : "";
-  const title = lang === "bn"
-    ? (nextOrder === "asc" ? "ছোট থেকে বড় সাজান" : "বড় থেকে ছোট সাজান")
-    : (nextOrder === "asc" ? "Sort ascending" : "Sort descending");
-  const numCls = (key === "population" || key === "households" || NUM_COLS.has(key)) ? ' class="num"' : "";
-  return `<th scope="col"${numCls}${aria}><a class="sort-link${active ? " active" : ""}" href="${esc(location.pathname + "?" + p + "#main")}" title="${title}">${esc(label)}<span aria-hidden="true">${arrow}</span></a></th>`;
-}
-function tableWrap(rows, withSource=true, start=1, table=null) {
-  const cols = TABLE_COLS[table] || [];
-  return `<div class="table-wrap" tabindex="0"><table class="data-table"><thead><tr>`
-    + `<th scope="col" class="num">#</th>` + (lang === "bn"
-      ? sortTh("নাম (বাংলা)", "name_bn") + sortTh("নাম (ইংরেজি)", "name_en")
-      : sortTh("Name (English)", "name_en") + sortTh("Name (Bengali)", "name_bn"))
-    + (table === "ports" ? sortTh(t("river"), "river") : "")
-    + (showArea(table) ? sortTh(nearestParentLabel(table), "nearest_parent") : "")
-    + (NO_POP.has(table) ? "" : sortTh(t("population"), "population") + sortTh(t("households"), "households"))
-    + cols.map(([key, , sortKey]) => sortKey ? sortTh(t(key), sortKey) : `<th scope="col">${esc(t(key))}</th>`).join("")
-    + `</tr></thead><tbody data-start="${start}">${rows}</tbody></table></div>${withSource ? sourceLine(table) : ""}`;
-}
-function fillRowNums(grid) {
-  const tb = grid.querySelector("tbody[data-start]");
-  if (!tb) return;
-  let n = +tb.dataset.start || 1;
-  tb.querySelectorAll(".rownum").forEach(td => { td.textContent = num(n++); });
-}
-function setRows(grid, html, start=1, table=null) {
-  grid.innerHTML = html ? tableWrap(html, true, start, table) : `<div class="empty">${t("none")}</div>`;
-  fillRowNums(grid);
-}
-function appendRows(grid, html, table=null) {
-  const tb = grid.querySelector("tbody[data-start]");
-  if (tb) { tb.insertAdjacentHTML("beforeend", html); fillRowNums(grid); }
-  else setRows(grid, html, 1, table);
-}
-/* ---------- Prev/Next pagination (page/perPage, mirrors API) ---------- */
-function pagerHTML(pg) {
-  if (!pg || pg.totalPages < 2) return "";
-  return `<nav class="pager" aria-label="${t("page")}">
-    <button type="button" class="pager-btn" data-pager="prev" ${pg.hasPrevious ? "" : "disabled"}>${t("prev")}</button>
-    <span class="pager-info">${t("page")} ${num(pg.currentPage)} / ${num(pg.totalPages)}</span>
-    <button type="button" class="pager-btn" data-pager="next" ${pg.hasNext ? "" : "disabled"}>${t("next")}</button>
-  </nav>`;
-}
-function renderPager(anchor, pg, onPage) {
-  // anchor = the old Load-more button; pager sits right below the list, replacing it
-  if (anchor) anchor.classList.add("hidden");
-  let el = anchor && anchor.parentElement.querySelector(":scope > .pager");
-  if (!el && anchor) { el = document.createElement("div"); anchor.after(el); }
-  if (!el) return;
-  el.outerHTML = pagerHTML(pg) || '<div class="pager-empty"></div>';
-  const nav = anchor.parentElement.querySelector(":scope > .pager");
-  if (!nav) return;
-  const prev = nav.querySelector('[data-pager="prev"]'), next = nav.querySelector('[data-pager="next"]');
-  if (prev) prev.onclick = () => { if (pg.previousPage) onPage(pg.previousPage); };
-  if (next) next.onclick = () => { if (pg.nextPage) onPage(pg.nextPage); };
-}
-function goPage(table, params, newPage, reload) {
-  routeTable = table; routeId = null; routeParams = { ...params };
-  currentTab = TABLE_TAB[table] || currentTab;
-  routePage = Math.max(1, newPage);
-  syncURL();
-  reload();
-}
-function pageMeta(meta, pg) {
-  const from = pg.total ? pg.offset + 1 : 0;
-  const to = Math.min(pg.offset + pg.perPage, pg.total);
-  meta.innerHTML = `${totalCount(pg.total)} · ${t("page")} ${num(pg.currentPage)}/${num(pg.totalPages || 1)} · ${t("showing")} ${num(from)}–${num(to)}`;
-}
-function listStart(pg) { return pg.offset + 1; }
-
-
-/* ---------- generic paginated list ---------- */
-function makeList({ grid, more, meta, endpoint, table, label, onClick }) {
-  const state = { offset: 0, total: 0, q: "", params: {} };
-  async function load(reset) {
-    if (reset) { state.offset = 0; grid.innerHTML = loadingHTML(); }
-    const p = new URLSearchParams({ perPage: PAGE, offset: state.offset, ...state.params });
-    if (state.q) p.set("q", state.q);
-    try {
-      const d = await api(`/${endpoint}?${p}`);
-      state.total = d.pagination.total;
-      const html = d.data.map(r => cardHTML(table, r, label)).join("");
-      if (reset) setRows(grid, html, 1, table);
-      else appendRows(grid, html, table);
-      state.offset += d.data.length;
-      meta.innerHTML = `${totalCount(state.total)} · ${t("showing")} <strong>${num(state.offset)}${lang === "bn" ? "টি" : ""}</strong>`;
-      more.classList.toggle("hidden", state.offset >= state.total);
-      grid.querySelectorAll(".card").forEach(c => c.onclick = () => onClick(c.dataset.table, +c.dataset.id));
-    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; toast(t("error")); }
-  }
-  more.onclick = () => load(false);
-  return { state, load };
-}
-const debounce = (fn, ms = 350) => { let h; return (...a) => { clearTimeout(h); h = setTimeout(() => fn(...a), ms); }; };
-
-/* ---------- browse hierarchy ---------- */
-const LEVELS = [
-  { table: "divisions", child: "districts", filter: "division_id" },
-  { table: "districts", child: "upazilas", filter: "district_id" },
-  { table: "upazilas", child: "unions", filter: "upazila_id" },
-  { table: "unions", child: "villages", filter: "union_id" },
-  { table: "villages", child: null, filter: null }
-];
-let browseStack = []; // [{level, id, name}]
-const browseList = makeList({
-  grid: $("browseGrid"), more: $("browseMore"), meta: $("browseMeta"),
-  endpoint: "divisions", table: "divisions",
-  onClick: (table, id) => browseOpen(table, id)
-});
-async function browseRender() {
-  const depth = browseStack.length;
-  const routeDepth = LEVELS.findIndex(l => l.table === routeTable);
-  const level = LEVELS[Math.max(depth, routeDepth)];
-  // breadcrumb
-  let bc = `<button type="button" data-depth="-1" class="${depth === 0 ? "current" : ""}">${t("allDivisions")}</button>`;
-  browseStack.forEach((s, i) => {
-    bc += `<span class="sep">›</span><button type="button" data-depth="${i}" class="${i === depth - 1 ? "current" : ""}">${esc(s.name)}</button>`;
-  });
-  $("breadcrumb").innerHTML = bc;
-  $("breadcrumb").querySelectorAll("button").forEach(b => b.onclick = () => {
-    const d=+b.dataset.depth;
-    if(d<0) spaNavigate("/divisions");
-    else showDetail(LEVELS[d].table, browseStack[d].id);
-  });
-  $("browseTitle").innerHTML = depth === 0 ? esc(t(level.table))
-    : `${placeLink(LEVELS[depth - 1].table, browseStack[depth - 1].id, browseStack[depth - 1].name, browseStack[depth - 1].name_en)} — ${esc(t(level.table))}`;
-  // re-point list endpoint/table/label
-  Object.assign(browseList, {});
-  browseList.state.params = depth === 0 ? {} : { [LEVELS[depth - 1].filter]: browseStack[depth - 1].id };
-  browseList.state.q = $("browseFilter").value.trim();
-  // monkey-patch endpoint via closure replacement:
-  await loadBrowse(level);
-}
-async function loadBrowse(level) {
-  const grid = $("browseGrid"), more = $("browseMore"), meta = $("browseMeta");
-  grid.innerHTML = loadingHTML();
-  const curPage = routeTable === level.table ? routePage : 1;
-  const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor(level.table), ...extraParams(level.table), ...browseList.state.params });
-  const q = $("browseFilter").value.trim(); if (q) p.set("q", q);
-  try {
-    const d = await api(`/${level.table}?${p}`);
-    const html = d.data.map(r => cardHTML(level.table, r, level.child ? t("open") : t("detail"))).join("");
-    setRows(grid, html, listStart(d.pagination), level.table);
-    pageMeta(meta, d.pagination);
-    renderPager(more, d.pagination, np => goPage(level.table, { ...browseList.state.params }, np, () => loadBrowse(level)));
-    grid.querySelectorAll(".card").forEach(c => c.onclick = () => browseOpen(c.dataset.table, +c.dataset.id));
-  } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
-}
-function browseOpen(table, id) { showDetail(table, id); }
-$("browseFilter").addEventListener("input", debounce(() => { routePage=1; syncURL(false); browseRender(); }));
-
-/* ---------- city / municipality / mass graves ---------- */
-function drillList(prefix, parentTable, childTable, filterKey, allLabelKey) {
-  const grid = $(prefix + "Grid"), more = $(prefix + "More"), meta = $(prefix + "Meta");
-  const filter = $(prefix + "Filter"), title = $(prefix + "Title"), crumb = $(prefix + "Crumb");
-  let parent = null;
-  async function page(reset) {
-    grid.innerHTML = loadingHTML();
-    const table = parent ? childTable : parentTable;
-    const curPage = routeTable === table ? routePage : 1;
-    const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor(table), ...extraParams(table) });
-    if (parent) p.set(filterKey, parent.id);
-    const q = filter.value.trim(); if (q) p.set("q", q);
-    try {
-      const d = await api(`/${table}?${p}`);
-      const html = d.data.map(r => cardHTML(table, r, parent ? t("detail") : t("open"))).join("");
-      setRows(grid, html, listStart(d.pagination), table);
-      pageMeta(meta, d.pagination);
-      renderPager(more, d.pagination, np => goPage(table, parent ? { [filterKey]: parent.id } : {}, np, () => page(true)));
-      grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail(table, +c.dataset.id));
-    } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
-  }
-  function render() {
-    title.innerHTML = parent ? `${placeLink(parentTable, parent.id, parent.name, parent.name_en)} — ${esc(t(childTable))}` : esc(t(parentTable));
-    crumb.innerHTML = `<button type="button" class="${parent ? "" : "current"}">${t(allLabelKey)}</button>` +
-      (parent ? `<span class="sep">›</span><button type="button" class="current">${esc(parent.name)}</button>` : "");
-    crumb.querySelector("button").onclick = () => { parent = null; filter.value = ""; setRoute(parentTable); render(); };
-    page(true);
-  }
-  filter.addEventListener("input", debounce(() => { routePage=1; syncURL(false); page(true); }));
-  return { render, get parent(){return parent;}, setParent:(v)=>{parent=v;}, reset: () => { parent = null; render(); } };
-}
-const cityList = drillList("city", "city-corporations", "city-areas", "city_corporation_id", "allCity");
-const muniList = drillList("muni", "municipalities", "municipality-areas", "municipality_id", "allMuni");
-
-async function gravePage(reset) {
-  const grid = $("graveGrid");
-  grid.innerHTML = loadingHTML();
-  const curPage = routeTable === "mass-graves" ? routePage : 1;
-  const p = new URLSearchParams({ page: curPage, perPage: pageSizeFor("mass-graves"), ...extraParams("mass-graves") });
-  const q = $("graveFilter").value.trim(); if (q) p.set("q", q);
-  try {
-    const d = await api(`/mass-graves?${p}`);
-    const html = d.data.map(r => cardHTML("mass-graves", r)).join("");
-    setRows(grid, html, listStart(d.pagination), "mass-graves");
-    pageMeta($("graveMeta"), d.pagination);
-    renderPager($("graveMore"), d.pagination, np => goPage("mass-graves", extraParams("mass-graves"), np, () => gravePage(true)));
-    grid.querySelectorAll(".card").forEach(c => c.onclick = () => showDetail("mass-graves", +c.dataset.id));
-  } catch (e) { grid.innerHTML = `<div class="empty">${t("error")}</div>`; }
-}
-$("graveFilter").addEventListener("input", debounce(() => { routePage=1; syncURL(false); gravePage(true); }));
-
-async function postcodePage(reset){
-  const grid=$("postcodeGrid");
-  grid.innerHTML=loadingHTML();
-  const curPage=routeTable==="postcodes"?routePage:1;
-  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("postcodes"),...extraParams("postcodes")});
-  const q=$("postcodeFilter").value.trim(); if(q)p.set("q",q);
-  try{
-    const d=await api(`/postcodes?${p}`);
-    const html=d.data.map(r=>cardHTML("postcodes",r)).join("");
-    setRows(grid,html,listStart(d.pagination),"postcodes");
-    pageMeta($("postcodeMeta"),d.pagination);
-    renderPager($("postcodeMore"),d.pagination,np=>goPage("postcodes",extraParams("postcodes"),np,()=>postcodePage(true)));
-    grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("postcodes",+c.dataset.id));
-  }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
-}
-$("postcodeFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);postcodePage(true);}));
-
-async function thanaPage(reset){
-  const grid=$("thanaGrid");
-  grid.innerHTML=loadingHTML();
-  const curPage=routeTable==="thanas"?routePage:1;
-  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("thanas"),...extraParams("thanas")});
-  const q=$("thanaFilter").value.trim(); if(q)p.set("q",q);
-  try{
-    const d=await api(`/thanas?${p}`);
-    const html=d.data.map(r=>cardHTML("thanas",r)).join("");
-    setRows(grid,html,listStart(d.pagination),"thanas");
-    pageMeta($("thanaMeta"),d.pagination);
-    renderPager($("thanaMore"),d.pagination,np=>goPage("thanas",extraParams("thanas"),np,()=>thanaPage(true)));
-    grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("thanas",+c.dataset.id));
-  }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
-}
-$("thanaFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);thanaPage(true);}));
-
-async function specialPage(reset){
-  const grid=$("specialGrid"); if(!grid) return;
-  grid.innerHTML=loadingHTML();
-  const curPage=routeTable==="special-units"?routePage:1;
-  const p=new URLSearchParams({page:curPage,perPage:pageSizeFor("special-units"),...extraParams("special-units")});
-  const q=$("specialFilter").value.trim(); if(q)p.set("q",q);
-  try{
-    const d=await api(`/special-units?${p}`);
-    const html=d.data.map(r=>cardHTML("special-units",r)).join("");
-    setRows(grid,html,listStart(d.pagination),"special-units");
-    pageMeta($("specialMeta"),d.pagination);
-    renderPager($("specialMore"),d.pagination,np=>goPage("special-units",extraParams("special-units"),np,()=>specialPage(true)));
-    grid.querySelectorAll(".card").forEach(c=>c.onclick=()=>showDetail("special-units",+c.dataset.id));
-  }catch(e){grid.innerHTML=`<div class="empty">${t("error")}</div>`;}
-}
-if($("specialFilter")) $("specialFilter").addEventListener("input",debounce(()=>{routePage=1;syncURL(false);specialPage(true);}));
-
-/* ---------- detail ---------- */
-const detailCache = new Map();
-async function fetchOne(table, id) {
-  if (!table || id == null) return null;
-  const key = table + ":" + id;
-  if (!detailCache.has(key)) {
-    detailCache.set(key, api(`/${table}/${id}`).then(d => d.data)
-      .catch(() => { detailCache.delete(key); return null; }));
-  }
-  return detailCache.get(key);
-}
-async function showDetail(table, id) {
-  const rec = await fetchOne(table, id).catch(() => null);
-  spaNavigate(detailPath(table, id, rec && rec.name_en));
-}
-
-/* ---------- search ---------- */
-// Bengali spelling variants (পুথাই -> পূথাই: উ/ূ, ই/ী, ণ/ন, শ/ষ/স,
-// ড়/র, য়/য, chandrabindu optional) are folded server-side in
-// lib/handler.js + lib/page.js, exact matches first. The client must
-// send the ORIGINAL term — folding here would lose exact-first ranking.
-async function doSearch(q, preservePage=false) {
-  q = q.trim(); if (!q) return; currentSearch=q; $("searchInput").value=q; routeTable=null; routeId=null; routeParams={}; if(!preservePage){routePage=1;routePerPage=PAGE;} syncURL();
-  const sec = $("searchSection");
-  sec.classList.remove("hidden");
-  $("searchTitle").textContent = `${t("searchFor")} “${q}”`;
-  $("searchResults").innerHTML = loadingHTML();
-  sec.scrollIntoView({ behavior: "smooth" });
-  try {
-    const urlP = new URLSearchParams(location.search);
-    const sortQ = urlP.get("sort") ? `&sort=${encodeURIComponent(urlP.get("sort"))}&order=${urlP.get("order") === "desc" ? "desc" : "asc"}` : "";
-    const d = await api(`/search?q=${encodeURIComponent(q)}&page=${routePage}&perPage=${routePerPage}${sortQ}`);
-    if (!d.data.length) { $("searchResults").innerHTML = `<div class="empty">${t("none")}</div>`; return; }
-    const groups = {};
-    d.data.forEach(r => (groups[r.table] ||= []).push(r));
-    // Relevance first: API order is relevance-ranked, so a group's
-    // first occurrence is its top score; then result count. Zero-result
-    // tables never appear. Mirrors lib/page.js grouped search.
-    const firstAt = {};
-    d.data.forEach((r, i) => { if (firstAt[r.table] === undefined) firstAt[r.table] = i; });
-    const groupEntries = Object.entries(groups).filter(([, rows]) => rows.length)
-      .sort((a, b) => firstAt[a[0]] - firstAt[b[0]] || b[1].length - a[1].length);
-    $("searchResults").innerHTML =
-      `<p class="meta">${resultsCount(d.pagination.total)}</p>` +
-      groupEntries.map(([table, rows]) =>
-        `<h3>${esc(t(table))} (${num(rows.length)})</h3>${tableWrap(rows.map(r => cardHTML(table, r)).join(""), false, 1, table)}`
-      ).join("") + pagerHTML(d.pagination) + `<p class="source-line">${lang === "bn" ? "তথ্যসূত্র: প্রতিটি তালিকার সূত্র তথ্যসূত্র পেজে দেওয়া আছে।" : "Source: each list\u2019s source is named on the Sources page."}</p>`;
-    const sp = $("searchResults").querySelector(".pager");
-    if (sp) {
-      const pv = sp.querySelector('[data-pager="prev"]'), nx = sp.querySelector('[data-pager="next"]');
-      if (pv) pv.onclick = () => { if (d.pagination.previousPage) { routePage = d.pagination.previousPage; syncURL(); doSearch(q, true); } };
-      if (nx) nx.onclick = () => { if (d.pagination.nextPage) { routePage = d.pagination.nextPage; syncURL(); doSearch(q, true); } };
-    }
-    $("searchResults").querySelectorAll(".card").forEach(c => c.onclick = () =>
-      showDetail(c.dataset.table, +c.dataset.id));
-  } catch (e) { $("searchResults").innerHTML = `<div class="empty">${t("error")}</div>`; }
-}
-if (!unifiedMode) {
-  $("searchForm").addEventListener("submit", e => { e.preventDefault(); doSearch($("searchInput").value); });
-}
-$("closeSearch").onclick = () => { $("searchSection").classList.add("hidden"); currentSearch=""; setRoute(TAB_TABLE[currentTab]||"divisions"); };
-
 /* ---------- tabs / language / stats ---------- */
-const TAB_GROUP={browse:"admin",districts:"admin",upazilas:"admin",unions:"admin",villages:"admin",city:"admin","city-areas":"admin",municipality:"admin","municipality-areas":"admin",thanas:"admin",special:"admin",rivers:"nature",haors:"nature",bils:"nature",islands:"nature",chars:"nature",hills:"nature",waterfalls:"nature",forests:"nature",tourist:"places",postcodes:"places","post-offices":"places",massgraves:"places","railway-stations":"places",airports:"places",ports:"places",universities:"places"};
+const TAB_GROUP={browse:"admin",districts:"admin",upazilas:"admin",unions:"admin",villages:"admin",city:"admin","city-areas":"admin",municipality:"admin","municipality-areas":"admin",thanas:"admin",special:"admin",rivers:"nature",haors:"nature",bils:"nature",islands:"nature",chars:"nature",hills:"nature",waterfalls:"nature",forests:"nature","weather-stations":"nature","railway-stations":"transport",airports:"transport",ports:"transport",universities:"eduhealth","education-institutions":"eduhealth","primary-schools":"eduhealth","medical-colleges":"eduhealth","health-facilities":"eduhealth",tourist:"places",postcodes:"places","post-offices":"places",massgraves:"places",cantonments:"places",mouzas:"admin","gi-products":"economy","export-processing-zones":"economy","gas-fields":"economy","bank-branches":"economy","power-plants":"economy",hatbazars:"economy","fire-stations":"places","bus-terminals":"transport"};
 function markTabs(name){
   document.querySelectorAll(".tab-sub").forEach(b=>{const on=b.dataset.tab===name||(name==="post-offices"&&b.dataset.tab==="postcodes");b.classList.toggle("active",on);if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
   document.querySelectorAll("summary.tab").forEach(b=>b.classList.toggle("active",b.dataset.group===TAB_GROUP[name]));
   document.querySelectorAll("a.tab").forEach(b=>{const on=b.dataset.tab===name;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false");});
 }
-function switchTab(name, navigate=true) { currentTab=name;
-  if(navigate && !applyingURL){ currentSearch=""; $("searchSection").classList.add("hidden"); setRoute(TAB_TABLE[name]); }
-  markTabs(name);
-  ["browse", "city", "municipality", "massgraves", "postcodes", "thanas", "special"].forEach(n => {
-    const el=$("tab-" + n); if(el) el.classList.toggle("hidden", n !== name);
-  });
-}
-document.querySelectorAll("a.tab,.tab-sub").forEach(b => b.onclick = e => {
+function switchTab(name) { currentTab=name; markTabs(name); }
+document.querySelectorAll("a.tab,.tab-sub").forEach(b => b.onclick = () => {
   document.querySelectorAll("details.tab-group[open]").forEach(d=>d.removeAttribute("open"));
-  if (unifiedMode) return; // capture handler SPA-navigates to the tab route
-  e.preventDefault(); switchTab(b.dataset.tab); applyLang();
+  // capture handler SPA-navigates to the tab route (JS-off: plain link)
 });
 document.querySelectorAll("details.tab-group").forEach(d=>d.addEventListener("toggle",()=>{
   if(d.open)document.querySelectorAll("details.tab-group[open]").forEach(o=>{if(o!==d)o.removeAttribute("open");});
@@ -782,29 +157,16 @@ document.addEventListener("click",e=>{
 });
 
 
-async function loadStats() {
-  try {
-    const d = await api("");
-    const order = ["divisions","districts","upazilas","unions","villages","city-corporations","municipalities","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","forests","railway-stations","airports","ports","universities"];
-    $("stats").innerHTML = order.map(k =>
-      `<div class="stat"><b>${num(d.counts[k])}</b><span>${esc(t(k))}</span></div>`).join("");
-  } catch (e) { /* keep the shell fallback stats */ }
-}
 function applyLang() {
+  // Shell labels/placeholders are already server-rendered in this
+  // language; only the toggle target and API links need JS upkeep.
   document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
-  document.querySelectorAll(".brand-alt").forEach(el => el.textContent = lang === "bn" ? "Bangladesh Geo" : "বাংলাদেশ জিও");
-  document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); el.setAttribute("aria-label", el.placeholder); });
-  $("closeSearch").setAttribute("aria-label", t("close"));
   const lt=$("langToggle"); lt.textContent = lang === "bn" ? "EN" : "বাংলা";
   const lp=new URLSearchParams(location.search);
   if(lang==="bn") lp.set("lang","en"); else lp.delete("lang");
   lt.href=location.pathname+(lp.toString()?"?"+lp:"");
   $("apiLink").href = API_BASE; $("apiLink2").href = API_BASE;
-  if (unifiedMode) { document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden")); return; }
-  loadParentMaps().then(async () => { loadStats();
-    browseRender(); cityList.render(); muniList.render();
-    gravePage(true); postcodePage(true); thanaPage(true); specialPage(true); });
+  // Content is server-rendered; only shell labels follow the language.
 }
 $("langToggle").onclick = e => { e.preventDefault();
   lang = lang === "bn" ? "en" : "bn";
@@ -853,29 +215,6 @@ function legacyRedirect(p){
   spaRenderedPath = path+(out.toString()?"?"+out:"");
   return true;
 }
-async function buildBrowseStack(table, params){
-  browseStack=[];
-  const chain=[]; // [levelIndex, id]
-  if(table==="districts" && params.division_id) chain.push([0,params.division_id]);
-  if(table==="upazilas" && params.district_id) chain.push([1,params.district_id]);
-  if(table==="unions" && params.upazila_id) chain.push([2,params.upazila_id]);
-  if(table==="villages" && params.union_id) chain.push([3,params.union_id]);
-  if(table==="villages" && params.special_unit_id) return; // filtered list, no hierarchy stack
-  for(const [i,id] of chain){
-    // fetch ancestors first when only a deep parent id is given
-    let rec=await fetchOne(LEVELS[i].table,+id); if(!rec) break;
-    const nodes=[{level:LEVELS[i].table,id:+id,name:nameOf(rec),name_en:rec.name_en}];
-    let cur=rec, idx=i;
-    while(idx>0){
-      const parentKey=["division_id","district_id","upazila_id"][idx-1];
-      const pid=cur[parentKey]; if(!pid) break;
-      const prec=await fetchOne(LEVELS[idx-1].table,+pid); if(!prec) break;
-      nodes.unshift({level:LEVELS[idx-1].table,id:+pid,name:nameOf(prec),name_en:prec.name_en});
-      cur=prec; idx--;
-    }
-    browseStack=nodes;
-  }
-}
 async function applyURL(){
   applyingURL=true;
   let p=new URLSearchParams(location.search);
@@ -886,10 +225,8 @@ async function applyURL(){
   const segs=location.pathname.split("/").filter(Boolean).map(safeDecode);
   routeTable=null; routeId=null; routeParams={}; currentSearch="";
   const q=p.get("q")||"";
-  ["browseFilter","cityFilter","muniFilter","graveFilter","postcodeFilter","thanaFilter","specialFilter"].forEach(id=>{ if($(id)) $(id).value=""; });
   if(segs[0]==="sources"){
     currentTab="sources";
-    document.querySelectorAll(".tabpane").forEach(el=>el.classList.add("hidden"));
   } else if(segs[0]==="search"){
     currentSearch=q; currentTab="browse";
   } else if(segs.length && TABLES.includes(segs[0])){
@@ -897,21 +234,12 @@ async function applyURL(){
     currentTab=TABLE_TAB[routeTable];
     p.forEach((v,k)=>{ if(!["q","page","perPage","lang","limit","offset"].includes(k)) routeParams[k]=v; });
     if(p.has("limit") && !p.has("perPage")) routePerPage=clampPerPage(p.get("limit"));
-    const filterId={browse:"browseFilter",city:"cityFilter",municipality:"muniFilter",massgraves:"graveFilter",postcodes:"postcodeFilter",thanas:"thanaFilter",special:"specialFilter"}[currentTab];
-    if(filterId && $(filterId)) $(filterId).value=q;
   } else {
     currentTab="browse"; // home "/"
   }
-  if (!unifiedMode) { // legacy panes only; unified content is server-rendered
-    await buildBrowseStack(routeTable, routeParams);
-    async function setDrill(list,table,id){ if(!id){list.setParent(null);return;} const rec=await fetchOne(table,+id); list.setParent(rec?{id:+id,name:nameOf(rec),name_en:rec.name_en}:null); }
-    await setDrill(cityList,"city-corporations",routeTable==="city-areas"?routeParams.city_corporation_id:null);
-    await setDrill(muniList,"municipalities",routeTable==="municipality-areas"?routeParams.municipality_id:null);
-  }
-  switchTab(currentTab,false);
+  switchTab(currentTab);
   applyingURL=false;
   applyLang();
-  if (!unifiedMode && currentSearch) doSearch(currentSearch, true);
 }
 window.addEventListener("pageshow",e=>{
   // BFCache restore: content is intact, only scroll may need the saved value.
@@ -951,9 +279,11 @@ function embedDetailMap(){
   // heaviest thing on a detail page — load only on tap.
   const reducedData=(navigator.connection&&navigator.connection.saveData)||
     (window.matchMedia&&matchMedia("(prefers-reduced-data: reduce)").matches);
+  // Lightweight (2026-12-28): OSM iframe (tiles + its own JS) loads
+  // only when scrolled near, not on every detail page open.
   const mapHtml=reducedData
     ?`<div class="map-wrap"><button type="button" class="btn map-load">${esc(t("loadMap"))}</button></div>`
-    :`<div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe></div>`;
+    :`<div class="map-wrap"><iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="${src}"></iframe></div>`;
   el.innerHTML=`<section class="detail-section"><h3>${t("mapTitle")}</h3>${approxNote}
     ${mapHtml}
     <p class="map-coords">📍 ${t("coordinates")}: ${lat}, ${lon}</p>
@@ -964,6 +294,50 @@ function embedDetailMap(){
   if(loadBtn)loadBtn.addEventListener("click",()=>{
     loadBtn.parentElement.innerHTML=`<iframe title="${esc(t("mapTitle"))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe>`;
   },{once:true});
+  const frame=el.querySelector("iframe[data-src]");
+  if(frame){
+    const loadFrame=()=>{ if(frame.dataset.src){ frame.src=frame.dataset.src; delete frame.dataset.src; } };
+    if("IntersectionObserver" in window){
+      const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){ io.disconnect(); loadFrame(); } },{rootMargin:"300px"});
+      io.observe(frame);
+    }else loadFrame();
+  }
+}
+
+
+/* ---------- lazy related sections (lightweight, 2026-12-28) ----------
+   Detail pages render only the first related table inline; the rest
+   are placeholders (heading + count + list link, which is also the
+   JS-off path). As a placeholder nears the viewport its real section
+   is fetched (?fragment=table&region=…) and swapped in, so a
+   division detail no longer downloads/parses 35 tables up front. */
+function initLazyRegions(){
+  const els=document.querySelectorAll(".table-region[data-lazy]");
+  if(!els.length)return;
+  const load=async el=>{
+    if(el.dataset.lazyLoading||!el.isConnected)return;
+    el.dataset.lazyLoading="1";
+    const u=new URL(location.href);
+    u.searchParams.set("fragment","table");
+    u.searchParams.set("region",el.dataset.region);
+    try{
+      const res=await fetchT(u.pathname+u.search,{headers:{"Accept":"text/html"}});
+      if(!res.ok)throw new Error("HTTP "+res.status);
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const region=doc.querySelector(".table-region");
+      if(region&&el.isConnected)el.replaceWith(document.importNode(region,true));
+      else delete el.dataset.lazyLoading;
+    }catch(e){delete el.dataset.lazyLoading;}
+  };
+  if(!("IntersectionObserver" in window)){els.forEach(load);return;}
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{
+    if(e.isIntersecting){io.unobserve(e.target);load(e.target);}
+  });},{rootMargin:"800px"});
+  els.forEach(el=>io.observe(el));
+  if(location.hash){
+    const t=document.getElementById(location.hash.slice(1));
+    if(t&&t.dataset&&t.dataset.lazy)load(t);
+  }
 }
 
 /* ---------- SPA navigation (JS on): same-page sort/pager/filter fetches
@@ -974,7 +348,7 @@ function embedDetailMap(){
 const spaCache = new Map();
 let spaSeq = 0, spaAbort = null;
 function spaUpdateRoute(url){
-  const u = new URL(url, location.origin);
+  const u = new URL(url, location.href);
   const urlLang = u.searchParams.get("lang") === "en" ? "en" : "bn";
   if (urlLang !== lang) { lang = urlLang; storeSet("geo-lang", lang); }
   const segs = u.pathname.split("/").filter(Boolean).map(safeDecode);
@@ -1015,7 +389,7 @@ function updateApiLinks(target){
   });
 }
 async function spaNavigate(url, push = true, regionName = null, restoreY = null){
-  const target = new URL(url, location.origin);
+  const target = new URL(url, location.href);
   const path = target.pathname + target.search;
   if(push && path === location.pathname + location.search && !target.hash) return;
   if((target.searchParams.get("lang") === "en" ? "en" : "bn") !== lang){
@@ -1052,15 +426,16 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
         + (regionName ? "&region=" + encodeURIComponent(regionName) : "");
       let frag = spaCache.get("frag:" + (regionName || "") + ":" + path);
       if(!frag){
-        // cache:"no-cache": revalidate instead of trusting a stored
-        // response — a pre-fix self-redirect 301 (max-age=86400) cached
-        // for this exact URL looped the fetch into the error toast
-        // while a fresh direct /search worked (preview, 2026-12-28).
-        const res = await fetchT(fragPath, { cache: "no-cache", headers: { "Accept": "text/html" },
+        // No cache:"no-cache" (Vercel CPU, 2026-12-28): it forced
+        // end-to-end revalidation on every SPA navigation. Redirects
+        // are browser max-age=0 now, so the cached-301 loop it guarded
+        // against cannot recur; fragment/page responses carry
+        // max-age=300 + long CDN s-maxage.
+        const res = await fetchT(fragPath, { headers: { "Accept": "text/html" },
           signal: spaAbort ? spaAbort.signal : undefined });
         if(res.ok){
           frag = await res.text();
-          if(spaCache.size >= 30) spaCache.delete(spaCache.keys().next().value);
+          if(spaCache.size >= 12) spaCache.delete(spaCache.keys().next().value);
           spaCache.set("frag:" + (regionName || "") + ":" + path, frag);
         }
       }
@@ -1095,7 +470,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
             .filter(k => oldP.get(k) !== newP.get(k));
           if(changed.length) main.querySelectorAll("a[href]").forEach(link => {
             if(newRegion.contains(link)) return;
-            const u = new URL(link.getAttribute("href"), location.origin);
+            const u = new URL(link.getAttribute("href"), location.href);
             if(u.origin !== location.origin || u.pathname !== target.pathname) return;
             changed.forEach(k => { const v = newP.get(k);
               if(v === null) u.searchParams.delete(k); else u.searchParams.set(k, v); });
@@ -1193,13 +568,13 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     }
     let html = spaCache.get(path);
     if(!html){
-      const res = await fetchT(path, { cache: "no-cache", headers: { "Accept": "text/html" },
+      const res = await fetchT(path, { headers: { "Accept": "text/html" },
         signal: spaAbort ? spaAbort.signal : undefined });
       if(!res.ok && res.status !== 404){
         const err = new Error("HTTP " + res.status); err.network = true; throw err;
       }
       html = await res.text();
-      if(spaCache.size >= 30) spaCache.delete(spaCache.keys().next().value);
+      if(spaCache.size >= 12) spaCache.delete(spaCache.keys().next().value);
       spaCache.set(path, html);
     }
     if(seq !== spaSeq) return; // a newer navigation won
@@ -1212,8 +587,6 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     const existing = main.querySelector(".seo-prerender");
     if(existing) existing.replaceWith(node); else main.appendChild(node);
     unifiedMode = true;
-    document.querySelectorAll(".tabpane").forEach(el => el.classList.add("hidden"));
-    $("searchSection").classList.add("hidden");
       // Title + meta follow the fetched page (SEO tags stay correct)
     if(doc.title) document.title = doc.title;
     [["meta[name=description]","content"],["link[rel=canonical]","href"],
@@ -1249,6 +622,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY: 0 }, "", path + target.hash); }
     spaRenderedPath = path;
     embedDetailMap();
+    initLazyRegions();
     if(push && scrollToHash(target.hash)){
       const h = node.querySelector("h2");
       if(h){ h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
@@ -1284,7 +658,10 @@ document.addEventListener("click", e => {
   // content both switch). Intercepting it here (capture phase) stopped that
   // handler from ever running — JS-on language change silently did nothing.
   if(a.id === "langToggle") return;
-  const url = new URL(a.getAttribute("href"), location.origin);
+  // Base is location.href, never location.origin: a hash-only href
+  // (#table-child detail counts, #main skip link) resolved against
+  // the origin becomes /#… and navigates home (Jumman, 2026-12-28).
+  const url = new URL(a.getAttribute("href"), location.href);
   if(url.origin !== location.origin || url.pathname.startsWith("/api/") || url.pathname === "/api" || /\.(?:xml|txt|svg|css|js)$/.test(url.pathname)) return;
   if(url.pathname === location.pathname && url.search === location.search && url.hash) return;
   e.preventDefault(); e.stopPropagation();
@@ -1294,7 +671,7 @@ document.addEventListener("click", e => {
 document.addEventListener("submit", e => {
   const form = e.target;
   if(!form || (form.method || "get").toLowerCase() !== "get") return;
-  const action = new URL(form.getAttribute("action") || location.pathname, location.origin);
+  const action = new URL(form.getAttribute("action") || location.pathname, location.href);
   if(action.origin !== location.origin || action.pathname.startsWith("/api")) return;
   e.preventDefault();
   const p = new URLSearchParams();
@@ -1305,4 +682,5 @@ history.replaceState({ spa: true, scrollY: window.scrollY }, "",
   location.pathname + location.search + location.hash); // keep #anchor
 
 embedDetailMap();
+initLazyRegions();
 applyURL().catch(()=>{}); // server-rendered page stands even if init fails

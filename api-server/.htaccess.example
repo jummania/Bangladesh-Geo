@@ -1,0 +1,56 @@
+# Bangladesh Geo — LiteSpeed Cache snippet for the DOMAIN DOCROOT .htaccess
+#
+# cPanel Setup Node.js App generates its own .htaccess in the docroot
+# (Passenger directives). Do NOT replace that file. Merge this block
+# into it, keeping the generated Passenger block untouched.
+#
+# WARNING — full replace: deleting EVERY file in the app root before
+# extracting a deploy zip also deletes that generated .htaccess (and
+# tmp/), so LiteSpeed stops routing to Node. The runtime zip ships
+# physical styles.css/app.js/favicon.svg/robots.txt/sitemap.xml at
+# the root so the design survives, but pages/API still need Node:
+# after such a replace, cPanel -> Setup Node.js App -> Edit -> Save
+# (regenerates the Passenger .htaccess; if it does not, destroy and
+# recreate the app: same root, Production, startup server.js), then
+# Restart, LiteSpeed Purge All, hard reload. Safer: never delete
+# .htaccess and tmp/ when replacing files.
+#
+# The Node app sends X-LiteSpeed-Cache-Control on every response:
+# 200s cache (30 days detail/list/API, 1 day search, no-vary),
+# redirects/errors/health send no-cache and must never be stored
+# (a cached 301 kept an /api redirect loop alive, 2026-12-28).
+# This block only turns cache lookup on. Query strings stay in the
+# cache key, so ?lang=en, ?page=2 and ?q= cache separately.
+<IfModule LiteSpeed>
+    CacheLookup on
+</IfModule>
+
+# No physical api/ folder ships in the runtime zip any more: it made
+# LiteSpeed 301 /api -> /api/ (directory slash) before Node ran.
+# If an old deploy left an api/ folder in the app root, DELETE it in
+# File Manager — extracting a zip never deletes removed files.
+# DirectorySlash Off stays as a belt-and-braces guard so no folder
+# name can ever shadow a route again; every route is the Node app's.
+<IfModule mod_dir.c>
+    DirectorySlash Off
+</IfModule>
+
+# App root = docroot, so LiteSpeed could serve source files as
+# static downloads, bypassing Node. Block them; Passenger reads
+# them from disk, never over HTTP. (data/ is open CC BY data.)
+<FilesMatch "^(server\.js|package\.json)$">
+    Require all denied
+</FilesMatch>
+RewriteEngine On
+RewriteRule ^(lib|scripts)/ - [F,L]
+
+# Static expiry (app.js/styles.css URLs are ?v= versioned).
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType text/plain "access plus 1 day"
+    ExpiresByType application/xml "access plus 1 day"
+</IfModule>

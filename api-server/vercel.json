@@ -14,15 +14,15 @@
       "destination": "/api/page"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|power-plants|cantonments|mouzas|bank-branches|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)",
       "destination": "/api/page?path=$1"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities)/:id/:slug",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|power-plants|cantonments|mouzas|bank-branches|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations)/:id/:slug",
       "destination": "/api/page?path=$1/$2/$3"
     },
     {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)/:id",
+      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|health-facilities|education-institutions|primary-schools|power-plants|cantonments|mouzas|bank-branches|medical-colleges|gas-fields|gi-products|export-processing-zones|weather-stations|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)/:id",
       "destination": "/api/page?path=$1/$2"
     },
     {
@@ -46,7 +46,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.openstreetmap.org; frame-src https://www.openstreetmap.org; connect-src 'self' https://vitals.vercel-insights.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.openstreetmap.org; frame-src https://www.openstreetmap.org; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'"
         },
         {
           "key": "Strict-Transport-Security",
@@ -84,7 +84,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=3600, s-maxage=2592000, stale-while-revalidate=604800"
         }
       ]
     },
@@ -93,25 +93,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    },
-    {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, stale-while-revalidate=86400"
-        }
-      ]
-    },
-    {
-      "source": "/(divisions|districts|upazilas|unions|villages|city-corporations|city-areas|municipalities|municipality-areas|special-units|mass-graves|postcodes|thanas|tourist-places|post-offices|rivers|haors|bils|islands|chars|hills|waterfalls|forests|railway-stations|airports|ports|universities|search|sources|analysis|privacy|terms|disclaimer|editorial-policy)(/.*)?",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, stale-while-revalidate=86400"
+          "value": "public, max-age=3600, s-maxage=2592000, stale-while-revalidate=604800"
         }
       ]
     }
