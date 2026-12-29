@@ -450,7 +450,7 @@ const SOURCES={
  'weather-stations':'তথ্যসূত্র: বাংলাদেশ আবহাওয়া অধিদপ্তর (BMD), Changing Climate of Bangladesh (২০২৪) সারণি ১.১ (৩৫টি) ও BMD দৈনিক পূর্বাভাসের আরও ১৬টি — মোট ৫১টি পর্যবেক্ষণ কেন্দ্র, অক্ষাংশ-দ্রাঘিমাংশ ও প্রতিষ্ঠার বছরসহ।',
  'health-facilities':'তথ্যসূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry — ৩৯,৪৫৮টি স্বাস্থ্য প্রতিষ্ঠান; parent সবচেয়ে ছোট মিলানো স্তর (ইউনিয়ন/থানা/পৌরসভা/উপজেলা/জেলা); ৩৪টি বড় প্রতিষ্ঠানের parent সহায়ক উইকিপিডিয়া/medic.bd ঠিকানা দিয়ে যাচাই করা, email/mobile প্রকাশ করা হয়নি।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি; EIIN BANBEIS শিক্ষা প্রতিষ্ঠানের তালিকা ২০২৪ থেকে (১৫৫টির, বাকি ২৬টি ওই তালিকায় নেই)।',
- hatbazars:'তথ্যসূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ করা ৪,২৩০টি, OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) থেকে মিলিয়ে পাওয়া আরও ১,৬১৯টি হাটবাজার ও মোট ১,৮৬২টির অক্ষাংশ-দ্রাঘিমাংশ (এর মধ্যে সরকারি তালিকার ৩২৬টির coordinate OSM-এর সঙ্গে নাম ও এলাকা মিলিয়ে নেওয়া), আর SocialBangla-র হাট-বাজার তালিকা (socialbangla.com/hat-bazar; মূল তথ্য উপজেলা তথ্য বাতায়ন ও সদস্যদের দেওয়া) থেকে বানান-variant মিলিয়ে পাওয়া আরও ২,৭৮৮টি (সম্ভাব্য duplicate ১২০টি যোগ না করে মিলিয়ে নেওয়া, যার ৯৫টির বাংলা নাম বসানো হয়েছে)। পরে duplicate যাচাইয়ে ১৪৮টি বাদ দিয়ে আমাদের কাছে তালিকাভুক্ত মোট ৮,৪৮৯টি হাটবাজার (সরকারি ৪,১৯২ + OpenStreetMap ১,৫২৬ + SocialBangla ২,৭৭১) — সরকারি হিসাব অনুযায়ী সারাদেশে প্রায় ১০,২৬৫টি (২০২২–২৩), তাই এই তালিকা সম্পূর্ণ নয়। OSM-এর shopping mall/plaza/complex ও নামহীন marketplace নেওয়া হয়নি; যেগুলো সরকারি তালিকার কোনোটির সঙ্গে মিলতে পারে সেগুলোও আলাদা করে যোগ করা হয়নি। ইজারা মূল্যের সাল পোর্টালে উল্লেখ নেই; কর্তৃপক্ষ/তথ্য কর্মকর্তার ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।',
+ hatbazars:'তথ্যসূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ করা ৪,২৩০টি, OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) থেকে মিলিয়ে পাওয়া আরও ১,৬১৯টি হাটবাজার ও মোট ১,৮৬২টির অক্ষাংশ-দ্রাঘিমাংশ (এর মধ্যে সরকারি তালিকার ৩২৬টির coordinate OSM-এর সঙ্গে নাম ও এলাকা মিলিয়ে নেওয়া), আর SocialBangla-র হাট-বাজার তালিকা (socialbangla.com/hat-bazar; মূল তথ্য উপজেলা তথ্য বাতায়ন ও সদস্যদের দেওয়া) থেকে বানান-variant মিলিয়ে পাওয়া আরও ২,৭৮৮টি (সম্ভাব্য duplicate ১২০টি যোগ না করে মিলিয়ে নেওয়া, যার ৯৫টির বাংলা নাম বসানো হয়েছে)। পরে duplicate যাচাইয়ে ১৪৮টি বাদ দিয়ে আমাদের কাছে তালিকাভুক্ত মোট ৮,৫০০টি হাটবাজার (সরকারি ৪,১৯২ + OpenStreetMap ১,৫২৬ + SocialBangla ২,৭৭১ + ভ্রমণের জায়গা তালিকা থেকে ১১) — সরকারি হিসাব অনুযায়ী সারাদেশে প্রায় ১০,২৬৫টি (২০২২–২৩), তাই এই তালিকা সম্পূর্ণ নয়। OSM-এর shopping mall/plaza/complex ও নামহীন marketplace নেওয়া হয়নি; যেগুলো সরকারি তালিকার কোনোটির সঙ্গে মিলতে পারে সেগুলোও আলাদা করে যোগ করা হয়নি। ইজারা মূল্যের সাল পোর্টালে উল্লেখ নেই; কর্তৃপক্ষ/তথ্য কর্মকর্তার ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।',
  'fire-stations':'তথ্যসূত্র: ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তরের অফিসিয়াল ওয়েবসাইটে (fireservice.gov.bd) প্রকাশিত ‘বাংলাদেশের সকল ফায়ার স্টেশন/অফিসের যোগাযোগ নম্বর’ তালিকা — ৮ বিভাগের PDF (সর্বশেষ হালনাগাদ ৭ অক্টোবর ২০২৬)। পরিচালক/উপপরিচালকসহ অফিসের row বাদ দিয়ে শুধু ফায়ার স্টেশন নেওয়া হয়েছে — আমাদের কাছে তালিকাভুক্ত মোট ৫৪৩টি। ঢাকার কল্যাণপুর স্টেশন মূল তালিকায় দুবার ছিল (একই নম্বর), একবার রাখা হয়েছে; চট্টগ্রাম জোন-৩-এর কাপ্তাই row-টি রাঙ্গামাটির কাপ্তাই স্টেশনেরই পুনরাবৃত্তি (একই নম্বর), বাদ দেওয়া হয়েছে। বরিশাল বিভাগের PDF-এ পটুয়াখালী জেলার শিরোনাম ভুল করে আবার ‘পিরোজপুর জেলা’ লেখা — স্টেশনগুলো পটুয়াখালী জেলাতেই রাখা হয়েছে। যোগাযোগ নম্বর মূল তালিকা থেকে হুবহু; ৩টি নম্বর মূল তালিকায় অসম্পূর্ণ/অতিরিক্ত অঙ্কের থাকায় ফাঁকা রাখা হয়েছে, অনুমান করা হয়নি। সবচেয়ে ছোট parent শুধু যেখানে স্টেশনের নামের সঙ্গে এলাকার নাম মিলেছে, নইলে জেলা parent।',
  'bus-terminals':'তথ্যসূত্র: AllOfBD (allofbd.com/bus) বেসরকারি বাস ডিরেক্টরির ‘Bus Terminals’ তালিকা — আমাদের কাছে তালিকাভুক্ত ৮৬টি। এটি সরকারি তালিকা নয়; মূল সাইটের প্রতিটি detail পেজে ‘Unverified’ লেখা আছে, তাই নাম/ঠিকানা/অবস্থান মূল তালিকা থেকে হুবহু নেওয়া হলেও যাচাই সীমিত — কিছু row প্রকৃত টার্মিনাল না হয়ে হাইওয়ে হাব/কাউন্টার এলাকা (যেমন যাত্রাবাড়ী, আব্দুল্লাহপুর, দামপাড়া)। সব জেলার সব বাস টার্মিনাল এতে নেই, সম্পূর্ণ জাতীয় তালিকা দাবি করা হয়নি। অক্ষাংশ-দ্রাঘিমাংশ মূল সাইটের মানচিত্র pin থেকে, আনুমানিক। বাংলা ঠিকানা মূল সাইটে মাত্র ৮টির আছে, বাকিগুলো ফাঁকা। সবচেয়ে ছোট parent শুধু যেখানে টার্মিনালের নাম/ঠিকানার সঙ্গে এলাকার নাম মিলেছে, নইলে জেলা parent। ধরন নামের শব্দ থেকে (কেন্দ্রীয়/আন্তঃজেলা/পর্যটন/আন্তর্জাতিক), শব্দ না থাকলে ফাঁকা।',
  rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
@@ -484,7 +484,7 @@ const SOURCES_EN={
  'weather-stations':'Source: Bangladesh Meteorological Department (BMD), Changing Climate of Bangladesh (2024), Table 1.1 (35 observatories) plus 16 daily-reporting stations from the BMD forecast table — 51 total; coordinates from BAMIS where listed.',
  'health-facilities':'Source: Directorate General of Health Services (DGHS) Facility Registry — 39,458 health facilities; smallest matched parent (union/thana/municipality/upazila/district); parent of 34 major facilities verified from supporting Wikipedia/medic.bd addresses; email/mobile not published.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total; EIIN from BANBEIS list of educational institutions 2024 (155 of them; the other 26 are not in that list).',
- hatbazars:'Source: 4,230 hatbazars collected by script from the hatbazar lists (/pages/hatbazar) on upazila gov.bd portals, plus 1,619 more hatbazars and latitude-longitude for 1,862 rows matched from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) — including coordinates for 326 government-list rows matched by name and area — and 2,788 more from the SocialBangla hat-bazar list (socialbangla.com/hat-bazar; underlying data from upazila information portals and member submissions), matched with spelling-variant folding (120 variant duplicates matched instead of added, filling the Bengali name of 95 rows). After duplicate verification removed 148 rows, 8,489 hatbazars are listed with us (gov.bd 4,192 + OpenStreetMap 1,526 + SocialBangla 2,771); the government total is about 10,265 (2022-23), so this is not a complete national list. OSM shopping malls/plazas/complexes and unnamed marketplaces were not taken, and OSM entries that may duplicate a government-list row were not added separately. Lease-value year is not stated on the portals; authority/info-officer personal details are not published.',
+ hatbazars:'Source: 4,230 hatbazars collected by script from the hatbazar lists (/pages/hatbazar) on upazila gov.bd portals, plus 1,619 more hatbazars and latitude-longitude for 1,862 rows matched from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) — including coordinates for 326 government-list rows matched by name and area — and 2,788 more from the SocialBangla hat-bazar list (socialbangla.com/hat-bazar; underlying data from upazila information portals and member submissions), matched with spelling-variant folding (120 variant duplicates matched instead of added, filling the Bengali name of 95 rows). After duplicate verification removed 148 rows, 8,500 hatbazars are listed with us (gov.bd 4,192 + OpenStreetMap 1,526 + SocialBangla 2,771 + 11 from our tourist-places list); the government total is about 10,265 (2022-23), so this is not a complete national list. OSM shopping malls/plazas/complexes and unnamed marketplaces were not taken, and OSM entries that may duplicate a government-list row were not added separately. Lease-value year is not stated on the portals; authority/info-officer personal details are not published.',
  'fire-stations':'Source: the official ‘Contact numbers of all fire stations/offices in Bangladesh’ list on the Fire Service and Civil Defence Directorate website (fireservice.gov.bd) — 8 division PDFs (last updated 7 October 2026). Office rows (directors and deputies) excluded, fire stations only — 543 listed with us. The Kalyanpur station in Dhaka station appeared twice in the source (same number), kept once; the Kaptai row under Chattogram Zone-3 repeats the Kaptai station in Rangamati station (same number), removed. In the Barishal division PDF the Patuakhali district heading is wrongly repeated as ‘Pirojpur District’ — those stations are kept under Patuakhali. Phone numbers are verbatim from the source; 3 numbers are incomplete/over-length in the source and left blank, never guessed. Smallest parent only where the station name matches an area name, otherwise district parent.',
  'bus-terminals':'Source: the ‘Bus Terminals’ list of the AllOfBD (allofbd.com/bus) private bus directory — 86 listed with us. This is not a government list; every detail page on the source site is marked ‘Unverified’, so names, addresses and locations are taken verbatim with limited verification — some rows are highway hubs/counter areas rather than true terminals (e.g. Jatrabari, Abdullahpur, Dampara). Not every bus terminal in every district is included; no complete national list is claimed. Coordinates are from the source site map pins, approximate. Bengali address exists on the source for only 8 rows, blank for the rest. Smallest parent only where the terminal name/address matches an area name, otherwise district parent. Type from the name itself (central/inter-district/tourist/international), blank where the name does not state it.',
  rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
@@ -1323,7 +1323,7 @@ const canonChip=(value,keys,labels)=>{
 // <details> — opens with JS off, no script, same chip links inside;
 // the summary names the active filters so a closed dropdown still
 // shows what is filtering the list.
-const filterDropdown=(activeLabels,body)=>`<details class="filter-dropdown"><summary>`
+const filterDropdown=(activeLabels,body)=>`<details class="filter-dropdown" open><summary>`
  +L('ফিল্টার','Filters')+(activeLabels.length?': '+activeLabels.map(esc).join(' · '):'')
  +`</summary>${body}</details>`;
 // Tourist type filter chips (Jumman, 2026-12-29): heritage types
@@ -1332,8 +1332,8 @@ const filterDropdown=(activeLabels,body)=>`<details class="filter-dropdown"><sum
 // column cells link to the same ?type= filter. Plain text links,
 // no new design. Counts are contextual (see chipBase): every chip
 // keeps the other lines' filter, so its count is the click result.
-// A type/tag with rows overall stays listed at (০) when the other
-// filters exclude it — the 0 is the honest click result.
+// Zero-count chips are hidden (Jumman, 2026-12-29) except the
+// active one, so a selected filter never disappears from its line.
 function touristChips(params,active,activeTag){
  const all=load('tourist_places');
  const typeBase=chipBase('tourist-places',params,'type');
@@ -1363,19 +1363,19 @@ function touristChips(params,active,activeTag){
   +': '+(isEn()?touristType.TAG_LABELS[activeTag][1]:touristType.TAG_LABELS[activeTag][0]));
  return filterDropdown(activeLabels,`<p class="meta">${L('ধরন','Type')}: `
   +[chip('type',active,null,L('সব','All'),typeBase.length)]
-   .concat(touristType.ORDER.filter(t=>exists[t])
+   .concat(touristType.ORDER.filter(t=>exists[t]&&((counts[t]||0)>0||t===active))
     .map(t=>chip('type',active,t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],counts[t]||0)))
    .join(' · ')+'</p>'
   +`<p class="meta">${L('বিশেষ','Special')}: `
   +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
-   .concat(touristType.TAG_ORDER.filter(t=>tagExists[t])
+   .concat(touristType.TAG_ORDER.filter(t=>tagExists[t]&&((tagCounts[t]||0)>0||t===activeTag))
     .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
    .join(' · ')+'</p>'
   // Third line (plain207): হ্রদ/দীঘি/পুকুর/জলাশয় split of the
   // lake type, same ?tag= filter (one tag at a time).
   +`<p class="meta">${L('জল','Water')}: `
   +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
-   .concat(touristType.WATER_ORDER.filter(t=>tagExists[t])
+   .concat(touristType.WATER_ORDER.filter(t=>tagExists[t]&&((tagCounts[t]||0)>0||t===activeTag))
     .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
    .join(' · ')+'</p>');
 }
@@ -1405,7 +1405,7 @@ function forestChips(params,active){
   ?[L('ধরন','Type')+': '+(isEn()?TYPE_EN[active]:TYPE_BN[active])]:[],
   `<p class="meta">${L('ধরন','Type')}: `
   +[chip(null,L('সব','All'),base.length)]
-   .concat(FOREST_ORDER.filter(t=>exists[t])
+   .concat(FOREST_ORDER.filter(t=>exists[t]&&((counts[t]||0)>0||t===active))
     .map(t=>chip(t,isEn()?TYPE_EN[t]:TYPE_BN[t],counts[t]||0)))
    .join(' · ')+'</p>');
 }

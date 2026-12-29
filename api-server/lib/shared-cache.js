@@ -52,7 +52,13 @@ function load(name, hydrate) {
   if (!fileList) fileList = fs.readdirSync(DATA_DIR);
   const parts = fileList.filter(f => f.startsWith(name + '.json.gz.part')).sort();
   let raw;
-  if (parts.length) {
+  if (!parts.length && fileList.includes(name + '.json')) {
+    // Plain-JSON copy is canonical when present (fire/bus/hatbazars):
+    // a data change pushed as text must not be shadowed by an older
+    // .json.gz bundle that binary push limits left behind. Keep the
+    // plain copy updated (or remove it) whenever the bundle changes.
+    raw = fs.readFileSync(path.join(DATA_DIR, name + '.json'));
+  } else if (parts.length) {
     raw = zlib.gunzipSync(Buffer.concat(parts.map(f => fs.readFileSync(path.join(DATA_DIR, f)))));
   } else if (fileList.includes(name + '.json.gz')) {
     raw = zlib.gunzipSync(fs.readFileSync(path.join(DATA_DIR, name + '.json.gz')));

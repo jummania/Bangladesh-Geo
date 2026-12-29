@@ -1,6 +1,6 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for Bangladesh: 42 main tables (359,482 rows) + 37 junction tables — administration, nature, transport, education, health, places, services and economy.
+Open dataset, REST API and website for Bangladesh: 42 main tables (359,493 rows) + 37 junction tables — administration, nature, transport, education, health, places, services and economy.
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
@@ -107,7 +107,7 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 |
 | `gas_fields` | গ্যাসক্ষেত্র | 29 |
 | `bank_branches` | ব্যাংক শাখা | 11,533 |
-| `hatbazars` | হাটবাজার | 8,489 |
+| `hatbazars` | হাটবাজার | 8,500 |
 | `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
 
 Many-to-many relations: 37 junction tables (e.g. `river_districts`, `haor_upazilas`) in the same folders.
@@ -194,7 +194,7 @@ curl "https://geo.jummania.com/api/search?q=gulshan"
 
 ## Data quality
 
-- 42 main + 37 junction tables; JSON/CSV/SQL match: 378,190 rows.
+- 42 main + 37 junction tables; JSON/CSV/SQL match: 378,201 rows.
 - Census 2022: 90,049 villages, population 165,158,616.
 - Smallest evidenced parent; unverified values stay `null`, never guessed.
 - Partial sources labelled; completeness not claimed.
