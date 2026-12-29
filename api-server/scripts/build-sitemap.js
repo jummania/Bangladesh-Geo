@@ -5,7 +5,9 @@
 // lib/page.js slugOf — keep the copies in sync: name_en slug, else
 // Bengali name slug (percent-encoded), else local_name, else the
 // table name. The JSON API is not listed (robots.txt blocks /api/
-// on purpose; pages are what get indexed).
+// on purpose; pages are what get indexed). Analysis topic pages
+// (plain227) get their own sitemaps/analysis-*.xml; keep
+// ANALYSIS_SECTIONS below in sync with lib/page.js.
 const fs = require('fs'), path = require('path');
 const SITE = 'https://geo.jummania.com';
 const root = path.join(__dirname, '..', '..');
@@ -65,6 +67,11 @@ const main = ['/', ...Object.keys(TABLES).map(t => '/' + t),
 for (const t of DETAIL_ORDER)
   for (const r of rowsOf(t)) main.push(detailUrl(t, r));
 const villages = rowsOf('villages').map(r => detailUrl('villages', r));
+// One link per analysis topic (plain228); /analysis itself is in main.
+const ANALYSIS_SECTIONS = ['divisions', 'districts', 'nature-divisions',
+  'nature-districts', 'places-divisions', 'places-districts', 'extremes',
+  'common-names', 'formed-decades'];
+const analysis = ANALYSIS_SECTIONS.map(id => '/analysis?section=' + id);
 
 const chunk = (arr, n) => {
   const out = [];
@@ -83,6 +90,11 @@ chunk(main, 13000).forEach((urls, i) => {
   fs.writeFileSync(path.join(dir, name), xml(urls));
   files.push(name);
 });
+chunk(analysis, 13000).forEach((urls, i) => {
+  const name = `analysis-${i + 1}.xml`;
+  fs.writeFileSync(path.join(dir, name), xml(urls));
+  files.push(name);
+});
 chunk(villages, 23000).forEach((urls, i) => {
   const name = `villages-${i + 1}.xml`;
   fs.writeFileSync(path.join(dir, name), xml(urls));
@@ -90,11 +102,11 @@ chunk(villages, 23000).forEach((urls, i) => {
 });
 // Remove stale chunk files from a previous, larger run.
 for (const f of fs.readdirSync(dir))
-  if (/^(main|villages)-\d+\.xml$/.test(f) && !files.includes(f))
+  if (/^(main|villages|analysis)-\d+\.xml$/.test(f) && !files.includes(f))
     fs.unlinkSync(path.join(dir, f));
 fs.writeFileSync(path.join(__dirname, '..', 'public', 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n'
   + '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
   + files.map(f => `<sitemap><loc>${SITE}/sitemaps/${f}</loc></sitemap>`).join('\n')
   + '\n</sitemapindex>\n');
-console.log(`sitemap: ${main.length + villages.length} URLs in ${files.length} files (${files.join(', ')})`);
+console.log(`sitemap: ${main.length + analysis.length + villages.length} URLs in ${files.length} files (${files.join(', ')})`);

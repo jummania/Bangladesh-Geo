@@ -29,7 +29,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // commit message when reachable (reflog / loose object), short hash
 // always. Zip deploys have no .git: BUILD_VERSION fallback, bump it
 // with each plainNNN commit. Cached 60s; three tiny file reads.
-const BUILD_VERSION='plain227';
+const BUILD_VERSION='plain228';
 let versionCache={at:0,text:''};
 function deployedVersion(){
  const now=Date.now();

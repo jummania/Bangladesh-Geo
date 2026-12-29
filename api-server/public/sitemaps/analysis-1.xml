@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://geo.jummania.com/analysis?section=divisions</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=districts</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=nature-divisions</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=nature-districts</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=places-divisions</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=places-districts</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=extremes</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=common-names</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/analysis?section=formed-decades</loc><changefreq>monthly</changefreq></url>
+</urlset>
