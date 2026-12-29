@@ -22,19 +22,18 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const enM=['January','February','March','April','May','June','July','August','September','October','November','December'];
  const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
  return isEn()?`Last updated: ${d} ${enM[m-1]} ${y}`:`সর্বশেষ হালনাগাদ: ${bn(d)} ${bnM[m-1]} ${bn(y)}`;};
-// Commit version (Jumman, 2026-12-29, plain225): footer shows which
-// commit rendered the page, so a stale LiteSpeed-cached page is
-// recognisable at a glance. Read from the deployed clone's .git
-// (repo root is one level above api-server/); plain label from the
-// commit message when reachable (reflog / loose object), short hash
-// always. Zip deploys have no .git: BUILD_VERSION fallback, bump it
-// with each plainNNN commit. Cached 60s; three tiny file reads.
-const BUILD_VERSION='plain231';
-let versionCache={at:0,text:''};
-function deployedVersion(){
+// Commit version (Jumman, 2026-12-29, plain225; hash link plain232):
+// footer shows the deployed commit hash, clickable to that commit on
+// GitHub, so a stale LiteSpeed-cached page is recognisable at a
+// glance. Read from the deployed clone's .git (repo root is one level
+// above api-server/). Zip deploys have no .git: BUILD_VERSION
+// fallback, bump it with each plainNNN commit. Cached 60s.
+const BUILD_VERSION='plain232';
+let versionCache={at:0,hash:''};
+function deployedHash(){
  const now=Date.now();
- if(now-versionCache.at<60000&&versionCache.text)return versionCache.text;
- let label='',hash='';
+ if(now-versionCache.at<60000&&versionCache.hash)return versionCache.hash;
+ let hash='';
  for(const gitDir of [path.join(__dirname,'..','..','.git'),path.join(__dirname,'..','.git')]){
   try{
    const head=fs.readFileSync(path.join(gitDir,'HEAD'),'utf8').trim();
@@ -46,23 +45,17 @@ function deployedVersion(){
      for(const line of packed.split('\n'))if(line.endsWith(' '+ref))hash=line.slice(0,40);
     }
    }
-   if(!/^[0-9a-f]{40}$/.test(hash))continue;
-   try{ // loose commit object message
-    const raw=zlib.inflateSync(fs.readFileSync(path.join(gitDir,'objects',hash.slice(0,2),hash.slice(2)))).toString('utf8');
-    const m=raw.match(/\n\n(plain\d+)\b/);if(m)label=m[1];
-   }catch(e){}
-   if(!label)try{ // reflog last entry message
-    const log=fs.readFileSync(path.join(gitDir,'logs','HEAD'),'utf8').trimEnd().split('\n').pop()||'';
-    const m=log.match(/\b(plain\d+)\b/);if(m)label=m[1];
-   }catch(e){}
-   break;
+   if(/^[0-9a-f]{40}$/.test(hash))break;
+   hash='';
   }catch(e){}
  }
- const text=hash?(label?`${label} · ${hash.slice(0,7)}`:hash.slice(0,7)):BUILD_VERSION;
- versionCache={at:now,text};
- return text;
+ versionCache={at:now,hash};
+ return hash;
 }
-const versionText=()=>isEn()?`Version: ${deployedVersion()}`:`ভার্সন: ${deployedVersion()}`;
+const versionHtml=()=>{const hash=deployedHash();
+ const label=isEn()?'Version':'ভার্সন';
+ return hash?`${label}: <a href="https://github.com/jummania/Bangladesh-Geo/commit/${hash}" target="_blank" rel="noopener" title="${hash}">${hash.slice(0,7)}</a>`
+  :`${label}: ${BUILD_VERSION}`;};
 const TABLES={
  divisions:{file:'divisions',filters:['formed_year'],bn:'বিভাগ',en:'Division',pluralBn:'বিভাগসমূহ',pluralEn:'Divisions'},
  districts:{file:'districts',filters:['division_id','formed_year'],bn:'জেলা',en:'District',pluralBn:'জেলাসমূহ',pluralEn:'Districts'},
@@ -1324,7 +1317,7 @@ function render(meta,prerender,status){
  html=html.replace(/<p class="last-updated"[^>]*>[^<]*<\/p>/,
    `<p class="last-updated" data-i18n="lastUpdated">${esc(lastUpdatedText())}</p>`);
  html=html.replace(/<p class="build-version">[^<]*<\/p>/,
-   `<p class="build-version">${esc(versionText())}</p>`);
+   `<p class="build-version">${versionHtml()}</p>`);
  if(prerender)html=html.replace('</main>',prerender+'\n</main>');
  return {html,status:status||200};
 }
