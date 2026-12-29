@@ -279,7 +279,8 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 @media(max-width:480px){.map-wrap{min-height:230px}}
 .analysis-wrap{content-visibility:auto;contain-intrinsic-size:auto 720px}
 
-/* filter dropdown (plain221): native details, plain text */
-.filter-dropdown{margin:2px 0 16px}
-.filter-dropdown>summary{cursor:pointer;color:var(--green);font-weight:600}
-.filter-dropdown .meta{margin:8px 0}
+/* filter select (plain226): one native select per filter, one line */
+.filter-select{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:2px 0 16px}
+.filter-select label{font-weight:600;color:var(--green)}
+.filter-select select{margin-left:6px;padding:6px 8px;border:1.5px solid #6f9684;border-radius:8px;background:#fff;color:var(--ink);font-family:inherit;font-size:15px;max-width:78vw}
+.filter-select button{background:#d81f36;color:#fff;border:0;border-radius:999px;padding:7px 20px;font-weight:700;cursor:pointer;font-family:inherit}

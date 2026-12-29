@@ -125,6 +125,16 @@ function foldBn(s){
 // returned 0 while 51 returned 803 (folded '51' is <3 chars); Bengali
 // and Latin digit queries must give the same set.
 const foldTerm=term=>{const f=foldBn(term);return f.length>=3||/^\d+$/.test(f)?f:null;};
+// Tourist ধরন filter groups (plain226, mirrors page.js): the UI
+// select filters merged groups (?type=zamindar_rajbari, ?type=other,
+// ?type=none); API mirrors UI, so a group key or its BN/EN label
+// matches every fine type in it. A single fine type still matches
+// only itself through the category path.
+const touristGroupKey=value=>{
+ const term=norm(value),ft=foldTerm(term);
+ const g=touristType.GROUPS.find(([key,bn,en])=>[key,key.replace(/_/g,' '),bn,en]
+  .some(v=>{const n=norm(v);return n===term||(ft&&foldBn(n)===ft);}));
+ return g?g[0]:null;};
 // Ward folds to 'ward51': a bare digit term (51/৫১) must match its number
 // part, as exact substring does on 'Ward No. 51' (round 59).
 const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').includes(ft));
@@ -1379,7 +1389,10 @@ module.exports=async(req,res)=>{
    // BN/EN label, raw enum or short alias, case/spelling folded --
    // never substring (সরকারি must not pull in বেসরকারি). This also
    // fixes ports?type=সমুদ্রবন্দর (was 0) and post-offices?type=edbo.
-   if(CATEGORY_FIELDS.has(f)||f==='tag'){
+   if(parts[0]==='tourist-places'&&f==='type'&&touristGroupKey(q[f])){
+     const g=touristGroupKey(q[f]);
+     filtered=filtered.filter(r=>touristType.groupOf(r.type)===g);
+   }else if(CATEGORY_FIELDS.has(f)||f==='tag'){
      const term=norm(q[f]),ft=foldTerm(term);
      filtered=filtered.filter(r=>{const v=categoryVals(r,f==='tag'?'tags':f);
        return v.split('\n').includes(term)

@@ -56,6 +56,41 @@ const ORDER=['archaeological_site','ancient_city','fort','museum',
  'waterfall','hill','cave','forest','tea_garden','park','zoo',
  'resort','lake','haor_bil','river','island','bridge','ghat',
  'market','village','fair','theatre','stadium','tree','transport'];
+// Merged filter groups (Jumman, 2026-12-29, plain226): 38 type
+// chips made the filter list longer than the table and spoiled the
+// UI. The ধরন filter is now a select dropdown of these merged
+// groups; the small types (গুহা, মেলা, থিয়েটার, স্টেডিয়াম, গাছ)
+// sit in অন্যান্য, and rows whose name evidences no type (561) get
+// ধরন নেই so every row is reachable. The stored/column type stays
+// the fine type above — only the filter merges — and an old
+// ?type=memorial link still filters that one type.
+const GROUPS=[
+ ['archaeological','প্রত্নতাত্ত্বিক স্থান ও প্রাচীন নগরী','Archaeological site & ancient city',['archaeological_site','ancient_city']],
+ ['fort','দুর্গ ও কেল্লা','Fort',['fort']],
+ ['museum','জাদুঘর','Museum',['museum']],
+ ['zamindar_rajbari','জমিদারবাড়ি ও রাজবাড়ি','Zamindar house & rajbari',['zamindar_house','rajbari']],
+ ['memorial_sculpture','স্মৃতিসৌধ ও ভাস্কর্য','Memorial & sculpture',['memorial','sculpture']],
+ ['mosque','মসজিদ','Mosque',['mosque']],
+ ['temple','মন্দির','Temple',['temple']],
+ ['shrine','মাজার ও সমাধি','Shrine & tomb',['shrine']],
+ ['monastery_church','মঠ, আশ্রম, গির্জা ও প্যাগোডা','Monastery, church & pagoda',['monastery','church']],
+ ['house','বাড়ি ও ভবন','House & building',['house']],
+ ['education','শিক্ষাপ্রতিষ্ঠান','Educational institution',['education']],
+ ['beach','সমুদ্র সৈকত','Sea beach',['beach']],
+ ['waterfall_hill','ঝরনা ও পাহাড়','Waterfall & hill',['waterfall','hill']],
+ ['forest_tea','বন ও চা বাগান','Forest & tea garden',['forest','tea_garden']],
+ ['park_zoo','পার্ক, উদ্যান ও চিড়িয়াখানা','Park & zoo',['park','zoo']],
+ ['resort','রিসোর্ট ও হোটেল','Resort & hotel',['resort']],
+ ['lake_river','লেক, হাওর, বিল ও নদী','Lake, haor, bil & river',['lake','haor_bil','river']],
+ ['island','দ্বীপ ও চর','Island & char',['island']],
+ ['bridge_ghat_transport','সেতু, ঘাট, বন্দর ও স্টেশন','Bridge, ghat, port & station',['bridge','ghat','transport']],
+ ['market_village','হাটবাজার ও গ্রাম','Market & village',['market','village']],
+ ['other','অন্যান্য','Other',['cave','fair','theatre','stadium','tree']],
+ ['none','ধরন নেই','No type',[]],
+];
+const GROUP_OF={};
+for(const [key,,,types] of GROUPS)for(const t of types)GROUP_OF[t]=key;
+const groupOf=type=>type?GROUP_OF[type]||'other':'none';
 // Keyword match: at the start, after a space/comma, or ending the
 // name (মুন্সিবাড়ী, লালদীঘি, সোনারচর) — never buried mid-word, so
 // আলেকজান্ডার is not a লেক and রামঠাকুর is not a মঠ.
@@ -222,4 +257,4 @@ function classifyTags(row,type){
  }
  return tags;
 }
-module.exports={LABELS,ORDER,classify,TAG_LABELS,TAG_ORDER,WATER_ORDER,classifyTags};
+module.exports={LABELS,ORDER,GROUPS,groupOf,classify,TAG_LABELS,TAG_ORDER,WATER_ORDER,classifyTags};

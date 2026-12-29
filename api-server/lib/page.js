@@ -331,7 +331,23 @@ const PARENT_FILTERS=new Set(['division_id','district_id','upazila_id',
 // সরকারি/public/Public all mean the same 61 universities, and a
 // known-but-unsupported category param is now a 400 instead of the
 // silent unfiltered list (?status= on islands showed all 108).
-const applyFilter=(rows,f,value)=>{
+// Tourist ধরন filter groups (plain226, mirrors handler.js): the
+// select dropdown filters merged groups (?type=zamindar_rajbari,
+// ?type=other, ?type=none for the 561 untyped rows); a group key or
+// its BN/EN label matches every fine type in it. A single fine type
+// (?type=memorial, old links and ধরন column cells) still matches
+// only itself through the category path below.
+const touristGroupKey=value=>{
+ const term=String(value).normalize('NFC').trim().toLowerCase(),ft=foldTerm(term);
+ const g=touristType.GROUPS.find(([key,bn,en])=>[key,key.replace(/_/g,' '),bn,en]
+  .some(v=>{const n=v.normalize('NFC').trim().toLowerCase();
+   return n===term||(ft&&foldBn(n)===ft);}));
+ return g?g[0]:null;};
+const applyFilter=(rows,f,value,table)=>{
+ if(table==='tourist-places'&&f==='type'){
+   const g=touristGroupKey(value);
+   if(g)return rows.filter(r=>touristType.groupOf(r.type)===g);
+ }
  if(CATEGORY_FIELDS.has(f)||f==='tag'){
    const term=String(value).normalize('NFC').trim().toLowerCase(),ft=foldTerm(term);
    return rows.filter(r=>{const v=categoryVals(r,f==='tag'?'tags':f);
@@ -1346,7 +1362,7 @@ function chipBase(table,params,exclude){
  const ranges={};
  for(const [k,v] of Object.entries(params||{})){
   if(k===exclude||k==='q'||k==='sort'||k==='order'||k==='lang')continue;
-  if(TABLES[table].filters.includes(k))rows=applyFilter(rows,k,v);
+  if(TABLES[table].filters.includes(k))rows=applyFilter(rows,k,v,table);
   else if(rangeParams(table).includes(k))ranges[k]=v;
  }
  rows=applyRanges(table,rows,ranges);
@@ -1361,96 +1377,85 @@ const canonChip=(value,keys,labels)=>{
  return keys.find(k=>[k,k.replace(/_/g,' '),...labels(k)]
   .some(v=>v&&String(v).normalize('NFC').trim().toLowerCase()===term
    ||(ft&&v&&foldBn(String(v).normalize('NFC').trim().toLowerCase())===ft)))||value;};
-// Filters merged into one dropdown (Jumman, 2026-12-29): the three
-// tourist lines (ধরন/বিশেষ/জল) took half the page. Native
-// <details> — opens with JS off, no script, same chip links inside;
-// the summary names the active filters so a closed dropdown still
-// shows what is filtering the list.
-const filterDropdown=(activeLabels,body)=>`<details class="filter-dropdown" open><summary>`
- +L('ফিল্টার','Filters')+(activeLabels.length?': '+activeLabels.map(esc).join(' · '):'')
- +`</summary>${body}</details>`;
-// Tourist type filter chips (Jumman, 2026-12-29): heritage types
-// first (প্রত্নতাত্ত্বিক স্থান, প্রাচীন নগরী, জাদুঘর, জমিদারবাড়ি,
-// রাজবাড়ি, স্মৃতিসৌধ, মসজিদ…), each with its row count; the ধরন
-// column cells link to the same ?type= filter. Plain text links,
-// no new design. Counts are contextual (see chipBase): every chip
-// keeps the other lines' filter, so its count is the click result.
-// Zero-count chips are hidden (Jumman, 2026-12-29) except the
-// active one, so a selected filter never disappears from its line.
-function touristChips(params,active,activeTag){
- const all=load('tourist_places');
+// Select-dropdown filters (Jumman, 2026-12-29, plain226): even
+// inside the plain221 <details> dropdown, 38 ধরন chips + বিশেষ +
+// জল lines were a wall of text that spoiled the UI. Now one native
+// <select> per filter — one line on the page, the list opens on
+// click. A plain GET form, so JS off works (দেখুন button); JS on,
+// changing a select submits at once (requestSubmit, so app.js SPA
+// handling still runs). Tourist ধরন options are the merged groups
+// in lib/tourist-type.js (small types in অন্যান্য, untyped rows in
+// ধরন নেই); বিশেষ and জল share ?tag=, so they are one select with
+// two optgroups. Counts stay contextual (chipBase): an option's
+// count is the list choosing it opens, other filters kept.
+// Zero-count options are hidden except the active one.
+const filterForm=(action,params,exclude,inner)=>{
+ const hidden=Object.entries(params||{})
+  .filter(([k])=>!exclude.includes(k)&&k!=='page'&&k!=='lang')
+  .map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
+  +(isEn()?'<input type="hidden" name="lang" value="en">':'');
+ return `<form class="filter-select" method="get" action="${action}#table-main">${hidden}${inner}`
+  +`<button type="submit">${L('দেখুন','Show')}</button></form>`;};
+const filterSelect=(name,label,options)=>`<label>${esc(label)} `
+ +`<select name="${name}" onchange="this.form.requestSubmit()">${options}</select></label>`;
+const filterOption=(value,label,n,selected)=>
+ `<option value="${esc(value||'')}"${selected?' selected':''}>${esc(label)} (${bnNum(n)})</option>`;
+function touristFilter(params,active,activeTag){
  const typeBase=chipBase('tourist-places',params,'type');
  const tagBase=chipBase('tourist-places',params,'tag');
- const counts={},tagCounts={},exists={},tagExists={};
- for(const r of all){if(r.type)exists[r.type]=1;
-  for(const t of r.tags||[])tagExists[t]=1;}
- for(const r of typeBase)if(r.type)counts[r.type]=(counts[r.type]||0)+1;
+ const counts={},tagCounts={};
+ for(const r of typeBase){const g=touristType.groupOf(r.type);
+  counts[g]=(counts[g]||0)+1;}
  for(const r of tagBase)for(const t of r.tags||[])tagCounts[t]=(tagCounts[t]||0)+1;
- active=canonChip(active,touristType.ORDER,t=>touristType.LABELS[t]||[]);
+ // Active ধরন may be a group (new select), one fine type (old
+ // link / ধরন column cell — kept as its own selected option so
+ // submitting the form never silently widens it to the group),
+ // or an unknown value (0 rows; shown as-is, never as সব).
+ const activeGroup=active?touristGroupKey(active):null;
+ const activeFine=active&&!activeGroup
+  ?canonChip(active,touristType.ORDER,t=>touristType.LABELS[t]||[]):null;
+ const fineKnown=activeFine&&touristType.ORDER.includes(activeFine);
  activeTag=canonChip(activeTag,[...touristType.TAG_ORDER,...touristType.WATER_ORDER],
   t=>touristType.TAG_LABELS[t]||[]);
- const href=(field,t)=>{const u=new URLSearchParams(params||{});
-  if(t)u.set(field,t);else u.delete(field);
-  if(isEn())u.set('lang','en');
-  const qs=u.toString();return '/tourist-places'+(qs?'?'+qs:'')+'#table-main';};
- const chip=(field,act,t,label,n)=>act===t||(!t&&!act)
-  ?`<strong>${esc(label)} (${bnNum(n)})</strong>`
-  :`<a href="${esc(href(field,t))}">${esc(label)} (${bnNum(n)})</a>`;
- // Second line (plain206): the six special tags Jumman named —
- // overlapping categories, so ?tag= combines with ?type=.
- const activeLabels=[];
- if(active&&touristType.LABELS[active])activeLabels.push(L('ধরন','Type')+': '+(isEn()?touristType.LABELS[active][1]:touristType.LABELS[active][0]));
- if(activeTag&&touristType.TAG_LABELS[activeTag])activeLabels.push(
-  L(touristType.WATER_ORDER.includes(activeTag)?'জল':'বিশেষ',
-    touristType.WATER_ORDER.includes(activeTag)?'Water':'Special')
-  +': '+(isEn()?touristType.TAG_LABELS[activeTag][1]:touristType.TAG_LABELS[activeTag][0]));
- return filterDropdown(activeLabels,`<p class="meta">${L('ধরন','Type')}: `
-  +[chip('type',active,null,L('সব','All'),typeBase.length)]
-   .concat(touristType.ORDER.filter(t=>exists[t]&&((counts[t]||0)>0||t===active))
-    .map(t=>chip('type',active,t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],counts[t]||0)))
-   .join(' · ')+'</p>'
-  +`<p class="meta">${L('বিশেষ','Special')}: `
-  +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
-   .concat(touristType.TAG_ORDER.filter(t=>tagExists[t]&&((tagCounts[t]||0)>0||t===activeTag))
-    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
-   .join(' · ')+'</p>'
-  // Third line (plain207): হ্রদ/দীঘি/পুকুর/জলাশয় split of the
-  // lake type, same ?tag= filter (one tag at a time).
-  +`<p class="meta">${L('জল','Water')}: `
-  +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
-   .concat(touristType.WATER_ORDER.filter(t=>tagExists[t]&&((tagCounts[t]||0)>0||t===activeTag))
-    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
-   .join(' · ')+'</p>');
+ const typeOptions=[filterOption('',L('সব','All'),typeBase.length,!active)]
+  .concat(touristType.GROUPS
+   .filter(([key])=>(counts[key]||0)>0||key===activeGroup)
+   .map(([key,bn,en])=>filterOption(key,isEn()?en:bn,counts[key]||0,key===activeGroup)))
+  .concat(fineKnown?[filterOption(activeFine,
+    isEn()?touristType.LABELS[activeFine][1]:touristType.LABELS[activeFine][0],
+    typeBase.filter(r=>r.type===activeFine).length,true)]:[])
+  .concat(active&&!activeGroup&&!fineKnown
+   ?[filterOption(active,active,0,true)]:[])
+  .join('');
+ const tagGroup=(label,order)=>{
+  const opts=order.filter(t=>(tagCounts[t]||0)>0||t===activeTag)
+   .map(t=>filterOption(t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
+     tagCounts[t]||0,t===activeTag)).join('');
+  return opts?`<optgroup label="${esc(label)}">${opts}</optgroup>`:'';};
+ const tagOptions=filterOption('',L('সব','All'),tagBase.length,!activeTag)
+  +tagGroup(L('বিশেষ','Special'),touristType.TAG_ORDER)
+  +tagGroup(L('জল','Water'),touristType.WATER_ORDER);
+ return filterForm('/tourist-places',params,['type','tag'],
+  filterSelect('type',L('ধরন','Type'),typeOptions)
+  +filterSelect('tag',L('বিশেষ ও জল','Special & water'),tagOptions));
 }
-// Forest type filter chips (Jumman, 2026-12-29, plain207): জাতীয়
+// Forest type filter (plain207 chips, plain226 select): জাতীয়
 // উদ্যান, বন্যপ্রাণী অভয়ারণ্য, ইকোপার্ক… already had a stored type
-// and ?type= filter, but no chips to reach them. সংরক্ষিত বন has
-// no row in this list (0) — the source note says so; সুন্দরবন
-// (রিজার্ভ ফরেস্ট) sits in special units, not here. Counts are
-// contextual (plain221, see chipBase): a parent/q/range filter
-// kept in the href is counted in, not the whole 53.
+// and ?type= filter. সংরক্ষিত বন has no row in this list (0) — the
+// source note says so; সুন্দরবন (রিজার্ভ ফরেস্ট) sits in special
+// units, not here. Counts contextual (chipBase).
 const FOREST_ORDER=['national_park','wildlife_sanctuary','ecopark',
  'safari_park','other'];
-function forestChips(params,active){
- const all=load('forests'),exists={};
- for(const r of all)if(r.type)exists[r.type]=1;
+function forestFilter(params,active){
  const base=chipBase('forests',params,'type'),counts={};
  for(const r of base)if(r.type)counts[r.type]=(counts[r.type]||0)+1;
  active=canonChip(active,FOREST_ORDER,t=>[TYPE_BN[t],TYPE_EN[t]]);
- const href=t=>{const u=new URLSearchParams(params||{});
-  if(t)u.set('type',t);else u.delete('type');
-  if(isEn())u.set('lang','en');
-  const qs=u.toString();return '/forests'+(qs?'?'+qs:'')+'#table-main';};
- const chip=(t,label,n)=>active===t||(!t&&!active)
-  ?`<strong>${esc(label)} (${bnNum(n)})</strong>`
-  :`<a href="${esc(href(t))}">${esc(label)} (${bnNum(n)})</a>`;
- return filterDropdown(active&&TYPE_BN[active]
-  ?[L('ধরন','Type')+': '+(isEn()?TYPE_EN[active]:TYPE_BN[active])]:[],
-  `<p class="meta">${L('ধরন','Type')}: `
-  +[chip(null,L('সব','All'),base.length)]
-   .concat(FOREST_ORDER.filter(t=>exists[t]&&((counts[t]||0)>0||t===active))
-    .map(t=>chip(t,isEn()?TYPE_EN[t]:TYPE_BN[t],counts[t]||0)))
-   .join(' · ')+'</p>');
+ const options=[filterOption('',L('সব','All'),base.length,!active)]
+  .concat(FOREST_ORDER.filter(t=>(counts[t]||0)>0||t===active)
+   .map(t=>filterOption(t,isEn()?TYPE_EN[t]:TYPE_BN[t],counts[t]||0,t===active)))
+  .join('');
+ return filterForm('/forests',params,['type'],
+  filterSelect('type',L('ধরন','Type'),options));
 }
 // City areas carry thana as text only (no thana_id in data). Link it
 // only on evidenced resolution in the district of the row's city
@@ -2811,7 +2816,7 @@ module.exports=async(req,res)=>{
   }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
     let rows=load(cfg.file);
-    for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f]);
+    for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f],table);
     rows=applyRanges(table,rows,q);
     rows=qFilter(rows,q.q,table);
     rows=sortRows(table,rows,q);
@@ -2851,7 +2856,7 @@ module.exports=async(req,res)=>{
     if(combined){
       let rows2=load(TABLES[combined].file);
       for(const f of TABLES[combined].filters)
-        if(q[f]!==undefined)rows2=applyFilter(rows2,f,q[f]);
+        if(q[f]!==undefined)rows2=applyFilter(rows2,f,q[f],combined);
       rows2=qFilter(rows2,q.q,combined);
       const st2=sortState(q,'sort_'+combined,'order_'+combined);
       rows2=sortRows(combined,rows2,{sort:q['sort_'+combined],order:q['order_'+combined]});
@@ -2883,8 +2888,8 @@ module.exports=async(req,res)=>{
       +pageSearchHtml('/'+table,{...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})},q.q,
         combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
       +`${TR()}${combined?`<h3 class="section-title">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`+sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`,'table-main','sentence'):sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable)}</p>`,'table-main','sentence')}`
-      +(table==='tourist-places'?touristChips({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type,q.tag)
-      :table==='forests'?forestChips({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type):'')
+      +(table==='tourist-places'?touristFilter({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type,q.tag)
+      :table==='forests'?forestFilter({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type):'')
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
