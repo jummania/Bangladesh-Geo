@@ -32,6 +32,8 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 
 ## Dataset structure
 
+**Administration (প্রশাসন)**
+
 | Table | বাংলা | Rows |
 |---|---|---:|
 | `divisions` | বিভাগ | 8 |
@@ -39,16 +41,18 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `upazilas` | উপজেলা | 503 |
 | `unions` | ইউনিয়ন | 4,582 |
 | `villages` | গ্রাম | 90,049 |
+| `mouzas` | মৌজা | 63,238 |
 | `city_corporations` | সিটি কর্পোরেশন | 13 |
 | `city_areas` | সিটি এলাকা | 4,517 |
 | `municipalities` | পৌরসভা | 325 |
 | `municipality_areas` | পৌর এলাকা | 10,636 |
 | `thanas` | থানা | 639 |
-| `postcodes` | পোস্টকোড | 1,404 |
-| `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 |
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 |
-| `post_offices` | পোস্ট অফিস | 9,788 |
-| `tourist_places` | ভ্রমণের জায়গা | 2,248 |
+
+**Nature & Water (প্রকৃতি ও জল)**
+
+| Table | বাংলা | Rows |
+|---|---|---:|
 | `rivers` | নদী | 1,415 |
 | `haors` | হাওর | 313 |
 | `bils` | বিল | 2,844 |
@@ -57,25 +61,48 @@ The same data is published in three forms: downloadable JSON, CSV and SQL files 
 | `hills` | পাহাড় | 35 |
 | `waterfalls` | ঝরনা | 40 |
 | `forests` | বন ও জাতীয় উদ্যান | 53 |
+| `weather_stations` | আবহাওয়া কেন্দ্র | 51 |
+
+**Transport (যাতায়াত)**
+
+| Table | বাংলা | Rows |
+|---|---|---:|
 | `railway_stations` | রেলস্টেশন | 571 |
 | `airports` | বিমানবন্দর | 15 |
 | `ports` | নদী-বন্দর | 84 |
+| `bus_terminals` | বাস টার্মিনাল | 86 |
+
+**Education & Health (শিক্ষা ও স্বাস্থ্য)**
+
+| Table | বাংলা | Rows |
+|---|---|---:|
 | `universities` | বিশ্ববিদ্যালয় | 181 |
-| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 |
 | `education_institutions` | শিক্ষা প্রতিষ্ঠান | 36,534 |
 | `primary_schools` | সরকারি প্রাথমিক বিদ্যালয় | 65,569 |
-| `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
-| `cantonments` | সেনানিবাস | 34 |
-| `bank_branches` | ব্যাংক শাখা | 11,533 |
-| `hatbazars` | হাটবাজার | 8,489 |
-| `fire_stations` | ফায়ার স্টেশন | 543 |
-| `bus_terminals` | বাস টার্মিনাল | 86 |
 | `medical_colleges` | মেডিকেল কলেজ | 115 |
-| `gas_fields` | গ্যাসক্ষেত্র | 29 |
+| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 |
+
+**Places & Services (জায়গা ও সেবা)**
+
+| Table | বাংলা | Rows |
+|---|---|---:|
+| `tourist_places` | ভ্রমণের জায়গা | 2,248 |
+| `post_offices` | পোস্ট অফিস | 9,788 |
+| `postcodes` | পোস্টকোড | 1,404 |
+| `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 |
+| `cantonments` | সেনানিবাস | 34 |
+| `fire_stations` | ফায়ার স্টেশন | 543 |
+
+**Economy & Resources (অর্থনীতি ও সম্পদ)**
+
+| Table | বাংলা | Rows |
+|---|---|---:|
 | `gi_products` | ভৌগোলিক নির্দেশক পণ্য | 67 |
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 |
-| `weather_stations` | আবহাওয়া কেন্দ্র | 51 |
-| `mouzas` | মৌজা | 63,238 |
+| `gas_fields` | গ্যাসক্ষেত্র | 29 |
+| `bank_branches` | ব্যাংক শাখা | 11,533 |
+| `hatbazars` | হাটবাজার | 8,489 |
+| `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
 
 Many-to-many relations (for example a river flowing through several districts) are published as 37 junction tables in the same JSON/CSV folders, for example `river_districts` and `haor_upazilas`.
 
