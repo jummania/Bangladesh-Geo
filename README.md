@@ -16,7 +16,14 @@ Open dataset, REST API and website for Bangladesh: 42 main tables (359,482 rows)
 
 ## Overview
 
-Division → district → upazila → union → village/mouza, plus city corporations/areas, municipalities/areas, thanas, special units; rivers, haors, bils, islands, chars, hills, waterfalls, forests, weather stations; railway stations, airports, ports, bus terminals; universities, education institutions, primary schools, medical colleges, health facilities; tourist places, post offices, postcodes, 1971 mass graves (বধ্যভূমি / গণকবর), cantonments, fire stations; GI products, EPZs, gas fields, bank branches, hatbazars, power plants.
+Bangladesh as lists you can browse, search and build with:
+
+- **Administration** — division → district → upazila → union → village and mouza, plus city corporations and their areas, municipalities and their areas, thanas and special units. Every place is linked to the bigger place it belongs to.
+- **Nature & water** — rivers, haors, bils, islands, chars, hills, waterfalls, forests and weather stations.
+- **Transport** — railway stations, airports, river, sea and land ports, and bus terminals.
+- **Education & health** — universities, schools, colleges and madrasas, government primary schools, medical colleges and health facilities.
+- **Places & services** — tourist places, post offices and postcodes, 1971 mass graves (বধ্যভূমি / গণকবর), cantonments and fire stations.
+- **Economy & resources** — GI products, EPZs, gas fields, bank branches, hatbazars and power plants.
 
 Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/English website.
 
