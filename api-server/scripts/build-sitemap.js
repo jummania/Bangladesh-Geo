@@ -1,20 +1,24 @@
 // Regenerate api-server/public/sitemap.xml + sitemaps/*.xml from
 // data/json. Run after any data change (rows added/removed/renamed):
 //   node api-server/scripts/build-sitemap.js
-// Detail URLs carry the name-en slug (/divisions/6/sylhet), same rule
-// as lib/page.js slugOf — keep the three copies in sync. Rows with no
-// name_en keep the plain /<table>/<id> URL. The JSON API is not listed
-// (robots.txt blocks /api/ on purpose; pages are what get indexed).
+// Detail URLs carry a slug on every row (plain222), same rule as
+// lib/page.js slugOf — keep the copies in sync: name_en slug, else
+// Bengali name slug (percent-encoded), else local_name, else the
+// table name. The JSON API is not listed (robots.txt blocks /api/
+// on purpose; pages are what get indexed).
 const fs = require('fs'), path = require('path');
 const SITE = 'https://geo.jummania.com';
 const root = path.join(__dirname, '..', '..');
-const slugOf = row => {
-  if (!row || !row.name_en) return null;
-  const slug = String(row.name_en).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase().replace(/&/g, ' and ').replace(/['\u2019]/g, '')
-    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-  return slug || null;
-};
+const slugifyEn = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase().replace(/&/g, ' and ').replace(/['\u2019]/g, '')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const slugifyBn = v => String(v).normalize('NFC').toLowerCase()
+  .replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
+const TABLE_EN = { rivers: 'River', 'mass-graves': 'Killing Field & Mass Grave' };
+const slugOf = (row, table) => (row.name_en && slugifyEn(row.name_en))
+  || (row.name_bn && slugifyBn(row.name_bn))
+  || (row.local_name && slugifyBn(row.local_name))
+  || slugifyEn(TABLE_EN[table] || table);
 // UI slug -> data file (main tables only; junctions have no pages).
 const TABLES = {
   divisions: 'divisions', districts: 'districts', upazilas: 'upazilas',
@@ -53,7 +57,7 @@ const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
   'gi-products', 'export-processing-zones', 'weather-stations'];
 const rowsOf = t => JSON.parse(fs.readFileSync(
   path.join(root, 'data', 'json', TABLES[t] + '.json'), 'utf8'));
-const detailUrl = (t, r) => '/' + t + '/' + r.id + (slugOf(r) ? '/' + slugOf(r) : '');
+const detailUrl = (t, r) => '/' + t + '/' + r.id + '/' + encodeURIComponent(slugOf(r, t));
 
 const main = ['/', ...Object.keys(TABLES).map(t => '/' + t),
   '/sources', '/analysis', '/privacy', '/terms', '/disclaimer',

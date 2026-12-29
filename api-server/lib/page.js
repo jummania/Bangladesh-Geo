@@ -178,21 +178,29 @@ const idCache={};
 const byId=(table,id)=>{if(id==null)return null;
  if(!idCache[table]){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);}
  return idCache[table].get(Number(id))||null;};
-// Detail URL slug (Jumman, 2026-12-28): /<table>/<id>/<name-en-slug>,
-// e.g. /divisions/6/sylhet. The id stays the identity (same-name places
-// never collide); the slug is name_en lowercased, hyphenated, derived
-// only from the stored English name — never transliterated/guessed.
-// Rows with no name_en (rivers, waterfalls, most haors/mass-graves/
-// tourist places) keep the plain /<table>/<id> canonical URL. Any
-// wrong/missing/extra slug 301s to the one canonical form; the JSON
-// API URL (/api/<table>/<id>) is unchanged.
-const slugOf=row=>{
- if(!row||!row.name_en)return null;
- const slug=String(row.name_en).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-  .toLowerCase().replace(/&/g,' and ').replace(/['\u2019]/g,'')
-  .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
- return slug||null;};
-const detailPath=(table,row)=>row?'/'+table+'/'+row.id+(slugOf(row)?'/'+slugOf(row):''):null;
+// Detail URL slug (Jumman, 2026-12-28; everywhere 2026-12-29
+// plain222): /<table>/<id>/<slug> on EVERY detail page. The id
+// stays the identity (same-name places never collide). Slug source,
+// in order: stored name_en (lowercased, hyphenated); else the
+// stored Bengali name itself as a Bengali slug (পদ্মা, বর্ডার-হাট-কসবা)
+// — never a guessed transliteration; else local_name; else the
+// table's own name (23 rows carry no name at all). Bengali slugs
+// are percent-encoded in the path so canonical comparison and the
+// 301 Location header stay ASCII. Any wrong/missing/extra slug
+// 301s to the one canonical form; the JSON API URL is unchanged.
+const slugifyEn=v=>String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+ .toLowerCase().replace(/&/g,' and ').replace(/['\u2019]/g,'')
+ .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const slugifyBn=v=>String(v).normalize('NFC').toLowerCase()
+ .replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-+|-+$/g,'');
+const slugOf=(row,table)=>{
+ if(!row)return null;
+ return (row.name_en&&slugifyEn(row.name_en))
+  ||(row.name_bn&&slugifyBn(row.name_bn))
+  ||(row.local_name&&slugifyBn(row.local_name))
+  ||(table&&TABLES[table]&&slugifyEn(TABLES[table].en))
+  ||'record';};
+const detailPath=(table,row)=>row?'/'+table+'/'+row.id+'/'+encodeURIComponent(slugOf(row,table)):null;
 const detailPathById=(table,id)=>{const r=byId(table,id);
  return r?detailPath(table,r):'/'+table+'/'+id;};
 // Copy-link button for every table section (Jumman, 2026-12-28): a plain
