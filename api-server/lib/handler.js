@@ -1234,7 +1234,20 @@ module.exports=async(req,res)=>{
    n.mass_graves=count(graves,g=>g.division_id,g=>g.district_id);
    n.thanas=count(thanas,t=>distDiv[t.district_id],t=>t.district_id);
    n.postcodes=count(postcodes,t=>distDiv[t.district_id],t=>t.district_id);
-   n.post_offices=count(postOffices,r=>r.division_id,r=>r.district_id);
+   // Post offices (plain221, mirrors page.js): count every
+   // district/division the parent filter reaches (thana/upazila/
+   // postcode district can differ from stored district_id), so
+   // /api/analysis equals /api/post-offices?district_id= totals.
+   const thanaDistPO={},postcodeDistPO={};
+   for(const x of thanas)thanaDistPO[x.id]=x.district_id;
+   for(const x of postcodes)postcodeDistPO[x.id]=x.district_id;
+   n.post_offices=(()=>{const cd={},ct={};
+     for(const r of postOffices){
+       const ds=new Set([r.district_id,thanaDistPO[r.thana_id],
+         upaDist[r.upazila_id],postcodeDistPO[r.postcode_id]].filter(x=>x!=null));
+       for(const d of ds)ct[d]=(ct[d]||0)+1;
+       for(const dv of new Set([...ds].map(d=>distDiv[d]).filter(x=>x!=null)))cd[dv]=(cd[dv]||0)+1;}
+     return {divisions:cd,districts:ct};})();
    const countIds=rows=>{const cd={},ct={};
      for(const r of rows){
        for(const k of new Set(r.division_ids||[]))cd[k]=(cd[k]||0)+1;

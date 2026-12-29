@@ -698,7 +698,22 @@ function areaStats(){
  put('graves',count(graves,g=>g.division_id,g=>g.district_id));
  put('thanas',count(thanas,t=>distDiv[t.district_id],t=>t.district_id));
  put('postcodes',count(postcodes,t=>distDiv[t.district_id],t=>t.district_id));
- put('postOffices',count(postOffices,r=>r.division_id,r=>r.district_id));
+ // Post offices (plain221): thana/upazila/postcode district can
+ // differ from the stored district_id in the source, and the list
+ // filter (matchesParent) reaches the row through any of them —
+ // counting only district_id made 63 analysis counts disagree with
+ // the list their click opens (division 6: ৬৮২ vs ৬৮৫). Count
+ // every district/division the filter reaches, like spanning rows.
+ const thanaDistPO={},postcodeDistPO={};
+ for(const t of thanas)thanaDistPO[t.id]=t.district_id;
+ for(const t of postcodes)postcodeDistPO[t.id]=t.district_id;
+ const poDistricts=r=>new Set([r.district_id,thanaDistPO[r.thana_id],
+  upaDist[r.upazila_id],postcodeDistPO[r.postcode_id]].filter(x=>x!=null));
+ put('postOffices',(()=>{const cd={},ct={};
+  for(const r of postOffices){const ds=poDistricts(r);
+   for(const d of ds)ct[d]=(ct[d]||0)+1;
+   for(const dv of new Set([...ds].map(d=>distDiv[d]).filter(x=>x!=null)))cd[dv]=(cd[dv]||0)+1;}
+  return [cd,ct];})());
  const countIds=rows=>{const cd={},ct={};
    for(const r of rows){
      for(const k of new Set(r.division_ids||[]))cd[k]=(cd[k]||0)+1;
@@ -885,7 +900,7 @@ function analysisHtml(q){
   ['ports','নদী-বন্দর','River Ports'],['universities','বিশ্ববিদ্যালয়','Universities'],['education-institutions','শিক্ষা প্রতিষ্ঠান','Education Institutions'],['primary-schools','সরকারি প্রাথমিক বিদ্যালয়','Govt. Primary Schools'],['health-facilities','স্বাস্থ্য প্রতিষ্ঠান','Health Facilities'],['medical-colleges','মেডিকেল কলেজ','Medical Colleges'],['gas-fields','গ্যাসক্ষেত্র','Gas Fields'],['bank-branches','ব্যাংক শাখা','Bank Branches'],['gi-products','ভৌগোলিক নির্দেশক পণ্য','GI Products'],['export-processing-zones','রপ্তানি প্রক্রিয়াকরণ অঞ্চল','Export Processing Zones'],['weather-stations','আবহাওয়া কেন্দ্র','Weather Stations'],['cantonments','সেনানিবাস','Cantonments'],['power-plants','বিদ্যুৎকেন্দ্র','Power Plants'],['hatbazars','হাটবাজার','Hatbazars'],['fire-stations','ফায়ার স্টেশন','Fire Stations'],['bus-terminals','বাস টার্মিনাল','Bus Terminals'],
   ['postOffices','পোস্ট অফিস','Post offices'],
   ['postOfficesPerLakh','প্রতি লাখ জনে পোস্ট অফিস','Post offices per lakh people']];
- const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
+ const basis=`<p class="analysis-note">${L('একাধিক জেলা বা বিভাগে বিস্তৃত নদী, হাওর, বিল, দ্বীপ, চর, পাহাড়, বন ও বন্দর প্রতিটি জেলা ও বিভাগেই গণনা করা হয়েছে, তাই এই টেবিলগুলোর যোগফল মোট সংখ্যার বেশি হতে পারে। কিছু পোস্ট অফিসের থানা, উপজেলা বা পোস্টকোডের জেলা তার নিজের জেলা থেকে আলাদা থাকায় সেগুলো প্রতিটি জেলাতেই গণনা করা হয়েছে। বাংলাদেশের বাইরের ১টি বিশ্ববিদ্যালয় কোনো জেলা বা বিভাগে গণনা করা হয়নি। বধ্যভূমি ও গণকবরের শতাংশ আমাদের কাছে তালিকাভুক্ত মোট বধ্যভূমি ও গণকবরের অংশ; প্রতি লাখ জনে পোস্ট অফিসের হিসাব জনশুমারি ২০২২-এর জনসংখ্যা অনুযায়ী।','A river, haor, bil, island, char, hill, forest or port spanning several districts or divisions is counted in each of them, so these tables can add up to more than the national total. Some post offices are counted in each district their thana, upazila or postcode belongs to, where those differ from their own district. One university outside Bangladesh is counted in no district or division. The killing-fields percentage is the share of all killing fields and mass graves listed with us; post offices per lakh people use Census 2022 population.')}</p>`;
  // Lightweight (2026-12-28): areaStats scans ~287k rows once for both
  // levels (it ran 7x, then 2x, per analysis request). Still computed
  // fresh per request, nothing cached across requests.
@@ -1269,15 +1284,60 @@ const filterCell=(table,field,value,label)=>{
  if(value==null||label==null)return null;
  if(!TABLES[table]||!TABLES[table].filters.includes(field))return textCell(label);
  return `<a href="/${table}?${field}=${encodeURIComponent(value)}${isEn()?'&lang=en':''}#table-main">${esc(label)}</a>`;};
+// Filter-chip counts (Jumman, 2026-12-29, plain221): a chip count
+// must equal the list its click opens. Chip hrefs keep every other
+// active filter (type+tag, parent, q, ranges), so counts are
+// contextual: rows matching all OTHER filters, split by this
+// field. Before, counts were over the whole list — স্মৃতিসৌধ said
+// (৩৪) while ?type=memorial&tag=heritage_structure listed ১.
+function chipBase(table,params,exclude){
+ let rows=load(TABLES[table].file);
+ const ranges={};
+ for(const [k,v] of Object.entries(params||{})){
+  if(k===exclude||k==='q'||k==='sort'||k==='order'||k==='lang')continue;
+  if(TABLES[table].filters.includes(k))rows=applyFilter(rows,k,v);
+  else if(rangeParams(table).includes(k))ranges[k]=v;
+ }
+ rows=applyRanges(table,rows,ranges);
+ return qFilter(rows,params&&params.q,table);
+}
+// ?type=স্মৃতিসৌধ / Memorial / memorial all filter the same rows
+// (category labels), so the active chip is matched canonically.
+const canonChip=(value,keys,labels)=>{
+ if(!value)return null;
+ const term=String(value).normalize('NFC').trim().toLowerCase();
+ const ft=foldTerm(term);
+ return keys.find(k=>[k,k.replace(/_/g,' '),...labels(k)]
+  .some(v=>v&&String(v).normalize('NFC').trim().toLowerCase()===term
+   ||(ft&&v&&foldBn(String(v).normalize('NFC').trim().toLowerCase())===ft)))||value;};
+// Filters merged into one dropdown (Jumman, 2026-12-29): the three
+// tourist lines (ধরন/বিশেষ/জল) took half the page. Native
+// <details> — opens with JS off, no script, same chip links inside;
+// the summary names the active filters so a closed dropdown still
+// shows what is filtering the list.
+const filterDropdown=(activeLabels,body)=>`<details class="filter-dropdown"><summary>`
+ +L('ফিল্টার','Filters')+(activeLabels.length?': '+activeLabels.map(esc).join(' · '):'')
+ +`</summary>${body}</details>`;
 // Tourist type filter chips (Jumman, 2026-12-29): heritage types
 // first (প্রত্নতাত্ত্বিক স্থান, প্রাচীন নগরী, জাদুঘর, জমিদারবাড়ি,
 // রাজবাড়ি, স্মৃতিসৌধ, মসজিদ…), each with its row count; the ধরন
 // column cells link to the same ?type= filter. Plain text links,
-// no new design. Counts are over the whole list, not the filter.
+// no new design. Counts are contextual (see chipBase): every chip
+// keeps the other lines' filter, so its count is the click result.
+// A type/tag with rows overall stays listed at (০) when the other
+// filters exclude it — the 0 is the honest click result.
 function touristChips(params,active,activeTag){
- const rows=load('tourist_places'),counts={},tagCounts={};
- for(const r of rows){if(r.type)counts[r.type]=(counts[r.type]||0)+1;
-  for(const t of r.tags||[])tagCounts[t]=(tagCounts[t]||0)+1;}
+ const all=load('tourist_places');
+ const typeBase=chipBase('tourist-places',params,'type');
+ const tagBase=chipBase('tourist-places',params,'tag');
+ const counts={},tagCounts={},exists={},tagExists={};
+ for(const r of all){if(r.type)exists[r.type]=1;
+  for(const t of r.tags||[])tagExists[t]=1;}
+ for(const r of typeBase)if(r.type)counts[r.type]=(counts[r.type]||0)+1;
+ for(const r of tagBase)for(const t of r.tags||[])tagCounts[t]=(tagCounts[t]||0)+1;
+ active=canonChip(active,touristType.ORDER,t=>touristType.LABELS[t]||[]);
+ activeTag=canonChip(activeTag,[...touristType.TAG_ORDER,...touristType.WATER_ORDER],
+  t=>touristType.TAG_LABELS[t]||[]);
  const href=(field,t)=>{const u=new URLSearchParams(params||{});
   if(t)u.set(field,t);else u.delete(field);
   if(isEn())u.set('lang','en');
@@ -1287,34 +1347,45 @@ function touristChips(params,active,activeTag){
   :`<a href="${esc(href(field,t))}">${esc(label)} (${bnNum(n)})</a>`;
  // Second line (plain206): the six special tags Jumman named —
  // overlapping categories, so ?tag= combines with ?type=.
- return `<p class="meta">${L('ধরন','Type')}: `
-  +[chip('type',active,null,L('সব','All'),rows.length)]
-   .concat(touristType.ORDER.filter(t=>counts[t])
-    .map(t=>chip('type',active,t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],counts[t])))
+ const activeLabels=[];
+ if(active&&touristType.LABELS[active])activeLabels.push(L('ধরন','Type')+': '+(isEn()?touristType.LABELS[active][1]:touristType.LABELS[active][0]));
+ if(activeTag&&touristType.TAG_LABELS[activeTag])activeLabels.push(
+  L(touristType.WATER_ORDER.includes(activeTag)?'জল':'বিশেষ',
+    touristType.WATER_ORDER.includes(activeTag)?'Water':'Special')
+  +': '+(isEn()?touristType.TAG_LABELS[activeTag][1]:touristType.TAG_LABELS[activeTag][0]));
+ return filterDropdown(activeLabels,`<p class="meta">${L('ধরন','Type')}: `
+  +[chip('type',active,null,L('সব','All'),typeBase.length)]
+   .concat(touristType.ORDER.filter(t=>exists[t])
+    .map(t=>chip('type',active,t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],counts[t]||0)))
    .join(' · ')+'</p>'
   +`<p class="meta">${L('বিশেষ','Special')}: `
-  +[chip('tag',activeTag,null,L('সব','All'),rows.length)]
-   .concat(touristType.TAG_ORDER.filter(t=>tagCounts[t])
-    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t])))
+  +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
+   .concat(touristType.TAG_ORDER.filter(t=>tagExists[t])
+    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
    .join(' · ')+'</p>'
-  // Third line (plain207): হ্রদ/দীঘি/পুকুর/জলাধার split of the
+  // Third line (plain207): হ্রদ/দীঘি/পুকুর/জলাশয় split of the
   // lake type, same ?tag= filter (one tag at a time).
   +`<p class="meta">${L('জল','Water')}: `
-  +[chip('tag',activeTag,null,L('সব','All'),rows.length)]
-   .concat(touristType.WATER_ORDER.filter(t=>tagCounts[t])
-    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t])))
-   .join(' · ')+'</p>';
+  +[chip('tag',activeTag,null,L('সব','All'),tagBase.length)]
+   .concat(touristType.WATER_ORDER.filter(t=>tagExists[t])
+    .map(t=>chip('tag',activeTag,t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],tagCounts[t]||0)))
+   .join(' · ')+'</p>');
 }
 // Forest type filter chips (Jumman, 2026-12-29, plain207): জাতীয়
 // উদ্যান, বন্যপ্রাণী অভয়ারণ্য, ইকোপার্ক… already had a stored type
 // and ?type= filter, but no chips to reach them. সংরক্ষিত বন has
 // no row in this list (0) — the source note says so; সুন্দরবন
-// (রিজার্ভ ফরেস্ট) sits in special units, not here.
+// (রিজার্ভ ফরেস্ট) sits in special units, not here. Counts are
+// contextual (plain221, see chipBase): a parent/q/range filter
+// kept in the href is counted in, not the whole 53.
 const FOREST_ORDER=['national_park','wildlife_sanctuary','ecopark',
  'safari_park','other'];
 function forestChips(params,active){
- const rows=load('forests'),counts={};
- for(const r of rows)if(r.type)counts[r.type]=(counts[r.type]||0)+1;
+ const all=load('forests'),exists={};
+ for(const r of all)if(r.type)exists[r.type]=1;
+ const base=chipBase('forests',params,'type'),counts={};
+ for(const r of base)if(r.type)counts[r.type]=(counts[r.type]||0)+1;
+ active=canonChip(active,FOREST_ORDER,t=>[TYPE_BN[t],TYPE_EN[t]]);
  const href=t=>{const u=new URLSearchParams(params||{});
   if(t)u.set('type',t);else u.delete('type');
   if(isEn())u.set('lang','en');
@@ -1322,11 +1393,13 @@ function forestChips(params,active){
  const chip=(t,label,n)=>active===t||(!t&&!active)
   ?`<strong>${esc(label)} (${bnNum(n)})</strong>`
   :`<a href="${esc(href(t))}">${esc(label)} (${bnNum(n)})</a>`;
- return `<p class="meta">${L('ধরন','Type')}: `
-  +[chip(null,L('সব','All'),rows.length)]
-   .concat(FOREST_ORDER.filter(t=>counts[t])
-    .map(t=>chip(t,isEn()?TYPE_EN[t]:TYPE_BN[t],counts[t])))
-   .join(' · ')+'</p>';
+ return filterDropdown(active&&TYPE_BN[active]
+  ?[L('ধরন','Type')+': '+(isEn()?TYPE_EN[active]:TYPE_BN[active])]:[],
+  `<p class="meta">${L('ধরন','Type')}: `
+  +[chip(null,L('সব','All'),base.length)]
+   .concat(FOREST_ORDER.filter(t=>exists[t])
+    .map(t=>chip(t,isEn()?TYPE_EN[t]:TYPE_BN[t],counts[t]||0)))
+   .join(' · ')+'</p>');
 }
 // City areas carry thana as text only (no thana_id in data). Link it
 // only on evidenced resolution in the district of the row's city

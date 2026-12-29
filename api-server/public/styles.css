@@ -278,3 +278,8 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 .map-wrap{min-height:280px}
 @media(max-width:480px){.map-wrap{min-height:230px}}
 .analysis-wrap{content-visibility:auto;contain-intrinsic-size:auto 720px}
+
+/* filter dropdown (plain221): native details, plain text */
+.filter-dropdown{margin:2px 0 16px}
+.filter-dropdown>summary{cursor:pointer;color:var(--green);font-weight:600}
+.filter-dropdown .meta{margin:8px 0}
