@@ -389,9 +389,9 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Tables / rows: `fire_stations` 543
 - Source: official contact list on fireservice.gov.bd, page ‘বাংলাদেশের সকল ফায়ার স্টেশন/অফিসের যোগাযোগ নম্বর’ (https://fireservice.gov.bd/pages/static-pages/6922dcc6933eb65569e11fd1), 8 division PDFs, last updated 7 October 2026, collected 29 December 2026
 - সূত্র: ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তরের অফিসিয়াল ওয়েবসাইটের যোগাযোগ তালিকা, ৮ বিভাগের PDF
-- Taken: Station name (Bengali; English from matched area name), type where the name itself states it (river 12, land-cum-river 5, modern 4, EPZ 8, satellite 1, mini 1, temporary 1), official phone, smallest matched parent
+- Taken: Station name (Bengali; English from matched area name), type where the name itself states it (river 12, land-cum-river 5, modern 4, EPZ 8, satellite 1, mini 1, temporary 1), smallest matched parent (phone numbers not stored)
 - Method: Office rows (directors/deputies/foreman/control) excluded (94); station rows 545, minus Dhaka Kalyanpur listed twice with the same number (kept once) and the Kaptai row under Chattogram Zone-3 repeating Rangamati Kaptai with the same number (removed) = 543. Barishal PDF repeats the ‘Pirojpur District’ heading over the Patuakhali section — those 7 stations kept under Patuakhali. PDF text layer is NikoshBAN-encoded; names decoded and matched against own district area names, ambiguous ones read from rendered PDF pages. Parent: thana 418, municipality 46, upazila 11, union 8, city area 6, district-only 54
-- Known limits: 3 phone numbers are incomplete/over-length in the source (Agrabad, Senbag, Nawapara) and left blank, never guessed; 3 further numbers repeat across two stations in the source and are kept verbatim; no coordinates in the source
+- Known limits: phone numbers are not stored; no coordinates in the source
 - Update step: Re-download the 8 division PDFs, diff by district + name, re-check duplicate/heading errors, rebuild bundle/search index/related counts/sitemap in the same change
 
 ## Bus terminals (AllOfBD private directory) — বাস টার্মিনাল

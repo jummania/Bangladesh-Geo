@@ -52,7 +52,18 @@ function load(name, hydrate) {
   if (!fileList) fileList = fs.readdirSync(DATA_DIR);
   const parts = fileList.filter(f => f.startsWith(name + '.json.gz.part')).sort();
   let raw;
-  if (!parts.length && fileList.includes(name + '.json')) {
+  const canonical = path.join(DATA_DIR, '..', '..', 'data', 'json', name + '.json');
+  if (fs.existsSync(canonical)) {
+    // Canonical plain JSON (repo data/json) wins over any stored .gz:
+    // a text-only data push can never be shadowed by a stale binary
+    // bundle. No .gz is generated: measured villages plain read+parse
+    // ~0.46s vs +0.91s to gzip it, and JSON.parse dominates either
+    // way, so a generated .gz would cost CPU/disk for no RAM saving.
+    // The parsed rows are cached in RAM (LRU above); LiteSpeed caches
+    // the rendered pages. Stored .gz remains only as a fallback for
+    // deploys that ship api-server without data/.
+    raw = fs.readFileSync(canonical);
+  } else if (!parts.length && fileList.includes(name + '.json')) {
     // Plain-JSON copy is canonical when present (fire/bus/hatbazars):
     // a data change pushed as text must not be shadowed by an older
     // .json.gz bundle that binary push limits left behind. Keep the

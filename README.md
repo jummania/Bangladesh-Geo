@@ -174,7 +174,7 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`, `universities`) |
 | `GET /api/primary-schools?code=&type=` | Primary schools (also `education-institutions`, `health-facilities`, `medical-colleges`) |
 | `GET /api/hatbazars?district_id=&type=` | Hatbazars (also `mouzas`, `bank-branches`, `cantonments`, `power-plants`, `gas-fields`, `gi-products`, `export-processing-zones`, `weather-stations`) |
-| `GET /api/fire-stations?district_id=&type=` | Fire stations + phone |
+| `GET /api/fire-stations?district_id=&type=` | Fire stations |
 | `GET /api/bus-terminals?district_id=&type=` | Bus terminals (unverified source) |
 | `GET /api/river-districts?river_id=` | Junctions: `<entity>-divisions/districts/upazilas`, `port-rivers` |
 | `GET /api/analysis` | Division/district comparison (UI: `/analysis`) |
