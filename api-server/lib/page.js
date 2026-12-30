@@ -1862,7 +1862,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
 const linkList=dataTable;
 // Table region: the only part re-fetched on SPA sort/pager/filter, so the
 // rest of the page (hero, detail facts, embedded map) is never reloaded.
-const TR=(name,lazy)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}"${lazy?' data-lazy="1"':''}>`,TRE='</div><!--table-region-end-->';
+const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-region" id="table-${name||'main'}" data-region="${name||'main'}">`,TRE='</div><!--table-region-end-->';
 // One search, own boxed section above the tables (Jumman, 2026-12-26):
 // a single ?q= filters EVERY table on the page, not just the first.
 // The box sits outside every table region, so a JS-on fragment swap of
@@ -2450,20 +2450,16 @@ function canonSlug(s){
 }
 
 
-// Related lists on a detail page (lightweight, 2026-12-28): a division
-// detail used to render 35 related tables inline (~271KB HTML, ~11k
-// tags) and cold-load every table to count them (~2.4s local). Now
-// counts come from precomputed data/related_counts.json.gz
-// (scripts/build-related-counts.js; regenerate after data changes),
-// only the first related section (child table first) renders inline,
-// and the rest are placeholders — heading, count sentence and a link
-// to the filtered list (JS-off) — that app.js swaps for the real
-// section (?fragment=table&region=…) as they near the viewport.
-// A section named by page/sort params renders inline so shared links
-// show the same page JS-off. ?q= search-filtered detail and a missing
-// counts file keep the old full render. RELATED mirrors the API
-// parent filters exactly; rows match with matchesParent, so detail
-// counts equal API filter counts.
+// Related lists on a detail page: EVERY related section renders its
+// full table inline, JS on/off identical (Jumman, 2026-12-30:
+// link-based sections are for /analysis only, nowhere else — no
+// placeholder + 'তালিকা দেখুন' link sections here). Counts for the
+// detail facts come from precomputed data/related_counts.json.gz
+// (scripts/build-related-counts.js; regenerate after data changes);
+// ?q= search-filtered detail and a missing counts file count from
+// the rows themselves. RELATED mirrors the API parent filters
+// exactly; rows match with matchesParent, so detail counts equal
+// API filter counts.
 const DETAIL_FK={divisions:'division_id',districts:'district_id',upazilas:'upazila_id',unions:'union_id',villages:'village_id',thanas:'thana_id',postcodes:'postcode_id','city-corporations':'city_corporation_id',municipalities:'municipality_id','special-units':'special_unit_id','city-areas':'city_area_id','municipality-areas':'municipality_area_id',mouzas:'mouza_id'};
 const RELATED={
   division_id:['districts','upazilas','unions','villages','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','post-offices','mass-graves','tourist-places','rivers','haors','bils','islands','chars','hills','waterfalls','forests','railway-stations','airports','ports','universities','health-facilities','medical-colleges','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','primary-schools','cantonments','power-plants','bank-branches','mouzas','hatbazars','fire-stations','bus-terminals'],
@@ -2539,17 +2535,6 @@ function relatedSectionHtml(table,row,t,rows0,q,detailParams){
   +TRE;
  return {html,rows,pg,region};
 }
-function relatedPlaceholderHtml(table,row,t,count){
- const {fk,ch}=relatedTablesFor(table);
- const region=relatedRegion(ch,t);
- const isKids=table==='rivers'&&t==='rivers';
- const filter=fk?`${fk}=${row.id}`:t==='rivers'?`parent_river_id=${row.id}`:`river_ids=${row.id}`;
- return TR(region,true)
-  +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
-  +sectionHead(`<p>${relatedSentenceHtml(table,row,t,count)}</p>`,'table-'+region,'sentence')
-  +`<p><a href="/${t}?${filter}${isEn()?'&lang=en':''}#table-main">${L('তালিকা দেখুন','View list')}</a></p>`
-  +TRE;
-}
 function detailParamsFor(table,q,relTables){
  const {ch}=relatedTablesFor(table);
  const detailParams={};
@@ -2560,10 +2545,10 @@ function detailParamsFor(table,q,relTables){
   if(sortState(q,sp,op).sort){detailParams[sp]=q[sp];detailParams[op]=sortState(q,sp,op).order;}}
  return detailParams;
 }
-// One related section on its own (?fragment=table&region=…): lazy
-// placeholder swap and SPA sort/pager fetch only this section, so the
-// server loads one table instead of rendering the whole detail page
-// and regex-extracting the region from it.
+// One related section on its own (?fragment=table&region=…): SPA
+// sort/pager fetches only this section, so the server loads one
+// table instead of rendering the whole detail page and
+// regex-extracting the region from it.
 function detailFragmentHtml(parts,q){
  if(!Object.hasOwn(TABLES,parts[0])||(parts.length!==2&&parts.length!==3))return null;
  const table=parts[0],row=byId(table,parts[1]);
@@ -2972,8 +2957,8 @@ module.exports=async(req,res)=>{
       // thana -> postcodes) are gone.
       let relatedHtml='';const extraCounts=[];
       const {fk,ch,relTables}=relatedTablesFor(table);
-      // Precomputed counts + lazy sections (see RELATED note above);
-      // ?q= or a missing counts file keeps the full render below.
+      // Precomputed counts (see RELATED note above); ?q= or a
+      // missing counts file counts from the rows below.
       const counts=q.q?null:relatedCountsFor(table,row);
       let relData;
       if(counts){
@@ -3011,12 +2996,9 @@ module.exports=async(req,res)=>{
       // the plain ?page=&sort= names, tourist its touristPage/tsort.
       const detailParams=detailParamsFor(table,q,relData.map(([t])=>t));
       let shownRelated=0;
-      relData.forEach(([t,rows0,count],idx)=>{
-        const [pp,sp,op]=relatedParamNames(ch,t);
-        // Inline: first section, any section a shared link pages or
-        // sorts, and every section on the full-render path.
-        const inline=!counts||idx===0||(q[pp]&&q[pp]!=='1')||sortState(q,sp,op).sort;
-        if(!inline){shownRelated++;relatedHtml+=relatedPlaceholderHtml(table,row,t,count);return;}
+      relData.forEach(([t,rows0])=>{
+        // Every related section inline as a full table (Jumman,
+        // 2026-12-30) — link sections belong to /analysis only.
         const section=relatedSectionHtml(table,row,t,
           rows0||relatedRowsFor(table,row,t),q,detailParams);
         // Search-filtered empty related lists are hidden, not shown
