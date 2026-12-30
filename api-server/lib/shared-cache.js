@@ -52,24 +52,12 @@ function load(name, hydrate) {
   if (!fileList) fileList = fs.readdirSync(DATA_DIR);
   const parts = fileList.filter(f => f.startsWith(name + '.json.gz.part')).sort();
   let raw;
-  const canonical = path.join(DATA_DIR, '..', '..', 'data', 'json', name + '.json');
-  if (fs.existsSync(canonical)) {
-    // Canonical plain JSON (repo data/json) wins over any stored .gz:
-    // a text-only data push can never be shadowed by a stale binary
-    // bundle. No .gz is generated: measured villages plain read+parse
-    // ~0.46s vs +0.91s to gzip it, and JSON.parse dominates either
-    // way, so a generated .gz would cost CPU/disk for no RAM saving.
-    // The parsed rows are cached in RAM (LRU above); LiteSpeed caches
-    // the rendered pages. Stored .gz remains only as a fallback for
-    // deploys that ship api-server without data/.
-    raw = fs.readFileSync(canonical);
-  } else if (!parts.length && fileList.includes(name + '.json')) {
-    // Plain-JSON copy is canonical when present (fire/bus/hatbazars):
-    // a data change pushed as text must not be shadowed by an older
-    // .json.gz bundle that binary push limits left behind. Keep the
-    // plain copy updated (or remove it) whenever the bundle changes.
-    raw = fs.readFileSync(path.join(DATA_DIR, name + '.json'));
-  } else if (parts.length) {
+  // Stored .gz bundle is the runtime source (Jumman, 2026-12-30):
+  // ~83% smaller on disk (152MB JSON -> 26MB .gz), so a cold load
+  // reads far less from the shared-hosting disk; gunzip cost is
+  // negligible next to JSON.parse. Regenerate the bundle + search
+  // index after any data change, or the site serves the old bundle.
+  if (parts.length) {
     raw = zlib.gunzipSync(Buffer.concat(parts.map(f => fs.readFileSync(path.join(DATA_DIR, f)))));
   } else if (fileList.includes(name + '.json.gz')) {
     raw = zlib.gunzipSync(fs.readFileSync(path.join(DATA_DIR, name + '.json.gz')));
