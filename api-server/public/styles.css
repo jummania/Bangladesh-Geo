@@ -152,6 +152,7 @@ a.tab{text-decoration:none;display:inline-block}
    squeezing the name column. width:1% + nowrap = fit-content. */
 .data-table td.num,.data-table th.num{width:1%}
 .facts-table{min-width:0}
+.related-links-table{min-width:0}
 .facts-table th[scope=row]{color:var(--green);font-weight:700;white-space:nowrap;width:180px;background:#f2f8f4}
 .list-filter{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
 .list-filter input[type=search]{flex:1;min-width:200px;padding:10px 14px;border:1.5px solid #6f9684;border-radius:999px;font-family:inherit;font-size:16px}

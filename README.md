@@ -179,7 +179,7 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/river-districts?river_id=` | Junctions: `<entity>-divisions/districts/upazilas`, `port-rivers` |
 | `GET /api/analysis` | Division/district comparison (UI: `/analysis`) |
 | `GET /api/<table>/<id>` | One row |
-| `GET /api/search?q=` | All-table search, BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`) |
+| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,441 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
 
 Parent filters resolve through the chain (e.g. `/api/villages?district_id=`); same on UI URLs. `type`/`status` filters accept code, Bengali or English label, exact match only. Numeric ranges: `min_<field>`/`max_<field>` (e.g. `min_population`, `min_length_km`); inapplicable/inverted → `400`.
 

@@ -15,7 +15,7 @@
 // Candidate rows are scored exactly as before; results unchanged.
 const fs=require('fs'),path=require('path'),zlib=require('zlib');
 const handler=require('../lib/handler');
-const load=handler._load,TABLES=handler._TABLES,searchEntry=handler._searchEntry;
+const load=handler._load,TABLES=handler._TABLES,searchEntry=handler._searchEntry,PLACE_TABLES=handler._PLACE_TABLES;
 // Rows whose exact haystack must also be kept: any foldBn transform
 // that is not per-character (word replacements) or that merges a
 // two-code-unit Bengali letter (ড়/ঢ়) into one (র). Keep in sync
@@ -23,8 +23,11 @@ const load=handler._load,TABLES=handler._TABLES,searchEntry=handler._searchEntry
 const SUPPLEMENT=/\bst\.?\s|ward|ওয়ার্ড|chittagong|chottogram|comilla|barisal|dacca|cox|jessore|bogra|shylet|বড়ই|ড়|ঢ়/;
 const tables=[],ids=[],fParts=[],supIdx=[],supParts=[];
 for(const [table,cfg] of Object.entries(TABLES)){
-  // Junction rows have no name and are not searched (round 9).
-  if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+  // Global search is place-only (plain259): 28 place tables,
+  // 195,441 rows. Junction rows and the 14 non-place lists
+  // (school/hospital/bank/…) are not in the global index; their
+  // per-table ?q= search scans their own table instead.
+  if(!PLACE_TABLES.has(table))continue;
   let count=0;
   for(const row of load(cfg.file)){
     const e=searchEntry(row);

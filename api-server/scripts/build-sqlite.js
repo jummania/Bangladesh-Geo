@@ -20,7 +20,9 @@
 // Precomputes are normalized lookup tables, not whole-object blobs,
 // so a detail page reads one row instead of parsing megabytes:
 // _totals, _aggregate_pop, _aggregate_sums, _related_counts,
-// _related_first, _sort_orders; analysis payload + counts + source
+// _related_first, _sort_orders, _search_fold (folded haystacks of
+// the 14 non-place lists, for their per-table ?q= search since
+// global search went place-only, plain259); analysis payload + counts + source
 // hash live in _geo_meta / _geo_counts.
 const fs = require('fs');
 const path = require('path');
@@ -321,6 +323,32 @@ function main() {
     insMeta.run('rows', String(totalRows));
     insMeta.run('source_sha256', sha.digest('hex'));
     db.exec('COMMIT');
+    // Folded search haystacks for the 14 lists outside global
+    // place search (plain259): their per-table ?q= candidate scan
+    // instr()s this blob instead of folding 65k names in JS per
+    // query (~1.9s). Built through lib/handler's own searchEntry
+    // on the just-committed tables, so it cannot drift from the
+    // scoring logic; exact-term matching stays on the raw columns.
+    process.env.GEO_SQLITE_PATH = TMP;
+    const handler = require('../lib/handler');
+    db.exec(`CREATE TABLE _search_fold(table_name TEXT NOT NULL,
+      row_id INTEGER NOT NULL, fjoined TEXT NOT NULL,
+      PRIMARY KEY(table_name,row_id)) WITHOUT ROWID`);
+    {
+      const ins = db.prepare('INSERT INTO _search_fold VALUES (?,?,?)');
+      let foldRows = 0;
+      db.exec('BEGIN');
+      for (const [table, cfg] of Object.entries(handler._TABLES)) {
+        if (handler._PLACE_TABLES.has(table)) continue;
+        if (/-(divisions|districts|upazilas)$/.test(table) || table === 'port-rivers') continue;
+        for (const row of handler._load(cfg.file)) {
+          ins.run(cfg.file, row.id, handler._searchEntry(row).fjoined);
+          foldRows++;
+        }
+      }
+      db.exec('COMMIT');
+      console.log(`_search_fold: ${foldRows} rows`);
+    }
     const seenIdx=new Set();
     for (const sql of indexSql) { const n=sql.match(/CREATE INDEX "([^"]+)"/)[1]; if (seenIdx.has(n)) continue; seenIdx.add(n); db.exec(sql); }
     db.exec('ANALYZE; PRAGMA user_version=2; VACUUM;');

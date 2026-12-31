@@ -506,6 +506,57 @@ function idsWhereStored(name, field, value) {
   return new Set(rows.map(r => r.id));
 }
 
+// Per-table ?q= candidates for tables outside the global place
+// search index (plain259): SQLite instr scan over the stored
+// search columns instead of loading/scoring the whole table in JS
+// (primary_schools q=তালশহর was ~1.9s full-load, ~45ms here).
+// geo_fold is the caller's Bengali folding (norm+foldBn), so
+// folded variants (পুথাই -> পূথাই, ward no. 51 -> ward51) are
+// candidates too; JS scoring still decides the real matches.
+// post_offices.postcode is derived via postcode_id, so it joins.
+let foldRegistered=false;
+function searchIds(name, cols, term, ft, foldFn) {
+  const stored = new Set(schema(name).map(c => c.name));
+  const use = cols.filter(c => stored.has(c));
+  const cond = [], args = [];
+  const addCol = expr => {
+    cond.push(`instr(lower(coalesce(cast(${expr} as text),'')),?)>0`);
+    args.push(term);
+    if (ft) {
+      if (!foldRegistered) { open().function('geo_fold', foldFn); foldRegistered = true; }
+      cond.push(`instr(geo_fold(coalesce(cast(${expr} as text),'')),?)>0`);
+      args.push(ft);
+    }
+  };
+  for (const c of use) addCol(`x.${q(c)}`);
+  let join = '';
+  if (cols.includes('postcode') && !stored.has('postcode') && stored.has('postcode_id')) {
+    join = ' LEFT JOIN postcodes p ON p.id=x.postcode_id';
+    addCol('p.postcode');
+  }
+  if (!cond.length) return new Set();
+  // Precomputed folded haystack (plain259): instr on the blob
+  // instead of geo_fold() per row/column. The geo_fold conditions
+  // above stay as the fallback for a DB built before _search_fold.
+  const hasFold = ft && open().prepare(
+    "SELECT 1 FROM sqlite_master WHERE type='table' AND name='_search_fold'").get();
+  const sql = hasFold
+    ? `SELECT x.id FROM ${q(name)} x${join} WHERE ${cond.filter((_, i) => i % 2 === 0).join(' OR ')}
+       UNION SELECT row_id id FROM _search_fold
+       WHERE table_name=? AND instr(fjoined,?)>0`
+    : `SELECT x.id FROM ${q(name)} x${join} WHERE ${cond.join(' OR ')}`;
+  const exactArgs = args.filter((_, i) => i % 2 === 0);
+  const rows = hasFold
+    ? open().prepare(sql).all(...exactArgs, name, ft)
+    : open().prepare(sql).all(...args);
+  return new Set(rows.map(r => r.id));
+}
+function distinctValues(name, field) {
+  if (!schema(name).some(c => c.name === field)) return [];
+  return stmt(`SELECT DISTINCT ${q(field)} v FROM ${q(name)} WHERE ${q(field)} IS NOT NULL`)
+    .all().map(r => r.v);
+}
+
 function stats() {
   let singletonBytes = 0;
   for (const v of singletons.values()) {
@@ -538,6 +589,6 @@ module.exports = {
   load, loadRows, rowById, firstRows, scanHeaders, peek, hasColumn, singleton, stats,
   totalsFor, aggregatePop, aggregateSums, relatedCounts, relatedFirst,
   sortOrderIds, analysisPayload, analysisPage, commonNames, allIds, lightRows, lightRowsByIds, populationRank,
-  idsMatching, maxIdBy, groupTop, parentLinkCounts, rangeIds, rowsSlice, sortedIds, sortedIdsPage, idsWhereStored,
+  idsMatching, maxIdBy, groupTop, parentLinkCounts, rangeIds, rowsSlice, sortedIds, sortedIdsPage, idsWhereStored, searchIds, distinctValues,
   get COUNTS() { return counts(); },
 };

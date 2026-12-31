@@ -142,14 +142,24 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // smallest admin first — village, city/municipality area, union,
 // thana, municipality, city corporation, upazila, district,
 // division — then tourist places (দর্শনীয় স্থান), then natural
-// places and mouzas, and other lists (school, bank, fire station,
-// hospital…) last. Service rows
+// places, mass graves, hatbazars, mouzas, postcodes and transport
+// places last (global search is place-only, plain259). Transport rows
 // also score +2 so an exact bank branch never beats a same-name
 // place; a generic query naming that table (ব্যাংক/ফায়ার স্টেশন…)
-// still boosts it by 3 instead. (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…: thana names only *contain* থানা (score 2)
+// still boosts it by 3 instead. (থানা/নদী/হাওর…: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
 const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
+// Global search is place-only (Jumman, 2026-12-31, plain259):
+// /search, /api/search and the home search box search places only —
+// admin (mouzas included), nature, tourist places, mass graves,
+// hatbazars and transport places: 28 tables, 195,441 rows. The
+// other 14 lists (school, hospital, bank, post office, fire
+// station, university, GI, EPZ, gas, power, cantonment, weather…:
+// 164,052 rows) stay in the site/API/tables/details and keep their
+// own per-table ?q= search; they are only out of global search, so
+// the RAM search index and generic-query floods shrink with them.
+const PLACE_TABLES=new Set(['divisions','districts','upazilas','unions','villages','mouzas','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','rivers','haors','bils','islands','chars','hills','waterfalls','forests','tourist-places','mass-graves','hatbazars','railway-stations','airports','ports','bus-terminals']);
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -405,7 +415,7 @@ function searchSingle(term,ft){
  const scored=[];
  if(cand===null){ // fallback: original full scan
    for(const [table,cfg] of Object.entries(TABLES)){
-     if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+     if(!PLACE_TABLES.has(table))continue;
      for(const row of load(cfg.file)){
        const s=score(row,term,ft,table);
        if(s!==null)scored.push({s,table,row,len:nameLen(row)});
@@ -416,6 +426,7 @@ function searchSingle(term,ft){
  const idx=_searchIndex,byTable=new Map();
  for(const i of cand){
    const table=idx.tables[idx.tableIdx[i]];
+   if(!PLACE_TABLES.has(table))continue;
    if(!byTable.has(table))byTable.set(table,[]);
    byTable.get(table).push(idx.ids[i]);
  }
@@ -434,6 +445,7 @@ function searchSingle(term,ft){
  }
  for(const i of cand){
    const table=idx.tables[idx.tableIdx[i]];
+   if(!PLACE_TABLES.has(table))continue;
    const row=rowByTable.get(table).get(idx.ids[i]);
    if(!row)continue; // stale index id; regeneration is the fix
    const s=score(row,term,ft,table);
@@ -441,14 +453,39 @@ function searchSingle(term,ft){
  }
  return scored;
 }
-function candidateIdSet(table,term,ft){
+function candidateIdSetCompute(table,term,ft){
  // For single-table ?q= filters: ids that can match, or null = scan all.
  if(term.includes('\n'))return null;
  const cand=indexCandidates(term,ft);if(cand===null)return null;
  const idx=_searchIndex,ti=idx.tables.indexOf(table);
- if(ti===-1)return null;
+ if(ti===-1){
+   // Table outside the global place index (plain259): its own
+   // per-table search still works, via a SQLite instr scan over
+   // its stored search columns + category-label expansion
+   // (সরকারি -> type=government), never a whole-table JS load.
+   const file=TABLES[table].file;
+   const set=dataStore.searchIds(file,SEARCH_FIELDS,term,ft,v=>foldBn(norm(v)));
+   for(const f of CATEGORY_FIELDS)
+     for(const v of dataStore.distinctValues(file,f)){
+       const vals=categoryVals({[f]:v},f);
+       if(vals.split('\n').includes(term)
+         ||(ft&&vals.split('\n').map(foldBn).includes(ft)))
+         for(const id of dataStore.idsWhereStored(file,f,String(v))||[])set.add(id);
+     }
+   return set;
+ }
  const set=new Set();
  for(const i of cand)if(idx.tableIdx[i]===ti)set.add(idx.ids[i]);
+ return set;
+}
+const candidateMemo=new Map();
+function candidateIdSet(table,term,ft){
+ const key=table+'\0'+term+'\0'+(ft||'');
+ const hit=candidateMemo.get(key);
+ if(hit){candidateMemo.delete(key);candidateMemo.set(key,hit);return hit;}
+ const set=candidateIdSetCompute(table,term,ft);
+ if(set){candidateMemo.set(key,set);
+   while(candidateMemo.size>128)candidateMemo.delete(candidateMemo.keys().next().value);}
  return set;
 }
 
@@ -633,7 +670,7 @@ function genericAllowedIds(table,tokens,tokenCand){
 }
 function searchMulti(tokens){
   const byTable=new Map();const injected=new Set();
-  const add=(table,id)=>{if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
+  const add=(table,id)=>{if(!PLACE_TABLES.has(table))return;if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
   let indexOk=true;const tokenCand=[];
   for(const token of tokens){
     const cand=indexCandidates(token,foldTerm(token));
@@ -651,7 +688,7 @@ function searchMulti(tokens){
     for(let i=0;i+1<tokens.length;i++){
       const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
     }
-    for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
+    for(const g of genericTables)if(PLACE_TABLES.has(g)&&!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
   }
   for(const g of injected)if(!byTable.has(g))byTable.set(g,new Set());
   const scored=[];
@@ -661,7 +698,7 @@ function searchMulti(tokens){
   };
   if(!indexOk){ // index missing/corrupt: full scan, same semantics
     for(const [table,cfg] of Object.entries(TABLES)){
-      if(/-(divisions|districts|upazilas)$/.test(table)||table==='port-rivers')continue;
+      if(!PLACE_TABLES.has(table))continue;
       for(const row of load(cfg.file))consider(table,row);
     }
     return scored;
@@ -698,7 +735,8 @@ function searchAllCompute(term,ft){
   // most river/post-office/waterfall names do not contain the generic
   // word, so substring search alone hid them — then other tables'
   // normal matches. Villages (90,049) keep boost-only behaviour.
-  const generic=GENERIC_TABLE[foldBn(term)];
+  const genericWord=GENERIC_TABLE[foldBn(term)];
+  const generic=PLACE_TABLES.has(genericWord)?genericWord:null;
   // Short-query guard (plain250, mirrors page.js): 1-2 character
   // non-digit terms match a third of the database; generic table
   // words (চর, বিল) and digit codes still search normally.
@@ -1819,5 +1857,6 @@ module.exports=async(req,res)=>{
 module.exports._load=load;
 module.exports._TABLES=TABLES;
 module.exports._searchEntry=searchEntry;
+module.exports._PLACE_TABLES=PLACE_TABLES;
 module.exports._foldBn=foldBn;
 module.exports._sortRows=sortRows;

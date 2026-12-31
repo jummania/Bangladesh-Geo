@@ -114,4 +114,4 @@ or cPanel LiteSpeed plugin → Purge All.
   requests can queue. Cache fill makes this rare.
 - The account's other sites share the same 1.5GB. If PMem faults
   appear, check Passenger is running one instance first;
-  the search index (~70MB RSS once loaded) is the largest item.
+  the place-only search index (~28MB RSS once loaded, plain259) is the largest item.

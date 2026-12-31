@@ -2007,11 +2007,12 @@ const TR=(name)=>`<!--table-region-start:${name||'main'}--><div class="table-reg
 // a single ?q= filters EVERY table on the page, not just the first.
 // The box sits outside every table region, so a JS-on fragment swap of
 // one table never removes or resets it.
-function pageSearchHtml(action,hidden,term,placeholder){
- return `<div class="page-search-section" id="page-search"><h3 class="page-search-title">${L('সব টেবিলে খুঁজুন','Search all tables')}</h3>`
+function pageSearchHtml(action,hidden,term,placeholder,placeOnly){
+ const title=placeOnly?L('স্থান খুঁজুন','Search places'):L('সব টেবিলে খুঁজুন','Search all tables');
+ return `<div class="page-search-section" id="page-search"><h3 class="page-search-title">${title}</h3>`
   +`<form class="list-filter" method="get" action="${esc(action)}#page-search">`
   +Object.entries(hidden||{}).map(([k,v])=>`<input type="hidden" name="${esc(k)}" value="${esc(v)}">`).join('')
-  +`<input type="search" name="q" value="${esc(term||'')}" placeholder="${esc(placeholder)}" aria-label="${L('সব টেবিলে খুঁজুন','Search all tables')}">`
+  +`<input type="search" name="q" value="${esc(term||'')}" placeholder="${esc(placeholder)}" aria-label="${title}">`
   +`<button type="submit">${L('খুঁজুন','Search')}</button></form></div>`;
 }
 // Bengali spelling-variant folding for search (Jumman, 2026-12-27):
@@ -2063,14 +2064,24 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // smallest admin first — village, city/municipality area, union,
 // thana, municipality, city corporation, upazila, district,
 // division — then tourist places (দর্শনীয় স্থান), then natural
-// places and mouzas, and other lists (school, bank, fire station,
-// hospital…) last. Service rows
+// places, mass graves, hatbazars, mouzas, postcodes and transport
+// places last (global search is place-only, plain259). Transport rows
 // also score +2 so an exact bank branch never beats a same-name
 // place; a generic query naming that table (ব্যাংক/ফায়ার স্টেশন…)
-// still boosts it by 3 instead. (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…: thana names only *contain* থানা (score 2)
+// still boosts it by 3 instead. (থানা/নদী/হাওর…: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
 const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
+// Global search is place-only (Jumman, 2026-12-31, plain259):
+// /search, /api/search and the home search box search places only —
+// admin (mouzas included), nature, tourist places, mass graves,
+// hatbazars and transport places: 28 tables, 195,441 rows. The
+// other 14 lists (school, hospital, bank, post office, fire
+// station, university, GI, EPZ, gas, power, cantonment, weather…:
+// 164,052 rows) stay in the site/API/tables/details and keep their
+// own per-table ?q= search; they are only out of global search, so
+// the RAM search index and generic-query floods shrink with them.
+const PLACE_TABLES=new Set(['divisions','districts','upazilas','unions','villages','mouzas','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','rivers','haors','bils','islands','chars','hills','waterfalls','forests','tourist-places','mass-graves','hatbazars','railway-stations','airports','ports','bus-terminals']);
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -2366,13 +2377,38 @@ function indexCandidates(term,ft){
  }
  return [...found].sort((a,b)=>a-b);
 }
-function candidateIdSet(table,term,ft){
+function candidateIdSetCompute(table,term,ft){
  if(!table||term.includes('\n'))return null;
  const cand=indexCandidates(term,ft);if(cand===null)return null;
  const idx=_searchIndex,ti=idx.tables.indexOf(table);
- if(ti===-1)return null;
+ if(ti===-1){
+   // Table outside the global place index (plain259): its own
+   // per-table search still works, via a SQLite instr scan over
+   // its stored search columns + category-label expansion
+   // (সরকারি -> type=government), never a whole-table JS load.
+   const file=TABLES[table].file;
+   const set=dataStore.searchIds(file,SEARCH_FIELDS,term,ft,v=>foldBn(normName(v)));
+   for(const f of CATEGORY_FIELDS)
+     for(const v of dataStore.distinctValues(file,f)){
+       const vals=categoryVals({[f]:v},f);
+       if(vals.split('\n').includes(term)
+         ||(ft&&vals.split('\n').map(foldBn).includes(ft)))
+         for(const id of dataStore.idsWhereStored(file,f,String(v))||[])set.add(id);
+     }
+   return set;
+ }
  const set=new Set();
  for(const i of cand)if(idx.tableIdx[i]===ti)set.add(idx.ids[i]);
+ return set;
+}
+const candidateMemo=new Map();
+function candidateIdSet(table,term,ft){
+ const key=table+'\0'+term+'\0'+(ft||'');
+ const hit=candidateMemo.get(key);
+ if(hit){candidateMemo.delete(key);candidateMemo.set(key,hit);return hit;}
+ const set=candidateIdSetCompute(table,term,ft);
+ if(set){candidateMemo.set(key,set);
+   while(candidateMemo.size>128)candidateMemo.delete(candidateMemo.keys().next().value);}
  return set;
 }
 function scoreEntry(entry,nt,ft,table){
@@ -2520,12 +2556,15 @@ function searchSinglePage(nt,ft){
     if(best!==null)scored.push({s:best,table,row,len:nameLenOf(row)});
   };
   if(cand===null){
-    for(const [table,cfg] of Object.entries(TABLES))
+    for(const [table,cfg] of Object.entries(TABLES)){
+      if(!PLACE_TABLES.has(table))continue;
       for(const row of load(cfg.file))consider(table,row);
+    }
   }else{
     const idx=_searchIndex,byTable=new Map();
     for(const i of cand){
       const table=idx.tables[idx.tableIdx[i]];
+      if(!PLACE_TABLES.has(table))continue;
       if(!byTable.has(table))byTable.set(table,[]);
       byTable.get(table).push(idx.ids[i]);
     }
@@ -2547,6 +2586,7 @@ function searchSinglePage(nt,ft){
     }
     for(const i of cand){
       const table=idx.tables[idx.tableIdx[i]];
+      if(!PLACE_TABLES.has(table))continue;
       const row=rowByTable.get(table).get(idx.ids[i]);
       if(row)consider(table,row);
     }
@@ -2607,7 +2647,7 @@ function genericAllowedIds(table,tokens,tokenCand){
 }
 function searchMultiPage(tokens){
   const byTable=new Map();const injected=new Set();
-  const add=(table,id)=>{if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
+  const add=(table,id)=>{if(!PLACE_TABLES.has(table))return;if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
   let indexOk=true;const tokenCand=[];
   for(const token of tokens){
     const cand=indexCandidates(token,foldTerm(token));
@@ -2625,7 +2665,7 @@ function searchMultiPage(tokens){
     for(let i=0;i+1<tokens.length;i++){
       const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
     }
-    for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
+    for(const g of genericTables)if(PLACE_TABLES.has(g)&&!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
   }
   for(const g of injected)if(!byTable.has(g))byTable.set(g,new Set());
   const scored=[];
@@ -2634,8 +2674,10 @@ function searchMultiPage(tokens){
     if(sc!==null)scored.push({s:sc,table,row,len:nameLenOf(row)});
   };
   if(!indexOk){
-    for(const [table,cfg] of Object.entries(TABLES))
+    for(const [table,cfg] of Object.entries(TABLES)){
+      if(!PLACE_TABLES.has(table))continue;
       for(const row of load(cfg.file))consider(table,row);
+    }
     return scored;
   }
   for(const [table,idSet] of byTable){
@@ -2663,7 +2705,8 @@ function searchMultiPage(tokens){
   return scored;
 }
 function searchAllPageCompute(nt,ft){
-  const generic=GENERIC_TABLE[foldBn(nt)];
+  const genericWord=GENERIC_TABLE[foldBn(nt)];
+  const generic=PLACE_TABLES.has(genericWord)?genericWord:null;
   // Short-query guard (plain250): 1-2 character non-digit terms
   // (q=a, q=ab) match a third of the database; generic table words
   // (চর, বিল) and digit codes (51, 1000) still search normally.
@@ -2749,10 +2792,18 @@ function canonSlug(s){
 }
 
 
-// Related lists on a detail page: EVERY related section renders its
-// full table inline, JS on/off identical (Jumman, 2026-12-30:
-// link-based sections are for /analysis only, nowhere else — no
-// placeholder + 'তালিকা দেখুন' link sections here). Counts for the
+// Related lists on a detail page (Jumman, 2026-12-31, plain259):
+// only the direct child level renders its full table inline
+// (division -> districts, district -> upazilas + city corporations,
+// upazila -> unions + thanas + municipalities + special units,
+// union -> villages + mouzas, city corporation -> city areas +
+// thanas + mouzas, municipality -> municipality areas + mouzas,
+// mouza -> villages + city/municipality areas, special unit ->
+// villages, postcode -> post offices, river -> distributaries).
+// Every other related category is ONE link table: name, count and
+// a 'সম্পূর্ণ তালিকা দেখুন' link to the filtered list — a division
+// page no longer inlines 41 tables. Detail facts above stay exact.
+// JS on/off identical. Counts for the
 // detail facts come from precomputed SQLite related counts
 // (scripts/build-related-counts.js; regenerate after data changes);
 // ?q= search-filtered detail and a missing counts file count from
@@ -2781,6 +2832,40 @@ function relatedTablesFor(table){
  if(ch)relTables=[ch[0],...relTables.filter(t=>t!==ch[0])];
  if(table==='rivers')relTables=['rivers','ports'];
  return {fk,ch,relTables};
+}
+const INLINE_CHILDREN={divisions:['districts'],
+ districts:['upazilas','city-corporations'],
+ upazilas:['unions','thanas','municipalities','special-units'],
+ unions:['villages','mouzas'],
+ 'city-corporations':['city-areas','thanas','mouzas'],
+ municipalities:['municipality-areas','mouzas'],
+ mouzas:['villages','city-areas','municipality-areas'],
+ 'special-units':['villages'],postcodes:['post-offices'],rivers:['rivers']};
+const isInlineChild=(table,t)=>(INLINE_CHILDREN[table]||[]).includes(t);
+// One link table for every non-inline related category: name |
+// count (সম্পূর্ণ তালিকা দেখুন). The link is the filtered list
+// itself, so its total equals the count shown (junction relations
+// included: river -> ports via river_ids). Row ids keep the old
+// #table-<region> anchors the detail-facts counts link to.
+function relatedLinkTableHtml(table,row,entries,q){
+ const {fk,ch}=relatedTablesFor(table);
+ const rows=entries.map(([t,count])=>{
+   const region=relatedRegion(ch,t);
+   const params=new URLSearchParams();
+   if(table==='rivers'&&t==='ports')params.set('river_ids',row.id);
+   else if(fk)params.set(fk,row.id);
+   if(q&&q.q)params.set('q',q.q);
+   if(isEn())params.set('lang','en');
+   const name=isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn;
+   const countTxt=isEn()?bnNum(count):bnNum(count)+'টি';
+   return `<tr id="table-${region}"><td>${esc(name)}</td>`
+     +`<td class="num">${countTxt} (<a href="/${t}?${params.toString()}">${L('সম্পূর্ণ তালিকা দেখুন','View full list')}</a>)</td></tr>`;
+ }).join('');
+ return TR('related-links')
+  +`<h3 class="section-title">${L('সম্পর্কিত তালিকা','Related lists')}</h3>`
+  +'<div class="table-wrap" tabindex="0"><table class="data-table related-links-table"><thead><tr>'
+  +`<th>${L('তালিকা','List')}</th><th>${L('সংখ্যা','Count')}</th>`
+  +`</tr></thead><tbody>${rows}</tbody></table></div>`+TRE;
 }
 const relatedRegion=(ch,t)=>ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
 const relatedParamNames=(ch,t)=>ch&&t===ch[0]?['page','sort','order']
@@ -3194,9 +3279,9 @@ module.exports=async(req,res)=>{
   }else if(parts[0]==='search'&&parts.length===1){
     const term=(q.q||'').trim();
     let body=`<section class="seo-prerender" id="results"><h2>${L('খোঁজা হয়েছে','Results for')}${term?' “'+esc(term)+'”':''}</h2>`
-      +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('সব টেবিলে খুঁজুন…','Search all tables…'));
+      +pageSearchHtml('/search',{...(isEn()?{lang:'en'}:{})},term,L('স্থান খুঁজুন…','Search places…'),true);
     if(!term){
-      body+=`<p>${L('খুঁজতে উপরে গ্রাম, নদী, ভ্রমণের জায়গা বা পোস্ট অফিসের নাম লিখুন।','Type a village, river, tourist place or post office name above to search.')}</p>`;
+      body+=`<p>${L('খুঁজতে উপরে গ্রাম, নদী, ভ্রমণের জায়গা বা হাটবাজারের নাম লিখুন।','Type a village, river, tourist place or hatbazar name above to search.')}</p>`;
     }
     if(term){
       const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase();
@@ -3248,8 +3333,8 @@ module.exports=async(req,res)=>{
     }
     body+=`<p>${apiLink('search',{...(term?{q:term}:{}),...(q.perPage?{perPage:q.perPage}:{})})}</p></section>`;
     out=render({title:L(`খুঁজুন: ${term} — Bangladesh Geo`,`Search: ${term} — Bangladesh Geo`),
-      description:L(`বাংলাদেশের গ্রাম, নদী, ভ্রমণের জায়গা, পোস্ট অফিস, বিশ্ববিদ্যালয়সহ সব তালিকায় খুঁজুন।`,
-        `Search all Bangladesh Geo lists: villages, rivers, tourist places, post offices, universities and more.`),
+      description:L(`বাংলাদেশের স্থান খুঁজুন: গ্রাম, মৌজা, ইউনিয়ন, থানা, উপজেলা, নদী, হাওর, ভ্রমণের জায়গা, হাটবাজার ও স্টেশন।`,
+        `Search places in Bangladesh: villages, mouzas, unions, thanas, upazilas, rivers, haors, tourist places, hatbazars and stations.`),
       canonical:SITE+'/search',noindex:true,tab:null},body);
   }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
@@ -3517,9 +3602,15 @@ module.exports=async(req,res)=>{
       // the plain ?page=&sort= names, tourist its touristPage/tsort.
       const detailParams=detailParamsFor(table,q,relData.map(([t])=>t));
       let shownRelated=0;
+      const linkEntries=[];
       relData.forEach(([t,rows0,count])=>{
-        // Every related section inline as a full table (Jumman,
-        // 2026-12-30) — link sections belong to /analysis only.
+        if(!isInlineChild(table,t)){
+          // Link-table row; with ?q= the count is the filtered
+          // count and the link carries the same q, so they match.
+          const n=q.q?qFilter(rows0||relatedRowsFor(table,row,t),q.q,t).length:count;
+          if(n>0){linkEntries.push([t,n]);shownRelated++;}
+          return;
+        }
         const section=relatedSectionHtml(table,row,t,
           rows0,q,detailParams,counts?count:null);
         // Search-filtered empty related lists are hidden, not shown
@@ -3529,6 +3620,7 @@ module.exports=async(req,res)=>{
         relatedHtml+=section.html;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,section.rows,section.total,listSentence(t,section.total,row).replace(/:$/,''),section.pg));
       });
+      if(linkEntries.length)relatedHtml+=relatedLinkTableHtml(table,row,linkEntries,q);
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2 class="detail-title">${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
