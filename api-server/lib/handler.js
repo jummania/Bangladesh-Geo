@@ -141,14 +141,15 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // Search order (Jumman, 2026-12-31): place names are the main focus,
 // smallest admin first — village, city/municipality area, union,
 // thana, municipality, city corporation, upazila, district,
-// division — then natural/tourist places and mouzas, and service/institution
-// lists (bank, fire station, hospital, school…) last. Service rows
+// division — then tourist places (দর্শনীয় স্থান), then natural
+// places and mouzas, and other lists (school, bank, fire station,
+// hospital…) last. Service rows
 // also score +2 so an exact bank branch never beats a same-name
 // place; a generic query naming that table (ব্যাংক/ফায়ার স্টেশন…)
 // still boosts it by 3 instead. (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
-const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,rivers:11,haors:12,bils:13,islands:14,chars:15,hills:16,waterfalls:17,forests:18,'tourist-places':19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
+const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
