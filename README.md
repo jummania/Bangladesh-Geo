@@ -1,6 +1,6 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for Bangladesh: 42 main tables (359,493 rows) + 37 junction tables — administration, nature, transport, education, health, places, services and economy.
+Open dataset, REST API and website for Bangladesh: 42 main tables (359,492 rows) + 37 junction tables — administration, nature, transport, education, health, places, services and economy.
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
@@ -107,7 +107,7 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `export_processing_zones` | রপ্তানি প্রক্রিয়াকরণ অঞ্চল | 14 |
 | `gas_fields` | গ্যাসক্ষেত্র | 29 |
 | `bank_branches` | ব্যাংক শাখা | 11,533 |
-| `hatbazars` | হাটবাজার | 8,500 |
+| `hatbazars` | হাটবাজার | 8,499 |
 | `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
 
 Many-to-many relations: 37 junction tables (e.g. `river_districts`, `haor_upazilas`) in the same folders.
@@ -179,7 +179,7 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/river-districts?river_id=` | Junctions: `<entity>-divisions/districts/upazilas`, `port-rivers` |
 | `GET /api/analysis` | Division/district comparison (UI: `/analysis`) |
 | `GET /api/<table>/<id>` | One row |
-| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,441 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
+| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,440 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
 
 Parent filters resolve through the chain (e.g. `/api/villages?district_id=`); same on UI URLs. `type`/`status` filters accept code, Bengali or English label, exact match only. Numeric ranges: `min_<field>`/`max_<field>` (e.g. `min_population`, `min_length_km`); inapplicable/inverted → `400`.
 

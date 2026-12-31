@@ -563,7 +563,7 @@ const SOURCES={
  'weather-stations':'তথ্যসূত্র: বাংলাদেশ আবহাওয়া অধিদপ্তর (BMD), Changing Climate of Bangladesh (২০২৪) সারণি ১.১ (৩৫টি) ও BMD দৈনিক পূর্বাভাসের আরও ১৬টি — মোট ৫১টি পর্যবেক্ষণ কেন্দ্র, অক্ষাংশ-দ্রাঘিমাংশ ও প্রতিষ্ঠার বছরসহ।',
  'health-facilities':'তথ্যসূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry — ৩৯,৪৫৮টি স্বাস্থ্য প্রতিষ্ঠান; parent সবচেয়ে ছোট মিলানো স্তর (ইউনিয়ন/থানা/পৌরসভা/উপজেলা/জেলা); ৩৪টি বড় প্রতিষ্ঠানের parent সহায়ক উইকিপিডিয়া/medic.bd ঠিকানা দিয়ে যাচাই করা, email/mobile প্রকাশ করা হয়নি।',
  universities:'বিশেষ দ্রষ্টব্য: UGC-র তালিকা অনুযায়ী সরকারি ৬১, বেসরকারি ১১৬, আন্তর্জাতিক ৩, সিবিএইচই ১ — মোট ১৮১টি; EIIN BANBEIS শিক্ষা প্রতিষ্ঠানের তালিকা ২০২৪ থেকে (১৫৫টির, বাকি ২৬টি ওই তালিকায় নেই)।',
- hatbazars:'তথ্যসূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ করা ৪,২৩০টি, OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) থেকে মিলিয়ে পাওয়া আরও ১,৬১৯টি হাটবাজার ও মোট ১,৮৬২টির অক্ষাংশ-দ্রাঘিমাংশ (এর মধ্যে সরকারি তালিকার ৩২৬টির coordinate OSM-এর সঙ্গে নাম ও এলাকা মিলিয়ে নেওয়া), আর SocialBangla-র হাট-বাজার তালিকা (socialbangla.com/hat-bazar; মূল তথ্য উপজেলা তথ্য বাতায়ন ও সদস্যদের দেওয়া) থেকে বানান-variant মিলিয়ে পাওয়া আরও ২,৭৮৮টি (সম্ভাব্য duplicate ১২০টি যোগ না করে মিলিয়ে নেওয়া, যার ৯৫টির বাংলা নাম বসানো হয়েছে)। পরে duplicate যাচাইয়ে ১৪৮টি বাদ দিয়ে আমাদের কাছে তালিকাভুক্ত মোট ৮,৫০০টি হাটবাজার (সরকারি ৪,১৯২ + OpenStreetMap ১,৫২৬ + SocialBangla ২,৭৭১ + ভ্রমণের জায়গা তালিকা থেকে ১১) — সরকারি হিসাব অনুযায়ী সারাদেশে প্রায় ১০,২৬৫টি (২০২২–২৩), তাই এই তালিকা সম্পূর্ণ নয়। OSM-এর shopping mall/plaza/complex ও নামহীন marketplace নেওয়া হয়নি; যেগুলো সরকারি তালিকার কোনোটির সঙ্গে মিলতে পারে সেগুলোও আলাদা করে যোগ করা হয়নি। কর্তৃপক্ষ/তথ্য কর্মকর্তার ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।',
+ hatbazars:'তথ্যসূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ করা ৪,২৩০টি, OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) থেকে মিলিয়ে পাওয়া আরও ১,৬১৯টি হাটবাজার ও মোট ১,৮৬২টির অক্ষাংশ-দ্রাঘিমাংশ (এর মধ্যে সরকারি তালিকার ৩২৬টির coordinate OSM-এর সঙ্গে নাম ও এলাকা মিলিয়ে নেওয়া), আর SocialBangla-র হাট-বাজার তালিকা (socialbangla.com/hat-bazar; মূল তথ্য উপজেলা তথ্য বাতায়ন ও সদস্যদের দেওয়া) থেকে বানান-variant মিলিয়ে পাওয়া আরও ২,৭৮৮টি (সম্ভাব্য duplicate ১২০টি যোগ না করে মিলিয়ে নেওয়া, যার ৯৫টির বাংলা নাম বসানো হয়েছে)। পরে duplicate যাচাইয়ে ১৪৮টি বাদ দিয়ে আমাদের কাছে তালিকাভুক্ত মোট ৮,৪৯৯টি হাটবাজার (সরকারি ৪,১৯১ + OpenStreetMap ১,৫২৬ + SocialBangla ২,৭৭১ + ভ্রমণের জায়গা তালিকা থেকে ১১) — সরকারি হিসাব অনুযায়ী সারাদেশে প্রায় ১০,২৬৫টি (২০২২–২৩), তাই এই তালিকা সম্পূর্ণ নয়। OSM-এর shopping mall/plaza/complex ও নামহীন marketplace নেওয়া হয়নি; যেগুলো সরকারি তালিকার কোনোটির সঙ্গে মিলতে পারে সেগুলোও আলাদা করে যোগ করা হয়নি। কর্তৃপক্ষ/তথ্য কর্মকর্তার ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।',
  'fire-stations':'তথ্যসূত্র: ফায়ার সার্ভিস ও সিভিল ডিফেন্স অধিদপ্তরের অফিসিয়াল ওয়েবসাইটে (fireservice.gov.bd) প্রকাশিত ‘বাংলাদেশের সকল ফায়ার স্টেশন/অফিসের যোগাযোগ নম্বর’ তালিকা — ৮ বিভাগের PDF (সর্বশেষ হালনাগাদ ৭ অক্টোবর ২০২৬)। পরিচালক/উপপরিচালকসহ অফিসের row বাদ দিয়ে শুধু ফায়ার স্টেশন নেওয়া হয়েছে — আমাদের কাছে তালিকাভুক্ত মোট ৫৪৩টি। ঢাকার কল্যাণপুর স্টেশন মূল তালিকায় দুবার ছিল একবার রাখা হয়েছে; চট্টগ্রাম জোন-৩-এর কাপ্তাই row-টি রাঙ্গামাটির কাপ্তাই স্টেশনেরই পুনরাবৃত্তি বাদ দেওয়া হয়েছে। বরিশাল বিভাগের PDF-এ পটুয়াখালী জেলার শিরোনাম ভুল করে আবার ‘পিরোজপুর জেলা’ লেখা — স্টেশনগুলো পটুয়াখালী জেলাতেই রাখা হয়েছে। ফোন নম্বর সংরক্ষণ করা হয় না। সবচেয়ে ছোট parent শুধু যেখানে স্টেশনের নামের সঙ্গে এলাকার নাম মিলেছে, নইলে জেলা parent।',
  'bus-terminals':'তথ্যসূত্র: AllOfBD (allofbd.com/bus) বেসরকারি বাস ডিরেক্টরির ‘Bus Terminals’ তালিকা — আমাদের কাছে তালিকাভুক্ত ৮৬টি। এটি সরকারি তালিকা নয়; মূল সাইটের প্রতিটি detail পেজে ‘Unverified’ লেখা আছে, তাই নাম/ঠিকানা/অবস্থান মূল তালিকা থেকে হুবহু নেওয়া হলেও যাচাই সীমিত — কিছু row প্রকৃত টার্মিনাল না হয়ে হাইওয়ে হাব/কাউন্টার এলাকা (যেমন যাত্রাবাড়ী, আব্দুল্লাহপুর, দামপাড়া)। সব জেলার সব বাস টার্মিনাল এতে নেই, সম্পূর্ণ জাতীয় তালিকা দাবি করা হয়নি। অক্ষাংশ-দ্রাঘিমাংশ মূল সাইটের মানচিত্র pin থেকে, আনুমানিক। বাংলা ঠিকানা মূল সাইটে মাত্র ৮টির আছে, বাকিগুলো ফাঁকা। সবচেয়ে ছোট parent শুধু যেখানে টার্মিনালের নাম/ঠিকানার সঙ্গে এলাকার নাম মিলেছে, নইলে জেলা parent। ধরন নামের শব্দ থেকে (কেন্দ্রীয়/আন্তঃজেলা/পর্যটন/আন্তর্জাতিক), শব্দ না থাকলে ফাঁকা।',
  rivers:'বিশেষ দ্রষ্টব্য: এই তালিকা সরকারি "বাংলাদেশের নদ-নদীর তালিকা" (১লা বৈশাখ ১৪৩২) অনুযায়ী — পানি সম্পদ মন্ত্রণালয়, নৌপরিবহন মন্ত্রণালয়, বাংলাদেশ পানি উন্নয়ন বোর্ড ও জাতীয় নদী রক্ষা কমিশনের যৌথ তালিকা, মোট ১,৪১৫টি নদী।',
@@ -597,7 +597,7 @@ const SOURCES_EN={
  'weather-stations':'Source: Bangladesh Meteorological Department (BMD), Changing Climate of Bangladesh (2024), Table 1.1 (35 observatories) plus 16 daily-reporting stations from the BMD forecast table — 51 total; coordinates from BAMIS where listed.',
  'health-facilities':'Source: Directorate General of Health Services (DGHS) Facility Registry — 39,458 health facilities; smallest matched parent (union/thana/municipality/upazila/district); parent of 34 major facilities verified from supporting Wikipedia/medic.bd addresses; email/mobile not published.',
  universities:'Note: per UGC list - 61 public, 116 private, 3 international, 1 CBHE - 181 in total; EIIN from BANBEIS list of educational institutions 2024 (155 of them; the other 26 are not in that list).',
- hatbazars:'Source: 4,230 hatbazars collected by script from the hatbazar lists (/pages/hatbazar) on upazila gov.bd portals, plus 1,619 more hatbazars and latitude-longitude for 1,862 rows matched from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) — including coordinates for 326 government-list rows matched by name and area — and 2,788 more from the SocialBangla hat-bazar list (socialbangla.com/hat-bazar; underlying data from upazila information portals and member submissions), matched with spelling-variant folding (120 variant duplicates matched instead of added, filling the Bengali name of 95 rows). After duplicate verification removed 148 rows, 8,500 hatbazars are listed with us (gov.bd 4,192 + OpenStreetMap 1,526 + SocialBangla 2,771 + 11 from our tourist-places list); the government total is about 10,265 (2022-23), so this is not a complete national list. OSM shopping malls/plazas/complexes and unnamed marketplaces were not taken, and OSM entries that may duplicate a government-list row were not added separately. Lease-value year is not stated on the portals; authority/info-officer personal details are not published.',
+ hatbazars:'Source: 4,230 hatbazars collected by script from the hatbazar lists (/pages/hatbazar) on upazila gov.bd portals, plus 1,619 more hatbazars and latitude-longitude for 1,862 rows matched from OpenStreetMap (© OpenStreetMap contributors, ODbL 1.0) — including coordinates for 326 government-list rows matched by name and area — and 2,788 more from the SocialBangla hat-bazar list (socialbangla.com/hat-bazar; underlying data from upazila information portals and member submissions), matched with spelling-variant folding (120 variant duplicates matched instead of added, filling the Bengali name of 95 rows). After duplicate verification removed 148 rows, 8,499 hatbazars are listed with us (gov.bd 4,191 + OpenStreetMap 1,526 + SocialBangla 2,771 + 11 from our tourist-places list); the government total is about 10,265 (2022-23), so this is not a complete national list. OSM shopping malls/plazas/complexes and unnamed marketplaces were not taken, and OSM entries that may duplicate a government-list row were not added separately. Lease-value year is not stated on the portals; authority/info-officer personal details are not published.',
  'fire-stations':'Source: the official ‘Contact numbers of all fire stations/offices in Bangladesh’ list on the Fire Service and Civil Defence Directorate website (fireservice.gov.bd) — 8 division PDFs (last updated 7 October 2026). Office rows (directors and deputies) excluded, fire stations only — 543 listed with us. The Kalyanpur station in Dhaka station appeared twice in the source kept once; the Kaptai row under Chattogram Zone-3 repeats the Kaptai station in Rangamati station removed. In the Barishal division PDF the Patuakhali district heading is wrongly repeated as ‘Pirojpur District’ — those stations are kept under Patuakhali. Phone numbers are not stored. Smallest parent only where the station name matches an area name, otherwise district parent.',
  'bus-terminals':'Source: the ‘Bus Terminals’ list of the AllOfBD (allofbd.com/bus) private bus directory — 86 listed with us. This is not a government list; every detail page on the source site is marked ‘Unverified’, so names, addresses and locations are taken verbatim with limited verification — some rows are highway hubs/counter areas rather than true terminals (e.g. Jatrabari, Abdullahpur, Dampara). Not every bus terminal in every district is included; no complete national list is claimed. Coordinates are from the source site map pins, approximate. Bengali address exists on the source for only 8 rows, blank for the rest. Smallest parent only where the terminal name/address matches an area name, otherwise district parent. Type from the name itself (central/inter-district/tourist/international), blank where the name does not state it.',
  rivers:'Note: this list follows the official "List of Rivers of Bangladesh" (1 Boishakh 1432), jointly prepared by the Ministry of Water Resources, Ministry of Shipping, BWDB and the National River Conservation Commission — 1,415 rivers.',
@@ -2074,7 +2074,7 @@ const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,tha
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
-// hatbazars and transport places: 28 tables, 195,441 rows. The
+// hatbazars and transport places: 28 tables, 195,440 rows. The
 // other 14 lists (school, hospital, bank, post office, fire
 // station, university, GI, EPZ, gas, power, cantonment, weather…:
 // 164,052 rows) stay in the site/API/tables/details and keep their
@@ -2791,17 +2791,19 @@ function canonSlug(s){
 }
 
 
-// Related lists on a detail page (Jumman, 2026-12-31, plain259):
-// only the direct child level renders its full table inline
+// Related lists on a detail page (Jumman, 2026-12-31, plain259;
+// plain260): only the direct child level renders its full table inline
 // (division -> districts, district -> upazilas + city corporations,
 // upazila -> unions + thanas + municipalities + special units,
 // union -> villages + mouzas, city corporation -> city areas +
 // thanas + mouzas, municipality -> municipality areas + mouzas,
 // mouza -> villages + city/municipality areas, special unit ->
 // villages, postcode -> post offices, river -> distributaries).
-// Every other related category is ONE link table: name, count and
-// a 'সম্পূর্ণ তালিকা দেখুন' link to the filtered list — a division
-// page no longer inlines 41 tables. Detail facts above stay exact.
+// Every other related category lives in the detail facts alone:
+// its count there carries a '(সম্পূর্ণ তালিকা দেখুন)' link to the
+// filtered list — no separate related-lists link table (plain260),
+// and a division page no longer inlines 41 tables. Detail facts
+// data itself stays exact; only the link beside each count is new.
 // JS on/off identical. Counts for the
 // detail facts come from precomputed SQLite related counts
 // (scripts/build-related-counts.js; regenerate after data changes);
@@ -2841,30 +2843,18 @@ const INLINE_CHILDREN={divisions:['districts'],
  mouzas:['villages','city-areas','municipality-areas'],
  'special-units':['villages'],postcodes:['post-offices'],rivers:['rivers']};
 const isInlineChild=(table,t)=>(INLINE_CHILDREN[table]||[]).includes(t);
-// One link table for every non-inline related category: name |
-// count (সম্পূর্ণ তালিকা দেখুন). The link is the filtered list
-// itself, so its total equals the count shown (junction relations
-// included: river -> ports via river_ids). Row ids keep the old
-// #table-<region> anchors the detail-facts counts link to.
-function relatedLinkTableHtml(table,row,entries,q){
- const {fk,ch}=relatedTablesFor(table);
- const rows=entries.map(([t,count])=>{
-   const region=relatedRegion(ch,t);
-   const params=new URLSearchParams();
-   if(table==='rivers'&&t==='ports')params.set('river_ids',row.id);
-   else if(fk)params.set(fk,row.id);
-   if(q&&q.q)params.set('q',q.q);
-   if(isEn())params.set('lang','en');
-   const name=isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn;
-   const countTxt=isEn()?bnNum(count):bnNum(count)+'টি';
-   return `<tr id="table-${region}"><td>${esc(name)}</td>`
-     +`<td class="num">${countTxt} (<a href="/${t}?${params.toString()}">${L('সম্পূর্ণ তালিকা দেখুন','View full list')}</a>)</td></tr>`;
- }).join('');
- return TR('related-links')
-  +`<h3 class="section-title">${L('সম্পর্কিত তালিকা','Related lists')}</h3>`
-  +'<div class="table-wrap" tabindex="0"><table class="data-table related-links-table"><thead><tr>'
-  +`<th>${L('তালিকা','List')}</th><th>${L('সংখ্যা','Count')}</th>`
-  +`</tr></thead><tbody>${rows}</tbody></table></div>`+TRE;
+// Filtered-list URL for a related category, used beside its count
+// in the detail facts: count (সম্পূর্ণ তালিকা দেখুন). The link is
+// the filtered list itself, so its total equals the count shown
+// (junction relations included: river -> ports via river_ids).
+function relatedListHref(table,row,t){
+ const {fk}=relatedTablesFor(table);
+ const params=new URLSearchParams();
+ if(table==='rivers'&&t==='ports')params.set('river_ids',row.id);
+ else if(table==='rivers'&&t==='rivers')params.set('parent_river_id',row.id);
+ else if(fk)params.set(fk,row.id);
+ if(isEn())params.set('lang','en');
+ return `/${t}?${params.toString()}`;
 }
 const relatedRegion=(ch,t)=>ch&&t===ch[0]?'child':t==='tourist-places'?'tourist':'rel-'+t;
 const relatedParamNames=(ch,t)=>ch&&t===ch[0]?['page','sort','order']
@@ -3589,25 +3579,25 @@ module.exports=async(req,res)=>{
         }
       }
       for(const [t,,count] of relData){
-        const region=relatedRegion(ch,t);
         extraCounts.push([table==='rivers'&&t==='rivers'?L('শাখা নদীসমূহ','Distributaries')
           :(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn),
-          // Explicit detail path (not bare #anchor): the count must
-          // land on this page's related section even when copied,
-          // middle-clicked, or clicked from a ?q=-filtered detail
-          // where that section is hidden (Jumman, 2026-12-28).
-          `<a href="${detailPath(table,row)}${langQ()}#table-${region}">${isEn()?bnNum(count):bnNum(count)+'টি'}</a>`]);}
+          // Count stays in the facts; beside it the full-list link
+          // to the filtered list, whose total equals this count
+          // (Jumman, 2026-12-31, plain260). No ?q= carried: the
+          // facts count is the unfiltered total.
+          `${isEn()?bnNum(count):bnNum(count)+'টি'} (<a href="${relatedListHref(table,row,t)}">${L('সম্পূর্ণ তালিকা দেখুন','View full list')}</a>)`]);}
       // Each related table paginates/sorts independently; child keeps
       // the plain ?page=&sort= names, tourist its touristPage/tsort.
       const detailParams=detailParamsFor(table,q,relData.map(([t])=>t));
       let shownRelated=0;
-      const linkEntries=[];
       relData.forEach(([t,rows0,count])=>{
         if(!isInlineChild(table,t)){
-          // Link-table row; with ?q= the count is the filtered
-          // count and the link carries the same q, so they match.
+          // No inline section and no link table: the category is
+          // in the detail facts with its full-list link (plain260).
+          // shownRelated still counts a ?q= match so the
+          // nothing-found note stays honest.
           const n=q.q?qFilter(rows0||relatedRowsFor(table,row,t),q.q,t).length:count;
-          if(n>0){linkEntries.push([t,n]);shownRelated++;}
+          if(n>0)shownRelated++;
           return;
         }
         const section=relatedSectionHtml(table,row,t,
@@ -3619,7 +3609,6 @@ module.exports=async(req,res)=>{
         relatedHtml+=section.html;
         if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,section.rows,section.total,listSentence(t,section.total,row).replace(/:$/,''),section.pg));
       });
-      if(linkEntries.length)relatedHtml+=relatedLinkTableHtml(table,row,linkEntries,q);
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
         +`</nav><h2 class="detail-title">${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`

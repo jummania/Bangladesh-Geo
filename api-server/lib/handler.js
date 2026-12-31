@@ -153,7 +153,7 @@ const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,tha
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
-// hatbazars and transport places: 28 tables, 195,441 rows. The
+// hatbazars and transport places: 28 tables, 195,440 rows. The
 // other 14 lists (school, hospital, bank, post office, fire
 // station, university, GI, EPZ, gas, power, cantonment, weather…:
 // 164,052 rows) stay in the site/API/tables/details and keep their
