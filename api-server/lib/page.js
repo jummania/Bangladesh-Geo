@@ -2118,6 +2118,16 @@ for(const [words,table] of [
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
 const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
 const tableRank=t=>TABLE_BOOST[t]??99;
+// Admin names carry their type as a suffix (Dhanbari Upazila,
+// ধনবাড়ী থানা, Dhaka District): searching the place name alone is
+// an exact match for that row, not a mere prefix. Without this a
+// bank branch named exactly 'Dhanbari' (score 0) outranked
+// Dhanbari Upazila (prefix, score 1) despite the table rank.
+const ADMIN_TABLES=new Set(['divisions','districts','upazilas','city-corporations','municipalities','thanas','unions']);
+const ADMIN_SUFFIX=[' division',' district',' upazila',' thana',' union',' paurashava',' municipality',' city corporation',' বিভাগ',' জেলা',' উপজেলা',' থানা',' ইউনিয়ন',' ইউনিয়ন',' পৌরসভা',' সিটি কর্পোরেশন'];
+const ADMIN_SUFFIX_FOLDED=ADMIN_SUFFIX.map(s=>foldBn(s));
+const adminExact=(table,v,term,folded)=>ADMIN_TABLES.has(table)
+  &&(folded?ADMIN_SUFFIX_FOLDED:ADMIN_SUFFIX).some(s=>v===term+s);
 
 const qFilter=(rows,term,table)=>{
  if(!term)return rows;
@@ -2369,11 +2379,11 @@ function scoreEntry(entry,nt,ft,table){
      if(exactTextMatch(v,nt)){if(best===null||3<best)best=3;}
      else if(ft&&exactTextMatch(entry.fvals[i],ft,true)&&(best===null||8<best))best=8;
    }else if(v.includes(nt)){
-     const sc=v===nt?(name?0:3):v.startsWith(nt)?(name?1:3):(name?2:4);
+     const sc=(v===nt||(name&&adminExact(table,v,nt)))?(name?0:3):v.startsWith(nt)?(name?1:3):(name?2:4);
      if(best===null||sc<best)best=sc;
    }else if(ft&&(f==='ward'?wardFold(entry.fvals[i],ft):entry.fvals[i].includes(ft))){
      const fv=entry.fvals[i];
-     const sc=(fv===ft?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+     const sc=((fv===ft||(name&&adminExact(table,fv,ft,true)))?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
      if(best===null||sc<best)best=sc;
    }
  }
@@ -2438,7 +2448,7 @@ function tokenLevel(table,row,token,ftok){
       hit=v.split(/[^a-z0-9]+/).includes(token);
     else hit=v.includes(token)||(ftok&&(f==='ward'?wardFold(entry.fvals[i],ftok):entry.fvals[i].includes(ftok)));
     if(hit){let l=name?1:2;
-      if(name&&v===token)l=-1; // exact full name beats whole-word-in-name
+      if(name&&(v===token||adminExact(table,v,token)))l=-1; // exact full name beats whole-word-in-name
       else if(name&&v.split(/[\s,()\/-]+/).includes(token))l=0;
       if(level===null||l<level)level=l;if(level===-1)break;}
   }

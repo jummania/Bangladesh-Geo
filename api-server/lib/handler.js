@@ -190,6 +190,16 @@ for(const [words,table] of [
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
 const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
 const tableRank=t=>TABLE_BOOST[t]??99;
+// Admin names carry their type as a suffix (Dhanbari Upazila,
+// ধনবাড়ী থানা, Dhaka District): searching the place name alone is
+// an exact match for that row, not a mere prefix. Without this a
+// bank branch named exactly 'Dhanbari' (score 0) outranked
+// Dhanbari Upazila (prefix, score 1) despite the table rank.
+const ADMIN_TABLES=new Set(['divisions','districts','upazilas','city-corporations','municipalities','thanas','unions']);
+const ADMIN_SUFFIX=[' division',' district',' upazila',' thana',' union',' paurashava',' municipality',' city corporation',' বিভাগ',' জেলা',' উপজেলা',' থানা',' ইউনিয়ন',' ইউনিয়ন',' পৌরসভা',' সিটি কর্পোরেশন'];
+const ADMIN_SUFFIX_FOLDED=ADMIN_SUFFIX.map(s=>foldBn(s));
+const adminExact=(table,v,term,folded)=>ADMIN_TABLES.has(table)
+  &&(folded?ADMIN_SUFFIX_FOLDED:ADMIN_SUFFIX).some(s=>v===term+s);
 
 const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','eiin','branch_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','tags','tags_bn','tags_en','status','status_bn'];
 // Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
@@ -276,11 +286,11 @@ function score(row,term,ft,table){
      if(exactTextMatch(v,term)){if(best===null||3<best)best=3;}
      else if(ft&&exactTextMatch(entry.fvals[i],ft,true)&&(best===null||8<best))best=8;
    }else if(v.includes(term)){
-     const s=v===term?(name?0:3):v.startsWith(term)?(name?1:3):(name?2:4); // round57: exact non-name (location_text) must not tie exact name
+     const s=(v===term||(name&&adminExact(table,v,term)))?(name?0:3):v.startsWith(term)?(name?1:3):(name?2:4); // round57: exact non-name (location_text) must not tie exact name
      if(best===null||s<best)best=s;
    }else if(ft&&(f==='ward'?wardFold(entry.fvals[i],ft):entry.fvals[i].includes(ft))){
      const fv=entry.fvals[i];
-     const s=(fv===ft?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
+     const s=((fv===ft||(name&&adminExact(table,fv,ft,true)))?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
      if(best===null||s<best)best=s;
    }
  }
@@ -485,7 +495,7 @@ function tokenLevel(table,row,token,ftok){
       hit=v.split(/[^a-z0-9]+/).includes(token);
     else hit=v.includes(token)||(ftok&&(f==='ward'?wardFold(entry.fvals[i],ftok):entry.fvals[i].includes(ftok)));
     if(hit){let l=name?1:2;
-      if(name&&v===token)l=-1; // exact full name beats whole-word-in-name
+      if(name&&(v===token||adminExact(table,v,token)))l=-1; // exact full name beats whole-word-in-name
       else if(name&&v.split(/[\s,()\/-]+/).includes(token))l=0;
       if(level===null||l<level)level=l;if(level===-1)break;}
   }
