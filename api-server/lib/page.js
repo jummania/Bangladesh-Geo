@@ -738,7 +738,7 @@ function describeHtml(table,row,chain){
   const flowEnH=flowClause(table,row,true);
   if(flowEnH)first+=flowEnH;
   else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
-  first+='.'+directionClause(table,row,chain,true);
+  const dirEn=directionClause(table,row,chain,true);first+='.'+(dirEn?'<br>'+dirEn.trimStart():'');
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
   if(prEn)first+=` It is a distributary of <a href="${detailPath('rivers',prEn)}?lang=en">${esc(nm(prEn))}</a>.`;
   return `<p class="detail-sentence">${first}</p>`;
@@ -748,7 +748,7 @@ function describeHtml(table,row,chain){
  const flowBnH=flowClause(table,row,true);
  if(flowBnH)first+=flowBnH;
  else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
- first+='।'+directionClause(table,row,chain,true);
+ const dirBn=directionClause(table,row,chain,true);first+='।'+(dirBn?'<br>'+dirBn.trimStart():'');
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি <a href="${detailPath('rivers',prBn)}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
  return `<p class="detail-sentence">${first}</p>`;
