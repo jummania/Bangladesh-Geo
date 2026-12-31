@@ -1268,7 +1268,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
 const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
  heroTitle:'Every village of Bangladesh, in one place',
  heroSub:'From division to village — complete administrative information with population, households and location. Plus nature and travel.',
- search:'Search',try:'Try:',browse:'Divisions',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',transportGroup:'Transport',eduHealthGroup:'Education & Health',economyGroup:'Economy & Resources',analysisTab:'Analysis',specialTab:'Special Units',city:'City Corporations',
+ search:'Search',browse:'Divisions',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',transportGroup:'Transport',eduHealthGroup:'Education & Health',economyGroup:'Economy & Resources',analysisTab:'Analysis',specialTab:'Special Units',city:'City Corporations',
  municipality:'Municipalities',massgraves:'Killing Fields & Mass Graves',postcodesTab:'Post Offices & Postcodes',
  thanasTab:'Thanas',postOfficesTab:'Post Offices',touristTab:'Tourist Places',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
  postcodesTitle:'Postcodes',thanasTitle:'Thanas (Police Stations)',postOfficesTitle:'Post Offices',
@@ -1312,10 +1312,6 @@ function render(meta,prerender,status){
      '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en#results">Search Talshahar</a></p>');
    html=html.split('<small class="brand-alt">Bangladesh Geo</small>').join('<small class="brand-alt">বাংলাদেশ জিও</small>');
    html=html.split('<span class="brand-alt">Bangladesh Geo</span>').join('<span class="brand-alt">বাংলাদেশ জিও</span>');
-   html=html.replace(/<a class="chip" href="\/search\?q=[^"]*">[^<]*<\/a>/g,'');
-   html=html.replace('<div class="quick">','<div class="quick">');
-   html=html.replace(/(<span data-i18n="try">[^<]*<\/span>)/,
-     '$1<a class="chip" href="/search?q=Talshahar&amp;lang=en#results">Talshahar</a><a class="chip" href="/search?q=Dhaka&amp;lang=en#results">Dhaka</a><a class="chip" href="/search?q=Sajek&amp;lang=en#results">Sajek</a><a class="chip" href="/search?q=Cox%27s+Bazar&amp;lang=en#results">Cox\'s Bazar</a>');
    html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results">',
      '<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results"><input type="hidden" name="lang" value="en">');
    html=html.replace(/<a class="(tab|tab-sub)( active)?" data-tab="([^"]+)" href="([^"]+)"/g,

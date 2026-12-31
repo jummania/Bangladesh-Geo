@@ -50,10 +50,6 @@ html[lang="en"] .hero-sub{font-size:clamp(15.5px,1.55vw,18px);text-wrap:balance}
 .searchbox button{background:var(--red);color:#fff;border:0;border-radius:999px;padding:12px 26px;
   font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
 .searchbox button:hover{background:#c21830}
-.quick{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;align-items:center;font-size:14px}
-.chip{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.4);
-  border-radius:999px;padding:4px 14px;cursor:pointer;font-family:inherit;font-size:14px}
-.chip:hover{background:rgba(255,255,255,.10);text-decoration:underline}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px;margin-top:34px}
 .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:14px 8px}
 .stat b{display:block;font-size:clamp(20px,3vw,28px);line-height:1.1}
@@ -139,7 +135,7 @@ a.place-link:hover{color:var(--red);text-decoration:underline}
 
 
 /* unified structured data table — same JS on/off */
-a.tab,a.chip{text-decoration:none;display:inline-block}
+a.tab{text-decoration:none;display:inline-block}
 .seo-prerender{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--radius,12px);padding:22px;margin:22px 0;line-height:1.7}
 .seo-prerender h2{margin-top:0;color:var(--green)}
 .seo-prerender h2.detail-title{margin-top:14px}
@@ -220,7 +216,6 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 /* white on green2 hover was 3.77:1 */
 .pager a:hover,.pager-btn:hover:not(:disabled){background:#00795a}
 /* tap targets: chip/lang/pager/footer were ~28-34px tall */
-.chip{padding:7px 14px}
 .lang-btn{padding:8px 14px}
 .pager a,.pager span[aria-disabled],.pager-btn{padding:9px 18px}
 .footer-col a{padding:3px 0}
@@ -251,7 +246,7 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
   .searchbox,.seo-prerender,.sources-page,.table-wrap,.tab-menu,
 .toast,.skip-link,.page-search-section{border:1.5px solid CanvasText}
   .searchbox button,.list-filter button,.pager a,.pager-btn,.btn,
-  .tab,.chip,.lang-btn{border:1.5px solid ButtonText}
+  .tab,.lang-btn{border:1.5px solid ButtonText}
   .tab.active,.tab-sub.active{
     background:Highlight;color:HighlightText;border-color:Highlight}
   .data-table thead th{border-bottom:2.5px solid CanvasText}
@@ -260,7 +255,7 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
   select:focus-visible,[tabindex]:focus-visible{outline:3px solid Highlight;box-shadow:none}
   .searchbox:focus-within{outline:3px solid Highlight;box-shadow:none}
   .hero,.topbar,footer{border-bottom:1.5px solid CanvasText}
-  .stat,.chip{border:1.5px solid CanvasText}
+  .stat{border:1.5px solid CanvasText}
 }
 @media(prefers-contrast:more){
   :root{--muted:#3d4f45;--line:#9db8ab}
