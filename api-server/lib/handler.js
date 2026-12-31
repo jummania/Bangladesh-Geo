@@ -80,7 +80,7 @@ const TABLES={
  'haor-districts':{file:'haor_districts',filters:['district_id','division_id','haor_id']},
  'haor-upazilas':{file:'haor_upazilas',filters:['upazila_id','district_id','division_id','haor_id']},
 };
-const sharedCache=require('./shared-cache');
+const dataStore=require('./data-store');
 const touristType=require('./tourist-type');
 const collator=new Intl.Collator('bn',{numeric:true});
 function norm(v){if(v==null||v==='')return '';const s=String(v);return (/^[\x00-\x7F]*$/.test(s)?s:s.normalize('NFC')).trim().toLowerCase();}
@@ -332,7 +332,7 @@ let _searchIndex=null,_searchIndexBad=false;
 function searchIndex(){
  if(_searchIndex||_searchIndexBad)return _searchIndex;
  // One parsed index per process (shared hosting runs page+API together).
- _searchIndex=sharedCache.singleton('searchIndex',buildSearchIndex);
+ _searchIndex=dataStore.singleton('searchIndex',buildSearchIndex);
  if(!_searchIndex)_searchIndexBad=true;
  return _searchIndex;
 }
@@ -558,7 +558,7 @@ function multiCandidateIds(table,tokens){
     const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
   }
   if(genericTables.has(table)&&!NO_INJECT.has(table))
-    for(const r of load(TABLES[table].file))set.add(r.id);
+    for(const id of dataStore.allIds(TABLES[table].file))set.add(id);
   return any?set:null;
 }
 function searchMulti(tokens){
@@ -580,7 +580,7 @@ function searchMulti(tokens){
       const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
     }
     for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])
-      for(const r of load(TABLES[g].file))add(g,r.id);
+      for(const id of dataStore.allIds(TABLES[g].file))add(g,id);
   }
   const scored=[];
   const consider=(table,row)=>{
@@ -621,7 +621,7 @@ function searchAllCompute(term,ft){
   if(generic&&generic!=='villages'&&TABLES[generic]){
     // Fractional score keeps the table's own (id) order on the first
     // page instead of shortest-name-first obscurities.
-    const own=load(TABLES[generic].file).map((row,i)=>({s:i/100000,table:generic,row,len:nameLen(row)}));
+    const own=dataStore.lightRows(TABLES[generic].file,['id','name_bn','name_en']).map((row,i)=>({s:i/100000,table:generic,row:{...row,_light:true},len:nameLen(row)}));
     const others=searchSingle(term,ft).filter(x=>x.table!==generic)
       .map(x=>({s:x.s+10,table:x.table,row:x.row,len:x.len}));
     return own.concat(others);
@@ -663,10 +663,10 @@ function searchAll(term,ft){
  }
  return scored.slice();
 }
-// Shared with lib/page.js in one process (shared hosting): one
-// parsed copy of each table, LRU-capped by GEO_DATA_CACHE_MB there.
-function load(name){return sharedCache.load(name,hydrate);}
-function loadRows(name,ids){return sharedCache.loadRows(name,ids,hydrate);}
+// Shared with lib/page.js in one process (shared hosting):
+// read-only SQLite via lib/data-store.js (plain256).
+function load(name){return dataStore.load(name,hydrate);}
+function loadRows(name,ids){return dataStore.loadRows(name,ids,hydrate);}
 // Field order (Jumman, 2026-12-27): id first, then parent ids
 // smallest-to-largest (village/city-area/municipality-area -> union/
 // thana/municipality -> upazila -> city corporation -> district ->
@@ -753,38 +753,7 @@ function hydrate(name,data){
  return data;
 }
 
-let _aggregates=null,_aggregatesBad=false;
-function aggregates(){
- if(_aggregatesBad)return null;
- try{if(!_aggregates)_aggregates=load('aggregates');}catch(e){_aggregatesBad=true;return null;}
- return _aggregates;
-}
-let totalsCache=null;
-function totals(){
- if(totalsCache)return totalsCache;
- // Precomputed totals (data/totals.json.gz, regenerate when data changes):
- // avoids decoding villages/city/municipality areas just for parent totals.
- try{const raw=load('totals');const T={};
-   for(const [k,v] of Object.entries(raw))T[k]={population_total:v[0],households_total:v[1],
-     population_male_total:v[2],population_female_total:v[3],population_hijra_total:v[4]};
-   totalsCache=T;return T;}catch(e){/* fall through to compute */}
- const T={};const add=(t,id,r)=>{if(id==null)return;const k=t+':'+id;const o=T[k]||(T[k]={population_total:0,households_total:0,population_male_total:0,population_female_total:0,population_hijra_total:0});
-  o.population_total+=Number(r.population)||0;o.households_total+=Number(r.households)||0;
-  o.population_male_total+=Number(r.population_male)||0;o.population_female_total+=Number(r.population_female)||0;
-  o.population_hijra_total+=Number(r.population_hijra)||0;};
- const unionUp={},muniUp={},upDist={},distDiv={},ccDist={},specUp={};
- for(const u of load('upazilas'))upDist[u.id]=u.district_id;
- for(const d of load('districts'))distDiv[d.id]=d.division_id;
- for(const u of load('unions'))unionUp[u.id]=u.upazila_id;
- for(const m of load('municipalities'))muniUp[m.id]=m.upazila_id;
- for(const c of load('city_corporations'))ccDist[c.id]=c.district_id;
- for(const s of load('special_units'))specUp[s.id]=s.upazila_id;
- const up=(upId,r)=>{if(upId==null)return;add('upazilas',upId,r);const d=upDist[upId];add('districts',d,r);add('divisions',distDiv[d],r);};
- for(const r of load('villages')){add('mouzas',r.mouza_id,r);add('unions',r.union_id,r);add('special-units',r.special_unit_id,r);up(unionUp[r.union_id]||specUp[r.special_unit_id],r);}
- for(const r of load('city_areas')){add('mouzas',r.mouza_id,r);add('city-corporations',r.city_corporation_id,r);const d=ccDist[r.city_corporation_id];add('districts',d,r);add('divisions',distDiv[d],r);}
- for(const r of load('municipality_areas')){add('mouzas',r.mouza_id,r);add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
- totalsCache=T;return T;
-}
+// Totals/aggregates are normalized SQLite lookups (data-store).
 // Bounded LRU (plain250): parentCache pinned a whole id->row map
 // per table forever, outside the shared-cache cap/stats. Big-table
 // parents (mouza/village/area names for one detail row) go through
@@ -805,12 +774,10 @@ function parents(table){
 }
 function parentRow(table,id){
  if(id==null||!TABLES[table])return null;
- if(!BIG_PARENT_TABLES.has(table)||sharedCache.peek(TABLES[table].file))
-   return parents(table)[id]||null;
  const key=table+':'+id;
  if(parentSingleCache.has(key)){const v=parentSingleCache.get(key);
    parentSingleCache.delete(key);parentSingleCache.set(key,v);return v;}
- const row=sharedCache.rowById(TABLES[table].file,Number(id),hydrate);
+ const row=dataStore.rowById(TABLES[table].file,Number(id),hydrate);
  return lruSet(parentSingleCache,key,row,512);
 }
 // Add resolved ancestor ids/names so list tables can show dynamic columns
@@ -824,7 +791,7 @@ function prefetchParents(rows){
    if(r.municipality_area_id)want['municipality-areas'].add(r.municipality_area_id);
  }
  for(const [t,ids] of Object.entries(want)){
-   if(!ids.size||parentCache.has(t)||sharedCache.peek(TABLES[t].file))continue;
+   if(!ids.size)continue;
    const missing=[...ids].filter(id=>!parentSingleCache.has(t+':'+id));
    if(missing.length<2)continue;
    const map=loadRows(TABLES[t].file,missing);
@@ -893,18 +860,17 @@ function enrich(table,row,full){
  const np=nearestParent(table,out);
  if(np)out.nearest_parent=np;
  if(!full){delete out.description;delete out.description_bn;delete out.description_en;}
- if(row.population==null){const t=totals()[table+':'+row.id];if(t)Object.assign(out,t);}
+ if(row.population==null){const v=dataStore.totalsFor(table,row.id);
+   if(v)Object.assign(out,{population_total:v[0],households_total:v[1],population_male_total:v[2],population_female_total:v[3],population_hijra_total:v[4]});}
  // Child aggregates (all parents, 2026-12-28): mouza census totals
  // from its villages/city/municipality areas, plus numeric sums of
  // listed children (teachers/students/beds/seats/capacity/area).
- {const a=aggregates();
-  if(a){
-   if(table==='mouzas'&&a.pop&&a.pop[row.id]){const v=a.pop[row.id];
-     out.population_total=v[0];out.households_total=v[1];
+ {if(table==='mouzas'){const v=dataStore.aggregatePop(row.id);
+    if(v){out.population_total=v[0];out.households_total=v[1];
      out.population_male_total=v[2];out.population_female_total=v[3];
-     out.population_hijra_total=v[4];}
-   const sums=a.sums&&a.sums[table+':'+row.id];
-   if(sums)out.aggregates=sums;}}
+     out.population_hijra_total=v[4];}}
+   const sums=dataStore.aggregateSums(table,row.id);
+   if(sums)out.aggregates=sums;}
  return reorderRow(out);
 }
 function nearestParent(table,row){
@@ -928,20 +894,16 @@ let _analysisPayload=null;
 // Precomputed /api/analysis payload (plain254): computing it cold
 // parsed villages/mouzas/primary/health/... (~340k rows, ~1.3-2.3s
 // and hundreds of MB RSS) for a result that only changes when the
-// data does. data/analysis_payload.json is generated from the live
-// computation (scripts/build-analysis-payload.js; regenerate after
-// any data change, like related_counts/search index). Missing or
-// corrupt file, or GEO_NO_ANALYSIS_PAYLOAD=1, falls back to the
+// data does. the payload is embedded in geo.sqlite at build time
+// (scripts/build-analysis-payload.js + build-sqlite.js; regenerate
+// after any data change). GEO_NO_ANALYSIS_PAYLOAD=1 falls back to the
 // exact computation below.
 function analysisPayload(){
  if(_analysisPayload)return _analysisPayload;
  if(process.env.GEO_NO_ANALYSIS_PAYLOAD!=='1'){
-   try{
-     const parsed=JSON.parse(fs.readFileSync(
-       path.join(__dirname,'..','data','analysis_payload.json'),'utf8'));
-     if(parsed&&parsed.data&&Array.isArray(parsed.data.divisions)
-        &&Array.isArray(parsed.data.districts))_analysisPayload=parsed;
-   }catch(e){/* compute below */}
+   const parsed=dataStore.analysisPayload();
+   if(parsed&&parsed.data&&Array.isArray(parsed.data.divisions)
+      &&Array.isArray(parsed.data.districts))_analysisPayload=parsed;
  }
  return _analysisPayload;
 }
@@ -1013,9 +975,8 @@ const parseRangeValue=raw=>{
 function rangeValue(table,row,f){
  if(f==='population'||f==='households'){
    if(row[f]!=null)return Number(row[f]);
-   if(table==='mouzas'){const a=aggregates();const v=a&&a.pop&&a.pop[row.id];
-     return v?v[f==='population'?0:1]:null;}
-   const t=totals()[table+':'+row.id];return t?t[f+'_total']:null;}
+   const v=table==='mouzas'?dataStore.aggregatePop(row.id):dataStore.totalsFor(table,row.id);
+   return v?v[f==='population'?0:1]:null;}
  return row[f]!=null?Number(row[f]):null;}
 function validateRanges(table,q){
  for(const f of RANGE_FIELDS[table]||[]){
@@ -1053,9 +1014,8 @@ function sortValue(table,row,key){
  const dist=district_id?parents('districts')[district_id]:null;
  const division_id=row.division_id||(cc&&cc.division_id)||(th&&th.division_id)||(dist&&dist.division_id)||null;
  const total=f=>{if(row[f]!=null)return row[f];
-   if(table==='mouzas'){const a=aggregates();const v=a&&a.pop&&a.pop[row.id];
-     return v?v[f==='population'?0:1]:null;}
-   return (totals()[table+':'+row.id]||{})[f+'_total']??null;};
+   const v=table==='mouzas'?dataStore.aggregatePop(row.id):dataStore.totalsFor(table,row.id);
+   return v?v[f==='population'?0:1]:null;};
  switch(key){
   case 'name_bn':return row.name_bn||row.name_en||null;
   case 'name_en':return row.name_en||row.name_bn||null;
@@ -1201,13 +1161,24 @@ function ancestorCtx(field,value){
    if(building.has(table))return new Set();
    building.add(table);
    const file=TABLES[table].file;
-   let set;
-   if(SCAN_TABLES.has(table)&&!sharedCache.peek(file)){
-     const needed=[field,PLURAL_FIELD[field],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
-     set=sharedCache.scanHeaders(file,f=>ctx.test(f),needed);
-   }else{
-     set=new Set();
-     for(const r of load(file))if(ctx.test(r))set.add(r.id);
+   // SQLite ancestor query (plain256): direct/plural/junction/chain
+   // links as indexed SQL instead of scanning 90k headers in JS.
+   const chain=[];
+   for(const [link,linkTable] of CHAIN_TEST_ORDER){
+     if(link===field)continue;
+     if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
+     if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
+     chain.push({link,ids:sets.get(linkTable)||ctx.setFor(linkTable)});
+   }
+   let set=dataStore.idsMatching(file,field,PLURAL_FIELD[field],ctx.num,chain);
+   if(!set){
+     if(SCAN_TABLES.has(table)&&!dataStore.peek(file)){
+       const needed=[field,PLURAL_FIELD[field],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+       set=dataStore.scanHeaders(file,f=>ctx.test(f),needed);
+     }else{
+       set=new Set();
+       for(const r of load(file))if(ctx.test(r))set.add(r.id);
+     }
    }
    building.delete(table);
    sets.set(table,set);
@@ -1227,15 +1198,12 @@ const RAW_FIRST_OK=new Set(['divisions','districts','upazilas','unions','village
  'hatbazars','fire-stations','bus-terminals','mouzas','bank-branches',
  'medical-colleges','gas-fields','gi-products','export-processing-zones',
  'weather-stations']);
-let _relatedCounts=null,_relatedCountsBad=false;
 const listFirstCache=new Map();
+function sortOrderIds(table,field,order){
+ return dataStore.sortOrderIds('api',table,field,order);
+}
 function relatedCountsFor(field,value){
- if(_relatedCountsBad)return null;
- try{
-   if(!_relatedCounts)_relatedCounts=load('related_counts').counts;
- }catch(e){_relatedCountsBad=true;return null;}
- const byParent=_relatedCounts[field];
- return byParent?byParent[value]||{}:null;
+ return dataStore.relatedCounts(field,value);
 }
 
 // Canonical URL redirect (round 39): case, trailing/double slash,
@@ -1408,7 +1376,6 @@ module.exports=async(req,res)=>{
    // Memoized per process (plain250): recomputing over ~340k rows
    // made warm /api/analysis 515-759ms; data changes only on deploy.
    if(analysisPayload())return send(res,200,_analysisPayload);
-   const T=totals();
    const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
      villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),
      thanas=load('thanas'),postcodes=load('postcodes'),postOffices=load('post_offices');
@@ -1501,7 +1468,8 @@ module.exports=async(req,res)=>{
    n.education_institutions=countNewer(load('education_institutions'),true);
    const stats=(level)=>{
      const c=k=>n[k][level];
-     const rows=load(level).map(d=>{const t=T[level+':'+d.id]||{};
+     const rows=load(level).map(d=>{const v=dataStore.totalsFor(level,d.id);
+       const t=v?{population_total:v[0],households_total:v[1],population_male_total:v[2],population_female_total:v[3]}:{};
        const pop=t.population_total||0,hh=t.households_total||0;
        return {id:d.id,name_bn:d.name_bn,name_en:d.name_en,population:pop,households:hh,
          population_male:t.population_male_total||0,population_female:t.population_female_total||0,
@@ -1554,6 +1522,10 @@ module.exports=async(req,res)=>{
    if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
      const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
      for(const [t,xs] of Object.entries(byTable)){
+       if(xs.some(x=>x.row._light)){
+         const map=loadRows(TABLES[t].file,xs.map(x=>x.row.id));
+         for(const x of xs)x.row=map.get(x.row.id)||x.row;
+       }
        const sorted=sortRows(t,xs.map(x=>x.row),q);
        const pos=new Map(sorted.map((r,i)=>[r.id,i]));
        xs.sort((a,b)=>pos.get(a.row.id)-pos.get(b.row.id));
@@ -1564,7 +1536,9 @@ module.exports=async(req,res)=>{
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
    const page=pagination(q,scored.length);
-   const slice=scored.slice(page.offset,page.offset+page.perPage);prefetchParents(slice.map(x=>x.row));
+   const slice=scored.slice(page.offset,page.offset+page.perPage);
+   for(const x of slice)if(x.row._light)x.row=dataStore.rowById(TABLES[x.table].file,x.row.id,hydrate)||x.row;
+   prefetchParents(slice.map(x=>x.row));
    const data=slice.map(x=>({table:x.table,...enrich(x.table,x.row)}));
    return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
  }
@@ -1583,9 +1557,7 @@ module.exports=async(req,res)=>{
  if(id){
    // Single row only (plain250): extracting one row must not parse
    // the whole table (/api/villages/8191 was 1.4s / 62.5MB cache).
-   const row=sharedCache.peek(cfg.file)
-     ? load(cfg.file).find(r=>String(r.id)===String(id))
-     : sharedCache.rowById(cfg.file,Number(id),hydrate);
+   const row=dataStore.rowById(cfg.file,Number(id),hydrate);
    if(!row)return send(res,404,{error:'not found',id});
    return send(res,200,{data:enrich(parts[0],row,true)});
  }
@@ -1597,9 +1569,43 @@ module.exports=async(req,res)=>{
    const rangeKeys=rangeParams(parts[0]).filter(f=>q[f]!==undefined);
    const parentField=filterKeys.length===1&&PARENT_FILTERS.has(filterKeys[0])
      ? filterKeys[0] : null;
+   // Precomputed name sort (plain255, mirrors page.js).
+   if(!q.q&&!rangeKeys.length&&!filterKeys.length
+      &&(q.sort==='name_bn'||q.sort==='name_en')){
+     const ids=sortOrderIds(parts[0],q.sort,q.order==='desc'?'desc':'asc');
+     const total=dataStore.COUNTS[cfg.file];
+     if(ids&&total!=null){
+       const page=pagination(q,total);
+       {
+         const want=ids.slice(page.offset,page.offset+page.perPage);
+         const map=loadRows(cfg.file,want);
+         if(map&&map.size===want.length){
+           const slice=want.map(id=>map.get(id));
+           prefetchParents(slice);
+           const data=slice.map(r=>enrich(parts[0],r));
+           return send(res,200,{data,pagination:page});
+         }
+       }
+     }
+   }
+   const NUMERIC_SORT={population:1,households:1,formed_year:1,length_km:1,height_m:1,area_ha:1,established_year:1,beds:1,seats:1,discovery_year:1,registration_no:1,application_year:1,area_acres:1,teachers:1,students:1};
+   if(!q.q&&!rangeKeys.length&&!filterKeys.length&&NUMERIC_SORT[q.sort]){
+     const ids=dataStore.sortedIds(parts[0],cfg.file,q.sort,q.order==='desc'?'desc':'asc');
+     if(ids){
+       const page=pagination(q,ids.length);
+       const want=ids.slice(page.offset,page.offset+page.perPage);
+       const map=loadRows(cfg.file,want);
+       if(map){
+         const slice=want.map(id=>map.get(id)).filter(Boolean);
+         prefetchParents(slice);
+         const data=slice.map(r=>enrich(parts[0],r));
+         return send(res,200,{data,pagination:page});
+       }
+     }
+   }
    if(!q.q&&!q.sort&&!rangeKeys.length&&(filterKeys.length===0||parentField)
       &&RAW_FIRST_OK.has(parts[0])){
-     let total=filterKeys.length===0?sharedCache.COUNTS[cfg.file]:null;
+     let total=filterKeys.length===0?dataStore.COUNTS[cfg.file]:null;
      if(parentField){
        const counts=relatedCountsFor(parentField,q[parentField]);
        total=counts?counts[parts[0]]:null;
@@ -1607,26 +1613,23 @@ module.exports=async(req,res)=>{
      if(total!=null){
        const page=pagination(q,total);
        const need=page.offset+page.perPage;
-       if(need<=2000){
-         const cacheKey=parts[0]+'|'+(parentField?parentField+'='+q[parentField]:'')+'|'+need;
+       {
+         const cacheKey=parts[0]+'|'+(parentField?parentField+'='+q[parentField]:'')+'|'+page.offset+'|'+page.perPage;
          let rows=listFirstCache.get(cacheKey)||null;
          if(!rows){
          if(parentField){
            const ctx=ancestorCtx(parentField,q[parentField]);
-           const needed=[parentField,PLURAL_FIELD[parentField],
-             ...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
-           rows=sharedCache.peek(cfg.file)
-             ? load(cfg.file).filter(r=>ctx.test(r)).slice(0,need)
-             : sharedCache.firstRows(cfg.file,need,f=>ctx.test(f),hydrate,needed,{cacheRaw:SCAN_TABLES.has(parts[0])});
+           const ids=[...ctx.setFor(parts[0])].sort((a,b)=>a-b)
+             .slice(page.offset,page.offset+page.perPage);
+           const map=loadRows(cfg.file,ids);
+           rows=map?ids.map(id=>map.get(id)).filter(Boolean):null;
          }else{
-           rows=sharedCache.peek(cfg.file)
-             ? load(cfg.file).slice(0,need)
-             : sharedCache.firstRows(cfg.file,need,null,hydrate);
+           rows=dataStore.rowsSlice(cfg.file,page.offset,page.perPage,hydrate);
          }
            if(rows)lruSet(listFirstCache,cacheKey,rows,128);
          }
          if(rows){
-           const slice=rows.slice(page.offset,page.offset+page.perPage);
+           const slice=rows;
            prefetchParents(slice);
            const data=slice.map(r=>enrich(parts[0],r));
            return send(res,200,{data,pagination:page});
@@ -1635,7 +1638,39 @@ module.exports=async(req,res)=>{
      }
    }
  }
- let filtered=load(cfg.file);
+ let filtered;
+ {
+   let startIds=null;
+   if(q.q&&norm(q.q)){
+     const term=norm(q.q),generic=GENERIC_TABLE[foldBn(term)],tokens=queryTokens(term);
+     if(generic!==parts[0]||generic==='villages'){
+       if(tokens.length>=2)startIds=multiCandidateIds(parts[0],tokens);
+       else if(!(parts[0]==='rivers'&&RIVER_ALIAS[term]))
+         startIds=candidateIdSet(parts[0],term,foldTerm(term));
+     }
+   }
+   for(const f of cfg.filters){
+     if(q[f]===undefined)continue;
+     let ids=null;
+     if(PARENT_FILTERS.has(f))ids=ancestorCtx(f,q[f]).setFor(parts[0]);
+     else if(!CATEGORY_FIELDS.has(f)&&f!=='tag')
+       ids=dataStore.idsWhereStored(cfg.file,f,String(q[f]));
+     if(ids)startIds=startIds?new Set([...startIds].filter(id=>ids.has(id))):new Set(ids);
+   }
+   for(const f of rangeParams(parts[0])){
+     if(q[f]===undefined)continue;
+     const field=f.replace(/^(min|max)_/,'');
+     const lo=q['min_'+field]!==undefined?parseRangeValue(q['min_'+field]):null;
+     const hi=q['max_'+field]!==undefined?parseRangeValue(q['max_'+field]):null;
+     const ids=dataStore.rangeIds(parts[0],cfg.file,field,lo,hi);
+     if(ids)startIds=startIds?new Set([...startIds].filter(id=>ids.has(id))):ids;
+   }
+   if(startIds){
+     const ids=[...startIds].sort((a,b)=>a-b);
+     const map=loadRows(cfg.file,ids);
+     filtered=map?ids.map(id=>map.get(id)).filter(Boolean):load(cfg.file);
+   }else filtered=load(cfg.file);
+ }
  for(const f of cfg.filters){
    if(q[f]===undefined)continue;
    // Round 61: type/status filter params on every table that carries
@@ -1693,3 +1728,4 @@ module.exports._load=load;
 module.exports._TABLES=TABLES;
 module.exports._searchEntry=searchEntry;
 module.exports._foldBn=foldBn;
+module.exports._sortRows=sortRows;

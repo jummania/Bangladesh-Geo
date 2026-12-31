@@ -21,5 +21,12 @@ const srv = spawn(process.execPath, ['server.js'], {
     const out = path.join(__dirname, '..', 'data', 'analysis_payload.json');
     fs.writeFileSync(out, body);
     console.log('wrote', out, body.length, 'bytes');
+    // Page /analysis area stats, same build-time precompute.
+    process.env.GEO_NO_ANALYSIS_PAYLOAD = '1';
+    const page = require('../lib/page');
+    const stats = page._areaStats();
+    const out2 = path.join(__dirname, '..', 'data', 'analysis_page.json');
+    fs.writeFileSync(out2, JSON.stringify(stats));
+    console.log('wrote', out2, fs.statSync(out2).size, 'bytes');
   } finally { srv.kill(); }
 })().catch(e => { console.error(e); process.exit(1); });

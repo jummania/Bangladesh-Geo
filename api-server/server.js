@@ -4,8 +4,9 @@
 // The same lib/page.js + lib/handler.js that run as two Vercel
 // functions run here in ONE Node process. Maximum lightweight rules
 // (Jumman, 2026-12-28: text-only site, tables only structure text):
-//   - one shared parsed-data cache (lib/shared-cache.js), LRU-capped
-//     so the app stays well inside the account's 1.5GB memory;
+//   - read-only SQLite runtime DB (data/geo.sqlite via
+//     lib/data-store.js, Node >= 22.13 built-in node:sqlite): only
+//     the pages a query touches are read, no whole-table parse;
 //   - LiteSpeed Cache does the heavy lifting: every deterministic
 //     GET/HEAD response carries X-LiteSpeed-Cache-Control, so repeat
 //     hits never reach Node at all (zero CPU/memory);
@@ -15,13 +16,10 @@
 //   - zero dependencies, nothing to npm install.
 //
 // cPanel: Application root = this folder, startup file = server.js,
-// mode = Production, Node >= 18. Optional env vars:
-//   GEO_DATA_CACHE_MB  parsed-data cache cap (default 192; measured
-//                     working set is ~120MB uncompressed — a cap below
-//                     it thrashes: reloads cost more CPU and RSS)
+// mode = Production, Node >= 22.13. Optional env vars:
+//   GEO_SQLITE_PATH    runtime DB path (default data/geo.sqlite)
 //   GEO_PURGE_TOKEN    enables POST /__purge (X-LiteSpeed-Purge: *)
 //   PORT / HOST        Passenger sets PORT; local default 3000.
-process.env.GEO_DATA_CACHE_MB = process.env.GEO_DATA_CACHE_MB || '192';
 
 const http = require('http');
 const fs = require('fs');
@@ -30,7 +28,7 @@ const crypto = require('crypto');
 
 const page = require('./lib/page');
 const api = require('./lib/handler');
-const sharedCache = require('./lib/shared-cache');
+const dataStore = require('./lib/data-store');
 
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const DAY = 86400, MONTH = 2592000;
@@ -181,7 +179,7 @@ const server = http.createServer((req, res) => {
       res.end(req.method === 'HEAD' ? '' : JSON.stringify({
         ok: true,
         rssMegabytes: Math.round(process.memoryUsage().rss / 104857.6) / 10,
-        dataCache: sharedCache.stats(),
+        dataCache: dataStore.stats(),
       }));
       return;
     }
@@ -223,7 +221,7 @@ server.keepAliveTimeout = 5000;
 
 const port = process.env.PORT || 3000;
 server.listen(port, process.env.HOST || undefined, () => {
-  console.log(`Bangladesh Geo listening on ${port} (data cache cap ${process.env.GEO_DATA_CACHE_MB}MB)`);
+  console.log(`Bangladesh Geo listening on ${port} (SQLite read-only)`);
   // Cold start (root fix, 2026-12-31): do NOT synchronously parse
   // big tables here — that blocks the event loop and the first
   // visitor queues behind it. Search no longer parses candidate

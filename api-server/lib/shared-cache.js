@@ -110,12 +110,13 @@ function cacheRaw(name, text, bytes) {
   rawBytes += bytes;
   // Raw cap (plain254): 0.75*192MB let a few searches pin 142MB of
   // raw text on top of parsed tables + the 70MB search index
-  // (RSS 400-590MB on a 1.5GB shared account). 64MB keeps the
-  // hottest big table (villages 42MB) plus a medium one; search
-  // and related-row memos mean repeats rarely need the raw text,
-  // and a re-gunzip costs only 30-200ms on a distinct page.
+  // (RSS 400-590MB on a 1.5GB shared account). 96MB (plain255,
+  // measured: mixed distinct district/search workload 12.1s at
+  // 64MB -> 10.8s, RSS unchanged within GC variance) keeps
+  // villages+mouzas+primary raw so distinct district pages do
+  // not re-gunzip a big table per section.
   const cap = capBytes() === Infinity ? Infinity
-    : Math.min(capBytes() * 0.75, 64 * 1024 * 1024);
+    : Math.min(capBytes() * 0.75, 96 * 1024 * 1024);
   for (const [n, e] of rawTexts) {
     if (rawBytes <= cap) break;
     if (n === name) continue;

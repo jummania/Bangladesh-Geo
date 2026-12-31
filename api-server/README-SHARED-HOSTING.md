@@ -8,11 +8,15 @@ renders a URL the first time after a deploy.
 
 - `server.js` — Passenger startup file, zero dependencies.
 - `lib/page.js` + `lib/handler.js` — page + API in one process.
-- `lib/shared-cache.js` — one parsed copy of each table for page+API,
-  LRU-capped (`GEO_DATA_CACHE_MB`, default 192MB of uncompressed JSON;
-  measured working set ~120MB — do not set the cap below that,
-  reload thrash costs more CPU and memory than it saves).
-- `data/*.json.gz` — runtime bundle. `public/` — static + sitemaps.
+- `lib/data-store.js` — read-only SQLite data layer (plain256):
+  `data/geo.sqlite` holds all 79 tables + normalized precomputes;
+  Node reads only the pages a query touches (built-in
+  `node:sqlite`, Node >= 22.13). Search keeps its precomputed
+  `data/search_index.json.gz`. If `geo.sqlite` is absent (code
+  pulled before the deploy zip), the legacy `.json.gz` bundle
+  layer (`lib/shared-cache.js`) serves instead, so a pull can
+  never break the live site mid-deploy.
+- `public/` — static + sitemaps.
 - `styles.css`, `app.js`, `favicon.svg`, `robots.txt`, `sitemap.xml`
   at the app root — physical copies of the `public/` files (the
   runtime zip and `.cpanel.yml` create them; they are not separate
@@ -25,7 +29,7 @@ renders a URL the first time after a deploy.
 
 1. Subdomain, e.g. `geo-test.jummania.com`.
 2. **Setup Node.js App** → Create Application:
-   - Node.js version: newest LTS available (>= 18)
+   - Node.js version: newest LTS available (>= 22.13; hosting runs 22.23.5)
    - Application mode: **Production**
    - Application root: e.g. `geo-app`
    - Application URL: the test subdomain
@@ -38,7 +42,6 @@ renders a URL the first time after a deploy.
    `/api/` for a physical folder before Node runs, and extracting
    a zip never deletes removed files.
 4. Environment variables (Node.js App screen):
-   - `GEO_DATA_CACHE_MB` = `192`
    - `GEO_PURGE_TOKEN` = a long random string (enables cache purge)
    - `NODE_OPTIONS` = `--max-old-space-size=768`
 5. Merge `.htaccess.example` into the **domain docroot** `.htaccess`.
@@ -86,7 +89,9 @@ LiteSpeed Purge All, hard reload, and check `/`, `/styles.css`,
 Option B — Git: cPanel **Git Version Control** clones the GitHub repo;
 edit `DEPLOYPATH` in `.cpanel.yml` to the application root, then
 **Pull or Deploy** copies `api-server/` in and touches
-`tmp/restart.txt`. Binary bundle travels through git; no zip needed.
+`tmp/restart.txt`. The SQLite DB is binary and travels in the
+deploy zip, not git: extract the zip first (or the legacy bundle
+fallback serves until you do), then pull.
 
 After every deploy, purge the LiteSpeed cache (old pages are cached
 for 30 days):
@@ -113,4 +118,4 @@ or cPanel LiteSpeed plugin → Purge All.
   requests can queue. Cache fill makes this rare.
 - The account's other sites share the same 1.5GB. If PMem faults
   appear, check Passenger is running one instance first;
-  lowering `GEO_DATA_CACHE_MB` below ~128 makes it worse (thrash).
+  the search index (~70MB RSS once loaded) is the largest item.

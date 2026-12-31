@@ -1,0 +1,240 @@
+'use strict';
+// Build api-server/data/geo.sqlite — the read-only runtime database
+// (plain256, SQLite migration). Canonical data stays data/json/*.json
+// (79 tables); this script is the only bridge from canonical JSON +
+// build-time precomputes to the runtime file, so a data change is:
+//   1. update data/json (+ csv/sql/sitemap as before)
+//   2. node api-server/scripts/build-sqlite.js        (tables + meta)
+//   3. rebuild precomputes that read through lib/page|handler
+//      (search index, related counts/first, sort orders, aggregates,
+//      analysis payload) — they now read this DB
+//   4. node api-server/scripts/build-sqlite.js again  (embed fresh
+//      precomputes; table rows are rebuilt identically)
+//   5. deploy zip (DB + search_index.json.gz + code/static)
+//
+// Schema: one real table per JSON file, columns in stored key order,
+// id INTEGER PRIMARY KEY (stored ids are unique + ascending in all
+// 79 files, verified at build). Declared types carry the JS kind:
+// INTEGER / REAL / TEXT / BOOLEAN (0/1) / JSON (array/object text).
+// Precomputes are normalized lookup tables, not whole-object blobs,
+// so a detail page reads one row instead of parsing megabytes:
+// _totals, _aggregate_pop, _aggregate_sums, _related_counts,
+// _related_first, _sort_orders; analysis payload + counts + source
+// hash live in _geo_meta / _geo_counts.
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const crypto = require('crypto');
+const { DatabaseSync } = require('node:sqlite');
+
+const ROOT = path.join(__dirname, '..', '..');
+const JSON_DIR = path.join(ROOT, 'data', 'json');
+const DATA_DIR = path.join(__dirname, '..', 'data');
+const OUT = process.argv[2] ? path.resolve(process.argv[2])
+  : path.join(DATA_DIR, 'geo.sqlite');
+const TMP = OUT + '.tmp-' + process.pid;
+
+const q = id => '"' + String(id).replace(/"/g, '""') + '"';
+const sha = crypto.createHash('sha256');
+
+function readArtifact(name) {
+  const gz = path.join(DATA_DIR, name + '.json.gz');
+  const plain = path.join(DATA_DIR, name + '.json');
+  let raw = null;
+  if (fs.existsSync(gz)) raw = zlib.gunzipSync(fs.readFileSync(gz));
+  else if (fs.existsSync(plain)) raw = fs.readFileSync(plain);
+  if (!raw) return null;
+  sha.update(name); sha.update(raw);
+  return JSON.parse(raw.toString('utf8'));
+}
+
+function columnKind(rows, key) {
+  let kind = null;
+  for (const r of rows) {
+    const v = r[key];
+    if (v === null) continue;
+    const k = Array.isArray(v) || typeof v === 'object' ? 'JSON'
+      : typeof v === 'boolean' ? 'BOOLEAN'
+      : typeof v === 'number' ? (Number.isInteger(v) ? 'INTEGER' : 'REAL')
+      : 'TEXT';
+    if (!kind) kind = k;
+    else if (kind !== k) {
+      if ((kind === 'INTEGER' && k === 'REAL') || (kind === 'REAL' && k === 'INTEGER')) kind = 'REAL';
+      else throw new Error(`mixed types ${key}: ${kind} vs ${k}`);
+    }
+  }
+  return kind || 'TEXT'; // all-null column: type unknown, nulls preserved
+}
+const encode = (kind, v) => v === null ? null
+  : kind === 'JSON' ? JSON.stringify(v)
+  : kind === 'BOOLEAN' ? (v ? 1 : 0)
+  : v;
+
+function main() {
+  const files = fs.readdirSync(JSON_DIR).filter(f => f.endsWith('.json')).sort();
+  if (files.length !== 79) throw new Error(`expected 79 JSON tables, found ${files.length}`);
+  fs.rmSync(TMP, { force: true });
+  const db = new DatabaseSync(TMP);
+  let totalRows = 0;
+  try {
+    db.exec(`PRAGMA page_size=4096; PRAGMA encoding='UTF-8';
+      PRAGMA journal_mode=DELETE; PRAGMA synchronous=OFF;
+      PRAGMA temp_store=MEMORY; PRAGMA cache_size=-65536;`);
+    db.exec(`CREATE TABLE _geo_meta(key TEXT PRIMARY KEY, value TEXT);
+      CREATE TABLE _geo_counts(table_name TEXT PRIMARY KEY, row_count INTEGER NOT NULL);`);
+    const insCount = db.prepare('INSERT INTO _geo_counts VALUES (?,?)');
+    const indexSql = [];
+    db.exec('BEGIN');
+    for (const file of files) {
+      const table = file.slice(0, -5);
+      const raw = fs.readFileSync(path.join(JSON_DIR, file));
+      sha.update(file); sha.update(raw);
+      const rows = JSON.parse(raw.toString('utf8'));
+      if (!Array.isArray(rows) || !rows.length) throw new Error(`${file}: not a non-empty array`);
+      const keys = Object.keys(rows[0]);
+      const keySet = keys.join('\0');
+      let prevId = -Infinity;
+      for (const r of rows) {
+        if (Object.keys(r).join('\0') !== keySet)
+          throw new Error(`${file}: row id=${r.id} key set/order differs`);
+        if (!Number.isInteger(r.id) || r.id <= prevId)
+          throw new Error(`${file}: ids not unique ascending at ${r.id}`);
+        prevId = r.id;
+      }
+      const kinds = keys.map(k => columnKind(rows, k));
+      const cols = keys.map((k, i) =>
+        `${q(k)} ${kinds[i]}${k === 'id' ? ' PRIMARY KEY' : ''}`).join(',');
+      db.exec(`CREATE TABLE ${q(table)}(${cols})`);
+      const ins = db.prepare(`INSERT INTO ${q(table)} VALUES (${keys.map(() => '?').join(',')})`);
+      for (const r of rows) ins.run(...keys.map((k, i) => encode(kinds[i], r[k])));
+      insCount.run(table, rows.length);
+      totalRows += rows.length;
+      // Parent indexes only where they pay: big tables (the runtime
+      // streams small tables / PK-lookups rows). Partial: most
+      // parent fields are null on most rows.
+      if (rows.length >= 1000) {
+        keys.forEach((k, i) => {
+          if (k !== 'id' && /_id$/.test(k) && kinds[i] === 'INTEGER')
+            indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k)} ON ${q(table)}(${q(k)}) WHERE ${q(k)} IS NOT NULL`);
+        });
+      }
+    }
+    // Junction tables: entity+level lookups during hydrate/related.
+    for (const file of files) {
+      const table = file.slice(0, -5);
+      if (!/_(divisions|districts|upazilas)$/.test(table) && table !== 'port_rivers') continue;
+      const rows = JSON.parse(fs.readFileSync(path.join(JSON_DIR, file), 'utf8'));
+      for (const k of Object.keys(rows[0]).filter(k => k !== 'id'))
+        indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k)} ON ${q(table)}(${q(k)})`);
+    }
+
+    // Junction-derived plural parent fields (rivers.district_ids …),
+    // indexed so ancestor filters are SQL lookups, not table scans.
+    db.exec(`CREATE TABLE _parent_links(table_name TEXT NOT NULL, row_id INTEGER NOT NULL,
+      field TEXT NOT NULL, value_id INTEGER NOT NULL)`);
+    {
+      const ins = db.prepare('INSERT INTO _parent_links VALUES (?,?,?,?)');
+      const entityTable = sing => sing === 'university' ? 'universities' : sing + 's';
+      for (const file of files) {
+        const rows = JSON.parse(fs.readFileSync(path.join(JSON_DIR, file), 'utf8'));
+        const keys = Object.keys(rows[0]);
+        if (keys.length !== 3 || keys[0] !== 'id'
+            || !keys[1].endsWith('_id') || !keys[2].endsWith('_id')) continue;
+        const sing = keys[1].slice(0, -3);
+        const field = keys[2].slice(0, -3) + '_ids';
+        for (const r of rows)
+          ins.run(entityTable(sing), r[keys[1]], field, r[keys[2]]);
+      }
+      indexSql.push('CREATE INDEX "idx_parent_links" ON "_parent_links"(table_name,field,value_id,row_id)');
+    }
+
+    // ---- precompute lookup tables (normalized, one-row reads) ----
+    const totals = readArtifact('totals');
+    db.exec(`CREATE TABLE _totals(table_name TEXT NOT NULL, row_id INTEGER NOT NULL,
+      population INTEGER, households INTEGER, population_male INTEGER,
+      population_female INTEGER, population_hijra INTEGER,
+      PRIMARY KEY(table_name,row_id)) WITHOUT ROWID`);
+    if (totals) {
+      const ins = db.prepare('INSERT INTO _totals VALUES (?,?,?,?,?,?,?)');
+      for (const [k, v] of Object.entries(totals)) {
+        const at = k.lastIndexOf(':');
+        ins.run(k.slice(0, at), Number(k.slice(at + 1)), v[0], v[1], v[2], v[3], v[4]);
+      }
+    }
+    const aggregates = readArtifact('aggregates');
+    db.exec(`CREATE TABLE _aggregate_pop(mouza_id INTEGER PRIMARY KEY,
+        population INTEGER, households INTEGER, population_male INTEGER,
+        population_female INTEGER, population_hijra INTEGER);
+      CREATE TABLE _aggregate_sums(table_name TEXT NOT NULL, row_id INTEGER NOT NULL,
+        value_json TEXT NOT NULL, PRIMARY KEY(table_name,row_id)) WITHOUT ROWID`);
+    if (aggregates) {
+      const insPop = db.prepare('INSERT INTO _aggregate_pop VALUES (?,?,?,?,?,?)');
+      for (const [id, v] of Object.entries(aggregates.pop || {}))
+        insPop.run(Number(id), v[0], v[1], v[2], v[3], v[4]);
+      const insSum = db.prepare('INSERT INTO _aggregate_sums VALUES (?,?,?)');
+      for (const [k, v] of Object.entries(aggregates.sums || {})) {
+        const at = k.lastIndexOf(':');
+        insSum.run(k.slice(0, at), Number(k.slice(at + 1)), JSON.stringify(v));
+      }
+    }
+    const relatedCounts = readArtifact('related_counts');
+    db.exec(`CREATE TABLE _related_counts(field TEXT NOT NULL, parent_id INTEGER NOT NULL,
+      table_name TEXT NOT NULL, row_count INTEGER NOT NULL,
+      PRIMARY KEY(field,parent_id,table_name)) WITHOUT ROWID`);
+    if (relatedCounts) {
+      const ins = db.prepare('INSERT INTO _related_counts VALUES (?,?,?,?)');
+      for (const [field, byParent] of Object.entries(relatedCounts.counts || {}))
+        for (const [parentId, byTable] of Object.entries(byParent))
+          for (const [t, n] of Object.entries(byTable))
+            ins.run(field, Number(parentId), t, n);
+    }
+    const relatedFirst = readArtifact('related_first');
+    db.exec(`CREATE TABLE _related_first(field TEXT NOT NULL, parent_id INTEGER NOT NULL,
+      table_name TEXT NOT NULL, ids_json TEXT NOT NULL,
+      PRIMARY KEY(field,parent_id,table_name)) WITHOUT ROWID`);
+    if (relatedFirst) {
+      const ins = db.prepare('INSERT INTO _related_first VALUES (?,?,?,?)');
+      for (const [field, byParent] of Object.entries(relatedFirst.first || {}))
+        for (const [parentId, byTable] of Object.entries(byParent))
+          for (const [t, ids] of Object.entries(byTable))
+            ins.run(field, Number(parentId), t, JSON.stringify(ids));
+    }
+    const sortOrders = readArtifact('sort_orders');
+    db.exec(`CREATE TABLE _sort_orders(kind TEXT NOT NULL, table_name TEXT NOT NULL,
+      field TEXT NOT NULL, direction TEXT NOT NULL, ids_json TEXT NOT NULL,
+      PRIMARY KEY(kind,table_name,field,direction)) WITHOUT ROWID`);
+    if (sortOrders) {
+      const ins = db.prepare('INSERT INTO _sort_orders VALUES (?,?,?,?,?)');
+      for (const [kind, byTable] of [['page', sortOrders.orders], ['api', sortOrders.apiOrders]])
+        for (const [t, byField] of Object.entries(byTable || {}))
+          for (const [field, byDir] of Object.entries(byField))
+            for (const [dir, ids] of Object.entries(byDir))
+              ins.run(kind, t, field, dir, JSON.stringify(ids));
+    }
+    const analysis = readArtifact('analysis_payload');
+    const analysisPage = readArtifact('analysis_page');
+    const insMeta = db.prepare('INSERT INTO _geo_meta VALUES (?,?)');
+    if (analysis) insMeta.run('analysis_payload', JSON.stringify(analysis));
+    if (analysisPage) insMeta.run('analysis_page', JSON.stringify(analysisPage));
+    insMeta.run('schema_version', '1');
+    insMeta.run('tables', String(files.length));
+    insMeta.run('rows', String(totalRows));
+    insMeta.run('source_sha256', sha.digest('hex'));
+    db.exec('COMMIT');
+    const seenIdx=new Set();
+    for (const sql of indexSql) { const n=sql.match(/CREATE INDEX "([^"]+)"/)[1]; if (seenIdx.has(n)) continue; seenIdx.add(n); db.exec(sql); }
+    db.exec('PRAGMA user_version=1; VACUUM;');
+    const integrity = db.prepare('PRAGMA integrity_check').get();
+    if (!integrity || Object.values(integrity)[0] !== 'ok')
+      throw new Error('integrity_check failed: ' + JSON.stringify(integrity));
+  } catch (e) {
+    db.close();
+    fs.rmSync(TMP, { force: true });
+    throw e;
+  }
+  db.close();
+  fs.renameSync(TMP, OUT);
+  const bytes = fs.statSync(OUT).size;
+  console.log(`geo.sqlite: 79 tables, ${totalRows} rows, ${(bytes / 1048576).toFixed(1)}MB -> ${OUT}`);
+}
+main();
