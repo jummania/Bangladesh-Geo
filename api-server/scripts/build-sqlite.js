@@ -196,7 +196,7 @@ function main() {
       const NUMERIC_INDEX_FIELDS = new Set(['population','households',
         'formed_year','length_km','height_m','area_ha','established_year',
         'beds','seats','discovery_year','registration_no','application_year',
-        'area_acres','teachers','students','lease_value_bdt','opened_year',
+        'area_acres','teachers','students','opened_year',
         'closed_year','train_count','elevation_m','capacity_mw',
         'certificate_year','altitude_m','postcode']);
       keys.forEach((k, i) => {
