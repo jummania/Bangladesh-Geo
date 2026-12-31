@@ -40,13 +40,15 @@ const TRUST_PAGES={
  disclaimer:{bn:'দাবিত্যাগ',en:'Disclaimer',
   descBn:'Bangladesh Geo-র দাবিত্যাগ: তথ্যে ফাঁক থাকতে পারে, সরকারি কাজে মূল সূত্রে যাচাই করুন।',
   descEn:'Bangladesh Geo disclaimer: data may have gaps; verify with the original source for official use.',
-  bodyBn:`<p>আমরা যাচাই ছাড়া কোনো তথ্য দেখাই না, তবু তথ্যে ফাঁক ও ভুল থাকতে পারে:</p>
+  bodyBn:`<p><strong>এটি কোনো সরকারি ওয়েবসাইট নয় এবং সরকারের সঙ্গে এর কোনো সংশ্লিষ্টতা নেই। দেশকে ভালোবেসে, দেশের সাধারণ পাবলিক তথ্য সহজে পাওয়ার লক্ষ্যে আমরা সেগুলো একই প্ল্যাটফর্মে সাজাচ্ছি মাত্র।</strong></p>
+<p>আমরা যাচাই ছাড়া কোনো তথ্য দেখাই না, তবু তথ্যে ফাঁক ও ভুল থাকতে পারে:</p>
 <ul><li>তালিকার সংখ্যা মানে “আমাদের কাছে তালিকাভুক্ত” — বাংলাদেশে এর বাইরে আরও থাকতে পারে। কোনো তালিকাই সম্পূর্ণ বলে দাবি করা হয় না; প্রতিটি তালিকার সূত্র <a href="/sources">তথ্যসূত্র</a> পেজে দেওয়া আছে।</li>
 <li>কিছু জায়গার বাংলা নাম, অবস্থান (অক্ষাংশ-দ্রাঘিমাংশ) বা ছোট parent এখনো পাওয়া যায়নি — সেগুলো ফাঁকা রাখা হয়েছে, অনুমান করে বসানো হয়নি। যেখানে অবস্থান আনুমানিক, সেখানে তা চিহ্নিত করা আছে।</li>
 <li>বন্দর, বিমানবন্দর ইত্যাদির অবস্থা (চালু/ঘোষিত/নির্মাণাধীন) সময়ের সঙ্গে বদলায়। ফুটারে সর্বশেষ হালনাগাদের তারিখ দেওয়া আছে।</li>
 <li>সরকারি, আইনি বা জমি-সংক্রান্ত কাজে এই সাইটের তথ্যের উপর নির্ভর না করে মূল সরকারি সূত্রে যাচাই করুন।</li></ul>
 <p>ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>-এ জানান — যাচাই করে ঠিক করা হবে।</p>`,
-  bodyEn:`<p>We show no data without verification, yet gaps and errors can remain:</p>
+  bodyEn:`<p><strong>This is not a government website and has no affiliation with the government. Out of love for the country, we are simply arranging its public data on one platform so it is easy to find.</strong></p>
+<p>We show no data without verification, yet gaps and errors can remain:</p>
 <ul><li>List counts mean “listed with us so far” — more may exist in Bangladesh beyond our list. No list is claimed complete; each list's source is named on the <a href="/sources?lang=en">Sources</a> page.</li>
 <li>Some places still lack a Bengali name, coordinates or a smaller parent — those are left blank, never guessed. Where a location is approximate, it is labelled as such.</li>
 <li>Status values (operational/declared/under construction) for ports, airports and the like change over time. The footer shows the last-updated date.</li>
