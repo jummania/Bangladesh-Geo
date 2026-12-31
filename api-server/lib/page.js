@@ -71,7 +71,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode'],bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
  thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn'],bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
  'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type'],bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
- 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','tag'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','tag'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
  rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id','length_km','source_mouth','outfall_mouth'],bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
  haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
  bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
@@ -80,9 +80,9 @@ const TABLES={
  hills:{file:'hills',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','height_m'],bn:'পাহাড়',en:'Hill',pluralBn:'পাহাড়সমূহ',pluralEn:'Hills'},
  waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids'],bn:'ঝরনা',en:'Waterfall',pluralBn:'ঝরনাসমূহ',pluralEn:'Waterfalls'},
  forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type','area_ha','established_year'],bn:'বন ও জাতীয় উদ্যান',en:'Forest & National Park',pluralBn:'বন ও জাতীয় উদ্যানসমূহ',pluralEn:'Forests & National Parks'},
- 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn','train_count','platforms','tracks','parking','bicycle','disabled_access','line_en','line_bn','opened_year','closed_year'],bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
- airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','operator_en','elevation_m','authority'],bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
- ports:{file:'ports',filters:['village_id','city_area_id','municipality_area_id','union_id','union_ids','thana_id','thana_ids','municipality_id','municipality_ids','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','river_ids','type','status'],bn:'নদী-বন্দর',en:'River Port',pluralBn:'নদী-বন্দরসমূহ',pluralEn:'River Ports'},
+ 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn','train_count','platforms','tracks','parking','bicycle','disabled_access','line_en','line_bn','opened_year','closed_year'],bn:'রেলস্টেশন',en:'Railway Station',pluralBn:'রেলস্টেশনসমূহ',pluralEn:'Railway Stations'},
+ airports:{file:'airports',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','operator_en','elevation_m','authority'],bn:'বিমানবন্দর',en:'Airport',pluralBn:'বিমানবন্দরসমূহ',pluralEn:'Airports'},
+ ports:{file:'ports',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','union_ids','thana_id','thana_ids','municipality_id','municipality_ids','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','river_ids','type','status'],bn:'নদী-বন্দর',en:'River Port',pluralBn:'নদী-বন্দরসমূহ',pluralEn:'River Ports'},
  'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private','beds'],bn:'স্বাস্থ্য প্রতিষ্ঠান',en:'Health Facility',pluralBn:'স্বাস্থ্য প্রতিষ্ঠানসমূহ',pluralEn:'Health Facilities'},
  'education-institutions':{file:'education_institutions',filters:['thana_id','upazila_id','district_id','division_id','eiin','type','level','management','is_mpo','post_office_en'],bn:'শিক্ষা প্রতিষ্ঠান',en:'Education Institution',pluralBn:'শিক্ষা প্রতিষ্ঠানসমূহ',pluralEn:'Education Institutions'},
  'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','teachers','students','cluster_en','cluster_bn'],bn:'সরকারি প্রাথমিক বিদ্যালয়',en:'Govt. Primary School',pluralBn:'সরকারি প্রাথমিক বিদ্যালয়সমূহ',pluralEn:'Govt. Primary Schools'},
@@ -90,7 +90,7 @@ const TABLES={
  cantonments:{file:'cantonments',filters:['union_id','thana_id','upazila_id','district_id','division_id'],bn:'সেনানিবাস',en:'Cantonment',pluralBn:'সেনানিবাসসমূহ',pluralEn:'Cantonments'},
  hatbazars:{file:'hatbazars',filters:['union_id','upazila_id','district_id','division_id','lease_value_bdt','area_acres','chandina_viti_count'],bn:'হাটবাজার',en:'Hatbazar',pluralBn:'হাটবাজারসমূহ',pluralEn:'Hatbazars'},
  'fire-stations':{file:'fire_stations',filters:['union_id','thana_id','municipality_id','upazila_id','city_area_id','district_id','division_id','type'],bn:'ফায়ার স্টেশন',en:'Fire Station',pluralBn:'ফায়ার স্টেশনসমূহ',pluralEn:'Fire Stations'},
- 'bus-terminals':{file:'bus_terminals',filters:['city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','district_id','division_id','type'],bn:'বাস টার্মিনাল',en:'Bus Terminal',pluralBn:'বাস টার্মিনালসমূহ',pluralEn:'Bus Terminals'},
+ 'bus-terminals':{file:'bus_terminals',filters:['city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','district_id','division_id','type'],bn:'বাস টার্মিনাল',en:'Bus Terminal',pluralBn:'বাস টার্মিনালসমূহ',pluralEn:'Bus Terminals'},
  mouzas:{file:'mouzas',filters:['union_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id','code','ward'],bn:'মৌজা',en:'Mouza',pluralBn:'মৌজাসমূহ',pluralEn:'Mouzas'},
  'bank-branches':{file:'bank_branches',filters:['thana_id','upazila_id','district_id','division_id','bank_en','bank_code','branch_code','is_head_office'],bn:'ব্যাংক শাখা',en:'Bank Branch',pluralBn:'ব্যাংক শাখাসমূহ',pluralEn:'Bank Branches'},
  'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','seats'],bn:'মেডিকেল কলেজ',en:'Medical College',pluralBn:'মেডিকেল কলেজসমূহ',pluralEn:'Medical Colleges'},
@@ -98,7 +98,7 @@ const TABLES={
  'gi-products':{file:'gi_products',filters:['union_id','thana_id','upazila_id','district_id','division_id','application_year','certificate_year'],bn:'ভৌগোলিক নির্দেশক পণ্য',en:'GI Product',pluralBn:'ভৌগোলিক নির্দেশক পণ্যসমূহ',pluralEn:'GI Products'},
  'export-processing-zones':{file:'export_processing_zones',filters:['union_id','thana_id','upazila_id','district_id','division_id','type','status','established_year','area_acres'],bn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',en:'Export Processing Zone',pluralBn:'রপ্তানি প্রক্রিয়াকরণ অঞ্চলসমূহ',pluralEn:'Export Processing Zones'},
  'weather-stations':{file:'weather_stations',filters:['union_id','thana_id','upazila_id','district_id','division_id','established_year','altitude_m'],bn:'আবহাওয়া কেন্দ্র',en:'Weather Station',pluralBn:'আবহাওয়া কেন্দ্রসমূহ',pluralEn:'Weather Stations'},
- universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','eiin','established_year'],bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
+ universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','eiin','established_year'],bn:'বিশ্ববিদ্যালয়',en:'University',pluralBn:'বিশ্ববিদ্যালয়সমূহ',pluralEn:'Universities'},
 };
 const TABLE_TAB={divisions:'browse',districts:'districts',upazilas:'upazilas',unions:'unions',villages:'villages',
  'city-corporations':'city','city-areas':'city-areas',municipalities:'municipality','municipality-areas':'municipality-areas',
@@ -122,12 +122,13 @@ const bnFmt=new Intl.NumberFormat('bn-BD');
 // Shared with lib/handler.js in one process (shared hosting): one
 // parsed copy of each table, LRU-capped by GEO_DATA_CACHE_MB there.
 function load(name){return sharedCache.load(name,hydrate);}
+function loadRows(name,ids){return sharedCache.loadRows(name,ids,hydrate);}
 // Field order (Jumman, 2026-12-27): id first, then parent ids
 // smallest-to-largest (village/city-area/municipality-area -> union/
 // thana/municipality -> upazila -> city corporation -> district ->
 // division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
 // already follow it; derived/enriched fields are placed by this too.
-const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','registered_name_bn','registered_name_en','type','type_bn','type_en','tags','tags_bn','tags_en'];
+const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','mouza_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','registered_name_bn','registered_name_en','type','type_bn','type_en','tags','tags_bn','tags_en'];
 const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
 function reorderRow(row){
  // Stored rows already follow the order; sorting 90k villages on
@@ -198,7 +199,14 @@ function hydrate(name,data){
    r.tags_bn=r.tags.map(t=>touristType.TAG_LABELS[t][0]);
    r.tags_en=r.tags.map(t=>touristType.TAG_LABELS[t][1]);}
  }
- for(const r of data)reorderRow(r);
+ // Stored rows already follow FIELD_ORDER (mouza_id included), so
+ // re-checking every row was the single biggest cold-load cost
+ // (reorderRow ~28% of a cold search; villages re-sorted all
+ // 90,049 rows because mouza_id had no rank). Only tables where
+ // hydrate derived/appended fields, or city_areas (thana_bn stored
+ // last), need the pass.
+ if(sing||name==='city_areas'||['city_corporations','municipalities','thanas','post_offices','postcodes','mass_graves','tourist_places'].includes(name))
+  for(const r of data)reorderRow(r);
  return data;
 }
 
@@ -208,10 +216,24 @@ function getTemplate(){
  return template;
 }
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const idCache={};
-const byId=(table,id)=>{if(id==null)return null;
- if(!idCache[table]){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);}
- return idCache[table].get(Number(id))||null;};
+const idCache={},singleCache={};
+const BIG_TABLES=new Set(['villages','mouzas','primary-schools','health-facilities','education-institutions']);
+const byId=(table,id)=>{if(id==null)return null;id=Number(id);
+ if(idCache[table])return idCache[table].get(id)||null;
+ // A search result naming its mouza/village must not parse that
+ // whole big table cold just for one parent row.
+ if(BIG_TABLES.has(table)){
+   const key=table+':'+id;
+   if(!(key in singleCache)){
+     const map=loadRows(TABLES[table].file,[id]);
+     singleCache[key]=map?map.get(id)||null:null;
+     if(!map){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);
+       return idCache[table].get(id)||null;}
+   }
+   return singleCache[key];
+ }
+ idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);
+ return idCache[table].get(id)||null;};
 // Detail URL slug (Jumman, 2026-12-28; everywhere 2026-12-29
 // plain222): /<table>/<id>/<slug> on EVERY detail page. The id
 // stays the identity (same-name places never collide). Slug source,
@@ -2188,14 +2210,16 @@ function buildSearchIndex(){
   if(raw.subarray(0,6).toString('latin1')==='BGIX2\n'){
    const nl=raw.indexOf(10,6),head=JSON.parse(raw.subarray(6,nl).toString('utf8'));
    const n=head.n,sup=head.sup||0;let p=nl+1;
-   const ids=new Int32Array(n);
-   for(let i=0;i<n;i++){ids[i]=raw.readInt32LE(p);p+=4;}
+   // Typed views over copies of the header arrays (alignment-safe),
+   // not 359k readInt32LE/readUInt16LE calls.
+   const ids=new Int32Array(raw.buffer.slice(raw.byteOffset+p,raw.byteOffset+p+n*4));p+=n*4;
+   const fLen=new Uint16Array(raw.buffer.slice(raw.byteOffset+p,raw.byteOffset+p+n*2));p+=n*2;
    const fOff=new Int32Array(n+1);
-   for(let i=0;i<n;i++){fOff[i+1]=fOff[i]+raw.readUInt16LE(p)+1;p+=2;}
-   const supIdx=new Int32Array(sup);
-   for(let i=0;i<sup;i++){supIdx[i]=raw.readInt32LE(p);p+=4;}
+   for(let i=0;i<n;i++)fOff[i+1]=fOff[i]+fLen[i]+1;
+   const supIdx=new Int32Array(raw.buffer.slice(raw.byteOffset+p,raw.byteOffset+p+sup*4));p+=sup*4;
+   const supLen=new Uint16Array(raw.buffer.slice(raw.byteOffset+p,raw.byteOffset+p+sup*2));p+=sup*2;
    const supOff=new Int32Array(sup+1);
-   for(let i=0;i<sup;i++){supOff[i+1]=supOff[i]+raw.readUInt16LE(p)+1;p+=2;}
+   for(let i=0;i<sup;i++)supOff[i+1]=supOff[i]+supLen[i]+1;
    const fjoinedAll=raw.subarray(p,p+head.fBytes).toString('utf8');p+=head.fBytes;
    const supAll=sup?raw.subarray(p,p+head.supBytes).toString('utf8'):'';
    const tables=[],tableIdx=new Uint8Array(n);let at=0;
@@ -2389,8 +2413,10 @@ function searchSinglePage(nt,ft){
     }
     const rowByTable=new Map();
     for(const [table,idList] of byTable){
-      const want=new Set(idList),map=new Map();
-      for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);
+      // Candidate rows only — never parse a whole big table cold.
+      let map=loadRows(TABLES[table].file,idList);
+      if(!map){const want=new Set(idList);map=new Map();
+        for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);}
       rowByTable.set(table,map);
     }
     for(const i of cand){
@@ -2434,7 +2460,9 @@ function searchMultiPage(tokens){
   }
   for(const [table,idSet] of byTable){
     if(!TABLES[table])continue;
-    for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
+    const map=loadRows(TABLES[table].file,[...idSet]);
+    if(map)for(const row of map.values())consider(table,row);
+    else for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
   }
   return scored;
 }
@@ -2897,7 +2925,7 @@ module.exports=async(req,res)=>{
     const PARENT_TABLE={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',city_corporation_id:'city-corporations',municipality_id:'municipalities',village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',special_unit_id:'special-units'};
     const parentHint=Object.keys(PARENT_TABLE).filter(f=>cfg.filters.includes(f)&&q[f])
       .map(f=>{const r=byId(PARENT_TABLE[f],q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');
-    const parentField=['village_id','city_area_id','municipality_area_id','union_id','thana_id','special_unit_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id']
+    const parentField=['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','special_unit_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id']
       .find(f=>cfg.filters.includes(f)&&q[f]);
     const parentTable=parentField?PARENT_TABLE[parentField]:null;
     const parentRow=parentField?byId(parentTable,q[parentField]):null;

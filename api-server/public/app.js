@@ -110,29 +110,6 @@ async function fetchT(url, opts = {}, ms = 15000) {
     throw e;
   } finally { if (timer) clearTimeout(timer); }
 }
-// Cold-start retry (Jumman, 2026-12-31: first query showed the error
-// toast, the same query again worked). On shared hosting the first
-// search after Passenger spawns Node gunzips+parses the search index
-// and every candidate table (~9s local, more on the host), so it can
-// hit the fetch deadline or a LiteSpeed 503 while the process warms;
-// the identical second request is then fast. Retry network/timeout/
-// 5xx twice with a short pause instead of making the visitor retry
-// by hand. A superseded navigation (AbortError) never retries.
-async function fetchRetry(url, opts = {}, ms = 30000) {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      const res = await fetchT(url, opts, ms);
-      if (res.status < 500 || attempt >= 2) return res;
-      if (res.body && res.body.cancel) res.body.cancel().catch(() => {});
-    } catch (e) {
-      if (!e || e.name === "AbortError" || !e.network || attempt >= 2) throw e;
-    }
-    await new Promise(r => setTimeout(r, 1000 * (attempt + 1)));
-    if (opts.signal && opts.signal.aborted) {
-      const err = new Error("aborted"); err.name = "AbortError"; throw err;
-    }
-  }
-}
 function toast(msg) {
   const el = $("toast"); if (!el) return; el.textContent = msg; el.classList.remove("hidden");
   setTimeout(() => el.classList.add("hidden"), 4200);
@@ -344,7 +321,7 @@ function initLazyRegions(){
     u.searchParams.set("fragment","table");
     u.searchParams.set("region",el.dataset.region);
     try{
-      const res=await fetchRetry(u.pathname+u.search,{headers:{"Accept":"text/html"}});
+      const res=await fetchT(u.pathname+u.search,{headers:{"Accept":"text/html"}});
       if(!res.ok)throw new Error("HTTP "+res.status);
       const doc=new DOMParser().parseFromString(await res.text(),"text/html");
       const region=doc.querySelector(".table-region");
@@ -454,7 +431,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
         // are browser max-age=0 now, so the cached-301 loop it guarded
         // against cannot recur; fragment/page responses carry
         // max-age=300 + long CDN s-maxage.
-        const res = await fetchRetry(fragPath, { headers: { "Accept": "text/html" },
+        const res = await fetchT(fragPath, { headers: { "Accept": "text/html" },
           signal: spaAbort ? spaAbort.signal : undefined });
         if(res.ok){
           frag = await res.text();
@@ -591,7 +568,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
     }
     let html = spaCache.get(path);
     if(!html){
-      const res = await fetchRetry(path, { headers: { "Accept": "text/html" },
+      const res = await fetchT(path, { headers: { "Accept": "text/html" },
         signal: spaAbort ? spaAbort.signal : undefined });
       if(!res.ok && res.status !== 404){
         const err = new Error("HTTP " + res.status); err.network = true; throw err;

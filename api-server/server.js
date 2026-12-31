@@ -224,29 +224,17 @@ server.keepAliveTimeout = 5000;
 const port = process.env.PORT || 3000;
 server.listen(port, process.env.HOST || undefined, () => {
   console.log(`Bangladesh Geo listening on ${port} (data cache cap ${process.env.GEO_DATA_CACHE_MB}MB)`);
-  // Lightweight cold start (plain231): villages+mouzas are the two
-  // big parses (~1.8s together local) behind village/mouza detail
-  // and their breadcrumbs. Parse them once at idle, one per tick,
-  // so the first real visitor after a restart+purge does not pay
-  // it. Same RAM/CPU as the first detail request would use anyway;
-  // GEO_WARMUP=0 disables.
-  // The search index joins first (2026-12-31): a cold first search
-  // parses it plus every candidate table (~9s local, more on this
-  // host) and timed out into the error toast, while the same query
-  // again was fast. Warming the index at idle removes its share;
-  // app.js also retries a cold 5xx/timeout automatically.
+  // Cold start (root fix, 2026-12-31): do NOT synchronously parse
+  // big tables here — that blocks the event loop and the first
+  // visitor queues behind it. Search no longer parses candidate
+  // tables whole (lib/shared-cache.js loadRows extracts only the
+  // candidate rows), and reorderRow no longer re-sorts every row of
+  // the big tables, so a cold first search/detail is fast on its
+  // own. Only the search index is warmed, at idle.
   if (process.env.GEO_WARMUP !== '0') {
-    const warm = ['searchIndex', 'villages', 'mouzas'];
-    const next = () => {
-      const name = warm.shift();
-      if (!name) return;
-      try {
-        if (name === 'searchIndex') page._warmSearch();
-        else page._load(name);
-      } catch (e) { console.error('warmup', name, e.message); }
-      setImmediate(next);
-    };
-    setTimeout(next, 1000).unref();
+    setTimeout(() => {
+      try { page._warmSearch(); } catch (e) { console.error('warmup searchIndex', e.message); }
+    }, 1000).unref();
   }
 });
 
