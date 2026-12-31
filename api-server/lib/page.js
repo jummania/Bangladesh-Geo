@@ -1309,7 +1309,7 @@ function render(meta,prerender,status){
    html=html.replace('aria-label="তালিকা"','aria-label="Lists"');
    html=html.replace('aria-label="বিশ্বাস ও যোগাযোগ"','aria-label="Trust and contact"');
    html=html.replace(/<p class="hero-note">[\s\S]*?<\/p>/,
-     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/search?q=Talshahar&amp;lang=en#results">Search Talshahar</a></p>');
+     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/api/search?q=Talshahar">Search Talshahar</a></p>');
    html=html.split('<small class="brand-alt">Bangladesh Geo</small>').join('<small class="brand-alt">বাংলাদেশ জিও</small>');
    html=html.split('<span class="brand-alt">Bangladesh Geo</span>').join('<span class="brand-alt">বাংলাদেশ জিও</span>');
    html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results">',
