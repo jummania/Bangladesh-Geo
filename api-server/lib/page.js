@@ -3113,6 +3113,7 @@ module.exports=async(req,res)=>{
 
 // For api-server/scripts/build-related-counts.js only (not HTTP).
 module.exports._load=load;
+module.exports._warmSearch=searchIndex; // server.js idle warmup
 module.exports._TABLES=TABLES;
 module.exports._matchesParent=matchesParent;
 module.exports._RELATED=RELATED;
