@@ -190,6 +190,16 @@ const server = http.createServer((req, res) => {
       purge(req, res);
       return;
     }
+    if (pathname === '/og.png') {
+      if (req.method !== 'GET' && req.method !== 'HEAD') { sendText(req, res, 405, 'Method not allowed', 'no-store'); return; }
+      const img = require('./lib/og-image');
+      res.statusCode = 200;
+      res.setHeader('Content-Type', 'image/png');
+      res.setHeader('Content-Length', img.length);
+      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+      res.end(req.method === 'HEAD' ? '' : img);
+      return;
+    }
     if (serveStatic(req, res, pathname)) return;
     if (pathname === '/api' || pathname.startsWith('/api/')) {
       Promise.resolve(api(req, res)).catch(err => fail(req, res, err));
