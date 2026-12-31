@@ -28,7 +28,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // glance. Read from the deployed clone's .git (repo root is one level
 // above api-server/). Zip deploys have no .git: BUILD_VERSION
 // fallback, bump it with each plainNNN commit. Cached 60s.
-const BUILD_VERSION='plain252';
+const BUILD_VERSION='plain257';
 let versionCache={at:0,hash:''};
 function deployedHash(){
  const now=Date.now();
@@ -217,7 +217,7 @@ function getTemplate(){
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 // Bounded LRU caches (plain250): singleCache/idCache grew forever —
 // a crawler walking village/mouza detail pages pinned every row it
-// touched, outside the shared-cache cap and its stats.
+// touched, outside the data-store cache and its stats.
 const singleCache=new Map();
 const lruSet=(map,key,value,cap)=>{if(map.has(key))map.delete(key);
  map.set(key,value);while(map.size>cap)map.delete(map.keys().next().value);return value;};
@@ -1294,7 +1294,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  add('তারিখ',row.date);
  add('দাগ নম্বর',row.dag_no);add('খতিয়ান নম্বর',row.khatian_no);
  // Child numeric aggregates (all parents, 2026-12-28): sums of the
- // listed children under this parent, from aggregates.json.gz.
+ // listed children under this parent, from SQLite aggregates.
  {const sums=dataStore.aggregateSums(table,row.id);
   if(sums){
    const AGG=[['primary_teachers','সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক (মোট)','Govt. primary school teachers (total)','জন',''],
@@ -2649,7 +2649,7 @@ function canonSlug(s){
 // full table inline, JS on/off identical (Jumman, 2026-12-30:
 // link-based sections are for /analysis only, nowhere else — no
 // placeholder + 'তালিকা দেখুন' link sections here). Counts for the
-// detail facts come from precomputed data/related_counts.json.gz
+// detail facts come from precomputed SQLite related counts
 // (scripts/build-related-counts.js; regenerate after data changes);
 // ?q= search-filtered detail and a missing counts file count from
 // the rows themselves. RELATED mirrors the API parent filters

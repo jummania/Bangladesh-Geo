@@ -1,4 +1,4 @@
-// Build data/aggregates.json.gz — child aggregates per parent row
+// Build temp precompute aggregates.json.gz — child aggregates per parent row
 // (Jumman, 2026-12-28: a mouza's villages' combined details ARE the
 // mouza's details; same for every parent).
 // Run after ANY data change (same rule as totals/search index):
@@ -96,6 +96,8 @@ for(const row of load('rivers'))
 
 const json=JSON.stringify({v:1,pop,sums});
 const gz=zlib.gzipSync(Buffer.from(json,'utf8'),{level:9});
-const out=path.join(__dirname,'..','data','aggregates.json.gz');
+const PRECOMPUTE_DIR=process.env.GEO_PRECOMPUTE_DIR||path.join(require('os').tmpdir(),'bangladesh-geo-precomputes');
+fs.mkdirSync(PRECOMPUTE_DIR,{recursive:true});
+const out=path.join(PRECOMPUTE_DIR,'aggregates.json.gz');
 fs.writeFileSync(out,gz);
 console.log(`aggregates: mouza pop ${Object.keys(pop).length}, sum parents ${Object.keys(sums).length}, json ${json.length} chars, gz ${gz.length} bytes -> ${out}`);

@@ -1,4 +1,4 @@
-// Build data/related_first.json — first 10 related row ids per
+// Build temp precompute related_first.json — first 10 related row ids per
 // division/district/upazila detail section (plain255, better way
 // than runtime patching: the detail page's first page is known at
 // build time, like related_counts and analysis_payload).
@@ -50,7 +50,9 @@ for(const field of FIELDS){
   }
 }
 const json=JSON.stringify({v:1,first});
-const out=path.join(__dirname,'..','data','related_first.json');
+const PRECOMPUTE_DIR=process.env.GEO_PRECOMPUTE_DIR||path.join(require('os').tmpdir(),'bangladesh-geo-precomputes');
+fs.mkdirSync(PRECOMPUTE_DIR,{recursive:true});
+const out=path.join(PRECOMPUTE_DIR,'related_first.json');
 fs.writeFileSync(out,json);
 const parents=Object.values(first).reduce((a,c)=>a+Object.keys(c).length,0);
 console.log(`related_first: ${parents} parents, json ${json.length} chars -> ${out}`);

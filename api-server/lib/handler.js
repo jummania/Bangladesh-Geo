@@ -755,7 +755,7 @@ function hydrate(name,data){
 
 // Totals/aggregates are normalized SQLite lookups (data-store).
 // Bounded LRU (plain250): parentCache pinned a whole id->row map
-// per table forever, outside the shared-cache cap/stats. Big-table
+// per table forever, outside the data-store cache/stats. Big-table
 // parents (mouza/village/area names for one detail row) go through
 // parentRow: extracting one row must not parse 63k mouzas / 90k
 // villages (that was /api/villages/8191 at 62.5MB cache for 1KB).

@@ -225,7 +225,7 @@ server.listen(port, process.env.HOST || undefined, () => {
   // Cold start (root fix, 2026-12-31): do NOT synchronously parse
   // big tables here — that blocks the event loop and the first
   // visitor queues behind it. Search no longer parses candidate
-  // tables whole (lib/shared-cache.js loadRows extracts only the
+  // tables whole (lib/data-store.js loadRows extracts only the
   // candidate rows), and reorderRow no longer re-sorts every row of
   // the big tables, so a cold first search/detail is fast on its
   // own. Only the search index is warmed, at idle.

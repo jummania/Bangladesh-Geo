@@ -1,4 +1,4 @@
-// Build data/sort_orders.json — name_bn/name_en sort order (row ids,
+// Build temp precompute sort_orders.json — name_bn/name_en sort order (row ids,
 // asc + desc) for the five big tables (plain255). A cold
 // /villages?sort=name_bn parsed 90,049 rows and collator-sorted
 // them (~1.1s) to show 10; the order is known at build time.
@@ -31,6 +31,8 @@ for(const t of BIG){
   }
 }
 const json=JSON.stringify({v:1,orders,apiOrders});
-const out=path.join(__dirname,'..','data','sort_orders.json');
+const PRECOMPUTE_DIR=process.env.GEO_PRECOMPUTE_DIR||path.join(require('os').tmpdir(),'bangladesh-geo-precomputes');
+fs.mkdirSync(PRECOMPUTE_DIR,{recursive:true});
+const out=path.join(PRECOMPUTE_DIR,'sort_orders.json');
 fs.writeFileSync(out,json);
 console.log(`sort_orders: ${BIG.length} tables, json ${json.length} chars -> ${out}`);
