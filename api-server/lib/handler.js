@@ -344,15 +344,18 @@ function buildSearchIndex(){
  }catch(e){_searchIndexBad=true;}
  return _searchIndex;
 }
+const CANDIDATE_CAP=25000;
 function indexCandidates(term,ft){
  // Row indexes (index order) whose haystack may contain term/ft;
- // scoring the candidates decides the real matches.
+ // scoring the candidates decides the real matches. Candidate cap
+ // (plain250, mirrors page.js): q=a matched 340,205 rows; normal
+ // queries are far below the cap (ঢাকা 399, পদ্মা 185, তালশহর 13).
  const idx=searchIndex();if(!idx)return null;
  const found=new Set();
  const scan=(hay,off,needle,map)=>{
    if(!needle)return;
    let pos=hay.indexOf(needle);
-   while(pos!==-1){
+   while(pos!==-1&&found.size<CANDIDATE_CAP){
      let lo=0,hi=off.length-2;
      while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
      found.add(map?map[lo]:lo);
@@ -451,7 +454,7 @@ function parentHaystack(table,row){
       if(r[field]==null||!TABLES[pt])continue;
       for(const id of (Array.isArray(r[field])?r[field]:[r[field]])){
         const key=pt+':'+id;if(seen.has(key))continue;seen.add(key);
-        const pr=parents(pt)[id];if(!pr)continue;
+        const pr=parentRow(pt,id);if(!pr)continue;
         if(pr.name_bn)names.push(norm(pr.name_bn));
         if(pr.name_en)names.push(norm(pr.name_en));
         walk(pt,pr,depth+1);
@@ -577,6 +580,11 @@ function searchAll(term,ft){
   // word, so substring search alone hid them — then other tables'
   // normal matches. Villages (90,049) keep boost-only behaviour.
   const generic=GENERIC_TABLE[foldBn(term)];
+  // Short-query guard (plain250, mirrors page.js): 1-2 character
+  // non-digit terms match a third of the database; generic table
+  // words (চর, বিল) and digit codes still search normally.
+  const core=term.replace(/[^\p{L}\p{M}\p{N}]/gu,'');
+  if(core.length<3&&!/^\d+$/.test(core)&&!generic)return [];
   if(generic&&generic!=='villages'&&TABLES[generic]){
     // Fractional score keeps the table's own (id) order on the first
     // page instead of shortest-name-first obscurities.
@@ -609,17 +617,18 @@ function loadRows(name,ids){return sharedCache.loadRows(name,ids,hydrate);}
 // division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
 // already follow it; derived/enriched fields are placed by this too.
 const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','mouza_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','registered_name_bn','registered_name_en','type','type_bn','type_en','tags','tags_bn','tags_en'];
-const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
+const FIELD_RANK={};FIELD_ORDER.forEach((k,i)=>FIELD_RANK[k]=i);FIELD_RANK.nearest_parent=1000;
 function reorderRow(row){
  // Stored rows already follow the order; sorting 90k villages on
  // every cold load was pure waste. Stable sort would keep a
  // rank-sorted row as-is, so skipping is identical.
+ const keys=Object.keys(row);
  let prev=-1,ordered=true;
- for(const k of Object.keys(row)){const r=FIELD_RANK.get(k)??100;if(r<prev){ordered=false;break;}prev=r;}
+ for(const k of keys){const r=FIELD_RANK[k]??100;if(r<prev){ordered=false;break;}prev=r;}
  if(ordered)return row;
- const entries=Object.entries(row).sort((a,b)=>(FIELD_RANK.get(a[0])??100)-(FIELD_RANK.get(b[0])??100));
- for(const k of Object.keys(row))delete row[k];
- for(const [k,v] of entries)row[k]=v;
+ const entries=keys.map(k=>[FIELD_RANK[k]??100,k,row[k]]).sort((a,b)=>a[0]-b[0]);
+ for(const k of keys)delete row[k];
+ for(const [,k,v] of entries)row[k]=v;
  return row;
 }
 // Parent-derivable fields are not stored in the data files (Jumman,
@@ -679,14 +688,12 @@ function hydrate(name,data){
    r.tags_bn=r.tags.map(t=>touristType.TAG_LABELS[t][0]);
    r.tags_en=r.tags.map(t=>touristType.TAG_LABELS[t][1]);}
  }
- // Stored rows already follow FIELD_ORDER (mouza_id included), so
- // re-checking every row was the single biggest cold-load cost
- // (reorderRow ~28% of a cold search; villages re-sorted all
- // 90,049 rows because mouza_id had no rank). Only tables where
- // hydrate derived/appended fields, or city_areas (thana_bn stored
- // last), need the pass.
- if(sing||name==='city_areas'||['city_corporations','municipalities','thanas','post_offices','postcodes','mass_graves','tourist_places'].includes(name))
-  for(const r of data)reorderRow(r);
+ // No reorder pass here (plain250): derived fields append at the
+ // end, but every consumer reads fields by name and API enrich()
+ // reorders its output copy — re-sorting every row of post_offices/
+ // tourist/mass-graves/junction tables on cold load cost ~330ms
+ // of a district detail for no visible difference (verified
+ // byte-identical page/API output).
  return data;
 }
 
@@ -722,17 +729,57 @@ function totals(){
  for(const r of load('municipality_areas')){add('mouzas',r.mouza_id,r);add('municipalities',r.municipality_id,r);up(muniUp[r.municipality_id],r);}
  totalsCache=T;return T;
 }
-const parentCache={};
+// Bounded LRU (plain250): parentCache pinned a whole id->row map
+// per table forever, outside the shared-cache cap/stats. Big-table
+// parents (mouza/village/area names for one detail row) go through
+// parentRow: extracting one row must not parse 63k mouzas / 90k
+// villages (that was /api/villages/8191 at 62.5MB cache for 1KB).
+const parentCache=new Map(),parentSingleCache=new Map(),parentSingleMisses=new Map();
+const lruSet=(map,key,value,cap)=>{if(map.has(key))map.delete(key);
+ map.set(key,value);while(map.size>cap)map.delete(map.keys().next().value);return value;};
+const BIG_PARENT_TABLES=new Set(['villages','mouzas','city-areas','municipality-areas','primary-schools','health-facilities','education-institutions']);
 function parents(table){
- if(table){ if(!parentCache[table]){parentCache[table]={};for(const r of load(TABLES[table].file))parentCache[table][r.id]=r;} return parentCache[table]; }
+ if(table){
+   const hit=parentCache.get(table);
+   if(hit){parentCache.delete(table);parentCache.set(table,hit);return hit;}
+   const map={};for(const r of load(TABLES[table].file))map[r.id]=r;
+   return lruSet(parentCache,table,map,48);
+ }
  const byId={};for(const t of Object.keys(TABLES))byId[t]=parents(t);return byId;
+}
+function parentRow(table,id){
+ if(id==null||!TABLES[table])return null;
+ if(!BIG_PARENT_TABLES.has(table)||sharedCache.peek(TABLES[table].file))
+   return parents(table)[id]||null;
+ const key=table+':'+id;
+ if(parentSingleCache.has(key)){const v=parentSingleCache.get(key);
+   parentSingleCache.delete(key);parentSingleCache.set(key,v);return v;}
+ const row=sharedCache.rowById(TABLES[table].file,Number(id),hydrate);
+ return lruSet(parentSingleCache,key,row,512);
 }
 // Add resolved ancestor ids/names so list tables can show dynamic columns
 // (ইউনিয়ন/উপজেলা/জেলা/বিভাগ/সিটি কর্পোরেশন/পৌরসভা) without extra requests.
+function prefetchParents(rows){
+ const want={villages:new Set(),mouzas:new Set(),'city-areas':new Set(),'municipality-areas':new Set()};
+ for(const r of rows){
+   if(r.village_id)want.villages.add(r.village_id);
+   if(r.mouza_id)want.mouzas.add(r.mouza_id);
+   if(r.city_area_id)want['city-areas'].add(r.city_area_id);
+   if(r.municipality_area_id)want['municipality-areas'].add(r.municipality_area_id);
+ }
+ for(const [t,ids] of Object.entries(want)){
+   if(!ids.size||parentCache.has(t)||sharedCache.peek(TABLES[t].file))continue;
+   const missing=[...ids].filter(id=>!parentSingleCache.has(t+':'+id));
+   if(missing.length<2)continue;
+   const map=loadRows(TABLES[t].file,missing);
+   if(map)for(const id of missing)
+     lruSet(parentSingleCache,t+':'+id,map.get(id)||null,512);
+ }
+}
 function enrich(table,row,full){
  if(!row)return row;
  const P={unions:row.union_id?parents('unions'):{},municipalities:row.municipality_id?parents('municipalities'):{},'city-corporations':row.city_corporation_id?parents('city-corporations'):{},upazilas:{},districts:{},divisions:{}};const out={...row};
- const mouza=row.mouza_id?parents('mouzas')[row.mouza_id]:null;
+ const mouza=row.mouza_id?parentRow('mouzas',row.mouza_id):null;
  if(mouza){out.mouza_bn=mouza.name_bn;out.mouza_en=mouza.name_en;}
  const union=row.union_id?P.unions[row.union_id]:null;
  if(union){out.union_bn=union.name_bn;out.union_en=union.name_en;
@@ -742,16 +789,16 @@ function enrich(table,row,full){
  // municipality-area parents derive upazila/district/division upward.
  if(row.special_unit_id&&out.upazila_id==null){const u=parents('special-units')[row.special_unit_id];
    if(u)out.upazila_id=u.upazila_id;}
- if(row.village_id){const v=parents('villages')[row.village_id];
+ if(row.village_id){const v=parentRow('villages',row.village_id);
    if(v){if(out.union_id==null&&v.union_id){out.union_id=v.union_id;
        const u=parents('unions')[v.union_id];
        if(u){out.union_bn=u.name_bn;out.union_en=u.name_en;
          if(out.upazila_id==null)out.upazila_id=u.upazila_id;}}
      if(out.upazila_id==null&&v.special_unit_id){const u=parents('special-units')[v.special_unit_id];
        if(u)out.upazila_id=u.upazila_id;}}}
- if(row.city_area_id&&out.city_corporation_id==null){const a=parents('city-areas')[row.city_area_id];
+ if(row.city_area_id&&out.city_corporation_id==null){const a=parentRow('city-areas',row.city_area_id);
    if(a&&a.city_corporation_id)out.city_corporation_id=a.city_corporation_id;}
- if(row.municipality_area_id&&out.municipality_id==null){const a=parents('municipality-areas')[row.municipality_area_id];
+ if(row.municipality_area_id&&out.municipality_id==null){const a=parentRow('municipality-areas',row.municipality_area_id);
    if(a&&a.municipality_id)out.municipality_id=a.municipality_id;}
  const muni=out.municipality_id?parents('municipalities')[out.municipality_id]:null;
  if(muni){out.municipality_bn=muni.name_bn;out.municipality_en=muni.name_en;
@@ -805,7 +852,7 @@ function enrich(table,row,full){
  return reorderRow(out);
 }
 function nearestParent(table,row){
- const one=(t,id)=>{const r=id!=null&&TABLES[t]?parents(t)[id]:null;
+ const one=(t,id)=>{const r=id!=null&&TABLES[t]?parentRow(t,id):null;
    return r?{table:t,id:r.id,name_bn:r.name_bn||null,name_en:r.name_en||null}:null;};
  const many=(t,ids)=>{const list=(ids||[]).map(id=>one(t,id)).filter(Boolean);
    return list.length?{table:t,ids:list.map(x=>x.id),
@@ -821,6 +868,8 @@ function nearestParent(table,row){
   ||many('divisions',row.division_ids)||one('divisions',row.division_id);
 }
 let currentReq=null;
+let _analysisPayload=null;
+const etagCache=new Map(); // url -> {etag,length,cacheControl}, LRU 512 (plain250)
 // Vercel CPU (2026-12-28): data only changes on redeploy and a new
 // deployment purges the CDN cache, so CDN TTL can be long — every
 // revalidation is a function invocation billed as Active CPU (Hobby
@@ -844,11 +893,15 @@ function send(res,code,obj,cacheControl){
  if(code===200&&body){
    const etag='"'+crypto.createHash('sha1').update(body).digest('base64url')+'"';
    res.setHeader('ETag',etag);
+   res.setHeader('Content-Length',Buffer.byteLength(body));
+   if(currentReq&&(currentReq.method==='GET'||currentReq.method==='HEAD'))
+     lruSet(etagCache,currentReq.url,
+       {etag,length:Buffer.byteLength(body),cacheControl:res.getHeader('Cache-Control')},512);
    if(currentReq&&currentReq.headers['if-none-match']===etag){res.statusCode=304;return res.end();}
  }
  res.statusCode=code;
  res.setHeader('Content-Type','application/json; charset=utf-8');
- res.end(body);
+ res.end(currentReq&&currentReq.method==='HEAD'?'':body);
 }
 
 
@@ -1032,37 +1085,81 @@ const PARENT_FILTERS=new Set(['division_id','district_id','upazila_id',
 const PLURAL_FIELD={division_id:'division_ids',district_id:'district_ids',
  upazila_id:'upazila_ids',union_id:'union_ids',thana_id:'thana_ids',
  municipality_id:'municipality_ids'};
-const parentMatchCache=new WeakMap(); // shared parent rows (one union -> ~20 villages)
-// CPU fast path, mirrors lib/page.js: smallest-parent fields only match
-// via village/area/mouza links; union_id only via village/mouza.
+// Ancestor sets (plain250, mirrors page.js): one context per
+// field=value precomputes lazily per table the ids that match
+// (small tables parsed; villages/city/municipality areas from a
+// raw parent-field header scan), so a parent filter is Set
+// lookups instead of a per-row chain walk with whole-table
+// parents() maps. Chain semantics unchanged (handler chain has
+// no mouza_id link, as before).
 const CHAIN_ONLY={mouza_id:1,village_id:1,city_area_id:1,municipality_area_id:1,special_unit_id:1};
 const SMALL_LINKS=new Set(['village_id','city_area_id','municipality_area_id','mouza_id']);
-function matchesParent(row,field,value,depth){
- depth=depth||0;
- let cacheKey=null,cached=null;
- if(depth>0){cacheKey=field+'='+value;cached=parentMatchCache.get(row);
-   if(cached&&cached.has(cacheKey))return cached.get(cacheKey);}
- let result=false;
- if(row[field]!=null&&String(row[field])===String(value))result=true;
- else{
-   const plural=PLURAL_FIELD[field]&&row[PLURAL_FIELD[field]];
-   if(Array.isArray(plural)&&plural.map(String).includes(String(value)))result=true;
-   else if(depth<6){
-     for(const [link,table] of CHAIN_ENTRIES){
-       if(link===field||row[link]==null)continue;
-       if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
-       if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
-       const ids=Array.isArray(row[link])?row[link]:[row[link]];
-       for(const id of ids){
-         const parent=parents(table)[id];
-         if(parent&&matchesParent(parent,field,value,depth+1)){result=true;break;}
-       }
-       if(result)break;
-     }
+const CHAIN_TEST_ORDER=[...CHAIN_ENTRIES].sort((a,b)=>
+  (SMALL_LINKS.has(a[0])?1:0)-(SMALL_LINKS.has(b[0])?1:0));
+const SCAN_TABLES=new Set(['villages','city-areas','municipality-areas']);
+const ancestorCache=new Map();
+function ancestorCtx(field,value){
+ const key=field+'='+value;
+ const hit=ancestorCache.get(key);
+ if(hit){ancestorCache.delete(key);ancestorCache.set(key,hit);return hit;}
+ const sets=new Map(),building=new Set();
+ const ctx={field,value:String(value),num:Number(value),
+  test(fields){
+   const direct=fields[field];
+   if(direct!=null&&(direct===ctx.num||String(direct)===ctx.value))return true;
+   const plural=PLURAL_FIELD[field]&&fields[PLURAL_FIELD[field]];
+   if(Array.isArray(plural)&&(plural.includes(ctx.num)||plural.map(String).includes(ctx.value)))return true;
+   for(const [link,table] of CHAIN_TEST_ORDER){
+     const v=fields[link];
+     if(link===field||v==null)continue;
+     if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
+     if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
+     const set=sets.get(table)||ctx.setFor(table);
+     if(Array.isArray(v)){for(const id of v)if(set.has(Number(id)))return true;}
+     else if(set.has(Number(v)))return true;
    }
- }
- if(cacheKey){if(!cached){cached=new Map();parentMatchCache.set(row,cached);}cached.set(cacheKey,result);}
- return result;
+   return false;
+  },
+  setFor(table){
+   if(sets.has(table))return sets.get(table);
+   if(building.has(table))return new Set();
+   building.add(table);
+   const file=TABLES[table].file;
+   let set;
+   if(SCAN_TABLES.has(table)&&!sharedCache.peek(file)){
+     const needed=[field,PLURAL_FIELD[field],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+     set=sharedCache.scanHeaders(file,f=>ctx.test(f),needed);
+   }else{
+     set=new Set();
+     for(const r of load(file))if(ctx.test(r))set.add(r.id);
+   }
+   building.delete(table);
+   sets.set(table,set);
+   return set;
+  }};
+ return lruSet(ancestorCache,key,ctx,16);
+}
+function matchesParent(row,field,value){
+ return ancestorCtx(field,value).test(row);
+}
+
+// Tables whose hydrate() is a no-op/reorder only (mirrors page.js),
+// so raw first-rows extraction needs no derived fields.
+const RAW_FIRST_OK=new Set(['divisions','districts','upazilas','unions','villages',
+ 'city-areas','municipality-areas','special-units','health-facilities',
+ 'education-institutions','primary-schools','power-plants','cantonments',
+ 'hatbazars','fire-stations','bus-terminals','mouzas','bank-branches',
+ 'medical-colleges','gas-fields','gi-products','export-processing-zones',
+ 'weather-stations']);
+let _relatedCounts=null,_relatedCountsBad=false;
+const listFirstCache=new Map();
+function relatedCountsFor(field,value){
+ if(_relatedCountsBad)return null;
+ try{
+   if(!_relatedCounts)_relatedCounts=load('related_counts').counts;
+ }catch(e){_relatedCountsBad=true;return null;}
+ const byParent=_relatedCounts[field];
+ return byParent?byParent[value]||{}:null;
 }
 
 // Canonical URL redirect (round 39): case, trailing/double slash,
@@ -1110,6 +1207,24 @@ function redirect301(req,res,target){
 }
 module.exports=async(req,res)=>{
  currentReq=req;
+ // ETag/HEAD cache (plain250, mirrors page.js): deterministic per
+ // deploy, so repeat conditional/HEAD answers skip routing, table
+ // loads, stringify and hashing entirely.
+ if(req.method==='GET'||req.method==='HEAD'){
+   const hit=etagCache.get(req.url);
+   if(hit&&(req.method==='HEAD'||req.headers['if-none-match']===hit.etag)){
+     res.setHeader('Access-Control-Allow-Origin','*');
+     res.setHeader('Access-Control-Allow-Methods','GET,OPTIONS');
+     res.setHeader('Access-Control-Allow-Headers','*');
+     res.setHeader('Access-Control-Max-Age','86400');
+     res.setHeader('Cache-Control',hit.cacheControl||CACHE_OK);
+     res.setHeader('Content-Type','application/json; charset=utf-8');
+     res.setHeader('ETag',hit.etag);
+     res.setHeader('Content-Length',hit.length);
+     res.statusCode=req.method==='HEAD'?200:304;
+     return res.end();
+   }
+ }
  if(req.method==='OPTIONS')return send(res,204,{});
  if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,{error:'method not allowed'});
  if((new URL(req.url,'http://x')).searchParams.get('q')?.length>200)return send(res,400,{error:'q too long'});
@@ -1214,6 +1329,9 @@ module.exports=async(req,res)=>{
  if(parts[0]==='analysis'){
    if(parts.length>1)return send(res,404,{error:'not found'});
    const bad=validate(['path','lang']);if(bad)return bad;
+   // Memoized per process (plain250): recomputing over ~340k rows
+   // made warm /api/analysis 515-759ms; data changes only on deploy.
+   if(_analysisPayload)return send(res,200,_analysisPayload);
    const T=totals();
    const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
      villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),
@@ -1343,8 +1461,9 @@ module.exports=async(req,res)=>{
      const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{decade:d,districts:0,upazilas:0})[key]++;}};
    // Unions omitted: villages/unions carry no formed_year field.
    addDecade(dists,'districts');addDecade(upas,'upazilas');
-   return send(res,200,{data:{divisions:stats('divisions'),districts:stats('districts'),
-     common_village_names,formed_by_decade:Object.values(decades).sort((a,b)=>a.decade-b.decade)}});
+   _analysisPayload={data:{divisions:stats('divisions'),districts:stats('districts'),
+     common_village_names,formed_by_decade:Object.values(decades).sort((a,b)=>a.decade-b.decade)}};
+   return send(res,200,_analysisPayload);
  }
  if(parts[0]==='search'){
    if(parts.length>1)return send(res,404,{error:'not found'});
@@ -1369,7 +1488,8 @@ module.exports=async(req,res)=>{
    const counts={};
    for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
    const page=pagination(q,scored.length);
-   const data=scored.slice(page.offset,page.offset+page.perPage).map(x=>({table:x.table,...enrich(x.table,x.row)}));
+   const slice=scored.slice(page.offset,page.offset+page.perPage);prefetchParents(slice.map(x=>x.row));
+   const data=slice.map(x=>({table:x.table,...enrich(x.table,x.row)}));
    return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
  }
  const cfg=Object.hasOwn(TABLES,parts[0])?TABLES[parts[0]]:null;
@@ -1379,18 +1499,67 @@ module.exports=async(req,res)=>{
     cfg.filters.filter(f=>/_ids?$/.test(f)||f==='postcode'));if(bad)return bad;
   for(const f of cfg.filters)if(q[f]==='')return send(res,400,{error:'empty filter value',parameter:f});
   const badRange=validateRanges(parts[0],q);if(badRange)return send(res,400,badRange);}
- const rows=load(cfg.file);
  const id=parts[1]||q.id;
  // A filter beside an id was silently ignored (round 24): the row came
  // back whether or not it matched. Reject instead of misleading.
  if(id&&[...cfg.filters,...rangeParams(parts[0])].some(f=>q[f]!==undefined))
    return send(res,400,{error:'filter not supported with id',parameters:[...cfg.filters,...rangeParams(parts[0])].filter(f=>q[f]!==undefined)});
  if(id){
-   const row=rows.find(r=>String(r.id)===String(id));
+   // Single row only (plain250): extracting one row must not parse
+   // the whole table (/api/villages/8191 was 1.4s / 62.5MB cache).
+   const row=sharedCache.peek(cfg.file)
+     ? load(cfg.file).find(r=>String(r.id)===String(id))
+     : sharedCache.rowById(cfg.file,Number(id),hydrate);
    if(!row)return send(res,404,{error:'not found',id});
    return send(res,200,{data:enrich(parts[0],row,true)});
  }
- let filtered=rows;
+ // Plain / single-parent-filter list (plain250): first page rows
+ // from raw extraction + precomputed total, no whole-table parse.
+ // Anything else (q/sort/range/other filters) takes the full path.
+ {
+   const filterKeys=cfg.filters.filter(f=>q[f]!==undefined);
+   const rangeKeys=rangeParams(parts[0]).filter(f=>q[f]!==undefined);
+   const parentField=filterKeys.length===1&&PARENT_FILTERS.has(filterKeys[0])
+     ? filterKeys[0] : null;
+   if(!q.q&&!q.sort&&!rangeKeys.length&&(filterKeys.length===0||parentField)
+      &&RAW_FIRST_OK.has(parts[0])){
+     let total=filterKeys.length===0?sharedCache.COUNTS[cfg.file]:null;
+     if(parentField){
+       const counts=relatedCountsFor(parentField,q[parentField]);
+       total=counts?counts[parts[0]]:null;
+     }
+     if(total!=null){
+       const page=pagination(q,total);
+       const need=page.offset+page.perPage;
+       if(need<=2000){
+         const cacheKey=parts[0]+'|'+(parentField?parentField+'='+q[parentField]:'')+'|'+need;
+         let rows=listFirstCache.get(cacheKey)||null;
+         if(!rows){
+         if(parentField){
+           const ctx=ancestorCtx(parentField,q[parentField]);
+           const needed=[parentField,PLURAL_FIELD[parentField],
+             ...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+           rows=sharedCache.peek(cfg.file)
+             ? load(cfg.file).filter(r=>ctx.test(r)).slice(0,need)
+             : sharedCache.firstRows(cfg.file,need,f=>ctx.test(f),hydrate,needed,{cacheRaw:SCAN_TABLES.has(parts[0])});
+         }else{
+           rows=sharedCache.peek(cfg.file)
+             ? load(cfg.file).slice(0,need)
+             : sharedCache.firstRows(cfg.file,need,null,hydrate);
+         }
+           if(rows)lruSet(listFirstCache,cacheKey,rows,128);
+         }
+         if(rows){
+           const slice=rows.slice(page.offset,page.offset+page.perPage);
+           prefetchParents(slice);
+           const data=slice.map(r=>enrich(parts[0],r));
+           return send(res,200,{data,pagination:page});
+         }
+       }
+     }
+   }
+ }
+ let filtered=load(cfg.file);
  for(const f of cfg.filters){
    if(q[f]===undefined)continue;
    // Round 61: type/status filter params on every table that carries
@@ -1439,7 +1608,8 @@ module.exports=async(req,res)=>{
  }
  filtered=sortRows(parts[0],filtered,q);
  const page=pagination(q,filtered.length);
- const data=filtered.slice(page.offset,page.offset+page.perPage).map(r=>enrich(parts[0],r));
+ const slice=filtered.slice(page.offset,page.offset+page.perPage);prefetchParents(slice);
+ const data=slice.map(r=>enrich(parts[0],r));
  return send(res,200,{data,pagination:page});
 };
 // For api-server/scripts/build-search-index.js only (not HTTP).

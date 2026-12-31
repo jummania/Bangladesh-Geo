@@ -28,11 +28,11 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // glance. Read from the deployed clone's .git (repo root is one level
 // above api-server/). Zip deploys have no .git: BUILD_VERSION
 // fallback, bump it with each plainNNN commit. Cached 60s.
-const BUILD_VERSION='plain238';
+const BUILD_VERSION='plain250';
 let versionCache={at:0,hash:''};
 function deployedHash(){
  const now=Date.now();
- if(now-versionCache.at<60000&&versionCache.hash)return versionCache.hash;
+ if(now-versionCache.at<60000)return versionCache.hash; // zip deploy (no .git): cache the empty hash too, else every page re-reads HEAD paths
  let hash='';
  for(const gitDir of [path.join(__dirname,'..','..','.git'),path.join(__dirname,'..','.git')]){
   try{
@@ -129,17 +129,18 @@ function loadRows(name,ids){return sharedCache.loadRows(name,ids,hydrate);}
 // division), then name_bn/name_en and the rest. Stored JSON/CSV/SQL
 // already follow it; derived/enriched fields are placed by this too.
 const FIELD_ORDER=['id','village_id','city_area_id','municipality_area_id','mouza_id','union_id','union_bn','union_en','union_ids','thana_id','thana_bn','thana_en','thana_ids','thana_resolved_id','municipality_id','municipality_bn','municipality_en','municipality_ids','special_unit_id','upazila_id','upazila_bn','upazila_en','upazila_ids','city_corporation_id','city_corporation_bn','city_corporation_en','district_id','district_bn','district_en','district_ids','division_id','division_bn','division_en','division_ids','parent_river_id','parent_river_bn','parent_river_en','river_id','river_ids','rivers','postcode_id','postcode','name_bn','name_en','registered_name_bn','registered_name_en','type','type_bn','type_en','tags','tags_bn','tags_en'];
-const FIELD_RANK=new Map(FIELD_ORDER.map((k,i)=>[k,i]));FIELD_RANK.set('nearest_parent',1000);
+const FIELD_RANK={};FIELD_ORDER.forEach((k,i)=>FIELD_RANK[k]=i);FIELD_RANK.nearest_parent=1000;
 function reorderRow(row){
  // Stored rows already follow the order; sorting 90k villages on
  // every cold load was pure waste. Stable sort would keep a
  // rank-sorted row as-is, so skipping is identical.
+ const keys=Object.keys(row);
  let prev=-1,ordered=true;
- for(const k of Object.keys(row)){const r=FIELD_RANK.get(k)??100;if(r<prev){ordered=false;break;}prev=r;}
+ for(const k of keys){const r=FIELD_RANK[k]??100;if(r<prev){ordered=false;break;}prev=r;}
  if(ordered)return row;
- const entries=Object.entries(row).sort((a,b)=>(FIELD_RANK.get(a[0])??100)-(FIELD_RANK.get(b[0])??100));
- for(const k of Object.keys(row))delete row[k];
- for(const [k,v] of entries)row[k]=v;
+ const entries=keys.map(k=>[FIELD_RANK[k]??100,k,row[k]]).sort((a,b)=>a[0]-b[0]);
+ for(const k of keys)delete row[k];
+ for(const [,k,v] of entries)row[k]=v;
  return row;
 }
 // Parent-derivable fields are not stored in the data files (Jumman,
@@ -199,14 +200,12 @@ function hydrate(name,data){
    r.tags_bn=r.tags.map(t=>touristType.TAG_LABELS[t][0]);
    r.tags_en=r.tags.map(t=>touristType.TAG_LABELS[t][1]);}
  }
- // Stored rows already follow FIELD_ORDER (mouza_id included), so
- // re-checking every row was the single biggest cold-load cost
- // (reorderRow ~28% of a cold search; villages re-sorted all
- // 90,049 rows because mouza_id had no rank). Only tables where
- // hydrate derived/appended fields, or city_areas (thana_bn stored
- // last), need the pass.
- if(sing||name==='city_areas'||['city_corporations','municipalities','thanas','post_offices','postcodes','mass_graves','tourist_places'].includes(name))
-  for(const r of data)reorderRow(r);
+ // No reorder pass here (plain250): derived fields append at the
+ // end, but every consumer reads fields by name and API enrich()
+ // reorders its output copy — re-sorting every row of post_offices/
+ // tourist/mass-graves/junction tables on cold load cost ~330ms
+ // of a district detail for no visible difference (verified
+ // byte-identical page/API output).
  return data;
 }
 
@@ -216,24 +215,28 @@ function getTemplate(){
  return template;
 }
 const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const idCache={},singleCache={};
+// Bounded LRU caches (plain250): singleCache/idCache grew forever —
+// a crawler walking village/mouza detail pages pinned every row it
+// touched, outside the shared-cache cap and its stats.
+const idCache=new Map(),singleCache=new Map(),singleMisses=new Map();
+const lruSet=(map,key,value,cap)=>{if(map.has(key))map.delete(key);
+ map.set(key,value);while(map.size>cap)map.delete(map.keys().next().value);return value;};
 const BIG_TABLES=new Set(['villages','mouzas','primary-schools','health-facilities','education-institutions']);
 const byId=(table,id)=>{if(id==null)return null;id=Number(id);
- if(idCache[table])return idCache[table].get(id)||null;
+ const cached=idCache.get(table);
+ if(cached){idCache.delete(table);idCache.set(table,cached);return cached.get(id)||null;}
  // A search result naming its mouza/village must not parse that
  // whole big table cold just for one parent row.
- if(BIG_TABLES.has(table)){
+ if(BIG_TABLES.has(table)&&!sharedCache.peek(TABLES[table].file)){
    const key=table+':'+id;
-   if(!(key in singleCache)){
-     const map=loadRows(TABLES[table].file,[id]);
-     singleCache[key]=map?map.get(id)||null:null;
-     if(!map){idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);
-       return idCache[table].get(id)||null;}
-   }
-   return singleCache[key];
+   if(singleCache.has(key)){const v=singleCache.get(key);
+     singleCache.delete(key);singleCache.set(key,v);return v;}
+   const row=sharedCache.rowById(TABLES[table].file,id,hydrate);
+   return lruSet(singleCache,key,row,512);
  }
- idCache[table]=new Map();for(const r of load(TABLES[table].file))idCache[table].set(r.id,r);
- return idCache[table].get(id)||null;};
+ const m=new Map();for(const r of load(TABLES[table].file))m.set(r.id,r);
+ lruSet(idCache,table,m,48);
+ return m.get(id)||null;};
 // Detail URL slug (Jumman, 2026-12-28; everywhere 2026-12-29
 // plain222): /<table>/<id>/<slug> on EVERY detail page. The id
 // stays the identity (same-name places never collide). Slug source,
@@ -291,41 +294,68 @@ const CHAIN_ENTRIES=Object.entries(CHAIN_LINKS); // hoisted: villages filter sca
 const PLURAL_FIELD={division_id:'division_ids',district_id:'district_ids',
  upazila_id:'upazila_ids',union_id:'union_ids',thana_id:'thana_ids',
  municipality_id:'municipality_ids'};
-const parentMatchCache=new WeakMap(); // shared parent rows (one union -> ~20 villages)
-// CPU: searching a smallest-parent field (mouza/village/area) can only
-// match on the row itself or through a village/city-area/municipality-
-// area/mouza link — recursing union->upazila->district->division for
-// every non-matching row (90k villages per mouza detail) was pure waste.
-// Same for union_id: only village/mouza links can lead to a union.
-// Verified identical to the full chain over all rows (vercel_cpu test).
+// Ancestor sets (plain250, root fix for the mouza_id regression):
+// the old matchesParent walked row -> mouza -> union -> ... per row,
+// and each distinct mouza/village lookup was a loadRows scan over
+// the 17MB/44MB raw text — union/upazila/district/division detail
+// and /villages?district_id=29 ran >15s to >180s cold. Now one
+// context per field=value precomputes, lazily per table, the set of
+// ids that match (small tables from parsed rows; big tables from a
+// raw parent-field header scan, no full parse), and each row test
+// is a few Set lookups. Semantics are the old chain exactly,
+// including the mouza_id link handler.js lacks and the
+// smallest-parent restrictions below; verified counts identical.
 const CHAIN_ONLY={mouza_id:1,village_id:1,city_area_id:1,municipality_area_id:1,special_unit_id:1};
 const SMALL_LINKS=new Set(['village_id','city_area_id','municipality_area_id','mouza_id']);
-function matchesParent(row,field,value,depth){
- depth=depth||0;
- let cacheKey=null,cached=null;
- if(depth>0){cacheKey=field+'='+value;cached=parentMatchCache.get(row);
-   if(cached&&cached.has(cacheKey))return cached.get(cacheKey);}
- let result=false;
- if(row[field]!=null&&String(row[field])===String(value))result=true;
- else{
-   const plural=PLURAL_FIELD[field]&&row[PLURAL_FIELD[field]];
-   if(Array.isArray(plural)&&plural.map(String).includes(String(value)))result=true;
-   else if(depth<6){
-     for(const [link,table] of CHAIN_ENTRIES){
-       if(link===field||row[link]==null||!TABLES[table])continue;
-       if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
-       if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
-       const ids=Array.isArray(row[link])?row[link]:[row[link]];
-       for(const id of ids){
-         const parent=byId(table,id);
-         if(parent&&matchesParent(parent,field,value,depth+1)){result=true;break;}
-       }
-       if(result)break;
-     }
+// Cheap/small links first so a union match never builds the mouza set.
+const CHAIN_TEST_ORDER=[...CHAIN_ENTRIES].sort((a,b)=>
+  (SMALL_LINKS.has(a[0])?1:0)-(SMALL_LINKS.has(b[0])?1:0));
+const SCAN_TABLES=new Set(['villages','mouzas','city-areas','municipality-areas',
+ 'primary-schools','health-facilities','education-institutions']);
+const ancestorCache=new Map();
+function ancestorCtx(field,value){
+ const key=field+'='+value;
+ const hit=ancestorCache.get(key);
+ if(hit){ancestorCache.delete(key);ancestorCache.set(key,hit);return hit;}
+ const sets=new Map(),building=new Set();
+ const ctx={field,value:String(value),num:Number(value),
+  test(fields){
+   const direct=fields[field];
+   if(direct!=null&&(direct===ctx.num||String(direct)===ctx.value))return true;
+   const plural=PLURAL_FIELD[field]&&fields[PLURAL_FIELD[field]];
+   if(Array.isArray(plural)&&(plural.includes(ctx.num)||plural.map(String).includes(ctx.value)))return true;
+   for(const [link,table] of CHAIN_TEST_ORDER){
+     const v=fields[link];
+     if(link===field||v==null)continue;
+     if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
+     if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
+     const set=sets.get(table)||ctx.setFor(table);
+     if(Array.isArray(v)){for(const id of v)if(set.has(Number(id)))return true;}
+     else if(set.has(Number(v)))return true;
    }
- }
- if(cacheKey){if(!cached){cached=new Map();parentMatchCache.set(row,cached);}cached.set(cacheKey,result);}
- return result;
+   return false;
+  },
+  setFor(table){
+   if(sets.has(table))return sets.get(table);
+   if(building.has(table))return new Set();
+   building.add(table);
+   const file=TABLES[table].file;
+   let set;
+   if(SCAN_TABLES.has(table)&&!sharedCache.peek(file)){
+     const needed=[field,PLURAL_FIELD[field],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+     set=sharedCache.scanHeaders(file,f=>ctx.test(f),needed);
+   }else{
+     set=new Set();
+     for(const r of load(file))if(ctx.test(r))set.add(r.id);
+   }
+   building.delete(table);
+   sets.set(table,set);
+   return set;
+  }};
+ return lruSet(ancestorCache,key,ctx,16);
+}
+function matchesParent(row,field,value){
+ return ancestorCtx(field,value).test(row);
 }
 
 // UI filter validation (round 24, mirrors handler.js round 22/23): the
@@ -795,7 +825,12 @@ function detailMapPlaceholder(row,chain){
 // Division + district stats in ONE pass over the rows. This used to run
 // once per level, scanning ~287k rows twice per analysis request
 // (lightweight, 2026-12-28). Still computed fresh per request.
+let _areaStats=null;
 function areaStats(){
+ // Memoized per process (plain250): data changes only on redeploy,
+ // but this scanned ~340k rows fresh on every analysis request
+ // (warm 200-270ms). compareTable only adds the same share field.
+ if(_areaStats)return _areaStats;
  const divs=load('divisions'),dists=load('districts'),upas=load('upazilas'),
        unions=load('unions'),villages=load('villages'),tourist=load('tourist_places'),
        graves=load('mass_graves'),thanas=load('thanas'),postcodes=load('postcodes'),
@@ -893,8 +928,9 @@ function areaStats(){
      postOfficesPerLakh:pop?c('postOffices')/pop*100000:0,
      avgHousehold:hh?pop/hh:0,sexRatio:t.population_male?(t.population_female||0)/t.population_male*100:0,
      villagesPerUnion:c('unions')?c('villages')/c('unions'):0};});
- return {division:build('division',divs,'divisions'),
+ _areaStats={division:build('division',divs,'divisions'),
          district:build('district',dists,'districts')};
+ return _areaStats;
 }
 function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
  const total=stats.reduce((a,r)=>a+r.population,0);
@@ -929,7 +965,14 @@ function compareTable(heading,stats,cols,sortKey,param,linkTable,q,anchor){
 }
 // No analysis pagination (Jumman, 2026-12-29, plain229): sections
 // are link-based, so each topic shows its whole table at once.
+const _analysisHtmlCache=new Map();
 function extremesHtml(dists,q){
+ const cacheKey='extremes:'+currentLang;
+ if(_analysisHtmlCache.has(cacheKey))return _analysisHtmlCache.get(cacheKey);
+ const html=extremesHtmlCompute(dists,q);
+ _analysisHtmlCache.set(cacheKey,html);return html;
+}
+function extremesHtmlCompute(dists,q){
  dists=dists||areaStats().district;
  const byPop=[...dists].sort((a,b)=>b.population-a.population);
  const upas=load('upazilas').map(u=>({d:u,population:(rowTotals('upazilas',u)||{}).population||0}))
@@ -980,6 +1023,12 @@ function extremesHtml(dists,q){
   +'</tbody></table></div>';
 }
 function commonNamesHtml(q){
+ const cacheKey='common-names:'+currentLang;
+ if(_analysisHtmlCache.has(cacheKey))return _analysisHtmlCache.get(cacheKey);
+ const html=commonNamesHtmlCompute(q);
+ _analysisHtmlCache.set(cacheKey,html);return html;
+}
+function commonNamesHtmlCompute(q){
  const counts={},districtsOf={};
  const unionUpa={},upaDist={},specUpa={};
  for(const u of load('upazilas'))upaDist[u.id]=u.district_id;
@@ -999,6 +1048,12 @@ function commonNamesHtml(q){
   +'</tbody></table></div>';
 }
 function formedDecadeHtml(q){
+ const cacheKey='formed-decades:'+currentLang;
+ if(_analysisHtmlCache.has(cacheKey))return _analysisHtmlCache.get(cacheKey);
+ const html=formedDecadeHtmlCompute(q);
+ _analysisHtmlCache.set(cacheKey,html);return html;
+}
+function formedDecadeHtmlCompute(q){
  const decades={};
  const add=(rows,key)=>{for(const r of rows){if(!r.formed_year)continue;
    const d=Math.floor(r.formed_year/10)*10;(decades[d]=decades[d]||{})[key]=((decades[d]||{})[key]||0)+1;}};
@@ -1860,12 +1915,34 @@ function sortRows(table,rows,params){
  byKey.set(cacheKey,sorted);
  return sorted;
 }
+// Batch parent-name prefetch (plain250): rendering 10 rows naming
+// 10 distinct mouzas/villages used to extract each parent with its
+// own compressed-prefix gunzip; one loadRows batch over the shared
+// raw text fills singleCache for all of them.
+function prefetchParents(rows){
+ const want={villages:new Set(),mouzas:new Set(),'city-areas':new Set(),'municipality-areas':new Set()};
+ for(const r of rows){
+   if(r.village_id)want.villages.add(r.village_id);
+   if(r.mouza_id)want.mouzas.add(r.mouza_id);
+   if(r.city_area_id)want['city-areas'].add(r.city_area_id);
+   if(r.municipality_area_id)want['municipality-areas'].add(r.municipality_area_id);
+ }
+ for(const [t,ids] of Object.entries(want)){
+   if(!ids.size||idCache.has(t)||sharedCache.peek(TABLES[t].file))continue;
+   const missing=[...ids].filter(id=>!singleCache.has(t+':'+id));
+   if(missing.length<2)continue;
+   const map=loadRows(TABLES[t].file,missing);
+   if(map)for(const id of missing)
+     lruSet(singleCache,t+':'+id,map.get(id)||null,512);
+ }
+}
 function dataTable(table,rows,pg,basePath,params,opts){
  if(!rows.length)return `<p>${L('কিছু পাওয়া যায়নি।','Nothing found.')}</p>`;
  const cols=TABLE_COLS[table]||[];
  const pageParam=(opts&&opts.pageParam)||'page';
  if(!pg)pg=pageInfo(params||{},rows.length,pageParam);
  const slice=rows.slice(pg.offset,pg.offset+pg.perPage);
+ prefetchParents(slice);
  const start=pg.offset+1;
  const en=currentLang==='en';
  if(en)params={...(params||{}),lang:'en'}; // sort/pager keep the language
@@ -2108,9 +2185,12 @@ function sourcesPageHtml(){
  const en=isEn();
  const items=sourcesTrust().SOURCES_RUNBOOK.map(e=>{
   const d=en?e.en:e.bn;
+  // Counts from the precomputed manifest (plain250): loading all
+  // 79 tables just to count them made /sources ~4s cold / 407MB RSS.
   let count='';
-  if(e.tables)count=e.tables.map(t=>bnNum(load(TABLES[t].file).length)).join(' + ');
-  else count=bnNum(['river_divisions','river_districts','river_upazilas','haor_divisions','haor_districts','haor_upazilas','bil_divisions','bil_districts','bil_upazilas','island_divisions','island_districts','island_upazilas','char_divisions','char_districts','char_upazilas','hill_divisions','hill_districts','hill_upazilas','waterfall_divisions','waterfall_districts','waterfall_upazilas','forest_divisions','forest_districts','forest_upazilas','port_divisions','port_districts','port_upazilas','port_rivers','airport_divisions','airport_districts','airport_upazilas','railway_station_divisions','railway_station_districts','railway_station_upazilas','university_divisions','university_districts','university_upazilas'].reduce((a,f)=>a+load(f).length,0));
+  const countOf=f=>sharedCache.COUNTS[f]??load(f).length;
+  if(e.tables)count=e.tables.map(t=>bnNum(countOf(TABLES[t].file))).join(' + ');
+  else count=bnNum(['river_divisions','river_districts','river_upazilas','haor_divisions','haor_districts','haor_upazilas','bil_divisions','bil_districts','bil_upazilas','island_divisions','island_districts','island_upazilas','char_divisions','char_districts','char_upazilas','hill_divisions','hill_districts','hill_upazilas','waterfall_divisions','waterfall_districts','waterfall_upazilas','forest_divisions','forest_districts','forest_upazilas','port_divisions','port_districts','port_upazilas','port_rivers','airport_divisions','airport_districts','airport_upazilas','railway_station_divisions','railway_station_districts','railway_station_upazilas','university_divisions','university_districts','university_upazilas'].reduce((a,f)=>a+countOf(f),0));
   const linkLabelEn={'বাংলাদেশের থানার তালিকা':'List of thanas in Bangladesh','সংগ্রামের নোটবুক':'Songramer Notebook'};
   const links=(e.links||[]).map(([label,url])=>'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join(' · ');
   const name=e.tables?e.tables.map(t=>'<a href="/'+t+(en?'?lang=en':'')+'">'+esc(en?TABLES[t].pluralEn:TABLES[t].pluralBn)+'</a>').join(', '):esc(d.name);
@@ -2238,15 +2318,20 @@ function buildSearchIndex(){
  }catch(e){_searchIndexBad=true;}
  return _searchIndex;
 }
+const CANDIDATE_CAP=25000;
 function indexCandidates(term,ft){
  // Row indexes (index order) whose haystack may contain term/ft;
- // scoring the candidates decides the real matches.
+ // scoring the candidates decides the real matches. Candidate cap
+ // (plain250): q=a matched 340,205 rows and scored/loaded nearly
+ // every table (>15s); normal queries are far below the cap
+ // (ঢাকা 399 candidates, পদ্মা 185, তালশহর 13), so only
+ // pathological generic queries truncate, never normal results.
  const idx=searchIndex();if(!idx)return null;
  const found=new Set();
  const scan=(hay,off,needle,map)=>{
    if(!needle)return;
    let pos=hay.indexOf(needle);
-   while(pos!==-1){
+   while(pos!==-1&&found.size<CANDIDATE_CAP){
      let lo=0,hi=off.length-2;
      while(lo<hi){const mid=(lo+hi+1)>>1;if(off[mid]<=pos)lo=mid;else hi=mid-1;}
      found.add(map?map[lo]:lo);
@@ -2468,6 +2553,11 @@ function searchMultiPage(tokens){
 }
 function searchAllPage(nt,ft){
   const generic=GENERIC_TABLE[foldBn(nt)];
+  // Short-query guard (plain250): 1-2 character non-digit terms
+  // (q=a, q=ab) match a third of the database; generic table words
+  // (চর, বিল) and digit codes (51, 1000) still search normally.
+  const core=nt.replace(/[^\p{L}\p{M}\p{N}]/gu,'');
+  if(core.length<3&&!/^\d+$/.test(core)&&!generic)return [];
   if(generic&&generic!=='villages'&&TABLES[generic]){
     const own=load(TABLES[generic].file)
       .map((row,i)=>({s:i/100000,table:generic,row,len:nameLenOf(row)}));
@@ -2579,15 +2669,57 @@ function relatedRowsFor(table,row,t){
  const key=table+':'+row.id+':'+t,hit=relRowsCache.get(key);
  if(hit)return hit;
  const rows=relatedRowsScan(table,row,t);
- if(relRowsCache.size>=256)relRowsCache.clear();
- relRowsCache.set(key,rows);return rows;
+ lruSet(relRowsCache,key,rows,256);return rows;
 }
 function relatedRowsScan(table,row,t){
  if(table==='rivers'&&t==='rivers')
    return load('rivers').filter(r=>r.parent_river_id===row.id);
  if(table==='rivers'&&t==='ports')
    return load('ports').filter(r=>Array.isArray(r.river_ids)&&r.river_ids.includes(row.id));
- return load(TABLES[t].file).filter(r=>matchesParent(r,DETAIL_FK[table],row.id));
+ const ctx=ancestorCtx(DETAIL_FK[table],row.id);
+ return load(TABLES[t].file).filter(r=>ctx.test(r));
+}
+// Tables whose hydrate() is a no-op (or field reorder only), so raw
+// first-rows extraction needs no derived fields. Junction/derived
+// tables (rivers, thanas, post-offices, tourist-places, ...) load
+// parsed and early-exit instead — they are all small.
+const RAW_FIRST_OK=new Set(['divisions','districts','upazilas','unions','villages',
+ 'city-areas','municipality-areas','special-units','health-facilities',
+ 'education-institutions','primary-schools','power-plants','cantonments',
+ 'hatbazars','fire-stations','bus-terminals','mouzas','bank-branches',
+ 'medical-colleges','gas-fields','gi-products','export-processing-zones',
+ 'weather-stations']);
+// First `need` related rows only (plain250): a detail section shows
+// 10 rows and its count is precomputed, so scanning/parsing whole
+// tables (district detail: ~359k rows over 40 tables) was pure
+// waste. Order is table order, exactly as the full filter gave.
+const relFirstCache=new Map();
+const listFirstCache=new Map();
+function relatedFirstRows(table,row,t,need){
+ if(table==='rivers')return null;
+ // Cache collected rows (plain250): RAW tables are never parsed,
+ // so without this every warm detail re-gunzipped villages/
+ // primary/health/... just to re-collect the same first 10 rows.
+ const cacheKey=table+':'+row.id+':'+t+':'+need;
+ const cached=relFirstCache.get(cacheKey);
+ if(cached){relFirstCache.delete(cacheKey);relFirstCache.set(cacheKey,cached);return cached;}
+ const rows=relatedFirstRowsCompute(table,row,t,need);
+ if(rows)lruSet(relFirstCache,cacheKey,rows,256);
+ return rows;
+}
+function relatedFirstRowsCompute(table,row,t,need){
+ const fk=DETAIL_FK[table];
+ const ctx=ancestorCtx(fk,row.id);
+ const test=f=>ctx.test(f);
+ if(RAW_FIRST_OK.has(t)&&!sharedCache.peek(TABLES[t].file)){
+   const needed=[fk,PLURAL_FIELD[fk],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+   return sharedCache.firstRows(TABLES[t].file,need,test,hydrate,needed,{cacheRaw:SCAN_TABLES.has(t)});
+ }
+ const rows=[];
+ for(const r of load(TABLES[t].file)){
+   if(test(r)){rows.push(r);if(rows.length>=need)break;}
+ }
+ return rows;
 }
 function relatedSentenceHtml(table,row,t,count){
  const isKids=table==='rivers'&&t==='rivers';
@@ -2596,20 +2728,36 @@ function relatedSentenceHtml(table,row,t,count){
    :`<a href="${detailPath('rivers',row)}">${esc(nm(row))}</a>-এর আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(count)}টি</strong> শাখা নদী:`)
   :listSentenceHtml(t,count,row,table);
 }
-function relatedSectionHtml(table,row,t,rows0,q,detailParams){
+function relatedSectionHtml(table,row,t,rows0,q,detailParams,totalCount){
  const {ch}=relatedTablesFor(table);
  const [pp,sp,op]=relatedParamNames(ch,t);
- const rows=sortRows(t,qFilter(rows0,q.q,t),{sort:q[sp],order:q[op]});
- if(q.q&&!rows.length)return null;
- const pg=pageInfo(q,rows.length,pp);
  const region=relatedRegion(ch,t);
  const isKids=table==='rivers'&&t==='rivers';
+ // Precomputed count + no q/sort: collect only the rows this page
+ // shows (plain250). dataTable slices by pg.offset, so the first
+ // offset+perPage rows render identically to the full list.
+ if(totalCount!=null&&!q.q&&!sortState(q,sp,op).sort){
+   const pg=pageInfo(q,totalCount,pp);
+   const need=pg.offset+pg.perPage;
+   const rows=need<=2000?relatedFirstRows(table,row,t,need):null;
+   if(rows){
+     const html=TR(region)
+      +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
+      +sectionHead(`<p>${relatedSentenceHtml(table,row,t,totalCount)}</p>`,'table-'+region,'sentence')
+      +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
+      +TRE;
+     return {html,rows,pg,region,total:totalCount};
+   }
+ }
+ const rows=sortRows(t,qFilter(rows0||relatedRowsFor(table,row,t),q.q,t),{sort:q[sp],order:q[op]});
+ if(q.q&&!rows.length)return null;
+ const pg=pageInfo(q,rows.length,pp);
  const html=TR(region)
   +`<h3 class="section-title">${esc(isKids?L('শাখা নদীসমূহ','Distributaries'):(isEn()?TABLES[t].pluralEn:TABLES[t].pluralBn))}</h3>`
   +sectionHead(`<p>${relatedSentenceHtml(table,row,t,rows.length)}</p>`,'table-'+region,'sentence')
   +dataTable(t,rows,pg,detailPath(table,row),detailParams,{pageParam:pp,sortParam:sp,orderParam:op,anchor:'table-'+region})
   +TRE;
- return {html,rows,pg,region};
+ return {html,rows,pg,region,total:rows.length};
 }
 function detailParamsFor(table,q,relTables){
  const {ch}=relatedTablesFor(table);
@@ -2632,8 +2780,9 @@ function detailFragmentHtml(parts,q){
  const {ch,relTables}=relatedTablesFor(table);
  const t=relTables.find(x=>relatedRegion(ch,x)===q.region);
  if(!t)return null;
- const section=relatedSectionHtml(table,row,t,relatedRowsFor(table,row,t),
-   q,detailParamsFor(table,q,relTables));
+ const counts=q.q?null:relatedCountsFor(table,row);
+ const section=relatedSectionHtml(table,row,t,null,
+   q,detailParamsFor(table,q,relTables),counts?counts[t]:null);
  return section?section.html:null;
 }
 const SLUG_ALIAS={browse:'divisions',city:'city-corporations',
@@ -2739,6 +2888,7 @@ function redirect301(req,res,target){
 // self canonical: its content is genuinely different rows. lang and
 // the internal fragment/region fetch params are not dirty.
 const dirtyParams=q=>Object.keys(q).filter(k=>!['lang','fragment','region'].includes(k));
+const etagCache=new Map(); // url -> {etag,length}, LRU-capped in handler
 module.exports=async(req,res)=>{
  const url=new URL(req.url,'http://x');
  // ?path= is the internal rewrite parameter: only honoured on the
@@ -2789,6 +2939,22 @@ module.exports=async(req,res)=>{
        const qs=params.toString();
        return redirect301(req,res,target+(qs?'?'+qs:''));
      }
+   }
+ }
+ // ETag/HEAD cache (plain250): output is deterministic per deploy,
+ // so a repeat conditional/HEAD request answers from the cached
+ // hash+length instead of re-rendering then hashing the whole page
+ // (If-None-Match used to save bandwidth, never CPU). Only 200
+ // non-fallback responses are cached, keyed by the full URL.
+ if(req.method==='GET'||req.method==='HEAD'){
+   const hit=etagCache.get(req.url);
+   if(hit&&(req.method==='HEAD'||req.headers['if-none-match']===hit.etag)){
+     res.setHeader('Content-Type','text/html; charset=utf-8');
+     res.setHeader('Cache-Control',CACHE_OK);
+     res.setHeader('ETag',hit.etag);
+     res.setHeader('Content-Length',hit.length);
+     res.statusCode=req.method==='HEAD'?200:304;
+     return res.end();
    }
  }
  currentLang=q.lang==='en'?'en':'bn';
@@ -2916,13 +3082,57 @@ module.exports=async(req,res)=>{
       canonical:SITE+'/search',noindex:true,tab:null},body);
   }else if(Object.hasOwn(TABLES,parts[0])&&parts.length===1){
     const table=parts[0],cfg=TABLES[table];
-    let rows=load(cfg.file);
-    for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f],table);
-    rows=applyRanges(table,rows,q);
-    rows=qFilter(rows,q.q,table);
-    rows=sortRows(table,rows,q);
-    const total=rows.length;
-    const PARENT_TABLE={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',city_corporation_id:'city-corporations',municipality_id:'municipalities',village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',special_unit_id:'special-units'};
+    const PARENT_TABLE={division_id:'divisions',district_id:'districts',upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',city_corporation_id:'city-corporations',municipality_id:'municipalities',village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',special_unit_id:'special-units',mouza_id:'mouzas',postcode_id:'postcodes'};
+    // Plain / single-parent-filter list (plain250): first page rows
+    // from raw extraction + precomputed total, no whole-table parse
+    // (/villages was 1.2s cold for 10 rows). q/sort/range/other
+    // filters take the full path below, unchanged.
+    let rows=null,total=null;
+    {
+      const filterKeys=cfg.filters.filter(f=>q[f]!==undefined);
+      const rangeKeys=rangeParams(table).filter(f=>q[f]!==undefined);
+      const pf=filterKeys.length===1&&PARENT_FILTERS.has(filterKeys[0])
+        ? filterKeys[0] : null;
+      if(!q.q&&!sortState(q).sort&&!rangeKeys.length
+         &&(filterKeys.length===0||pf)&&RAW_FIRST_OK.has(table)){
+        let t=filterKeys.length===0?sharedCache.COUNTS[cfg.file]:null;
+        if(pf){
+          const counts=relatedCountsFor(PARENT_TABLE[pf],{id:q[pf]});
+          t=counts?counts[table]:null;
+        }
+        if(t!=null){
+          const pg0=pageInfo(q,t);
+          const need=pg0.offset+pg0.perPage;
+          if(need<=2000){
+            const cacheKey=table+'|'+(pf?pf+'='+q[pf]:'')+'|'+need;
+            rows=listFirstCache.get(cacheKey)||null;
+            if(!rows){
+              if(pf){
+                const ctx=ancestorCtx(pf,q[pf]);
+                const needed=[pf,PLURAL_FIELD[pf],...CHAIN_ENTRIES.map(([l])=>l)].filter(Boolean);
+                rows=sharedCache.peek(cfg.file)
+                  ? load(cfg.file).filter(r=>ctx.test(r)).slice(0,need)
+                  : sharedCache.firstRows(cfg.file,need,f=>ctx.test(f),hydrate,needed,{cacheRaw:SCAN_TABLES.has(table)});
+              }else{
+                rows=sharedCache.peek(cfg.file)
+                  ? load(cfg.file).slice(0,need)
+                  : sharedCache.firstRows(cfg.file,need,null,hydrate);
+              }
+              if(rows)lruSet(listFirstCache,cacheKey,rows,128);
+            }
+            if(rows)total=t;
+          }
+        }
+      }
+    }
+    if(!rows){
+      rows=load(cfg.file);
+      for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f],table);
+      rows=applyRanges(table,rows,q);
+      rows=qFilter(rows,q.q,table);
+      rows=sortRows(table,rows,q);
+      total=rows.length;
+    }
     const parentHint=Object.keys(PARENT_TABLE).filter(f=>cfg.filters.includes(f)&&q[f])
       .map(f=>{const r=byId(PARENT_TABLE[f],q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');
     const parentField=['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','special_unit_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id']
@@ -3057,7 +3267,7 @@ module.exports=async(req,res)=>{
             const riverPorts=relatedRowsFor(table,row,'ports');
             if(riverPorts.length)relData.push(['ports',riverPorts,riverPorts.length]);
           }
-          if(relKey){ if(relCache.size>=48)relCache.clear(); relCache.set(relKey,relData); }
+          if(relKey)lruSet(relCache,relKey,relData,48);
         }
       }
       for(const [t,,count] of relData){
@@ -3073,17 +3283,17 @@ module.exports=async(req,res)=>{
       // the plain ?page=&sort= names, tourist its touristPage/tsort.
       const detailParams=detailParamsFor(table,q,relData.map(([t])=>t));
       let shownRelated=0;
-      relData.forEach(([t,rows0])=>{
+      relData.forEach(([t,rows0,count])=>{
         // Every related section inline as a full table (Jumman,
         // 2026-12-30) — link sections belong to /analysis only.
         const section=relatedSectionHtml(table,row,t,
-          rows0||relatedRowsFor(table,row,t),q,detailParams);
+          rows0,q,detailParams,counts?count:null);
         // Search-filtered empty related lists are hidden, not shown
         // as 0-count sections (Jumman, 2026-12-28).
         if(!section)return;
         shownRelated++;
         relatedHtml+=section.html;
-        if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,section.rows,section.rows.length,listSentence(t,section.rows.length,row).replace(/:$/,''),section.pg));
+        if(ch&&t===ch[0])jsonld['@graph'].push(itemListLd(t,section.rows,section.total,listSentence(t,section.total,row).replace(/:$/,''),section.pg));
       });
       const prerender=`<section class="seo-prerender"><nav aria-label="breadcrumb">`
         +crumbs.map(c=>`<a href="${c.href}">${esc(c.label)}</a>`).join(' › ')
@@ -3135,8 +3345,11 @@ module.exports=async(req,res)=>{
  res.setHeader('Cache-Control',(out.status===200&&!out.noCache)?CACHE_OK
    :(out.status>=400&&out.status<500)?CACHE_CDN:'no-store');
  res.setHeader('ETag',etag);
+ res.setHeader('Content-Length',Buffer.byteLength(out.html));
+ if(out.status===200&&!out.noCache)
+   lruSet(etagCache,req.url,{etag,length:Buffer.byteLength(out.html)},512);
  if(req.headers['if-none-match']===etag){res.statusCode=304;return res.end();}
- res.statusCode=out.status;res.end(out.html);
+ res.statusCode=out.status;res.end(req.method==='HEAD'?'':out.html);
 };
 
 // For api-server/scripts/build-related-counts.js only (not HTTP).
