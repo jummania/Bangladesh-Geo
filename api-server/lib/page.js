@@ -28,7 +28,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // glance. Read from the deployed clone's .git (repo root is one level
 // above api-server/). Zip deploys have no .git: BUILD_VERSION
 // fallback, bump it with each plainNNN commit. Cached 60s.
-const BUILD_VERSION='plain250';
+const BUILD_VERSION='plain252';
 let versionCache={at:0,hash:''};
 function deployedHash(){
  const now=Date.now();
@@ -2066,14 +2066,17 @@ const foldTerm=term=>{const f=foldBn(term);return f.length>=3||/^\d+$/.test(f)?f
 // Ward folds to 'ward51': a bare digit term (51/৫১) must match its number
 // part, as exact substring does on 'Ward No. 51' (round 59).
 const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').includes(ft));
-// Round 58: table-boost relevance. Same-score ties used name length
-// only, so exact পদ্মা river ranked after villages named পদ্মা and
-// বিশ্ববিদ্যালয় postcodes interleaved universities. Major tables win
-// ties. A generic query naming a table (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…)
-// boosts that table by 3: thana names only *contain* থানা (score 2)
+// Search order (Jumman, 2026-12-31): place names are the main focus,
+// smallest admin first — village, city/municipality area, union,
+// thana, municipality, city corporation, upazila, district,
+// division — then natural/tourist places and mouzas, and service/institution
+// lists (bank, fire station, hospital, school…) last. Service rows
+// also score +2 so an exact bank branch never beats a same-name
+// place; a generic query naming that table (ব্যাংক/ফায়ার স্টেশন…)
+// still boosts it by 3 instead. (থানা/নদী/হাওর/বিশ্ববিদ্যালয়…: thana names only *contain* থানা (score 2)
 // while villages থানাপাড়া *start* with it (score 1), so the first
 // page of a থানা search held no thana at all.
-const TABLE_BOOST={divisions:0,districts:1,upazilas:2,'city-corporations':3,municipalities:4,thanas:5,unions:6,'special-units':7,rivers:8,haors:9,bils:10,islands:11,chars:12,hills:13,waterfalls:14,forests:15,airports:16,ports:17,universities:18,'railway-stations':19,'tourist-places':20,'mass-graves':21,villages:22,'city-areas':23,'municipality-areas':24,postcodes:25,'post-offices':26,'health-facilities':17,'medical-colleges':18,'gas-fields':15,'gi-products':20,'export-processing-zones':17,'weather-stations':17,'education-institutions':19,'primary-schools':19,'bank-branches':20,cantonments:17,'power-plants':16,mouzas:7,hatbazars:20,'fire-stations':18,'bus-terminals':18};
+const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,rivers:11,haors:12,bils:13,islands:14,chars:15,hills:16,waterfalls:17,forests:18,'tourist-places':19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -2116,7 +2119,8 @@ for(const [words,table] of [
  [['গণকবর','বধ্যভূমি','mass grave','mass graves'],'mass-graves'],
  [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
-const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:s;
+const SERVICE_TABLES=new Set(['railway-stations','airports','ports','bus-terminals','fire-stations','bank-branches','post-offices','health-facilities','medical-colleges','universities','education-institutions','primary-schools','cantonments','power-plants','gas-fields','weather-stations','export-processing-zones','gi-products']);
+const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
 const tableRank=t=>TABLE_BOOST[t]??99;
 // Admin names carry their type as a suffix (Dhanbari Upazila,
 // ধনবাড়ী থানা, Dhaka District): searching the place name alone is
