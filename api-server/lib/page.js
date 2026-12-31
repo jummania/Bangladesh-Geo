@@ -1276,15 +1276,14 @@ const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:
  'special-units':'Special Units',loadMore:'Load more',footer:'Sources',
  districts:'Districts',upazilas:'Upazilas',unions:'Unions',villages:'Villages',
  cityAreas:'City Areas',muniAreas:'Municipality Areas',
- footMission:'The administrative structure of Bangladesh from division to village, plus rivers, haors, tourist places, post offices, railway stations and universities — relational, every place linked to its parent place. What is listed with us is what is shown; no uncertain information has been filled in by guessing.',
+ footMission:'Open data of Bangladesh, from division to village.',
  footQuick:'Quick Links',footHome:'Home',footSitemap:'Sitemap',footLists:'Lists',
- footTrust:'Trust & Legal',footPrivacy:'Privacy Policy',footTerms:'Terms of Service',
- footDisclaimer:'Disclaimer',footEditorial:'Editorial & Fact-Checking Policy',
- footContact:'Contact',footIssues:'Report an error (GitHub Issues)',
- footNotGovt:'This is not a government website and has no affiliation with the government. Out of love for the country, we are simply arranging its public data on one platform so it is easy to find.',
- footCopyright:'© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania). All rights reserved.',
- lastUpdated:'Last updated: 31 December 2026',
- footLicence:'Data CC BY 4.0 (credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/) · Code Apache 2.0'};
+ footTrust:'Trust & Legal',footPrivacy:'Privacy',footTerms:'Terms',
+ footDisclaimer:'Disclaimer',footEditorial:'Editorial Policy',
+ footContact:'Contact',footIssues:'Report an error',
+ footNotGovt:'This is not a government website and has no affiliation with the government.',
+ footCopyright:'© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania)',
+ lastUpdated:'Last updated: 31 December 2026'};
 const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
  filterPh:'Search this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
 let currentLang='bn',currentPath='/',currentQuery='';

@@ -28,12 +28,12 @@ const TRUST_PAGES={
   descBn:'Bangladesh Geo ব্যবহারের শর্তাবলি: তথ্য CC BY 4.0, code Apache 2.0।',
   descEn:'Bangladesh Geo terms of service: data CC BY 4.0, code Apache 2.0.',
   bodyBn:`<p>Bangladesh Geo-র তথ্য ও API সবার জন্য উন্মুক্ত। ব্যবহারের শর্ত শুধু licence-এর শর্ত:</p>
-<ul><li><strong>তথ্য:</strong> CC BY 4.0 — ব্যবহার, কপি ও বদলানো যাবে, credit দিতে হবে: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”। ব্যতিক্রম: উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors), GeoNames পোস্টকোড অবস্থান CC BY 4.0 (GeoNames)।</li>
+<ul><li><strong>তথ্য:</strong> CC BY 4.0 — ব্যবহার, কপি ও বদলানো যাবে, credit দিতে হবে: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”। ব্যতিক্রম: উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors), GeoNames পোস্টকোড অবস্থান CC BY 4.0 (GeoNames), OpenStreetMap হাটবাজার সংযোজন/অবস্থান ODbL 1.0 (© OpenStreetMap contributors)।</li>
 <li><strong>Code:</strong> Apache License 2.0 — repository-র LICENSE ফাইল অনুযায়ী।</li>
 <li><strong>API:</strong> যুক্তিসংগত হারে ব্যবহার করুন, যাতে সবার জন্য সেবা চালু থাকে। বড় আকারের তথ্যের জন্য <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a> থেকে JSON/CSV নামিয়ে নেওয়াই ভালো।</li>
 <li>তথ্যের নির্ভুলতার কোনো গ্যারান্টি দেওয়া হয় না — <a href="/disclaimer">দাবিত্যাগ</a> দেখুন।</li></ul>`,
   bodyEn:`<p>Bangladesh Geo data and API are open to everyone. The only conditions are the licences:</p>
-<ul><li><strong>Data:</strong> CC BY 4.0 — use, copy and adapt with credit: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames).</li>
+<ul><li><strong>Data:</strong> CC BY 4.0 — use, copy and adapt with credit: “Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/”. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames); OpenStreetMap hatbazar additions/coordinates are ODbL 1.0 (© OpenStreetMap contributors).</li>
 <li><strong>Code:</strong> Apache License 2.0, per the LICENSE file in the repository.</li>
 <li><strong>API:</strong> please use it at a reasonable rate so the service stays up for everyone. For bulk data, download the JSON/CSV from the <a href="https://github.com/jummania/Bangladesh-Geo" target="_blank" rel="noopener">GitHub repository</a>.</li>
 <li>No guarantee of accuracy is given — see the <a href="/disclaimer?lang=en">Disclaimer</a>.</li></ul>`},
