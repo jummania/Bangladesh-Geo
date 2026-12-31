@@ -1,13 +1,14 @@
 'use strict';
 // Build api-server/data/geo.sqlite — the read-only runtime database
-// (plain256, SQLite migration). Canonical data stays data/json/*.json
+// (plain257, SQLite only; no legacy bundle/precompute files kept). Canonical data stays data/json/*.json
 // (79 tables); this script is the only bridge from canonical JSON +
 // build-time precomputes to the runtime file, so a data change is:
 //   1. update data/json (+ csv/sql/sitemap as before)
 //   2. node api-server/scripts/build-sqlite.js        (tables + meta)
 //   3. rebuild precomputes that read through lib/page|handler
-//      (search index, related counts/first, sort orders, aggregates,
-//      analysis payload) — they now read this DB
+//      (search index stays in api-server/data; related counts/first,
+//      sort orders, aggregates and analysis payload go to a temp
+//      precompute dir, GEO_PRECOMPUTE_DIR or os.tmpdir())
 //   4. node api-server/scripts/build-sqlite.js again  (embed fresh
 //      precomputes; table rows are rebuilt identically)
 //   5. deploy zip (DB + search_index.json.gz + code/static)
@@ -30,6 +31,8 @@ const { DatabaseSync } = require('node:sqlite');
 const ROOT = path.join(__dirname, '..', '..');
 const JSON_DIR = path.join(ROOT, 'data', 'json');
 const DATA_DIR = path.join(__dirname, '..', 'data');
+const PRECOMPUTE_DIR = process.env.GEO_PRECOMPUTE_DIR
+  || path.join(require('os').tmpdir(), 'bangladesh-geo-precomputes');
 const OUT = process.argv[2] ? path.resolve(process.argv[2])
   : path.join(DATA_DIR, 'geo.sqlite');
 const TMP = OUT + '.tmp-' + process.pid;
@@ -38,8 +41,8 @@ const q = id => '"' + String(id).replace(/"/g, '""') + '"';
 const sha = crypto.createHash('sha256');
 
 function readArtifact(name) {
-  const gz = path.join(DATA_DIR, name + '.json.gz');
-  const plain = path.join(DATA_DIR, name + '.json');
+  const gz = path.join(PRECOMPUTE_DIR, name + '.json.gz');
+  const plain = path.join(PRECOMPUTE_DIR, name + '.json');
   let raw = null;
   if (fs.existsSync(gz)) raw = zlib.gunzipSync(fs.readFileSync(gz));
   else if (fs.existsSync(plain)) raw = fs.readFileSync(plain);
@@ -69,6 +72,57 @@ const encode = (kind, v) => v === null ? null
   : kind === 'JSON' ? JSON.stringify(v)
   : kind === 'BOOLEAN' ? (v ? 1 : 0)
   : v;
+
+// Census totals per parent, computed from canonical JSON (no
+// totals artifact file kept): villages/city areas/municipality
+// areas summed up their smallest-parent chains, special-unit
+// villages through their special unit's upazila.
+function computeTotals() {
+  const read = t => JSON.parse(fs.readFileSync(path.join(JSON_DIR, t + '.json'), 'utf8'));
+  const byId = rows => new Map(rows.map(r => [r.id, r]));
+  const unions = byId(read('unions')), upazilas = byId(read('upazilas')),
+    districts = byId(read('districts')), municipalities = byId(read('municipalities')),
+    cityCorporations = byId(read('city_corporations')),
+    specialUnits = byId(read('special_units'));
+  const out = {};
+  const fields = ['population', 'households', 'population_male',
+    'population_female', 'population_hijra'];
+  const add = (table, id, r) => {
+    if (id == null) return;
+    const o = out[table + ':' + id] || (out[table + ':' + id] = [0, 0, 0, 0, 0]);
+    fields.forEach((f, i) => { o[i] += Number(r[f]) || 0; });
+  };
+  const chainUpazila = (id, r) => {
+    if (id == null) return;
+    add('upazilas', id, r);
+    const d = upazilas.get(id).district_id;
+    add('districts', d, r);
+    add('divisions', districts.get(d).division_id, r);
+  };
+  for (const r of read('villages')) {
+    if (r.union_id != null) {
+      add('unions', r.union_id, r);
+      chainUpazila(unions.get(r.union_id).upazila_id, r);
+    }
+    if (r.special_unit_id != null) {
+      add('special-units', r.special_unit_id, r);
+      chainUpazila(specialUnits.get(r.special_unit_id).upazila_id, r);
+    }
+  }
+  for (const r of read('city_areas')) {
+    add('city-corporations', r.city_corporation_id, r);
+    const d = cityCorporations.get(r.city_corporation_id).district_id;
+    add('districts', d, r);
+    add('divisions', districts.get(d).division_id, r);
+  }
+  for (const r of read('municipality_areas')) {
+    add('municipalities', r.municipality_id, r);
+    chainUpazila(municipalities.get(r.municipality_id).upazila_id, r);
+  }
+  sha.update('totals');
+  sha.update(JSON.stringify(Object.entries(out).sort()));
+  return out;
+}
 
 function main() {
   const files = fs.readdirSync(JSON_DIR).filter(f => f.endsWith('.json')).sort();
@@ -149,12 +203,12 @@ function main() {
     }
 
     // ---- precompute lookup tables (normalized, one-row reads) ----
-    const totals = readArtifact('totals');
+    const totals = computeTotals();
     db.exec(`CREATE TABLE _totals(table_name TEXT NOT NULL, row_id INTEGER NOT NULL,
       population INTEGER, households INTEGER, population_male INTEGER,
       population_female INTEGER, population_hijra INTEGER,
       PRIMARY KEY(table_name,row_id)) WITHOUT ROWID`);
-    if (totals) {
+    {
       const ins = db.prepare('INSERT INTO _totals VALUES (?,?,?,?,?,?,?)');
       for (const [k, v] of Object.entries(totals)) {
         const at = k.lastIndexOf(':');

@@ -8,19 +8,17 @@ renders a URL the first time after a deploy.
 
 - `server.js` — Passenger startup file, zero dependencies.
 - `lib/page.js` + `lib/handler.js` — page + API in one process.
-- `lib/data-store.js` — read-only SQLite data layer (plain256):
+- `lib/data-store.js` — read-only SQLite data layer (plain257):
   `data/geo.sqlite` holds all 79 tables + normalized precomputes;
   Node reads only the pages a query touches (built-in
   `node:sqlite`, Node >= 22.13). Search keeps its precomputed
-  `data/search_index.json.gz`. If `geo.sqlite` is absent (code
-  pulled before the deploy zip), the legacy `.json.gz` bundle
-  layer (`lib/shared-cache.js`) serves instead, so a pull can
-  never break the live site mid-deploy.
+  `data/search_index.json.gz`. Those are the only two runtime data
+  files; there is no legacy bundle fallback, so extract the deploy
+  zip (which carries the DB) before/with pulling code.
 - `public/` — static + sitemaps.
 - `styles.css`, `app.js`, `favicon.svg`, `robots.txt`, `sitemap.xml`
   at the app root — physical copies of the `public/` files (the
-  runtime zip and `.cpanel.yml` create them; they are not separate
-  source files). Pages reference `/styles.css` and `/app.js`;
+  runtime zip creates them; they are not separate source files). Pages reference `/styles.css` and `/app.js`;
   LiteSpeed serves a physical file directly, so CSS/JS never wake
   Node. `server.js` still serves the `public/` copies as fallback.
 - No `data/json`, `data/csv` or SQL on the hosting account.
@@ -86,12 +84,10 @@ same root, Production, startup file `server.js`), then Restart,
 LiteSpeed Purge All, hard reload, and check `/`, `/styles.css`,
 `/api/`.
 
-Option B — Git: cPanel **Git Version Control** clones the GitHub repo;
-edit `DEPLOYPATH` in `.cpanel.yml` to the application root, then
-**Pull or Deploy** copies `api-server/` in and touches
-`tmp/restart.txt`. The SQLite DB is binary and travels in the
-deploy zip, not git: extract the zip first (or the legacy bundle
-fallback serves until you do), then pull.
+Option B — Git: pull the repo in the cPanel Git clone, but extract
+the deploy zip first: the SQLite DB is binary and travels in the
+zip, not git, and there is no fallback if it is absent. Then
+restart the Node app.
 
 After every deploy, purge the LiteSpeed cache (old pages are cached
 for 30 days):

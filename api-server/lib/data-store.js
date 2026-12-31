@@ -1,23 +1,18 @@
 'use strict';
-// Read-only SQLite data layer (plain256). Runtime tables live in
+// Read-only SQLite data layer (plain257). Runtime tables live in
 // data/geo.sqlite (scripts/build-sqlite.js from canonical
 // data/json + precomputes); Node reads only the pages a query
 // touches instead of gunzipping/parsing whole JSON tables into a
 // parsed cache. Search keeps its precomputed binary index file.
-//
-// Transition safety: the DB is binary, so it travels in the deploy
-// zip, not through the GitHub connector. If geo.sqlite is absent
-// (code pulled before the zip is extracted) every call delegates
-// to the legacy .json.gz bundle layer (lib/shared-cache.js) so the
-// live site never breaks mid-deploy. A present-but-corrupt DB is
-// an error, never silently masked. No auto-retry anywhere.
+// The DB is binary, so it travels in the deploy zip, not through
+// the GitHub connector: extract the zip before/with pulling code.
+// A missing or corrupt DB is an error, never silently masked.
+// No auto-retry anywhere.
 const fs = require('fs');
 const path = require('path');
 
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const DB_PATH = process.env.GEO_SQLITE_PATH || path.join(DATA_DIR, 'geo.sqlite');
-const hasDb = fs.existsSync(DB_PATH);
-const legacy = hasDb ? null : require('./shared-cache');
 
 let db = null;
 const schemaCache = new Map(); // table -> [{name,type}]
@@ -95,7 +90,6 @@ function loadMetaObject(name) {
 }
 
 function load(name, hydrate) {
-  if (legacy) return legacy.load(name, hydrate);
   if (META_TABLES.has(name)) return loadMetaObject(name);
   const hit = smallCache.get(name);
   if (hit) return hit;
@@ -113,7 +107,6 @@ function load(name, hydrate) {
 }
 
 function loadRows(name, ids, hydrate) {
-  if (legacy) return legacy.loadRows(name, ids, hydrate);
   const want = [...new Set(ids.map(Number).filter(Number.isFinite))];
   const rows = [];
   for (let i = 0; i < want.length; i += 500) {
@@ -129,7 +122,6 @@ function loadRows(name, ids, hydrate) {
 }
 
 function rowById(name, id, hydrate) {
-  if (legacy) return legacy.rowById(name, id, hydrate);
   const raw = stmt(`SELECT * FROM ${q(name)} WHERE id=?`).get(Number(id));
   if (!raw) return null;
   const row = convert(name, raw);
@@ -141,7 +133,6 @@ function rowById(name, id, hydrate) {
 // not stored columns stay undefined, exactly as the old raw-header
 // scan behaved (derived district_id/division_id are not invented).
 function scanHeaders(name, test, only) {
-  if (legacy) return legacy.scanHeaders(name, test, only);
   const stored = new Set(schema(name).map(c => c.name));
   const cols = ['id', ...[...(only || [])].filter(f => f !== 'id' && stored.has(f))];
   const out = new Set();
@@ -154,7 +145,6 @@ function scanHeaders(name, test, only) {
 }
 
 function firstRows(name, limit, test, hydrate, only) {
-  if (legacy) return legacy.firstRows(name, limit, test, hydrate, only);
   if (limit <= 0) return [];
   if (!test) {
     const rows = stmt(`SELECT * FROM ${q(name)} ORDER BY id LIMIT ?`).all(limit)
@@ -178,12 +168,10 @@ function firstRows(name, limit, test, hydrate, only) {
 }
 
 function peek(name) {
-  if (legacy) return legacy.peek(name);
   return smallCache.get(name) || null;
 }
 
 function singleton(key, build) {
-  if (legacy) return legacy.singleton(key, build);
   if (singletons.has(key)) return singletons.get(key);
   const value = build();
   if (value != null) singletons.set(key, value);
@@ -192,7 +180,6 @@ function singleton(key, build) {
 
 let countsCache = null;
 function counts() {
-  if (legacy) return legacy.COUNTS;
   if (!countsCache) {
     countsCache = {};
     for (const r of stmt('SELECT table_name,row_count FROM _geo_counts').all())
@@ -203,38 +190,21 @@ function counts() {
 
 // ---- normalized precompute lookups (one row, no whole-object parse) ----
 function totalsFor(table, id) {
-  if (legacy) {
-    const v = legacy.load('totals')[table + ':' + id];
-    return v || null;
-  }
   const r = stmt('SELECT population,households,population_male,population_female,population_hijra FROM _totals WHERE table_name=? AND row_id=?')
     .get(table, Number(id));
   return r ? [r.population, r.households, r.population_male, r.population_female, r.population_hijra] : null;
 }
 function aggregatePop(id) {
-  if (legacy) {
-    const a = legacy.load('aggregates');
-    return (a.pop && a.pop[id]) || null;
-  }
   const r = stmt('SELECT population,households,population_male,population_female,population_hijra FROM _aggregate_pop WHERE mouza_id=?')
     .get(Number(id));
   return r ? [r.population, r.households, r.population_male, r.population_female, r.population_hijra] : null;
 }
 function aggregateSums(table, id) {
-  if (legacy) {
-    const a = legacy.load('aggregates');
-    return (a.sums && a.sums[table + ':' + id]) || null;
-  }
   const r = stmt('SELECT value_json FROM _aggregate_sums WHERE table_name=? AND row_id=?')
     .get(table, Number(id));
   return r ? JSON.parse(r.value_json) : null;
 }
 function relatedCounts(field, parentId) {
-  if (legacy) {
-    const counts = legacy.load('related_counts').counts;
-    const byParent = counts[field];
-    return byParent ? byParent[parentId] || {} : null;
-  }
   const rows = stmt('SELECT table_name,row_count FROM _related_counts WHERE field=? AND parent_id=?')
     .all(field, Number(parentId));
   const out = {};
@@ -242,44 +212,20 @@ function relatedCounts(field, parentId) {
   return out;
 }
 function relatedFirst(field, parentId, table) {
-  if (legacy) {
-    try {
-      const first = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'related_first.json'), 'utf8')).first;
-      const byField = first[field];
-      return byField && byField[parentId] ? byField[parentId][table] || null : null;
-    } catch { return null; }
-  }
   const r = stmt('SELECT ids_json FROM _related_first WHERE field=? AND parent_id=? AND table_name=?')
     .get(field, Number(parentId), table);
   return r ? JSON.parse(r.ids_json) : null;
 }
 function sortOrderIds(kind, table, field, direction) {
-  if (legacy) {
-    try {
-      const orders = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'sort_orders.json'), 'utf8'));
-      const byTable = (kind === 'api' ? orders.apiOrders : orders.orders)[table];
-      return byTable && byTable[field] ? byTable[field][direction] || null : null;
-    } catch { return null; }
-  }
   const r = stmt('SELECT ids_json FROM _sort_orders WHERE kind=? AND table_name=? AND field=? AND direction=?')
     .get(kind, table, field, direction);
   return r ? JSON.parse(r.ids_json) : null;
 }
 function analysisPage() {
-  if (legacy) {
-    try {
-      return JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'analysis_page.json'), 'utf8'));
-    } catch { return null; }
-  }
   const r = stmt("SELECT value FROM _geo_meta WHERE key='analysis_page'").get();
   return r ? JSON.parse(r.value) : null;
 }
 function analysisPayload() {
-  if (legacy) {
-    try {
-      return JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'analysis_payload.json'), 'utf8'));
-    } catch { return null; }
-  }
   const r = stmt("SELECT value FROM _geo_meta WHERE key='analysis_payload'").get();
   return r ? JSON.parse(r.value) : null;
 }
@@ -287,14 +233,10 @@ function analysisPayload() {
 // All ids in table order (generic search inject: ids only, rows are
 // loaded for the rendered page slice, never the whole table).
 function allIds(name) {
-  if (legacy) return legacy.load(name).map(r => r.id);
   return stmt(`SELECT id FROM ${q(name)} ORDER BY id`).all().map(r => r.id);
 }
 // Lightweight columns for scoring/sorting without whole rows.
 function lightRows(name, cols) {
-  if (legacy) return legacy.load(name).map(r => {
-    const o = {}; for (const c of cols) o[c] = r[c]; return o;
-  });
   const stored = new Set(schema(name).map(c => c.name));
   const use = cols.filter(c => stored.has(c));
   return stmt(`SELECT ${use.map(q).join(',')} FROM ${q(name)} ORDER BY id`).all()
@@ -307,7 +249,6 @@ function lightRows(name, cols) {
 // Population rank + country total for detail facts, without loading
 // the whole own table (village detail materialized 90,049 rows).
 function populationRank(table, population) {
-  if (legacy) return null;
   let rank, country;
   if (table === 'villages') {
     rank = stmt('SELECT COUNT(*) n FROM villages WHERE population>?').get(population).n + 1;
@@ -328,9 +269,8 @@ function populationRank(table, population) {
 // JSON array, junction-derived _parent_links, and chain links whose
 // target id set was already computed by the caller (recursion and
 // the smallest-parent restrictions stay in page/handler, exactly as
-// the old ctx.test semantics). Returns null on legacy fallback.
+// the old ctx.test semantics).
 function idsMatching(name, field, pluralField, value, chain) {
-  if (legacy) return null;
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
   const out = new Set();
   const add = rows => { for (const r of rows) out.add(r.id); };
@@ -371,19 +311,16 @@ function idsMatching(name, field, pluralField, value, chain) {
   return out;
 }
 function maxIdBy(name, field) {
-  if (legacy) return null;
   const r = stmt(`SELECT id, ${q(field)} v FROM ${q(name)}
     WHERE ${q(field)} IS NOT NULL ORDER BY ${q(field)} DESC, id ASC LIMIT 1`).get();
   return r || null;
 }
 function groupTop(name, field) {
-  if (legacy) return null;
   return stmt(`SELECT ${q(field)} k, COUNT(*) n FROM ${q(name)}
     WHERE ${q(field)} IS NOT NULL GROUP BY ${q(field)} ORDER BY n DESC, k ASC LIMIT 1`).get() || null;
 }
 
 function parentLinkCounts(name, field) {
-  if (legacy) return null;
   const out = {};
   for (const r of stmt(`SELECT value_id, COUNT(DISTINCT row_id) n FROM _parent_links
     WHERE table_name=? AND field=? GROUP BY value_id`).all(name, field))
@@ -394,7 +331,6 @@ function parentLinkCounts(name, field) {
 // Range filter ids in SQL (stored numeric column, or derived
 // population/households from _totals/_aggregate_pop).
 function rangeIds(table, name, field, lo, hi) {
-  if (legacy) return null;
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
   const cond = [], args = [];
   const addCond = col => {
@@ -432,10 +368,6 @@ function rangeIds(table, name, field, lo, hi) {
 }
 
 function rowsSlice(name, offset, limit, hydrate) {
-  if (legacy) {
-    const rows = legacy.load(name, hydrate).slice(offset, offset + limit);
-    return rows;
-  }
   const rows = stmt(`SELECT * FROM ${q(name)} ORDER BY id LIMIT ? OFFSET ?`)
     .all(limit, offset).map(r => convert(name, r));
   if (hydrate && rows.length) hydrate(name, rows);
@@ -446,7 +378,6 @@ function rowsSlice(name, offset, limit, hydrate) {
 // tie by id (old JS sort semantics). Population/households resolve
 // stored -> _totals/_aggregate_pop like rowTotals.
 function sortedIds(table, name, field, direction) {
-  if (legacy) return null;
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
   const dir = direction === 'desc' ? -1 : 1;
   let sql, args = [];
@@ -467,7 +398,6 @@ function sortedIds(table, name, field, direction) {
 
 // Direct stored-field equality with JS String(value) semantics.
 function idsWhereStored(name, field, value) {
-  if (legacy) return null;
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
   if (!stored.has(field)) return null;
   const type = stored.get(field);
@@ -486,7 +416,6 @@ function idsWhereStored(name, field, value) {
 }
 
 function stats() {
-  if (legacy) return legacy.stats();
   let singletonBytes = 0;
   for (const v of singletons.values()) {
     if (v && typeof v === 'object') {

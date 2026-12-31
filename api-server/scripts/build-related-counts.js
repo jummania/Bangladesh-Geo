@@ -1,4 +1,4 @@
-// Build data/related_counts.json.gz — related-list counts per parent
+// Build temp precompute related_counts.json.gz — related-list counts per parent
 // row, so a detail page need not cold-load every table to count its
 // related sections (lightweight, 2026-12-28).
 // Run after ANY data change (same rule as the search index):
@@ -64,7 +64,9 @@ for(const row of load('ports')){
 }
 const json=JSON.stringify({v:1,counts});
 const gz=zlib.gzipSync(Buffer.from(json,'utf8'),{level:9});
-const out=path.join(__dirname,'..','data','related_counts.json.gz');
+const PRECOMPUTE_DIR=process.env.GEO_PRECOMPUTE_DIR||path.join(require('os').tmpdir(),'bangladesh-geo-precomputes');
+fs.mkdirSync(PRECOMPUTE_DIR,{recursive:true});
+const out=path.join(PRECOMPUTE_DIR,'related_counts.json.gz');
 fs.writeFileSync(out,gz);
 const parents=Object.values(counts).reduce((a,c)=>a+Object.keys(c).length,0);
 console.log(`related_counts: ${parents} parents, json ${json.length} chars, gz ${gz.length} bytes -> ${out}`);
