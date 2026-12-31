@@ -677,6 +677,19 @@ function describe(table,row,chain){return describeParts(table,row,chain).filter(
 // own detail page (union/upazila/district/division/...). The numeric facts
 // (population breakdown, households, location…) go in the structured
 // facts table below instead of a comma-separated line.
+// Question-based answer (Jumman, 2026-12-31: people search
+// 'ঢাকা আদাবর কোথায়'): the detail sentence already answers where
+// (smallest parent chain) and stays visible in the previous design;
+// mirror that same on-page information in FAQPage schema for Google.
+// Only when a location is actually evidenced (chain, location text or
+// flowing districts); otherwise no question we cannot answer.
+function whereQuestion(table,row,chain){
+ const flow=flowClause(table,row,false);
+ const loc=isEn()?row.location_text_en:row.location_text_bn;
+ if(!flow&&!chain.length&&!loc)return null;
+ if(isEn())return flow?`Where does ${nm(row)} flow?`:`Where is ${nm(row)}?`;
+ return flow?`${nm(row)} কোথায় প্রবাহিত?`:`${nm(row)} কোথায়?`;
+}
 function describeHtml(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
@@ -2941,6 +2954,7 @@ module.exports=async(req,res)=>{
         {'@type':'Place',name:nmEn(row),alternateName:nm(row),description:desc,url:SITE+detailPath(table,row),
          ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:SITE+detailPath(p.table,p.row)}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
+        ...(whereQuestion(table,row,chain)?[{'@type':'FAQPage',mainEntity:[{'@type':'Question',name:whereQuestion(table,row,chain),acceptedAnswer:{'@type':'Answer',text:describeParts(table,row,chain)[0]}}]}]:[]),
       ]};
       // Every list that sits under this parent: child table first, then
       // the rest. Round 42: RELATED mirrors the API parent filters
