@@ -2108,8 +2108,8 @@ function sourcesPageHtml(){
   +'<p>'+(en?'Where each Bangladesh Geo list came from.'
             :'Bangladesh Geo-র প্রতিটি তালিকা কোথা থেকে এসেছে।')+'</p>'
   +'<ol>'+items+'</ol>'
-  +'<p>'+(en?'Licence: code Apache 2.0, data CC BY 4.0 with credit to Bangladesh Geo by Sharif Uddin Jumman (Jummania). Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0.'
-            :'Licence: code Apache 2.0, data CC BY 4.0 — credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania)। উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors); GeoNames পোস্টকোড অবস্থান CC BY 4.0।')+'</p>'
+  +'<p>'+(en?'Licence: code Apache 2.0, data CC BY 4.0 with credit to Bangladesh Geo by Sharif Uddin Jumman (Jummania). Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0; OpenStreetMap hatbazar additions/coordinates are ODbL 1.0 (© OpenStreetMap contributors).'
+            :'Licence: code Apache 2.0, data CC BY 4.0 — credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania)। উইকিপিডিয়া/উইকিভ্রমণের বিবরণ CC BY-SA 4.0 (Wikimedia contributors); GeoNames পোস্টকোড অবস্থান CC BY 4.0; OpenStreetMap হাটবাজার সংযোজন/অবস্থান ODbL 1.0 (© OpenStreetMap contributors)।')+'</p>'
   +'<p>'+(en?'If you find an error in any data, let us know in <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a> and it will be verified and corrected.'
             :'কোনো তথ্যে ভুল পেলে <a href="https://github.com/jummania/Bangladesh-Geo/issues" target="_blank" rel="noopener">GitHub Issues</a>-এ জানালে যাচাই করে ঠিক করা হবে।')+'</p></section>';
 }

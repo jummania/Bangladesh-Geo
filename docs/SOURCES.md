@@ -4,7 +4,7 @@ How each Bangladesh Geo dataset was built and how to refresh it. Follow this fil
 
 Government source first: for country-wide lists the government source is the primary credit and update source wherever one exists; non-government sources are credited as supporting only, honestly. Where a government list exists but was not the base used, the update step names it as the future base.
 
-Licence: code Apache 2.0 (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`), credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames).
+Licence: code Apache 2.0 (`LICENSE`), data CC BY 4.0 (`LICENSE-DATA`), credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/. Exceptions: Wikipedia/Wikivoyage description text is CC BY-SA 4.0 (Wikimedia contributors); GeoNames postcode coordinates are CC BY 4.0 (GeoNames); hatbazar additions (1,526 rows) and hatbazar coordinates from OpenStreetMap are ODbL 1.0 share-alike (© OpenStreetMap contributors), not CC BY 4.0; SocialBangla hatbazar rows (2,771) are attributed to SocialBangla (see LICENSE-DATA).
 
 Public summary: https://geo.jummania.com/sources (preview: /sources on preview-plain).
 
@@ -369,7 +369,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Hatbazars (upazila gov.bd portals + OpenStreetMap + SocialBangla) — হাটবাজার
 
-- Tables / rows: `hatbazars` 8,489 (final after duplicate removal: 4,192 gov.bd + 1,526 OpenStreetMap additions + 2,771 SocialBangla additions; coordinates for 1,862)
+- Tables / rows: `hatbazars` 8,500 (4,192 gov.bd + 1,526 OpenStreetMap additions + 2,771 SocialBangla additions + 11 from tourist list; coordinates for 1,862 before tourist additions)
 - Source: hatbazar lists (/pages/hatbazar) on upazila gov.bd portals, collected by script 28 December 2026 — structured lists for 500 of 503 upazilas, exactly matching the portals' declared total (4,169 raw rows) for those 500; 149 upazilas declare 0 entries
 - সূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ; ৫০০টি উপজেলার কাঠামোবদ্ধ তালিকা, ১৪৯টিতে ০টি
 - Adarsha Sadar (Cumilla): structured list empty; 20 names by union from its portal static page (last updated 13 June 2014) included
