@@ -28,7 +28,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // glance. Read from the deployed clone's .git (repo root is one level
 // above api-server/). Zip deploys have no .git: BUILD_VERSION
 // fallback, bump it with each plainNNN commit. Cached 60s.
-const BUILD_VERSION='plain237';
+const BUILD_VERSION='plain238';
 let versionCache={at:0,hash:''};
 function deployedHash(){
  const now=Date.now();
@@ -629,13 +629,25 @@ function flowClause(table,row,html){
  return `, যা ${joined} জেলায় প্রবাহিত`;
 }
 
-// Direction from the immediate parent's centroid (Jumman, 2026-12-31):
-// computed coordinates are approximate, so the sentence says আনুমানিক.
-// Admin places only; rivers/haors/bils flow, they do not sit in a direction.
-const DIRECTION_TABLES=new Set(['villages','unions','upazilas','districts','municipalities','municipality-areas','city-corporations','city-areas']);
+// Direction from the parent area's centroid (Jumman, 2026-12-31:
+// every place with its own coordinate gets the line, not only admin
+// places). Computed coordinates are approximate, so the sentence
+// says আনুমানিক. The reference parent is the nearest area at least
+// union-sized (a tourist place in a village is described within its
+// union, a university in a city area within its city corporation);
+// only if no such parent has a coordinate does the nearest parent
+// with one stand in. Rivers/haors/bils flow, they do not sit in a
+// direction. A division's parent is Bangladesh itself: village-mean
+// centroid of all 87,293 villages with coordinates (computed
+// 2026-12-31 from the stored BBS village centroids), no detail page
+// to link to.
+const DIRECTION_REFERENCE=new Set(['unions','thanas','special-units','municipalities','city-corporations','upazilas','districts','divisions']);
+const BANGLADESH_CENTROID={table:null,row:{name_bn:'বাংলাদেশ',name_en:'Bangladesh',latitude:24.02724757,longitude:90.24299588}};
 function directionClause(table,row,chain,html){
- if(!DIRECTION_TABLES.has(table)||row.latitude==null||row.longitude==null||!chain.length)return '';
- const par=chain.find(p=>p.row.latitude!=null&&p.row.longitude!=null);
+ if(['rivers','haors','bils'].includes(table)||row.latitude==null||row.longitude==null)return '';
+ const par=table==='divisions'?BANGLADESH_CENTROID
+  :(chain.find(p=>DIRECTION_REFERENCE.has(p.table)&&p.row.latitude!=null&&p.row.longitude!=null)
+   ||chain.find(p=>p.row.latitude!=null&&p.row.longitude!=null));
  if(!par)return '';
  const dy=(row.latitude-par.row.latitude)*111,dx=(row.longitude-par.row.longitude)*102;
  const dist=Math.hypot(dx,dy);
@@ -643,15 +655,16 @@ function directionClause(table,row,chain,html){
  const enDirs=['northern','north-eastern','eastern','south-eastern','southern','south-western','western','north-western'];
  const idx=Math.round(((Math.atan2(dx,dy)*180/Math.PI)+360)%360/45)%8;
  if(isEn()){
-  const name=html?`<a href="${detailPath(par.table,par.row)}?lang=en">${esc(parentEn(par))}</a>`:parentEn(par);
+  const label=par.table?parentEn(par):nm(par.row);
+  const name=html&&par.table?`<a href="${detailPath(par.table,par.row)}?lang=en">${esc(label)}</a>`:label;
   return dist<2?` It is approximately near the centre of ${name}.`
    :` It is approximately in the ${enDirs[idx]} part of ${name}.`;
  }
- const n=String(nm(par.row)).split(',')[0].trim(),t=TABLES[par.table].bn;
+ const n=String(nm(par.row)).split(',')[0].trim(),t=par.table?TABLES[par.table].bn:'';
  const norm=x=>x.replace(/\u09df/g,'\u09af\u09bc');
- const full=norm(n).includes(norm(t))?n:n+' '+t;
+ const full=!t||norm(n).includes(norm(t))?n:n+' '+t;
  const gen=full+(/া$/.test(full)?'র':'ের');
- const name=html?`<a href="${detailPath(par.table,par.row)}">${esc(gen)}</a>`:gen;
+ const name=html&&par.table?`<a href="${detailPath(par.table,par.row)}">${esc(gen)}</a>`:gen;
  return dist<2?` এটি ${name} আনুমানিক মাঝামাঝি অংশে অবস্থিত।`
   :` এটি ${name} আনুমানিক ${bnDirs[idx]} দিকে অবস্থিত।`;
 }
