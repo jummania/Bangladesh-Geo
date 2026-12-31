@@ -6,8 +6,9 @@
     "name_en": "Fatikchhari Upazila",
     "formed_year": 1980,
     "bbs_code": "33",
-    "latitude": 22.684,
-    "longitude": 91.7893
+    "latitude": 22.66533752,
+    "longitude": 91.83010459,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 2,
@@ -16,8 +17,9 @@
     "name_en": "Fenchuganj Upazila",
     "formed_year": 1980,
     "bbs_code": "35",
-    "latitude": 24.7083,
-    "longitude": 91.9403
+    "latitude": 24.69275641,
+    "longitude": 91.95009115,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 3,
@@ -26,8 +28,9 @@
     "name_en": "Bhangura Upazila",
     "formed_year": 1981,
     "bbs_code": "19",
-    "latitude": 24.225,
-    "longitude": 89.4
+    "latitude": 24.25007417,
+    "longitude": 89.39529774,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 4,
@@ -36,8 +39,9 @@
     "name_en": "Khoksa Upazila",
     "formed_year": 1981,
     "bbs_code": "63",
-    "latitude": 23.8,
-    "longitude": 89.2833
+    "latitude": 23.81307711,
+    "longitude": 89.30076602,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 5,
@@ -46,8 +50,9 @@
     "name_en": "Anwara Upazila",
     "formed_year": 1982,
     "bbs_code": "04",
-    "latitude": 22.2167,
-    "longitude": 91.9111
+    "latitude": 22.20837693,
+    "longitude": 91.89159593,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 6,
@@ -56,8 +61,9 @@
     "name_en": "Balaganj Upazila",
     "formed_year": 1982,
     "bbs_code": "08",
-    "latitude": 24.6667,
-    "longitude": 91.8333
+    "latitude": 24.69125079,
+    "longitude": 91.82344032,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 7,
@@ -66,8 +72,9 @@
     "name_en": "Companiganj Upazila",
     "formed_year": 1982,
     "bbs_code": "27",
-    "latitude": 25.08333219,
-    "longitude": 91.76647562
+    "latitude": 25.08957772,
+    "longitude": 91.76810541,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 8,
@@ -76,8 +83,9 @@
     "name_en": "Dinajpur Sadar Upazila",
     "formed_year": 1982,
     "bbs_code": "64",
-    "latitude": 25.6333,
-    "longitude": 88.65
+    "latitude": 25.60606679,
+    "longitude": 88.67455995,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 9,
@@ -86,8 +94,9 @@
     "name_en": "Gouripur Upazila",
     "formed_year": 1982,
     "bbs_code": "23",
-    "latitude": 24.7583,
-    "longitude": 90.575
+    "latitude": 24.75500071,
+    "longitude": 90.58766671,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 10,
@@ -96,8 +105,9 @@
     "name_en": "Gournadi Upazila",
     "formed_year": 1982,
     "bbs_code": "32",
-    "latitude": 22.9736,
-    "longitude": 90.2306
+    "latitude": 22.9699282,
+    "longitude": 90.23970412,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 11,
@@ -106,8 +116,9 @@
     "name_en": "Chatmohar Upazila",
     "formed_year": 1982,
     "bbs_code": "22",
-    "latitude": 24.225,
-    "longitude": 89.2917
+    "latitude": 24.22727673,
+    "longitude": 89.31079055,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 12,
@@ -116,8 +127,9 @@
     "name_en": "Mirzapur Upazila",
     "formed_year": 1982,
     "bbs_code": "66",
-    "latitude": 24.1083,
-    "longitude": 90.0917
+    "latitude": 24.10720848,
+    "longitude": 90.08393568,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 13,
@@ -126,8 +138,9 @@
     "name_en": "Mohalchari Upazila",
     "formed_year": 1982,
     "bbs_code": "65",
-    "latitude": 22.9194,
-    "longitude": 92.025
+    "latitude": 22.97216544,
+    "longitude": 92.03300809,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 14,
@@ -136,8 +149,9 @@
     "name_en": "Kawkhali Upazila. Rangamati",
     "formed_year": 1982,
     "bbs_code": "25",
-    "latitude": 22.533,
-    "longitude": 92.017
+    "latitude": 22.60788639,
+    "longitude": 92.01721286,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 15,
@@ -146,8 +160,9 @@
     "name_en": "Langadu Upazila",
     "formed_year": 1982,
     "bbs_code": "58",
-    "latitude": 22.95,
-    "longitude": 92.15
+    "latitude": 22.99613342,
+    "longitude": 92.19624265,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 16,
@@ -156,8 +171,9 @@
     "name_en": "Kapasia Upazila",
     "formed_year": 1982,
     "bbs_code": "36",
-    "latitude": 24.1,
-    "longitude": 90.5708
+    "latitude": 24.14721829,
+    "longitude": 90.60388582,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 17,
@@ -166,8 +182,9 @@
     "name_en": "Muksudpur Upazila",
     "formed_year": 1982,
     "bbs_code": "58",
-    "latitude": 23.3167,
-    "longitude": 89.8667
+    "latitude": 23.267046,
+    "longitude": 89.92247708,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 18,
@@ -176,8 +193,9 @@
     "name_en": "Louhajanj Upazila",
     "formed_year": 1982,
     "bbs_code": "44",
-    "latitude": 23.4667,
-    "longitude": 90.3417
+    "latitude": 23.48411924,
+    "longitude": 90.3553545,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 19,
@@ -186,8 +204,9 @@
     "name_en": "Monohardi Upazila",
     "formed_year": 1982,
     "bbs_code": "52",
-    "latitude": 24.1278,
-    "longitude": 90.7
+    "latitude": 24.15378025,
+    "longitude": 90.73341301,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 20,
@@ -196,8 +215,9 @@
     "name_en": "Palash Upazila",
     "formed_year": 1982,
     "bbs_code": "63",
-    "latitude": 23.95,
-    "longitude": 90.625
+    "latitude": 23.95656373,
+    "longitude": 90.66334408,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 21,
@@ -206,8 +226,9 @@
     "name_en": "Raipura Upazila",
     "formed_year": 1982,
     "bbs_code": "64",
-    "latitude": 23.967,
-    "longitude": 90.875
+    "latitude": 23.96694138,
+    "longitude": 90.86803815,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 22,
@@ -216,8 +237,9 @@
     "name_en": "Damudya Upazila",
     "formed_year": 1982,
     "bbs_code": "25",
-    "latitude": 23.133,
-    "longitude": 90.433
+    "latitude": 23.13947815,
+    "longitude": 90.43455801,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 23,
@@ -226,8 +248,9 @@
     "name_en": "Alamdanga Upazila",
     "formed_year": 1982,
     "bbs_code": "07",
-    "latitude": 23.7583,
-    "longitude": 88.95
+    "latitude": 23.72902468,
+    "longitude": 88.9092601,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 24,
@@ -236,8 +259,9 @@
     "name_en": "Shyamnagar Upazila",
     "formed_year": 1982,
     "bbs_code": "86",
-    "latitude": 22.33,
-    "longitude": 89.1033
+    "latitude": 22.29986141,
+    "longitude": 89.1385621,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 25,
@@ -246,8 +270,9 @@
     "name_en": "Sarail Upazila",
     "formed_year": 1982,
     "bbs_code": "94",
-    "latitude": 24.1183,
-    "longitude": 91.125
+    "latitude": 24.09377813,
+    "longitude": 91.10795769,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 26,
@@ -256,8 +281,9 @@
     "name_en": "Faridgonj Upazila",
     "formed_year": 1982,
     "bbs_code": "45",
-    "latitude": 23.125,
-    "longitude": 90.7483
+    "latitude": 23.15576092,
+    "longitude": 90.77279671,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 27,
@@ -266,8 +292,9 @@
     "name_en": "Panchbibi Upazila",
     "formed_year": 1982,
     "bbs_code": "74",
-    "latitude": 25.1958,
-    "longitude": 89.0208
+    "latitude": 25.20419707,
+    "longitude": 89.07453576,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 28,
@@ -276,8 +303,9 @@
     "name_en": "Shibganj Upazila",
     "formed_year": 1982,
     "bbs_code": "88",
-    "latitude": 24.69864832,
-    "longitude": 88.16336576
+    "latitude": 24.71297576,
+    "longitude": 88.15024239,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 29,
@@ -286,8 +314,9 @@
     "name_en": "Shahjadpur Upazila",
     "formed_year": 1982,
     "bbs_code": "67",
-    "latitude": 24.17,
-    "longitude": 89.5883
+    "latitude": 24.17414364,
+    "longitude": 89.62793921,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 30,
@@ -296,8 +325,9 @@
     "name_en": "Baniachong Upazila",
     "formed_year": 1982,
     "bbs_code": "11",
-    "latitude": 24.5417,
-    "longitude": 91.3333
+    "latitude": 24.49286287,
+    "longitude": 91.36769959,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 31,
@@ -306,8 +336,9 @@
     "name_en": "Sreemangal Upazila",
     "formed_year": 1982,
     "bbs_code": "83",
-    "latitude": 24.3092,
-    "longitude": 91.7314
+    "latitude": 24.29932545,
+    "longitude": 91.68736657,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 32,
@@ -316,8 +347,9 @@
     "name_en": "Chhatak Upazila",
     "formed_year": 1982,
     "bbs_code": "23",
-    "latitude": 25.0417,
-    "longitude": 91.675
+    "latitude": 24.94414119,
+    "longitude": 91.62180653,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 33,
@@ -326,8 +358,9 @@
     "name_en": "Derai Upazila",
     "formed_year": 1982,
     "bbs_code": "29",
-    "latitude": 24.79,
-    "longitude": 91.35
+    "latitude": 24.78995331,
+    "longitude": 91.33974606,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 34,
@@ -336,8 +369,9 @@
     "name_en": "Syedpur Upazila",
     "formed_year": 1982,
     "bbs_code": "85",
-    "latitude": 25.7783,
-    "longitude": 88.8917
+    "latitude": 25.80762195,
+    "longitude": 88.92745766,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 35,
@@ -346,8 +380,9 @@
     "name_en": "Boda Upazila",
     "formed_year": 1982,
     "bbs_code": "25",
-    "latitude": 26.1986,
-    "longitude": 88.5556
+    "latitude": 26.22184641,
+    "longitude": 88.60999402,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 36,
@@ -356,8 +391,9 @@
     "name_en": "Durgapur Upazila",
     "formed_year": 1982,
     "bbs_code": "18",
-    "latitude": 25.08966197,
-    "longitude": 90.68143578
+    "latitude": 25.08396311,
+    "longitude": 90.68658564,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 37,
@@ -366,8 +402,9 @@
     "name_en": "Mohongonj Upazila",
     "formed_year": 1982,
     "bbs_code": "63",
-    "latitude": 24.8667,
-    "longitude": 90.9667
+    "latitude": 24.83605399,
+    "longitude": 91.01541226,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 38,
@@ -376,8 +413,9 @@
     "name_en": "Sreebordi Upazila",
     "formed_year": 1982,
     "bbs_code": "90",
-    "latitude": 25.15,
-    "longitude": 89.9033
+    "latitude": 25.15654494,
+    "longitude": 89.95427503,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 39,
@@ -386,8 +424,9 @@
     "name_en": "Amtali Upazila",
     "formed_year": 1982,
     "bbs_code": "09",
-    "latitude": 22.1294,
-    "longitude": 90.2289
+    "latitude": 22.14977068,
+    "longitude": 90.26820813,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 40,
@@ -396,8 +435,9 @@
     "name_en": "Charfesson Upazila",
     "formed_year": 1982,
     "bbs_code": "25",
-    "latitude": 22.185,
-    "longitude": 90.7633
+    "latitude": 22.1056654,
+    "longitude": 90.69707277,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 41,
@@ -406,8 +446,9 @@
     "name_en": "Mathbaria Upazila",
     "formed_year": 1982,
     "bbs_code": "58",
-    "latitude": 22.2869,
-    "longitude": 89.9667
+    "latitude": 22.28914048,
+    "longitude": 89.95853092,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 42,
@@ -416,8 +457,9 @@
     "name_en": "Banshkhali Upazila",
     "formed_year": 1983,
     "bbs_code": "08",
-    "latitude": 22.0485,
-    "longitude": 91.9416
+    "latitude": 22.04690584,
+    "longitude": 91.9237804,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 43,
@@ -426,8 +468,9 @@
     "name_en": "Boalkhali Upazila",
     "formed_year": 1983,
     "bbs_code": "12",
-    "latitude": 22.3778,
-    "longitude": 91.9208
+    "latitude": 22.37746752,
+    "longitude": 91.95028838,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 44,
@@ -436,8 +479,9 @@
     "name_en": "Chandanaish Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 22.2111,
-    "longitude": 92.0417
+    "latitude": 22.20397226,
+    "longitude": 92.0210963,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 45,
@@ -446,8 +490,9 @@
     "name_en": "Hathazari Upazila",
     "formed_year": 1983,
     "bbs_code": "37",
-    "latitude": 22.5083,
-    "longitude": 91.8083
+    "latitude": 22.51359788,
+    "longitude": 91.81720246,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 46,
@@ -456,8 +501,9 @@
     "name_en": "Lohagara Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 21.99431017,
-    "longitude": 92.11264333
+    "latitude": 21.99079929,
+    "longitude": 92.11338913,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 47,
@@ -466,8 +512,9 @@
     "name_en": "Mirsharai Upazila",
     "formed_year": 1983,
     "bbs_code": "53",
-    "latitude": 22.7717,
-    "longitude": 91.575
+    "latitude": 22.79283377,
+    "longitude": 91.54747661,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 48,
@@ -476,8 +523,9 @@
     "name_en": "Patiya Upazila",
     "formed_year": 1983,
     "bbs_code": "61",
-    "latitude": 22.3,
-    "longitude": 91.9833
+    "latitude": 22.29161729,
+    "longitude": 91.95182955,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 49,
@@ -486,8 +534,9 @@
     "name_en": "Rangunia Upazila",
     "formed_year": 1983,
     "bbs_code": "70",
-    "latitude": 22.467,
-    "longitude": 92.083
+    "latitude": 22.47066134,
+    "longitude": 92.06279562,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 50,
@@ -496,8 +545,9 @@
     "name_en": "Satkania Upazila",
     "formed_year": 1983,
     "bbs_code": "82",
-    "latitude": 22.1033,
-    "longitude": 92.0806
+    "latitude": 22.11595655,
+    "longitude": 92.04974691,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 51,
@@ -506,8 +556,9 @@
     "name_en": "Sitakunda Upazila",
     "formed_year": 1983,
     "bbs_code": "86",
-    "latitude": 22.617,
-    "longitude": 91.6617
+    "latitude": 22.55637742,
+    "longitude": 91.67289417,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 52,
@@ -516,8 +567,9 @@
     "name_en": "Badargonj Upazila",
     "formed_year": 1983,
     "bbs_code": "03",
-    "latitude": 25.667,
-    "longitude": 89.05
+    "latitude": 25.6566311,
+    "longitude": 89.06179611,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 53,
@@ -526,8 +578,9 @@
     "name_en": "Kaunia Upazila",
     "formed_year": 1983,
     "bbs_code": "42",
-    "latitude": 25.7708,
-    "longitude": 89.4167
+    "latitude": 25.76401532,
+    "longitude": 89.3888884,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 54,
@@ -536,8 +589,9 @@
     "name_en": "Pirgacha Upazila",
     "formed_year": 1983,
     "bbs_code": "73",
-    "latitude": 25.5806,
-    "longitude": 89.4
+    "latitude": 25.67353833,
+    "longitude": 89.41550904,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 55,
@@ -546,8 +600,9 @@
     "name_en": "Pirgonj Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 25.415,
-    "longitude": 89.317
+    "latitude": 25.42514799,
+    "longitude": 89.2647464,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 56,
@@ -556,8 +611,9 @@
     "name_en": "Dohar Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 23.5958,
-    "longitude": 90.1222
+    "latitude": 23.60138056,
+    "longitude": 90.12270526,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 57,
@@ -566,8 +622,9 @@
     "name_en": "Keraniganj Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 23.683,
-    "longitude": 90.333
+    "latitude": 23.69661078,
+    "longitude": 90.35386359,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 58,
@@ -576,8 +633,9 @@
     "name_en": "Nawabganj Upazila, Dhaka",
     "formed_year": 1983,
     "bbs_code": "62",
-    "latitude": 23.6667,
-    "longitude": 90.1667
+    "latitude": 23.67023621,
+    "longitude": 90.1439703,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 59,
@@ -586,8 +644,9 @@
     "name_en": "Savar Upazila",
     "formed_year": 1983,
     "bbs_code": "72",
-    "latitude": 23.8583,
-    "longitude": 90.2667
+    "latitude": 23.8752899,
+    "longitude": 90.2721816,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 60,
@@ -596,8 +655,9 @@
     "name_en": "Bagha Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 24.1917,
-    "longitude": 88.8333
+    "latitude": 24.20637233,
+    "longitude": 88.83488514,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 61,
@@ -606,8 +666,9 @@
     "name_en": "Charghat Upazila",
     "formed_year": 1983,
     "bbs_code": "25",
-    "latitude": 24.283,
-    "longitude": 88.775
+    "latitude": 24.30678421,
+    "longitude": 88.77613904,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 62,
@@ -616,8 +677,9 @@
     "name_en": "Mohonpur Upazila",
     "formed_year": 1983,
     "bbs_code": "53",
-    "latitude": 24.5639,
-    "longitude": 88.65
+    "latitude": 24.55349728,
+    "longitude": 88.64061969,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 63,
@@ -626,8 +688,9 @@
     "name_en": "Paba Upazila",
     "formed_year": 1983,
     "bbs_code": "72",
-    "latitude": 24.4417,
-    "longitude": 88.6278
+    "latitude": 24.42404762,
+    "longitude": 88.59160131,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 64,
@@ -636,8 +699,9 @@
     "name_en": "Tanore Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 24.6028,
-    "longitude": 88.5806
+    "latitude": 24.63044574,
+    "longitude": 88.53607508,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 65,
@@ -646,8 +710,9 @@
     "name_en": "Bagherpara Upazila",
     "formed_year": 1983,
     "bbs_code": "09",
-    "latitude": 23.2167,
-    "longitude": 89.35
+    "latitude": 23.24066417,
+    "longitude": 89.33154893,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 66,
@@ -656,8 +721,9 @@
     "name_en": "Chougachha Upazila",
     "formed_year": 1983,
     "bbs_code": "11",
-    "latitude": 23.2667,
-    "longitude": 89.025
+    "latitude": 23.26108172,
+    "longitude": 89.02425803,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 67,
@@ -666,8 +732,9 @@
     "name_en": "Jhikargacha Upazila",
     "formed_year": 1983,
     "bbs_code": "23",
-    "latitude": 23.1,
-    "longitude": 89.133
+    "latitude": 23.06950674,
+    "longitude": 89.05370862,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 68,
@@ -676,8 +743,9 @@
     "name_en": "Keshabpur Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 22.90776623,
-    "longitude": 89.22048802
+    "latitude": 22.87693006,
+    "longitude": 89.23253885,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 69,
@@ -686,8 +754,9 @@
     "name_en": "Manirampur Upazila",
     "formed_year": 1983,
     "bbs_code": "61",
-    "latitude": 23.017,
-    "longitude": 89.233
+    "latitude": 23.01036814,
+    "longitude": 89.22057367,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 70,
@@ -696,8 +765,9 @@
     "name_en": "Sharsha Upazila",
     "formed_year": 1983,
     "bbs_code": "90",
-    "latitude": 23.0744,
-    "longitude": 88.8667
+    "latitude": 23.05543171,
+    "longitude": 88.94846631,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 71,
@@ -706,8 +776,9 @@
     "name_en": "Beanibazar Upazila",
     "formed_year": 1983,
     "bbs_code": "17",
-    "latitude": 24.825,
-    "longitude": 92.1625
+    "latitude": 24.85046603,
+    "longitude": 92.15429145,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 72,
@@ -716,8 +787,9 @@
     "name_en": "Bishwanath Upazila",
     "formed_year": 1983,
     "bbs_code": "20",
-    "latitude": 24.8083,
-    "longitude": 91.7639
+    "latitude": 24.84488937,
+    "longitude": 91.72999373,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 73,
@@ -726,8 +798,9 @@
     "name_en": "Golapganj Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 24.8469,
-    "longitude": 92.02
+    "latitude": 24.80848844,
+    "longitude": 92.01910804,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 74,
@@ -736,8 +809,9 @@
     "name_en": "Gowainghat Upazila",
     "formed_year": 1983,
     "bbs_code": "41",
-    "latitude": 25.1028,
-    "longitude": 91.8917
+    "latitude": 25.07183065,
+    "longitude": 91.96944885,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 75,
@@ -746,8 +820,9 @@
     "name_en": "Jaintiapur Upazila",
     "formed_year": 1983,
     "bbs_code": "53",
-    "latitude": 25.125,
-    "longitude": 92.117
+    "latitude": 25.081278,
+    "longitude": 92.11106658,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 76,
@@ -756,8 +831,9 @@
     "name_en": "Kanaighat Upazila",
     "formed_year": 1983,
     "bbs_code": "59",
-    "latitude": 25.017,
-    "longitude": 92.2467
+    "latitude": 24.9900426,
+    "longitude": 92.2280437,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 77,
@@ -766,8 +842,9 @@
     "name_en": "Sylhet Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "62",
-    "latitude": 24.8917,
-    "longitude": 91.8833
+    "latitude": 24.94537906,
+    "longitude": 91.84472756,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 78,
@@ -776,8 +853,9 @@
     "name_en": "Zakiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 24.8778,
-    "longitude": 92.3722
+    "latitude": 24.91633681,
+    "longitude": 92.37710341,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 79,
@@ -786,8 +864,9 @@
     "name_en": "Bhanga Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 23.3833,
-    "longitude": 89.9833
+    "latitude": 23.39356849,
+    "longitude": 90.00760694,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 80,
@@ -796,8 +875,9 @@
     "name_en": "Boalmari Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 23.3917,
-    "longitude": 89.683
+    "latitude": 23.39732627,
+    "longitude": 89.68633586,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 81,
@@ -806,8 +886,9 @@
     "name_en": "Charbhadrasan Upazila",
     "formed_year": 1983,
     "bbs_code": "21",
-    "latitude": 23.5583,
-    "longitude": 90.0833
+    "latitude": 23.57465326,
+    "longitude": 89.9664884,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 82,
@@ -816,8 +897,9 @@
     "name_en": "Faridpur Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 23.5958,
-    "longitude": 89.8306
+    "latitude": 23.61172837,
+    "longitude": 89.81390925,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 83,
@@ -826,8 +908,9 @@
     "name_en": "Madhukhali Upazila",
     "formed_year": 1983,
     "bbs_code": "56",
-    "latitude": 23.5417,
-    "longitude": 89.6306
+    "latitude": 23.54199876,
+    "longitude": 89.60872906,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 84,
@@ -836,8 +919,9 @@
     "name_en": "Birampur Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 25.3915,
-    "longitude": 88.9921
+    "latitude": 25.37908141,
+    "longitude": 88.96429811,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 85,
@@ -846,8 +930,9 @@
     "name_en": "Birganj Upazila",
     "formed_year": 1983,
     "bbs_code": "12",
-    "latitude": 26,
-    "longitude": 88.5833
+    "latitude": 25.92692003,
+    "longitude": 88.62890417,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 86,
@@ -856,8 +941,9 @@
     "name_en": "Khansama Upazila",
     "formed_year": 1983,
     "bbs_code": "60",
-    "latitude": 25.9278,
-    "longitude": 88.7333
+    "latitude": 25.87509647,
+    "longitude": 88.75341552,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 87,
@@ -866,8 +952,9 @@
     "name_en": "Nawabganj Upazila",
     "formed_year": 1983,
     "bbs_code": "69",
-    "latitude": 25.4167,
-    "longitude": 89.0833
+    "latitude": 25.3970143,
+    "longitude": 89.10339339,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 88,
@@ -876,8 +963,9 @@
     "name_en": "Parbatipur Upazila",
     "formed_year": 1983,
     "bbs_code": "77",
-    "latitude": 25.6533,
-    "longitude": 88.9155
+    "latitude": 25.6029037,
+    "longitude": 88.92884461,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 89,
@@ -886,8 +974,9 @@
     "name_en": "Bhaluka Upazila",
     "formed_year": 1983,
     "bbs_code": "13",
-    "latitude": 24.375,
-    "longitude": 90.3783
+    "latitude": 24.39097334,
+    "longitude": 90.3765844,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 90,
@@ -896,8 +985,9 @@
     "name_en": "Dhobaura Upazila",
     "formed_year": 1983,
     "bbs_code": "16",
-    "latitude": 25.0917,
-    "longitude": 90.533
+    "latitude": 25.09835187,
+    "longitude": 90.51812341,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 91,
@@ -906,8 +996,9 @@
     "name_en": "Fulbaria Upazila",
     "formed_year": 1983,
     "bbs_code": "20",
-    "latitude": 24.6333,
-    "longitude": 90.2667
+    "latitude": 24.61668682,
+    "longitude": 90.24691743,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 92,
@@ -916,8 +1007,9 @@
     "name_en": "Gafargaon Upazila",
     "formed_year": 1983,
     "bbs_code": "22",
-    "latitude": 24.4167,
-    "longitude": 90.55
+    "latitude": 24.46023414,
+    "longitude": 90.52110888,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 93,
@@ -926,8 +1018,9 @@
     "name_en": "Haluaghat Upazila",
     "formed_year": 1983,
     "bbs_code": "24",
-    "latitude": 25.125,
-    "longitude": 90.35
+    "latitude": 25.08334417,
+    "longitude": 90.34715711,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 94,
@@ -936,8 +1029,9 @@
     "name_en": "Iswarganj Upazila",
     "formed_year": 1983,
     "bbs_code": "31",
-    "latitude": 24.65,
-    "longitude": 90.5
+    "latitude": 24.64226098,
+    "longitude": 90.60280922,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 95,
@@ -946,8 +1040,9 @@
     "name_en": "Muktagacha Upazila",
     "formed_year": 1983,
     "bbs_code": "65",
-    "latitude": 24.7583,
-    "longitude": 90.2667
+    "latitude": 24.74365315,
+    "longitude": 90.2053341,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 96,
@@ -956,8 +1051,9 @@
     "name_en": "Nandail Upazila",
     "formed_year": 1983,
     "bbs_code": "72",
-    "latitude": 24.5704,
-    "longitude": 90.6906
+    "latitude": 24.54216965,
+    "longitude": 90.67874638,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 97,
@@ -966,8 +1062,9 @@
     "name_en": "Phulpur Upazila",
     "formed_year": 1983,
     "bbs_code": "81",
-    "latitude": 24.973,
-    "longitude": 90.349
+    "latitude": 24.94829309,
+    "longitude": 90.35564066,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 98,
@@ -976,8 +1073,9 @@
     "name_en": "Trishal Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 24.575,
-    "longitude": 90.3917
+    "latitude": 24.57703863,
+    "longitude": 90.41906416,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 99,
@@ -986,8 +1084,9 @@
     "name_en": "Barura Upazila",
     "formed_year": 1983,
     "bbs_code": "09",
-    "latitude": 23.375,
-    "longitude": 91.0583
+    "latitude": 23.35220339,
+    "longitude": 91.04193189,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 100,
@@ -996,8 +1095,9 @@
     "name_en": "Brahmanpara Upazila",
     "formed_year": 1983,
     "bbs_code": "15",
-    "latitude": 23.617,
-    "longitude": 91.1083
+    "latitude": 23.64253267,
+    "longitude": 91.09937595,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 101,
@@ -1006,8 +1106,9 @@
     "name_en": "Burichang Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 23.55,
-    "longitude": 91.1264
+    "latitude": 23.52550263,
+    "longitude": 91.11452373,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 102,
@@ -1016,8 +1117,9 @@
     "name_en": "Chandina Upazila",
     "formed_year": 1983,
     "bbs_code": "27",
-    "latitude": 23.4833,
-    "longitude": 91.0083
+    "latitude": 23.44680678,
+    "longitude": 90.94438055,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 103,
@@ -1026,8 +1128,9 @@
     "name_en": "Chauddagram Upazila",
     "formed_year": 1983,
     "bbs_code": "31",
-    "latitude": 23.2283,
-    "longitude": 91.3133
+    "latitude": 23.2220914,
+    "longitude": 91.28072232,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 104,
@@ -1036,8 +1139,9 @@
     "name_en": "Daudkandi Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 23.5333,
-    "longitude": 90.7167
+    "latitude": 23.49699676,
+    "longitude": 90.77616216,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 105,
@@ -1046,8 +1150,9 @@
     "name_en": "Debidwar Upazila",
     "formed_year": 1983,
     "bbs_code": "40",
-    "latitude": 23.6,
-    "longitude": 90.9917
+    "latitude": 23.56942068,
+    "longitude": 90.9977847,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 106,
@@ -1056,8 +1161,9 @@
     "name_en": "Laksam Upazila",
     "formed_year": 1983,
     "bbs_code": "72",
-    "latitude": 23.2467,
-    "longitude": 91.1283
+    "latitude": 23.22389027,
+    "longitude": 91.10925365,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 107,
@@ -1066,8 +1172,9 @@
     "name_en": "Muradnagar Upazila",
     "formed_year": 1983,
     "bbs_code": "81",
-    "latitude": 23.6383,
-    "longitude": 90.933
+    "latitude": 23.62409456,
+    "longitude": 90.90355344,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 108,
@@ -1076,8 +1183,9 @@
     "name_en": "Nangalkot Upazila",
     "formed_year": 1983,
     "bbs_code": "87",
-    "latitude": 23.167,
-    "longitude": 91.2
+    "latitude": 23.14044026,
+    "longitude": 91.21714236,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 109,
@@ -1086,8 +1194,9 @@
     "name_en": "Agailjhara Upazila",
     "formed_year": 1983,
     "bbs_code": "02",
-    "latitude": 22.967,
-    "longitude": 90.15
+    "latitude": 22.97194112,
+    "longitude": 90.14860202,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 110,
@@ -1096,8 +1205,9 @@
     "name_en": "Babuganj Upazila",
     "formed_year": 1983,
     "bbs_code": "03",
-    "latitude": 22.8319,
-    "longitude": 90.3222
+    "latitude": 22.81712581,
+    "longitude": 90.31422042,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 111,
@@ -1106,8 +1216,9 @@
     "name_en": "Bakerganj Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 22.55,
-    "longitude": 90.3383
+    "latitude": 22.55272274,
+    "longitude": 90.38576846,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 112,
@@ -1116,8 +1227,9 @@
     "name_en": "Banaripara Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 22.7819,
-    "longitude": 90.1667
+    "latitude": 22.8086103,
+    "longitude": 90.14944453,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 113,
@@ -1126,8 +1238,9 @@
     "name_en": "Hizla Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 22.9,
-    "longitude": 90.5083
+    "latitude": 22.95489378,
+    "longitude": 90.53166376,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 114,
@@ -1136,8 +1249,9 @@
     "name_en": "Barishal Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "51",
-    "latitude": 22.7,
-    "longitude": 90.3667
+    "latitude": 22.71720507,
+    "longitude": 90.40233294,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 115,
@@ -1146,8 +1260,9 @@
     "name_en": "Mehendiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "62",
-    "latitude": 22.8319,
-    "longitude": 90.5333
+    "latitude": 22.81795244,
+    "longitude": 90.51077208,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 116,
@@ -1156,8 +1271,9 @@
     "name_en": "Muladi Upazila",
     "formed_year": 1983,
     "bbs_code": "69",
-    "latitude": 22.9153,
-    "longitude": 90.415
+    "latitude": 22.9621245,
+    "longitude": 90.38168683,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 117,
@@ -1166,8 +1282,9 @@
     "name_en": "Wazirpur Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 22.8111,
-    "longitude": 90.2444
+    "latitude": 22.85552975,
+    "longitude": 90.1975447,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 118,
@@ -1176,8 +1293,9 @@
     "name_en": "Begumganj Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 22.95,
-    "longitude": 91.1
+    "latitude": 22.92726789,
+    "longitude": 91.05137938,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 119,
@@ -1186,8 +1304,9 @@
     "name_en": "Chatkhil Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 23.05,
-    "longitude": 90.9583
+    "latitude": 23.05222254,
+    "longitude": 90.96559745,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 120,
@@ -1196,8 +1315,9 @@
     "name_en": "Companiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "21",
-    "latitude": 22.82366534,
-    "longitude": 91.28935897
+    "latitude": 22.80167622,
+    "longitude": 91.27862596,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 121,
@@ -1206,8 +1326,9 @@
     "name_en": "Hatia Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 22.3667,
-    "longitude": 91.125
+    "latitude": 22.3218759,
+    "longitude": 91.10166732,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 122,
@@ -1216,8 +1337,9 @@
     "name_en": "Senbug Upazila",
     "formed_year": 1983,
     "bbs_code": "80",
-    "latitude": 22.9833,
-    "longitude": 91.2333
+    "latitude": 22.99851572,
+    "longitude": 91.21685194,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 123,
@@ -1226,8 +1348,9 @@
     "name_en": "Adamdighi Upazila",
     "formed_year": 1983,
     "bbs_code": "06",
-    "latitude": 24.817,
-    "longitude": 89.033
+    "latitude": 24.8048051,
+    "longitude": 89.06226681,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 124,
@@ -1236,8 +1359,9 @@
     "name_en": "Bogura Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "20",
-    "latitude": 24.85,
-    "longitude": 89.367
+    "latitude": 24.91017964,
+    "longitude": 89.35034018,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 125,
@@ -1246,8 +1370,9 @@
     "name_en": "Dhunot Upazila",
     "formed_year": 1983,
     "bbs_code": "27",
-    "latitude": 24.683,
-    "longitude": 89.533
+    "latitude": 24.66698638,
+    "longitude": 89.55032143,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 126,
@@ -1256,8 +1381,9 @@
     "name_en": "Dupchanchia Upazila",
     "formed_year": 1983,
     "bbs_code": "33",
-    "latitude": 24.867,
-    "longitude": 89.167
+    "latitude": 24.88491648,
+    "longitude": 89.13428211,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 127,
@@ -1266,8 +1392,9 @@
     "name_en": "Gabtali Upazila",
     "formed_year": 1983,
     "bbs_code": "40",
-    "latitude": 24.883,
-    "longitude": 89.45
+    "latitude": 24.90124579,
+    "longitude": 89.46324004,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 128,
@@ -1276,8 +1403,9 @@
     "name_en": "Kahaloo Upazila",
     "formed_year": 1983,
     "bbs_code": "54",
-    "latitude": 24.817,
-    "longitude": 89.267
+    "latitude": 24.83526992,
+    "longitude": 89.24539003,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 129,
@@ -1286,8 +1414,9 @@
     "name_en": "Nondigram Upazila",
     "formed_year": 1983,
     "bbs_code": "67",
-    "latitude": 24.667,
-    "longitude": 89.233
+    "latitude": 24.68544211,
+    "longitude": 89.22255445,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 130,
@@ -1296,8 +1425,9 @@
     "name_en": "Shariakandi Upazila",
     "formed_year": 1983,
     "bbs_code": "81",
-    "latitude": 24.883,
-    "longitude": 89.567
+    "latitude": 24.87196327,
+    "longitude": 89.59500294,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 131,
@@ -1306,8 +1436,9 @@
     "name_en": "Sherpur Upazila",
     "formed_year": 1983,
     "bbs_code": "88",
-    "latitude": 24.667,
-    "longitude": 89.417
+    "latitude": 24.62562853,
+    "longitude": 89.42343555,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 132,
@@ -1316,8 +1447,9 @@
     "name_en": "Shibganj Upazila, Bogura",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 25.017,
-    "longitude": 89.317
+    "latitude": 24.99695902,
+    "longitude": 89.26727679,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 133,
@@ -1326,8 +1458,9 @@
     "name_en": "Atghoria Upazila",
     "formed_year": 1983,
     "bbs_code": "05",
-    "latitude": 24.1333,
-    "longitude": 89.25
+    "latitude": 24.11041379,
+    "longitude": 89.27137535,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 134,
@@ -1336,8 +1469,9 @@
     "name_en": "Bera Upazila",
     "formed_year": 1983,
     "bbs_code": "16",
-    "latitude": 24.0667,
-    "longitude": 89.625
+    "latitude": 23.93270248,
+    "longitude": 89.65542044,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 135,
@@ -1346,8 +1480,9 @@
     "name_en": "Faridpur Upazila",
     "formed_year": 1983,
     "bbs_code": "33",
-    "latitude": 24.1583,
-    "longitude": 89.4528
+    "latitude": 24.16005551,
+    "longitude": 89.45269511,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 136,
@@ -1356,8 +1491,9 @@
     "name_en": "Ishurdi Upazila",
     "formed_year": 1983,
     "bbs_code": "39",
-    "latitude": 24.15,
-    "longitude": 89.0667
+    "latitude": 24.09683786,
+    "longitude": 89.10541733,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 137,
@@ -1366,8 +1502,9 @@
     "name_en": "Sujanagar Upazila",
     "formed_year": 1983,
     "bbs_code": "83",
-    "latitude": 23.917,
-    "longitude": 89.433
+    "latitude": 23.89405526,
+    "longitude": 89.51299848,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 138,
@@ -1376,8 +1513,9 @@
     "name_en": "Dakop Upazila",
     "formed_year": 1983,
     "bbs_code": "17",
-    "latitude": 22.5717,
-    "longitude": 89.5117
+    "latitude": 22.53897871,
+    "longitude": 89.49933239,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 139,
@@ -1386,8 +1524,9 @@
     "name_en": "Dumuria Upazila",
     "formed_year": 1983,
     "bbs_code": "30",
-    "latitude": 22.8083,
-    "longitude": 89.425
+    "latitude": 22.78491217,
+    "longitude": 89.39627077,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 140,
@@ -1396,8 +1535,9 @@
     "name_en": "Koyra Upazila",
     "formed_year": 1983,
     "bbs_code": "53",
-    "latitude": 22.3417,
-    "longitude": 89.3
+    "latitude": 22.39199075,
+    "longitude": 89.30444086,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 141,
@@ -1406,8 +1546,9 @@
     "name_en": "Paikgasa Upazila",
     "formed_year": 1983,
     "bbs_code": "64",
-    "latitude": 22.5919,
-    "longitude": 89.3369
+    "latitude": 22.59443146,
+    "longitude": 89.33684377,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 142,
@@ -1416,8 +1557,9 @@
     "name_en": "Fultola Upazila",
     "formed_year": 1983,
     "bbs_code": "69",
-    "latitude": 22.975,
-    "longitude": 89.4583
+    "latitude": 22.95696479,
+    "longitude": 89.45496221,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 143,
@@ -1426,8 +1568,9 @@
     "name_en": "Rupsha Upazila",
     "formed_year": 1983,
     "bbs_code": "75",
-    "latitude": 22.8333,
-    "longitude": 89.5833
+    "latitude": 22.81807644,
+    "longitude": 89.62288535,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 144,
@@ -1436,8 +1579,9 @@
     "name_en": "Terokhada Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 22.9417,
-    "longitude": 89.6694
+    "latitude": 22.91902268,
+    "longitude": 89.66998649,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 145,
@@ -1446,8 +1590,9 @@
     "name_en": "Bheramara Upazila",
     "formed_year": 1983,
     "bbs_code": "15",
-    "latitude": 24.0167,
-    "longitude": 88.9917
+    "latitude": 24.05596244,
+    "longitude": 88.97948251,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 146,
@@ -1456,8 +1601,9 @@
     "name_en": "Daulatpur Upazila",
     "formed_year": 1983,
     "bbs_code": "39",
-    "latitude": 24.0177807,
-    "longitude": 88.84347343
+    "latitude": 24.0169601,
+    "longitude": 88.84689749,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 147,
@@ -1466,8 +1612,9 @@
     "name_en": "Kumarkhali Upazila",
     "formed_year": 1983,
     "bbs_code": "71",
-    "latitude": 23.8542,
-    "longitude": 89.2417
+    "latitude": 23.85064062,
+    "longitude": 89.21204504,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 148,
@@ -1476,8 +1623,9 @@
     "name_en": "Kushtia Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "79",
-    "latitude": 23.9,
-    "longitude": 89.133
+    "latitude": 23.80283876,
+    "longitude": 89.08071122,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 149,
@@ -1486,8 +1634,9 @@
     "name_en": "Mirpur Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 23.9333,
-    "longitude": 89
+    "latitude": 23.89248763,
+    "longitude": 88.9869297,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 150,
@@ -1496,8 +1645,9 @@
     "name_en": "Basail Upazila",
     "formed_year": 1983,
     "bbs_code": "09",
-    "latitude": 24.2167,
-    "longitude": 90.05
+    "latitude": 24.23488557,
+    "longitude": 90.03271116,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 151,
@@ -1506,8 +1656,9 @@
     "name_en": "Bhuapur Upazila",
     "formed_year": 1983,
     "bbs_code": "19",
-    "latitude": 24.4583,
-    "longitude": 89.8667
+    "latitude": 24.47140664,
+    "longitude": 89.82761031,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 152,
@@ -1516,8 +1667,9 @@
     "name_en": "Delduar Upazila",
     "formed_year": 1983,
     "bbs_code": "23",
-    "latitude": 24.1417,
-    "longitude": 89.9667
+    "latitude": 24.15188922,
+    "longitude": 89.93955703,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 153,
@@ -1526,8 +1678,9 @@
     "name_en": "Ghatail Upazila",
     "formed_year": 1983,
     "bbs_code": "28",
-    "latitude": 24.467,
-    "longitude": 89.967
+    "latitude": 24.4669932,
+    "longitude": 90.03060687,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 154,
@@ -1536,8 +1689,9 @@
     "name_en": "Gopalpur Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 24.5583,
-    "longitude": 89.9167
+    "latitude": 24.57433214,
+    "longitude": 89.91121825,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 155,
@@ -1546,8 +1700,9 @@
     "name_en": "Kalihati Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 24.3833,
-    "longitude": 90.0083
+    "latitude": 24.36342684,
+    "longitude": 89.96076053,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 156,
@@ -1556,8 +1711,9 @@
     "name_en": "Madhupur Upazila",
     "formed_year": 1983,
     "bbs_code": "57",
-    "latitude": 24.6167,
-    "longitude": 90.025
+    "latitude": 24.64789101,
+    "longitude": 90.06331955,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 157,
@@ -1566,8 +1722,9 @@
     "name_en": "Nagarpur Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 24.05,
-    "longitude": 89.875
+    "latitude": 24.04411141,
+    "longitude": 89.87405896,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 158,
@@ -1576,8 +1733,9 @@
     "name_en": "Sakhipur Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 24.3192,
-    "longitude": 90.1725
+    "latitude": 24.35197542,
+    "longitude": 90.16354056,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 159,
@@ -1586,8 +1744,9 @@
     "name_en": "Bauphal Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 22.43,
-    "longitude": 90.5133
+    "latitude": 22.44798375,
+    "longitude": 90.51770162,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 160,
@@ -1596,8 +1755,9 @@
     "name_en": "Dashmina Upazila",
     "formed_year": 1983,
     "bbs_code": "52",
-    "latitude": 22.2833,
-    "longitude": 90.5903
+    "latitude": 22.27833869,
+    "longitude": 90.53639267,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 161,
@@ -1606,8 +1766,9 @@
     "name_en": "Kalapara Upazila",
     "formed_year": 1983,
     "bbs_code": "66",
-    "latitude": 21.9861,
-    "longitude": 90.2422
+    "latitude": 21.92920185,
+    "longitude": 90.21211533,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 162,
@@ -1616,8 +1777,9 @@
     "name_en": "Mirzaganj Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 22.3625,
-    "longitude": 90.2417
+    "latitude": 22.36415681,
+    "longitude": 90.22100356,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 163,
@@ -1626,8 +1788,9 @@
     "name_en": "Patuakhali Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "95",
-    "latitude": 22.3542,
-    "longitude": 90.3181
+    "latitude": 22.33668776,
+    "longitude": 90.31138771,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 164,
@@ -1636,8 +1799,9 @@
     "name_en": "Galachipa Upazila",
     "formed_year": 1983,
     "bbs_code": "57",
-    "latitude": 22.1639,
-    "longitude": 90.4306
+    "latitude": 22.17115931,
+    "longitude": 90.44263134,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 165,
@@ -1646,8 +1810,9 @@
     "name_en": "Bokshiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 25.225,
-    "longitude": 89.875
+    "latitude": 25.21675618,
+    "longitude": 89.85404897,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 166,
@@ -1656,8 +1821,9 @@
     "name_en": "Dewangonj Upazila",
     "formed_year": 1983,
     "bbs_code": "15",
-    "latitude": 25.1417,
-    "longitude": 89.7833
+    "latitude": 25.26851717,
+    "longitude": 89.77347888,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 167,
@@ -1666,8 +1832,9 @@
     "name_en": "Islampur Upazila",
     "formed_year": 1983,
     "bbs_code": "29",
-    "latitude": 25.0833,
-    "longitude": 89.7917
+    "latitude": 25.07973872,
+    "longitude": 89.78478949,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 168,
@@ -1676,8 +1843,9 @@
     "name_en": "Jamalpur Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 24.9167,
-    "longitude": 89.9583
+    "latitude": 24.83466231,
+    "longitude": 90.01113164,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 169,
@@ -1686,8 +1854,9 @@
     "name_en": "Madarganj Upazila",
     "formed_year": 1983,
     "bbs_code": "58",
-    "latitude": 24.8917,
-    "longitude": 89.75
+    "latitude": 24.87712222,
+    "longitude": 89.75438571,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 170,
@@ -1696,8 +1865,9 @@
     "name_en": "Melandah Upazila",
     "formed_year": 1983,
     "bbs_code": "61",
-    "latitude": 24.967,
-    "longitude": 89.833
+    "latitude": 24.95695621,
+    "longitude": 89.82970464,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 171,
@@ -1706,8 +1876,9 @@
     "name_en": "Sarishabari Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 24.7417,
-    "longitude": 89.833
+    "latitude": 24.72533597,
+    "longitude": 89.84087574,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 172,
@@ -1716,8 +1887,9 @@
     "name_en": "Alikadam Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 21.6667,
-    "longitude": 92.3056
+    "latitude": 21.63009247,
+    "longitude": 92.36645025,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 173,
@@ -1726,8 +1898,9 @@
     "name_en": "Manikchari Upazila",
     "formed_year": 1983,
     "bbs_code": "67",
-    "latitude": 22.8347,
-    "longitude": 91.8361
+    "latitude": 22.85366978,
+    "longitude": 91.81904243,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 174,
@@ -1736,8 +1909,9 @@
     "name_en": "Laxmichhari Upazila",
     "formed_year": 1983,
     "bbs_code": "61",
-    "latitude": 22.7903,
-    "longitude": 91.9
+    "latitude": 22.77446238,
+    "longitude": 91.92131397,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 175,
@@ -1746,8 +1920,9 @@
     "name_en": "Matiranga Upazila",
     "formed_year": 1983,
     "bbs_code": "70",
-    "latitude": 23.0417,
-    "longitude": 91.875
+    "latitude": 23.15258891,
+    "longitude": 91.84732398,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 176,
@@ -1756,8 +1931,9 @@
     "name_en": "Ramgarh Upazila",
     "formed_year": 1983,
     "bbs_code": "80",
-    "latitude": 22.9667,
-    "longitude": 91.7
+    "latitude": 22.95279222,
+    "longitude": 91.7700743,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 177,
@@ -1766,8 +1942,9 @@
     "name_en": "Baghaichari Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 23.15,
-    "longitude": 92.1917
+    "latitude": 23.2779508,
+    "longitude": 92.23706622,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 178,
@@ -1776,8 +1953,9 @@
     "name_en": "Barkal Upazila",
     "formed_year": 1983,
     "bbs_code": "21",
-    "latitude": 22.7333,
-    "longitude": 92.3583
+    "latitude": 22.82982498,
+    "longitude": 92.36104348,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 179,
@@ -1786,8 +1964,9 @@
     "name_en": "Kaptai Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 22.5,
-    "longitude": 92.2167
+    "latitude": 22.47903823,
+    "longitude": 92.17941454,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 180,
@@ -1796,8 +1975,9 @@
     "name_en": "Juraichari Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 22.6667,
-    "longitude": 92.3833
+    "latitude": 22.61196893,
+    "longitude": 92.42876233,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 181,
@@ -1806,8 +1986,9 @@
     "name_en": "Naniarchar Upazila",
     "formed_year": 1983,
     "bbs_code": "75",
-    "latitude": 22.8583,
-    "longitude": 92.1167
+    "latitude": 22.83764448,
+    "longitude": 92.07204833,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 182,
@@ -1816,8 +1997,9 @@
     "name_en": "Rangamati Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "87",
-    "latitude": 22.65,
-    "longitude": 92.1833
+    "latitude": 22.64735322,
+    "longitude": 92.19503034,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 183,
@@ -1826,8 +2008,9 @@
     "name_en": "Rajasthali Upazila",
     "formed_year": 1983,
     "bbs_code": "78",
-    "latitude": 22.3833,
-    "longitude": 92.2417
+    "latitude": 22.37254331,
+    "longitude": 92.25463695,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 184,
@@ -1836,8 +2019,9 @@
     "name_en": "Belaichari Upazila",
     "formed_year": 1983,
     "bbs_code": "29",
-    "latitude": 22.4667,
-    "longitude": 92.375
+    "latitude": 22.37867272,
+    "longitude": 92.4101625,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 185,
@@ -1846,8 +2030,9 @@
     "name_en": "Gazipur Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "30",
-    "latitude": 24,
-    "longitude": 90.425
+    "latitude": 24.07700888,
+    "longitude": 90.41939777,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 186,
@@ -1856,8 +2041,9 @@
     "name_en": "Kaliakair Upazila",
     "formed_year": 1983,
     "bbs_code": "32",
-    "latitude": 24.075,
-    "longitude": 90.2167
+    "latitude": 24.08805545,
+    "longitude": 90.25800177,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 187,
@@ -1866,8 +2052,9 @@
     "name_en": "Kaliganj Upazila",
     "formed_year": 1983,
     "bbs_code": "34",
-    "latitude": 23.96586365,
-    "longitude": 90.55786109
+    "latitude": 23.94615839,
+    "longitude": 90.53937066,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 188,
@@ -1876,8 +2063,9 @@
     "name_en": "Sreepur Upazila",
     "formed_year": 1983,
     "bbs_code": "86",
-    "latitude": 24.20115624,
-    "longitude": 90.44867355
+    "latitude": 24.18633259,
+    "longitude": 90.46139483,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 189,
@@ -1886,8 +2074,9 @@
     "name_en": "Kashiani Upazila",
     "formed_year": 1983,
     "bbs_code": "43",
-    "latitude": 23.2167,
-    "longitude": 89.7
+    "latitude": 23.20398874,
+    "longitude": 89.79618716,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 190,
@@ -1896,8 +2085,9 @@
     "name_en": "Kotalipara Upazila",
     "formed_year": 1983,
     "bbs_code": "51",
-    "latitude": 22.9833,
-    "longitude": 89.9917
+    "latitude": 23.01101379,
+    "longitude": 90.01483541,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 191,
@@ -1906,8 +2096,9 @@
     "name_en": "Austagram Upazila",
     "formed_year": 1983,
     "bbs_code": "02",
-    "latitude": 24.2667,
-    "longitude": 91.125
+    "latitude": 24.3100913,
+    "longitude": 91.14688016,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 192,
@@ -1916,8 +2107,9 @@
     "name_en": "Bajitpur Upazila",
     "formed_year": 1983,
     "bbs_code": "06",
-    "latitude": 24.217,
-    "longitude": 90.9583
+    "latitude": 24.21880528,
+    "longitude": 90.93127395,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 193,
@@ -1926,8 +2118,9 @@
     "name_en": "Bhairab Upazila",
     "formed_year": 1983,
     "bbs_code": "11",
-    "latitude": 24.05,
-    "longitude": 90.9883
+    "latitude": 24.10295074,
+    "longitude": 90.97646708,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 194,
@@ -1936,8 +2129,9 @@
     "name_en": "Hossainpur Upazila",
     "formed_year": 1983,
     "bbs_code": "27",
-    "latitude": 24.417,
-    "longitude": 90.65
+    "latitude": 24.44831974,
+    "longitude": 90.66383211,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 195,
@@ -1946,8 +2140,9 @@
     "name_en": "Itna Upazila",
     "formed_year": 1983,
     "bbs_code": "33",
-    "latitude": 24.533,
-    "longitude": 91.083
+    "latitude": 24.54730412,
+    "longitude": 91.09251691,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 196,
@@ -1956,8 +2151,9 @@
     "name_en": "Karimgonj Upazila",
     "formed_year": 1983,
     "bbs_code": "42",
-    "latitude": 24.4583,
-    "longitude": 90.8833
+    "latitude": 24.4556682,
+    "longitude": 90.88647468,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 197,
@@ -1966,8 +2162,9 @@
     "name_en": "Katiadi Upazila",
     "formed_year": 1983,
     "bbs_code": "45",
-    "latitude": 24.25,
-    "longitude": 90.7917
+    "latitude": 24.29958574,
+    "longitude": 90.81706673,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 198,
@@ -1976,8 +2173,9 @@
     "name_en": "Mithamoin Upazila",
     "formed_year": 1983,
     "bbs_code": "59",
-    "latitude": 24.425,
-    "longitude": 91.0458
+    "latitude": 24.43936268,
+    "longitude": 91.11869787,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 199,
@@ -1986,8 +2184,9 @@
     "name_en": "Nikli Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 24.3167,
-    "longitude": 90.9333
+    "latitude": 24.33697691,
+    "longitude": 90.94458173,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 200,
@@ -1996,8 +2195,9 @@
     "name_en": "Pakundia Upazila",
     "formed_year": 1983,
     "bbs_code": "79",
-    "latitude": 24.3289,
-    "longitude": 90.6817
+    "latitude": 24.31455975,
+    "longitude": 90.7022467,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 201,
@@ -2006,8 +2206,9 @@
     "name_en": "Tarail Upazila",
     "formed_year": 1983,
     "bbs_code": "92",
-    "latitude": 24.5383,
-    "longitude": 90.875
+    "latitude": 24.54738176,
+    "longitude": 90.88413415,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 202,
@@ -2016,8 +2217,9 @@
     "name_en": "Shibchar Upazila",
     "formed_year": 1983,
     "bbs_code": "87",
-    "latitude": 23.35,
-    "longitude": 90.1667
+    "latitude": 23.36269429,
+    "longitude": 90.17751852,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 203,
@@ -2026,8 +2228,9 @@
     "name_en": "Daulatpur Upazila",
     "formed_year": 1983,
     "bbs_code": "10",
-    "latitude": 23.95780782,
-    "longitude": 89.8116425
+    "latitude": 23.95336703,
+    "longitude": 89.82757981,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 204,
@@ -2036,8 +2239,9 @@
     "name_en": "Gior Upazila",
     "formed_year": 1983,
     "bbs_code": "22",
-    "latitude": 23.8875,
-    "longitude": 89.8375
+    "latitude": 23.87835174,
+    "longitude": 89.90489325,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 205,
@@ -2046,8 +2250,9 @@
     "name_en": "Harirampur Upazila",
     "formed_year": 1983,
     "bbs_code": "28",
-    "latitude": 23.7333,
-    "longitude": 89.9667
+    "latitude": 23.74506308,
+    "longitude": 89.94299888,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 206,
@@ -2056,8 +2261,9 @@
     "name_en": "Shibaloy Upazila",
     "formed_year": 1983,
     "bbs_code": "78",
-    "latitude": 23.833,
-    "longitude": 89.7917
+    "latitude": 23.83020586,
+    "longitude": 89.83276052,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 207,
@@ -2066,8 +2272,9 @@
     "name_en": "Singiar Upazila",
     "formed_year": 1983,
     "bbs_code": "82",
-    "latitude": 23.8153,
-    "longitude": 90.1342
+    "latitude": 23.7792994,
+    "longitude": 90.1649589,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 208,
@@ -2076,8 +2283,9 @@
     "name_en": "Gajaria Upazila",
     "formed_year": 1983,
     "bbs_code": "24",
-    "latitude": 23.5417,
-    "longitude": 90.6083
+    "latitude": 23.55383863,
+    "longitude": 90.63100974,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 209,
@@ -2086,8 +2294,9 @@
     "name_en": "Sirajdikhan Upazila",
     "formed_year": 1983,
     "bbs_code": "74",
-    "latitude": 23.5708,
-    "longitude": 90.3833
+    "latitude": 23.59751994,
+    "longitude": 90.35863355,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 210,
@@ -2096,8 +2305,9 @@
     "name_en": "Sreenagar Upazila",
     "formed_year": 1983,
     "bbs_code": "84",
-    "latitude": 23.5361,
-    "longitude": 90.2917
+    "latitude": 23.53557134,
+    "longitude": 90.27813069,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 211,
@@ -2106,8 +2316,9 @@
     "name_en": "Tongibari Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 23.5,
-    "longitude": 90.4583
+    "latitude": 23.48237037,
+    "longitude": 90.45220609,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 212,
@@ -2116,8 +2327,9 @@
     "name_en": "Araihazar Upazila",
     "formed_year": 1983,
     "bbs_code": "02",
-    "latitude": 23.7917,
-    "longitude": 90.65
+    "latitude": 23.77025735,
+    "longitude": 90.65857001,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 213,
@@ -2126,8 +2338,9 @@
     "name_en": "Sonargaon Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 23.6583,
-    "longitude": 90.6083
+    "latitude": 23.68183889,
+    "longitude": 90.5962336,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 214,
@@ -2136,8 +2349,9 @@
     "name_en": "Rupganj Upazila",
     "formed_year": 1983,
     "bbs_code": "68",
-    "latitude": 23.7931,
-    "longitude": 90.5167
+    "latitude": 23.81538014,
+    "longitude": 90.53715721,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 215,
@@ -2146,8 +2360,9 @@
     "name_en": "Belabo Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 24.0917,
-    "longitude": 90.85
+    "latitude": 24.10384313,
+    "longitude": 90.84321813,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 216,
@@ -2156,8 +2371,9 @@
     "name_en": "Shibpur Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 24.0409464,
-    "longitude": 90.74220133
+    "latitude": 24.0260477,
+    "longitude": 90.75406603,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 217,
@@ -2166,8 +2382,9 @@
     "name_en": "Baliakandi Upazila",
     "formed_year": 1983,
     "bbs_code": "07",
-    "latitude": 23.635,
-    "longitude": 89.55
+    "latitude": 23.65517261,
+    "longitude": 89.54203866,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 218,
@@ -2176,8 +2393,9 @@
     "name_en": "Rajbari Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 23.7542,
-    "longitude": 89.65
+    "latitude": 23.72408699,
+    "longitude": 89.64966639,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 219,
@@ -2186,8 +2404,9 @@
     "name_en": "Bhedarganj Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 23.2036,
-    "longitude": 90.4397
+    "latitude": 23.21998068,
+    "longitude": 90.52016811,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 220,
@@ -2196,8 +2415,9 @@
     "name_en": "Gosairhat Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 23.083,
-    "longitude": 90.433
+    "latitude": 23.10012882,
+    "longitude": 90.46947683,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 221,
@@ -2206,8 +2426,9 @@
     "name_en": "Naria Upazila",
     "formed_year": 1983,
     "bbs_code": "65",
-    "latitude": 23.3,
-    "longitude": 90.4
+    "latitude": 23.28411978,
+    "longitude": 90.40814216,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 222,
@@ -2216,8 +2437,9 @@
     "name_en": "Chitalmari Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 22.7917,
-    "longitude": 89.8783
+    "latitude": 22.80687519,
+    "longitude": 89.87247199,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 223,
@@ -2226,8 +2448,9 @@
     "name_en": "Fakirhat Upazila",
     "formed_year": 1983,
     "bbs_code": "34",
-    "latitude": 22.7806,
-    "longitude": 89.7083
+    "latitude": 22.75527876,
+    "longitude": 89.68106212,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 224,
@@ -2236,8 +2459,9 @@
     "name_en": "Kachua Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 22.65351986,
-    "longitude": 89.87028611
+    "latitude": 22.64714374,
+    "longitude": 89.86780507,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 225,
@@ -2246,8 +2470,9 @@
     "name_en": "Mollahat Upazila",
     "formed_year": 1983,
     "bbs_code": "56",
-    "latitude": 22.9417,
-    "longitude": 89.7
+    "latitude": 22.89227094,
+    "longitude": 89.77396607,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 226,
@@ -2256,8 +2481,9 @@
     "name_en": "Mongla Upazila",
     "formed_year": 1983,
     "bbs_code": "58",
-    "latitude": 22.4833,
-    "longitude": 89.6083
+    "latitude": 22.46756726,
+    "longitude": 89.64975722,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 227,
@@ -2266,8 +2492,9 @@
     "name_en": "Rampal Upazila",
     "formed_year": 1983,
     "bbs_code": "73",
-    "latitude": 22.5667,
-    "longitude": 89.6639
+    "latitude": 22.59936457,
+    "longitude": 89.64557194,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 228,
@@ -2276,8 +2503,9 @@
     "name_en": "Sarankhola Upazila",
     "formed_year": 1983,
     "bbs_code": "77",
-    "latitude": 22.2917,
-    "longitude": 89.7917
+    "latitude": 22.31247534,
+    "longitude": 89.82896152,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 229,
@@ -2286,8 +2514,9 @@
     "name_en": "Bagerhat Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "08",
-    "latitude": 22.6633,
-    "longitude": 89.7917
+    "latitude": 22.68245987,
+    "longitude": 89.76955398,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 230,
@@ -2296,8 +2525,9 @@
     "name_en": "Damurhuda Upazila",
     "formed_year": 1983,
     "bbs_code": "31",
-    "latitude": 23.617,
-    "longitude": 88.783
+    "latitude": 23.59394317,
+    "longitude": 88.73345016,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 231,
@@ -2306,8 +2536,9 @@
     "name_en": "Jibannagar Upazila",
     "formed_year": 1983,
     "bbs_code": "55",
-    "latitude": 23.4167,
-    "longitude": 88.8208
+    "latitude": 23.44940955,
+    "longitude": 88.85033352,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 232,
@@ -2316,8 +2547,9 @@
     "name_en": "Harinakundu Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 23.6568,
-    "longitude": 89.0424
+    "latitude": 23.64013082,
+    "longitude": 89.08531659,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 233,
@@ -2326,8 +2558,9 @@
     "name_en": "Kaliganj Upazila",
     "formed_year": 1983,
     "bbs_code": "33",
-    "latitude": 23.37150881,
-    "longitude": 89.15267605
+    "latitude": 23.37241465,
+    "longitude": 89.15715265,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 234,
@@ -2336,8 +2569,9 @@
     "name_en": "Kotchandpur Upazila",
     "formed_year": 1983,
     "bbs_code": "42",
-    "latitude": 23.4,
-    "longitude": 89.0167
+    "latitude": 23.44874739,
+    "longitude": 88.99972763,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 235,
@@ -2346,8 +2580,9 @@
     "name_en": "Moheshpur Upazila",
     "formed_year": 1983,
     "bbs_code": "71",
-    "latitude": 23.35,
-    "longitude": 88.9133
+    "latitude": 23.31230269,
+    "longitude": 88.8490757,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 236,
@@ -2356,8 +2591,9 @@
     "name_en": "Shailkupa Upazila",
     "formed_year": 1983,
     "bbs_code": "80",
-    "latitude": 23.6917,
-    "longitude": 89.25
+    "latitude": 23.66412617,
+    "longitude": 89.24506824,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 237,
@@ -2366,8 +2602,9 @@
     "name_en": "Magura Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "57",
-    "latitude": 23.4875,
-    "longitude": 89.4208
+    "latitude": 23.45068115,
+    "longitude": 89.41603851,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 238,
@@ -2376,8 +2613,9 @@
     "name_en": "Mohammadpur Upazila",
     "formed_year": 1983,
     "bbs_code": "66",
-    "latitude": 23.4042,
-    "longitude": 89.6042
+    "latitude": 23.40632858,
+    "longitude": 89.55600294,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 239,
@@ -2386,8 +2624,9 @@
     "name_en": "Shalikha Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 23.3056,
-    "longitude": 89.3792
+    "latitude": 23.35367187,
+    "longitude": 89.35203756,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 240,
@@ -2396,8 +2635,9 @@
     "name_en": "Sreepur Upazila",
     "formed_year": 1983,
     "bbs_code": "95",
-    "latitude": 23.59603781,
-    "longitude": 89.42981772
+    "latitude": 23.60390005,
+    "longitude": 89.4225736,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 241,
@@ -2406,8 +2646,9 @@
     "name_en": "Assasuni Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 22.55,
-    "longitude": 89.1681
+    "latitude": 22.51874518,
+    "longitude": 89.18681171,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 242,
@@ -2416,8 +2657,9 @@
     "name_en": "Debhata Upazila",
     "formed_year": 1983,
     "bbs_code": "25",
-    "latitude": 22.567,
-    "longitude": 88.967
+    "latitude": 22.59158488,
+    "longitude": 89.0133761,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 243,
@@ -2426,8 +2668,9 @@
     "name_en": "Kalaroa Upazila",
     "formed_year": 1983,
     "bbs_code": "43",
-    "latitude": 22.875,
-    "longitude": 89.0417
+    "latitude": 22.88300586,
+    "longitude": 89.03001269,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 244,
@@ -2436,8 +2679,9 @@
     "name_en": "Kaliganj Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 22.4432424,
-    "longitude": 89.06570018
+    "latitude": 22.43583678,
+    "longitude": 89.05237116,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 245,
@@ -2446,8 +2690,9 @@
     "name_en": "Tala Upazila",
     "formed_year": 1983,
     "bbs_code": "90",
-    "latitude": 22.75,
-    "longitude": 89.25
+    "latitude": 22.74598362,
+    "longitude": 89.20261929,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 246,
@@ -2456,8 +2701,9 @@
     "name_en": "Akhaura Upazila",
     "formed_year": 1983,
     "bbs_code": "02",
-    "latitude": 23.8681,
-    "longitude": 91.2083
+    "latitude": 23.83461673,
+    "longitude": 91.20677796,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 247,
@@ -2466,8 +2712,9 @@
     "name_en": "Bancharampur Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 23.7783,
-    "longitude": 90.8083
+    "latitude": 23.78376341,
+    "longitude": 90.81502209,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 248,
@@ -2476,8 +2723,9 @@
     "name_en": "Kasba Upazila",
     "formed_year": 1983,
     "bbs_code": "63",
-    "latitude": 23.733,
-    "longitude": 91.167
+    "latitude": 23.75271785,
+    "longitude": 91.14121615,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 249,
@@ -2486,8 +2734,9 @@
     "name_en": "Nabinagar Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 23.883,
-    "longitude": 90.983
+    "latitude": 23.86016264,
+    "longitude": 90.97741585,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 250,
@@ -2496,8 +2745,9 @@
     "name_en": "Nasirnagar Upazila",
     "formed_year": 1983,
     "bbs_code": "90",
-    "latitude": 24.2067,
-    "longitude": 91.21
+    "latitude": 24.18271521,
+    "longitude": 91.18487464,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 251,
@@ -2506,8 +2756,9 @@
     "name_en": "Hajiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "49",
-    "latitude": 23.25,
-    "longitude": 90.85
+    "latitude": 23.26067611,
+    "longitude": 90.83402152,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 252,
@@ -2516,8 +2767,9 @@
     "name_en": "Kachua Upazila",
     "formed_year": 1983,
     "bbs_code": "58",
-    "latitude": 23.36217142,
-    "longitude": 90.88208316
+    "latitude": 23.36361107,
+    "longitude": 90.87932424,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 253,
@@ -2526,8 +2778,9 @@
     "name_en": "Shahrasti Upazila",
     "formed_year": 1983,
     "bbs_code": "95",
-    "latitude": 23.2217,
-    "longitude": 90.95
+    "latitude": 23.20307293,
+    "longitude": 90.96360719,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 254,
@@ -2536,8 +2789,9 @@
     "name_en": "Chakaria Upazila",
     "formed_year": 1983,
     "bbs_code": "16",
-    "latitude": 21.7625,
-    "longitude": 92.0756
+    "latitude": 21.75369748,
+    "longitude": 92.07633497,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 255,
@@ -2546,8 +2800,9 @@
     "name_en": "Coxsbazar Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "24",
-    "latitude": 21.45,
-    "longitude": 91.9833
+    "latitude": 21.47314178,
+    "longitude": 92.02687286,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 256,
@@ -2556,8 +2811,9 @@
     "name_en": "Kutubdia Upazila",
     "formed_year": 1983,
     "bbs_code": "45",
-    "latitude": 21.817,
-    "longitude": 91.8583
+    "latitude": 21.8456695,
+    "longitude": 91.86166528,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 257,
@@ -2566,8 +2822,9 @@
     "name_en": "Moheshkhali Upazila",
     "formed_year": 1983,
     "bbs_code": "49",
-    "latitude": 21.55,
-    "longitude": 91.95
+    "latitude": 21.62583179,
+    "longitude": 91.92471087,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 258,
@@ -2576,8 +2833,9 @@
     "name_en": "Ramu Upazila",
     "formed_year": 1983,
     "bbs_code": "66",
-    "latitude": 21.4583,
-    "longitude": 92.1
+    "latitude": 21.4409909,
+    "longitude": 92.10601705,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 259,
@@ -2586,8 +2844,9 @@
     "name_en": "Teknaf Upazila",
     "formed_year": 1983,
     "bbs_code": "90",
-    "latitude": 20.867,
-    "longitude": 92.3
+    "latitude": 20.9292164,
+    "longitude": 92.252791,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 260,
@@ -2596,8 +2855,9 @@
     "name_en": "Ukhiya Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 21.2833,
-    "longitude": 92.1
+    "latitude": 21.23892114,
+    "longitude": 92.12724453,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 261,
@@ -2606,8 +2866,9 @@
     "name_en": "Chhagalnaiya Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 23.0367,
-    "longitude": 91.52
+    "latitude": 23.00466677,
+    "longitude": 91.50670478,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 262,
@@ -2616,8 +2877,9 @@
     "name_en": "Daganbhuiyan Upazila",
     "formed_year": 1983,
     "bbs_code": "25",
-    "latitude": 22.9383,
-    "longitude": 91.305
+    "latitude": 22.97418715,
+    "longitude": 91.30008484,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 263,
@@ -2626,8 +2888,9 @@
     "name_en": "Parshuram Upazila",
     "formed_year": 1983,
     "bbs_code": "51",
-    "latitude": 23.217,
-    "longitude": 91.4417
+    "latitude": 23.20790095,
+    "longitude": 91.42463715,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 264,
@@ -2636,8 +2899,9 @@
     "name_en": "Sonagazi Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 22.8576,
-    "longitude": 91.3956
+    "latitude": 22.88992707,
+    "longitude": 91.39695289,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 265,
@@ -2646,8 +2910,9 @@
     "name_en": "Raipur Upazila",
     "formed_year": 1983,
     "bbs_code": "58",
-    "latitude": 23.033,
-    "longitude": 90.775
+    "latitude": 23.02119911,
+    "longitude": 90.74141371,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 266,
@@ -2656,8 +2921,9 @@
     "name_en": "Ramganj Upazila",
     "formed_year": 1983,
     "bbs_code": "65",
-    "latitude": 23.105,
-    "longitude": 90.875
+    "latitude": 23.09527185,
+    "longitude": 90.87795048,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 267,
@@ -2666,8 +2932,9 @@
     "name_en": "Ramgati Upazila",
     "formed_year": 1983,
     "bbs_code": "73",
-    "latitude": 22.605,
-    "longitude": 90.9967
+    "latitude": 22.63817218,
+    "longitude": 90.94770995,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 268,
@@ -2676,8 +2943,9 @@
     "name_en": "Akkelpur Upazila",
     "formed_year": 1983,
     "bbs_code": "13",
-    "latitude": 24.975,
-    "longitude": 89.02
+    "latitude": 24.9192485,
+    "longitude": 89.04403087,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 269,
@@ -2686,8 +2954,9 @@
     "name_en": "Khetlal Upazila",
     "formed_year": 1983,
     "bbs_code": "61",
-    "latitude": 25.025,
-    "longitude": 89.133
+    "latitude": 25.02141439,
+    "longitude": 89.12370794,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 270,
@@ -2696,8 +2965,9 @@
     "name_en": "Atrai Upazila",
     "formed_year": 1983,
     "bbs_code": "03",
-    "latitude": 24.6133,
-    "longitude": 88.97
+    "latitude": 24.62298454,
+    "longitude": 88.99058295,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 271,
@@ -2706,8 +2976,9 @@
     "name_en": "Dhamoirhat Upazila",
     "formed_year": 1983,
     "bbs_code": "28",
-    "latitude": 25.1444,
-    "longitude": 88.8611
+    "latitude": 25.129339,
+    "longitude": 88.81114627,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 272,
@@ -2716,8 +2987,9 @@
     "name_en": "Mohadevpur Upazila",
     "formed_year": 1983,
     "bbs_code": "50",
-    "latitude": 24.9183,
-    "longitude": 88.7483
+    "latitude": 24.92453377,
+    "longitude": 88.76568547,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 273,
@@ -2726,8 +2998,9 @@
     "name_en": "Niamatpur Upazila",
     "formed_year": 1983,
     "bbs_code": "69",
-    "latitude": 24.8583,
-    "longitude": 88.5667
+    "latitude": 24.82814247,
+    "longitude": 88.55493487,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 274,
@@ -2736,8 +3009,9 @@
     "name_en": "Patnitala Upazila",
     "formed_year": 1983,
     "bbs_code": "75",
-    "latitude": 25.05,
-    "longitude": 88.7333
+    "latitude": 25.07940165,
+    "longitude": 88.71144958,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 275,
@@ -2746,8 +3020,9 @@
     "name_en": "Raninagar Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 24.7333,
-    "longitude": 88.975
+    "latitude": 24.71150608,
+    "longitude": 89.03084615,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 276,
@@ -2757,7 +3032,8 @@
     "formed_year": 1983,
     "bbs_code": null,
     "latitude": 24.967,
-    "longitude": 88.9
+    "longitude": 88.9,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 277,
@@ -2766,8 +3042,9 @@
     "name_en": "Baraigram Upazila",
     "formed_year": 1983,
     "bbs_code": "15",
-    "latitude": 24.3083,
-    "longitude": 89.17
+    "latitude": 24.2707447,
+    "longitude": 89.15673603,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 278,
@@ -2776,8 +3053,9 @@
     "name_en": "Lalpur Upazila",
     "formed_year": 1983,
     "bbs_code": "44",
-    "latitude": 24.1833,
-    "longitude": 88.975
+    "latitude": 24.20696107,
+    "longitude": 88.97642358,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 279,
@@ -2786,8 +3064,9 @@
     "name_en": "Singra Upazila",
     "formed_year": 1983,
     "bbs_code": "91",
-    "latitude": 24.5,
-    "longitude": 89.133
+    "latitude": 24.52290502,
+    "longitude": 89.1745939,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 280,
@@ -2796,8 +3075,9 @@
     "name_en": "Gomostapur Upazila",
     "formed_year": 1983,
     "bbs_code": "37",
-    "latitude": 24.775,
-    "longitude": 88.2833
+    "latitude": 24.84163297,
+    "longitude": 88.32674021,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 281,
@@ -2806,8 +3086,9 @@
     "name_en": "Belkuchi Upazila",
     "formed_year": 1983,
     "bbs_code": "11",
-    "latitude": 24.2917,
-    "longitude": 89.7
+    "latitude": 24.30124936,
+    "longitude": 89.69519154,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 282,
@@ -2816,8 +3097,9 @@
     "name_en": "Tarash Upazila",
     "formed_year": 1983,
     "bbs_code": "89",
-    "latitude": 24.433,
-    "longitude": 89.375
+    "latitude": 24.44977844,
+    "longitude": 89.37160413,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 283,
@@ -2826,8 +3108,9 @@
     "name_en": "Ullapara Upazila",
     "formed_year": 1983,
     "bbs_code": "94",
-    "latitude": 24.32,
-    "longitude": 89.5667
+    "latitude": 24.32588036,
+    "longitude": 89.52326277,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 284,
@@ -2837,7 +3120,8 @@
     "formed_year": 1983,
     "bbs_code": "02",
     "latitude": 24.5467,
-    "longitude": 91.25
+    "longitude": 91.25,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 285,
@@ -2846,8 +3130,9 @@
     "name_en": "Chunarughat Upazila",
     "formed_year": 1983,
     "bbs_code": "26",
-    "latitude": 24.2083,
-    "longitude": 91.5217
+    "latitude": 24.19659898,
+    "longitude": 91.52536579,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 286,
@@ -2856,8 +3141,9 @@
     "name_en": "Lakhai Upazila",
     "formed_year": 1983,
     "bbs_code": "68",
-    "latitude": 24.2889,
-    "longitude": 91.2167
+    "latitude": 24.30073868,
+    "longitude": 91.26790468,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 287,
@@ -2866,8 +3152,9 @@
     "name_en": "Madhabpur Upazila",
     "formed_year": 1983,
     "bbs_code": "71",
-    "latitude": 24.1033,
-    "longitude": 91.2917
+    "latitude": 24.10315752,
+    "longitude": 91.34232887,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 288,
@@ -2876,8 +3163,9 @@
     "name_en": "Nabiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "77",
-    "latitude": 24.567,
-    "longitude": 91.5143
+    "latitude": 24.578252,
+    "longitude": 91.56288868,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 289,
@@ -2886,8 +3174,9 @@
     "name_en": "Barlekha Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 24.7083,
-    "longitude": 92.2
+    "latitude": 24.72288702,
+    "longitude": 92.18344748,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 290,
@@ -2896,8 +3185,9 @@
     "name_en": "Kamolganj Upazila",
     "formed_year": 1983,
     "bbs_code": "56",
-    "latitude": 24.34,
-    "longitude": 91.84
+    "latitude": 24.35052906,
+    "longitude": 91.86057926,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 291,
@@ -2906,8 +3196,9 @@
     "name_en": "Bishwambarpur Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 25.1,
-    "longitude": 91.3
+    "latitude": 25.114681,
+    "longitude": 91.31137135,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 292,
@@ -2916,8 +3207,9 @@
     "name_en": "Dharmapasha Upazila",
     "formed_year": 1983,
     "bbs_code": "32",
-    "latitude": 24.9,
-    "longitude": 91.0167
+    "latitude": 24.94532392,
+    "longitude": 91.0479718,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 293,
@@ -2926,8 +3218,9 @@
     "name_en": "Jagannathpur Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 24.7667,
-    "longitude": 91.55
+    "latitude": 24.75507491,
+    "longitude": 91.57257518,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 294,
@@ -2936,8 +3229,9 @@
     "name_en": "Shalla Upazila",
     "formed_year": 1983,
     "bbs_code": "86",
-    "latitude": 24.6264,
-    "longitude": 91.25
+    "latitude": 24.67860131,
+    "longitude": 91.26198496,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 295,
@@ -2946,8 +3240,9 @@
     "name_en": "Tahirpur Upazila",
     "formed_year": 1983,
     "bbs_code": "92",
-    "latitude": 25.0917,
-    "longitude": 91.175
+    "latitude": 25.13523674,
+    "longitude": 91.17960569,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 296,
@@ -2956,8 +3251,9 @@
     "name_en": "Palashbari Upazila",
     "formed_year": 1983,
     "bbs_code": "67",
-    "latitude": 25.2833,
-    "longitude": 89.35
+    "latitude": 25.26461309,
+    "longitude": 89.38480152,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 297,
@@ -2966,8 +3262,9 @@
     "name_en": "Saghata Upazila",
     "formed_year": 1983,
     "bbs_code": "88",
-    "latitude": 25.1056,
-    "longitude": 89.5861
+    "latitude": 25.12455267,
+    "longitude": 89.55439113,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 298,
@@ -2976,8 +3273,9 @@
     "name_en": "Bhurungamari Upazila",
     "formed_year": 1983,
     "bbs_code": "06",
-    "latitude": 26.125,
-    "longitude": 89.6833
+    "latitude": 26.10936419,
+    "longitude": 89.70882928,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 299,
@@ -2986,8 +3284,9 @@
     "name_en": "Charrajibpur Upazila",
     "formed_year": 1983,
     "bbs_code": "08",
-    "latitude": 25.4,
-    "longitude": 89.6917
+    "latitude": 25.44358107,
+    "longitude": 89.77930667,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 300,
@@ -2996,8 +3295,9 @@
     "name_en": "Chilmari Upazila",
     "formed_year": 1983,
     "bbs_code": "09",
-    "latitude": 25.567,
-    "longitude": 89.6917
+    "latitude": 25.57953814,
+    "longitude": 89.68952757,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 301,
@@ -3006,8 +3306,9 @@
     "name_en": "Phulbari Upazila",
     "formed_year": 1983,
     "bbs_code": "18",
-    "latitude": 25.95241226,
-    "longitude": 89.56833629
+    "latitude": 25.95249754,
+    "longitude": 89.5762375,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 302,
@@ -3016,8 +3317,9 @@
     "name_en": "Rajarhat Upazila",
     "formed_year": 1983,
     "bbs_code": "77",
-    "latitude": 25.8,
-    "longitude": 89.55
+    "latitude": 25.78593586,
+    "longitude": 89.5400679,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 303,
@@ -3026,8 +3328,9 @@
     "name_en": "Rowmari Upazila",
     "formed_year": 1983,
     "bbs_code": "79",
-    "latitude": 25.5625,
-    "longitude": 89.85
+    "latitude": 25.5821975,
+    "longitude": 89.83066779,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 304,
@@ -3036,8 +3339,9 @@
     "name_en": "Aditmari Upazila",
     "formed_year": 1983,
     "bbs_code": "02",
-    "latitude": 25.925,
-    "longitude": 89.35
+    "latitude": 25.94727642,
+    "longitude": 89.37070297,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 305,
@@ -3046,8 +3350,9 @@
     "name_en": "Hatibandha Upazila",
     "formed_year": 1983,
     "bbs_code": "33",
-    "latitude": 26.1125,
-    "longitude": 89.1333
+    "latitude": 26.11480371,
+    "longitude": 89.14362993,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 306,
@@ -3056,8 +3361,9 @@
     "name_en": "Kaliganj Upazila",
     "formed_year": 1983,
     "bbs_code": "39",
-    "latitude": 25.98417137,
-    "longitude": 89.24879558
+    "latitude": 25.99224481,
+    "longitude": 89.23803297,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 307,
@@ -3066,8 +3372,9 @@
     "name_en": "Jaldhaka Upazila",
     "formed_year": 1983,
     "bbs_code": "36",
-    "latitude": 26.0167,
-    "longitude": 89.025
+    "latitude": 26.02995636,
+    "longitude": 88.98162158,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 308,
@@ -3076,8 +3383,9 @@
     "name_en": "Kishorganj Upazila",
     "formed_year": 1983,
     "bbs_code": "45",
-    "latitude": 25.89779185,
-    "longitude": 89.03049921
+    "latitude": 25.90117215,
+    "longitude": 89.03033461,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 309,
@@ -3086,8 +3394,9 @@
     "name_en": "Dimla Upazila",
     "formed_year": 1983,
     "bbs_code": "12",
-    "latitude": 26.1283,
-    "longitude": 88.925
+    "latitude": 26.17111036,
+    "longitude": 88.9657325,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 310,
@@ -3096,8 +3405,9 @@
     "name_en": "Atwari Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 26.3083,
-    "longitude": 88.4583
+    "latitude": 26.27472439,
+    "longitude": 88.42922538,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 311,
@@ -3106,8 +3416,9 @@
     "name_en": "Debiganj Upazila",
     "formed_year": 1983,
     "bbs_code": "34",
-    "latitude": 26.1183,
-    "longitude": 88.76
+    "latitude": 26.12736772,
+    "longitude": 88.71034882,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 312,
@@ -3116,8 +3427,9 @@
     "name_en": "Tetulia Upazila",
     "formed_year": 1983,
     "bbs_code": "90",
-    "latitude": 26.483,
-    "longitude": 88.35
+    "latitude": 26.51003555,
+    "longitude": 88.43440633,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 313,
@@ -3126,8 +3438,9 @@
     "name_en": "Baliadangi Upazila",
     "formed_year": 1983,
     "bbs_code": "08",
-    "latitude": 26.1,
-    "longitude": 88.275
+    "latitude": 26.10598379,
+    "longitude": 88.26847359,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 314,
@@ -3136,8 +3449,9 @@
     "name_en": "Haripur Upazila",
     "formed_year": 1983,
     "bbs_code": "51",
-    "latitude": 25.8083,
-    "longitude": 88.1417
+    "latitude": 25.86506146,
+    "longitude": 88.15669774,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 315,
@@ -3146,8 +3460,9 @@
     "name_en": "Pirganj Upazila",
     "formed_year": 1983,
     "bbs_code": "82",
-    "latitude": 25.84495509,
-    "longitude": 88.36533736
+    "latitude": 25.84240563,
+    "longitude": 88.36693871,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 316,
@@ -3156,8 +3471,9 @@
     "name_en": "Ranisankail Upazila",
     "formed_year": 1983,
     "bbs_code": "86",
-    "latitude": 25.8883,
-    "longitude": 88.2517
+    "latitude": 25.92658527,
+    "longitude": 88.2560976,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 317,
@@ -3166,8 +3482,9 @@
     "name_en": "Atpara Upazila",
     "formed_year": 1983,
     "bbs_code": "04",
-    "latitude": 24.8109,
-    "longitude": 90.8608
+    "latitude": 24.79354704,
+    "longitude": 90.86784491,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 318,
@@ -3176,8 +3493,9 @@
     "name_en": "Barhatta Upazila",
     "formed_year": 1983,
     "bbs_code": "09",
-    "latitude": 24.9,
-    "longitude": 90.875
+    "latitude": 24.92058878,
+    "longitude": 90.88359978,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 319,
@@ -3186,8 +3504,9 @@
     "name_en": "Khaliajuri Upazila",
     "formed_year": 1983,
     "bbs_code": "38",
-    "latitude": 24.7,
-    "longitude": 91.125
+    "latitude": 24.70274233,
+    "longitude": 91.13534845,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 320,
@@ -3196,8 +3515,9 @@
     "name_en": "Kalmakanda Upazila",
     "formed_year": 1983,
     "bbs_code": "40",
-    "latitude": 25.0833,
-    "longitude": 90.8917
+    "latitude": 25.07822742,
+    "longitude": 90.85477045,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 321,
@@ -3206,8 +3526,9 @@
     "name_en": "Kendua Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 24.65,
-    "longitude": 90.8417
+    "latitude": 24.68162922,
+    "longitude": 90.79156832,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 322,
@@ -3216,8 +3537,9 @@
     "name_en": "Madan Upazila",
     "formed_year": 1983,
     "bbs_code": "56",
-    "latitude": 24.7167,
-    "longitude": 90.9667
+    "latitude": 24.67245663,
+    "longitude": 90.95287168,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 323,
@@ -3226,8 +3548,9 @@
     "name_en": "Netrokona Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "74",
-    "latitude": 24.875,
-    "longitude": 90.7333
+    "latitude": 24.87988953,
+    "longitude": 90.73752156,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 324,
@@ -3236,8 +3559,9 @@
     "name_en": "Purbadhala Upazila",
     "formed_year": 1983,
     "bbs_code": "83",
-    "latitude": 24.9333,
-    "longitude": 90.6028
+    "latitude": 24.92776842,
+    "longitude": 90.60421598,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 325,
@@ -3246,8 +3570,9 @@
     "name_en": "Jhenaigati Upazila",
     "formed_year": 1983,
     "bbs_code": "37",
-    "latitude": 25.1833,
-    "longitude": 90.0667
+    "latitude": 25.16708175,
+    "longitude": 90.05691747,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 326,
@@ -3256,8 +3581,9 @@
     "name_en": "Nokla Upazila",
     "formed_year": 1983,
     "bbs_code": "67",
-    "latitude": 24.9833,
-    "longitude": 90.1833
+    "latitude": 24.95337347,
+    "longitude": 90.1858702,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 327,
@@ -3266,8 +3592,9 @@
     "name_en": "Nalitabari Upazila",
     "formed_year": 1983,
     "bbs_code": "70",
-    "latitude": 25.0833,
-    "longitude": 90.1954
+    "latitude": 25.11522367,
+    "longitude": 90.18860997,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 328,
@@ -3276,8 +3603,9 @@
     "name_en": "Bamna Upazila",
     "formed_year": 1983,
     "bbs_code": "19",
-    "latitude": 22.3017,
-    "longitude": 90.1
+    "latitude": 22.27928507,
+    "longitude": 90.05947735,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 329,
@@ -3286,8 +3614,9 @@
     "name_en": "Betagi Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 22.4167,
-    "longitude": 90.1681
+    "latitude": 22.35404352,
+    "longitude": 90.15188083,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 330,
@@ -3296,8 +3625,9 @@
     "name_en": "Pathorghata Upazila",
     "formed_year": 1983,
     "bbs_code": "85",
-    "latitude": 22.045,
-    "longitude": 89.9683
+    "latitude": 22.11568092,
+    "longitude": 89.97365008,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 331,
@@ -3306,8 +3636,9 @@
     "name_en": "Borhanuddin Upazila",
     "formed_year": 1983,
     "bbs_code": "21",
-    "latitude": 22.5,
-    "longitude": 90.7217
+    "latitude": 22.47550313,
+    "longitude": 90.71676522,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 332,
@@ -3316,8 +3647,9 @@
     "name_en": "Doulatkhan Upazila",
     "formed_year": 1983,
     "bbs_code": "29",
-    "latitude": 22.6067,
-    "longitude": 90.735
+    "latitude": 22.63460664,
+    "longitude": 90.720238,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 333,
@@ -3326,8 +3658,9 @@
     "name_en": "Lalmohan Upazila",
     "formed_year": 1983,
     "bbs_code": "54",
-    "latitude": 22.3211,
-    "longitude": 90.7472
+    "latitude": 22.3148662,
+    "longitude": 90.76036552,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 334,
@@ -3336,8 +3669,9 @@
     "name_en": "Monpura Upazila",
     "formed_year": 1983,
     "bbs_code": "65",
-    "latitude": 22.2986,
-    "longitude": 90.9792
+    "latitude": 22.22836599,
+    "longitude": 90.95889755,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 335,
@@ -3346,8 +3680,9 @@
     "name_en": "Tazumuddin Upazila",
     "formed_year": 1983,
     "bbs_code": "91",
-    "latitude": 22.417,
-    "longitude": 90.8483
+    "latitude": 22.41718202,
+    "longitude": 90.83503878,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 336,
@@ -3356,8 +3691,9 @@
     "name_en": "Nalchity Upazila",
     "formed_year": 1983,
     "bbs_code": "73",
-    "latitude": 22.6217,
-    "longitude": 90.27
+    "latitude": 22.59758817,
+    "longitude": 90.26926805,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 337,
@@ -3366,8 +3702,9 @@
     "name_en": "Rajapur Upazila",
     "formed_year": 1983,
     "bbs_code": "84",
-    "latitude": 22.6667,
-    "longitude": 90.1417
+    "latitude": 22.55923694,
+    "longitude": 90.13577871,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 338,
@@ -3376,8 +3713,9 @@
     "name_en": "Bhandaria Upazila",
     "formed_year": 1983,
     "bbs_code": "14",
-    "latitude": 22.4883,
-    "longitude": 90.0733
+    "latitude": 22.46194634,
+    "longitude": 90.03898657,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 339,
@@ -3386,8 +3724,9 @@
     "name_en": "Kawkhali Upazila",
     "formed_year": 1983,
     "bbs_code": "47",
-    "latitude": 22.60887475,
-    "longitude": 90.05346067
+    "latitude": 22.61598187,
+    "longitude": 90.06200892,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 340,
@@ -3396,8 +3735,9 @@
     "name_en": "Nazirpur Upazila",
     "formed_year": 1983,
     "bbs_code": "76",
-    "latitude": 22.7461,
-    "longitude": 89.9678
+    "latitude": 22.76273276,
+    "longitude": 89.97633806,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 341,
@@ -3406,8 +3746,9 @@
     "name_en": "Pirojpur Sadar Upazila",
     "formed_year": 1983,
     "bbs_code": "80",
-    "latitude": 22.5778,
-    "longitude": 89.99
+    "latitude": 22.61773328,
+    "longitude": 89.9768305,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 342,
@@ -3416,8 +3757,9 @@
     "name_en": "Nesarabad Upazila",
     "formed_year": 1983,
     "bbs_code": "87",
-    "latitude": 22.7472,
-    "longitude": 90.1036
+    "latitude": 22.72007022,
+    "longitude": 90.0875969,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 343,
@@ -3426,8 +3768,9 @@
     "name_en": "Raozan Upazila",
     "formed_year": 1984,
     "bbs_code": "74",
-    "latitude": 22.533,
-    "longitude": 91.933
+    "latitude": 22.50744349,
+    "longitude": 91.91283974,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 344,
@@ -3436,8 +3779,9 @@
     "name_en": "Sandwip Upazila",
     "formed_year": 1984,
     "bbs_code": "78",
-    "latitude": 22.4833,
-    "longitude": 91.4417
+    "latitude": 22.52223521,
+    "longitude": 91.46919626,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 345,
@@ -3446,8 +3790,9 @@
     "name_en": "Rangpur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "49",
-    "latitude": 25.7583,
-    "longitude": 89.2333
+    "latitude": 25.74534688,
+    "longitude": 89.15384412,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 346,
@@ -3456,8 +3801,9 @@
     "name_en": "Mithapukur Upazila",
     "formed_year": 1984,
     "bbs_code": "58",
-    "latitude": 25.5417,
-    "longitude": 89.283
+    "latitude": 25.57562676,
+    "longitude": 89.2664501,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 347,
@@ -3466,8 +3812,9 @@
     "name_en": "Taragonj Upazila",
     "formed_year": 1984,
     "bbs_code": "92",
-    "latitude": 25.8111,
-    "longitude": 89.0167
+    "latitude": 25.78732204,
+    "longitude": 89.03382333,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 348,
@@ -3476,8 +3823,9 @@
     "name_en": "Gangachara Upazila",
     "formed_year": 1984,
     "bbs_code": "27",
-    "latitude": 25.85,
-    "longitude": 89.217
+    "latitude": 25.8660368,
+    "longitude": 89.21716408,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 349,
@@ -3486,8 +3834,9 @@
     "name_en": "Bagmara Upazila",
     "formed_year": 1984,
     "bbs_code": "12",
-    "latitude": 24.5633,
-    "longitude": 88.8083
+    "latitude": 24.59845915,
+    "longitude": 88.79888381,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 350,
@@ -3496,8 +3845,9 @@
     "name_en": "Durgapur Upazila",
     "formed_year": 1984,
     "bbs_code": "31",
-    "latitude": 24.46472892,
-    "longitude": 88.76473792
+    "latitude": 24.46765019,
+    "longitude": 88.76164298,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 351,
@@ -3506,8 +3856,9 @@
     "name_en": "Godagari Upazila",
     "formed_year": 1984,
     "bbs_code": "34",
-    "latitude": 24.467,
-    "longitude": 88.33
+    "latitude": 24.47452341,
+    "longitude": 88.42360863,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 352,
@@ -3516,8 +3867,9 @@
     "name_en": "Puthia Upazila",
     "formed_year": 1984,
     "bbs_code": "82",
-    "latitude": 24.375,
-    "longitude": 88.85
+    "latitude": 24.42221244,
+    "longitude": 88.82821072,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 353,
@@ -3526,8 +3878,9 @@
     "name_en": "Abhaynagar Upazila",
     "formed_year": 1984,
     "bbs_code": "04",
-    "latitude": 23.017,
-    "longitude": 89.433
+    "latitude": 23.02299728,
+    "longitude": 89.41455672,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 354,
@@ -3536,8 +3889,9 @@
     "name_en": "Jessore Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "47",
-    "latitude": 23.1681,
-    "longitude": 89.2042
+    "latitude": 23.19107332,
+    "longitude": 89.21638066,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 355,
@@ -3546,8 +3900,9 @@
     "name_en": "Alfadanga Upazila",
     "formed_year": 1984,
     "bbs_code": "03",
-    "latitude": 23.2833,
-    "longitude": 89.7167
+    "latitude": 23.30144235,
+    "longitude": 89.66702438,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 356,
@@ -3556,8 +3911,9 @@
     "name_en": "Nagarkanda Upazila",
     "formed_year": 1984,
     "bbs_code": "62",
-    "latitude": 23.4153,
-    "longitude": 89.8917
+    "latitude": 23.4271615,
+    "longitude": 89.89928666,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 357,
@@ -3566,8 +3922,9 @@
     "name_en": "Sadarpur Upazila",
     "formed_year": 1984,
     "bbs_code": "84",
-    "latitude": 23.4764,
-    "longitude": 90.0333
+    "latitude": 23.49710932,
+    "longitude": 90.0348952,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 358,
@@ -3576,8 +3933,9 @@
     "name_en": "Birol Upazila",
     "formed_year": 1984,
     "bbs_code": "17",
-    "latitude": 25.6333,
-    "longitude": 88.5333
+    "latitude": 25.65117675,
+    "longitude": 88.54982118,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 359,
@@ -3586,8 +3944,9 @@
     "name_en": "Bochaganj Upazila",
     "formed_year": 1984,
     "bbs_code": "21",
-    "latitude": 25.8,
-    "longitude": 88.4611
+    "latitude": 25.78323922,
+    "longitude": 88.45830892,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 360,
@@ -3596,8 +3955,9 @@
     "name_en": "Chirirbandar Upazila",
     "formed_year": 1984,
     "bbs_code": "30",
-    "latitude": 25.6625,
-    "longitude": 88.7833
+    "latitude": 25.65024494,
+    "longitude": 88.78473969,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 361,
@@ -3606,8 +3966,9 @@
     "name_en": "Fulbari Upazila",
     "formed_year": 1984,
     "bbs_code": "38",
-    "latitude": 25.5167,
-    "longitude": 88.8833
+    "latitude": 25.47093604,
+    "longitude": 88.89603802,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 362,
@@ -3616,8 +3977,9 @@
     "name_en": "Ghoraghat Upazila",
     "formed_year": 1984,
     "bbs_code": "43",
-    "latitude": 25.245,
-    "longitude": 89.217
+    "latitude": 25.29048424,
+    "longitude": 89.20983099,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 363,
@@ -3626,8 +3988,9 @@
     "name_en": "Hakimpur Upazila",
     "formed_year": 1984,
     "bbs_code": "47",
-    "latitude": 25.2833,
-    "longitude": 89.0167
+    "latitude": 25.30037718,
+    "longitude": 89.05489909,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 364,
@@ -3636,8 +3999,9 @@
     "name_en": "Kaharol Upazila",
     "formed_year": 1984,
     "bbs_code": "56",
-    "latitude": 25.7917,
-    "longitude": 88.6
+    "latitude": 25.80310758,
+    "longitude": 88.59109971,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 365,
@@ -3646,8 +4010,9 @@
     "name_en": "Mymensingh Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "52",
-    "latitude": 24.75,
-    "longitude": 90.4167
+    "latitude": 24.79013789,
+    "longitude": 90.33275287,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 366,
@@ -3656,8 +4021,9 @@
     "name_en": "Homna Upazila",
     "formed_year": 1984,
     "bbs_code": "54",
-    "latitude": 23.6833,
-    "longitude": 90.7917
+    "latitude": 23.68273131,
+    "longitude": 90.82283226,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 367,
@@ -3666,8 +4032,9 @@
     "name_en": "Noakhali Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "87",
-    "latitude": 22.833,
-    "longitude": 91.1
+    "latitude": 22.83498107,
+    "longitude": 91.06663155,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 368,
@@ -3676,8 +4043,9 @@
     "name_en": "Sonatala Upazila",
     "formed_year": 1984,
     "bbs_code": "95",
-    "latitude": 25.0333,
-    "longitude": 89.5
+    "latitude": 24.99645473,
+    "longitude": 89.50785603,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 369,
@@ -3686,8 +4054,9 @@
     "name_en": "Pabna Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "55",
-    "latitude": 24.0042,
-    "longitude": 89.25
+    "latitude": 24.01342823,
+    "longitude": 89.27236293,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 370,
@@ -3696,8 +4065,9 @@
     "name_en": "Botiaghata Upazila",
     "formed_year": 1984,
     "bbs_code": "12",
-    "latitude": 22.7417,
-    "longitude": 89.5167
+    "latitude": 22.71448861,
+    "longitude": 89.5175211,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 371,
@@ -3706,8 +4076,9 @@
     "name_en": "Tangail Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "95",
-    "latitude": 24.2573,
-    "longitude": 89.9278
+    "latitude": 24.25880135,
+    "longitude": 89.87335332,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 372,
@@ -3716,8 +4087,9 @@
     "name_en": "Bandarban Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "14",
-    "latitude": 22.2333,
-    "longitude": 92.1917
+    "latitude": 22.18396326,
+    "longitude": 92.21394873,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 373,
@@ -3726,8 +4098,9 @@
     "name_en": "Dighinala Upazila",
     "formed_year": 1984,
     "bbs_code": "43",
-    "latitude": 23.2583,
-    "longitude": 92.0583
+    "latitude": 23.26869456,
+    "longitude": 92.07366613,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 374,
@@ -3736,8 +4109,9 @@
     "name_en": "Khagrachhari Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "49",
-    "latitude": 23.0417,
-    "longitude": 91.9944
+    "latitude": 23.13651497,
+    "longitude": 91.98103891,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 375,
@@ -3746,8 +4120,9 @@
     "name_en": "Panchari Upazila",
     "formed_year": 1984,
     "bbs_code": "77",
-    "latitude": 23.2903,
-    "longitude": 91.9
+    "latitude": 23.3298247,
+    "longitude": 91.91019331,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 376,
@@ -3756,8 +4131,9 @@
     "name_en": "Gopalganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "32",
-    "latitude": 23.0167,
-    "longitude": 89.8333
+    "latitude": 23.06155051,
+    "longitude": 89.84454447,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 377,
@@ -3766,8 +4142,9 @@
     "name_en": "Kishoreganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "49",
-    "latitude": 24.4333,
-    "longitude": 90.7833
+    "latitude": 24.4204696,
+    "longitude": 90.78291395,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 378,
@@ -3776,8 +4153,9 @@
     "name_en": "Kuliarchar Upazila",
     "formed_year": 1984,
     "bbs_code": "54",
-    "latitude": 24.1542,
-    "longitude": 90.9
+    "latitude": 24.15326092,
+    "longitude": 90.89344733,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 379,
@@ -3786,8 +4164,9 @@
     "name_en": "Kalkini Upazila",
     "formed_year": 1984,
     "bbs_code": "40",
-    "latitude": 23.067,
-    "longitude": 90.2417
+    "latitude": 23.06919182,
+    "longitude": 90.2857883,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 380,
@@ -3796,8 +4175,9 @@
     "name_en": "Madaripur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "54",
-    "latitude": 23.1667,
-    "longitude": 90.2083
+    "latitude": 23.18892823,
+    "longitude": 90.16386865,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 381,
@@ -3806,8 +4186,9 @@
     "name_en": "Rajoir Upazila",
     "formed_year": 1984,
     "bbs_code": "80",
-    "latitude": 23.2083,
-    "longitude": 90.0333
+    "latitude": 23.21425345,
+    "longitude": 90.0449247,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 382,
@@ -3816,8 +4197,9 @@
     "name_en": "Manikganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "46",
-    "latitude": 23.85,
-    "longitude": 90.0111
+    "latitude": 23.83970122,
+    "longitude": 90.02943577,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 383,
@@ -3826,8 +4208,9 @@
     "name_en": "Saturia Upazila",
     "formed_year": 1984,
     "bbs_code": "70",
-    "latitude": 23.975,
-    "longitude": 90.0417
+    "latitude": 23.95560459,
+    "longitude": 90.01439235,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 384,
@@ -3836,8 +4219,9 @@
     "name_en": "Munshiganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "56",
-    "latitude": 23.4583,
-    "longitude": 90.5417
+    "latitude": 23.50033876,
+    "longitude": 90.51710214,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 385,
@@ -3846,8 +4230,9 @@
     "name_en": "Narayanganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "58",
-    "latitude": 23.6,
-    "longitude": 90.5
+    "latitude": 23.61952166,
+    "longitude": 90.4756328,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 386,
@@ -3856,8 +4241,9 @@
     "name_en": "Narsingdi Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "60",
-    "latitude": 23.9167,
-    "longitude": 90.725
+    "latitude": 23.87071199,
+    "longitude": 90.68616007,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 387,
@@ -3866,8 +4252,9 @@
     "name_en": "Goalanda Upazila",
     "formed_year": 1984,
     "bbs_code": "29",
-    "latitude": 23.7333,
-    "longitude": 89.7611
+    "latitude": 23.73281295,
+    "longitude": 89.76337519,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 388,
@@ -3876,8 +4263,9 @@
     "name_en": "Pangsa Upazila",
     "formed_year": 1984,
     "bbs_code": "73",
-    "latitude": 23.7917,
-    "longitude": 89.4167
+    "latitude": 23.77417835,
+    "longitude": 89.37572124,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 389,
@@ -3886,8 +4274,9 @@
     "name_en": "Shariatpur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "69",
-    "latitude": 23.217,
-    "longitude": 90.35
+    "latitude": 23.22970764,
+    "longitude": 90.30989203,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 390,
@@ -3896,8 +4285,9 @@
     "name_en": "Zajira Upazila",
     "formed_year": 1984,
     "bbs_code": "94",
-    "latitude": 23.35,
-    "longitude": 90.3333
+    "latitude": 23.36282571,
+    "longitude": 90.29752522,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 391,
@@ -3906,8 +4296,9 @@
     "name_en": "Chuadanga Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "23",
-    "latitude": 23.6417,
-    "longitude": 88.8583
+    "latitude": 23.58377141,
+    "longitude": 88.89091667,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 392,
@@ -3916,8 +4307,9 @@
     "name_en": "Jhenaidah Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "19",
-    "latitude": 23.5417,
-    "longitude": 89.1833
+    "latitude": 23.51729389,
+    "longitude": 89.15812974,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 393,
@@ -3926,8 +4318,9 @@
     "name_en": "Gangni Upazila",
     "formed_year": 1984,
     "bbs_code": "47",
-    "latitude": 23.817,
-    "longitude": 88.755
+    "latitude": 23.8522312,
+    "longitude": 88.77943876,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 394,
@@ -3936,8 +4329,9 @@
     "name_en": "Meherpur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "87",
-    "latitude": 23.775,
-    "longitude": 88.6417
+    "latitude": 23.76782049,
+    "longitude": 88.6592682,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 395,
@@ -3946,8 +4340,9 @@
     "name_en": "Kalia Upazila",
     "formed_year": 1984,
     "bbs_code": "28",
-    "latitude": 23.033,
-    "longitude": 89.633
+    "latitude": 23.03141479,
+    "longitude": 89.64803912,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 396,
@@ -3956,8 +4351,9 @@
     "name_en": "Lohagara Upazila",
     "formed_year": 1984,
     "bbs_code": "52",
-    "latitude": 23.19904654,
-    "longitude": 89.6289182
+    "latitude": 23.21461425,
+    "longitude": 89.62340804,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 397,
@@ -3966,8 +4362,9 @@
     "name_en": "Narail Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "76",
-    "latitude": 23.1667,
-    "longitude": 89.5
+    "latitude": 23.16937509,
+    "longitude": 89.49899179,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 398,
@@ -3976,8 +4373,9 @@
     "name_en": "Satkhira Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "82",
-    "latitude": 22.7167,
-    "longitude": 89.075
+    "latitude": 22.72735572,
+    "longitude": 89.04744837,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 399,
@@ -3986,8 +4384,9 @@
     "name_en": "Brahmanbaria Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "13",
-    "latitude": 23.9528,
-    "longitude": 91.1167
+    "latitude": 23.96322498,
+    "longitude": 91.11546804,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 400,
@@ -3996,8 +4395,9 @@
     "name_en": "Chandpur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "22",
-    "latitude": 23.226,
-    "longitude": 90.661
+    "latitude": 23.22830774,
+    "longitude": 90.67944302,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 401,
@@ -4006,8 +4406,9 @@
     "name_en": "Haimchar Upazila",
     "formed_year": 1984,
     "bbs_code": "47",
-    "latitude": 23.067,
-    "longitude": 90.6383
+    "latitude": 23.0781344,
+    "longitude": 90.60778033,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 402,
@@ -4016,8 +4417,9 @@
     "name_en": "Feni Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "29",
-    "latitude": 23.0167,
-    "longitude": 91.3917
+    "latitude": 22.99544309,
+    "longitude": 91.40675421,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 403,
@@ -4026,8 +4428,9 @@
     "name_en": "Lakshmipur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "43",
-    "latitude": 22.95,
-    "longitude": 90.825
+    "latitude": 22.94021872,
+    "longitude": 90.8400282,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 404,
@@ -4036,8 +4439,9 @@
     "name_en": "Joypurhat Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "47",
-    "latitude": 25.1,
-    "longitude": 89.0333
+    "latitude": 25.10984942,
+    "longitude": 89.0072244,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 405,
@@ -4046,8 +4450,9 @@
     "name_en": "Kalai Upazila",
     "formed_year": 1984,
     "bbs_code": "58",
-    "latitude": 25.0583,
-    "longitude": 89.1833
+    "latitude": 25.07883472,
+    "longitude": 89.20317563,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 406,
@@ -4056,8 +4461,9 @@
     "name_en": "Naogaon Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "60",
-    "latitude": 24.8042,
-    "longitude": 88.95
+    "latitude": 24.83265094,
+    "longitude": 88.90233869,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 407,
@@ -4066,8 +4472,9 @@
     "name_en": "Porsha Upazila",
     "formed_year": 1984,
     "bbs_code": "79",
-    "latitude": 25.025,
-    "longitude": 88.4833
+    "latitude": 24.99661779,
+    "longitude": 88.53688092,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 408,
@@ -4076,8 +4483,9 @@
     "name_en": "Bagatipara Upazila",
     "formed_year": 1984,
     "bbs_code": "09",
-    "latitude": 24.33,
-    "longitude": 88.945
+    "latitude": 24.31708741,
+    "longitude": 88.93953075,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 409,
@@ -4086,8 +4494,9 @@
     "name_en": "Gurudaspur Upazila",
     "formed_year": 1984,
     "bbs_code": "41",
-    "latitude": 24.3667,
-    "longitude": 89.25
+    "latitude": 24.37077059,
+    "longitude": 89.1909725,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 410,
@@ -4096,8 +4505,9 @@
     "name_en": "Natore Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "63",
-    "latitude": 24.4139,
-    "longitude": 88.93
+    "latitude": 24.40057819,
+    "longitude": 88.99228786,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 411,
@@ -4106,8 +4516,9 @@
     "name_en": "Bholahat Upazila",
     "formed_year": 1984,
     "bbs_code": "18",
-    "latitude": 24.9458,
-    "longitude": 88.2278
+    "latitude": 24.91073089,
+    "longitude": 88.22250396,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 412,
@@ -4116,8 +4527,9 @@
     "name_en": "Nachol Upazila",
     "formed_year": 1984,
     "bbs_code": "56",
-    "latitude": 24.7292,
-    "longitude": 88.4194
+    "latitude": 24.73019497,
+    "longitude": 88.4006867,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 413,
@@ -4126,8 +4538,9 @@
     "name_en": "Chapainawabganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "66",
-    "latitude": 24.6,
-    "longitude": 88.267
+    "latitude": 24.58419509,
+    "longitude": 88.25431594,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 414,
@@ -4136,8 +4549,9 @@
     "name_en": "Chauhali Upazila",
     "formed_year": 1984,
     "bbs_code": "27",
-    "latitude": 24.2117,
-    "longitude": 89.72
+    "latitude": 24.14719975,
+    "longitude": 89.75823271,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 415,
@@ -4146,8 +4560,9 @@
     "name_en": "Kamarkhand Upazila",
     "formed_year": 1984,
     "bbs_code": "44",
-    "latitude": 24.3667,
-    "longitude": 89.7042
+    "latitude": 24.37988531,
+    "longitude": 89.64155051,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 416,
@@ -4156,8 +4571,9 @@
     "name_en": "Kazipur Upazila",
     "formed_year": 1984,
     "bbs_code": "50",
-    "latitude": 24.6417,
-    "longitude": 89.65
+    "latitude": 24.66426377,
+    "longitude": 89.66958013,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 417,
@@ -4166,8 +4582,9 @@
     "name_en": "Raigonj Upazila",
     "formed_year": 1984,
     "bbs_code": "61",
-    "latitude": 24.5017,
-    "longitude": 89.535
+    "latitude": 24.49257937,
+    "longitude": 89.5237184,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 418,
@@ -4176,8 +4593,9 @@
     "name_en": "Sirajganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "78",
-    "latitude": 24.4583,
-    "longitude": 89.7
+    "latitude": 24.48463251,
+    "longitude": 89.67203851,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 419,
@@ -4186,8 +4604,9 @@
     "name_en": "Bahubal Upazila",
     "formed_year": 1984,
     "bbs_code": "05",
-    "latitude": 24.355,
-    "longitude": 91.5417
+    "latitude": 24.34553278,
+    "longitude": 91.5306419,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 420,
@@ -4196,8 +4615,9 @@
     "name_en": "Habiganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "44",
-    "latitude": 24.375,
-    "longitude": 91.4167
+    "latitude": 24.33317233,
+    "longitude": 91.41731833,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 421,
@@ -4206,8 +4626,9 @@
     "name_en": "Moulvibazar Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "74",
-    "latitude": 24.4778,
-    "longitude": 91.7667
+    "latitude": 24.50712757,
+    "longitude": 91.71678489,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 422,
@@ -4216,8 +4637,9 @@
     "name_en": "Rajnagar Upazila",
     "formed_year": 1984,
     "bbs_code": "80",
-    "latitude": 24.5167,
-    "longitude": 91.8667
+    "latitude": 24.55405192,
+    "longitude": 91.86262197,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 423,
@@ -4226,8 +4648,9 @@
     "name_en": "Jamalganj Upazila",
     "formed_year": 1984,
     "bbs_code": "50",
-    "latitude": 24.9833,
-    "longitude": 91.2333
+    "latitude": 24.97280302,
+    "longitude": 91.22005964,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 424,
@@ -4236,8 +4659,9 @@
     "name_en": "Sunamganj Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "89",
-    "latitude": 25.067,
-    "longitude": 91.4
+    "latitude": 25.05833591,
+    "longitude": 91.4020264,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 425,
@@ -4246,8 +4670,9 @@
     "name_en": "Phulchari Upazila",
     "formed_year": 1984,
     "bbs_code": "21",
-    "latitude": 25.1917,
-    "longitude": 89.6167
+    "latitude": 25.2468668,
+    "longitude": 89.63753338,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 426,
@@ -4256,8 +4681,9 @@
     "name_en": "Gaibandha Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "24",
-    "latitude": 25.325,
-    "longitude": 89.6283
+    "latitude": 25.33605314,
+    "longitude": 89.54195531,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 427,
@@ -4266,8 +4692,9 @@
     "name_en": "Gobindaganj Upazila",
     "formed_year": 1984,
     "bbs_code": "30",
-    "latitude": 25.1333,
-    "longitude": 89.3917
+    "latitude": 25.15750663,
+    "longitude": 89.36155037,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 428,
@@ -4276,8 +4703,9 @@
     "name_en": "Sadullapur Upazila",
     "formed_year": 1984,
     "bbs_code": "82",
-    "latitude": 25.3833,
-    "longitude": 89.4667
+    "latitude": 25.37635328,
+    "longitude": 89.41308786,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 429,
@@ -4286,8 +4714,9 @@
     "name_en": "Sundarganj Upazila",
     "formed_year": 1984,
     "bbs_code": "91",
-    "latitude": 25.5583,
-    "longitude": 89.5
+    "latitude": 25.50924147,
+    "longitude": 89.55789089,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 430,
@@ -4296,8 +4725,9 @@
     "name_en": "Kurigram Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "52",
-    "latitude": 25.8167,
-    "longitude": 89.65
+    "latitude": 25.82756024,
+    "longitude": 89.66349826,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 431,
@@ -4306,8 +4736,9 @@
     "name_en": "Nageshwari Upazila",
     "formed_year": 1984,
     "bbs_code": "61",
-    "latitude": 25.9792,
-    "longitude": 89.7083
+    "latitude": 25.96258003,
+    "longitude": 89.72079804,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 432,
@@ -4316,8 +4747,9 @@
     "name_en": "Ulipur Upazila",
     "formed_year": 1984,
     "bbs_code": "94",
-    "latitude": 25.6633,
-    "longitude": 89.633
+    "latitude": 25.67940695,
+    "longitude": 89.63110687,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 433,
@@ -4326,8 +4758,9 @@
     "name_en": "Lalmonirhat Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "55",
-    "latitude": 25.9153,
-    "longitude": 89.45
+    "latitude": 25.87549264,
+    "longitude": 89.46465152,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 434,
@@ -4336,8 +4769,9 @@
     "name_en": "Patgram Upazila",
     "formed_year": 1984,
     "bbs_code": "70",
-    "latitude": 26.35,
-    "longitude": 89.017
+    "latitude": 26.35097139,
+    "longitude": 89.02824045,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 435,
@@ -4346,8 +4780,9 @@
     "name_en": "Domar Upazila",
     "formed_year": 1984,
     "bbs_code": "15",
-    "latitude": 26.1,
-    "longitude": 88.8367
+    "latitude": 26.14544916,
+    "longitude": 88.82549695,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 436,
@@ -4356,8 +4791,9 @@
     "name_en": "Nilphamari Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "64",
-    "latitude": 25.9417,
-    "longitude": 88.8444
+    "latitude": 25.93346144,
+    "longitude": 88.85705938,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 437,
@@ -4366,8 +4802,9 @@
     "name_en": "Panchagarh Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "73",
-    "latitude": 26.3347,
-    "longitude": 88.5583
+    "latitude": 26.36870727,
+    "longitude": 88.58748864,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 438,
@@ -4376,8 +4813,9 @@
     "name_en": "Thakurgaon Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "94",
-    "latitude": 26.02,
-    "longitude": 88.467
+    "latitude": 26.02484943,
+    "longitude": 88.43571405,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 439,
@@ -4386,8 +4824,9 @@
     "name_en": "Sherpur Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "88",
-    "latitude": 25,
-    "longitude": 90.017
+    "latitude": 25.00632454,
+    "longitude": 90.02741346,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 440,
@@ -4396,8 +4835,9 @@
     "name_en": "Barguna Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "28",
-    "latitude": 22.15,
-    "longitude": 90.1267
+    "latitude": 22.13113025,
+    "longitude": 90.10243916,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 441,
@@ -4406,8 +4846,9 @@
     "name_en": "Bhola Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "18",
-    "latitude": 22.686,
-    "longitude": 90.638
+    "latitude": 22.68964261,
+    "longitude": 90.62821649,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 442,
@@ -4416,8 +4857,9 @@
     "name_en": "Jhalakathi Sadar Upazila",
     "formed_year": 1984,
     "bbs_code": "40",
-    "latitude": 22.6431,
-    "longitude": 90.2
+    "latitude": 22.68166775,
+    "longitude": 90.19430058,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 443,
@@ -4426,8 +4868,9 @@
     "name_en": "Dhamrai Upazila",
     "formed_year": 1985,
     "bbs_code": "14",
-    "latitude": 23.9083,
-    "longitude": 90.217
+    "latitude": 23.9455678,
+    "longitude": 90.13580877,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 444,
@@ -4436,8 +4879,9 @@
     "name_en": "Lama Upazila",
     "formed_year": 1985,
     "bbs_code": "51",
-    "latitude": 21.775,
-    "longitude": 92.2
+    "latitude": 21.80885393,
+    "longitude": 92.194417,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 445,
@@ -4446,8 +4890,9 @@
     "name_en": "Naikhongchhari Upazila",
     "formed_year": 1985,
     "bbs_code": "73",
-    "latitude": 21.4167,
-    "longitude": 92.1833
+    "latitude": 21.43824124,
+    "longitude": 92.21457303,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 446,
@@ -4456,8 +4901,9 @@
     "name_en": "Rowangchhari Upazila",
     "formed_year": 1985,
     "bbs_code": "89",
-    "latitude": 22.167,
-    "longitude": 92.333
+    "latitude": 22.19249238,
+    "longitude": 92.33685562,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 447,
@@ -4466,8 +4912,9 @@
     "name_en": "Ruma Upazila",
     "formed_year": 1985,
     "bbs_code": "91",
-    "latitude": 22.05,
-    "longitude": 92.4167
+    "latitude": 22.00985566,
+    "longitude": 92.43051402,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 448,
@@ -4476,8 +4923,9 @@
     "name_en": "Thanchi Upazila",
     "formed_year": 1985,
     "bbs_code": "95",
-    "latitude": 21.7861,
-    "longitude": 92.4278
+    "latitude": 21.74669905,
+    "longitude": 92.49069799,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 449,
@@ -4486,8 +4934,9 @@
     "name_en": "Morrelganj Upazila",
     "formed_year": 1985,
     "bbs_code": "60",
-    "latitude": 22.45,
-    "longitude": 89.8583
+    "latitude": 22.49480131,
+    "longitude": 89.84409325,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 450,
@@ -4496,8 +4945,9 @@
     "name_en": "Sapahar Upazila",
     "formed_year": 1985,
     "bbs_code": "86",
-    "latitude": 25.125,
-    "longitude": 88.5819
+    "latitude": 25.11362692,
+    "longitude": 88.53706734,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 451,
@@ -4506,8 +4956,9 @@
     "name_en": "Dowarabazar Upazila",
     "formed_year": 1985,
     "bbs_code": "33",
-    "latitude": 25.05,
-    "longitude": 91.5667
+    "latitude": 25.07213856,
+    "longitude": 91.56402023,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 452,
@@ -4516,8 +4967,9 @@
     "name_en": "Santhia Upazila",
     "formed_year": 1986,
     "bbs_code": "72",
-    "latitude": 24.0583,
-    "longitude": 89.5333
+    "latitude": 24.03907373,
+    "longitude": 89.51422391,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 453,
@@ -4526,8 +4978,9 @@
     "name_en": "Kathalia Upazila",
     "formed_year": 1986,
     "bbs_code": "43",
-    "latitude": 22.4,
-    "longitude": 90.125
+    "latitude": 22.4219993,
+    "longitude": 90.10831839,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 454,
@@ -4536,8 +4989,9 @@
     "name_en": "Digholia Upazila",
     "formed_year": 1987,
     "bbs_code": "40",
-    "latitude": 22.9083,
-    "longitude": 89.5333
+    "latitude": 22.92373612,
+    "longitude": 89.54946431,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 455,
@@ -4546,8 +5000,9 @@
     "name_en": "Manda Upazila",
     "formed_year": 1987,
     "bbs_code": "47",
-    "latitude": 24.775,
-    "longitude": 88.6694
+    "latitude": 24.74217765,
+    "longitude": 88.71012251,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 456,
@@ -4556,8 +5011,9 @@
     "name_en": "Kulaura Upazila",
     "formed_year": 1992,
     "bbs_code": "65",
-    "latitude": 24.5167,
-    "longitude": 92.0333
+    "latitude": 24.48969732,
+    "longitude": 92.00052105,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 457,
@@ -4566,8 +5022,9 @@
     "name_en": "Bandar Upazila",
     "formed_year": 1993,
     "bbs_code": "06",
-    "latitude": 23.617,
-    "longitude": 90.525
+    "latitude": 23.85444327,
+    "longitude": 90.57375337,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 458,
@@ -4576,8 +5033,9 @@
     "name_en": "Tungipara Upazila",
     "formed_year": 1995,
     "bbs_code": "91",
-    "latitude": 22.9,
-    "longitude": 89.883
+    "latitude": 22.91354445,
+    "longitude": 89.91333479,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 459,
@@ -4586,8 +5044,9 @@
     "name_en": "Meghna Upazila",
     "formed_year": 1998,
     "bbs_code": "75",
-    "latitude": 23.62,
-    "longitude": 90.68
+    "latitude": 23.62352515,
+    "longitude": 90.69794478,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 460,
@@ -4596,8 +5055,9 @@
     "name_en": "Dumki Upazila",
     "formed_year": 2000,
     "bbs_code": "55",
-    "latitude": 22.433,
-    "longitude": 90.367
+    "latitude": 22.4564274,
+    "longitude": 90.36814753,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 461,
@@ -4606,8 +5066,9 @@
     "name_en": "Mujibnagar Upazila",
     "formed_year": 2000,
     "bbs_code": "60",
-    "latitude": 23.65,
-    "longitude": 88.6
+    "latitude": 23.66594975,
+    "longitude": 88.62168658,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 462,
@@ -4616,8 +5077,9 @@
     "name_en": "Ashuganj Upazila",
     "formed_year": 2000,
     "bbs_code": "33",
-    "latitude": 24.0291,
-    "longitude": 91.0048
+    "latitude": 24.01433054,
+    "longitude": 91.02155478,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 463,
@@ -4626,8 +5088,9 @@
     "name_en": "Matlab South Upazila",
     "formed_year": 2000,
     "bbs_code": "76",
-    "latitude": 23.35,
-    "longitude": 90.7083
+    "latitude": 23.35970582,
+    "longitude": 90.76374963,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 464,
@@ -4636,8 +5099,9 @@
     "name_en": "Matlab North Upazila",
     "formed_year": 2000,
     "bbs_code": "79",
-    "latitude": 23.433,
-    "longitude": 90.633
+    "latitude": 23.41211099,
+    "longitude": 90.65942484,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 465,
@@ -4646,8 +5110,9 @@
     "name_en": "Pekua Upazila",
     "formed_year": 2002,
     "bbs_code": "56",
-    "latitude": 21.8266,
-    "longitude": 91.9689
+    "latitude": 21.82968689,
+    "longitude": 91.95496267,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 466,
@@ -4656,8 +5121,9 @@
     "name_en": "Fulgazi Upazila",
     "formed_year": 2002,
     "bbs_code": "41",
-    "latitude": 23.133,
-    "longitude": 91.433
+    "latitude": 23.11837049,
+    "longitude": 91.4361952,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 467,
@@ -4666,8 +5132,9 @@
     "name_en": "Zianagar Upazila",
     "formed_year": 2002,
     "bbs_code": "90",
-    "latitude": 22.4805,
-    "longitude": 89.9604
+    "latitude": 22.47603863,
+    "longitude": 89.94575596,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 468,
@@ -4676,8 +5143,9 @@
     "name_en": "Shajahanpur Upazila",
     "formed_year": 2003,
     "bbs_code": "85",
-    "latitude": 24.767,
-    "longitude": 89.4
+    "latitude": 24.75317232,
+    "longitude": 89.36901913,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 469,
@@ -4686,8 +5154,9 @@
     "name_en": "Titas Upazila",
     "formed_year": 2004,
     "bbs_code": "94",
-    "latitude": 23.6,
-    "longitude": 90.767
+    "latitude": 23.59871018,
+    "longitude": 90.79830789,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 470,
@@ -4696,8 +5165,9 @@
     "name_en": "Dakshin Surma Upazila",
     "formed_year": 2005,
     "bbs_code": "31",
-    "latitude": 24.8194,
-    "longitude": 91.8764
+    "latitude": 24.82212625,
+    "longitude": 91.85702114,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 471,
@@ -4707,7 +5177,8 @@
     "formed_year": 2005,
     "bbs_code": "67",
     "latitude": 23.467,
-    "longitude": 91.183
+    "longitude": 91.183,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 472,
@@ -4716,8 +5187,9 @@
     "name_en": "Sadar South Upazila",
     "formed_year": 2005,
     "bbs_code": "33",
-    "latitude": 23.367,
-    "longitude": 91.2
+    "latitude": 23.39459363,
+    "longitude": 91.22521655,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 473,
@@ -4726,8 +5198,9 @@
     "name_en": "Monohargonj Upazila",
     "formed_year": 2005,
     "bbs_code": "74",
-    "latitude": 23.167,
-    "longitude": 91.067
+    "latitude": 23.14156195,
+    "longitude": 91.06286083,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 474,
@@ -4736,8 +5209,9 @@
     "name_en": "Sonaimuri Upazila",
     "formed_year": 2005,
     "bbs_code": "83",
-    "latitude": 23.0383,
-    "longitude": 91.1083
+    "latitude": 23.02456996,
+    "longitude": 91.06090751,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 475,
@@ -4746,8 +5220,9 @@
     "name_en": "Subarnachar Upazila",
     "formed_year": 2005,
     "bbs_code": "85",
-    "latitude": 22.683,
-    "longitude": 91.11
+    "latitude": 22.63195601,
+    "longitude": 91.12760302,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 476,
@@ -4756,8 +5231,9 @@
     "name_en": "Juri Upazila",
     "formed_year": 2005,
     "bbs_code": "35",
-    "latitude": 24.5972,
-    "longitude": 92.1139
+    "latitude": 24.54866855,
+    "longitude": 92.14449086,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 477,
@@ -4766,8 +5242,9 @@
     "name_en": "Saltha Upazila",
     "formed_year": 2006,
     "bbs_code": "90",
-    "latitude": 23.406,
-    "longitude": 89.7943
+    "latitude": 23.42752522,
+    "longitude": 89.80146774,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 478,
@@ -4776,8 +5253,9 @@
     "name_en": "Kabirhat Upazila",
     "formed_year": 2006,
     "bbs_code": "47",
-    "latitude": 22.833,
-    "longitude": 91.2
+    "latitude": 22.82234947,
+    "longitude": 91.19699983,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 479,
@@ -4786,8 +5264,9 @@
     "name_en": "Dhanbari Upazila",
     "formed_year": 2006,
     "bbs_code": "25",
-    "latitude": 24.617,
-    "longitude": 90.025
+    "latitude": 24.69218683,
+    "longitude": 89.94004161,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 480,
@@ -4796,8 +5275,9 @@
     "name_en": "Kamalnagar Upazila",
     "formed_year": 2006,
     "bbs_code": "33",
-    "latitude": 22.73,
-    "longitude": 90.88
+    "latitude": 22.76595406,
+    "longitude": 90.86040415,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 481,
@@ -4806,8 +5286,9 @@
     "name_en": "Shantiganj Upazila",
     "formed_year": 2006,
     "bbs_code": "87",
-    "latitude": 24.9395,
-    "longitude": 91.4136
+    "latitude": 24.90211178,
+    "longitude": 91.4085406,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 482,
@@ -4816,8 +5297,9 @@
     "name_en": "Kalukhali Upazila",
     "formed_year": 2009,
     "bbs_code": "47",
-    "latitude": 23.7621,
-    "longitude": 89.4994
+    "latitude": 23.74126151,
+    "longitude": 89.4740144,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 483,
@@ -4826,8 +5308,9 @@
     "name_en": "Bijoynagar Upazila",
     "formed_year": 2010,
     "bbs_code": "07",
-    "latitude": 24.0217,
-    "longitude": 91.28
+    "latitude": 23.99337728,
+    "longitude": 91.22714386,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 484,
@@ -4836,8 +5319,9 @@
     "name_en": "Rangabali Upazila",
     "formed_year": 2011,
     "bbs_code": "97",
-    "latitude": 21.933,
-    "longitude": 90.433
+    "latitude": 21.95615147,
+    "longitude": 90.4166163,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 485,
@@ -4846,8 +5330,9 @@
     "name_en": "Tarakanda Upazila",
     "formed_year": 2012,
     "bbs_code": "88",
-    "latitude": 24.862,
-    "longitude": 90.44
+    "latitude": 24.86876956,
+    "longitude": 90.46653915,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 486,
@@ -4856,8 +5341,9 @@
     "name_en": "Taltali Upazila",
     "formed_year": 2012,
     "bbs_code": "90",
-    "latitude": 21.985,
-    "longitude": 90.085
+    "latitude": 21.97697875,
+    "longitude": 90.103949,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 487,
@@ -4866,8 +5352,9 @@
     "name_en": "Naldanga Upazila",
     "formed_year": 2013,
     "bbs_code": "55",
-    "latitude": 24.5,
-    "longitude": 88.95
+    "latitude": 24.50081583,
+    "longitude": 88.9683194,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 488,
@@ -4877,7 +5364,8 @@
     "formed_year": 2014,
     "bbs_code": "95",
     "latitude": 24.7151,
-    "longitude": 91.7456
+    "longitude": 91.7456,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 489,
@@ -4886,8 +5374,9 @@
     "name_en": "Karnafuli Upazila",
     "formed_year": 2016,
     "bbs_code": "39",
-    "latitude": 22.3,
-    "longitude": 91.9
+    "latitude": 22.29273349,
+    "longitude": 91.84639653,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 490,
@@ -4896,8 +5385,9 @@
     "name_en": "Lalmai Upazila",
     "formed_year": 2017,
     "bbs_code": "73",
-    "latitude": 23.359,
-    "longitude": 91.139
+    "latitude": 23.29628383,
+    "longitude": 91.16022222,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 491,
@@ -4907,7 +5397,8 @@
     "formed_year": 2017,
     "bbs_code": "87",
     "latitude": 24.2733,
-    "longitude": 91.4464
+    "longitude": 91.4464,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 492,
@@ -4916,8 +5407,9 @@
     "name_en": "Guimara Upazila",
     "formed_year": 2020,
     "bbs_code": "47",
-    "latitude": 22.9597,
-    "longitude": 91.8681
+    "latitude": 22.95801481,
+    "longitude": 91.91450537,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 493,
@@ -4926,8 +5418,9 @@
     "name_en": "Dasar Upazila",
     "formed_year": 2021,
     "bbs_code": "18",
-    "latitude": 23.09,
-    "longitude": 90.13
+    "latitude": 23.09038838,
+    "longitude": 90.16334544,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 494,
@@ -4936,8 +5429,9 @@
     "name_en": "Eidgaon Upazila",
     "formed_year": 2021,
     "bbs_code": "32",
-    "latitude": 21.5529,
-    "longitude": 92.0721
+    "latitude": 21.55954686,
+    "longitude": 92.05408144,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 495,
@@ -4947,7 +5441,8 @@
     "formed_year": 2021,
     "bbs_code": "63",
     "latitude": 24.9,
-    "longitude": 91.0167
+    "longitude": 91.0167,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 496,
@@ -4957,7 +5452,8 @@
     "formed_year": 2026,
     "bbs_code": "34",
     "latitude": 22.7483,
-    "longitude": 91.7383
+    "longitude": 91.7383,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 497,
@@ -4966,8 +5462,9 @@
     "name_en": "South Gafargaon Upazila",
     "formed_year": 2026,
     "bbs_code": "15",
-    "latitude": 24.3713,
-    "longitude": 90.5859
+    "latitude": 24.35808442,
+    "longitude": 90.575902,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 498,
@@ -4977,7 +5474,8 @@
     "formed_year": 2026,
     "bbs_code": "06",
     "latitude": 23.7228,
-    "longitude": 90.9512
+    "longitude": 90.9512,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 499,
@@ -4987,7 +5485,8 @@
     "formed_year": 2026,
     "bbs_code": null,
     "latitude": 25.01,
-    "longitude": 89.37
+    "longitude": 89.37,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 500,
@@ -4997,7 +5496,8 @@
     "formed_year": 2026,
     "bbs_code": "14",
     "latitude": 22.9542,
-    "longitude": 90.9978
+    "longitude": 90.9978,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 501,
@@ -5007,7 +5507,8 @@
     "formed_year": 2026,
     "bbs_code": "15",
     "latitude": 26.1282,
-    "longitude": 88.5362
+    "longitude": 88.5362,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 502,
@@ -5017,7 +5518,8 @@
     "formed_year": 2026,
     "bbs_code": "89",
     "latitude": 26.169,
-    "longitude": 88.4081
+    "longitude": 88.4081,
+    "coordinate_precision": "approximate"
   },
   {
     "id": 503,
@@ -5027,6 +5529,7 @@
     "formed_year": 2026,
     "bbs_code": null,
     "latitude": 21.7328,
-    "longitude": 91.9539
+    "longitude": 91.9539,
+    "coordinate_precision": "approximate"
   }
 ]

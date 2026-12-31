@@ -7,7 +7,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 22.65677624,
-    "longitude": 89.79175255
+    "longitude": 89.79175255,
+    "coordinate_precision": null
   },
   {
     "id": 2,
@@ -17,7 +18,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.47684997,
-    "longitude": 89.60670108
+    "longitude": 89.60670108,
+    "coordinate_precision": null
   },
   {
     "id": 3,
@@ -27,7 +29,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.45425645,
-    "longitude": 89.86056931
+    "longitude": 89.86056931,
+    "coordinate_precision": null
   },
   {
     "id": 4,
@@ -37,7 +40,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.19535256,
-    "longitude": 92.22006495
+    "longitude": 92.22006495,
+    "coordinate_precision": null
   },
   {
     "id": 5,
@@ -47,7 +51,8 @@
     "formed_year": null,
     "bbs_code": "62",
     "latitude": 21.76095113,
-    "longitude": 92.2118898
+    "longitude": 92.2118898,
+    "coordinate_precision": null
   },
   {
     "id": 6,
@@ -57,7 +62,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 22.1366513,
-    "longitude": 90.2267965
+    "longitude": 90.2267965,
+    "coordinate_precision": null
   },
   {
     "id": 7,
@@ -67,7 +73,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 22.15435962,
-    "longitude": 90.12357289
+    "longitude": 90.12357289,
+    "coordinate_precision": null
   },
   {
     "id": 8,
@@ -77,7 +84,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 22.41309464,
-    "longitude": 90.16562697
+    "longitude": 90.16562697,
+    "coordinate_precision": null
   },
   {
     "id": 9,
@@ -87,7 +95,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 22.04398692,
-    "longitude": 89.97093997
+    "longitude": 89.97093997,
+    "coordinate_precision": null
   },
   {
     "id": 10,
@@ -97,7 +106,8 @@
     "formed_year": 1990,
     "bbs_code": "16",
     "latitude": 22.53809984,
-    "longitude": 90.33783853
+    "longitude": 90.33783853,
+    "coordinate_precision": null
   },
   {
     "id": 11,
@@ -107,7 +117,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.78191201,
-    "longitude": 90.16047248
+    "longitude": 90.16047248,
+    "coordinate_precision": null
   },
   {
     "id": 12,
@@ -117,7 +128,8 @@
     "formed_year": null,
     "bbs_code": "67",
     "latitude": 22.97917781,
-    "longitude": 90.22294866
+    "longitude": 90.22294866,
+    "coordinate_precision": null
   },
   {
     "id": 13,
@@ -127,7 +139,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 22.82043518,
-    "longitude": 90.53092426
+    "longitude": 90.53092426,
+    "coordinate_precision": null
   },
   {
     "id": 14,
@@ -137,7 +150,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 22.91910893,
-    "longitude": 90.40723229
+    "longitude": 90.40723229,
+    "coordinate_precision": null
   },
   {
     "id": 15,
@@ -147,7 +161,8 @@
     "formed_year": null,
     "bbs_code": "89",
     "latitude": 22.82154739,
-    "longitude": 90.24568197
+    "longitude": 90.24568197,
+    "coordinate_precision": null
   },
   {
     "id": 16,
@@ -157,7 +172,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 22.6849328,
-    "longitude": 90.64458445
+    "longitude": 90.64458445,
+    "coordinate_precision": null
   },
   {
     "id": 17,
@@ -167,7 +183,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.49650145,
-    "longitude": 90.71473898
+    "longitude": 90.71473898,
+    "coordinate_precision": null
   },
   {
     "id": 18,
@@ -177,7 +194,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.19295133,
-    "longitude": 90.76295173
+    "longitude": 90.76295173,
+    "coordinate_precision": null
   },
   {
     "id": 19,
@@ -187,7 +205,8 @@
     "formed_year": 1998,
     "bbs_code": "67",
     "latitude": 22.60082752,
-    "longitude": 90.74664221
+    "longitude": 90.74664221,
+    "coordinate_precision": null
   },
   {
     "id": 20,
@@ -197,7 +216,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 22.33930715,
-    "longitude": 90.73412257
+    "longitude": 90.73412257,
+    "coordinate_precision": null
   },
   {
     "id": 23,
@@ -207,7 +227,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 24.68378812,
-    "longitude": 89.5438911
+    "longitude": 89.5438911,
+    "coordinate_precision": null
   },
   {
     "id": 24,
@@ -217,7 +238,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 24.87300031,
-    "longitude": 89.17464849
+    "longitude": 89.17464849,
+    "coordinate_precision": null
   },
   {
     "id": 25,
@@ -227,7 +249,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 24.87724769,
-    "longitude": 89.45107339
+    "longitude": 89.45107339,
+    "coordinate_precision": null
   },
   {
     "id": 26,
@@ -237,7 +260,8 @@
     "formed_year": null,
     "bbs_code": "42",
     "latitude": 24.83109737,
-    "longitude": 89.26740144
+    "longitude": 89.26740144,
+    "coordinate_precision": null
   },
   {
     "id": 27,
@@ -247,7 +271,8 @@
     "formed_year": null,
     "bbs_code": "45",
     "latitude": 24.64402205,
-    "longitude": 89.24630706
+    "longitude": 89.24630706,
+    "coordinate_precision": null
   },
   {
     "id": 28,
@@ -257,7 +282,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.80467463,
-    "longitude": 88.98678081
+    "longitude": 88.98678081,
+    "coordinate_precision": null
   },
   {
     "id": 29,
@@ -267,7 +293,8 @@
     "formed_year": null,
     "bbs_code": "65",
     "latitude": 24.88882082,
-    "longitude": 89.57165951
+    "longitude": 89.57165951,
+    "coordinate_precision": null
   },
   {
     "id": 30,
@@ -277,7 +304,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.67389402,
-    "longitude": 89.41591399
+    "longitude": 89.41591399,
+    "coordinate_precision": null
   },
   {
     "id": 31,
@@ -287,7 +315,8 @@
     "formed_year": null,
     "bbs_code": "82",
     "latitude": 25.00085847,
-    "longitude": 89.32272438
+    "longitude": 89.32272438,
+    "coordinate_precision": null
   },
   {
     "id": 32,
@@ -297,7 +326,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 25.04387659,
-    "longitude": 89.49376584
+    "longitude": 89.49376584,
+    "coordinate_precision": null
   },
   {
     "id": 33,
@@ -307,7 +337,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 24.82963408,
-    "longitude": 89.17804914
+    "longitude": 89.17804914,
+    "coordinate_precision": null
   },
   {
     "id": 34,
@@ -317,7 +348,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 23.86855067,
-    "longitude": 91.2087076
+    "longitude": 91.2087076,
+    "coordinate_precision": null
   },
   {
     "id": 35,
@@ -327,7 +359,8 @@
     "formed_year": null,
     "bbs_code": "15",
     "latitude": 23.77181111,
-    "longitude": 90.79872185
+    "longitude": 90.79872185,
+    "coordinate_precision": null
   },
   {
     "id": 36,
@@ -337,7 +370,8 @@
     "formed_year": 1868,
     "bbs_code": "66",
     "latitude": 23.97002917,
-    "longitude": 91.10470381
+    "longitude": 91.10470381,
+    "coordinate_precision": null
   },
   {
     "id": 37,
@@ -347,7 +381,8 @@
     "formed_year": null,
     "bbs_code": "76",
     "latitude": 23.74934018,
-    "longitude": 91.14348809
+    "longitude": 91.14348809,
+    "coordinate_precision": null
   },
   {
     "id": 38,
@@ -357,7 +392,8 @@
     "formed_year": null,
     "bbs_code": "88",
     "latitude": 23.87604397,
-    "longitude": 90.96955412
+    "longitude": 90.96955412,
+    "coordinate_precision": null
   },
   {
     "id": 39,
@@ -367,7 +403,8 @@
     "formed_year": null,
     "bbs_code": "14",
     "latitude": 23.22847143,
-    "longitude": 90.65988681
+    "longitude": 90.65988681,
+    "coordinate_precision": null
   },
   {
     "id": 40,
@@ -377,7 +414,8 @@
     "formed_year": null,
     "bbs_code": "28",
     "latitude": 23.44305881,
-    "longitude": 90.62362401
+    "longitude": 90.62362401,
+    "coordinate_precision": null
   },
   {
     "id": 41,
@@ -387,7 +425,8 @@
     "formed_year": null,
     "bbs_code": "35",
     "latitude": 23.13699914,
-    "longitude": 90.74821503
+    "longitude": 90.74821503,
+    "coordinate_precision": null
   },
   {
     "id": 42,
@@ -397,7 +436,8 @@
     "formed_year": null,
     "bbs_code": "42",
     "latitude": 23.24866094,
-    "longitude": 90.84783799
+    "longitude": 90.84783799,
+    "coordinate_precision": null
   },
   {
     "id": 43,
@@ -407,7 +447,8 @@
     "formed_year": null,
     "bbs_code": "57",
     "latitude": 23.34135677,
-    "longitude": 90.89277295
+    "longitude": 90.89277295,
+    "coordinate_precision": null
   },
   {
     "id": 44,
@@ -417,7 +458,8 @@
     "formed_year": null,
     "bbs_code": "71",
     "latitude": 23.3392804,
-    "longitude": 90.7035502
+    "longitude": 90.7035502,
+    "coordinate_precision": null
   },
   {
     "id": 45,
@@ -427,7 +469,8 @@
     "formed_year": null,
     "bbs_code": "85",
     "latitude": 23.23351475,
-    "longitude": 90.95138926
+    "longitude": 90.95138926,
+    "coordinate_precision": null
   },
   {
     "id": 46,
@@ -437,7 +480,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 24.58780745,
-    "longitude": 88.27412329
+    "longitude": 88.27412329,
+    "coordinate_precision": null
   },
   {
     "id": 47,
@@ -447,7 +491,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 24.72833939,
-    "longitude": 88.41510156
+    "longitude": 88.41510156,
+    "coordinate_precision": null
   },
   {
     "id": 48,
@@ -457,7 +502,8 @@
     "formed_year": null,
     "bbs_code": "44",
     "latitude": 24.81561032,
-    "longitude": 88.32422425
+    "longitude": 88.32422425,
+    "coordinate_precision": null
   },
   {
     "id": 49,
@@ -467,7 +513,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 24.67509932,
-    "longitude": 88.16567462
+    "longitude": 88.16567462,
+    "coordinate_precision": null
   },
   {
     "id": 50,
@@ -477,7 +524,8 @@
     "formed_year": null,
     "bbs_code": "05",
     "latitude": 22.00612636,
-    "longitude": 91.9534489
+    "longitude": 91.9534489,
+    "coordinate_precision": null
   },
   {
     "id": 51,
@@ -487,7 +535,8 @@
     "formed_year": null,
     "bbs_code": "08",
     "latitude": 22.89417951,
-    "longitude": 91.52957868
+    "longitude": 91.52957868,
+    "coordinate_precision": null
   },
   {
     "id": 52,
@@ -497,7 +546,8 @@
     "formed_year": null,
     "bbs_code": "10",
     "latitude": 22.37988179,
-    "longitude": 91.90861799
+    "longitude": 91.90861799,
+    "coordinate_precision": null
   },
   {
     "id": 53,
@@ -507,7 +557,8 @@
     "formed_year": 2002,
     "bbs_code": "12",
     "latitude": 22.20834267,
-    "longitude": 92.01261169
+    "longitude": 92.01261169,
+    "coordinate_precision": null
   },
   {
     "id": 54,
@@ -517,7 +568,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 22.68411273,
-    "longitude": 91.80450885
+    "longitude": 91.80450885,
+    "coordinate_precision": null
   },
   {
     "id": 55,
@@ -527,7 +579,8 @@
     "formed_year": null,
     "bbs_code": "23",
     "latitude": 22.50105162,
-    "longitude": 91.80330039
+    "longitude": 91.80330039,
+    "coordinate_precision": null
   },
   {
     "id": 56,
@@ -537,7 +590,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 22.75778168,
-    "longitude": 91.54515117
+    "longitude": 91.54515117,
+    "coordinate_precision": null
   },
   {
     "id": 57,
@@ -547,7 +601,8 @@
     "formed_year": null,
     "bbs_code": "28",
     "latitude": 22.64594544,
-    "longitude": 91.7967329
+    "longitude": 91.7967329,
+    "coordinate_precision": null
   },
   {
     "id": 58,
@@ -557,7 +612,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.29812034,
-    "longitude": 91.97584285
+    "longitude": 91.97584285,
+    "coordinate_precision": null
   },
   {
     "id": 59,
@@ -567,7 +623,8 @@
     "formed_year": null,
     "bbs_code": "41",
     "latitude": 22.46514079,
-    "longitude": 92.05535082
+    "longitude": 92.05535082,
+    "coordinate_precision": null
   },
   {
     "id": 60,
@@ -577,7 +634,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.5337629,
-    "longitude": 91.91192001
+    "longitude": 91.91192001,
+    "coordinate_precision": null
   },
   {
     "id": 61,
@@ -587,7 +645,8 @@
     "formed_year": null,
     "bbs_code": "67",
     "latitude": 22.49911478,
-    "longitude": 91.45194673
+    "longitude": 91.45194673,
+    "coordinate_precision": null
   },
   {
     "id": 62,
@@ -597,7 +656,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.06940128,
-    "longitude": 92.05601873
+    "longitude": 92.05601873,
+    "coordinate_precision": null
   },
   {
     "id": 63,
@@ -607,7 +667,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 22.62501276,
-    "longitude": 91.65635705
+    "longitude": 91.65635705,
+    "coordinate_precision": null
   },
   {
     "id": 64,
@@ -617,7 +678,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 23.75582609,
-    "longitude": 88.9401531
+    "longitude": 88.9401531,
+    "coordinate_precision": null
   },
   {
     "id": 65,
@@ -627,7 +689,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 23.63900031,
-    "longitude": 88.84512473
+    "longitude": 88.84512473,
+    "coordinate_precision": null
   },
   {
     "id": 66,
@@ -637,7 +700,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 23.52795359,
-    "longitude": 88.79652317
+    "longitude": 88.79652317,
+    "coordinate_precision": null
   },
   {
     "id": 67,
@@ -647,7 +711,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 23.42144725,
-    "longitude": 88.8196668
+    "longitude": 88.8196668,
+    "coordinate_precision": null
   },
   {
     "id": 68,
@@ -657,7 +722,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 23.37480006,
-    "longitude": 91.0524955
+    "longitude": 91.0524955,
+    "coordinate_precision": null
   },
   {
     "id": 69,
@@ -667,7 +733,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.47833212,
-    "longitude": 91.00940575
+    "longitude": 91.00940575,
+    "coordinate_precision": null
   },
   {
     "id": 70,
@@ -677,7 +744,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 23.22837583,
-    "longitude": 91.31144254
+    "longitude": 91.31144254,
+    "coordinate_precision": null
   },
   {
     "id": 71,
@@ -687,7 +755,8 @@
     "formed_year": null,
     "bbs_code": "67",
     "latitude": 23.53217975,
-    "longitude": 90.72744765
+    "longitude": 90.72744765,
+    "coordinate_precision": null
   },
   {
     "id": 72,
@@ -697,7 +766,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 23.60866127,
-    "longitude": 90.98336402
+    "longitude": 90.98336402,
+    "coordinate_precision": null
   },
   {
     "id": 73,
@@ -707,7 +777,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 23.67999427,
-    "longitude": 90.77387801
+    "longitude": 90.77387801,
+    "coordinate_precision": null
   },
   {
     "id": 74,
@@ -717,7 +788,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 23.24162597,
-    "longitude": 91.12604629
+    "longitude": 91.12604629,
+    "coordinate_precision": null
   },
   {
     "id": 75,
@@ -727,7 +799,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 23.16562105,
-    "longitude": 91.19906842
+    "longitude": 91.19906842,
+    "coordinate_precision": null
   },
   {
     "id": 76,
@@ -737,7 +810,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 21.7558542,
-    "longitude": 92.0728545
+    "longitude": 92.0728545,
+    "coordinate_precision": null
   },
   {
     "id": 77,
@@ -747,7 +821,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 21.43957486,
-    "longitude": 91.98315639
+    "longitude": 91.98315639,
+    "coordinate_precision": null
   },
   {
     "id": 78,
@@ -757,7 +832,8 @@
     "formed_year": null,
     "bbs_code": "77",
     "latitude": 21.52093288,
-    "longitude": 91.96203195
+    "longitude": 91.96203195,
+    "coordinate_precision": null
   },
   {
     "id": 79,
@@ -767,7 +843,8 @@
     "formed_year": null,
     "bbs_code": "88",
     "latitude": 20.86588695,
-    "longitude": 92.29990724
+    "longitude": 92.29990724,
+    "coordinate_precision": null
   },
   {
     "id": 80,
@@ -777,7 +854,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 23.91605157,
-    "longitude": 90.21555462
+    "longitude": 90.21555462,
+    "coordinate_precision": null
   },
   {
     "id": 81,
@@ -787,7 +865,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 23.6185766,
-    "longitude": 90.13053484
+    "longitude": 90.13053484,
+    "coordinate_precision": null
   },
   {
     "id": 82,
@@ -797,7 +876,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 23.84541059,
-    "longitude": 90.25531042
+    "longitude": 90.25531042,
+    "coordinate_precision": null
   },
   {
     "id": 83,
@@ -807,7 +887,8 @@
     "formed_year": null,
     "bbs_code": "12",
     "latitude": 25.38397864,
-    "longitude": 88.99246535
+    "longitude": 88.99246535,
+    "coordinate_precision": null
   },
   {
     "id": 84,
@@ -817,7 +898,8 @@
     "formed_year": null,
     "bbs_code": "18",
     "latitude": 25.85811698,
-    "longitude": 88.65355045
+    "longitude": 88.65355045,
+    "coordinate_precision": null
   },
   {
     "id": 85,
@@ -827,7 +909,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 25.63559991,
-    "longitude": 88.54687917
+    "longitude": 88.54687917,
+    "coordinate_precision": null
   },
   {
     "id": 86,
@@ -837,7 +920,8 @@
     "formed_year": 1869,
     "bbs_code": "28",
     "latitude": 25.62771254,
-    "longitude": 88.63910586
+    "longitude": 88.63910586,
+    "coordinate_precision": null
   },
   {
     "id": 87,
@@ -847,7 +931,8 @@
     "formed_year": null,
     "bbs_code": "42",
     "latitude": 25.49378107,
-    "longitude": 88.96144122
+    "longitude": 88.96144122,
+    "coordinate_precision": null
   },
   {
     "id": 88,
@@ -857,7 +942,8 @@
     "formed_year": null,
     "bbs_code": "53",
     "latitude": 25.24576041,
-    "longitude": 89.27064799
+    "longitude": 89.27064799,
+    "coordinate_precision": null
   },
   {
     "id": 89,
@@ -867,7 +953,8 @@
     "formed_year": null,
     "bbs_code": "57",
     "latitude": 25.27910948,
-    "longitude": 89.03175131
+    "longitude": 89.03175131,
+    "coordinate_precision": null
   },
   {
     "id": 90,
@@ -877,7 +964,8 @@
     "formed_year": null,
     "bbs_code": "71",
     "latitude": 25.65773155,
-    "longitude": 88.91412127
+    "longitude": 88.91412127,
+    "coordinate_precision": null
   },
   {
     "id": 91,
@@ -887,7 +975,8 @@
     "formed_year": null,
     "bbs_code": "85",
     "latitude": 25.79964733,
-    "longitude": 88.46000593
+    "longitude": 88.46000593,
+    "coordinate_precision": null
   },
   {
     "id": 92,
@@ -897,7 +986,8 @@
     "formed_year": null,
     "bbs_code": "10",
     "latitude": 23.28930207,
-    "longitude": 89.70169248
+    "longitude": 89.70169248,
+    "coordinate_precision": null
   },
   {
     "id": 93,
@@ -907,7 +997,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 23.38842381,
-    "longitude": 89.97753457
+    "longitude": 89.97753457,
+    "coordinate_precision": null
   },
   {
     "id": 94,
@@ -917,7 +1008,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 23.38831088,
-    "longitude": 89.68738743
+    "longitude": 89.68738743,
+    "coordinate_precision": null
   },
   {
     "id": 95,
@@ -927,7 +1019,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 23.59080073,
-    "longitude": 89.82979791
+    "longitude": 89.82979791,
+    "coordinate_precision": null
   },
   {
     "id": 96,
@@ -937,7 +1030,8 @@
     "formed_year": null,
     "bbs_code": "99",
     "latitude": 23.54472034,
-    "longitude": 89.63015199
+    "longitude": 89.63015199,
+    "coordinate_precision": null
   },
   {
     "id": 97,
@@ -947,7 +1041,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 23.41594345,
-    "longitude": 89.89267183
+    "longitude": 89.89267183,
+    "coordinate_precision": null
   },
   {
     "id": 98,
@@ -957,7 +1052,8 @@
     "formed_year": null,
     "bbs_code": "15",
     "latitude": 23.04533237,
-    "longitude": 91.50630022
+    "longitude": 91.50630022,
+    "coordinate_precision": null
   },
   {
     "id": 99,
@@ -967,7 +1063,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 22.94195162,
-    "longitude": 91.30918331
+    "longitude": 91.30918331,
+    "coordinate_precision": null
   },
   {
     "id": 100,
@@ -977,7 +1074,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.01134605,
-    "longitude": 91.39509323
+    "longitude": 91.39509323,
+    "coordinate_precision": null
   },
   {
     "id": 101,
@@ -987,7 +1085,8 @@
     "formed_year": null,
     "bbs_code": "65",
     "latitude": 23.2112165,
-    "longitude": 91.45407689
+    "longitude": 91.45407689,
+    "coordinate_precision": null
   },
   {
     "id": 102,
@@ -997,7 +1096,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 22.85208432,
-    "longitude": 91.39202912
+    "longitude": 91.39202912,
+    "coordinate_precision": null
   },
   {
     "id": 103,
@@ -1007,7 +1107,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 25.32706171,
-    "longitude": 89.54509626
+    "longitude": 89.54509626,
+    "coordinate_precision": null
   },
   {
     "id": 104,
@@ -1017,7 +1118,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.13553266,
-    "longitude": 89.38510195
+    "longitude": 89.38510195,
+    "coordinate_precision": null
   },
   {
     "id": 105,
@@ -1027,7 +1129,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 25.27961632,
-    "longitude": 89.34905846
+    "longitude": 89.34905846,
+    "coordinate_precision": null
   },
   {
     "id": 106,
@@ -1037,7 +1140,8 @@
     "formed_year": null,
     "bbs_code": "77",
     "latitude": 25.56416612,
-    "longitude": 89.52274935
+    "longitude": 89.52274935,
+    "coordinate_precision": null
   },
   {
     "id": 107,
@@ -1047,7 +1151,8 @@
     "formed_year": null,
     "bbs_code": "44",
     "latitude": 24.04414155,
-    "longitude": 90.25268219
+    "longitude": 90.25268219,
+    "coordinate_precision": null
   },
   {
     "id": 108,
@@ -1057,7 +1162,8 @@
     "formed_year": null,
     "bbs_code": "49",
     "latitude": 23.93433638,
-    "longitude": 90.5838248
+    "longitude": 90.5838248,
+    "coordinate_precision": null
   },
   {
     "id": 109,
@@ -1067,7 +1173,8 @@
     "formed_year": null,
     "bbs_code": "55",
     "latitude": 24.19881796,
-    "longitude": 90.44420059
+    "longitude": 90.44420059,
+    "coordinate_precision": null
   },
   {
     "id": 110,
@@ -1077,7 +1184,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 23.00294686,
-    "longitude": 89.83023838
+    "longitude": 89.83023838,
+    "coordinate_precision": null
   },
   {
     "id": 111,
@@ -1087,7 +1195,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.98780712,
-    "longitude": 90.00367977
+    "longitude": 90.00367977,
+    "coordinate_precision": null
   },
   {
     "id": 112,
@@ -1097,7 +1206,8 @@
     "formed_year": null,
     "bbs_code": "65",
     "latitude": 23.31411594,
-    "longitude": 89.87389469
+    "longitude": 89.87389469,
+    "coordinate_precision": null
   },
   {
     "id": 113,
@@ -1107,7 +1217,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.89967006,
-    "longitude": 89.89495705
+    "longitude": 89.89495705,
+    "coordinate_precision": null
   },
   {
     "id": 114,
@@ -1116,8 +1227,9 @@
     "name_en": "Ajmiriganj Paurashava",
     "formed_year": null,
     "bbs_code": "12",
-    "latitude": null,
-    "longitude": null
+    "latitude": 24.5467,
+    "longitude": 91.25,
+    "coordinate_precision": "upazila_centroid"
   },
   {
     "id": 115,
@@ -1127,7 +1239,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 24.19988335,
-    "longitude": 91.51681152
+    "longitude": 91.51681152,
+    "coordinate_precision": null
   },
   {
     "id": 116,
@@ -1137,7 +1250,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 24.38066908,
-    "longitude": 91.41496703
+    "longitude": 91.41496703,
+    "coordinate_precision": null
   },
   {
     "id": 117,
@@ -1147,7 +1261,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 24.10193283,
-    "longitude": 91.29533939
+    "longitude": 91.29533939,
+    "coordinate_precision": null
   },
   {
     "id": 118,
@@ -1157,7 +1272,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 24.56728785,
-    "longitude": 91.51573553
+    "longitude": 91.51573553,
+    "coordinate_precision": null
   },
   {
     "id": 119,
@@ -1166,8 +1282,9 @@
     "name_en": "Shayestaganj Paurashava",
     "formed_year": null,
     "bbs_code": "80",
-    "latitude": null,
-    "longitude": null
+    "latitude": 24.2733,
+    "longitude": 91.4464,
+    "coordinate_precision": "upazila_centroid"
   },
   {
     "id": 120,
@@ -1177,7 +1294,8 @@
     "formed_year": null,
     "bbs_code": "11",
     "latitude": 25.18942236,
-    "longitude": 89.86875177
+    "longitude": 89.86875177,
+    "coordinate_precision": null
   },
   {
     "id": 121,
@@ -1187,7 +1305,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 25.15958254,
-    "longitude": 89.76021617
+    "longitude": 89.76021617,
+    "coordinate_precision": null
   },
   {
     "id": 122,
@@ -1197,7 +1316,8 @@
     "formed_year": null,
     "bbs_code": "26",
     "latitude": 24.91932088,
-    "longitude": 89.82347955
+    "longitude": 89.82347955,
+    "coordinate_precision": null
   },
   {
     "id": 123,
@@ -1207,7 +1327,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.08749016,
-    "longitude": 89.78442827
+    "longitude": 89.78442827,
+    "coordinate_precision": null
   },
   {
     "id": 124,
@@ -1217,7 +1338,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.91864036,
-    "longitude": 89.9445615
+    "longitude": 89.9445615,
+    "coordinate_precision": null
   },
   {
     "id": 125,
@@ -1227,7 +1349,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 24.90414842,
-    "longitude": 89.71619807
+    "longitude": 89.71619807,
+    "coordinate_precision": null
   },
   {
     "id": 126,
@@ -1237,7 +1360,8 @@
     "formed_year": null,
     "bbs_code": "67",
     "latitude": 24.97950383,
-    "longitude": 89.83188994
+    "longitude": 89.83188994,
+    "coordinate_precision": null
   },
   {
     "id": 127,
@@ -1247,7 +1371,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 24.76496149,
-    "longitude": 89.84655069
+    "longitude": 89.84655069,
+    "coordinate_precision": null
   },
   {
     "id": 128,
@@ -1257,7 +1382,8 @@
     "formed_year": null,
     "bbs_code": "05",
     "latitude": 23.22040301,
-    "longitude": 89.34829679
+    "longitude": 89.34829679,
+    "coordinate_precision": null
   },
   {
     "id": 129,
@@ -1267,7 +1393,8 @@
     "formed_year": null,
     "bbs_code": "08",
     "latitude": 23.04527926,
-    "longitude": 88.90407094
+    "longitude": 88.90407094,
+    "coordinate_precision": null
   },
   {
     "id": 130,
@@ -1277,7 +1404,8 @@
     "formed_year": null,
     "bbs_code": "13",
     "latitude": 23.26190845,
-    "longitude": 89.02010712
+    "longitude": 89.02010712,
+    "coordinate_precision": null
   },
   {
     "id": 131,
@@ -1287,7 +1415,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 23.16493788,
-    "longitude": 89.21106771
+    "longitude": 89.21106771,
+    "coordinate_precision": null
   },
   {
     "id": 132,
@@ -1297,7 +1426,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.10285144,
-    "longitude": 89.09926243
+    "longitude": 89.09926243,
+    "coordinate_precision": null
   },
   {
     "id": 133,
@@ -1307,7 +1437,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 22.90776623,
-    "longitude": 89.22048802
+    "longitude": 89.22048802,
+    "coordinate_precision": null
   },
   {
     "id": 134,
@@ -1317,7 +1448,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.02081881,
-    "longitude": 89.23323054
+    "longitude": 89.23323054,
+    "coordinate_precision": null
   },
   {
     "id": 135,
@@ -1327,7 +1459,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 23.02586994,
-    "longitude": 89.39378389
+    "longitude": 89.39378389,
+    "coordinate_precision": null
   },
   {
     "id": 136,
@@ -1337,7 +1470,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.64297293,
-    "longitude": 90.19550916
+    "longitude": 90.19550916,
+    "coordinate_precision": null
   },
   {
     "id": 137,
@@ -1347,7 +1481,8 @@
     "formed_year": 1865,
     "bbs_code": "66",
     "latitude": 22.63644222,
-    "longitude": 90.28649159
+    "longitude": 90.28649159,
+    "coordinate_precision": null
   },
   {
     "id": 138,
@@ -1356,8 +1491,9 @@
     "name_en": "Harinakundu Paurashava",
     "formed_year": null,
     "bbs_code": "12",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.64013082,
+    "longitude": 89.08531659,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 139,
@@ -1366,8 +1502,9 @@
     "name_en": "Jhenaidah Paurashava",
     "formed_year": null,
     "bbs_code": "16",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.51729389,
+    "longitude": 89.15812974,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 140,
@@ -1376,8 +1513,9 @@
     "name_en": "Kaliganj Paurashava",
     "formed_year": null,
     "bbs_code": "32",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.37241465,
+    "longitude": 89.15715265,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 141,
@@ -1386,8 +1524,9 @@
     "name_en": "Kotchandpur Paurashava",
     "formed_year": null,
     "bbs_code": "50",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.44874739,
+    "longitude": 88.99972763,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 142,
@@ -1396,8 +1535,9 @@
     "name_en": "Maheshpur Paurashava",
     "formed_year": null,
     "bbs_code": "66",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.31230269,
+    "longitude": 88.8490757,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 143,
@@ -1406,8 +1546,9 @@
     "name_en": "Shailkupa Paurashava",
     "formed_year": null,
     "bbs_code": "83",
-    "latitude": null,
-    "longitude": null
+    "latitude": 23.66412617,
+    "longitude": 89.24506824,
+    "coordinate_precision": "municipality_area_mean_centroid"
   },
   {
     "id": 144,
@@ -1417,7 +1558,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.9658215,
-    "longitude": 89.02794305
+    "longitude": 89.02794305,
+    "coordinate_precision": null
   },
   {
     "id": 145,
@@ -1427,7 +1569,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 25.10124059,
-    "longitude": 89.02693382
+    "longitude": 89.02693382,
+    "coordinate_precision": null
   },
   {
     "id": 146,
@@ -1437,7 +1580,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 25.06084917,
-    "longitude": 89.1730662
+    "longitude": 89.1730662,
+    "coordinate_precision": null
   },
   {
     "id": 147,
@@ -1447,7 +1591,8 @@
     "formed_year": null,
     "bbs_code": "67",
     "latitude": 25.04419882,
-    "longitude": 89.11539779
+    "longitude": 89.11539779,
+    "coordinate_precision": null
   },
   {
     "id": 148,
@@ -1457,7 +1602,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 25.18729064,
-    "longitude": 89.02164517
+    "longitude": 89.02164517,
+    "coordinate_precision": null
   },
   {
     "id": 149,
@@ -1467,7 +1613,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.10831644,
-    "longitude": 91.98494506
+    "longitude": 91.98494506,
+    "coordinate_precision": null
   },
   {
     "id": 150,
@@ -1477,7 +1624,8 @@
     "formed_year": null,
     "bbs_code": "62",
     "latitude": 23.04968697,
-    "longitude": 91.87408606
+    "longitude": 91.87408606,
+    "coordinate_precision": null
   },
   {
     "id": 151,
@@ -1487,7 +1635,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.99154711,
-    "longitude": 91.73907272
+    "longitude": 91.73907272,
+    "coordinate_precision": null
   },
   {
     "id": 152,
@@ -1497,7 +1646,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 22.60440398,
-    "longitude": 89.5095858
+    "longitude": 89.5095858,
+    "coordinate_precision": null
   },
   {
     "id": 153,
@@ -1507,7 +1657,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 22.59645187,
-    "longitude": 89.31062936
+    "longitude": 89.31062936,
+    "coordinate_precision": null
   },
   {
     "id": 154,
@@ -1517,7 +1668,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.21075568,
-    "longitude": 90.94212336
+    "longitude": 90.94212336,
+    "coordinate_precision": null
   },
   {
     "id": 155,
@@ -1527,7 +1679,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.05662242,
-    "longitude": 90.98465424
+    "longitude": 90.98465424,
+    "coordinate_precision": null
   },
   {
     "id": 156,
@@ -1537,7 +1690,8 @@
     "formed_year": null,
     "bbs_code": "62",
     "latitude": 24.42156163,
-    "longitude": 90.66025582
+    "longitude": 90.66025582,
+    "coordinate_precision": null
   },
   {
     "id": 157,
@@ -1547,7 +1701,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 24.46452779,
-    "longitude": 90.87121623
+    "longitude": 90.87121623,
+    "coordinate_precision": null
   },
   {
     "id": 158,
@@ -1557,7 +1712,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 24.25610534,
-    "longitude": 90.81083304
+    "longitude": 90.81083304,
+    "coordinate_precision": null
   },
   {
     "id": 159,
@@ -1567,7 +1723,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.43673959,
-    "longitude": 90.78305493
+    "longitude": 90.78305493,
+    "coordinate_precision": null
   },
   {
     "id": 160,
@@ -1577,7 +1734,8 @@
     "formed_year": null,
     "bbs_code": "88",
     "latitude": 24.15071979,
-    "longitude": 90.92042902
+    "longitude": 90.92042902,
+    "coordinate_precision": null
   },
   {
     "id": 161,
@@ -1587,7 +1745,8 @@
     "formed_year": null,
     "bbs_code": "92",
     "latitude": 24.32229212,
-    "longitude": 90.6796722
+    "longitude": 90.6796722,
+    "coordinate_precision": null
   },
   {
     "id": 162,
@@ -1597,7 +1756,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.81021832,
-    "longitude": 89.64517
+    "longitude": 89.64517,
+    "coordinate_precision": null
   },
   {
     "id": 163,
@@ -1607,7 +1767,8 @@
     "formed_year": null,
     "bbs_code": "55",
     "latitude": 25.96407136,
-    "longitude": 89.69095156
+    "longitude": 89.69095156,
+    "coordinate_precision": null
   },
   {
     "id": 164,
@@ -1617,7 +1778,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 25.66787525,
-    "longitude": 89.60616804
+    "longitude": 89.60616804,
+    "coordinate_precision": null
   },
   {
     "id": 165,
@@ -1627,7 +1789,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 24.02164292,
-    "longitude": 88.99201962
+    "longitude": 88.99201962,
+    "coordinate_precision": null
   },
   {
     "id": 166,
@@ -1637,7 +1800,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 23.80637339,
-    "longitude": 89.28712852
+    "longitude": 89.28712852,
+    "coordinate_precision": null
   },
   {
     "id": 167,
@@ -1647,7 +1811,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 23.85728947,
-    "longitude": 89.24114641
+    "longitude": 89.24114641,
+    "coordinate_precision": null
   },
   {
     "id": 168,
@@ -1657,7 +1822,8 @@
     "formed_year": 1869,
     "bbs_code": "60",
     "latitude": 23.9016329,
-    "longitude": 89.1233586
+    "longitude": 89.1233586,
+    "coordinate_precision": null
   },
   {
     "id": 169,
@@ -1667,7 +1833,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 23.9363222,
-    "longitude": 89.00209265
+    "longitude": 89.00209265,
+    "coordinate_precision": null
   },
   {
     "id": 170,
@@ -1677,7 +1844,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 22.9422017,
-    "longitude": 90.83333081
+    "longitude": 90.83333081,
+    "coordinate_precision": null
   },
   {
     "id": 171,
@@ -1687,7 +1855,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.03778763,
-    "longitude": 90.76653397
+    "longitude": 90.76653397,
+    "coordinate_precision": null
   },
   {
     "id": 172,
@@ -1697,7 +1866,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 23.09608612,
-    "longitude": 90.8582328
+    "longitude": 90.8582328,
+    "coordinate_precision": null
   },
   {
     "id": 173,
@@ -1707,7 +1877,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 22.66851179,
-    "longitude": 90.91892261
+    "longitude": 90.91892261,
+    "coordinate_precision": null
   },
   {
     "id": 174,
@@ -1717,7 +1888,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.91686454,
-    "longitude": 89.44637461
+    "longitude": 89.44637461,
+    "coordinate_precision": null
   },
   {
     "id": 175,
@@ -1727,7 +1899,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 26.34391895,
-    "longitude": 89.01819105
+    "longitude": 89.01819105,
+    "coordinate_precision": null
   },
   {
     "id": 176,
@@ -1737,7 +1910,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 23.07685172,
-    "longitude": 90.2363992
+    "longitude": 90.2363992,
+    "coordinate_precision": null
   },
   {
     "id": 177,
@@ -1747,7 +1921,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.16844024,
-    "longitude": 90.19511575
+    "longitude": 90.19511575,
+    "coordinate_precision": null
   },
   {
     "id": 178,
@@ -1757,7 +1932,8 @@
     "formed_year": null,
     "bbs_code": "68",
     "latitude": 23.20907866,
-    "longitude": 90.04162767
+    "longitude": 90.04162767,
+    "coordinate_precision": null
   },
   {
     "id": 179,
@@ -1767,7 +1943,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 23.34989968,
-    "longitude": 90.15950498
+    "longitude": 90.15950498,
+    "coordinate_precision": null
   },
   {
     "id": 180,
@@ -1777,7 +1954,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.48524002,
-    "longitude": 89.41379344
+    "longitude": 89.41379344,
+    "coordinate_precision": null
   },
   {
     "id": 181,
@@ -1787,7 +1965,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.85777623,
-    "longitude": 90.01013515
+    "longitude": 90.01013515,
+    "coordinate_precision": null
   },
   {
     "id": 182,
@@ -1797,7 +1976,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 23.81501125,
-    "longitude": 90.13976096
+    "longitude": 90.13976096,
+    "coordinate_precision": null
   },
   {
     "id": 183,
@@ -1807,7 +1987,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 23.81816063,
-    "longitude": 88.74641158
+    "longitude": 88.74641158,
+    "coordinate_precision": null
   },
   {
     "id": 184,
@@ -1817,7 +1998,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.77532843,
-    "longitude": 88.63335248
+    "longitude": 88.63335248,
+    "coordinate_precision": null
   },
   {
     "id": 185,
@@ -1827,7 +2009,8 @@
     "formed_year": null,
     "bbs_code": "13",
     "latitude": 24.70202728,
-    "longitude": 92.18552225
+    "longitude": 92.18552225,
+    "coordinate_precision": null
   },
   {
     "id": 186,
@@ -1837,7 +2020,8 @@
     "formed_year": null,
     "bbs_code": "15",
     "latitude": 24.35143407,
-    "longitude": 91.85213354
+    "longitude": 91.85213354,
+    "coordinate_precision": null
   },
   {
     "id": 187,
@@ -1847,7 +2031,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.52024763,
-    "longitude": 92.03389455
+    "longitude": 92.03389455,
+    "coordinate_precision": null
   },
   {
     "id": 188,
@@ -1857,7 +2042,8 @@
     "formed_year": 1887,
     "bbs_code": "50",
     "latitude": 24.48421777,
-    "longitude": 91.76983456
+    "longitude": 91.76983456,
+    "coordinate_precision": null
   },
   {
     "id": 189,
@@ -1867,7 +2053,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.30660839,
-    "longitude": 91.7352716
+    "longitude": 91.7352716,
+    "coordinate_precision": null
   },
   {
     "id": 190,
@@ -1877,7 +2064,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.56348675,
-    "longitude": 90.4900655
+    "longitude": 90.4900655,
+    "coordinate_precision": null
   },
   {
     "id": 191,
@@ -1887,7 +2075,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.54511086,
-    "longitude": 90.53540801
+    "longitude": 90.53540801,
+    "coordinate_precision": null
   },
   {
     "id": 192,
@@ -1897,7 +2086,8 @@
     "formed_year": null,
     "bbs_code": "11",
     "latitude": 24.39966745,
-    "longitude": 90.38826441
+    "longitude": 90.38826441,
+    "coordinate_precision": null
   },
   {
     "id": 193,
@@ -1907,7 +2097,8 @@
     "formed_year": null,
     "bbs_code": "18",
     "latitude": 24.63497001,
-    "longitude": 90.27140493
+    "longitude": 90.27140493,
+    "coordinate_precision": null
   },
   {
     "id": 194,
@@ -1917,7 +2108,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 24.95672848,
-    "longitude": 90.35472783
+    "longitude": 90.35472783,
+    "coordinate_precision": null
   },
   {
     "id": 195,
@@ -1927,7 +2119,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 24.45757967,
-    "longitude": 90.54785761
+    "longitude": 90.54785761,
+    "coordinate_precision": null
   },
   {
     "id": 196,
@@ -1937,7 +2130,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 24.75860299,
-    "longitude": 90.57071199
+    "longitude": 90.57071199,
+    "coordinate_precision": null
   },
   {
     "id": 197,
@@ -1947,7 +2141,8 @@
     "formed_year": null,
     "bbs_code": "45",
     "latitude": 25.12188754,
-    "longitude": 90.34555715
+    "longitude": 90.34555715,
+    "coordinate_precision": null
   },
   {
     "id": 198,
@@ -1957,7 +2152,8 @@
     "formed_year": null,
     "bbs_code": "44",
     "latitude": 24.69607033,
-    "longitude": 90.60366633
+    "longitude": 90.60366633,
+    "coordinate_precision": null
   },
   {
     "id": 199,
@@ -1967,7 +2163,8 @@
     "formed_year": 1878,
     "bbs_code": "66",
     "latitude": 24.76245374,
-    "longitude": 90.2583066
+    "longitude": 90.2583066,
+    "coordinate_precision": null
   },
   {
     "id": 200,
@@ -1977,7 +2174,8 @@
     "formed_year": null,
     "bbs_code": "77",
     "latitude": 24.57446016,
-    "longitude": 90.68680396
+    "longitude": 90.68680396,
+    "coordinate_precision": null
   },
   {
     "id": 201,
@@ -1987,7 +2185,8 @@
     "formed_year": null,
     "bbs_code": "88",
     "latitude": 24.58109802,
-    "longitude": 90.39172206
+    "longitude": 90.39172206,
+    "coordinate_precision": null
   },
   {
     "id": 202,
@@ -1997,7 +2196,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 25.15096343,
-    "longitude": 88.84824655
+    "longitude": 88.84824655,
+    "coordinate_precision": null
   },
   {
     "id": 203,
@@ -2007,7 +2207,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.81152849,
-    "longitude": 88.93789597
+    "longitude": 88.93789597,
+    "coordinate_precision": null
   },
   {
     "id": 204,
@@ -2017,7 +2218,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 25.04655023,
-    "longitude": 88.75846874
+    "longitude": 88.75846874,
+    "coordinate_precision": null
   },
   {
     "id": 205,
@@ -2027,7 +2229,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.0351227,
-    "longitude": 89.6290496
+    "longitude": 89.6290496,
+    "coordinate_precision": null
   },
   {
     "id": 206,
@@ -2037,7 +2240,8 @@
     "formed_year": null,
     "bbs_code": "44",
     "latitude": 23.1872567,
-    "longitude": 89.647021
+    "longitude": 89.647021,
+    "coordinate_precision": null
   },
   {
     "id": 207,
@@ -2047,7 +2251,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.15898326,
-    "longitude": 89.50557586
+    "longitude": 89.50557586,
+    "coordinate_precision": null
   },
   {
     "id": 208,
@@ -2057,7 +2262,8 @@
     "formed_year": null,
     "bbs_code": "15",
     "latitude": 23.79111618,
-    "longitude": 90.65027775
+    "longitude": 90.65027775,
+    "coordinate_precision": null
   },
   {
     "id": 209,
@@ -2067,7 +2273,8 @@
     "formed_year": null,
     "bbs_code": "35",
     "latitude": 23.80374181,
-    "longitude": 90.70098623
+    "longitude": 90.70098623,
+    "coordinate_precision": null
   },
   {
     "id": 210,
@@ -2077,7 +2284,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.83156372,
-    "longitude": 90.5652142
+    "longitude": 90.5652142,
+    "coordinate_precision": null
   },
   {
     "id": 211,
@@ -2087,7 +2295,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.65489471,
-    "longitude": 90.60416342
+    "longitude": 90.60416342,
+    "coordinate_precision": null
   },
   {
     "id": 212,
@@ -2097,7 +2306,8 @@
     "formed_year": null,
     "bbs_code": "77",
     "latitude": 23.74090269,
-    "longitude": 90.52654909
+    "longitude": 90.52654909,
+    "coordinate_precision": null
   },
   {
     "id": 213,
@@ -2107,7 +2317,8 @@
     "formed_year": null,
     "bbs_code": "15",
     "latitude": 23.95212124,
-    "longitude": 90.63281828
+    "longitude": 90.63281828,
+    "coordinate_precision": null
   },
   {
     "id": 214,
@@ -2117,7 +2328,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 23.85209708,
-    "longitude": 90.67553564
+    "longitude": 90.67553564,
+    "coordinate_precision": null
   },
   {
     "id": 215,
@@ -2127,7 +2339,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 24.14467549,
-    "longitude": 90.70217254
+    "longitude": 90.70217254,
+    "coordinate_precision": null
   },
   {
     "id": 216,
@@ -2137,7 +2350,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.9225778,
-    "longitude": 90.71605879
+    "longitude": 90.71605879,
+    "coordinate_precision": null
   },
   {
     "id": 217,
@@ -2147,7 +2361,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 23.98831778,
-    "longitude": 90.88329694
+    "longitude": 90.88329694,
+    "coordinate_precision": null
   },
   {
     "id": 218,
@@ -2157,7 +2372,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 24.0409464,
-    "longitude": 90.74220133
+    "longitude": 90.74220133,
+    "coordinate_precision": null
   },
   {
     "id": 219,
@@ -2167,7 +2383,8 @@
     "formed_year": null,
     "bbs_code": "21",
     "latitude": 24.30248836,
-    "longitude": 88.96195369
+    "longitude": 88.96195369,
+    "coordinate_precision": null
   },
   {
     "id": 220,
@@ -2177,7 +2394,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.29620707,
-    "longitude": 89.09186409
+    "longitude": 89.09186409,
+    "coordinate_precision": null
   },
   {
     "id": 221,
@@ -2187,7 +2405,8 @@
     "formed_year": null,
     "bbs_code": "31",
     "latitude": 24.31623335,
-    "longitude": 89.15587479
+    "longitude": 89.15587479,
+    "coordinate_precision": null
   },
   {
     "id": 222,
@@ -2197,7 +2416,8 @@
     "formed_year": null,
     "bbs_code": "35",
     "latitude": 24.21227183,
-    "longitude": 89.00548616
+    "longitude": 89.00548616,
+    "coordinate_precision": null
   },
   {
     "id": 223,
@@ -2207,7 +2427,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 24.37088163,
-    "longitude": 89.24408579
+    "longitude": 89.24408579,
+    "coordinate_precision": null
   },
   {
     "id": 224,
@@ -2217,7 +2438,8 @@
     "formed_year": null,
     "bbs_code": "45",
     "latitude": 24.50109666,
-    "longitude": 88.9566445
+    "longitude": 88.9566445,
+    "coordinate_precision": null
   },
   {
     "id": 225,
@@ -2227,7 +2449,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.41509481,
-    "longitude": 88.9873688
+    "longitude": 88.9873688,
+    "coordinate_precision": null
   },
   {
     "id": 226,
@@ -2237,7 +2460,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.50000074,
-    "longitude": 89.14245839
+    "longitude": 89.14245839,
+    "coordinate_precision": null
   },
   {
     "id": 227,
@@ -2247,7 +2471,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 25.12158917,
-    "longitude": 90.67725956
+    "longitude": 90.67725956,
+    "coordinate_precision": null
   },
   {
     "id": 228,
@@ -2257,7 +2482,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 24.66370773,
-    "longitude": 90.83860674
+    "longitude": 90.83860674,
+    "coordinate_precision": null
   },
   {
     "id": 229,
@@ -2267,7 +2493,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.71575466,
-    "longitude": 90.952588
+    "longitude": 90.952588,
+    "coordinate_precision": null
   },
   {
     "id": 230,
@@ -2277,7 +2504,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 24.87027224,
-    "longitude": 90.97998886
+    "longitude": 90.97998886,
+    "coordinate_precision": null
   },
   {
     "id": 231,
@@ -2287,7 +2515,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 24.88205965,
-    "longitude": 90.73055965
+    "longitude": 90.73055965,
+    "coordinate_precision": null
   },
   {
     "id": 232,
@@ -2297,7 +2526,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 26.10233113,
-    "longitude": 88.82630441
+    "longitude": 88.82630441,
+    "coordinate_precision": null
   },
   {
     "id": 233,
@@ -2307,7 +2537,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 26.01631782,
-    "longitude": 89.02031934
+    "longitude": 89.02031934,
+    "coordinate_precision": null
   },
   {
     "id": 234,
@@ -2317,7 +2548,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 25.93277914,
-    "longitude": 88.8416308
+    "longitude": 88.8416308,
+    "coordinate_precision": null
   },
   {
     "id": 235,
@@ -2327,7 +2559,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 25.78139196,
-    "longitude": 88.89471593
+    "longitude": 88.89471593,
+    "coordinate_precision": null
   },
   {
     "id": 236,
@@ -2337,7 +2570,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 22.87426767,
-    "longitude": 91.2783147
+    "longitude": 91.2783147,
+    "coordinate_precision": null
   },
   {
     "id": 237,
@@ -2347,7 +2581,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.05969191,
-    "longitude": 90.97096726
+    "longitude": 90.97096726,
+    "coordinate_precision": null
   },
   {
     "id": 238,
@@ -2357,7 +2592,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.94444817,
-    "longitude": 91.11455932
+    "longitude": 91.11455932,
+    "coordinate_precision": null
   },
   {
     "id": 239,
@@ -2367,7 +2603,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 22.27611935,
-    "longitude": 91.14162974
+    "longitude": 91.14162974,
+    "coordinate_precision": null
   },
   {
     "id": 240,
@@ -2377,7 +2614,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 22.83038461,
-    "longitude": 91.20295578
+    "longitude": 91.20295578,
+    "coordinate_precision": null
   },
   {
     "id": 241,
@@ -2387,7 +2625,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 22.8503243,
-    "longitude": 91.09823874
+    "longitude": 91.09823874,
+    "coordinate_precision": null
   },
   {
     "id": 242,
@@ -2397,7 +2636,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.99331387,
-    "longitude": 91.23494045
+    "longitude": 91.23494045,
+    "coordinate_precision": null
   },
   {
     "id": 243,
@@ -2407,7 +2647,8 @@
     "formed_year": null,
     "bbs_code": "90",
     "latitude": 23.04328761,
-    "longitude": 91.10202042
+    "longitude": 91.10202042,
+    "coordinate_precision": null
   },
   {
     "id": 244,
@@ -2417,7 +2658,8 @@
     "formed_year": null,
     "bbs_code": "08",
     "latitude": 24.10161689,
-    "longitude": 89.23305709
+    "longitude": 89.23305709,
+    "coordinate_precision": null
   },
   {
     "id": 245,
@@ -2427,7 +2669,8 @@
     "formed_year": null,
     "bbs_code": "12",
     "latitude": 24.07273031,
-    "longitude": 89.6265913
+    "longitude": 89.6265913,
+    "coordinate_precision": null
   },
   {
     "id": 246,
@@ -2437,7 +2680,8 @@
     "formed_year": null,
     "bbs_code": "18",
     "latitude": 24.2171811,
-    "longitude": 89.37837329
+    "longitude": 89.37837329,
+    "coordinate_precision": null
   },
   {
     "id": 247,
@@ -2447,7 +2691,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.22635264,
-    "longitude": 89.29098153
+    "longitude": 89.29098153,
+    "coordinate_precision": null
   },
   {
     "id": 248,
@@ -2457,7 +2702,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 24.16021903,
-    "longitude": 89.4478507
+    "longitude": 89.4478507,
+    "coordinate_precision": null
   },
   {
     "id": 249,
@@ -2467,7 +2713,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.12744521,
-    "longitude": 89.06589858
+    "longitude": 89.06589858,
+    "coordinate_precision": null
   },
   {
     "id": 250,
@@ -2477,7 +2724,8 @@
     "formed_year": null,
     "bbs_code": "62",
     "latitude": 24.0065733,
-    "longitude": 89.23572661
+    "longitude": 89.23572661,
+    "coordinate_precision": null
   },
   {
     "id": 251,
@@ -2487,7 +2735,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.05409459,
-    "longitude": 89.5593822
+    "longitude": 89.5593822,
+    "coordinate_precision": null
   },
   {
     "id": 252,
@@ -2497,7 +2746,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 23.93744242,
-    "longitude": 89.41522456
+    "longitude": 89.41522456,
+    "coordinate_precision": null
   },
   {
     "id": 253,
@@ -2507,7 +2757,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 26.19843511,
-    "longitude": 88.55933995
+    "longitude": 88.55933995,
+    "coordinate_precision": null
   },
   {
     "id": 254,
@@ -2517,7 +2768,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 26.11894713,
-    "longitude": 88.75632151
+    "longitude": 88.75632151,
+    "coordinate_precision": null
   },
   {
     "id": 255,
@@ -2527,7 +2779,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 26.33022402,
-    "longitude": 88.55675081
+    "longitude": 88.55675081,
+    "coordinate_precision": null
   },
   {
     "id": 256,
@@ -2537,7 +2790,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 22.41588225,
-    "longitude": 90.55377272
+    "longitude": 90.55377272,
+    "coordinate_precision": null
   },
   {
     "id": 257,
@@ -2547,7 +2801,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 22.16790587,
-    "longitude": 90.41426546
+    "longitude": 90.41426546,
+    "coordinate_precision": null
   },
   {
     "id": 258,
@@ -2557,7 +2812,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 21.98303029,
-    "longitude": 90.22903751
+    "longitude": 90.22903751,
+    "coordinate_precision": null
   },
   {
     "id": 259,
@@ -2567,7 +2823,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 21.82105977,
-    "longitude": 90.12104886
+    "longitude": 90.12104886,
+    "coordinate_precision": null
   },
   {
     "id": 260,
@@ -2577,7 +2834,8 @@
     "formed_year": 1892,
     "bbs_code": "75",
     "latitude": 22.35735846,
-    "longitude": 90.34163821
+    "longitude": 90.34163821,
+    "coordinate_precision": null
   },
   {
     "id": 261,
@@ -2587,7 +2845,8 @@
     "formed_year": null,
     "bbs_code": "10",
     "latitude": 22.47987225,
-    "longitude": 90.06401205
+    "longitude": 90.06401205,
+    "coordinate_precision": null
   },
   {
     "id": 262,
@@ -2597,7 +2856,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 22.29002136,
-    "longitude": 89.9573361
+    "longitude": 89.9573361,
+    "coordinate_precision": null
   },
   {
     "id": 263,
@@ -2607,7 +2867,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.58127714,
-    "longitude": 89.97840586
+    "longitude": 89.97840586,
+    "coordinate_precision": null
   },
   {
     "id": 264,
@@ -2617,7 +2878,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 22.74734736,
-    "longitude": 90.1047891
+    "longitude": 90.1047891,
+    "coordinate_precision": null
   },
   {
     "id": 265,
@@ -2627,7 +2889,8 @@
     "formed_year": 2000,
     "bbs_code": "22",
     "latitude": 23.72393993,
-    "longitude": 89.75668791
+    "longitude": 89.75668791,
+    "coordinate_precision": null
   },
   {
     "id": 266,
@@ -2637,7 +2900,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.7879078,
-    "longitude": 89.41616667
+    "longitude": 89.41616667,
+    "coordinate_precision": null
   },
   {
     "id": 267,
@@ -2647,7 +2911,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.75975113,
-    "longitude": 89.64856025
+    "longitude": 89.64856025,
+    "coordinate_precision": null
   },
   {
     "id": 268,
@@ -2657,7 +2922,8 @@
     "formed_year": null,
     "bbs_code": "08",
     "latitude": 24.28807326,
-    "longitude": 88.86321067
+    "longitude": 88.86321067,
+    "coordinate_precision": null
   },
   {
     "id": 269,
@@ -2667,7 +2933,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 24.19814426,
-    "longitude": 88.83975288
+    "longitude": 88.83975288,
+    "coordinate_precision": null
   },
   {
     "id": 270,
@@ -2677,7 +2944,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.58475656,
-    "longitude": 88.82674165
+    "longitude": 88.82674165,
+    "coordinate_precision": null
   },
   {
     "id": 271,
@@ -2687,7 +2955,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 24.29493144,
-    "longitude": 88.74011416
+    "longitude": 88.74011416,
+    "coordinate_precision": null
   },
   {
     "id": 272,
@@ -2697,7 +2966,8 @@
     "formed_year": null,
     "bbs_code": "43",
     "latitude": 24.44815882,
-    "longitude": 88.76832072
+    "longitude": 88.76832072,
+    "coordinate_precision": null
   },
   {
     "id": 273,
@@ -2707,7 +2977,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.47356572,
-    "longitude": 88.32262534
+    "longitude": 88.32262534,
+    "coordinate_precision": null
   },
   {
     "id": 274,
@@ -2717,7 +2988,8 @@
     "formed_year": null,
     "bbs_code": "55",
     "latitude": 24.50932042,
-    "longitude": 88.4712579
+    "longitude": 88.4712579,
+    "coordinate_precision": null
   },
   {
     "id": 275,
@@ -2727,7 +2999,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 24.35831914,
-    "longitude": 88.66770237
+    "longitude": 88.66770237,
+    "coordinate_precision": null
   },
   {
     "id": 276,
@@ -2737,7 +3010,8 @@
     "formed_year": null,
     "bbs_code": "65",
     "latitude": 24.59244734,
-    "longitude": 88.65567691
+    "longitude": 88.65567691,
+    "coordinate_precision": null
   },
   {
     "id": 277,
@@ -2747,7 +3021,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 24.60546422,
-    "longitude": 88.47401514
+    "longitude": 88.47401514,
+    "coordinate_precision": null
   },
   {
     "id": 278,
@@ -2757,7 +3032,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.44903783,
-    "longitude": 88.60871673
+    "longitude": 88.60871673,
+    "coordinate_precision": null
   },
   {
     "id": 279,
@@ -2767,7 +3043,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 24.36908518,
-    "longitude": 88.84309238
+    "longitude": 88.84309238,
+    "coordinate_precision": null
   },
   {
     "id": 280,
@@ -2777,7 +3054,8 @@
     "formed_year": null,
     "bbs_code": "85",
     "latitude": 24.52708402,
-    "longitude": 88.83436191
+    "longitude": 88.83436191,
+    "coordinate_precision": null
   },
   {
     "id": 281,
@@ -2787,7 +3065,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 24.58438554,
-    "longitude": 88.57898141
+    "longitude": 88.57898141,
+    "coordinate_precision": null
   },
   {
     "id": 282,
@@ -2797,7 +3076,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 23.15926996,
-    "longitude": 92.19809559
+    "longitude": 92.19809559,
+    "coordinate_precision": null
   },
   {
     "id": 283,
@@ -2807,7 +3087,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 22.64951804,
-    "longitude": 92.17781866
+    "longitude": 92.17781866,
+    "coordinate_precision": null
   },
   {
     "id": 284,
@@ -2817,7 +3098,8 @@
     "formed_year": null,
     "bbs_code": "13",
     "latitude": 25.6713412,
-    "longitude": 89.05711746
+    "longitude": 89.05711746,
+    "coordinate_precision": null
   },
   {
     "id": 285,
@@ -2827,7 +3109,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 25.81105893,
-    "longitude": 89.32997825
+    "longitude": 89.32997825,
+    "coordinate_precision": null
   },
   {
     "id": 286,
@@ -2837,7 +3120,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 25.41713566,
-    "longitude": 89.3118102
+    "longitude": 89.3118102,
+    "coordinate_precision": null
   },
   {
     "id": 287,
@@ -2847,7 +3131,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 22.85301083,
-    "longitude": 89.04126523
+    "longitude": 89.04126523,
+    "coordinate_precision": null
   },
   {
     "id": 288,
@@ -2857,7 +3142,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 22.7073728,
-    "longitude": 89.07201986
+    "longitude": 89.07201986,
+    "coordinate_precision": null
   },
   {
     "id": 289,
@@ -2867,7 +3153,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 23.19424773,
-    "longitude": 90.44737742
+    "longitude": 90.44737742,
+    "coordinate_precision": null
   },
   {
     "id": 290,
@@ -2877,7 +3164,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 23.13871188,
-    "longitude": 90.43764996
+    "longitude": 90.43764996,
+    "coordinate_precision": null
   },
   {
     "id": 291,
@@ -2887,7 +3175,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 23.06479225,
-    "longitude": 90.43340534
+    "longitude": 90.43340534,
+    "coordinate_precision": null
   },
   {
     "id": 292,
@@ -2897,7 +3186,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 23.29637587,
-    "longitude": 90.41139898
+    "longitude": 90.41139898,
+    "coordinate_precision": null
   },
   {
     "id": 293,
@@ -2907,7 +3197,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 23.21062907,
-    "longitude": 90.34923598
+    "longitude": 90.34923598,
+    "coordinate_precision": null
   },
   {
     "id": 294,
@@ -2917,7 +3208,8 @@
     "formed_year": null,
     "bbs_code": "83",
     "latitude": 23.33175921,
-    "longitude": 90.32239039
+    "longitude": 90.32239039,
+    "coordinate_precision": null
   },
   {
     "id": 295,
@@ -2927,7 +3219,8 @@
     "formed_year": null,
     "bbs_code": "22",
     "latitude": 24.97133733,
-    "longitude": 90.17913332
+    "longitude": 90.17913332,
+    "coordinate_precision": null
   },
   {
     "id": 296,
@@ -2937,7 +3230,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.08780632,
-    "longitude": 90.19370061
+    "longitude": 90.19370061,
+    "coordinate_precision": null
   },
   {
     "id": 297,
@@ -2947,7 +3241,8 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 25.02303484,
-    "longitude": 90.01451401
+    "longitude": 90.01451401,
+    "coordinate_precision": null
   },
   {
     "id": 298,
@@ -2957,7 +3252,8 @@
     "formed_year": null,
     "bbs_code": "77",
     "latitude": 25.15293246,
-    "longitude": 89.94011028
+    "longitude": 89.94011028,
+    "coordinate_precision": null
   },
   {
     "id": 299,
@@ -2967,7 +3263,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 24.29700522,
-    "longitude": 89.7012954
+    "longitude": 89.7012954,
+    "coordinate_precision": null
   },
   {
     "id": 300,
@@ -2977,7 +3274,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 24.64224374,
-    "longitude": 89.64035816
+    "longitude": 89.64035816,
+    "coordinate_precision": null
   },
   {
     "id": 301,
@@ -2987,7 +3285,8 @@
     "formed_year": null,
     "bbs_code": "23",
     "latitude": 24.52473108,
-    "longitude": 89.5400677
+    "longitude": 89.5400677,
+    "coordinate_precision": null
   },
   {
     "id": 302,
@@ -2997,7 +3296,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.17997418,
-    "longitude": 89.59619954
+    "longitude": 89.59619954,
+    "coordinate_precision": null
   },
   {
     "id": 303,
@@ -3007,7 +3307,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.45818112,
-    "longitude": 89.70565601
+    "longitude": 89.70565601,
+    "coordinate_precision": null
   },
   {
     "id": 304,
@@ -3017,7 +3318,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.30199737,
-    "longitude": 89.573742
+    "longitude": 89.573742,
+    "coordinate_precision": null
   },
   {
     "id": 305,
@@ -3027,7 +3329,8 @@
     "formed_year": null,
     "bbs_code": "20",
     "latitude": 25.03092852,
-    "longitude": 91.65741576
+    "longitude": 91.65741576,
+    "coordinate_precision": null
   },
   {
     "id": 306,
@@ -3037,7 +3340,8 @@
     "formed_year": null,
     "bbs_code": "40",
     "latitude": 24.78828771,
-    "longitude": 91.35233772
+    "longitude": 91.35233772,
+    "coordinate_precision": null
   },
   {
     "id": 307,
@@ -3047,7 +3351,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.77397254,
-    "longitude": 91.56066283
+    "longitude": 91.56066283,
+    "coordinate_precision": null
   },
   {
     "id": 308,
@@ -3057,7 +3362,8 @@
     "formed_year": null,
     "bbs_code": "60",
     "latitude": 25.06453387,
-    "longitude": 91.40165714
+    "longitude": 91.40165714,
+    "coordinate_precision": null
   },
   {
     "id": 309,
@@ -3067,7 +3373,8 @@
     "formed_year": null,
     "bbs_code": "16",
     "latitude": 24.82288182,
-    "longitude": 92.15637889
+    "longitude": 92.15637889,
+    "coordinate_precision": null
   },
   {
     "id": 310,
@@ -3077,7 +3384,8 @@
     "formed_year": null,
     "bbs_code": "19",
     "latitude": 24.81067784,
-    "longitude": 91.74302152
+    "longitude": 91.74302152,
+    "coordinate_precision": null
   },
   {
     "id": 311,
@@ -3087,7 +3395,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.85104315,
-    "longitude": 92.02009924
+    "longitude": 92.02009924,
+    "coordinate_precision": null
   },
   {
     "id": 312,
@@ -3097,7 +3406,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 25.00588382,
-    "longitude": 92.25090877
+    "longitude": 92.25090877,
+    "coordinate_precision": null
   },
   {
     "id": 313,
@@ -3107,7 +3417,8 @@
     "formed_year": 1999,
     "bbs_code": "75",
     "latitude": 24.88409207,
-    "longitude": 92.36859124
+    "longitude": 92.36859124,
+    "coordinate_precision": null
   },
   {
     "id": 314,
@@ -3117,7 +3428,8 @@
     "formed_year": null,
     "bbs_code": "08",
     "latitude": 24.23121159,
-    "longitude": 90.05450547
+    "longitude": 90.05450547,
+    "coordinate_precision": null
   },
   {
     "id": 315,
@@ -3127,7 +3439,8 @@
     "formed_year": null,
     "bbs_code": "12",
     "latitude": 24.46898816,
-    "longitude": 89.86369929
+    "longitude": 89.86369929,
+    "coordinate_precision": null
   },
   {
     "id": 316,
@@ -3137,7 +3450,8 @@
     "formed_year": null,
     "bbs_code": "25",
     "latitude": 24.6802393,
-    "longitude": 89.94975349
+    "longitude": 89.94975349,
+    "coordinate_precision": null
   },
   {
     "id": 317,
@@ -3147,7 +3461,8 @@
     "formed_year": null,
     "bbs_code": "30",
     "latitude": 24.33985414,
-    "longitude": 89.91882535
+    "longitude": 89.91882535,
+    "coordinate_precision": null
   },
   {
     "id": 318,
@@ -3157,7 +3472,8 @@
     "formed_year": null,
     "bbs_code": "37",
     "latitude": 24.48203044,
-    "longitude": 89.97324224
+    "longitude": 89.97324224,
+    "coordinate_precision": null
   },
   {
     "id": 319,
@@ -3167,7 +3483,8 @@
     "formed_year": null,
     "bbs_code": "50",
     "latitude": 24.55377329,
-    "longitude": 89.93262167
+    "longitude": 89.93262167,
+    "coordinate_precision": null
   },
   {
     "id": 320,
@@ -3177,7 +3494,8 @@
     "formed_year": null,
     "bbs_code": "62",
     "latitude": 24.38240088,
-    "longitude": 89.99451745
+    "longitude": 89.99451745,
+    "coordinate_precision": null
   },
   {
     "id": 321,
@@ -3187,7 +3505,8 @@
     "formed_year": null,
     "bbs_code": "75",
     "latitude": 24.60919075,
-    "longitude": 90.03166252
+    "longitude": 90.03166252,
+    "coordinate_precision": null
   },
   {
     "id": 322,
@@ -3197,7 +3516,8 @@
     "formed_year": null,
     "bbs_code": "70",
     "latitude": 24.09949329,
-    "longitude": 90.09575715
+    "longitude": 90.09575715,
+    "coordinate_precision": null
   },
   {
     "id": 323,
@@ -3207,7 +3527,8 @@
     "formed_year": null,
     "bbs_code": "80",
     "latitude": 24.32205245,
-    "longitude": 90.17330374
+    "longitude": 90.17330374,
+    "coordinate_precision": null
   },
   {
     "id": 324,
@@ -3217,7 +3538,8 @@
     "formed_year": null,
     "bbs_code": "87",
     "latitude": 24.24513414,
-    "longitude": 89.91273196
+    "longitude": 89.91273196,
+    "coordinate_precision": null
   },
   {
     "id": 325,
@@ -3227,7 +3549,8 @@
     "formed_year": null,
     "bbs_code": "33",
     "latitude": 25.863001,
-    "longitude": 88.35381823
+    "longitude": 88.35381823,
+    "coordinate_precision": null
   },
   {
     "id": 326,
@@ -3237,7 +3560,8 @@
     "formed_year": null,
     "bbs_code": "55",
     "latitude": 25.8942752,
-    "longitude": 88.2590082
+    "longitude": 88.2590082,
+    "coordinate_precision": null
   },
   {
     "id": 327,
@@ -3247,6 +3571,7 @@
     "formed_year": null,
     "bbs_code": "66",
     "latitude": 26.03306719,
-    "longitude": 88.46184556
+    "longitude": 88.46184556,
+    "coordinate_precision": null
   }
 ]
