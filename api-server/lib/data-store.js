@@ -167,6 +167,9 @@ function firstRows(name, limit, test, hydrate, only) {
   return ids.map(id => map.get(id)).filter(Boolean);
 }
 
+function hasColumn(name, field) {
+  return schema(name).some(c => c.name === field);
+}
 function peek(name) {
   return smallCache.get(name) || null;
 }
@@ -229,6 +232,10 @@ function analysisPayload() {
   const r = stmt("SELECT value FROM _geo_meta WHERE key='analysis_payload'").get();
   return r ? JSON.parse(r.value) : null;
 }
+function commonNames() {
+  const r = stmt("SELECT value FROM _geo_meta WHERE key='common_names'").get();
+  return r ? JSON.parse(r.value) : null;
+}
 
 // All ids in table order (generic search inject: ids only, rows are
 // loaded for the rendered page slice, never the whole table).
@@ -236,15 +243,41 @@ function allIds(name) {
   return stmt(`SELECT id FROM ${q(name)} ORDER BY id`).all().map(r => r.id);
 }
 // Lightweight columns for scoring/sorting without whole rows.
-function lightRows(name, cols) {
+function lightRows(name, cols, hydrate) {
   const stored = new Set(schema(name).map(c => c.name));
   const use = cols.filter(c => stored.has(c));
-  return stmt(`SELECT ${use.map(q).join(',')} FROM ${q(name)} ORDER BY id`).all()
+  const rows = stmt(`SELECT ${use.map(q).join(',')} FROM ${q(name)} ORDER BY id`).all()
     .map(raw => {
       const o = {};
       for (const c of cols) o[c] = raw[c] === undefined ? null : raw[c];
       return o;
     });
+  if (hydrate && rows.length) hydrate(name, rows);
+  return rows;
+}
+// Light columns for a candidate id set (search scoring): full rows
+// are loaded only for matches, never for tens of thousands of
+// generic-table candidates.
+function lightRowsByIds(name, ids, cols, hydrate) {
+  const stored = new Set(schema(name).map(c => c.name));
+  const use = [...new Set(['id', ...cols])].filter(c => stored.has(c));
+  const want = [...new Set(ids.map(Number).filter(Number.isFinite))];
+  const rows = [];
+  for (let i = 0; i < want.length; i += 500) {
+    const chunk = want.slice(i, i + 500);
+    const got = open().prepare(
+      `SELECT ${use.map(q).join(',')} FROM ${q(name)} WHERE id IN (${chunk.map(() => '?').join(',')}) ORDER BY id`
+    ).all(...chunk);
+    for (const raw of got) {
+      const o = {};
+      for (const c of cols) o[c] = raw[c] === undefined ? null : raw[c];
+      o.id = raw.id;
+      rows.push(o);
+    }
+  }
+  rows.sort((a, b) => a.id - b.id);
+  if (hydrate && rows.length) hydrate(name, rows);
+  return rows;
 }
 // Population rank + country total for detail facts, without loading
 // the whole own table (village detail materialized 90,049 rows).
@@ -396,6 +429,57 @@ function sortedIds(table, name, field, direction) {
   return open().prepare(sql).all(...args).map(r => r.id);
 }
 
+// One page of a numeric sort, index-walked: non-null values in
+// index order (missing last in both directions, id tie-break),
+// then null ids by id. Never materializes every id for 10 rows.
+function sortedIdsPage(table, name, field, direction, offset, limit) {
+  const stored = new Map(schema(name).map(c => [c.name, c.type]));
+  const dir = direction === 'desc' ? 'DESC' : 'ASC';
+  const total = counts()[name];
+  let src = null; // {from, col, args, nullFrom, nullArgs}
+  if ((field === 'population' || field === 'households') && table === 'mouzas') {
+    src = { from: '_aggregate_pop', col: field, idCol: 'mouza_id', args: [],
+      nullSql: `SELECT m.id FROM mouzas m LEFT JOIN _aggregate_pop a
+        ON a.mouza_id=m.id WHERE a.${q(field)} IS NULL ORDER BY m.id` };
+  } else if ((field === 'population' || field === 'households') && !stored.has(field)) {
+    src = { from: '_totals', col: field, idCol: 'row_id',
+      where: 'table_name=? AND ', args: [table],
+      nullSql: `SELECT x.id FROM ${q(name)} x LEFT JOIN _totals t
+        ON t.table_name=? AND t.row_id=x.id WHERE t.${q(field)} IS NULL ORDER BY x.id`,
+      nullArgs: [table] };
+  } else if (stored.has(field) && stored.get(field) !== 'JSON') {
+    // Stored population/households are never null where the column
+    // exists (verified in data); other numeric columns may be.
+    src = { from: name, col: field, idCol: 'id', args: [],
+      nullSql: `SELECT id FROM ${q(name)} WHERE ${q(field)} IS NULL ORDER BY id` };
+  } else {
+    // Sort key the table does not carry (e.g. students on
+    // education_institutions): every value is missing, so the
+    // order is plain id order; serve the page directly instead
+    // of falling back to loading and sorting the whole table.
+    const rows = stmt(`SELECT id FROM ${q(name)} ORDER BY id LIMIT ? OFFSET ?`)
+      .all(limit, offset);
+    return { ids: rows.map(r => r.id), total };
+  }
+  const where = (src.where || '') + `${q(src.col)} IS NOT NULL`;
+  const nonNull = stmt(`SELECT COUNT(*) n FROM ${q(src.from)} WHERE ${where}`)
+    .get(...src.args).n;
+  const ids = [];
+  if (offset < nonNull) {
+    const rows = stmt(`SELECT ${q(src.idCol)} id FROM ${q(src.from)}
+      WHERE ${where} ORDER BY ${q(src.col)} ${dir}, ${q(src.idCol)} ASC
+      LIMIT ? OFFSET ?`).all(...src.args, limit, offset);
+    for (const r of rows) ids.push(r.id);
+  }
+  if (ids.length < limit && offset + limit > nonNull) {
+    const skip = Math.max(0, offset - nonNull);
+    const rows = open().prepare(src.nullSql + ' LIMIT ? OFFSET ?')
+      .all(...(src.nullArgs || []), limit - ids.length, skip);
+    for (const r of rows) ids.push(r.id);
+  }
+  return { ids, total };
+}
+
 // Direct stored-field equality with JS String(value) semantics.
 function idsWhereStored(name, field, value) {
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
@@ -409,8 +493,15 @@ function idsWhereStored(name, field, value) {
   } else if (type === 'JSON') {
     rows = stmt(`SELECT id FROM ${q(name)} WHERE EXISTS
       (SELECT 1 FROM json_each(${q(name)}.${q(field)}) WHERE CAST(value AS TEXT)=?)`).all(value);
+  } else if (type === 'INTEGER' || type === 'REAL') {
+    // Bind the number so the parent/numeric index is used; the
+    // canonical-form check keeps String(value) semantics exact
+    // ('001' and '1.0' matched nothing under CAST, still nothing).
+    const n = Number(value);
+    if (!Number.isFinite(n) || String(n) !== value) return new Set();
+    rows = stmt(`SELECT id FROM ${q(name)} WHERE ${q(field)}=?`).all(n);
   } else {
-    rows = stmt(`SELECT id FROM ${q(name)} WHERE CAST(${q(field)} AS TEXT)=?`).all(value);
+    rows = stmt(`SELECT id FROM ${q(name)} WHERE ${q(field)}=?`).all(value);
   }
   return new Set(rows.map(r => r.id));
 }
@@ -437,13 +528,16 @@ function stats() {
     databaseMegabytes: mb(dbBytes),
     searchIndexMegabytes: mb(singletonBytes),
     totalMegabytes: mb(singletonBytes),
+    rssMegabytes: mb(process.memoryUsage().rss),
+    heapUsedMegabytes: mb(process.memoryUsage().heapUsed),
+    externalMegabytes: mb(process.memoryUsage().external),
   };
 }
 
 module.exports = {
-  load, loadRows, rowById, firstRows, scanHeaders, peek, singleton, stats,
+  load, loadRows, rowById, firstRows, scanHeaders, peek, hasColumn, singleton, stats,
   totalsFor, aggregatePop, aggregateSums, relatedCounts, relatedFirst,
-  sortOrderIds, analysisPayload, analysisPage, allIds, lightRows, populationRank,
-  idsMatching, maxIdBy, groupTop, parentLinkCounts, rangeIds, rowsSlice, sortedIds, idsWhereStored,
+  sortOrderIds, analysisPayload, analysisPage, commonNames, allIds, lightRows, lightRowsByIds, populationRank,
+  idsMatching, maxIdBy, groupTop, parentLinkCounts, rangeIds, rowsSlice, sortedIds, sortedIdsPage, idsWhereStored,
   get COUNTS() { return counts(); },
 };

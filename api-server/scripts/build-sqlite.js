@@ -124,6 +124,28 @@ function computeTotals() {
   return out;
 }
 
+// Common village names for /analysis, computed once here with the
+// exact JS trim/tie semantics the page used, instead of scanning
+// 90,049 villages in Node on the first analysis request.
+function computeCommonNames() {
+  const read = t => JSON.parse(fs.readFileSync(path.join(JSON_DIR, t + '.json'), 'utf8'));
+  const upaDist = {}, unionUpa = {}, specUpa = {};
+  for (const u of read('upazilas')) upaDist[u.id] = u.district_id;
+  for (const u of read('unions')) unionUpa[u.id] = u.upazila_id;
+  for (const u of read('special_units')) specUpa[u.id] = u.upazila_id;
+  const counts = {}, districtsOf = {};
+  for (const v of read('villages')) {
+    const name = (v.name_bn || '').trim(); if (!name) continue;
+    counts[name] = (counts[name] || 0) + 1;
+    (districtsOf[name] = districtsOf[name] || new Set())
+      .add(upaDist[unionUpa[v.union_id] || specUpa[v.special_unit_id]]);
+  }
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 20)
+    .map(([name, n]) => ({ name, villages: n, districts: districtsOf[name].size }));
+  sha.update('common_names'); sha.update(JSON.stringify(top));
+  return top;
+}
+
 function main() {
   const files = fs.readdirSync(JSON_DIR).filter(f => f.endsWith('.json')).sort();
   if (files.length !== 79) throw new Error(`expected 79 JSON tables, found ${files.length}`);
@@ -163,15 +185,26 @@ function main() {
       for (const r of rows) ins.run(...keys.map((k, i) => encode(kinds[i], r[k])));
       insCount.run(table, rows.length);
       totalRows += rows.length;
-      // Parent indexes only where they pay: big tables (the runtime
-      // streams small tables / PK-lookups rows). Partial: most
-      // parent fields are null on most rows.
-      if (rows.length >= 1000) {
-        keys.forEach((k, i) => {
-          if (k !== 'id' && /_id$/.test(k) && kinds[i] === 'INTEGER')
-            indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k)} ON ${q(table)}(${q(k)}) WHERE ${q(k)} IS NOT NULL`);
-        });
-      }
+      // Proper indexes everywhere a query actually goes (plain258):
+      // every stored parent id (ancestor/related/hydrate lookups),
+      // partial because most parent fields are null on most rows;
+      // and every numeric sort/range/rank column, both directions
+      // with id tie-break, so ORDER BY ... LIMIT is an index walk
+      // instead of SCAN + TEMP B-TREE over the whole table.
+      const NUMERIC_INDEX_FIELDS = new Set(['population','households',
+        'formed_year','length_km','height_m','area_ha','established_year',
+        'beds','seats','discovery_year','registration_no','application_year',
+        'area_acres','teachers','students','lease_value_bdt','opened_year',
+        'closed_year','train_count','elevation_m','capacity_mw',
+        'certificate_year','altitude_m','postcode']);
+      keys.forEach((k, i) => {
+        if (k !== 'id' && /_id$/.test(k))
+          indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k)} ON ${q(table)}(${q(k)}) WHERE ${q(k)} IS NOT NULL`);
+        if (NUMERIC_INDEX_FIELDS.has(k) && (kinds[i] === 'INTEGER' || kinds[i] === 'REAL' || k === 'postcode')) {
+          indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k)} ON ${q(table)}(${q(k)}) WHERE ${q(k)} IS NOT NULL`);
+          indexSql.push(`CREATE INDEX ${q('idx_' + table + '_' + k + '_desc')} ON ${q(table)}(${q(k)} DESC,id ASC) WHERE ${q(k)} IS NOT NULL`);
+        }
+      });
     }
     // Junction tables: entity+level lookups during hydrate/related.
     for (const file of files) {
@@ -265,19 +298,32 @@ function main() {
             for (const [dir, ids] of Object.entries(byDir))
               ins.run(kind, t, field, dir, JSON.stringify(ids));
     }
+    // Derived population/households rank, range and sort read
+    // _totals/_aggregate_pop by value, not by row: index both.
+    indexSql.push('CREATE INDEX "idx_totals_population" ON "_totals"(table_name,population)');
+    indexSql.push('CREATE INDEX "idx_totals_population_desc" ON "_totals"(table_name,population DESC,row_id ASC)');
+    indexSql.push('CREATE INDEX "idx_totals_households" ON "_totals"(table_name,households)');
+    indexSql.push('CREATE INDEX "idx_totals_households_desc" ON "_totals"(table_name,households DESC,row_id ASC)');
+    indexSql.push('CREATE INDEX "idx_aggregate_pop_population" ON "_aggregate_pop"(population)');
+    indexSql.push('CREATE INDEX "idx_aggregate_pop_population_desc" ON "_aggregate_pop"(population DESC,mouza_id ASC)');
+    indexSql.push('CREATE INDEX "idx_aggregate_pop_households" ON "_aggregate_pop"(households)');
+    indexSql.push('CREATE INDEX "idx_aggregate_pop_households_desc" ON "_aggregate_pop"(households DESC,mouza_id ASC)');
+    // Reverse parent-link lookup (row -> its plural parents).
+    indexSql.push('CREATE INDEX "idx_parent_links_row" ON "_parent_links"(table_name,row_id,field,value_id)');
     const analysis = readArtifact('analysis_payload');
     const analysisPage = readArtifact('analysis_page');
     const insMeta = db.prepare('INSERT INTO _geo_meta VALUES (?,?)');
     if (analysis) insMeta.run('analysis_payload', JSON.stringify(analysis));
     if (analysisPage) insMeta.run('analysis_page', JSON.stringify(analysisPage));
-    insMeta.run('schema_version', '1');
+    insMeta.run('common_names', JSON.stringify(computeCommonNames()));
+    insMeta.run('schema_version', '2');
     insMeta.run('tables', String(files.length));
     insMeta.run('rows', String(totalRows));
     insMeta.run('source_sha256', sha.digest('hex'));
     db.exec('COMMIT');
     const seenIdx=new Set();
     for (const sql of indexSql) { const n=sql.match(/CREATE INDEX "([^"]+)"/)[1]; if (seenIdx.has(n)) continue; seenIdx.add(n); db.exec(sql); }
-    db.exec('PRAGMA user_version=1; VACUUM;');
+    db.exec('ANALYZE; PRAGMA user_version=2; VACUUM;');
     const integrity = db.prepare('PRAGMA integrity_check').get();
     if (!integrity || Object.values(integrity)[0] !== 'ok')
       throw new Error('integrity_check failed: ' + JSON.stringify(integrity));

@@ -246,7 +246,7 @@ function categoryVals(row,f){
   for(const a of (CATEGORY_SHORT[v]||[]))add(a);
  }
  const out=[...vals].join('\n');
- if(ck!==null)categoryCache.set(ck,out);
+ if(ck!==null){categoryCache.set(ck,out);while(categoryCache.size>512)categoryCache.delete(categoryCache.keys().next().value);}
  return out;
 }
 
@@ -397,6 +397,8 @@ function indexCandidates(term,ft){
  }
  return [...found].sort((a,b)=>a-b);
 }
+let SEARCH_LIGHT_COLS=null;
+const searchLightCols=()=>SEARCH_LIGHT_COLS||(SEARCH_LIGHT_COLS=[...new Set(['id',...SEARCH_FIELDS,...Object.keys(SEARCH_PARENT_LINKS),'description'])]);
 function searchSingle(term,ft){
  if(!/[\p{L}\p{N}]/u.test(term))return [];
  const cand=term.includes('\n')?null:indexCandidates(term,ft);
@@ -419,9 +421,15 @@ function searchSingle(term,ft){
  }
  const rowByTable=new Map();
  for(const [table,idList] of byTable){
-   let map=loadRows(TABLES[table].file,idList);
-   if(!map){const want=new Set(idList);map=new Map();
-     for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);}
+   let map;
+   if(idList.length>3000){
+     map=new Map(dataStore.lightRowsByIds(TABLES[table].file,idList,searchLightCols(),hydrate)
+       .map(r=>[r.id,{...r,_light:true}]));
+   }else{
+     map=loadRows(TABLES[table].file,idList);
+     if(!map){const want=new Set(idList);map=new Map();
+       for(const row of load(TABLES[table].file))if(want.has(row.id))map.set(row.id,row);}
+   }
    rowByTable.set(table,map);
  }
  for(const i of cand){
@@ -472,9 +480,17 @@ function queryTokens(term){
 // so ঢাকা cannot explode into every child row (round 56 rule kept).
 const SEARCH_PARENT_LINKS={village_id:'villages',city_area_id:'city-areas',municipality_area_id:'municipality-areas',mouza_id:'mouzas',union_id:'unions',special_unit_id:'special-units',thana_id:'thanas',municipality_id:'municipalities',city_corporation_id:'city-corporations',upazila_id:'upazilas',district_id:'districts',division_id:'divisions',parent_river_id:'rivers',postcode_id:'postcodes',union_ids:'unions',thana_ids:'thanas',municipality_ids:'municipalities',upazila_ids:'upazilas',district_ids:'districts',division_ids:'divisions',river_ids:'rivers'};
 const parentHayCache=new WeakMap();
+const parentHaySigCache=new Map();
 function parentHaystack(table,row){
   let hay=parentHayCache.get(row);
   if(hay)return hay;
+  // Rows sharing the same parents share the same haystack: cache by
+  // parent signature, so scoring 39k health rows does not re-walk
+  // the same district/upazila/thana chain 39k times.
+  const sig=table+'|'+Object.keys(SEARCH_PARENT_LINKS)
+    .map(f=>Array.isArray(row[f])?row[f].join(','):row[f]??'').join('|');
+  hay=parentHaySigCache.get(sig);
+  if(hay){parentHayCache.set(row,hay);return hay;}
   const names=[],seen=new Set();
   const walk=(t,r,depth)=>{
     if(!r||depth>6)return;
@@ -493,6 +509,8 @@ function parentHaystack(table,row){
   const joined=names.join('\n');
   hay={joined,fjoined:foldBn(joined)};
   parentHayCache.set(row,hay);
+  parentHaySigCache.set(sig,hay);
+  while(parentHaySigCache.size>8192)parentHaySigCache.delete(parentHaySigCache.keys().next().value);
   return hay;
 }
 // One token against one row: 1 = in own name, 2 = in own other fields
@@ -519,9 +537,9 @@ function tokenLevel(table,row,token,ftok){
   }
   if(level!==null)return level;
   if(table==='rivers'&&RIVER_ALIAS[token]&&(row.name_bn||'').includes(RIVER_ALIAS[token]))return 1;
+  if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))return 3;
   const hay=parentHaystack(table,row);
   if(hay.joined.includes(token)||(ftok&&hay.fjoined.includes(ftok)))return 3;
-  if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))return 3;
   return null;
 }
 function matchScoreMulti(table,row,tokens){
@@ -561,15 +579,69 @@ function multiCandidateIds(table,tokens){
     for(const id of dataStore.allIds(TABLES[table].file))set.add(id);
   return any?set:null;
 }
+
+// Generic-table inject prefilter (plain258): scoring every row of
+// a 39k table for 'Dhaka hospital' was the multiword killer. A row
+// of the generic table can only match if every non-generic token
+// matches it own-field (index candidate), by parent name
+// (ancestor set of a parent whose name contains the token), by
+// table label, or by river alias. Anything uncertain returns null
+// and the caller falls back to the whole light scan.
+const PARENT_FIELD_OF={villages:'village_id','city-areas':'city_area_id',
+ 'municipality-areas':'municipality_area_id',mouzas:'mouza_id',unions:'union_id',
+ 'special-units':'special_unit_id',thanas:'thana_id',municipalities:'municipality_id',
+ 'city-corporations':'city_corporation_id',upazilas:'upazila_id',districts:'district_id',
+ divisions:'division_id',rivers:'parent_river_id',postcodes:'postcode_id'};
+function genericAllowedIds(table,tokens,tokenCand){
+ const phrase=new Set();
+ tokens.forEach((t,i)=>{if(GENERIC_TABLE[foldBn(t)]===table)phrase.add(i);});
+ for(let i=0;i+1<tokens.length;i++)
+   if(GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])]===table){phrase.add(i);phrase.add(i+1);}
+ const others=tokens.map((t,i)=>[t,i]).filter(([,i])=>!phrase.has(i));
+ if(!others.length)return null;
+ let allowed=null;
+ for(const [token,ti] of others){
+   // A candidate list that hit the cap is truncated: rows absent
+   // from it may still match this token, so it cannot prefilter.
+   let candTotal=0;for(const v of tokenCand[ti].values())candTotal+=v.length;
+   if(candTotal>=CANDIDATE_CAP)continue;
+   const ftok=foldTerm(token);
+   if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))continue;
+   const set=new Set(tokenCand[ti].get(table)||[]);
+   if(table==='rivers'&&RIVER_ALIAS[token])
+     for(const r of load('rivers'))if((r.name_bn||'').includes(RIVER_ALIAS[token]))set.add(r.id);
+   let parentMatches=0;
+   for(const [pt,field] of Object.entries(PARENT_FIELD_OF)){
+     if(pt===table)continue;
+     const filters=TABLES[table].filters||[];
+     if(!filters.includes(field)&&!filters.includes(field.replace(/_id$/,'_ids')))continue;
+     const candIds=tokenCand[ti].get(pt);
+     if(!candIds||!candIds.length)continue;
+     const parents=dataStore.lightRowsByIds(TABLES[pt].file,candIds,['id','name_bn','name_en']);
+     for(const pr of parents){
+       const bn=norm(pr.name_bn),en=norm(pr.name_en);
+       if(!(bn.includes(token)||en.includes(token)
+         ||(ftok&&(foldBn(bn).includes(ftok)||foldBn(en).includes(ftok)))))continue;
+       if(++parentMatches>64)return null;
+       for(const id of ancestorCtx(field,pr.id).setFor(table))set.add(id);
+     }
+   }
+   allowed=allowed?new Set([...allowed].filter(id=>set.has(id))):set;
+   if(!allowed.size)break;
+ }
+ return allowed;
+}
 function searchMulti(tokens){
-  const byTable=new Map();
+  const byTable=new Map();const injected=new Set();
   const add=(table,id)=>{if(!byTable.has(table))byTable.set(table,new Set());byTable.get(table).add(id);};
-  let indexOk=true;
+  let indexOk=true;const tokenCand=[];
   for(const token of tokens){
     const cand=indexCandidates(token,foldTerm(token));
     if(cand===null){indexOk=false;break;}
-    const idx=_searchIndex;
-    for(const i of cand)add(idx.tables[idx.tableIdx[i]],idx.ids[i]);
+    const idx=_searchIndex;const per=new Map();tokenCand.push(per);
+    for(const i of cand){add(idx.tables[idx.tableIdx[i]],idx.ids[i]);
+      const t=idx.tables[idx.tableIdx[i]];
+      if(!per.has(t))per.set(t,[]);per.get(t).push(idx.ids[i]);}
     if(RIVER_ALIAS[token])
       for(const r of load('rivers'))if((r.name_bn||'').includes(RIVER_ALIAS[token]))add('rivers',r.id);
   }
@@ -579,9 +651,9 @@ function searchMulti(tokens){
     for(let i=0;i+1<tokens.length;i++){
       const g=GENERIC_TABLE[foldBn(tokens[i]+' '+tokens[i+1])];if(g)genericTables.add(g);
     }
-    for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])
-      for(const id of dataStore.allIds(TABLES[g].file))add(g,id);
+    for(const g of genericTables)if(!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
   }
+  for(const g of injected)if(!byTable.has(g))byTable.set(g,new Set());
   const scored=[];
   const consider=(table,row)=>{
     const s=matchScoreMulti(table,row,tokens);
@@ -598,12 +670,26 @@ function searchMulti(tokens){
     if(!TABLES[table])continue;
     // Candidate rows only (plain254, mirrors page.js): parsing a
     // whole big table for a multiword API search was the same cold
-    // killer plain249 fixed for single-word search.
-    const map=loadRows(TABLES[table].file,[...idSet]);
-    if(map)for(const row of map.values())consider(table,row);
-    else for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
+    // killer plain249 fixed for single-word search. Large sets
+    // (generic inject) score on light columns (plain258).
+    if(injected.has(table)){
+      const allowed=genericAllowedIds(table,tokens,tokenCand);
+      const rows=allowed
+        ? dataStore.lightRowsByIds(TABLES[table].file,[...allowed],searchLightCols(),hydrate)
+        : dataStore.lightRows(TABLES[table].file,searchLightCols(),hydrate);
+      for(const row of rows)consider(table,{...row,_light:true});
+    }else if(idSet.size>3000){
+      const allowed=genericAllowedIds(table,tokens,tokenCand);
+      const ids=allowed?[...idSet].filter(id=>allowed.has(id)):[...idSet];
+      for(const row of dataStore.lightRowsByIds(TABLES[table].file,ids,searchLightCols(),hydrate))
+        consider(table,{...row,_light:true});
+    }else{
+      const map=loadRows(TABLES[table].file,[...idSet]);
+      if(map)for(const row of map.values())consider(table,row);
+      else for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
+    }
   }
-  return scored;
+   return scored;
 }
 function searchAllCompute(term,ft){
   if(!/[\p{L}\p{N}]/u.test(term))return [];
@@ -654,9 +740,9 @@ function searchAll(term,ft){
  const scored=searchAllCompute(term,ft);
  // Row budget, not entry count: a generic স্কুল result is 36k
  // scored objects (~4MB) and was exactly the repeat cost worth
- // caching; 150k rows bounds the memo near ~15MB.
+ // caching; 60k rows bounds each memo; page+API share the process.
  searchMemo.set(key,scored);searchMemoRows+=scored.length;
- while(searchMemo.size>96||searchMemoRows>150000){
+ while(searchMemo.size>48||searchMemoRows>60000){
    const k=searchMemo.keys().next().value;
    if(k===key)break;
    searchMemoRows-=searchMemo.get(k).length;searchMemo.delete(k);
@@ -1166,6 +1252,12 @@ function ancestorCtx(field,value){
    const chain=[];
    for(const [link,linkTable] of CHAIN_TEST_ORDER){
      if(link===field)continue;
+     // Only links this table actually carries (plain258): building
+     // every link set for every table created cycles (health ->
+     // unions -> upazilas -> thanas, with upazilas still building),
+     // and the partial thana set was cached, silently dropping
+     // thana-only rows from division filters/search prefilter.
+     if(!dataStore.hasColumn(file,link))continue;
      if(CHAIN_ONLY[field]&&!SMALL_LINKS.has(link))continue;
      if(field==='union_id'&&link!=='village_id'&&link!=='mouza_id')continue;
      chain.push({link,ids:sets.get(linkTable)||ctx.setFor(linkTable)});
@@ -1590,13 +1682,13 @@ module.exports=async(req,res)=>{
    }
    const NUMERIC_SORT={population:1,households:1,formed_year:1,length_km:1,height_m:1,area_ha:1,established_year:1,beds:1,seats:1,discovery_year:1,registration_no:1,application_year:1,area_acres:1,teachers:1,students:1};
    if(!q.q&&!rangeKeys.length&&!filterKeys.length&&NUMERIC_SORT[q.sort]){
-     const ids=dataStore.sortedIds(parts[0],cfg.file,q.sort,q.order==='desc'?'desc':'asc');
-     if(ids){
-       const page=pagination(q,ids.length);
-       const want=ids.slice(page.offset,page.offset+page.perPage);
-       const map=loadRows(cfg.file,want);
+     const page0=pagination(q,dataStore.COUNTS[cfg.file]||0);
+     const pageIds=dataStore.sortedIdsPage(parts[0],cfg.file,q.sort,q.order==='desc'?'desc':'asc',page0.offset,page0.perPage);
+     if(pageIds){
+       const page=pagination(q,pageIds.total);
+       const map=loadRows(cfg.file,pageIds.ids);
        if(map){
-         const slice=want.map(id=>map.get(id)).filter(Boolean);
+         const slice=pageIds.ids.map(id=>map.get(id)).filter(Boolean);
          prefetchParents(slice);
          const data=slice.map(r=>enrich(parts[0],r));
          return send(res,200,{data,pagination:page});
