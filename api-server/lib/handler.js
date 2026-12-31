@@ -193,7 +193,20 @@ for(const [words,table] of [
  [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
 const SERVICE_TABLES=new Set(['railway-stations','airports','ports','bus-terminals','fire-stations','bank-branches','post-offices','health-facilities','medical-colleges','universities','education-institutions','primary-schools','cantonments','power-plants','gas-fields','weather-stations','export-processing-zones','gi-products']);
-const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
+// Generic-table lookup memoized per term (plain254): boostScore
+// runs inside the sort comparator, and foldBn(term) per comparison
+// cost ~1M regex folds on a generic স্কুল search (36k rows).
+const genericMemo=new Map();
+const genericTableOf=term=>{
+ let g=genericMemo.get(term);
+ if(g===undefined){
+   g=GENERIC_TABLE[foldBn(term)]||null;
+   genericMemo.set(term,g);
+   while(genericMemo.size>128)genericMemo.delete(genericMemo.keys().next().value);
+ }
+ return g;
+};
+const boostScore=(s,table,term)=>genericTableOf(term)===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
 const tableRank=t=>TABLE_BOOST[t]??99;
 // Admin names carry their type as a suffix (Dhanbari Upazila,
 // ধনবাড়ী থানা, Dhaka District): searching the place name alone is
@@ -583,11 +596,16 @@ function searchMulti(tokens){
   }
   for(const [table,idSet] of byTable){
     if(!TABLES[table])continue;
-    for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
+    // Candidate rows only (plain254, mirrors page.js): parsing a
+    // whole big table for a multiword API search was the same cold
+    // killer plain249 fixed for single-word search.
+    const map=loadRows(TABLES[table].file,[...idSet]);
+    if(map)for(const row of map.values())consider(table,row);
+    else for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
   }
   return scored;
 }
-function searchAll(term,ft){
+function searchAllCompute(term,ft){
   if(!/[\p{L}\p{N}]/u.test(term))return [];
   // Generic table word (নদী/river, রেলস্টেশন, পোস্ট অফিস, waterfall,
   // বিশ্ববিদ্যালয়/ইউনিভার্সিটি, থানা…): the whole own table first —
@@ -621,6 +639,29 @@ function searchAll(term,ft){
     }
   }
   return scored;
+}
+// Bounded search-result memo (plain254): LiteSpeed caches the exact
+// URL for a day, but after a purge/restart or with different
+// pagination/sort params the same query re-scored every candidate
+// (warm ঢাকা ~140ms, চর ~450ms). Data only changes on deploy
+// (new process), so a per-process LRU is exact. Huge generic-table
+// results are not pinned; callers sort/mutate, so hand out a copy.
+const searchMemo=new Map();let searchMemoRows=0;
+function searchAll(term,ft){
+ const key=term+'\0'+(ft||'');
+ const hit=searchMemo.get(key);
+ if(hit){searchMemo.delete(key);searchMemo.set(key,hit);return hit.slice();}
+ const scored=searchAllCompute(term,ft);
+ // Row budget, not entry count: a generic স্কুল result is 36k
+ // scored objects (~4MB) and was exactly the repeat cost worth
+ // caching; 150k rows bounds the memo near ~15MB.
+ searchMemo.set(key,scored);searchMemoRows+=scored.length;
+ while(searchMemo.size>96||searchMemoRows>150000){
+   const k=searchMemo.keys().next().value;
+   if(k===key)break;
+   searchMemoRows-=searchMemo.get(k).length;searchMemo.delete(k);
+ }
+ return scored.slice();
 }
 // Shared with lib/page.js in one process (shared hosting): one
 // parsed copy of each table, LRU-capped by GEO_DATA_CACHE_MB there.
@@ -884,6 +925,26 @@ function nearestParent(table,row){
 }
 let currentReq=null;
 let _analysisPayload=null;
+// Precomputed /api/analysis payload (plain254): computing it cold
+// parsed villages/mouzas/primary/health/... (~340k rows, ~1.3-2.3s
+// and hundreds of MB RSS) for a result that only changes when the
+// data does. data/analysis_payload.json is generated from the live
+// computation (scripts/build-analysis-payload.js; regenerate after
+// any data change, like related_counts/search index). Missing or
+// corrupt file, or GEO_NO_ANALYSIS_PAYLOAD=1, falls back to the
+// exact computation below.
+function analysisPayload(){
+ if(_analysisPayload)return _analysisPayload;
+ if(process.env.GEO_NO_ANALYSIS_PAYLOAD!=='1'){
+   try{
+     const parsed=JSON.parse(fs.readFileSync(
+       path.join(__dirname,'..','data','analysis_payload.json'),'utf8'));
+     if(parsed&&parsed.data&&Array.isArray(parsed.data.divisions)
+        &&Array.isArray(parsed.data.districts))_analysisPayload=parsed;
+   }catch(e){/* compute below */}
+ }
+ return _analysisPayload;
+}
 const etagCache=new Map(); // url -> {etag,length,cacheControl}, LRU 512 (plain250)
 // Vercel CPU (2026-12-28): data only changes on redeploy and a new
 // deployment purges the CDN cache, so CDN TTL can be long — every
@@ -1346,7 +1407,7 @@ module.exports=async(req,res)=>{
    const bad=validate(['path','lang']);if(bad)return bad;
    // Memoized per process (plain250): recomputing over ~340k rows
    // made warm /api/analysis 515-759ms; data changes only on deploy.
-   if(_analysisPayload)return send(res,200,_analysisPayload);
+   if(analysisPayload())return send(res,200,_analysisPayload);
    const T=totals();
    const dists=load('districts'),upas=load('upazilas'),unions=load('unions'),
      villages=load('villages'),tourist=load('tourist_places'),graves=load('mass_graves'),

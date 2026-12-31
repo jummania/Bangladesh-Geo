@@ -1,0 +1,25 @@
+'use strict';
+// Regenerate data/analysis_payload.json after any data change:
+// starts the server with the precomputed payload disabled, fetches
+// the computed /api/analysis, and writes it back as the payload.
+const { spawn } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+const port = 3461;
+const srv = spawn(process.execPath, ['server.js'], {
+  cwd: path.join(__dirname, '..'),
+  env: { ...process.env, PORT: String(port), GEO_WARMUP: '0', GEO_NO_ANALYSIS_PAYLOAD: '1' },
+  stdio: 'ignore',
+});
+(async () => {
+  try {
+    await new Promise(r => setTimeout(r, 800));
+    const res = await fetch(`http://127.0.0.1:${port}/api/analysis`);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const body = await res.text();
+    JSON.parse(body); // validate before writing
+    const out = path.join(__dirname, '..', 'data', 'analysis_payload.json');
+    fs.writeFileSync(out, body);
+    console.log('wrote', out, body.length, 'bytes');
+  } finally { srv.kill(); }
+})().catch(e => { console.error(e); process.exit(1); });

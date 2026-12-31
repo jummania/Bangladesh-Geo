@@ -108,7 +108,14 @@ function cacheRaw(name, text, bytes) {
   if (old) { rawTexts.delete(name); rawBytes -= old.bytes; }
   rawTexts.set(name, { text, bytes });
   rawBytes += bytes;
-  const cap = capBytes() === Infinity ? Infinity : capBytes() * 0.75;
+  // Raw cap (plain254): 0.75*192MB let a few searches pin 142MB of
+  // raw text on top of parsed tables + the 70MB search index
+  // (RSS 400-590MB on a 1.5GB shared account). 64MB keeps the
+  // hottest big table (villages 42MB) plus a medium one; search
+  // and related-row memos mean repeats rarely need the raw text,
+  // and a re-gunzip costs only 30-200ms on a distinct page.
+  const cap = capBytes() === Infinity ? Infinity
+    : Math.min(capBytes() * 0.75, 64 * 1024 * 1024);
   for (const [n, e] of rawTexts) {
     if (rawBytes <= cap) break;
     if (n === name) continue;

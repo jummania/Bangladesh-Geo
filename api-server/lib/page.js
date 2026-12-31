@@ -2121,7 +2121,20 @@ for(const [words,table] of [
  [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
 const SERVICE_TABLES=new Set(['railway-stations','airports','ports','bus-terminals','fire-stations','bank-branches','post-offices','health-facilities','medical-colleges','universities','education-institutions','primary-schools','cantonments','power-plants','gas-fields','weather-stations','export-processing-zones','gi-products']);
-const boostScore=(s,table,term)=>GENERIC_TABLE[foldBn(term)]===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
+// Generic-table lookup memoized per term (plain254): boostScore
+// runs inside the sort comparator, and foldBn(term) per comparison
+// cost ~1M regex folds on a generic স্কুল search (36k rows).
+const genericMemo=new Map();
+const genericTableOf=term=>{
+ let g=genericMemo.get(term);
+ if(g===undefined){
+   g=GENERIC_TABLE[foldBn(term)]||null;
+   genericMemo.set(term,g);
+   while(genericMemo.size>128)genericMemo.delete(genericMemo.keys().next().value);
+ }
+ return g;
+};
+const boostScore=(s,table,term)=>genericTableOf(term)===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
 const tableRank=t=>TABLE_BOOST[t]??99;
 // Admin names carry their type as a suffix (Dhanbari Upazila,
 // ধনবাড়ী থানা, Dhaka District): searching the place name alone is
@@ -2566,7 +2579,7 @@ function searchMultiPage(tokens){
   }
   return scored;
 }
-function searchAllPage(nt,ft){
+function searchAllPageCompute(nt,ft){
   const generic=GENERIC_TABLE[foldBn(nt)];
   // Short-query guard (plain250): 1-2 character non-digit terms
   // (q=a, q=ab) match a third of the database; generic table words
@@ -2593,6 +2606,28 @@ function searchAllPage(nt,ft){
     }
   }
   return scored;
+}
+// Bounded search-result memo (plain254, mirrors handler.js):
+// repeat queries re-scored every candidate after purge/restart or
+// with different page/sort params. Data changes only on deploy
+// (new process). Huge generic results are not pinned; callers
+// sort/mutate, so hand out a copy.
+const searchMemoPage=new Map();let searchMemoPageRows=0;
+function searchAllPage(nt,ft){
+ const key=nt+'\0'+(ft||'');
+ const hit=searchMemoPage.get(key);
+ if(hit){searchMemoPage.delete(key);searchMemoPage.set(key,hit);return hit.slice();}
+ const scored=searchAllPageCompute(nt,ft);
+ // Row budget, not entry count: a generic স্কুল result is 36k
+ // scored objects (~4MB) and was exactly the repeat cost worth
+ // caching; 150k rows bounds the memo near ~15MB.
+ searchMemoPage.set(key,scored);searchMemoPageRows+=scored.length;
+ while(searchMemoPage.size>96||searchMemoPageRows>150000){
+   const k=searchMemoPage.keys().next().value;
+   if(k===key)break;
+   searchMemoPageRows-=searchMemoPage.get(k).length;searchMemoPage.delete(k);
+ }
+ return scored.slice();
 }
 // Shared error page (round 24): 400/404/405 all render BN/EN, noindex,
 // no-store (status!==200 below), with a way back — list (when a table is
