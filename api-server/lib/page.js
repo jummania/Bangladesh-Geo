@@ -16,7 +16,7 @@ const CACHE_CDN='public, max-age=0, s-maxage=2592000, stale-while-revalidate=604
 // not misleading later. Update this ONE constant when data changes;
 // never render today's date automatically. shell.html/app.js carry the
 // same text as fallback/JS-toggle mirror — keep them in sync.
-const DATA_UPDATED='2026-12-28';
+const DATA_UPDATED='2026-12-31';
 const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const bnM=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
  const enM=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -28,7 +28,7 @@ const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
 // glance. Read from the deployed clone's .git (repo root is one level
 // above api-server/). Zip deploys have no .git: BUILD_VERSION
 // fallback, bump it with each plainNNN commit. Cached 60s.
-const BUILD_VERSION='plain232';
+const BUILD_VERSION='plain237';
 let versionCache={at:0,hash:''};
 function deployedHash(){
  const now=Date.now();
@@ -628,6 +628,33 @@ function flowClause(table,row,html){
  const joined=names.length>1?names.slice(0,-1).join(', ')+' ও '+names[names.length-1]:names[0];
  return `, যা ${joined} জেলায় প্রবাহিত`;
 }
+
+// Direction from the immediate parent's centroid (Jumman, 2026-12-31):
+// computed coordinates are approximate, so the sentence says আনুমানিক.
+// Admin places only; rivers/haors/bils flow, they do not sit in a direction.
+const DIRECTION_TABLES=new Set(['villages','unions','upazilas','districts','municipalities','municipality-areas','city-corporations','city-areas']);
+function directionClause(table,row,chain,html){
+ if(!DIRECTION_TABLES.has(table)||row.latitude==null||row.longitude==null||!chain.length)return '';
+ const par=chain.find(p=>p.row.latitude!=null&&p.row.longitude!=null);
+ if(!par)return '';
+ const dy=(row.latitude-par.row.latitude)*111,dx=(row.longitude-par.row.longitude)*102;
+ const dist=Math.hypot(dx,dy);
+ const bnDirs=['উত্তর','উত্তর-পূর্ব','পূর্ব','দক্ষিণ-পূর্ব','দক্ষিণ','দক্ষিণ-পশ্চিম','পশ্চিম','উত্তর-পশ্চিম'];
+ const enDirs=['northern','north-eastern','eastern','south-eastern','southern','south-western','western','north-western'];
+ const idx=Math.round(((Math.atan2(dx,dy)*180/Math.PI)+360)%360/45)%8;
+ if(isEn()){
+  const name=html?`<a href="${detailPath(par.table,par.row)}?lang=en">${esc(parentEn(par))}</a>`:parentEn(par);
+  return dist<2?` It is approximately near the centre of ${name}.`
+   :` It is approximately in the ${enDirs[idx]} part of ${name}.`;
+ }
+ const n=String(nm(par.row)).split(',')[0].trim(),t=TABLES[par.table].bn;
+ const norm=x=>x.replace(/\u09df/g,'\u09af\u09bc');
+ const full=norm(n).includes(norm(t))?n:n+' '+t;
+ const gen=full+(/া$/.test(full)?'র':'ের');
+ const name=html?`<a href="${detailPath(par.table,par.row)}">${esc(gen)}</a>`:gen;
+ return dist<2?` এটি ${name} আনুমানিক মাঝামাঝি অংশে অবস্থিত।`
+  :` এটি ${name} আনুমানিক ${bnDirs[idx]} দিকে অবস্থিত।`;
+}
 function describeParts(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
@@ -636,7 +663,7 @@ function describeParts(table,row,chain){
   const flowEn=flowClause(table,row,false);
   if(flowEn)first+=flowEn;
   else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>parentEn(p)).join(', ')}`;
-  first+='.';
+  first+='.'+directionClause(table,row,chain,false);
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
   if(prEn)first+=` It is a distributary of ${nm(prEn)}.`;
   const agg=row.population==null?rowTotals(table,row):null;
@@ -656,7 +683,7 @@ function describeParts(table,row,chain){
  const flowBn=flowClause(table,row,false);
  if(flowBn)first+=flowBn;
  else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
- first+='।';
+ first+='।'+directionClause(table,row,chain,false);
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি ${nm(prBn)}-এর শাখা নদী।`;
  const agg=row.population==null?rowTotals(table,row):null;
@@ -677,6 +704,19 @@ function describe(table,row,chain){return describeParts(table,row,chain).filter(
 // own detail page (union/upazila/district/division/...). The numeric facts
 // (population breakdown, households, location…) go in the structured
 // facts table below instead of a comma-separated line.
+// Question-based answer (Jumman, 2026-12-31: people search
+// 'ঢাকা আদাবর কোথায়'): the detail sentence already answers where
+// (smallest parent chain) and stays visible in the previous design;
+// mirror that same on-page information in FAQPage schema for Google.
+// Only when a location is actually evidenced (chain, location text or
+// flowing districts); otherwise no question we cannot answer.
+function whereQuestion(table,row,chain){
+ const flow=flowClause(table,row,false);
+ const loc=isEn()?row.location_text_en:row.location_text_bn;
+ if(!flow&&!chain.length&&!loc)return null;
+ if(isEn())return flow?`Where does ${nm(row)} flow?`:`Where is ${nm(row)}?`;
+ return flow?`${nm(row)} কোথায় প্রবাহিত?`:`${nm(row)} কোথায়?`;
+}
 function describeHtml(table,row,chain){
  const cfg=TABLES[table];
  if(isEn()){
@@ -685,7 +725,7 @@ function describeHtml(table,row,chain){
   const flowEnH=flowClause(table,row,true);
   if(flowEnH)first+=flowEnH;
   else if(chain.length||locEn)first+=`, located in ${locEn}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}?lang=en">${esc(parentEn(p))}</a>`).join(', ')}`;
-  first+='.';
+  first+='.'+directionClause(table,row,chain,true);
   const prEn=table==='rivers'?byId('rivers',row.parent_river_id):null;
   if(prEn)first+=` It is a distributary of <a href="${detailPath('rivers',prEn)}?lang=en">${esc(nm(prEn))}</a>.`;
   return `<p class="detail-sentence">${first}</p>`;
@@ -695,7 +735,7 @@ function describeHtml(table,row,chain){
  const flowBnH=flowClause(table,row,true);
  if(flowBnH)first+=flowBnH;
  else if(chain.length||loc)first+=`, যা ${loc}${chain.map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
- first+='।';
+ first+='।'+directionClause(table,row,chain,true);
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি <a href="${detailPath('rivers',prBn)}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
  return `<p class="detail-sentence">${first}</p>`;
@@ -1229,7 +1269,7 @@ const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:
  footDisclaimer:'Disclaimer',footEditorial:'Editorial & Fact-Checking Policy',
  footContact:'Contact',footIssues:'Report an error (GitHub Issues)',
  footCopyright:'© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania). All rights reserved.',
- lastUpdated:'Last updated: 28 December 2026',
+ lastUpdated:'Last updated: 31 December 2026',
  footLicence:'Data CC BY 4.0 (credit: Bangladesh Geo by Sharif Uddin Jumman (Jummania), https://geo.jummania.com/) · Code Apache 2.0'};
 const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
  filterPh:'Search this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
@@ -2941,6 +2981,7 @@ module.exports=async(req,res)=>{
         {'@type':'Place',name:nmEn(row),alternateName:nm(row),description:desc,url:SITE+detailPath(table,row),
          ...(chain.length?{containedInPlace:chain.map(p=>({'@type':'Place',name:nm(p.row),url:SITE+detailPath(p.table,p.row)}))}:{}),
          ...(row.latitude!=null&&row.longitude!=null?{geo:{'@type':'GeoCoordinates',latitude:row.latitude,longitude:row.longitude}}:{})},
+        ...(whereQuestion(table,row,chain)?[{'@type':'FAQPage',mainEntity:[{'@type':'Question',name:whereQuestion(table,row,chain),acceptedAnswer:{'@type':'Answer',text:describeParts(table,row,chain)[0]}}]}]:[]),
       ]};
       // Every list that sits under this parent: child table first, then
       // the rest. Round 42: RELATED mirrors the API parent filters

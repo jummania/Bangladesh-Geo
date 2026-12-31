@@ -6,8 +6,9 @@
     "name_en": "Chattogram District",
     "formed_year": 1666,
     "bbs_code": "15",
-    "latitude": 22.356851,
-    "longitude": 91.7831819
+    "latitude": 22.43376469,
+    "longitude": 91.84532371,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 2,
@@ -16,8 +17,9 @@
     "name_en": "Rangpur District",
     "formed_year": 1769,
     "bbs_code": "85",
-    "latitude": 25.7438916,
-    "longitude": 89.275227
+    "latitude": 25.62054831,
+    "longitude": 89.24933969,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 3,
@@ -26,8 +28,9 @@
     "name_en": "Dhaka District",
     "formed_year": 1772,
     "bbs_code": "26",
-    "latitude": 23.810332,
-    "longitude": 90.4125181
+    "latitude": 23.78656107,
+    "longitude": 90.22220176,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 4,
@@ -36,8 +39,9 @@
     "name_en": "Rajshahi District",
     "formed_year": 1772,
     "bbs_code": "81",
-    "latitude": 24.3635886,
-    "longitude": 88.6241351
+    "latitude": 24.48353782,
+    "longitude": 88.64879101,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 5,
@@ -46,8 +50,9 @@
     "name_en": "Jashore District",
     "formed_year": 1781,
     "bbs_code": "41",
-    "latitude": 23.1634014,
-    "longitude": 89.2181664
+    "latitude": 23.10202719,
+    "longitude": 89.17681673,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 6,
@@ -56,8 +61,9 @@
     "name_en": "Sylhet District",
     "formed_year": 1782,
     "bbs_code": "91",
-    "latitude": 24.8949294,
-    "longitude": 91.8687063
+    "latitude": 24.90325164,
+    "longitude": 91.99090024,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 7,
@@ -66,8 +72,9 @@
     "name_en": "Faridpur District",
     "formed_year": 1786,
     "bbs_code": "29",
-    "latitude": 23.5423919,
-    "longitude": 89.6308921
+    "latitude": 23.47570823,
+    "longitude": 89.83864765,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 8,
@@ -76,8 +83,9 @@
     "name_en": "Dinajpur District",
     "formed_year": 1786,
     "bbs_code": "27",
-    "latitude": 25.6279123,
-    "longitude": 88.6331758
+    "latitude": 25.59380111,
+    "longitude": 88.80689761,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 9,
@@ -86,8 +94,9 @@
     "name_en": "Mymensingh District",
     "formed_year": 1787,
     "bbs_code": "61",
-    "latitude": 24.7471492,
-    "longitude": 90.4202734
+    "latitude": 24.73119154,
+    "longitude": 90.45778287,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 10,
@@ -96,8 +105,9 @@
     "name_en": "Cumilla District",
     "formed_year": 1790,
     "bbs_code": "19",
-    "latitude": 23.4606574,
-    "longitude": 91.1809065
+    "latitude": 23.39694819,
+    "longitude": 91.04246377,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 11,
@@ -106,8 +116,9 @@
     "name_en": "Barishal District",
     "formed_year": 1797,
     "bbs_code": "06",
-    "latitude": 22.7010021,
-    "longitude": 90.3534511
+    "latitude": 22.827554,
+    "longitude": 90.33620681,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 12,
@@ -116,8 +127,9 @@
     "name_en": "Noakhali District",
     "formed_year": 1821,
     "bbs_code": "75",
-    "latitude": 22.8723789,
-    "longitude": 91.0973184
+    "latitude": 22.8741723,
+    "longitude": 91.09012253,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 13,
@@ -126,8 +138,9 @@
     "name_en": "Bogura District",
     "formed_year": 1821,
     "bbs_code": "10",
-    "latitude": 24.848078,
-    "longitude": 89.3729633
+    "latitude": 24.80729999,
+    "longitude": 89.34637692,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 14,
@@ -136,8 +149,9 @@
     "name_en": "Pabna District",
     "formed_year": 1832,
     "bbs_code": "76",
-    "latitude": 24.0128563,
-    "longitude": 89.2590572
+    "latitude": 24.06937734,
+    "longitude": 89.38780635,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 15,
@@ -146,8 +160,9 @@
     "name_en": "Khulna District",
     "formed_year": 1882,
     "bbs_code": "47",
-    "latitude": 22.845641,
-    "longitude": 89.5403279
+    "latitude": 22.69619091,
+    "longitude": 89.4502387,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 16,
@@ -156,8 +171,9 @@
     "name_en": "Kushtia District",
     "formed_year": 1947,
     "bbs_code": "50",
-    "latitude": 23.8906995,
-    "longitude": 89.1099368
+    "latitude": 23.90707602,
+    "longitude": 89.04917146,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 17,
@@ -166,8 +182,9 @@
     "name_en": "Tangail District",
     "formed_year": 1969,
     "bbs_code": "93",
-    "latitude": 24.3917427,
-    "longitude": 89.9948257
+    "latitude": 24.36030837,
+    "longitude": 89.97951361,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 18,
@@ -176,8 +193,9 @@
     "name_en": "Patuakhali District",
     "formed_year": 1969,
     "bbs_code": "78",
-    "latitude": 22.2248632,
-    "longitude": 90.4547503
+    "latitude": 22.17892684,
+    "longitude": 90.35234156,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 19,
@@ -186,8 +204,9 @@
     "name_en": "Jamalpur District",
     "formed_year": 1978,
     "bbs_code": "39",
-    "latitude": 25.0830926,
-    "longitude": 89.7853218
+    "latitude": 24.97427524,
+    "longitude": 89.86123723,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 20,
@@ -196,8 +215,9 @@
     "name_en": "Bandarban District",
     "formed_year": 1981,
     "bbs_code": "03",
-    "latitude": 21.8311002,
-    "longitude": 92.3686321
+    "latitude": 21.83329491,
+    "longitude": 92.30190427,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 21,
@@ -206,8 +226,9 @@
     "name_en": "Khagrachari District",
     "formed_year": 1983,
     "bbs_code": "46",
-    "latitude": 23.1321751,
-    "longitude": 91.949021
+    "latitude": 23.09306421,
+    "longitude": 91.93279131,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 22,
@@ -216,8 +237,9 @@
     "name_en": "Rangamati District",
     "formed_year": 1983,
     "bbs_code": "84",
-    "latitude": 22.6573498,
-    "longitude": 92.1732708
+    "latitude": 22.78364928,
+    "longitude": 92.22098078,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 23,
@@ -226,8 +248,9 @@
     "name_en": "Gazipur District",
     "formed_year": 1984,
     "bbs_code": "33",
-    "latitude": 23.9999405,
-    "longitude": 90.4202724
+    "latitude": 24.09347975,
+    "longitude": 90.44757019,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 24,
@@ -236,8 +259,9 @@
     "name_en": "Gopalganj District",
     "formed_year": 1984,
     "bbs_code": "35",
-    "latitude": 23.0488146,
-    "longitude": 89.8879304
+    "latitude": 23.12340097,
+    "longitude": 89.90084937,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 25,
@@ -246,8 +270,9 @@
     "name_en": "Kishoreganj District",
     "formed_year": 1984,
     "bbs_code": "48",
-    "latitude": 24.4034905,
-    "longitude": 90.7722974
+    "latitude": 24.36188443,
+    "longitude": 90.89564087,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 26,
@@ -256,8 +281,9 @@
     "name_en": "Madaripur District",
     "formed_year": 1984,
     "bbs_code": "54",
-    "latitude": 23.2393346,
-    "longitude": 90.1869644
+    "latitude": 23.24707009,
+    "longitude": 90.16487594,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 27,
@@ -266,8 +292,9 @@
     "name_en": "Manikganj District",
     "formed_year": 1984,
     "bbs_code": "56",
-    "latitude": 23.8616512,
-    "longitude": 90.0003228
+    "latitude": 23.8502018,
+    "longitude": 89.96487857,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 28,
@@ -276,8 +303,9 @@
     "name_en": "Munshiganj District",
     "formed_year": 1984,
     "bbs_code": "59",
-    "latitude": 23.4980931,
-    "longitude": 90.4126621
+    "latitude": 23.52802933,
+    "longitude": 90.43519921,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 29,
@@ -286,8 +314,9 @@
     "name_en": "Narayanganj District",
     "formed_year": 1984,
     "bbs_code": "67",
-    "latitude": 23.6315743,
-    "longitude": 90.4974359
+    "latitude": 23.72678356,
+    "longitude": 90.58553661,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 30,
@@ -296,8 +325,9 @@
     "name_en": "Narsingdi District",
     "formed_year": 1984,
     "bbs_code": "68",
-    "latitude": 24.134378,
-    "longitude": 90.7860057
+    "latitude": 23.99694698,
+    "longitude": 90.76270834,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 31,
@@ -306,8 +336,9 @@
     "name_en": "Rajbari District",
     "formed_year": 1984,
     "bbs_code": "82",
-    "latitude": 23.715134,
-    "longitude": 89.5874819
+    "latitude": 23.72028006,
+    "longitude": 89.55197025,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 32,
@@ -316,8 +347,9 @@
     "name_en": "Shariatpur District",
     "formed_year": 1984,
     "bbs_code": "86",
-    "latitude": 23.2423214,
-    "longitude": 90.4347711
+    "latitude": 23.23286418,
+    "longitude": 90.41985176,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 33,
@@ -326,8 +358,9 @@
     "name_en": "Bagerhat District",
     "formed_year": 1984,
     "bbs_code": "01",
-    "latitude": 22.6602436,
-    "longitude": 89.7895478
+    "latitude": 22.64307072,
+    "longitude": 89.77527626,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 34,
@@ -336,8 +369,9 @@
     "name_en": "Chuadanga District",
     "formed_year": 1984,
     "bbs_code": "18",
-    "latitude": 23.6160512,
-    "longitude": 88.8263006
+    "latitude": 23.60791254,
+    "longitude": 88.85831481,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 35,
@@ -346,8 +380,9 @@
     "name_en": "Jhenaidah District",
     "formed_year": 1984,
     "bbs_code": "44",
-    "latitude": 23.5449873,
-    "longitude": 89.1726031
+    "latitude": 23.49262914,
+    "longitude": 89.09622483,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 36,
@@ -356,8 +391,9 @@
     "name_en": "Magura District",
     "formed_year": 1984,
     "bbs_code": "55",
-    "latitude": 23.4854655,
-    "longitude": 89.4198305
+    "latitude": 23.45817093,
+    "longitude": 89.44433374,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 37,
@@ -366,8 +402,9 @@
     "name_en": "Meherpur District",
     "formed_year": 1984,
     "bbs_code": "57",
-    "latitude": 23.8051991,
-    "longitude": 88.6723578
+    "latitude": 23.80070519,
+    "longitude": 88.72015448,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 38,
@@ -376,8 +413,9 @@
     "name_en": "Narail District",
     "formed_year": 1984,
     "bbs_code": "65",
-    "latitude": 23.1162929,
-    "longitude": 89.5840404
+    "latitude": 23.14265223,
+    "longitude": 89.58479672,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 39,
@@ -386,8 +424,9 @@
     "name_en": "Satkhira District",
     "formed_year": 1984,
     "bbs_code": "87",
-    "latitude": 22.3154812,
-    "longitude": 89.1114525
+    "latitude": 22.58571282,
+    "longitude": 89.10451006,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 40,
@@ -396,8 +435,9 @@
     "name_en": "Brahmanbaria District",
     "formed_year": 1984,
     "bbs_code": "12",
-    "latitude": 23.9608181,
-    "longitude": 91.1115014
+    "latitude": 23.92781403,
+    "longitude": 91.10272197,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 41,
@@ -406,8 +446,9 @@
     "name_en": "Chandpur District",
     "formed_year": 1984,
     "bbs_code": "13",
-    "latitude": 23.2320991,
-    "longitude": 90.663075
+    "latitude": 23.28325779,
+    "longitude": 90.77896037,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 42,
@@ -416,8 +457,9 @@
     "name_en": "Coxsbazar District",
     "formed_year": 1984,
     "bbs_code": "22",
-    "latitude": 21.4272283,
-    "longitude": 92.0058074
+    "latitude": 21.48068937,
+    "longitude": 92.06573614,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 43,
@@ -426,8 +468,9 @@
     "name_en": "Feni District",
     "formed_year": 1984,
     "bbs_code": "30",
-    "latitude": 22.9408784,
-    "longitude": 91.4066646
+    "latitude": 23.01872501,
+    "longitude": 91.40133042,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 44,
@@ -436,8 +479,9 @@
     "name_en": "Lakshmipur District",
     "formed_year": 1984,
     "bbs_code": "51",
-    "latitude": 22.9446744,
-    "longitude": 90.8281907
+    "latitude": 22.97172516,
+    "longitude": 90.85213039,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 45,
@@ -446,8 +490,9 @@
     "name_en": "Joypurhat District",
     "formed_year": 1984,
     "bbs_code": "38",
-    "latitude": 25.0947349,
-    "longitude": 89.0944937
+    "latitude": 25.0854097,
+    "longitude": 89.08416528,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 46,
@@ -456,8 +501,9 @@
     "name_en": "Naogaon District",
     "formed_year": 1984,
     "bbs_code": "64",
-    "latitude": 24.9131597,
-    "longitude": 88.7530952
+    "latitude": 24.90551481,
+    "longitude": 88.73340471,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 47,
@@ -466,8 +512,9 @@
     "name_en": "Natore District",
     "formed_year": 1984,
     "bbs_code": "69",
-    "latitude": 24.410243,
-    "longitude": 89.0076177
+    "latitude": 24.38455333,
+    "longitude": 89.07647705,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 48,
@@ -476,8 +523,9 @@
     "name_en": "Chapainawabganj District",
     "formed_year": 1984,
     "bbs_code": "70",
-    "latitude": 24.7413111,
-    "longitude": 88.2912069
+    "latitude": 24.72980438,
+    "longitude": 88.25275643,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 49,
@@ -486,8 +534,9 @@
     "name_en": "Sirajganj District",
     "formed_year": 1984,
     "bbs_code": "88",
-    "latitude": 24.3141115,
-    "longitude": 89.5699615
+    "latitude": 24.38860275,
+    "longitude": 89.5853307,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 50,
@@ -496,8 +545,9 @@
     "name_en": "Habiganj District",
     "formed_year": 1984,
     "bbs_code": "36",
-    "latitude": 24.4771236,
-    "longitude": 91.4506565
+    "latitude": 24.35079173,
+    "longitude": 91.45896383,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 51,
@@ -506,8 +556,9 @@
     "name_en": "Moulvibazar District",
     "formed_year": 1984,
     "bbs_code": "58",
-    "latitude": 24.3095344,
-    "longitude": 91.7314903
+    "latitude": 24.50239318,
+    "longitude": 91.909739,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 52,
@@ -516,8 +567,9 @@
     "name_en": "Sunamganj District",
     "formed_year": 1984,
     "bbs_code": "90",
-    "latitude": 25.0714535,
-    "longitude": 91.3991627
+    "latitude": 24.95097503,
+    "longitude": 91.41035317,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 53,
@@ -526,8 +578,9 @@
     "name_en": "Gaibandha District",
     "formed_year": 1984,
     "bbs_code": "32",
-    "latitude": 25.3296928,
-    "longitude": 89.5429652
+    "latitude": 25.27731999,
+    "longitude": 89.46040812,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 54,
@@ -536,8 +589,9 @@
     "name_en": "Kurigram District",
     "formed_year": 1984,
     "bbs_code": "49",
-    "latitude": 25.8072414,
-    "longitude": 89.6294746
+    "latitude": 25.77701041,
+    "longitude": 89.67202427,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 55,
@@ -546,8 +600,9 @@
     "name_en": "Lalmonirhat District",
     "formed_year": 1984,
     "bbs_code": "52",
-    "latitude": 25.9923398,
-    "longitude": 89.2847251
+    "latitude": 25.99374004,
+    "longitude": 89.30922706,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 56,
@@ -556,8 +611,9 @@
     "name_en": "Nilphamari District",
     "formed_year": 1984,
     "bbs_code": "73",
-    "latitude": 25.8482798,
-    "longitude": 88.9414134
+    "latitude": 26.00975907,
+    "longitude": 88.91101268,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 57,
@@ -566,8 +622,9 @@
     "name_en": "Panchagarh District",
     "formed_year": 1984,
     "bbs_code": "77",
-    "latitude": 26.2708705,
-    "longitude": 88.5951751
+    "latitude": 26.30059444,
+    "longitude": 88.57881776,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 58,
@@ -576,8 +633,9 @@
     "name_en": "Thakurgaon District",
     "formed_year": 1984,
     "bbs_code": "94",
-    "latitude": 26.0418392,
-    "longitude": 88.4282616
+    "latitude": 25.94020645,
+    "longitude": 88.31746771,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 59,
@@ -586,8 +644,9 @@
     "name_en": "Netrokona District",
     "formed_year": 1984,
     "bbs_code": "72",
-    "latitude": 24.8103284,
-    "longitude": 90.8656415
+    "latitude": 24.88714626,
+    "longitude": 90.8095734,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 60,
@@ -596,8 +655,9 @@
     "name_en": "Sherpur District",
     "formed_year": 1984,
     "bbs_code": "89",
-    "latitude": 25.0746235,
-    "longitude": 90.1494904
+    "latitude": 25.07920991,
+    "longitude": 90.06923864,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 61,
@@ -606,8 +666,9 @@
     "name_en": "Barguna District",
     "formed_year": 1984,
     "bbs_code": "04",
-    "latitude": 22.0952915,
-    "longitude": 90.1120696
+    "latitude": 22.1531403,
+    "longitude": 90.11505542,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 62,
@@ -616,8 +677,9 @@
     "name_en": "Bhola District",
     "formed_year": 1984,
     "bbs_code": "09",
-    "latitude": 22.1785315,
-    "longitude": 90.7101023
+    "latitude": 22.41493049,
+    "longitude": 90.73032489,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 63,
@@ -626,8 +688,9 @@
     "name_en": "Jhalakathi District",
     "formed_year": 1984,
     "bbs_code": "42",
-    "latitude": 22.57208,
-    "longitude": 90.1869644
+    "latitude": 22.60632426,
+    "longitude": 90.19797052,
+    "coordinate_precision": "village_mean_centroid"
   },
   {
     "id": 64,
@@ -636,7 +699,8 @@
     "name_en": "Pirojpur District",
     "formed_year": 1984,
     "bbs_code": "79",
-    "latitude": 22.5790744,
-    "longitude": 89.9759264
+    "latitude": 22.61082672,
+    "longitude": 90.00666675,
+    "coordinate_precision": "village_mean_centroid"
   }
 ]
