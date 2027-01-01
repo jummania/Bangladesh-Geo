@@ -26,7 +26,7 @@ const TABLES={
  'hill-upazilas':{file:'hill_upazilas',filters:['upazila_id','district_id','division_id','hill_id']},
  waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
  forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type','area_ha','established_year']},
- 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','status_bn','train_count','platforms','tracks','parking','bicycle','disabled_access','line_en','line_bn','opened_year','closed_year']},
+ 'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','line_en','line_bn','opened_year','closed_year']},
  'railway-station-divisions':{file:'railway_station_divisions',filters:['division_id','railway_station_id']},
  'railway-station-districts':{file:'railway_station_districts',filters:['district_id','division_id','railway_station_id']},
  'railway-station-upazilas':{file:'railway_station_upazilas',filters:['upazila_id','district_id','division_id','railway_station_id']},
@@ -39,20 +39,20 @@ const TABLES={
  'port-divisions':{file:'port_divisions',filters:['division_id','port_id']},
  'port-districts':{file:'port_districts',filters:['district_id','division_id','port_id']},
  'port-upazilas':{file:'port_upazilas',filters:['upazila_id','district_id','division_id','port_id']},
- 'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private','beds']},
+ 'health-facilities':{file:'health_facilities',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','type_bn','agency','is_private']},
  'education-institutions':{file:'education_institutions',filters:['thana_id','upazila_id','district_id','division_id','eiin','type','level','management','is_mpo','post_office_en']},
- 'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','teachers','students','cluster_en','cluster_bn']},
- 'power-plants':{file:'power_plants',filters:['union_id','thana_id','municipality_id','upazila_id','district_id','division_id','fuel','owner_en','ownership','status','capacity_mw']},
+ 'primary-schools':{file:'primary_schools',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','code','type','cluster_en','cluster_bn']},
+ 'power-plants':{file:'power_plants',filters:['union_id','thana_id','municipality_id','upazila_id','district_id','division_id','fuel','owner_en','ownership']},
  cantonments:{file:'cantonments',filters:['union_id','thana_id','upazila_id','district_id','division_id']},
- hatbazars:{file:'hatbazars',filters:['union_id','upazila_id','district_id','division_id','area_acres','chandina_viti_count']},
+ hatbazars:{file:'hatbazars',filters:['union_id','upazila_id','district_id','division_id']},
  'fire-stations':{file:'fire_stations',filters:['union_id','thana_id','municipality_id','upazila_id','city_area_id','district_id','division_id','type']},
  'bus-terminals':{file:'bus_terminals',filters:['city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','district_id','division_id','type']},
  mouzas:{file:'mouzas',filters:['union_id','municipality_id','city_corporation_id','upazila_id','district_id','division_id','code','ward']},
  'bank-branches':{file:'bank_branches',filters:['thana_id','upazila_id','district_id','division_id','bank_en','bank_code','branch_code','is_head_office']},
- 'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','seats']},
- 'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','status','discovery_year']},
+ 'medical-colleges':{file:'medical_colleges',filters:['union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type']},
+ 'gas-fields':{file:'gas_fields',filters:['union_id','thana_id','upazila_id','district_id','division_id','discovery_year']},
  'gi-products':{file:'gi_products',filters:['union_id','thana_id','upazila_id','district_id','division_id','application_year','certificate_year']},
- 'export-processing-zones':{file:'export_processing_zones',filters:['union_id','thana_id','upazila_id','district_id','division_id','type','status','established_year','area_acres']},
+ 'export-processing-zones':{file:'export_processing_zones',filters:['union_id','thana_id','upazila_id','district_id','division_id','type','established_year','area_acres']},
  'weather-stations':{file:'weather_stations',filters:['union_id','thana_id','upazila_id','district_id','division_id','established_year','altitude_m']},
  universities:{file:'universities',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','eiin','established_year']},
  'university-divisions':{file:'university_divisions',filters:['division_id','university_id']},
@@ -229,7 +229,7 @@ const ADMIN_SUFFIX_FOLDED=ADMIN_SUFFIX.map(s=>foldBn(s));
 const adminExact=(table,v,term,folded)=>ADMIN_TABLES.has(table)
   &&(folded?ADMIN_SUFFIX_FOLDED:ADMIN_SUFFIX).some(s=>v===term+s);
 
-const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','location_text_bn','bbs_code','station_code','code','eiin','branch_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','tags','tags_bn','tags_en','status','status_bn'];
+const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','bbs_code','station_code','code','eiin','branch_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','tags','tags_bn','tags_en','status'];
 // Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
 // were not search fields at all — universities q=সরকারি/public, thanas
 // q=মেট্রোপলিটন থানা, ports q=ঘোষিত/চালু, chars q=বিচ্ছিন্ন চর all
@@ -237,7 +237,7 @@ const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_e
 // label, raw enum, short alias): substring would trap — সরকারি is
 // inside বেসরকারি, মেট্রোপলিটন inside নন-মেট্রোপলিটন, চালু inside
 // চালু হয়নি. Aliases are stored '\n'-joined in the field's val slot.
-const CATEGORY_FIELDS=new Set(['type','type_bn','type_en','tags','tags_bn','tags_en','status','status_bn']);
+const CATEGORY_FIELDS=new Set(['type','type_bn','type_en','tags','tags_bn','tags_en','status']);
 const TYPE_LABEL_BN={natural_lake:'হ্রদ',dighi:'দীঘি',pond:'পুকুর ও জলাশয়',reservoir:'জলাধার',liberation_war_memorial:'মুক্তিযুদ্ধের স্মৃতিস্তম্ভ',historic_fort:'ঐতিহাসিক দুর্গ',archaeological_museum:'প্রত্নতাত্ত্বিক জাদুঘর',heritage_structure:'ঐতিহ্যবাহী স্থাপনা',pilgrimage_site:'ধর্মীয় তীর্থস্থান',cultural_centre:'সাংস্কৃতিক কেন্দ্র',archaeological_site:'প্রত্নতাত্ত্বিক স্থান',ancient_city:'প্রাচীন নগরী',fort:'দুর্গ ও কেল্লা',museum:'জাদুঘর',zamindar_house:'জমিদারবাড়ি',rajbari:'রাজবাড়ি',memorial:'স্মৃতিসৌধ',sculpture:'ভাস্কর্য',mosque:'মসজিদ',temple:'মন্দির',church:'গির্জা ও প্যাগোডা',shrine:'মাজার ও সমাধি',monastery:'মঠ ও আশ্রম',house:'বাড়ি ও ভবন',education:'শিক্ষাপ্রতিষ্ঠান',beach:'সমুদ্র সৈকত',waterfall:'ঝরনা',hill:'পাহাড় ও ভ্যালি',cave:'গুহা ও সুড়ঙ্গ',forest:'বন ও অভয়ারণ্য',tea_garden:'চা বাগান',park:'পার্ক ও উদ্যান',zoo:'চিড়িয়াখানা',resort:'রিসোর্ট ও হোটেল',lake:'লেক, দীঘি ও পুকুর',haor_bil:'হাওর ও বিল',river:'নদী ও খাল',island:'দ্বীপ ও চর',bridge:'সেতু ও বাঁধ',ghat:'ঘাট',market:'হাটবাজার',village:'গ্রাম ও পল্লী',fair:'মেলা',theatre:'থিয়েটার',stadium:'স্টেডিয়াম ও মাঠ',tree:'গাছ',transport:'বন্দর ও স্টেশন',government:'সরকারি প্রাথমিক বিদ্যালয়',nationalized:'সদ্য জাতীয়করণকৃত বিদ্যালয়',experimental:'পরীক্ষণ বিদ্যালয়',mass_grave:'গণকবর',killing_field:'বধ্যভূমি',boddhobhumi:'বধ্যভূমি',torture_centre:'নির্যাতন কেন্দ্র',genocide_site:'গণহত্যার স্থান',forest_range:'বন রেঞ্জ',cantonment:'সেনানিবাস',forest:'বন',national_park:'জাতীয় উদ্যান',wildlife_sanctuary:'বন্যপ্রাণী অভয়ারণ্য',ecopark:'ইকোপার্ক',safari_park:'সাফারি পার্ক',other:'অন্যান্য',detached_char:'বিচ্ছিন্ন চর',attached_char:'সংলগ্ন চর',sea:'সমুদ্রবন্দর',river:'নদীবন্দর',land:'স্থলবন্দর',international:'আন্তর্জাতিক',domestic:'অভ্যন্তরীণ',domestic_prior_approval:'অভ্যন্তরীণ (পূর্বানুমতি)',domestic_no_service:'অভ্যন্তরীণ (সেবা নেই)',under_construction:'নির্মাণাধীন',railway_station:'রেলস্টেশন',public:'সরকারি',armed_forces:'সশস্ত্র বাহিনী',private:'বেসরকারি',cbhe:'সিবিএইচই',planned:'প্রস্তাবিত',epz:'রপ্তানি প্রক্রিয়াকরণ অঞ্চল',economic_zone:'অর্থনৈতিক অঞ্চল'};
 const TYPE_LABEL_EN={natural_lake:'Lake',dighi:'Dighi',pond:'Pond & waterbody',reservoir:'Reservoir',liberation_war_memorial:'Liberation War memorial',historic_fort:'Historic fort',archaeological_museum:'Archaeological museum',heritage_structure:'Heritage structure',pilgrimage_site:'Religious pilgrimage site',cultural_centre:'Cultural centre',archaeological_site:'Archaeological site',ancient_city:'Ancient city',fort:'Fort',museum:'Museum',zamindar_house:'Zamindar house',rajbari:'Rajbari',memorial:'Memorial',sculpture:'Sculpture',mosque:'Mosque',temple:'Temple',church:'Church & pagoda',shrine:'Shrine & tomb',monastery:'Monastery & ashram',house:'House & building',education:'Educational institution',beach:'Sea beach',waterfall:'Waterfall',hill:'Hill & valley',cave:'Cave & tunnel',forest:'Forest & sanctuary',tea_garden:'Tea garden',park:'Park & garden',zoo:'Zoo',resort:'Resort & hotel',lake:'Lake & pond',haor_bil:'Haor & bil',river:'River & canal',island:'Island & char',bridge:'Bridge & dam',ghat:'Ghat',market:'Market',village:'Village',fair:'Fair',theatre:'Theatre',stadium:'Stadium & field',tree:'Tree',transport:'Port & station',government:'Govt. Primary School',nationalized:'Newly Nationalized School',experimental:'Experimental School',international:'International',domestic:'Domestic',public:'Public',armed_forces:'Armed Forces',private:'Private',cantonment:'Cantonment',ecopark:'Ecopark',other:'Other',planned:'Planned',cbhe:'CBHE',domestic_prior_approval:'Domestic (prior approval)',domestic_no_service:'Domestic (no service)',under_construction:'Under construction',sea:'Sea port',river:'River port',land:'Land port',railway_station:'Railway station',national_park:'National park',wildlife_sanctuary:'Wildlife sanctuary',safari_park:'Safari park',forest_range:'Forest range',detached_char:'Detached char',attached_char:'Attached char',mass_grave:'Mass grave',killing_field:'Killing field',boddhobhumi:'Killing field',forest:'Forest',torture_centre:'Torture centre',genocide_site:'Genocide site',epz:'Export processing zone',economic_zone:'Economic zone'};
 const STATUS_LABEL_BN={proposed:'প্রস্তাবিত',closed:'বন্ধ',suspended:'স্থগিত',vanished:'হারিয়ে গেছে (নিমজ্জিত)',existing:'বিদ্যমান',declared:'ঘোষিত',operational:'চালু',operational_bot:'চালু (BOT)',declared_not_operational:'ঘোষিত, চালু হয়নি',declared_awaiting_activation:'ঘোষিত, চালুর অপেক্ষায়',declared_reconstruction:'ঘোষিত (পুনর্গঠনাধীন)',declared_closed_awaiting_reopening:'ঘোষিত, বন্ধ — পুনরায় চালুর অপেক্ষায়',under_construction:'নির্মাণাধীন',producing:'উৎপাদন চলছে',postponed:'স্থগিত',not_started:'শুরু হয়নি',operating:'চালু',under_development:'উন্নয়নাধীন',planned:'প্রস্তাবিত'};
@@ -988,7 +988,7 @@ function enrich(table,row,full){
    if(v)Object.assign(out,{population_total:v[0],households_total:v[1],population_male_total:v[2],population_female_total:v[3],population_hijra_total:v[4]});}
  // Child aggregates (all parents, 2026-12-28): mouza census totals
  // from its villages/city/municipality areas, plus numeric sums of
- // listed children (teachers/students/beds/seats/capacity/area).
+ // listed children (area).
  {if(table==='mouzas'){const v=dataStore.aggregatePop(row.id);
     if(v){out.population_total=v[0];out.households_total=v[1];
      out.population_male_total=v[2];out.population_female_total=v[3];
@@ -1089,9 +1089,9 @@ const RANGE_FIELDS={
  rivers:['length_km'],haors:['area_ha'],bils:['area_ha'],
  islands:['area_ha'],chars:['area_ha'],hills:['height_m'],
  waterfalls:['height_m'],forests:['area_ha','established_year'],
- 'railway-stations':['opened_year','closed_year','train_count'],
+ 'railway-stations':['opened_year','closed_year'],
  airports:['opened_year','elevation_m'],ports:['opened_year'],
- universities:['established_year'],'primary-schools':['teachers','students'],'medical-colleges':['seats'],'gas-fields':['discovery_year'],'power-plants':['capacity_mw'],'gi-products':['registration_no','application_year','certificate_year'],'export-processing-zones':['established_year','area_acres'],'weather-stations':['established_year','altitude_m']};
+ universities:['established_year'],'gas-fields':['discovery_year'],'gi-products':['registration_no','application_year','certificate_year'],'export-processing-zones':['established_year','area_acres'],'weather-stations':['established_year','altitude_m']};
 const rangeParams=table=>(RANGE_FIELDS[table]||[]).flatMap(f=>['min_'+f,'max_'+f]);
 const parseRangeValue=raw=>{
  const s=String(raw).replace(/[০-৯]/g,d=>'0123456789'['০১২৩৪৫৬৭৮৯'.indexOf(d)]).replace(/[,\s]/g,'');
@@ -1123,7 +1123,7 @@ function applyRanges(table,rows,q){
 // ?sort=<column>&order=asc|desc — same keys as the UI table headers.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','code','iata','beds','seats','discovery_year','registration_no','application_year','area_acres','teachers','students']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','code','iata','discovery_year','registration_no','application_year','area_acres']);
 function sortValue(table,row,key){
  const place=(t,id)=>{const r=id!=null?parents(t)[id]:null;return r?(r.name_bn||r.name_en):null;};
  const union=row.union_id?parents('unions')[row.union_id]:null;
@@ -1167,14 +1167,10 @@ function sortValue(table,row,key){
   case 'height_m':return row.height_m!=null?Number(row.height_m):null;
   case 'established_year':return row.established_year!=null?Number(row.established_year):null;
   case 'station_code':return row.station_code||null;
-  case 'beds':return row.beds!=null?Number(row.beds):null;
-  case 'seats':return row.seats!=null?Number(row.seats):null;
   case 'discovery_year':return row.discovery_year!=null?Number(row.discovery_year):null;
   case 'registration_no':return row.registration_no!=null?Number(row.registration_no):null;
   case 'application_year':return row.application_year!=null?Number(row.application_year):null;
   case 'area_acres':return row.area_acres!=null?Number(row.area_acres):null;
-  case 'teachers':return row.teachers!=null?Number(row.teachers):null;
-  case 'students':return row.students!=null?Number(row.students):null;
   case 'code':return row.code||null;
   case 'iata':return row.iata||null;
   case 'source_mouth':return row.source_mouth||null;
@@ -1718,7 +1714,7 @@ module.exports=async(req,res)=>{
        }
      }
    }
-   const NUMERIC_SORT={population:1,households:1,formed_year:1,length_km:1,height_m:1,area_ha:1,established_year:1,beds:1,seats:1,discovery_year:1,registration_no:1,application_year:1,area_acres:1,teachers:1,students:1};
+   const NUMERIC_SORT={population:1,households:1,formed_year:1,length_km:1,height_m:1,area_ha:1,established_year:1,discovery_year:1,registration_no:1,application_year:1,area_acres:1};
    if(!q.q&&!rangeKeys.length&&!filterKeys.length&&NUMERIC_SORT[q.sort]){
      const page0=pagination(q,dataStore.COUNTS[cfg.file]||0);
      const pageIds=dataStore.sortedIdsPage(parts[0],cfg.file,q.sort,q.order==='desc'?'desc':'asc',page0.offset,page0.perPage);

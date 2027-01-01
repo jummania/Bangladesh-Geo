@@ -195,9 +195,9 @@ function main() {
       // instead of SCAN + TEMP B-TREE over the whole table.
       const NUMERIC_INDEX_FIELDS = new Set(['population','households',
         'formed_year','length_km','height_m','area_ha','established_year',
-        'beds','seats','discovery_year','registration_no','application_year',
-        'area_acres','teachers','students','opened_year',
-        'closed_year','train_count','elevation_m','capacity_mw',
+        'discovery_year','registration_no','application_year',
+        'area_acres','opened_year',
+        'closed_year','elevation_m',
         'certificate_year','altitude_m','postcode']);
       keys.forEach((k, i) => {
         if (k !== 'id' && /_id$/.test(k))

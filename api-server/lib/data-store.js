@@ -453,8 +453,8 @@ function sortedIdsPage(table, name, field, direction, offset, limit) {
     src = { from: name, col: field, idCol: 'id', args: [],
       nullSql: `SELECT id FROM ${q(name)} WHERE ${q(field)} IS NULL ORDER BY id` };
   } else {
-    // Sort key the table does not carry (e.g. students on
-    // education_institutions): every value is missing, so the
+    // Sort key the table does not carry (e.g. a removed field):
+    // every value is missing, so the
     // order is plain id order; serve the page directly instead
     // of falling back to loading and sorting the whole table.
     const rows = stmt(`SELECT id FROM ${q(name)} ORDER BY id LIMIT ? OFFSET ?`)

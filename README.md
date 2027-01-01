@@ -129,17 +129,17 @@ Same table/field names in JSON, CSV and SQL. Main tables: `id`, `name_bn`, `name
 | `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Smallest evidenced parent; unused alternatives `null` |
 | `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | Parent river; postcode |
 | `name_bn`, `name_en` | all 42 main tables | Bengali / English name; may be `null` |
-| `type`, `status`, `tags` | 17, 5 and 1 main tables | Category/status code; array if multi-category |
+| `type`, `status`, `tags` | 17, 2 and 1 main tables | Category/status code; array if multi-category |
 | `formed_year` | 8 administrative tables | Year formed, where documented |
 | `bbs_code` | 10 administrative tables | Official BBS/geocode id |
 | `code`, `eiin`, `station_code`, `bank_code`, `branch_code`, `iata`, `icao`, `wmo_id`, `registration_no`, `postcode` | various | Official code |
 | `latitude`, `longitude` | 20 main tables | Decimal degrees; `null` if unverified |
 | `coordinate_precision` | 4 main tables | Exact / approximate / centroid |
 | `households`, `population`, `population_male`, `population_female`, `population_hijra` | `villages`, `city_areas`, `municipality_areas` | Census 2022 counts |
-| `description_bn`, `description_en`, `description` | 9 main tables | Source text |
-| `address_bn`, `address_en`, `location_text*` | various | Address / location text |
+| `description_bn`, `description_en`, `description` | 2 main tables (rivers, mass graves) | Source text |
+| `address_bn`, `address_en`, `location_text` | various | Address / location text |
 
-Table-specific examples: `ward`/`ward_code`, `mauza_en`/`mauza_code`/`village_code`, `length_km`/`source_mouth`/`outfall_mouth` (rivers), `area_ha`/`area_acres`, `height_m`, `segments` (haors/bils), `line_bn`/`line_en`/`platforms`/`tracks`/`train_count` (railway), `level`/`management`/`is_mpo` (education), `beds`/`agency`/`is_private` (health), `teachers`/`students` (primary), `seats` (medical), `fuel`/`ownership`/`capacity_mw` (power), `chandina_viti_count` (hatbazars), `registered_name_bn/en` (GI).
+Table-specific examples: `ward`/`ward_code`, `mauza_en`/`mauza_code`/`village_code`, `length_km`/`source_mouth`/`outfall_mouth` (rivers), `area_ha`/`area_acres`, `height_m`, `segments` (haors/bils), `line_bn`/`line_en` (railway), `level`/`management`/`is_mpo` (education), `agency`/`is_private` (health), `cluster_bn`/`cluster_en` (primary), `fuel`/`ownership` (power), `registered_name_bn/en` (GI).
 
 Field order: `id`, parent ids (smallest→largest), `name_bn`, `name_en`, rest. Junctions: `id`, entity id, parent id. Many-to-many is canonical in junctions, not id arrays (except `ports` `union_ids`/`thana_ids`).
 

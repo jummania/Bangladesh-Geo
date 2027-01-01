@@ -31,17 +31,12 @@ for(const file of ['villages','city_areas','municipality_areas']){
 // [childTable, [[field, aggregateKey], ...], parentFields|null]
 // null parentFields = every geographic parent field the row matches.
 const SPECS=[
- ['primary-schools',[['teachers','primary_teachers'],['students','primary_students']],null],
- ['health-facilities',[['beds','health_beds']],null],
- ['medical-colleges',[['seats','medical_seats']],null],
- ['power-plants',[['capacity_mw','power_capacity_mw']],null],
  ['export-processing-zones',[['area_acres','epz_area_acres']],null],
  ['haors',[['area_ha','haor_area_ha']],['division_id','district_id','upazila_id']],
  ['bils',[['area_ha','bil_area_ha']],['division_id','district_id','upazila_id']],
  ['forests',[['area_ha','forest_area_ha']],['division_id','district_id','upazila_id']],
  ['islands',[['area_ha','island_area_ha']],['division_id','district_id','upazila_id']],
  ['chars',[['area_ha','char_area_ha']],['division_id','district_id','upazila_id']],
- ['hatbazars',[['chandina_viti_count','hatbazar_chandina_viti'],['area_acres','hatbazar_area_acres']],null],
 ];
 const PARENT_TABLE={division_id:'divisions',district_id:'districts',
  upazila_id:'upazilas',union_id:'unions',thana_id:'thanas',

@@ -106,7 +106,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Link: [beautifulbangladesh.gov.bd](https://beautifulbangladesh.gov.bd/)
 - Link: [vromonguide.com](https://vromonguide.com/)
 - Link: [travelerbd.com](https://travelerbd.com/places)
-- Taken: Name, description (Wikipedia preferred), smallest parent, location where verified
+- Taken: Name, type, smallest parent, location where verified
 - Method: All lists merged, duplicates removed; no row without a specific place
 - Known limits: Many parents still district-only; location not for all; duplicate candidates remain
 - Update step: Re-check parjatan.gov.bd division pages and VromonGuide; add new places with specific parent after verification
@@ -188,12 +188,11 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 ## Railway Stations — রেলস্টেশন
 
 - Tables / rows: `railway-stations` 571
-- Source: Bangladesh Railway (railway.gov.bd) — government; train counts from supporting independent app.rail.bd; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
-- সূত্র: বাংলাদেশ রেলওয়ে (railway.gov.bd) — সরকারি; ট্রেন সংখ্যা সহায়ক স্বতন্ত্র app.rail.bd থেকে; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (২০২৬)
+- Source: Bangladesh Railway (railway.gov.bd) — government; base list supporting Bengali Wikipedia and RailTrack BD, no official complete station list published (2026). Future base: official Bangladesh Railway complete station list when found
+- সূত্র: বাংলাদেশ রেলওয়ে (railway.gov.bd) — সরকারি; মূল তালিকা সহায়ক বাংলা উইকিপিডিয়া ও RailTrack BD (২০২৬)
 - Link: [railway.gov.bd](https://railway.gov.bd/)
-- Link: [app.rail.bd](https://app.rail.bd/stations)
 - Link: [RailTrack BD](https://railtrack.pickedbd.com/stations)
-- Taken: Name, district-upazila, line, adjacent stations, opened year, train count
+- Taken: Name, district-upazila, line, adjacent stations, opened year
 - Method: Closed/proposed excluded; Bangladeshi missing from RailTrack added, Indian excluded
 - Known limits: No official complete list published; some locations/codes conflict
 - Update step: Re-diff Wikipedia list and RailTrack; check new line/station declarations
@@ -205,7 +204,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Civil Aviation Authority of Bangladesh (CAAB) — government base list; supporting Wikipedia for details (2026)
 - সূত্র: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB) + উইকিপিডিয়া (২০২৬)
 - Link: [CAAB airports](https://new.caab.gov.bd/airportsf.html)
-- Taken: Name, type/status, runway, operator, location
+- Taken: Name, type, runway, operator, location
 - Method: CAAB list is base; details verified from Wikipedia
 - Known limits: Cox's Bazar international status changed, recheck needed; closed/military airfields excluded
 - Update step: Re-check CAAB page; verify new airport/status gazettes
@@ -242,28 +241,28 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Directorate General of Health Services (DGHS) Facility Registry, Ministry of Health and Family Welfare (2026)
 - সূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় (২০২৬)
 - Link: [DGHS Facility Registry](https://hrm.dghs.gov.bd/public/facility-registry/reports/organization-list)
-- Taken: Name (BN/EN), code, type, beds where stated in type/name, agency, private flag, smallest matched parent; email/mobile not taken
+- Taken: Name (BN/EN), code, type, agency, private flag, smallest matched parent; email/mobile not taken
 - Method: Live registry Excel export; parent names matched to own union/thana/municipality/upazila/district rows, smallest first; 34 district-only major facilities (medical colleges/hospitals) enriched to thana/upazila parent where Wikipedia (bn hospital list as guide) or medic.bd address explicitly verified it; unmatched levels stay at the next verified parent
-- Known limits: Live registry count 39,458 (2026-12-28 live Excel export); beds only where explicit; district-only parent remains for 2,705 rows without verified smaller parent
+- Known limits: Live registry count 39,458 (2026-12-28 live Excel export); district-only parent remains for 2,705 rows without verified smaller parent
 - Update step: Re-export registry, diff codes, rebuild JSON/CSV/SQL/bundle/search index/sitemap
 - হালনাগাদ: Registry আবার export করে code diff, তারপর সব format rebuild
 
 ## Medical Colleges — মেডিকেল কলেজ
 
 - Tables / rows: `medical_colleges` 115 (public 40, private 68, armed forces 7)
-- Source: Directorate General of Medical Education (DGME) portal, public/private medical college list with seats (2026)
-- সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজ ও আসনের তালিকা (২০২৬)
+- Source: Directorate General of Medical Education (DGME) portal, public/private medical college list (2026)
+- সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজের তালিকা (২০২৬)
 - Link: [DGME portal](https://portal.dgme.gov.bd/public?tab=student-summary)
-- Taken: Name (BN from supporting Bengali Wikipedia), type, seats; smallest verified parent from DGHS Facility Registry / DGME / official college addresses (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1 where smaller parent was conflicting or unevidenced)
-- Known limits: Seats at 8 public colleges include dental-unit seats; 3 new public (2026-27, 50 seats each) + 7 armed-forces colleges added from Medical Education & Family Welfare Division seat list 25 Nov 2026 (via BSS); older seat counts not yet refreshed
+- Taken: Name (BN from supporting Bengali Wikipedia), type; smallest verified parent from DGHS Facility Registry / DGME / official college addresses (union 8, thana 50, municipality 15, upazila 30, city corporation 11, district-only 1 where smaller parent was conflicting or unevidenced)
+- Known limits: 3 new public (2026-27) + 7 armed-forces colleges added from Medical Education & Family Welfare Division list 25 Nov 2026 (via BSS)
 
 ## Gas Fields — গ্যাসক্ষেত্র
 
-- Tables / rows: `gas_fields` 29 (producing 20, not started 4, postponed 5)
+- Tables / rows: `gas_fields` 29
 - Source: NCTB Class 9-10 Geography table based on Bangladesh Economic Survey 2024; Hydrocarbon Unit (EMRD) reserve table corroborates 26
 - সূত্র: বাংলাদেশ অর্থনৈতিক সমীক্ষা ২০২৪-ভিত্তিক NCTB পাঠ্যবইয়ের তালিকা; হাইড্রোকার্বন ইউনিটের তালিকায় ২৬টি মিলেছে
-- Taken: Name (BN/EN), status, discovery year, smallest verified parent (union 5, upazila 22, district 2) and location description for Chhatak/Kutubdia/Sangu from supporting sources
-- Known limits: No ready Petrobangla web list found; Chhatak parent is Dowarabazar Upazila (Tengratila/Chhatak West, with Chhatak East adjoining); Kutubdia and Sangu are offshore, so their nearest district remains the parent and the offshore location is stated in the description; Fenchuganj well site is Baramchal Union, Kulaura, Moulvibazar
+- Taken: Name (BN/EN), discovery year, smallest verified parent (union 5, upazila 22, district 2)
+- Known limits: No ready Petrobangla web list found; Chhatak parent is Dowarabazar Upazila (Tengratila/Chhatak West, with Chhatak East adjoining); Kutubdia and Sangu are offshore, so their nearest district remains the parent; Fenchuganj well site is Baramchal Union, Kulaura, Moulvibazar
 
 ## GI Products — ভৌগোলিক নির্দেশক পণ্য
 
@@ -276,12 +275,12 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Export Processing Zones — রপ্তানি প্রক্রিয়াকরণ অঞ্চল
 
-- Tables / rows: `export_processing_zones` 14 (8 operating EPZs + 2 BEPZA economic zones + 2 under development + 2 planned)
+- Tables / rows: `export_processing_zones` 14 (12 EPZs + 2 BEPZA economic zones)
 - Source: Bangladesh Export Processing Zones Authority (BEPZA) zone pages and brochure
 - সূত্র: BEPZA-র zone পৃষ্ঠা ও brochure
 - Link: [BEPZA](https://bepza.gov.bd/)
-- Taken: Name, type, status, established year, area (acres), smallest evidenced parent (union 6, thana 4, upazila 4)
-- Known limits: Jashore (Abhaynagar) + Patuakhali under development, Rangpur (Gobindaganj, Gaibandha) + Sirajganj planned — status field says so (BEPZA/FY2026-27 budget); Bengali names বেপজা অর্থনৈতিক অঞ্চল-১/-২ (TBS/UNB); Jashore area 503 acres + Patuakhali 410.78 acres (BEPZA zone pages), established year not yet declared for under-development/planned zones, left null; Sirajganj row is the BEPZA planned EPZ, not the private Sirajganj Economic Zone (Saydabad) — parent conflation flagged
+- Taken: Name, type, established year, area (acres), smallest evidenced parent (union 6, thana 4, upazila 4)
+- Known limits: Bengali names বেপজা অর্থনৈতিক অঞ্চল-১/-২ (TBS/UNB); established year not yet declared for some zones, left null; Sirajganj row is the BEPZA planned EPZ, not the private Sirajganj Economic Zone (Saydabad) — parent conflation flagged
 
 ## Weather Stations — আবহাওয়া কেন্দ্র
 
@@ -318,11 +317,11 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Source: Directorate of Primary Education (DPE), IPEMIS public school directory, collected district by district on 28 December 2026
 - সূত্র: প্রাথমিক শিক্ষা অধিদপ্তর (DPE), IPEMIS বিদ্যালয় তালিকা, ২৮ ডিসেম্বর ২০২৬ জেলাওয়ারী সংগৃহীত
 - Link: [IPEMIS school directory](https://ipemis.dpe.gov.bd/search-school)
-- Taken: Name (Bengali/English as in source), school code, type, teachers (total 372,980), students (total 10,002,204; missing for 10 schools), cluster (Bengali/English), smallest matched parent
-- Method: District-wise paginated collection from the public directory; school code/id unique for all 65,569; teacher and student totals match the official IPEMIS school-stat totals exactly. Parent matched by name with spelling-variant folding and documented aliases, unique matches only (never guessed): union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194 (Matlab and Cumilla Sadar split upazilas and Khulna Sadar, where no smaller parent could be verified)
+- Taken: Name (Bengali/English as in source), school code, type, cluster (Bengali/English), smallest matched parent
+- Method: District-wise paginated collection from the public directory; school code/id unique for all 65,569. Parent matched by name with spelling-variant folding and documented aliases, unique matches only (never guessed): union 55,125, municipality 3,521, thana 619, city corporation 836, upazila 5,274, district-only 194 (Matlab and Cumilla Sadar split upazilas and Khulna Sadar, where no smaller parent could be verified)
 - Known limits: Private and kindergarten schools are not in the IPEMIS directory and are not included; English names are sometimes short or ALL-CAPS as in the source; no coordinates in the source
-- Update step: Re-collect the IPEMIS directory, diff by school code, and verify teacher/student totals against the official totals before publishing
-- হালনাগাদ: IPEMIS তালিকা আবার সংগ্রহ করে school code দিয়ে diff; প্রকাশের আগে শিক্ষক/শিক্ষার্থী মোট সরকারি মোটের সঙ্গে মিলিয়ে দেখা
+- Update step: Re-collect the IPEMIS directory and diff by school code before publishing
+- হালনাগাদ: IPEMIS তালিকা আবার সংগ্রহ করে school code দিয়ে diff করা
 
 ## Bank branches (Bangladesh Bank) — ব্যাংক শাখা
 
@@ -348,13 +347,13 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Power Plants (BPDB) — বিদ্যুৎকেন্দ্র
 
-- Tables / rows: `power_plants` 136 (135 operating, 1 test run), 27,645 MW total installed capacity
-- Source: Bangladesh Power Development Board (BPDB), Daily Electricity Generation Report, 21 November 2026 (misc.bpdb.gov.bd/storage/daily_archive/summary_20261121_20261125120625.pdf) — section "(A) Plants in operation", installed capacity (MW), fuel and owner tag per register entry
+- Tables / rows: `power_plants` 136
+- Source: Bangladesh Power Development Board (BPDB), Daily Electricity Generation Report, 21 November 2026 (misc.bpdb.gov.bd/storage/daily_archive/summary_20261121_20261125120625.pdf) — section "(A) Plants in operation", fuel and owner tag per register entry
 - সূত্র: BPDB-এর ২১ নভেম্বর ২০২৬ দৈনিক বিদ্যুৎ উৎপাদন প্রতিবেদনের “Plants in operation” রেজিস্টার মূল সূত্র; অবস্থান সহায়ক সূত্রে যাচাই করা
-- Taken: Name (English; Bengali only where verified — 10), fuel, owner/operator, ownership (government 56, private 77, joint venture 3), installed capacity MW, status, smallest verified parent (upazila 116, thana 6, municipality 5, union 1, district 8)
-- Method: One row per BPDB register entry/block (distinct blocks at one site stay separate, matching official APSCL/EGCB/NWPGCL plant counts); a/b sub-units under one serial merged (Ghorasal TPP Units 3–5 = 680 MW, Baghabari GTPP = 171 MW). Capacity checksum: BPDB gross 30,793 MW − imports 2,696 (Adani Godda 1,496, Bheramara HVDC 1,000, Tripura 160, Nepal 40) − contract-expired Meghnaghat MPL 450 and Sirajganj wind 2 = 27,645 MW, verified zone by zone. Captive Malancha (14 MW) and Rupsha 800 MW commissioning (21 MW) are asterisk rows outside the BPDB totals and are excluded
-- Known limits: Imported power, captive, commissioning and contract-expired plants are not counted; Rooppur Unit 1 (1,200 MW) is on test run since November 2026, Unit 2 under construction and not counted; ownership follows the BPDB owner tag (joint venture = the 3 government joint-venture coal plants Payra, Maitree/Rampal, Patuakhali/RNPL), so counts differ from the April 2026 parliamentary plant count (136 operating: government 64, private 69, joint 3) which uses a different plant definition; 8 plants have district parent only (Tongi, Madanganj, Kamalaghat, Khulna ×2, Barishal solar, Rangpur ×2); no commissioned year or coordinates without a verified source
-- Update step: Re-check the latest BPDB daily report; add/remove plants and update capacity/status (especially Rooppur commercial operation) only from the register
+- Taken: Name (English; Bengali only where verified — 10), fuel, owner/operator, ownership (government 56, private 77, joint venture 3), smallest verified parent (upazila 116, thana 6, municipality 5, union 1, district 8)
+- Method: One row per BPDB register entry/block (distinct blocks at one site stay separate, matching official APSCL/EGCB/NWPGCL plant counts); a/b sub-units under one serial merged. Captive Malancha and Rupsha commissioning are asterisk rows outside the BPDB totals and are excluded
+- Known limits: Imported power, captive, commissioning and contract-expired plants are not counted; Rooppur Unit 2 under construction and not counted; ownership follows the BPDB owner tag (joint venture = the 3 government joint-venture coal plants Payra, Maitree/Rampal, Patuakhali/RNPL), so counts differ from the April 2026 parliamentary plant count (136 operating: government 64, private 69, joint 3) which uses a different plant definition; 8 plants have district parent only (Tongi, Madanganj, Kamalaghat, Khulna ×2, Barishal solar, Rangpur ×2); no commissioned year or coordinates without a verified source
+- Update step: Re-check the latest BPDB daily report; add/remove plants only from the register
 
 ## Mouzas (BBS GIS) — মৌজা
 
@@ -364,7 +363,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Taken: Mouza name (English), mouza geo code (`code`), ward for city/municipality rows, smallest matched parent
 - Method: Parent by union/ward geo-code prefix against village/city-area/municipality-area BBS codes (union 49,641, municipality 5,137, city corporation 1,191), then name matching with spelling-variant folding and documented upazila aliases (union +5,945, municipality +453, city +89, upazila-only 782, district-only 0). Bengali name filled only on exact English-name matches, unique Bengali result required: same mouza geo-code area 43,539, own parent name 1,365, same-upazila area 5,371, same-district area 1,627, global area 1,966, global parent name 310 — total 54,178; remaining 9,060 dash, never guessed transliteration
 - Known limits: A mouza spanning several unions/wards appears as separate (Part) rows (5,955), so 63,238 is boundary rows listed with us, not a claimed national mouza total (published totals differ: 56,348/57,715/58,590); 11 mouza geo codes repeat; no coordinates in the source rows used; Bogura/Shyamnagar/Dohazari/Tarash municipalities are absent from our municipalities table, so their mouzas keep upazila parents
-- Village/area link: `mouza_id` on villages (89,848/90,049), city_areas (4,514/4,517) and municipality_areas (10,620/10,636), matched by BBS geo code (area bbs_code prefix = mouza code), then parent+mauza_code, parent+code+name+ward, and district+code+name — unique matches only; ambiguous (Part) rows stay null (villages 201, city areas 3, municipality areas 16). Mouza population/households/male/female/hijra = sum of linked areas (164,776,513 of 165,158,616 people; 60,343 mouzas have linked areas, 2,895 none), precomputed into `geo.sqlite` by `api-server/scripts/build-aggregates.js` + `build-sqlite.js`, which also sums listed children per parent (primary teachers/students, health beds, medical seats, power capacity MW, EPZ area, haor/bil/forest/island/char area, distributary length) for detail pages and API `aggregates`
+- Village/area link: `mouza_id` on villages (89,848/90,049), city_areas (4,514/4,517) and municipality_areas (10,620/10,636), matched by BBS geo code (area bbs_code prefix = mouza code), then parent+mauza_code, parent+code+name+ward, and district+code+name — unique matches only; ambiguous (Part) rows stay null (villages 201, city areas 3, municipality areas 16). Mouza population/households/male/female/hijra = sum of linked areas (164,776,513 of 165,158,616 people; 60,343 mouzas have linked areas, 2,895 none), precomputed into `geo.sqlite` by `api-server/scripts/build-aggregates.js` + `build-sqlite.js`, which also sums listed children per parent (EPZ area, haor/bil/forest/island/char area, distributary length) for detail pages and API `aggregates`
 - Update step: Diff by mouza geo code against a newer GIS list, re-match parents, Bengali names and mouza_id links, rebuild SQLite DB/search index/related counts/aggregates/sitemap in the same change
 
 ## Hatbazars (upazila gov.bd portals + OpenStreetMap + SocialBangla) — হাটবাজার
@@ -374,7 +373,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - সূত্র: উপজেলা gov.bd পোর্টালের হাটবাজার তালিকা (/pages/hatbazar) থেকে স্ক্রিপ্ট দিয়ে সংগ্রহ; ৫০০টি উপজেলার কাঠামোবদ্ধ তালিকা, ১৪৯টিতে ০টি
 - Adarsha Sadar (Cumilla): structured list empty; 20 names by union from its portal static page (last updated 13 June 2014) included
 - Bangara and Matamuhuri (new 2026 upazilas): no gov.bd portal found yet — absent, stated in the source note
-- Taken: Name (Bengali; English only where the portal itself lists it — 4), address, area in acres and chandina viti count only where the unit/value is unambiguous, smallest parent
+- Taken: Name (Bengali; English only where the portal itself lists it — 4), address, smallest parent
 - Method: Template/placeholder/info titles dropped (15); three embedded lists split into their named hatbazars (Amtoli 30, Sitakunda 19, Mathbaria 32) plus Naogaon Sadar's embedded list (22, with unions); two info-titles renamed from the bazaar name in their address (Banaripara, Thakurgaon Sadar); exact name+address duplicates within an upazila removed (43). Union parent only where the address explicitly names that union and it is unique in the upazila (1,036), otherwise upazila (3,194); district/division derive in API/UI
 - OpenStreetMap match (28 December 2026, OSM base 2026-12-28T17:05Z, © OpenStreetMap contributors, ODbL 1.0): live Overpass query amenity/shop=marketplace in Bangladesh returned 3,830 elements (3,558 named, 272 unnamed). Matched to the government list by Bengali name, English-name-to-Bengali place-name chain, and transliteration skeleton, same district and candidate upazila, distance-validated — 255 government rows gained coordinates (20 further OSM elements were duplicates of those). 105 OSM entries that may duplicate a government row were neither coordinated nor added. Of the rest, 1,600 named hat/bazar entries (name contains hat/bazar) were added with coordinates and upazila parent (1,389) or district parent for city areas (211); excluded: unnamed 272, mall/plaza/complex/tower/shopping 351, market-only names 1,096, generic names 39, shop/institution markets and over-long/address-like names 49, OSM-internal duplicates 40. Final: 5,830 rows, coordinates 1,855, name_bn 4,799, name_en 1,429, union parent 1,036, upazila 4,583, district 211. The OSM portion is ODbL share-alike (see LICENSE-DATA), not CC BY 4.0
 - Spelling-variant re-match (28 December 2026): broader folding (comma-segment primary names, adjective stripping, BN/EN phonetic variants, skeleton guards, exact upazila-distance validation) found 59 further government rows matching OSM entries (314 government rows with coordinates in total); 38 OSM addition rows that duplicated government rows were merged away (old ids redirect to the government row), and 57 OSM entries previously held back as probable duplicates / Bazer-Hatt spelling variants were proven non-duplicates by distance and added. Final: 5,849 rows, coordinates 1,933, name_bn 4,803, name_en 1,445, union parent 1,036, upazila 4,597, district 216. Common-name candidates far from the government row (e.g. কাজির বাজার in Hatiya vs কাজির হাট in Begumganj, 70 km) were rejected as different markets
@@ -382,7 +381,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 - Duplicate removal (29 December 2026): full-table duplicate check (exact/variant/core name in same upazila, BN-EN transliteration, coordinate <100m/<300m with same place name) personally verified pair by pair; 148 duplicate rows merged away (8,637 -> 8,489; gov 4,192 + OSM 1,526 + SocialBangla 2,771; coordinates 1,862 incl. 326 government rows; smallest parent union 1,034, upazila 7,250, district 205). Missing fields were filled from merged rows; removed ids 301-redirect to the keeper. Deliberately kept: same-name hatbazars in different unions/villages/upazilas, hat vs bazar with separate leases, cattle/fish/vegetable/leather/betel sub-markets, ward 5 vs 6, 1/2 no., new vs old, north vs south, and different-name neighbours within 100m
 - Tourist-list additions (29 December 2026): 11 markets present in our tourist_places (type=market) but missing here were added (ids 8676-8686; 8,489 -> 8,500), parent/coordinate taken from the tourist row; ভাসমান চালের বাজার parent set to Banaripara upazila per its description (tourist row district Jhalkathi is suspect). আলীপুর মাছ বাজার not added: possibly the existing আলীপুরা/আলীপুর row, parent unverified
 - Notice-row removal (31 December 2026): id 4104 was a lease notice title (“১৪৩১ বাংলাসনে ০৬ হাট বাজার ইজারা হয়েছে।”), not a place; removed everywhere (8,500 -> 8,499)
-- Known limits: Government total is about 10,265 hatbazars (2022-23, Land Ministry), so 8,499 listed with us is not a complete national list; portal lists vary in age and completeness (149 upazilas publish none); lease-value year unstated, so lease sums across rows are not published; authority/info-officer fields dropped (personal names/phones), phone numbers stripped from addresses; OSM additions are community-mapped and may include small local markets, and a residual duplicate risk against the government list remains where transliteration differs beyond the matching rules
+- Known limits: Government total is about 10,265 hatbazars (2022-23, Land Ministry), so 8,499 listed with us is not a complete national list; portal lists vary in age and completeness (149 upazilas publish none); authority/info-officer fields dropped (personal names/phones), phone numbers stripped from addresses; OSM additions are community-mapped and may include small local markets, and a residual duplicate risk against the government list remains where transliteration differs beyond the matching rules
 - Update step: Re-run the portal collection script and the OSM Overpass match (workspace hatbazar_osm scripts), diff by upazila + name + address / OSM element, re-check placeholder/duplicate handling, rebuild SQLite DB/search index/related counts/aggregates/sitemap in the same change
 
 ## Fire stations (Fire Service and Civil Defence Directorate) — ফায়ার স্টেশন
