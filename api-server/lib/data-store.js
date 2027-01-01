@@ -242,7 +242,7 @@ function commonNames() {
 function allIds(name) {
   return stmt(`SELECT id FROM ${q(name)} ORDER BY id`).all().map(r => r.id);
 }
-// Lightweight columns for scoring/sorting without whole rows.
+// Lightweight columns for matching/sorting without whole rows.
 function lightRows(name, cols, hydrate) {
   const stored = new Set(schema(name).map(c => c.name));
   const use = cols.filter(c => stored.has(c));
@@ -255,7 +255,7 @@ function lightRows(name, cols, hydrate) {
   if (hydrate && rows.length) hydrate(name, rows);
   return rows;
 }
-// Light columns for a candidate id set (search scoring): full rows
+// Light columns for a candidate id set (search matching): full rows
 // are loaded only for matches, never for tens of thousands of
 // generic-table candidates.
 function lightRowsByIds(name, ids, cols, hydrate) {
@@ -508,11 +508,11 @@ function idsWhereStored(name, field, value) {
 
 // Per-table ?q= candidates for tables outside the global place
 // search index (plain259): SQLite instr scan over the stored
-// search columns instead of loading/scoring the whole table in JS
+// search columns instead of loading/matching the whole table in JS
 // (primary_schools q=তালশহর was ~1.9s full-load, ~45ms here).
 // geo_fold is the caller's Bengali folding (norm+foldBn), so
 // folded variants (পুথাই -> পূথাই, ward no. 51 -> ward51) are
-// candidates too; JS scoring still decides the real matches.
+// candidates too; JS matching still decides the real matches.
 // post_offices.postcode is derived via postcode_id, so it joins.
 let foldRegistered=false;
 function searchIds(name, cols, term, ft, foldFn) {

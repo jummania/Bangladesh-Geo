@@ -328,7 +328,7 @@ function main() {
     // instr()s this blob instead of folding 65k names in JS per
     // query (~1.9s). Built through lib/handler's own searchEntry
     // on the just-committed tables, so it cannot drift from the
-    // scoring logic; exact-term matching stays on the raw columns.
+    // matching logic; exact-term matching stays on the raw columns.
     process.env.GEO_SQLITE_PATH = TMP;
     const handler = require('../lib/handler');
     db.exec(`CREATE TABLE _search_fold(table_name TEXT NOT NULL,

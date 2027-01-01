@@ -87,8 +87,8 @@ function norm(v){if(v==null||v==='')return '';const s=String(v);return (/^[\x00-
 // Bengali spelling-variant folding for search (Jumman, 2026-12-27):
 // searching পুথাই must find পূথাই. Fold term and haystack alike:
 // উ/ূ, ই/ী, ণ/ন, শ/ষ/স, ড়/ঢ়/র, য়/য, chandrabindu optional.
-// Exact (unfolded) matches keep their scores and always rank first;
-// folded-only matches score +5. Folded matching needs a >=3-char term
+// Exact and folded matches are equal: there is no scoring, order is
+// smallest place first (plain262). Folded matching needs a >=3-char term
 // so 1-2 letter queries do not flood with variant hits.
 // Round 40: also fold Bengali digits (১০০০ postcode), curly quotes and
 // punctuation (cox’s / dhaka! / ঢাকা।), spaces (কক্স বাজার = কক্সবাজার)
@@ -138,18 +138,15 @@ const touristGroupKey=value=>{
 // Ward folds to 'ward51': a bare digit term (51/৫১) must match its number
 // part, as exact substring does on 'Ward No. 51' (round 59).
 const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').includes(ft));
-// Search order (Jumman, 2026-12-31): place names are the main focus,
-// smallest admin first — village, city/municipality area, union,
-// thana, municipality, city corporation, upazila, district,
-// division — then tourist places (দর্শনীয় স্থান), then natural
-// places, mass graves, hatbazars, mouzas, postcodes and transport
-// places last (global search is place-only, plain259). Transport rows
-// also score +2 so an exact bank branch never beats a same-name
-// place; a generic query naming that table (ব্যাংক/ফায়ার স্টেশন…)
-// still boosts it by 3 instead. (থানা/নদী/হাওর…: thana names only *contain* থানা (score 2)
-// while villages থানাপাড়া *start* with it (score 1), so the first
-// page of a থানা search held no thana at all.
-const TABLE_BOOST={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
+// Search order (Jumman, 2026-12-31; plain262): smallest place
+// first — village, city/municipality area, union, thana,
+// municipality, city corporation, upazila, district, division —
+// then tourist places, natural places, mass graves, hatbazars,
+// mouzas, postcodes and transport places last (global search is
+// place-only, plain259). No scoring at all: exact/prefix/contains/
+// folded matches are equal, a generic table word gets no boost,
+// and name length does not matter. Within one table, id order.
+const TABLE_RANK={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
@@ -202,32 +199,7 @@ for(const [words,table] of [
  [['গণকবর','বধ্যভূমি','mass grave','mass graves'],'mass-graves'],
  [['ভ্রমণ','পর্যটন','tourist place','tourist places'],'tourist-places'],
 ])for(const w of words)GENERIC_TABLE[foldBn(w)]=table;
-const SERVICE_TABLES=new Set(['railway-stations','airports','ports','bus-terminals','fire-stations','bank-branches','post-offices','health-facilities','medical-colleges','universities','education-institutions','primary-schools','cantonments','power-plants','gas-fields','weather-stations','export-processing-zones','gi-products']);
-// Generic-table lookup memoized per term (plain254): boostScore
-// runs inside the sort comparator, and foldBn(term) per comparison
-// cost ~1M regex folds on a generic স্কুল search (36k rows).
-const genericMemo=new Map();
-const genericTableOf=term=>{
- let g=genericMemo.get(term);
- if(g===undefined){
-   g=GENERIC_TABLE[foldBn(term)]||null;
-   genericMemo.set(term,g);
-   while(genericMemo.size>128)genericMemo.delete(genericMemo.keys().next().value);
- }
- return g;
-};
-const boostScore=(s,table,term)=>genericTableOf(term)===table?s-3:(SERVICE_TABLES.has(table)?s+2:s);
-const tableRank=t=>TABLE_BOOST[t]??99;
-// Admin names carry their type as a suffix (Dhanbari Upazila,
-// ধনবাড়ী থানা, Dhaka District): searching the place name alone is
-// an exact match for that row, not a mere prefix. Without this a
-// bank branch named exactly 'Dhanbari' (score 0) outranked
-// Dhanbari Upazila (prefix, score 1) despite the table rank.
-const ADMIN_TABLES=new Set(['divisions','districts','upazilas','city-corporations','municipalities','thanas','unions']);
-const ADMIN_SUFFIX=[' division',' district',' upazila',' thana',' union',' paurashava',' municipality',' city corporation',' বিভাগ',' জেলা',' উপজেলা',' থানা',' ইউনিয়ন',' ইউনিয়ন',' পৌরসভা',' সিটি কর্পোরেশন'];
-const ADMIN_SUFFIX_FOLDED=ADMIN_SUFFIX.map(s=>foldBn(s));
-const adminExact=(table,v,term,folded)=>ADMIN_TABLES.has(table)
-  &&(folded?ADMIN_SUFFIX_FOLDED:ADMIN_SUFFIX).some(s=>v===term+s);
+const tableRank=t=>TABLE_RANK[t]??99;
 
 const SEARCH_FIELDS=['name_bn','name_en','registered_name_bn','registered_name_en','thana_en','thana_bn','upazila_en','postcode','mauza_en','ward','location_text','bbs_code','station_code','code','eiin','branch_code','iata','icao','ward_code','mauza_code','village_code','thana_code','type','type_bn','type_en','tags','tags_bn','tags_en','status'];
 // Round 60: type/status are displayed (ধরন/অবস্থা columns + detail) but
@@ -287,44 +259,36 @@ function searchEntry(row){
  }
  return entry;
 }
-function score(row,term,ft,table){
+// Lazy field matching (plain262): fields are normalized/folded one
+// at a time and the first hit returns, instead of building the
+// whole search entry for every candidate row.
+function fieldMatches(row,table,term,ft,tokenMode){
+ for(const f of SEARCH_FIELDS){
+   const raw=row[f];if(raw==null||raw==='')continue;
+   const v=CATEGORY_FIELDS.has(f)?categoryVals(row,f):norm(raw);
+   if(!v)continue;
+   let fv=null;const folded=()=>fv??(fv=CATEGORY_FIELDS.has(f)?v.split('\n').map(foldBn).join('\n'):foldBn(v));
+   if(CODE_FIELDS.has(f)){
+     if((!tokenMode||term.length>=3)&&(v===term||(ft&&folded()===ft)))return true;
+   }else if(CATEGORY_FIELDS.has(f)){
+     if(v.split('\n').includes(term)||(ft&&folded().split('\n').includes(ft)))return true;
+   }else if(isExactTextField(table,f)){
+     // plain153: thana/mauza parent text is exact-only, substring
+     // flooded থানা with all 4,517 city areas.
+     if(exactTextMatch(v,term)||(ft&&exactTextMatch(folded(),ft,true)))return true;
+   }else if(tokenMode&&/^[a-z]{1,2}$/.test(term)){
+     // Short Latin tokens: whole-word only (Ward No. 51, not 'no').
+     if(v.split(/[^a-z0-9]+/).includes(term))return true;
+   }else if(v.includes(term))return true;
+   else if(ft&&(f==='ward'?wardFold(folded(),ft):folded().includes(ft)))return true;
+ }
+ return false;
+}
+function matches(row,term,ft,table){
  // Symbol-only query (*, () matched mauza "(Part)"/* suffixes: 105k flood.
  if(term!==_wt){_wt=term;_wv=/[\p{L}\p{N}]/u.test(term);}
- if(!_wv)return null;
- let best=null;
- const entry=searchEntry(row);
- if(!term.includes('\n')&&!entry.joined.includes(term)&&!(ft&&entry.fjoined.includes(ft)))return null;
- const vals=entry.vals;
- for(let i=0;i<SEARCH_FIELDS.length;i++){
-   const f=SEARCH_FIELDS[i],v=vals[i]; if(!v)continue;
-   const name=(f==='name_bn'||f==='name_en');
-   if(CODE_FIELDS.has(f)){
-     if(v===term)best=0;
-     else if(ft&&entry.fvals[i]===ft&&(best===null||5<best))best=5;
-   }else if(CATEGORY_FIELDS.has(f)){
-     if(v.split('\n').includes(term)){if(best===null||3<best)best=3;}
-     else if(ft&&entry.fvals[i].split('\n').includes(ft)&&(best===null||8<best))best=8;
-   }else if(isExactTextField(table,f)){
-     // plain153: city/municipality-area thana/mauza are parent text, not
-     // the row's own name. Substring matching flooded থানা/thana with
-     // all 4,517 city areas (every thana_bn ends in থানা) and Sylhet
-     // with 134 areas via mauza_en 'Sylhet Municipality (Part)*'.
-     // Exact (or suffix-stripped exact) only: কোতোয়ালী / Kaunia still
-     // find their areas, the generic word alone does not.
-     if(exactTextMatch(v,term)){if(best===null||3<best)best=3;}
-     else if(ft&&exactTextMatch(entry.fvals[i],ft,true)&&(best===null||8<best))best=8;
-   }else if(v.includes(term)){
-     const s=(v===term||(name&&adminExact(table,v,term)))?(name?0:3):v.startsWith(term)?(name?1:3):(name?2:4); // round57: exact non-name (location_text) must not tie exact name
-     if(best===null||s<best)best=s;
-   }else if(ft&&(f==='ward'?wardFold(entry.fvals[i],ft):entry.fvals[i].includes(ft))){
-     const fv=entry.fvals[i];
-     const s=((fv===ft||(name&&adminExact(table,fv,ft,true)))?(name?0:3):fv.startsWith(ft)?(name?1:3):(name?2:4))+5;
-     if(best===null||s<best)best=s;
-   }
- }
- return best;
+ return _wv&&fieldMatches(row,table,term,ft,false);
 }
-function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.name_en).length||999);}
 
 // Precomputed search index v2 (lightweight, 2026-12-28): cold search
 // used to gunzip+JSON-parse a 90MB index (9.3MB gz) holding BOTH the
@@ -333,8 +297,8 @@ function nameLen(row){return Math.min(norm(row.name_bn).length||999,norm(row.nam
 // an exact-haystack supplement for rows whose fold transforms the
 // text (st. -> saint, comilla -> cumilla, ward no. 51 -> ward51,
 // ড় -> র ...), where a folded scan alone could miss an exact
-// fragment. Candidate rows are then scored exactly as before, so
-// results are unchanged. A v1 JSON index (preview before the v2 zip
+// fragment. Candidate rows are then matched exactly as before, so
+// the result set is unchanged. A v1 JSON index (preview before the v2 zip
 // lands) is still read. Regenerate after any data change:
 // node api-server/scripts/build-search-index.js
 // Missing/corrupt index falls back to full scan.
@@ -385,7 +349,7 @@ function buildSearchIndex(){
 const CANDIDATE_CAP=25000;
 function indexCandidates(term,ft){
  // Row indexes (index order) whose haystack may contain term/ft;
- // scoring the candidates decides the real matches. Candidate cap
+ // matching the candidates decides the real matches. Candidate cap
  // (plain250, mirrors page.js): q=a matched 340,205 rows; normal
  // queries are far below the cap (ঢাকা 399, পদ্মা 185, তালশহর 13).
  const idx=searchIndex();if(!idx)return null;
@@ -412,16 +376,15 @@ const searchLightCols=()=>SEARCH_LIGHT_COLS||(SEARCH_LIGHT_COLS=[...new Set(['id
 function searchSingle(term,ft){
  if(!/[\p{L}\p{N}]/u.test(term))return [];
  const cand=term.includes('\n')?null:indexCandidates(term,ft);
- const scored=[];
+ const found=[];
  if(cand===null){ // fallback: original full scan
    for(const [table,cfg] of Object.entries(TABLES)){
      if(!PLACE_TABLES.has(table))continue;
      for(const row of load(cfg.file)){
-       const s=score(row,term,ft,table);
-       if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+       if(matches(row,term,ft,table))found.push({table,row});
      }
    }
-   return scored;
+   return found;
  }
  const idx=_searchIndex,byTable=new Map();
  for(const i of cand){
@@ -448,10 +411,9 @@ function searchSingle(term,ft){
    if(!PLACE_TABLES.has(table))continue;
    const row=rowByTable.get(table).get(idx.ids[i]);
    if(!row)continue; // stale index id; regeneration is the fix
-   const s=score(row,term,ft,table);
-   if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+   if(matches(row,term,ft,table))found.push({table,row});
  }
- return scored;
+ return found;
 }
 function candidateIdSetCompute(table,term,ft){
  // For single-table ?q= filters: ids that can match, or null = scan all.
@@ -492,7 +454,7 @@ function candidateIdSet(table,term,ft){
 // ---- plain153 search layer (mirrors lib/page.js; index unchanged) ----
 // The precomputed index haystacks are untouched, so no index rebuild
 // (and no binary push) is needed: candidates still come from the
-// index, and this layer only re-scores / adds rows the index cannot
+// index, and this layer only re-matches / adds rows the index cannot
 // express (generic table words, parent names, curated river aliases).
 const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','medical-colleges':'মেডিকেল কলেজ medical college','gas-fields':'গ্যাসক্ষেত্র গ্যাস ক্ষেত্র gas field','gi-products':'জিআই পণ্য ভৌগোলিক নির্দেশক gi product','export-processing-zones':'রপ্তানি প্রক্রিয়াকরণ অঞ্চল ইপিজেড epz export processing zone','weather-stations':'আবহাওয়া কেন্দ্র আবহাওয়া স্টেশন weather station observatory','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school','bank-branches':'ব্যাংক শাখা ব্যাংক bank branch bank branches',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments',hatbazars:'হাটবাজার হাট-বাজার hatbazar marketplace','fire-stations':'ফায়ার স্টেশন ফায়ার সার্ভিস fire station fire service','bus-terminals':'বাস টার্মিনাল বাস স্ট্যান্ড bus terminal bus stand',mouzas:'মৌজা mouza mauza','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
 const TABLE_LABEL_FOLDED={};for(const [t,v] of Object.entries(TABLE_LABEL))TABLE_LABEL_FOLDED[t]=foldBn(v);
@@ -522,7 +484,7 @@ function parentHaystack(table,row){
   let hay=parentHayCache.get(row);
   if(hay)return hay;
   // Rows sharing the same parents share the same haystack: cache by
-  // parent signature, so scoring 39k health rows does not re-walk
+  // parent signature, so matching 39k health rows does not re-walk
   // the same district/upazila/thana chain 39k times.
   const sig=table+'|'+Object.keys(SEARCH_PARENT_LINKS)
     .map(f=>Array.isArray(row[f])?row[f].join(','):row[f]??'').join('|');
@@ -550,46 +512,17 @@ function parentHaystack(table,row){
   while(parentHaySigCache.size>8192)parentHaySigCache.delete(parentHaySigCache.keys().next().value);
   return hay;
 }
-// One token against one row: 1 = in own name, 2 = in own other fields
-// (category/code exact-label rules kept), 3 = parent name / table
-// label / river alias only, null = no match.
-function tokenLevel(table,row,token,ftok){
-  const entry=searchEntry(row);let level=null;
-  for(let i=0;i<SEARCH_FIELDS.length;i++){
-    const f=SEARCH_FIELDS[i],v=entry.vals[i];if(!v)continue;
-    const name=(f==='name_bn'||f==='name_en');
-    let hit=false;
-    if(CODE_FIELDS.has(f))hit=token.length>=3&&(v===token||(ftok&&entry.fvals[i]===ftok)); // 51 must not pull every thana_code=51 into 'Ward No. 51'
-    else if(CATEGORY_FIELDS.has(f))hit=v.split('\n').includes(token)||(ftok&&entry.fvals[i].split('\n').includes(ftok));
-    else if(isExactTextField(table,f))hit=exactTextMatch(v,token)||(ftok&&exactTextMatch(entry.fvals[i],ftok,true));
-    else if(/^[a-z]{1,2}$/.test(token))
-      // Short Latin tokens (no/or/in) substring-match half the
-      // dictionary; whole-word only (Ward No. 51, not every 'no').
-      hit=v.split(/[^a-z0-9]+/).includes(token);
-    else hit=v.includes(token)||(ftok&&(f==='ward'?wardFold(entry.fvals[i],ftok):entry.fvals[i].includes(ftok)));
-    if(hit){let l=name?1:2;
-      if(name&&(v===token||adminExact(table,v,token)))l=-1; // exact full name beats whole-word-in-name
-      else if(name&&v.split(/[\s,()\/-]+/).includes(token))l=0;
-      if(level===null||l<level)level=l;if(level===-1)break;}
-  }
-  if(level!==null)return level;
-  if(table==='rivers'&&RIVER_ALIAS[token]&&(row.name_bn||'').includes(RIVER_ALIAS[token]))return 1;
-  if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))return 3;
+// One token against one row: own fields (category/code exact-label
+// rules kept), parent name, table label or river alias.
+function tokenMatches(table,row,token,ftok){
+  if(fieldMatches(row,table,token,ftok,true))return true;
+  if(table==='rivers'&&RIVER_ALIAS[token]&&(row.name_bn||'').includes(RIVER_ALIAS[token]))return true;
+  if(ftok&&(TABLE_LABEL_FOLDED[table]||'').includes(ftok))return true;
   const hay=parentHaystack(table,row);
-  if(hay.joined.includes(token)||(ftok&&hay.fjoined.includes(ftok)))return 3;
-  return null;
+  return hay.joined.includes(token)||(ftok&&hay.fjoined.includes(ftok));
 }
-function matchScoreMulti(table,row,tokens){
-  // Sum of token levels: an exact-name token (তালশহর village) beats a
-  // contains-name token (তালশহর ইউনিয়ন) even when both need the
-  // parent token (ব্রাহ্মণবাড়িয়া) at level 3.
-  let sum=0;
-  for(const token of tokens){
-    const l=tokenLevel(table,row,token,foldTerm(token));
-    if(l===null)return null;
-    sum+=l;
-  }
-  return sum;
+function matchesMulti(table,row,tokens){
+  return tokens.every(token=>tokenMatches(table,row,token,foldTerm(token)));
 }
 // Candidate ids for a multiword query within one table: union of the
 // per-token index candidates (a row matching only via its parent is
@@ -617,7 +550,7 @@ function multiCandidateIds(table,tokens){
   return any?set:null;
 }
 
-// Generic-table inject prefilter (plain258): scoring every row of
+// Generic-table inject prefilter (plain258): matching every row of
 // a 39k table for 'Dhaka hospital' was the multiword killer. A row
 // of the generic table can only match if every non-generic token
 // matches it own-field (index candidate), by parent name
@@ -691,24 +624,23 @@ function searchMulti(tokens){
     for(const g of genericTables)if(PLACE_TABLES.has(g)&&!NO_INJECT.has(g)&&TABLES[g])injected.add(g);
   }
   for(const g of injected)if(!byTable.has(g))byTable.set(g,new Set());
-  const scored=[];
+  const found=[];
   const consider=(table,row)=>{
-    const s=matchScoreMulti(table,row,tokens);
-    if(s!==null)scored.push({s,table,row,len:nameLen(row)});
+    if(matchesMulti(table,row,tokens))found.push({table,row});
   };
   if(!indexOk){ // index missing/corrupt: full scan, same semantics
     for(const [table,cfg] of Object.entries(TABLES)){
       if(!PLACE_TABLES.has(table))continue;
       for(const row of load(cfg.file))consider(table,row);
     }
-    return scored;
+    return found;
   }
   for(const [table,idSet] of byTable){
     if(!TABLES[table])continue;
     // Candidate rows only (plain254, mirrors page.js): parsing a
     // whole big table for a multiword API search was the same cold
     // killer plain249 fixed for single-word search. Large sets
-    // (generic inject) score on light columns (plain258).
+    // (generic inject) match on light columns (plain258).
     if(injected.has(table)){
       const allowed=genericAllowedIds(table,tokens,tokenCand);
       const rows=allowed
@@ -726,15 +658,15 @@ function searchMulti(tokens){
       else for(const row of load(TABLES[table].file))if(idSet.has(row.id))consider(table,row);
     }
   }
-   return scored;
+   return found;
 }
 function searchAllCompute(term,ft){
   if(!/[\p{L}\p{N}]/u.test(term))return [];
-  // Generic table word (নদী/river, রেলস্টেশন, পোস্ট অফিস, waterfall,
-  // বিশ্ববিদ্যালয়/ইউনিভার্সিটি, থানা…): the whole own table first —
-  // most river/post-office/waterfall names do not contain the generic
-  // word, so substring search alone hid them — then other tables'
-  // normal matches. Villages (90,049) keep boost-only behaviour.
+  // Generic table word (নদী/river, রেলস্টেশন, থানা…): the whole own
+  // table is included — most river/waterfall names do not contain
+  // the generic word, so substring search alone hid them — plus
+  // other tables' normal matches. No boost (plain262): final order
+  // is smallest place first like every other query.
   const genericWord=GENERIC_TABLE[foldBn(term)];
   const generic=PLACE_TABLES.has(genericWord)?genericWord:null;
   // Short-query guard (plain250, mirrors page.js): 1-2 character
@@ -743,30 +675,27 @@ function searchAllCompute(term,ft){
   const core=term.replace(/[^\p{L}\p{M}\p{N}]/gu,'');
   if(core.length<3&&!/^\d+$/.test(core)&&!generic)return [];
   if(generic&&generic!=='villages'&&TABLES[generic]){
-    // Fractional score keeps the table's own (id) order on the first
-    // page instead of shortest-name-first obscurities.
-    const own=dataStore.lightRows(TABLES[generic].file,['id','name_bn','name_en']).map((row,i)=>({s:i/100000,table:generic,row:{...row,_light:true},len:nameLen(row)}));
-    const others=searchSingle(term,ft).filter(x=>x.table!==generic)
-      .map(x=>({s:x.s+10,table:x.table,row:x.row,len:x.len}));
+    const own=dataStore.lightRows(TABLES[generic].file,['id','name_bn','name_en']).map(row=>({table:generic,row:{...row,_light:true}}));
+    const others=searchSingle(term,ft).filter(x=>x.table!==generic);
     return own.concat(others);
   }
   const tokens=queryTokens(term);
   if(tokens.length>=2)return searchMulti(tokens);
   if(tokens.length===1&&tokens[0]!==term){term=tokens[0];ft=foldTerm(term);}
-  const scored=searchSingle(term,ft);
+  const found=searchSingle(term,ft);
   const alias=RIVER_ALIAS[term];
   if(alias){
-    const seen=new Set(scored.map(x=>x.table+':'+x.row.id));
+    const seen=new Set(found.map(x=>x.table+':'+x.row.id));
     for(const row of load('rivers')){
       if(!(row.name_bn||'').includes(alias)||seen.has('rivers:'+row.id))continue;
-      scored.push({s:row.name_bn===alias?0:1,table:'rivers',row,len:nameLen(row)});
+      found.push({table:'rivers',row});
     }
   }
-  return scored;
+  return found;
 }
 // Bounded search-result memo (plain254): LiteSpeed caches the exact
 // URL for a day, but after a purge/restart or with different
-// pagination/sort params the same query re-scored every candidate
+// pagination/sort params the same query re-matched every candidate
 // (warm ঢাকা ~140ms, চর ~450ms). Data only changes on deploy
 // (new process), so a per-process LRU is exact. Huge generic-table
 // results are not pinned; callers sort/mutate, so hand out a copy.
@@ -775,17 +704,17 @@ function searchAll(term,ft){
  const key=term+'\0'+(ft||'');
  const hit=searchMemo.get(key);
  if(hit){searchMemo.delete(key);searchMemo.set(key,hit);return hit.slice();}
- const scored=searchAllCompute(term,ft);
+ const found=searchAllCompute(term,ft);
  // Row budget, not entry count: a generic স্কুল result is 36k
- // scored objects (~4MB) and was exactly the repeat cost worth
+ // result objects (~4MB) and was exactly the repeat cost worth
  // caching; 60k rows bounds each memo; page+API share the process.
- searchMemo.set(key,scored);searchMemoRows+=scored.length;
+ searchMemo.set(key,found);searchMemoRows+=found.length;
  while(searchMemo.size>48||searchMemoRows>60000){
    const k=searchMemo.keys().next().value;
    if(k===key)break;
    searchMemoRows-=searchMemo.get(k).length;searchMemo.delete(k);
  }
- return scored.slice();
+ return found.slice();
 }
 // Shared with lib/page.js in one process (shared hosting):
 // read-only SQLite via lib/data-store.js (plain256).
@@ -1643,10 +1572,10 @@ module.exports=async(req,res)=>{
    const ft=foldTerm(term);
    // Junction rows are not in the index (no name; parent-name matching
    // pulled them into results, round 9).
-   const scored=searchAll(term,ft);
-   scored.sort((a,b)=>boostScore(a.s,a.table,term)-boostScore(b.s,b.table,term)||tableRank(a.table)-tableRank(b.table)||a.len-b.len);
-   if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep relevance order of groups
-     const byTable={};for(const x of scored)(byTable[x.table]=byTable[x.table]||[]).push(x);
+   const found=searchAll(term,ft);
+   found.sort((a,b)=>tableRank(a.table)-tableRank(b.table)||a.row.id-b.row.id);
+   if(SORT_KEYS.has(q.sort)){ // sort within each table group, keep small-to-large order of groups
+     const byTable={};for(const x of found)(byTable[x.table]=byTable[x.table]||[]).push(x);
      for(const [t,xs] of Object.entries(byTable)){
        if(xs.some(x=>x.row._light)){
          const map=loadRows(TABLES[t].file,xs.map(x=>x.row.id));
@@ -1656,17 +1585,17 @@ module.exports=async(req,res)=>{
        const pos=new Map(sorted.map((r,i)=>[r.id,i]));
        xs.sort((a,b)=>pos.get(a.row.id)-pos.get(b.row.id));
      }
-     const seen=[];for(const x of scored)if(!seen.includes(x.table))seen.push(x.table);
-     scored.length=0;for(const t of seen)scored.push(...byTable[t]);
+     const seen=[];for(const x of found)if(!seen.includes(x.table))seen.push(x.table);
+     found.length=0;for(const t of seen)found.push(...byTable[t]);
    }
    const counts={};
-   for(const x of scored)counts[x.table]=(counts[x.table]||0)+1;
-   const page=pagination(q,scored.length);
-   const slice=scored.slice(page.offset,page.offset+page.perPage);
+   for(const x of found)counts[x.table]=(counts[x.table]||0)+1;
+   const page=pagination(q,found.length);
+   const slice=found.slice(page.offset,page.offset+page.perPage);
    for(const x of slice)if(x.row._light)x.row=dataStore.rowById(TABLES[x.table].file,x.row.id,hydrate)||x.row;
    prefetchParents(slice.map(x=>x.row));
    const data=slice.map(x=>({table:x.table,...enrich(x.table,x.row)}));
-   return send(res,200,{data,pagination:page,total:scored.length,counts_by_table:counts,q:q.q});
+   return send(res,200,{data,pagination:page,total:found.length,counts_by_table:counts,q:q.q});
  }
  const cfg=Object.hasOwn(TABLES,parts[0])?TABLES[parts[0]]:null;
  if(!cfg)return send(res,404,{error:'unknown endpoint',endpoints:Object.keys(TABLES)});
@@ -1828,19 +1757,17 @@ module.exports=async(req,res)=>{
    }else if(tokens.length>=2){
      const candIds=multiCandidateIds(parts[0],tokens);
      if(candIds)filtered=filtered.filter(r=>candIds.has(r.id));
-     filtered=filtered.map(r=>({s:matchScoreMulti(parts[0],r,tokens),r}))
-       .filter(x=>x.s!==null)
-       .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
+     filtered=filtered.filter(r=>matchesMulti(parts[0],r,tokens))
+       .sort((a,b)=>a.id-b.id);
    }else{
      const candIds=/[\p{L}\p{N}]/u.test(term)?candidateIdSet(parts[0],term,ft):new Set();
      const alias=parts[0]==='rivers'?RIVER_ALIAS[term]:null;
      // Alias rivers are not index candidates for the Latin term, so
-     // score the pre-q filtered set for them, not the candidate subset.
+     // match the pre-q filtered set for them, not the candidate subset.
      const pool=alias?filtered:(candIds?filtered.filter(r=>candIds.has(r.id)):filtered);
-     filtered=pool.map(r=>{let sc=candIds&&!candIds.has(r.id)?null:score(r,term,ft,parts[0]);
-         if(sc===null&&alias&&(r.name_bn||'').includes(alias))sc=r.name_bn===alias?0:1;
-         return {s:sc,r};}).filter(x=>x.s!==null)
-       .sort((a,b)=>a.s-b.s||nameLen(a.r)-nameLen(b.r)).map(x=>x.r);
+     filtered=pool.filter(r=>(!(candIds&&!candIds.has(r.id))&&matches(r,term,ft,parts[0]))
+         ||(alias&&(r.name_bn||'').includes(alias)))
+       .sort((a,b)=>a.id-b.id);
    }
  }
  filtered=sortRows(parts[0],filtered,q);

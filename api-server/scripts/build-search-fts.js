@@ -12,7 +12,7 @@
 // (195,440 rows; global search is place-only since plain259, same
 // scope as build-search-index.js), using
 // lib/handler.js's own searchEntry, so the text can never drift from
-// the scoring logic: name_bn/name_en plus every other SEARCH_FIELDS
+// the matching logic: name_bn/name_en plus every other SEARCH_FIELDS
 // value (codes, type/status labels, location text, ...), stored
 // as Bengali-folded text (পুথাই finds পূথাই), plus the exact text
 // only for rows whose fold transforms a word (st. -> saint,

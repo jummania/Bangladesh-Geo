@@ -4,7 +4,7 @@
 // Run after ANY data change (same rule as totals):
 //   node api-server/scripts/build-search-index.js
 // Uses lib/handler.js's own searchEntry, so the index can never drift
-// from the scoring logic; only the data can go stale if not rebuilt.
+// from the matching logic; only the data can go stale if not rebuilt.
 //
 // v1 held BOTH exact (joined) and folded (fjoined) haystacks as JSON
 // (90MB, 9.3MB gz; gunzip+parse ~1.4s cold). v2 stores the folded
@@ -12,7 +12,7 @@
 // exact-haystack supplement for rows whose fold transforms the text
 // (st. -> saint, comilla -> cumilla, ward no. 51 -> ward51, ড় -> র),
 // where an exact fragment (st, com, বড়) would not survive folding.
-// Candidate rows are scored exactly as before; results unchanged.
+// Candidate rows are matched exactly as before; result set unchanged.
 const fs=require('fs'),path=require('path'),zlib=require('zlib');
 const handler=require('../lib/handler');
 const load=handler._load,TABLES=handler._TABLES,searchEntry=handler._searchEntry,PLACE_TABLES=handler._PLACE_TABLES;
