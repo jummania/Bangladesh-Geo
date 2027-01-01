@@ -23,7 +23,6 @@
 <url><loc>https://geo.jummania.com/chars</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/hills</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/waterfalls</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/forests</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/railway-stations</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/airports</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/ports</loc><changefreq>monthly</changefreq></url>
@@ -13000,4 +12999,5 @@
 <url><loc>https://geo.jummania.com/municipality-areas/2937/bankpara</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2938/chandmari-road</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2939/court-masjidpara</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2940/hirabari-road</loc><changefreq>monthly</changefreq></url>
 </urlset>
