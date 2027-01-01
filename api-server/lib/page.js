@@ -1612,10 +1612,11 @@ function touristFilter(params,active,activeTag){
  const branchOptions=filterOption('',L('সব','All'),base.length,!branch)
   +touristType.BRANCHES.map(([key,bn,en])=>
     filterOption(key,isEn()?en:bn,branchCounts[key]||0,branch===key)).join('');
- let subOptions='',tagOptions='';
+ let subOptions='',tagOptions='',subCount=0;
  if(branch){
   const def=touristType.BRANCHES.find(x=>x[0]===branch);
   if(def){
+   subCount=def[3].filter(t=>(typeCounts[t]||0)>0).length;
    subOptions=filterOption('',L('সব','All'),branchCounts[branch]||0,!active)
     +def[3].filter(t=>(typeCounts[t]||0)>0)
       .map(t=>filterOption(t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],
@@ -1628,7 +1629,7 @@ function touristFilter(params,active,activeTag){
  }
  return filterForm('/tourist-places',{...clean,...(branch?{branch}:{})},['branch','type','tag'],
   filterSelect('branch',L('শাখা','Branch'),branchOptions)
-  +(subOptions&&branch!=='other'?filterSelect('type',L('ধরন','Type'),subOptions):'')
+  +(subOptions&&subCount>1?filterSelect('type',L('ধরন','Type'),subOptions):'')
   );
 }
 function mergedFilter(table,params,active){
