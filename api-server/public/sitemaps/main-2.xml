@@ -1,10 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://geo.jummania.com/municipality-areas/2941/mohammad-para</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2942/natun-school-road</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2943/nichupara-baishakhi-road</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2944/padmapukur-area</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/municipality-areas/2945/pashchim-govt-high-school-area</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2946/sheikh-hasina-high-school-area</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2947/udayan-road</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2948/dakkhin-chenchanikandi</loc><changefreq>monthly</changefreq></url>
@@ -13000,4 +12995,9 @@
 <url><loc>https://geo.jummania.com/post-offices/189/mirzanagar-edbo</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/post-offices/190/savar-cantt-so</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/post-offices/191/sen-walia-edbo</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/post-offices/192/bannal-edbo</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/post-offices/193/beros-bali-edbo</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/post-offices/194/jadobpur-edbo</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/post-offices/195/mongalbari-edbo</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/post-offices/196/noihati-bazar-edbo</loc><changefreq>monthly</changefreq></url>
 </urlset>

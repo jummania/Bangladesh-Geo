@@ -21,15 +21,11 @@
 <url><loc>https://geo.jummania.com/bils</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/islands</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/chars</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/hills</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/waterfalls</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/railway-stations</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/airports</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/ports</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/universities</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/health-facilities</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/education-institutions</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/primary-schools</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/power-plants</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/cantonments</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/hatbazars</loc><changefreq>monthly</changefreq></url>
@@ -37,7 +33,6 @@
 <url><loc>https://geo.jummania.com/bus-terminals</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/mouzas</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/bank-branches</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://geo.jummania.com/medical-colleges</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/gas-fields</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/gi-products</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/export-processing-zones</loc><changefreq>monthly</changefreq></url>
@@ -13000,4 +12995,9 @@
 <url><loc>https://geo.jummania.com/municipality-areas/2938/chandmari-road</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2939/court-masjidpara</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://geo.jummania.com/municipality-areas/2940/hirabari-road</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2941/mohammad-para</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2942/natun-school-road</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2943/nichupara-baishakhi-road</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2944/padmapukur-area</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://geo.jummania.com/municipality-areas/2945/pashchim-govt-high-school-area</loc><changefreq>monthly</changefreq></url>
 </urlset>
