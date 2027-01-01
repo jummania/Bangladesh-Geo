@@ -9,7 +9,7 @@
 // a longer name). unicode61 only matches whole words / word prefixes.
 //
 // What is indexed: every searchable row of the 28 place tables
-// (195,428 rows; global search is place-only since plain259, same
+// (195,775 rows; global search is place-only since plain259, same
 // scope as build-search-index.js), using
 // lib/handler.js's own searchEntry, so the text can never drift from
 // the matching logic: name_bn/name_en plus every other SEARCH_FIELDS

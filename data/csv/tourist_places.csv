@@ -212,7 +212,7 @@
 216,,,,185,,,52,2,লালদীঘি নয় গম্বুজ মসজিদ,,mosque,"[""heritage_structure""]",25.7266,88.9808,area_point
 217,,,,,,,345,2,প্রয়াস সেনা বিনোদন পার্ক,,park,[],25.7512398,89.2136765,exact_place
 218,,,,197,,,345,2,ভিন্নজগত পার্ক,,park,[],,,district_centroid
-219,,3850,,,482,,,2,তাজহাট জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",25.7251,89.2804,exact_place
+219,,3850,,,482,,345,2,তাজহাট জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",25.7251,89.2804,exact_place
 220,,,,722,,,364,8,কান্তনগর প্রত্নতাত্ত্বিক জাদুঘর,,museum,"[""archaeological_museum"",""heritage_structure""]",,,union_centroid
 221,,,,712,,,362,8,সুরা মসজিদ,,mosque,[],25.252,89.2123,exact_place
 222,20775,,,683,,,358,8,"দীপশিখা মেটি স্কুল, দিনাজপুর",,education,[],25.726,88.5491,exact_place
@@ -236,7 +236,7 @@
 241,41006,,,3958,,,431,54,ভিতরবন্দ জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,village_centroid
 242,41621,,,3973,,,302,54,চান্দামারী মসজিদ,,mosque,[],25.77652778,89.53541667,exact_place
 243,,,,3942,,,301,54,নাওডাঙ্গা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
-244,,,,4059,,,433,55,নিদাড়িয়া মসজিদ,,mosque,[],,,union_centroid
+244,,,,4059,,,433,55,নিদাড়িয়া মসজিদ,,mosque,[],25.85838889,89.51952778,area_point
 245,,,,4021,,,306,55,তুষভান্ডার জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
 246,,,,4020,,,306,55,কাকিনা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
 247,,,,,,,434,55,তিন বিঘা করিডোর,,,[],26.30083333,88.98361111,exact_place
@@ -244,11 +244,11 @@
 249,,,,,,,436,56,কুন্দ পুকুর মাজার,,shrine,[],,,upazila_centroid
 250,,,,,511,,34,56,"ক্যাথলিক গির্জা, সৈয়দপুর",,church,[],,,upazila_centroid
 251,,,,4087,,,307,56,হরিশ্চন্দ্রের পাঠ,,,[],25.9930551,88.9206116,exact_place
-252,63331,,,4083,,,307,56,ধর্মপালের গড়,,archaeological_site,"[""heritage_structure""]",,,upazila_centroid
+252,63331,,,4083,,,307,56,ধর্মপালের গড়,,archaeological_site,"[""heritage_structure""]",26.07866667,88.89866667,area_point
 253,,,9788,,,235,34,56,রেলওয়ে কারখানা ও জাদুঘর,,museum,[],25.7952,88.8862,exact_place
 254,,,,4103,,,436,56,নীলসাগর,,,[],26.0034851,88.7527728,exact_place
 256,,,,,,,34,56,চিনি মসজিদ,,mosque,[],25.7943,88.8903,exact_place
-257,,,,4137,,,35,57,বদেশ্বরী মহাপীঠ মন্দির,,temple,[],,,union_centroid
+257,,,,4137,,,35,57,বদেশ্বরী মহাপীঠ মন্দির,,temple,[],26.23158333,88.69861111,area_point
 258,,,,4132,,,310,57,বার আউলিয়া মাজার,,shrine,[],26.283176,88.457763,travelerbd_point_unverified
 259,,,,4155,,,437,57,ভিতরগড় দুর্গ নগরী,,ancient_city,"[""heritage_structure""]",26.45,88.61,area_point
 260,67378,,,4165,520,,312,57,তেঁতুলিয়া ডাক বাংলো,,house,"[""heritage_structure""]",26.5082111,88.3491211,exact_place
@@ -268,7 +268,7 @@
 274,,,,4172,514,,313,58,বালিয়াডাঙ্গী সূর্য্যপূরী আমগাছ,,tree,[],26.140466,88.215508,travelerbd_point_unverified
 275,89872,,,4219,,,501,58,বালিয়া মসজিদ,,mosque,"[""heritage_structure""]",26.12527,88.56403,exact_place
 276,,,,,,,315,58,ফানসিটি শিশু পার্ক,,park,[],25.858218,88.366116,travelerbd_point_unverified
-277,,,,4196,,,316,58,রাজা টংকনাথের রাজবাড়ি,,rajbari,"[""heritage_structure""]",,,union_centroid
+277,,,,4196,,,316,58,রাজা টংকনাথের রাজবাড়ি,,rajbari,"[""heritage_structure""]",25.89275,88.27452778,area_point
 278,,1611,,,3,,,3,লালবাগ কেল্লা,Lalbagh Fort,fort,"[""historic_fort"",""heritage_structure""]",23.719,90.3881,exact_place
 279,,1787,,,1,,,3,আহসান মঞ্জিল,,house,[],23.70859722,90.40605833,exact_place
 280,,,,,34,,,3,সামরিক জাদুঘর,,museum,[],23.75981,90.39132,area_point
@@ -297,7 +297,7 @@
 303,,1665,,,2,,,3,বড় কাটরা,Bara Katra,house,[],23.714616,90.395249,exact_place
 304,,,,,26,,,3,তামান্না ওয়ার্ল্ড ফ্যামিলি পার্ক,,park,[],23.81991,90.3394012,exact_place
 305,,1869,,,5,,,3,বাহাদুর শাহ পার্ক,,park,[],23.70944167,90.41234167,exact_place
-306,,,,,12,,,3,শঙ্খনিধি হাউস,,house,"[""heritage_structure""]",,,district_centroid
+306,,,,,12,,,3,শঙ্খনিধি হাউস,,house,"[""heritage_structure""]",23.7155,90.41569444,area_point
 307,,,,,,,,3,নেভারল্যান্ড,,,[],,,district_centroid
 308,,,,,,,57,3,সাউথ টাউন জামে মসজিদ,,mosque,[],,,district_centroid
 309,,,,,,,443,3,আলাদিন পার্ক,,park,[],23.867136,90.2081146,exact_place
@@ -342,7 +342,6 @@
 351,,,,,22,,,3,ধানমন্ডি লেক,,lake,[],23.7455,90.3776,exact_place
 352,,,,,33,,,3,বাংলাদেশ বিমান বাহিনী জাদুঘর,,museum,[],23.77,90.37,area_point
 353,,1538,,,21,,,3,কার্জন হল,,house,"[""heritage_structure""]",23.72735,90.40186,exact_place
-354,,1522,,,21,,,3,কেন্দ্রীয় শহীদ মিনার,,memorial,[],23.72722222,90.39666667,exact_place
 355,,1706,,,4,,,3,তারা মসজিদ,,mosque,[],23.715629,90.401728,exact_place
 356,,,,312,,,59,3,গোলাপ গ্রাম সাদুল্লাহপুর,,village,[],,,union_centroid
 357,,,,,,,56,3,মৈনট ঘাট,,ghat,[],23.6203,90.0668,exact_place
@@ -467,9 +466,9 @@
 477,,,,,,,213,29,সোনারগাঁ রয়েল রিসোর্ট,,resort,[],23.64427,90.59836,exact_place
 478,,,,,,,214,29,জলসিড়ি সেন্ট্রাল পার্ক,,park,[],23.8080921,90.4979248,exact_place
 479,,,,,75,,385,29,আদমজী জুট মিল,,,[],,,district_centroid
-480,,,,2389,,,213,29,সুলতান গিয়াসউদ্দিন আজম শাহের সমাধি,,shrine,[],,,district_centroid
+480,,,,2389,,,213,29,সুলতান গিয়াসউদ্দিন আজম শাহের সমাধি,,shrine,[],23.64130556,90.57733333,area_point
 481,57935,,,2405,,,214,29,সুবর্ণগ্রাম অ্যামিউজমেন্ট পার্ক এন্ড রিসোর্ট,,resort,[],23.7832966,90.5666885,exact_place
-482,,2671,,,,,,29,হাজীগঞ্জ দুর্গ,Hajiganj Fort,fort,"[""historic_fort"",""heritage_structure""]",23.6334,90.5128,exact_place
+482,,2671,,,,,385,29,হাজীগঞ্জ দুর্গ,Hajiganj Fort,fort,"[""historic_fort"",""heritage_structure""]",23.6334,90.5128,exact_place
 483,57519,,,2384,,,212,29,সাতগ্রাম জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
 484,58089,,,2387,,,213,29,বারদী লোকনাথ আশ্রম,,monastery,[],23.7049274,90.6351395,exact_place
 485,,,,,,,385,29,মেরি এন্ডারসন,,,[],,,district_centroid
@@ -522,9 +521,9 @@
 534,,,,,297,,60,4,বাঘা মসজিদ,,mosque,"[""heritage_structure""]",24.1962,88.8393,exact_place
 535,,,8518,,292,279,352,4,পুঠিয়া রাজবাড়ী,,rajbari,"[""heritage_structure""]",24.3633,88.8355,exact_place
 536,,,,,,,127,13,পোড়াদহ মেলা,,fair,[],,,upazila_centroid
-537,,,,1373,,,132,13,বিহার ধাপ,,archaeological_site,"[""heritage_structure""]",,,union_centroid
+537,,,,1373,,,132,13,বিহার ধাপ,,archaeological_site,"[""heritage_structure""]",24.96419444,89.29902778,area_point
 538,,,,,,,132,13,পরশুরামের প্রাসাদ,,house,"[""heritage_structure""]",24.95,89.33333333,area_point
-539,,,,,,,132,13,মানকালীর কুণ্ড,,lake,[],,,upazila_centroid
+539,,,,,,,132,13,মানকালীর কুণ্ড,,lake,[],24.95227778,89.34758333,area_point
 540,7511,,,1373,,,132,13,ভাসু বিহার,,archaeological_site,"[""heritage_structure""]",24.9828,89.2978,exact_place
 541,,,,1333,,,128,13,যোগীর ভবণ,,,[],24.81,89.26,area_point
 542,,,,,,,,13,ভীমের জাঙ্গাল,,,[],,,district_centroid
@@ -603,7 +602,7 @@
 619,,,,,375,,143,15,বীরশ্রেষ্ঠ রুহুল আমিনের সমাধি,,shrine,[],,,upazila_centroid
 620,,2897,,,369,,,15,খুলনা বিভাগীয় জাদুঘর,,museum,"[""archaeological_museum""]",22.82112,89.55188,exact_place
 621,,,,,366,,,15,খান জাহান আলী সেতু,,bridge,[],22.77765,89.584,exact_place
-622,38254,,,1512,,,142,15,রবীন্দ্রনাথ ঠাকুরের শ্বশুরালয়,,,[],,,village_centroid
+622,38254,,,1512,,,142,15,রবীন্দ্রনাথ ঠাকুরের শ্বশুরালয়,,,[],22.98972222,89.45969444,area_point
 623,,,,,,,,15,বঙ্গবন্ধু আইল্যান্ড,,island,[],,,district_centroid
 624,,,,,363,,,15,শহীদ হাদিস পার্ক,,park,[],22.8158,89.566,exact_place
 625,37505,,,1471,,,138,15,করমজল পর্যটন কেন্দ্র,,,[],22.4447365,89.5851593,exact_place
@@ -618,7 +617,7 @@
 634,175,,,2649,,,229,33,বিবি বেগনী মসজিদ,Bibi Begni Mosque,mosque,[],22.67642,89.73498,exact_place
 635,531,,,2607,,,225,33,চুনাখোলা মসজিদ,Chuna Khola Mosque,mosque,[],22.678598,89.732139,exact_place
 636,,,,,,,229,33,খাঞ্জেলী দীঘি,,lake,[],,,district_centroid
-637,,,,2649,,,229,33,রণবিজয়পুর মসজিদ,,mosque,[],,,union_centroid
+637,,,,2649,,,229,33,রণবিজয়পুর মসজিদ,,mosque,[],22.66808333,89.75805556,area_point
 638,,,,2658,,,229,33,কোদলা মঠ,Kodla Math,monastery,[],22.741979249173045,89.7724421140925,exact_place
 639,191,,,2649,,,229,33,সিঙ্গাইর মসজিদ,Singar Mosque,mosque,[],22.6728,89.7425,exact_place
 640,,,,2649,,,229,33,নয় গম্বুজ মসজিদ,,mosque,[],22.65861111,89.75527778,exact_place
@@ -638,7 +637,7 @@
 654,,,,,,,230,34,আট কবর,,shrine,[],,,upazila_centroid
 655,,,,,,,23,34,ঘোলদাড়ী শাহী মসজিদ,,mosque,[],,,upazila_centroid
 656,,,,,,,233,35,গাজী কালু চম্পাবতী মাজার,,shrine,"[""heritage_structure""]",,,upazila_centroid
-657,,,,,,,235,35,খালিশপুর নীলকুঠি ভবন,,house,[],,,upazila_centroid
+657,,,,,,,235,35,খালিশপুর নীলকুঠি ভবন,,house,[],23.39133333,88.9415,area_point
 658,,,,,,,233,35,গলাকাটা মসজিদ,,mosque,"[""heritage_structure""]",23.305757,89.138569,travelerbd_point_unverified
 659,,,,2712,,,392,35,কে পি বসুর বাড়ি,,house,[],,,district_centroid
 660,,,,,414,,236,35,শৈলকুপা শাহী মসজিদ,,mosque,[],23.6864343,89.2413523,exact_place
@@ -675,14 +674,14 @@
 692,,,,,,,24,39,কলাগাছিয়া ইকোট্যুরিজম পার্ক,,park,[],,,upazila_centroid
 693,76108,,,2911,,,24,39,যশোরেশ্বরী কালী মন্দির,Temple of Joshoreshari,temple,"[""pilgrimage_site""]",22.3062,89.1128,exact_place
 695,,,,,,,242,39,মান্দারবাড়ী সমুদ্র সৈকত,,beach,[],,,upazila_centroid
-696,,,,,,,,39,জোড়া শিবমন্দির,,temple,[],,,district_centroid
+696,,,,,,,398,39,জোড়া শিবমন্দির,,temple,[],,,district_centroid
 697,,,,2892,,,243,39,সোনাবাড়িয়া মঠবাড়ি মন্দির,,temple,[],,,union_centroid
 698,,,,,,,,39,মোজাফফর গার্ডেন এন্ড রিসোর্ট,,resort,[],,,district_centroid
 699,,,,4042,405,,244,39,"নলতা শরীফ, কালীগঞ্জ",,,[],22.5265083,89.0112305,exact_place
 700,,,,,,,7,6,ভোলাগঞ্জ,,,[],25.111547026135554,91.74948788107903,exact_place
 701,,,,,,,74,6,জাফলং,,,[],25.163383,92.017524,exact_place
 702,,,,527,,,74,6,রাতারগুল সোয়াম্প ফরেস্ট,,,[],25.0176,91.9317,exact_place
-703,,,,,435,,,6,হযরত শাহজালাল (রঃ) মাজার,Shah Jalal Dargah,shrine,[],24.902592,91.866589,exact_place
+703,,,,,435,,77,6,হযরত শাহজালাল (রঃ) মাজার,Shah Jalal Dargah,shrine,[],24.902592,91.866589,exact_place
 704,,,,,,,75,6,লালাখাল,,,[],25.1068,92.179,exact_place
 705,,,,,,,74,6,কুলুমছড়া ঝর্ণা,,waterfall,[],,,upazila_centroid
 706,,,,554,,,77,6,ট্রি-টপ অ্যাডভেঞ্চার অ্যান্ড ফার্ম,,,[],24.9671268,91.8919449,exact_place
@@ -755,11 +754,11 @@
 776,52507,,,827,,,94,9,আঠারবাড়ী জমিদার বাড়ী,,zamindar_house,"[""heritage_structure""]",24.631843,90.714692,exact_place
 777,,,,,597,,365,9,"বোটানিক্যাল গার্ডেন, ময়মনসিংহ",,park,[],24.7243309,90.4412308,exact_place
 779,,,,808,,,9,9,ময়না দ্বীপ,,island,[],,,union_centroid
-780,,3056,,,,,,9,আলেকজান্ডার ক্যাসেল,,,[],24.7657,90.4019,exact_place
+780,,3056,,,,,365,9,আলেকজান্ডার ক্যাসেল,,,[],24.7657,90.4019,exact_place
 781,,,,,,,89,9,মেঘমাটি ভিলেজ রিসোর্ট,,resort,[],24.2957478,90.3850021,exact_place
 782,,,,,597,,365,9,শিল্পাচার্য জয়নুল আবেদিন পার্ক,,park,[],24.7688103,90.3995819,exact_place
 784,,,,786,,,91,9,সন্তোষপুর রাবার বাগান,,park,[],,,union_centroid
-785,,,,,,,,9,শশী লজ,Shashi Lodge,,[],24.4531,90.2348,exact_place
+785,,,,,,,365,9,শশী লজ,Shashi Lodge,,[],24.4531,90.2348,exact_place
 786,,,,,609,,95,9,মুক্তাগাছা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",24.7693,90.2551,exact_place
 787,31158,,,1835,,,170,19,"গান্ধী আশ্রম, জামালপুর",,monastery,[],24.8628807,89.8663559,exact_place
 788,,,,,,,170,19,মালঞ্চ মসজিদ,,mosque,[],,,upazila_centroid
@@ -787,7 +786,7 @@
 810,,,,,547,,,11,বঙ্গবন্ধু উদ্যান বেলস পার্ক,,park,[],22.6805477,90.3496552,area_point
 811,,152,,,,,,11,শংকর মঠ,,monastery,[],,,city_area_centroid
 812,,129,,,547,,,11,বিবির পুকুর,,lake,[],22.7031572,90.3695846,exact_place
-813,,,,,,,,11,মিয়াবাড়ি জামে মসজিদ,,mosque,[],,,district_centroid
+813,,,,,,,114,11,মিয়াবাড়ি জামে মসজিদ,,mosque,[],22.72422222,90.289,area_point
 814,,,,,547,,,11,অক্সফোর্ড মিশন,,,[],22.7042,90.3628,exact_place
 815,,,,,,,114,11,লাকুটিয়া জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",22.76257,90.329979,travelerbd_point_unverified
 817,,,,1180,,,117,11,"শাপলা গ্রাম, সাতলা",,village,[],,,union_centroid
@@ -840,7 +839,6 @@
 865,,,,2931,,,246,40,আখাউড়া স্থলবন্দর,,transport,[],23.848,91.2384,exact_place
 866,,,,,,,403,44,মজুচৌধুরীর হাট,,market,[],22.8745967,90.784691,exact_place
 869,,,7685,,,225,410,47,নাটোর রাজবাড়ি,,rajbari,"[""heritage_structure""]",24.4202,88.9915,exact_place
-870,,,,1288,,,124,13,বেহুলার বাসরঘর (গোকুল মেধ),,,[],24.9360833,89.3361389,exact_place
 871,,,,,292,,352,4,পুঠিয়া মন্দির কমপ্লেক্স,,temple,[],,,upazila_centroid
 872,,,,,532,,300,54,চিলমারী বন্দর,,transport,[],25.5738,89.6765,exact_place
 873,,,,,,,313,58,হরিণমারীর সূর্যপুরী আমগাছ,,tree,[],,,district_centroid
@@ -849,9 +847,9 @@
 877,,,,,,,,5,সাগরদাঁড়ি (মধুসূদনের বাড়ি),,house,[],,,district_centroid
 878,,,,,,,,18,গঙ্গামতির চর,,island,[],,,district_centroid
 879,,,,4556,,,342,64,আটঘর-কুড়িয়ানা ভাসমান বাজার,,market,[],,,union_centroid
-881,37636,,,1530,,,454,15,কবি কৃষ্ণচন্দ্র ইন্সটিটিউট,,,[],,,village_centroid
+881,37636,,,1530,,,454,15,কবি কৃষ্ণচন্দ্র ইন্সটিটিউট,,,[],22.87122222,89.54175,area_point
 882,,,,,,,,15,জাতিসংঘ পার্ক,,park,[],,,district_centroid
-883,,,,,,,,15,দক্ষিণডিহি রবীন্দ্র কমপ্লেক্স বা কুঠিবাড়ি,,house,[],,,district_centroid
+883,,,,,,,142,15,দক্ষিণডিহি রবীন্দ্র কমপ্লেক্স বা কুঠিবাড়ি,,house,[],,,district_centroid
 885,,,,,,,,15,রুপসা নদী,,river,[],22.75,89.55,area_point
 886,,,,,366,,,15,খানজাহান আলী কর্তৃক খননকৃত বড় দীঘি,,lake,[],,,district_centroid
 887,,,,1516,,,143,15,খুলনা শিপইয়ার্ড,,,[],22.8185768,89.6352081,exact_place
@@ -887,7 +885,7 @@
 921,,,,,,,,33,ব্রিটিশ সেনাদের পর্যবেক্ষণ টাওয়ার,,,[],,,district_centroid
 922,,,,,,,,33,মোরেলের স্মৃতিসৌধ,,memorial,[],,,district_centroid
 923,,,,,,,,33,রামজয় দত্তের কাছারিবাড়ি,,house,[],,,district_centroid
-924,,,,,,,,33,রেজা খোদা মসজিদ,Reja Khoda Mosque,mosque,[],,,district_centroid
+924,,,,,,,229,33,রেজা খোদা মসজিদ,Reja Khoda Mosque,mosque,[],22.66227778,89.75333333,area_point
 925,,,,,,,,33,শাহ আউলিয়াবাগ মাজার,,shrine,[],,,district_centroid
 926,,,,2618,,,226,33,সুন্দরবন এর করমজল,,forest,[],,,union_centroid
 927,,,,2618,,,226,33,সুন্দরবন রিসোর্ট বারাকপুর,,resort,[],,,union_centroid
@@ -901,16 +899,15 @@
 937,,,,,,,,39,বৌদ্ধ মঠ (কলারোয়া),,monastery,[],,,district_centroid
 938,,,,,,,,39,মাইচম্পার দরগা,,shrine,[],,,district_centroid
 939,,,,,,,,39,"মোজাফফর গার্ডেন অ্যান্ড রিসোর্ট, (মন্টু মিয়ার বাগানবাড়ি)",,resort,[],,,district_centroid
-941,,,,,,,,39,যিশুর গির্জা,,church,[],,,district_centroid
+941,,,,,,,24,39,যিশুর গির্জা,,church,[],,,district_centroid
 942,,,,,,,,39,লাপসা (সাতক্ষীরা),,,[],,,district_centroid
 943,75497,,,2892,,,243,39,শ্যামসুন্দর মন্দির,,temple,[],,,upazila_centroid
 944,,,,,,,,39,হরিচরণ রায়চৌধুরীর জমিদারবাড়ি (শ্যামনগর),,zamindar_house,"[""heritage_structure""]",,,district_centroid
 945,,,,,,,,5,ভবদহ বিল,,haor_bil,[],,,district_centroid
-946,,,,,,,,5,হাজী মুহাম্মদ মহসিন এর ইমামবাড়া,Imambara of Haji Mohammad Mohsin,,[],,,district_centroid
+946,,,,,,,354,5,হাজী মুহাম্মদ মহসিন এর ইমামবাড়া,Imambara of Haji Mohammad Mohsin,,[],23.14358333,89.23463889,area_point
 947,,,,,381,,353,5,অভয়নগর মন্দির,,temple,[],,,upazila_centroid
 948,,,,,,,,5,কবি মধুসুদনের বাড়ি সাগরদাড়ী,House of Michael Madhusudan Dutta,house,[],,,district_centroid
 949,,,,,,,,5,কায়েমকোলা মসজিদ,Kayem Kona Mosque,mosque,[],,,district_centroid
-950,,,,428,,,68,5,কেশবপুরের হনুমান গ্রাম,,village,[],,,union_centroid
 951,,,,,,,,5,গাজী-কালু-চম্পাবতীর কবর,,shrine,[],,,district_centroid
 952,,,,,,,,5,গাজীর দর গাহ,,,[],,,district_centroid
 953,,,,,,,,5,ঘোপের মসজিদ,,mosque,[],,,district_centroid
@@ -933,7 +930,7 @@
 970,,,,,,,,5,লক্ষ্মীনারায়ণের মন্দির,,temple,[],,,district_centroid
 971,,,,,,,,5,শুক্কুর মল্লিকের মসজিদ,,mosque,[],,,district_centroid
 972,,,,,,,353,5,শুভরাঢ়া মসজিদ,,mosque,[],,,upazila_centroid
-973,32446,,,431,,,68,5,শেখপুরা জামে মসজিদ,,mosque,[],,,union_centroid
+973,32446,,,431,,,68,5,শেখপুরা জামে মসজিদ,,mosque,[],22.83166667,89.16758333,area_point
 974,,,,,,,,5,সীতারাম রায়ের দোলমঞ্চ,,,[],,,district_centroid
 976,48036,,,2805,422,,393,37,"জোড়পুকুরিয়া মাধ্যমিক বিদ্যালয়, সাহারবাটি, গাংনী",,,[],,,upazila_centroid
 977,,,,,,184,394,37,পৌর ঈদগাহ,,mosque,[],23.7795315,88.6388397,exact_place
@@ -955,7 +952,7 @@
 996,,,,,,,,35,পায়রা দূয়াহ্,,,[],,,district_centroid
 997,,,,4022,,,233,35,বারবাজারের প্রাচীন মসজিদ,,mosque,[],,,union_centroid
 999,,,,,,,,35,শিব মন্দির,,temple,[],,,district_centroid
-1001,33824,,,4025,,,233,35,সাতগাছিয়া মসজিদ,Satgachia Gaibana Mosque,mosque,[],,,district_centroid
+1001,33824,,,4025,,,233,35,সাতগাছিয়া মসজিদ,Satgachia Gaibana Mosque,mosque,[],23.31605556,89.11811111,area_point
 1002,,,,,433,,,34,দর্শনা কেরু অ্যান্ড কোং লি.,,,[],,,district_centroid
 1003,,,,2691,,,231,34,কাশিপুর জমিদারবাড়ি,,zamindar_house,"[""heritage_structure""]",23.4656425,88.878328,exact_place
 1004,,,,,,,,34,ঘোলদাড়ি জামে মসজিদ,,mosque,[],,,district_centroid
@@ -980,15 +977,13 @@
 1024,,,,,162,,,1,জিয়া স্মৃতি জাদুঘর,,museum,[],22.3482315,91.8238808,exact_place
 1025,,411,,,,,,1,জেএম সেন হল,,house,"[""cultural_centre""]",22.3436506,91.8338933,exact_place
 1026,,,,,156,,,1,ডিসি হিল,,hill,[],22.34194444,91.83194444,exact_place
-1029,11974,,,12,,,42,1,বখশী হামিদ মসজিদ,Bakshi Hamid Mosque,mosque,[],,,
+1029,11974,,,12,,,42,1,বখশী হামিদ মসজিদ,Bakshi Hamid Mosque,mosque,[],22.07877778,91.90213889,area_point
 1030,,503,,,156,,,1,বদর আউলিয়ার দরগাহ,,shrine,[],22.3384638,91.839924,exact_place
 1032,,,,,180,63,51,1,"বোটানিক্যাল গার্ডেন ও ইকো-পার্ক, সীতাকুণ্ড",,park,[],22.6016315,91.6715161,exact_place
-1034,,,,,156,,,1,লালদিঘি (চট্টগ্রাম),,,[],22.3376,91.8379,exact_place
 1035,,,,,,,,41,বড়স্টেশন মোলহেড নদীর মোহনা (চাঁদপুর সদর),,river,[],,,district_centroid
 1036,,,,,,,,41,জেলা প্রশাসকের বাংলোয় অবস্থিত দুর্লভ জাতের নাগলিঙ্গম গাছ,,house,[],,,district_centroid
 1037,,,,,,39,400,41,চাঁদপুর জেলার ঐতিহ্যের প্রতীক ইলিশ চত্বর,,,[],,,district_centroid
 1038,,,,,,,,41,রক্তধারা,,,[],,,district_centroid
-1039,,,,,,39,400,41,অঙ্গীকার,,,[],23.2265148,90.6580124,exact_place
 1040,,,,,,,,41,মুক্তিযুদ্ধের স্মৃতিচিহ্ন মুক্তিযুদ্ধের স্মারক,,,"[""liberation_war_memorial""]",,,district_centroid
 1041,,,,3093,,,252,41,"চাঁদপুর চিড়িয়াখানা, সাচার",,zoo,[],,,union_centroid
 1042,,,,,,,,41,"মত্‍স্য জাদুঘর,চাঁদপুর",,museum,[],,,district_centroid
@@ -1051,7 +1046,6 @@
 1109,,,,,,,,42,পাটাবাড়ি বুদ্ধ খেয়াং,,,[],,,district_centroid
 1110,,,,,,,256,42,বীর কামলা দীঘি (কুতুবদিয়া উপজেলা),,lake,[],,,upazila_centroid
 1111,,,,,,,,42,বুদ্ধের প্যাগোডা এক গম্বুজ মসজিদ,,mosque,[],,,district_centroid
-1112,,,,,225,79,259,42,মাথিন কূপ (টেকনাফ উপজেলা),,lake,[],20.8646812,92.3004074,exact_place
 1113,,,,,,,,42,মানিকপুরেরে ফজল কুকের সাতগম্বুজ মসজিদ,,mosque,[],,,district_centroid
 1114,,,,,,,,42,রামকট হিন্দু মন্দির,,temple,[],,,district_centroid
 1115,,,,,,,,42,রামকোট বুদ্ধ খেয়াং,,,[],,,district_centroid
@@ -1059,7 +1053,6 @@
 1117,,,,,,,,42,শাহ ওমরের সমাধি (চকোরিয়া উপজেলা),,shrine,[],,,district_centroid
 1118,,,,,,,,42,হাসের দীঘি,,lake,[],,,district_centroid
 1119,,,,,,,471,10,বাংলাদেশ পল্লী উন্নয়ন একাডেমি,,village,[],23.4359665,91.1334,exact_place
-1122,,,,928,,,101,10,ময়নামতি প্রত্নতাত্ত্বিক নিদর্শন ও যাদুঘর,,museum,"[""archaeological_museum""]",,,union_centroid
 1123,,,,,,,,3,ওয়ান্ডারল্যান্ড,,,[],,,district_centroid
 1124,,,,,19,,,3,বাংলাদেশ টেলিভিশন ভবন,,house,[],,,district_centroid
 1125,,,,,,,,3,বাংলাদেশ বিজ্ঞান জাদুঘর,,museum,[],,,district_centroid
@@ -1115,7 +1108,7 @@
 1178,,,,,,,,3,শাক্যমুনি বৌদ্ধবিহার,,archaeological_site,"[""heritage_structure""]",,,district_centroid
 1179,,1406,,,13,,,3,শাপলা চত্বর ফোয়ারা,,,[],23.7265,90.42166667,exact_place
 1180,,,,,32,,,3,শাহআলী বোগদাদির মাজার,,shrine,[],,,district_centroid
-1181,,,,,,,,3,শাহী মসজিদ,,mosque,[],,,district_centroid
+1181,,,,,,,,3,শাহী মসজিদ,,mosque,[],23.72719444,90.38152778,area_point
 1182,,,,,20,,,3,শিল্পকলা একাডেমী মিলনায়তন,,education,"[""cultural_centre""]",,,district_centroid
 1183,,,,,,,,3,শিশুপার্ক,,park,[],,,district_centroid
 1184,,,,,,,,3,শ্যামলী শিশুমেলা,,fair,[],,,district_centroid
@@ -1187,7 +1180,7 @@
 1255,,,,,,,,24,খানার পাড় দীঘি,,lake,[],,,district_centroid
 1256,,,,,,,,24,থানাপাড়া জামে মসজিদ,,mosque,[],,,district_centroid
 1257,,,,,,,,24,ধর্মরায়ের বাড়ি,,house,[],,,district_centroid
-1258,,,,,,,,24,বহলতলী মসজিদ,,mosque,[],,,district_centroid
+1258,,,,,,,190,24,বহলতলী মসজিদ,,mosque,[],,,district_centroid
 1259,,,,,80,,17,24,মুকসুদপুরের ঐতিহাসিক নিদর্শন,,,[],,,upazila_centroid
 1260,,,,,,,,24,শুকদেবের আশ্রম,,monastery,[],,,district_centroid
 1261,,,,,,,,24,সর্বজনীন কালীমন্দির,,temple,[],,,district_centroid
@@ -1202,7 +1195,6 @@
 1275,,,,2201,,,381,26,গণেশ পাগলের মন্দির- কদমবাড়ী,,temple,[],,,union_centroid
 1276,,,,,,,,26,ঝাউদি গিড়ি,,,[],,,district_centroid
 1277,,,,,,177,380,26,নারায়ণ মন্দির- পানিছত্র,,temple,[],,,district_centroid
-1278,,,,2189,,,380,26,পর্বতের বাগান- মস্তফাপুর,,park,[],,,union_centroid
 1279,,,,2196,,,381,26,প্রণবানন্দের মন্দির- বাজিতপুর,,temple,[],,,union_centroid
 1280,,,,2187,,,380,26,মঠের বাজার মঠ,,monastery,[],,,district_centroid
 1282,,,,,,,,26,শাহ মাদার (রঃ) দরগাহ শরীফ ৷,,shrine,[],,,district_centroid
@@ -1234,7 +1226,7 @@
 1310,,,,2359,,,210,28,শ্রীনগরের শ্যামসিদ্ধির মঠ,,monastery,[],,,union_centroid
 1311,,,,,,,,28,সুখবাসপুর দীঘি,,lake,[],,,district_centroid
 1313,,,,,,,,28,হরগঙ্গা কলেজ গ্রন্থাগারে কলেজের প্রতিষ্ঠাতা আশুতোষ গাঙ্গুলীর আবক্ষ মার্বেল মূর্তি,,education,[],,,district_centroid
-1314,,,,,,,,28,হরিশ্চন্দ্র রাজার দীঘি,,lake,[],,,district_centroid
+1314,,,,,,,384,28,হরিশ্চন্দ্র রাজার দীঘি,,lake,[],,,district_centroid
 1315,,,,,,,,28,হাসারার দরগাহ,,shrine,[],,,district_centroid
 1317,,,,,,,,29,পাগলা ব্রিজ,,bridge,[],,,district_centroid
 1318,58209,,,2389,,,213,29,পাঁচ পীরের দরগাহ,,shrine,[],,,district_centroid
@@ -1324,7 +1316,7 @@
 1411,,,,,607,,,9,ফুলবাড়িয়া অর্কিড বাগান,,park,[],,,district_centroid
 1412,52197,,,811,,,9,9,বীরাঙ্গনা সখিনার মাজার,,shrine,[],,,upazila_centroid
 1413,,,,,,,,9,ব্রহ্মপুত্র নদের তীরবর্তী পার্ক,,park,[],,,district_centroid
-1414,,3053,,,,,,9,ময়মনসিংহ জাদুঘর,,museum,[],24.7609,90.4056,exact_place
+1414,,3053,,,,,365,9,ময়মনসিংহ জাদুঘর,Mymenshing Museum Building,museum,[],24.7609,90.4056,exact_place
 1415,,,,,,,,9,মহারাজ সূর্যকান্তের বাড়ি,,house,[],,,district_centroid
 1417,,2997,,,,,,9,শিল্পাচার্য জয়নুল আবেদীন সংগ্রহশালা,,museum,[],24.7703,90.3951,exact_place
 1418,,,,,,,,9,স্বাধীনতাস্তম্ভ,,,"[""liberation_war_memorial""]",,,district_centroid
@@ -1425,9 +1417,9 @@
 1529,,,,,,,,6,রায়েরগাঁও হাওড়,,,[],,,district_centroid
 1530,,,,,,,76,6,লোভাছড়া চা বাগান,,tea_garden,[],,,upazila_centroid
 1531,,,,,,,76,6,লোভাছড়া পাথর কোয়ারী,,,[],,,upazila_centroid
-1532,,,,,438,,,6,শাহ পরাণের মাজার,,shrine,"[""pilgrimage_site""]",24.905711077639438,91.93572833214937,exact_place
+1532,,,,,438,,77,6,শাহ পরাণের মাজার,Shah Paran Dhargah,shrine,"[""pilgrimage_site""]",24.905711077639438,91.93572833214937,exact_place
 1534,,,,,,,,6,শ্রী চৈতন মহাপ্রভুর পৈতৃক নিবাস,,,[],,,district_centroid
-1535,,,,,,,,6,শ্রীচৈতন্যদেব মন্দির,,temple,[],,,district_centroid
+1535,,,,,,,73,6,শ্রীচৈতন্যদেব মন্দির,,temple,[],24.80469444,92.04225,area_point
 1536,,,,,,,,6,সাতছড়ি উদ্যান,,park,[],,,district_centroid
 1537,,,,,,,71,6,সুতারকান্দি স্থল বন্দর,,transport,[],24.8820267,92.1980209,area_point
 1538,,,,,,,,6,সোনাতলা পুরাতন জামে মসজিদ,,mosque,[],,,district_centroid
@@ -1505,9 +1497,9 @@
 1625,,,,,,,,32,বাহাদুল খলিলুর রহমান সিকদারের বাসস্থান,,,[],,,district_centroid
 1628,,,,,,,,29,বালিয়া পড়া জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
 1629,,,,,,,,29,লোকজ জাদুঘর,,museum,[],,,district_centroid
-1630,,2671,,,,,,29,বিবি মরিয়মের সমাধি,,shrine,[],,,city_area_centroid
+1630,,2671,,,,,385,29,বিবি মরিয়মের সমাধি,,shrine,[],23.63197222,90.51069444,area_point
 1631,,,,,,,,29,কদম রসূল সুলতানি মসজিদ,,mosque,[],,,district_centroid
-1632,,,,,,,,29,পাগলা পুল,,,[],,,district_centroid
+1632,,,,,,,,29,পাগলা পুল,,,[],23.66233333,90.45533333,area_point
 1633,,,,,,,,29,ঈসা খা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
 1634,,,,,,,,29,বাংলার পিরামিড,,,[],,,district_centroid
 1635,,,,2408,,,214,29,পূর্বাচল উপশহর,,,[],23.8479881,90.4877777,exact_place
@@ -1518,7 +1510,6 @@
 1640,,,,,,,,29,কোম্পানি কুঠি,,house,[],,,district_centroid
 1643,,,,,,,,25,বালিখাল,,,[],,,district_centroid
 1647,,,,,,,,25,গঙ্গা টিয়া জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
-1648,,,,2145,,,198,25,কুতুব মিঠামইন হাওর,,haor_bil,[],,,union_centroid
 1649,,,,,,,,25,শেখ সাদী জামে মসজিদ,,mosque,[],,,district_centroid
 1651,,,,,,,,27,স্বপ্নপুরী পিকনিক স্পট,,park,[],,,district_centroid
 1652,,,,,,,,27,শহীদ রফিক স্মৃতি জাদুঘর,,museum,[],,,district_centroid
@@ -1559,15 +1550,15 @@
 1712,,,,,,,,20,নীলগিরি -নীলাচল,,,[],,,district_centroid
 1714,,,,,,,,20,আলীর গুহা,,cave,[],,,district_centroid
 1715,,,,,,,,20,মিলনছড়ি -ড়িম পাহাড়,,hill,[],,,district_centroid
-1718,,,,928,,,101,10,ময়নামতি রানির কুঠির,,house,[],,,union_centroid
+1718,,,,928,,,101,10,ময়নামতি রানির কুঠির,,house,[],23.46672222,91.17952778,area_point
 1722,,,,,,,,10,কোটিলা মুডা,Kotila Mura,,[],23.4609286,91.1213082,exact_place
-1723,,,,,,,,10,লতি কোটমুডা,,,[],,,district_centroid
+1723,,,,,,,472,10,লতি কোটমুডা,,,[],,,district_centroid
 1724,,,,,193,,103,10,কুমিল্লা চিডিয়াখানা,,,[],23.45,91.2,area_point
 1725,,,,,,,,10,ও ব্যাটানিক্যাল গার্ডেন,,park,[],,,district_centroid
 1726,,,,,,,,10,জগন্নাথ মন্দির,,temple,[],,,district_centroid
 1727,,,,,,,,10,ছাড়পত্র মুডা,,,[],,,district_centroid
-1728,,,,,,,106,10,নবাব ফয়জুন্নেসা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,upazila_centroid
-1729,,,,,,,106,10,বড় শরীফপুর মসজিদ,,mosque,"[""heritage_structure""]",,,upazila_centroid
+1728,,,,,,,106,10,নবাব ফয়জুন্নেসা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",23.22977778,91.11355556,area_point
+1729,,,,,,,106,10,বড় শরীফপুর মসজিদ,,mosque,"[""heritage_structure""]",23.15844444,91.00633333,area_point
 1730,,,,,,,,10,ভৈরব সিংয়ের রাজবাড়ি,,rajbari,"[""heritage_structure""]",,,district_centroid
 1731,,,,,,,471,10,ভোজ রাজার বিহার,,archaeological_site,"[""heritage_structure""]",23.441906,91.131407,exact_place
 1732,,,,,,,469,10,মজিদপুর জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,upazila_centroid
@@ -1594,8 +1585,8 @@
 1764,,,,3287,,,267,44,আলেকজান্ডার সমুদ্র সৈকত,,beach,[],22.6490955,90.922142,area_point
 1765,,,,,,,,44,কামান খোলা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
 1766,,,,,,,,13,জিয়ৎ কুন্ড,,,[],,,district_centroid
-1767,,,,,,,,13,বৈরাগীর ভিটা,,archaeological_site,"[""heritage_structure""]",,,district_centroid
-1768,,,,,,,,13,সূরা দিঘির ধাপ,,archaeological_site,"[""heritage_structure""]",,,district_centroid
+1767,,,,,,,132,13,বৈরাগীর ভিটা,,archaeological_site,"[""heritage_structure""]",24.95927778,89.34547222,area_point
+1768,,,,,,,,13,সূরা দিঘির ধাপ,,archaeological_site,"[""heritage_structure""]",24.97297222,89.32072222,area_point
 1769,,,,,,,,13,ওয়াটার ল্যান্ড পার্ক,,park,[],,,district_centroid
 1770,,,,,,,,13,মম ইন হোটেল এন্ড রিসোর্ট,,resort,[],,,district_centroid
 1772,,,,,,,,14,আজম চৌধুরী জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
@@ -1671,7 +1662,7 @@
 1875,,,,,,,,52,ডলুরা স্মৃতিসৌধ,,memorial,[],,,district_centroid
 1876,,,,,,,292,52,সুখাইড় জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",24.9,91.0167,area_point
 1877,,,,3818,,,424,52,গৌরারং জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
-1878,,,,3802,,,293,52,পাইলগাঁওয়ের জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
+1878,,,,3802,,,293,52,পাইলগাঁওয়ের জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",24.69716667,91.55491667,area_point
 1879,83404,,,3828,,,295,52,হাওলি জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
 1886,,,,,,,,33,ঢাংমারী বন্যপ্রানী অভয়ারণ্য,,forest,[],22.422394,89.549664,exact_place
 1887,,,,,,,,33,বঙ্গবন্ধু দ্বীপ,,island,[],,,district_centroid
@@ -1691,26 +1682,25 @@
 1906,,,,,429,,,16,ইসলামী বিশ্ববিদ্যালয়,,education,[],23.7212,89.1504,exact_place
 1910,,,,2876,,,242,39,দেব হাটা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
 1911,,,,,,,,39,জমিদার হরিচরণের বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
-1912,,,,,,,,39,ইশ্বরীপুর হাম্মাম খানা,,,[],,,district_centroid
+1912,,,,,,,24,39,ইশ্বরীপুর হাম্মাম খানা,,,[],22.30558333,89.11125,area_point
 1913,,,,,,,,39,বন বিবির বটগাছ,,tree,[],,,district_centroid
 1914,,,,,,,,39,আকাশ নীলা ইকো ট্যুরিজম সেন্টার,,,[],,,district_centroid
 1916,,,,,,,,39,বনলতা বাগান ও মিনি পিকনিক স্পট,,park,[],,,district_centroid
 1917,,,,,,,,37,চার্চের ভগ্নগৃহ,,church,[],,,district_centroid
 1918,,,,,,,,37,বল্লভপুর চার্চ ভবের পাড়া,,church,[],,,district_centroid
-1920,,,,,,,,38,মনি বাবুর বাড়ি,,house,[],,,district_centroid
+1920,,,,,,,396,38,মনি বাবুর বাড়ি,,house,[],,,district_centroid
 1921,,,,,,,,38,চাপাইল সেতু,,bridge,[],,,district_centroid
 1922,,,,,,,396,38,কালনা সেতু,,bridge,[],23.19381,89.69117,exact_place
-1923,,,,,,,,38,হাট বাড়িয়া জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
+1923,,,,,,,397,38,হাট বাড়িয়া জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",23.16080556,89.49413889,area_point
 1927,,,,,,,,35,লাল সাহের বিটা,,,[],,,district_centroid
 1930,,,,,,,,2,টাউন হল,,house,"[""cultural_centre""]",,,district_centroid
 1931,,,,,,,54,2,মন্থনা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,upazila_centroid
 1932,,,,221,,,54,2,ইটাকুমারী জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,union_centroid
-1935,20775,,,683,,,358,8,দীপশিখা স্কুল,,education,[],,,district_centroid
 1937,,,,,499,,87,8,নবাবগঞ্জ জাতীয় উদ্যান,,park,[],25.4517524,89.0534941,exact_place
 1938,,,,,,,,8,সুখ সাগর ইকোপার্ক,,park,[],,,district_centroid
 1940,,,,752,,,8,8,চেহেলগাজী মসজিদ মাজার,,mosque,[],,,union_centroid
 1941,,,,712,,,362,8,ঘোড়াঘাট দুর্গ,,fort,"[""historic_fort"",""heritage_structure""]",25.2294807,89.2565254,exact_place
-1945,,,,,,,302,54,শাহী মসজিদ,,mosque,[],,,district_centroid
+1945,,,,,,,302,54,শাহী মসজিদ,,mosque,[],25.80027778,89.54977778,area_point
 1948,,,,,,,,53,নলডাঙ্গা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,district_centroid
 1949,,,,,,,,53,প্যারিমাধবের জোতদার বাড়ি,,house,[],,,district_centroid
 1950,,,,3916,,,429,53,রামজীবন জোতদার বাড়ি,,house,[],,,union_centroid
@@ -1721,7 +1711,7 @@
 1961,,,,,290,,,4,শহীদ জিয়া শিশু পার্ক,,park,[],24.3988,88.612,exact_place
 1966,,,,,,,,49,বাঘা বাড়ি নদী বন্দর,,transport,[],,,district_centroid
 1967,,,,,332,,29,49,শাহজাদপুর মসজিদ,,mosque,[],,,upazila_centroid
-1969,,,,,3,,,3,,Khan Mohammad Mridha Mosque,,[],23.7206,90.3853,exact_place
+1969,,,,,3,,,3,খান মোহাম্মদ মৃধা মসজিদ লালবাগ দুর্গ:,Khan Mohammad Mridha Mosque,,[],23.7206,90.3853,exact_place
 1972,,,,,,,,3,,Audience/hall & Hammam of Lalbagh Fort,,[],,,district_centroid
 1973,,,,,,,,3,,Tomb of Pari Bibi,,[],,,district_centroid
 1974,,,,,,,,3,,Tomb of Nawab Nasarat Jang,,[],,,district_centroid
@@ -1769,7 +1759,6 @@
 2020,59053,,,2451,,,20,30,,Parulia Shahi Mosque,,[],23.97172775522071,90.64913751928817,exact_place
 2021,,,,,,,,30,,Asam Rajar Garh (Botashwar),,[],,,district_centroid
 2022,,,,,,,,30,,Paritakto Vita (Wari),,[],,,district_centroid
-2023,,3053,,,,,,9,,Mymenshing Museum Building,,[],24.760788,90.4054718,exact_place
 2024,,,,,,199,95,9,,Aat Ani Zamindar Bari,,[],24.769299,90.255052,exact_place
 2025,,,6444,,,199,95,9,,Jora Mandir,,[],24.7674,90.2558,exact_place
 2026,,,,,,,,9,,Three Siva Temple,,[],,,district_centroid
@@ -1805,9 +1794,9 @@
 2060,,,,1273,,,,12,,Ramjan Miah Jami Mosque,,[],22.850745,91.223999,exact_place
 2061,,,,,,,,43,,Silua Mound and Image,,[],,,district_centroid
 2062,,,,,,,261,43,,Sat Math,,[],23.0376581,91.5063258,exact_place
-2063,,,,,,,261,43,,Chandgaji Bhuiyan Mosque,,[],23.084,91.495,exact_place
+2063,,,,,,,261,43,চাঁদ গাজী ভূঁঞার মসজিদ,Chandgaji Bhuiyan Mosque,,[],23.084,91.495,exact_place
 2064,,,,,,,,43,,Shamsher gazir Kellah,,[],,,district_centroid
-2065,,,,3220,,,,43,,Mohammad Ali Chowdhury Mosque,,[],23.0596709,91.3410929,exact_place
+2065,,,,3220,,,,43,মোহাম্মদ আলী চৌধুরী মসজিদ,Mohammad Ali Chowdhury Mosque,,[],23.0596709,91.3410929,exact_place
 2066,,,,3220,,,,43,,Sharshadi Shahi Mosque,,[],23.0509842,91.3378949,exact_place
 2067,,,,,,,,10,,Laticot Mura,,[],,,district_centroid
 2068,,,,,,,,10,,Corneller Mura,,[],,,district_centroid
@@ -1817,10 +1806,9 @@
 2073,,,,,,,,10,,Balagajir Mura,,[],,,district_centroid
 2074,,,,,,,,10,,Chandi Mura,,[],23.3532667,91.1295573,exact_place
 2075,,,,,,,,10,,Chila Mura,,[],,,district_centroid
-2076,,,,,,,471,10,,Hatigara Mura,,[],23.4354385,91.1152058,exact_place
+2076,,,,,,,471,10,হাতিগাড়া (হাতিগাড়া মুড়া),Hatigara Mura,,[],23.4354385,91.1152058,exact_place
 2077,,,,,,,,10,,Pacca Mura,,[],,,district_centroid
 2078,,,,,,,,10,,Ujirpur Mound,,[],,,district_centroid
-2079,,,,,,,471,10,,Rupban Kannyar (Rupbani) Mura,,[],23.4363232,91.1294556,exact_place
 2080,,,,,,,471,10,,Kotbari Mura,,[],23.4375729,91.1205766,exact_place
 2081,,,,,,,,10,,Bhoj Rajar palace,,[],,,district_centroid
 2083,,,,,,,,10,,Mainamati Mound-1,,[],,,district_centroid
@@ -1844,11 +1832,10 @@
 2101,,,,,,,,6,,Front of Jaintaswari Bari,,[],,,district_centroid
 2102,,,,,,,,6,,Irabati Pantha Shala,,[],,,district_centroid
 2103,,,,,,,,6,,Bhatera tila Mound,,[],,,district_centroid
-2104,,,,,,,77,6,,Shah Paran Dhargah,,[],24.9057111,91.9357283,exact_place
 2105,,,,,,,,6,,Teen Mandir (Raja Gambhir Sing’s Tomb),,[],,,district_centroid
 2106,,,,,,,,6,,Boter Taal,,[],,,district_centroid
 2108,,,,,,,,50,,Bithangol Bora Akhra,,[],,,district_centroid
-2109,,,,1493,,,140,15,,Masjid Kur Mosque,,[],22.47888889,89.28555556,exact_place
+2109,,,,1493,,,140,15,মসজিদকুঁড় (বুড়া খাঁ) মসজিদ,Masjid Kur Mosque,,[],22.47888889,89.28555556,exact_place
 2110,,,,,,,,15,,Dhopa Khola Mosque,,[],,,district_centroid
 2111,,,,,,,,15,,House of Father-in-Law of Rabindranath Tagore,,[],,,district_centroid
 2112,,,,,,,,15,,Three Domed Mosque,,[],,,district_centroid
@@ -1884,7 +1871,7 @@
 2144,,,,,,,,5,,Shahi Mosque,,[],,,district_centroid
 2145,,,,,,,,38,,Dr. Nihar Ranjan Gupter Bari,,[],,,district_centroid
 2146,,,,,,,,38,,Jor Bangla Temple,,[],,,district_centroid
-2147,33773,,,4022,,,233,35,,Gorar Mosque,,[],23.303145,89.142077,exact_place
+2147,33773,,,4022,,,233,35,গোরার মসজিদ,Gorar Mosque,,[],23.303145,89.142077,exact_place
 2148,,,,,,,,35,,Palace of Mukut Raja,,[],,,district_centroid
 2149,,,,,,,,35,,Pathagar Dhibi,,[],,,district_centroid
 2150,,,,,,,,35,,Jor Bangla Dhibi,,[],,,district_centroid
@@ -1896,7 +1883,7 @@
 2156,,,,,,,,35,,Ghoper Dhibi,,[],,,district_centroid
 2157,,,,,,,,35,,Shingdaha Aulia Mosque,,[],,,district_centroid
 2158,,,,,,,,35,,Jahaj Ghata,,[],,,district_centroid
-2159,,,,4022,,,233,35,,Galakata Dighi Dhibi Mosque,,[],23.305751,89.138573,exact_place
+2159,,,,4022,,,233,35,গলাকাটা দীঘি ঢিবি (মসজিদ),Galakata Dighi Dhibi Mosque,,[],23.305751,89.138573,exact_place
 2160,,,,,,,,35,,Pirpukur Mound,,[],,,district_centroid
 2161,,,,,,,,35,,Nungola Mound,,[],,,district_centroid
 2162,,,,,,,,35,,Shukur Mallik Mound,,[],,,district_centroid
@@ -1918,7 +1905,7 @@
 2184,,,,,,,,3,চক বাজার,,market,[],,,
 2185,,,,,,,,3,আরমানী টোলা,,,[],,,
 2186,,,,,,,,3,ছোট কাটরা,,house,[],,,
-2187,,,,,,,,3,রূপলাল হাউজ,,house,[],,,
+2187,,,,,,,,3,রূপলাল হাউজ,,house,[],23.70391667,90.41347222,area_point
 2188,,,,,,,,3,লালকুঠি,,house,[],,,
 2189,,,,,,,,3,বিবি চম্পার মাজার,,shrine,[],,,
 2190,,,,,,,,3,কমলাপুর রেলস্টেশন,,transport,[],,,
@@ -1960,13 +1947,13 @@
 2226,,,,,,,,29,কবি বেনজির আহমেদ-এর জন্মস্থান,,,[],,,
 2227,,,,,,,,29,পঞ্চরত্ন মন্দির,,temple,[],,,
 2228,,,,,,,,29,তুলারাম কলেজ,,education,"[""heritage_structure""]",,,
-2229,,,,,,,,29,পানাম সেতু,,bridge,[],,,
+2229,,,,,,,213,29,পানাম সেতু,,bridge,[],23.6565,90.60202778,area_point
 2230,,,,,,,,29,বড় সর্দার বাড়ি,,house,[],,,
 2231,,,,,,,,29,খাসনগর দীঘি,,lake,[],,,
 2232,,,,,,,,29,রূপগঞ্জ রাজবাড়ি,,rajbari,"[""heritage_structure""]",,,
 2233,,,,,,,,29,শাহ লঙ্গরের দরগাহ,,shrine,[],,,
 2234,,,,2482,,,216,30,শাহ মনসুরের দরগা,,shrine,[],,,
-2235,,,,,,,20,30,পারুলিয়া মসজিদ,,mosque,[],,,
+2235,,,,,,,20,30,পারুলিয়া মসজিদ,,mosque,[],23.96555556,90.68008333,area_point
 2236,,,,,,,,30,কবি শামসুর রহমানের বাড়ি,,house,[],,,
 2237,,,,,,,,30,লালমাটির পাহাড়,,,[],,,
 2238,,,,,,,,30,সিজনালী হ্রদ,,lake,[],,,
@@ -1989,20 +1976,20 @@
 2255,,,,,,,,32,ভোজেশ্বরের মৃত বন্দর,,transport,[],,,
 2256,,,,,,,,28,সাহিত্যিক মানিক বন্দোপাধ্যায়ের বাড়ি,,house,[],,,
 2257,,,,,,,,28,বজ্র যোগিনী গ্রাম,,village,[],,,
-2258,51177,,,2374,,,211,28,সোনারঙ মন্দির,,temple,[],,,
-2259,,,,,,,,25,শাদী মসজিদ,,mosque,[],,,
+2258,51177,,,2374,,,211,28,সোনারঙ মন্দির,,temple,[],23.52244444,90.45925,area_point
+2259,,,,,,,200,25,শাদী মসজিদ,,mosque,[],24.26247222,90.65966667,area_point
 2260,,,,,,,,27,সিঙ্গাইরের ফোর্ড নগর দূর্গ,,,[],,,
 2261,46541,,,2252,,,204,27,ঘিওরের কুঠিবাড়ি ও নীল কুঠি,,house,[],,,
 2262,,,,,,,,27,"সেনযুগের দালান কোঠা, সুলতানী আমলের দালান কোঠা",,house,[],,,
 2263,,,,,,,,27,দেবেন্দ্র বিশ্ববিদ্যালয়,,,[],,,
 2264,,,,,,,,10,আনন্দ রাজার বাড়ি,,house,[],,,
-2265,,,,,,,,10,কোট বাড়ি,,house,[],,,
+2265,,,,,,,472,10,কোট বাড়ি,,house,[],23.43677778,91.12083333,area_point
 2266,,,,,,,,10,২য় বিশ্বযুদ্ধে নিহত সৈনিকদের সমন্বিত স্থল,,,[],,,
 2267,,,,,,,,10,কুমিল্লার ভিক্টোরিয়া কলেজ,,education,[],,,
 2268,,,,,,,,10,রাজেশপুর ইকো পার্ক,,park,[],,,
 2269,,,,,,,,10,জমিদার অতুলকৃঞ্চ রায় বাড়ি,,zamindar_house,"[""heritage_structure""]",,,
 2270,,,,,,,,10,লাকসাম রেলওয়ে জংশন,,,[],,,
-2271,,,,,,,,10,সতের রত্ন মন্দির,,temple,[],,,
+2271,,,,,,,471,10,সতের রত্ন মন্দির,,temple,[],,,
 2272,,,,,,,,10,আলীশহর অথবা বরইগাঁও বৌদ্ধ মন্দির,,temple,[],,,
 2273,,,,,,,,43,চাঁদগাজী ভূঁইয়া মসজিদ,,mosque,[],,,
 2274,,,,,,,,43,শার্শাদি গ্রামের প্রাচীন মসজিদ,,mosque,[],,,
@@ -2062,26 +2049,26 @@
 2328,,,,,,,,48,দরসবাড়ি মাদ্রাসা,,education,[],,,
 2329,11239,,,3491,,,280,48,রোহানপুর সমাধিসৌধ,,shrine,[],,,
 2330,,,,3495,,,412,48,পাঁচ’শ বছরের পুরনো তেঁতুল গাছ,,tree,[],,,
-2331,,,,,,,,48,শাহ নেয়ামতউল্লাহ ওয়ালী মসজিদ,,mosque,[],,,
+2331,,,,,,,28,48,শাহ নেয়ামতউল্লাহ ওয়ালী মসজিদ,,mosque,[],24.81805556,88.13925,area_point
 2332,,,,,,,27,45,পাথরঘাটা বা মাহীগঞ্জ,,,[],,,
 2333,,,,,,,405,45,হারুঞ্জা ধাপ,,archaeological_site,"[""heritage_structure""]",,,
-2334,,,,,,,,47,দিঘাপতিয়া রাজবাড়ি,,rajbari,"[""heritage_structure""]",,,
+2334,,,,,,,,47,দিঘাপতিয়া রাজবাড়ি,,rajbari,"[""heritage_structure""]",24.44088889,89.01013889,area_point
 2335,,,,,,,,13,বগুড়ার নবাববাড়ি,,house,"[""heritage_structure""]",,,
-2336,,,,1288,,,124,13,স্কন্দের ধাপ,,archaeological_site,"[""heritage_structure""]",,,
+2336,,,,1288,,,124,13,স্কন্দের ধাপ,,archaeological_site,"[""heritage_structure""]",24.92638889,89.35044444,area_point
 2337,,,,,,,,13,মানখালীর ধাপ,,archaeological_site,"[""heritage_structure""]",,,
-2338,,,,,,,,13,গোবিন্দ ভিটা,,archaeological_site,"[""heritage_structure""]",,,
-2339,,,,,,,124,13,কানাই ধাপ,,archaeological_site,"[""heritage_structure""]",,,
-2340,,,,,,,,13,গোদাইবাড়ি ধাপ,,archaeological_site,"[""heritage_structure""]",,,
-2341,,,,1290,,,124,13,সন্ন্যাসীর ধাপ,,archaeological_site,"[""heritage_structure""]",,,
+2338,,,,,,,132,13,গোবিন্দ ভিটা,,archaeological_site,"[""heritage_structure""]",24.96277778,89.34577778,area_point
+2339,,,,,,,124,13,কানাই ধাপ,,archaeological_site,"[""heritage_structure""]",24.94588889,89.32275,area_point
+2340,,,,,,,,13,গোদাইবাড়ি ধাপ,,archaeological_site,"[""heritage_structure""]",24.94772222,89.32588889,area_point
+2341,,,,1290,,,124,13,সন্ন্যাসীর ধাপ,,archaeological_site,"[""heritage_structure""]",24.94711111,89.30230556,area_point
 2342,7499,,,1373,,,132,13,তোতারাম পন্ডিতের বাড়ি বা বিহার ধাপ,,archaeological_site,"[""heritage_structure""]",,,
-2343,,,,,,,,13,খোদাই পাথর ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
-2344,,,,,,,,13,ওঝা ধম্বন্তরীর ভিটা,,archaeological_site,"[""heritage_structure""]",,,
-2345,,,,,,,,13,পদ্মার বাড়ি ও বিষ পত্তন,,house,[],,,
-2346,,,,,,,,13,কাঞ্জির হাড়ি,,,[],,,
-2347,,,,,,,,49,শাহ্ মখদুম শাহদৌলার মাজার ও মসজিদ,,mosque,[],,,
+2343,,,,,,,132,13,খোদাই পাথর ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2344,,,,,,,124,13,ওঝা ধম্বন্তরীর ভিটা,,archaeological_site,"[""heritage_structure""]",24.92980556,89.32902778,area_point
+2345,,,,,,,124,13,পদ্মার বাড়ি ও বিষ পত্তন,,house,[],24.9555,89.33102778,area_point
+2346,,,,,,,,13,কাঞ্জির হাড়ি,,,[],24.97394444,89.31722222,area_point
+2347,,,,,,,29,49,শাহ্ মখদুম শাহদৌলার মাজার ও মসজিদ,,mosque,[],24.1775,89.60608333,area_point
 2348,,,,,,,417,49,জয়সাগর দিঘী,,lake,[],,,
 2349,,,,,,,,49,বঙ্গবন্ধু সেতু,,bridge,[],,,
-2350,,,,,,,,15,স্যার প্রফুল্ল চন্দ্র রায়ের বাড়ী,,,[],,,
+2350,,,,,,,141,15,স্যার প্রফুল্ল চন্দ্র রায়ের বাড়ী,,,[],22.62761111,89.26413889,area_point
 2351,37906,,,1493,,,140,15,বুড়াখার মসজিদ,,mosque,[],,,
 2352,,,,,,,,15,বুড়াপীরের মাজার,,shrine,[],,,
 2353,,,,,,,,15,মহেশ্বর পাশা মন্দির,,temple,[],,,
@@ -2089,7 +2076,7 @@
 2355,,,,,,,,15,মসজিদ কুড় মসজিদ,,mosque,[],,,
 2356,,,,,,,,15,ব্রজলাল বিশ্ববিদ্যালয় কলেজ,,education,[],,,
 2357,,,,,,,,15,কবি কৃষ্ণ চন্দ্রের বাড়ী,,,[],,,
-2358,,,,,,,,33,পীর আলীর সমাধি,,shrine,[],,,
+2358,,,,,,,229,33,পীর আলীর সমাধি,,shrine,[],,,
 2359,,,,,,,,5,চাঁচড়ার রাজবাড়ী,,rajbari,"[""heritage_structure""]",,,
 2360,,,,,,,68,5,ধীরাজ ভট্টাচার্যের বাড়ি,,house,[],,,
 2361,,,,,,,68,5,মনোজ বসুর বাড়ি,,house,[],,,
@@ -2098,7 +2085,7 @@
 2364,,,,,,,,39,পঞ্চমন্দির,,temple,[],,,
 2365,,,,,,,,34,নীলকরদের কুঠি,,house,[],,,
 2366,,,,,,,,34,চুয়াডাঙ্গা ডাকবাংলো,,house,[],,,
-2367,,,,,,,,38,রাজা কেশবরায়ের বাড়ী,,,[],,,
+2367,,,,,,,397,38,রাজা কেশবরায়ের বাড়ী,,,[],23.12705556,89.50047222,area_point
 2368,,,,,,,,38,জমিদার বাড়ী,,zamindar_house,"[""heritage_structure""]",,,
 2369,56714,,,2823,,,395,38,অরূণিমা রিসোর্ট,,resort,[],,,
 2370,,,,,,,,35,রাজা মুকুট রায়ের ঢোল সমূদ্র পুকুর,,lake,[],,,
@@ -2107,20 +2094,20 @@
 2373,,,,,,,,35,পাঠাগার মসজিদ,,mosque,[],,,
 2374,,,,,,,,35,পীর পুকুর মসজিদ (ঝিনাইদহ),,mosque,[],,,
 2375,,,,,,,,35,নূনগোলা মসজিদ (ঝিনাইদহ),,mosque,[],,,
-2376,,,,,,,,35,শুকুর মল্লিক মসজিদ (ঝিনাইদহ),,mosque,[],,,
+2376,,,,,,,233,35,শুকুর মল্লিক মসজিদ (ঝিনাইদহ),,mosque,[],23.29786111,89.14266667,area_point
 2377,,,,,,,,36,রায়নগরের মঠ,,monastery,[],,,
 2378,,,,,,,,36,দশ ভূনা মন্দির (মাগুরা),,temple,[],,,
 2379,,,,,,,,11,কবি মুকুন্দ দাসের জন্মস্থান/কালী মন্দির,,temple,[],,,
 2380,,,,,,,,11,স্মৃতি বিজড়িত চাখার,,,[],,,
 2381,4387,,,1131,,,10,11,দত্তবাড়ি,,house,[],,,
-2382,,,,,,,10,11,কসবা মসজিদ,,mosque,"[""heritage_structure""]",,,
+2382,,,,,,,10,11,কসবা মসজিদ,,mosque,"[""heritage_structure""]",22.98905556,90.22077778,area_point
 2383,,,,,,,,18,অতিপ্রাচীন কূয়া,,,[],,,
 2384,,,,,,,,18,সুবিশাল বুদ্ধমূর্তি,,,[],,,
 2385,,,,,,,,18,নারিকেল কুঞ্জ ও ঝাউবন,,,[],,,
 2386,,,,,,,,18,শুটকি পল্লী,,village,[],,,
 2387,,,,,,,,64,রুদ্রনারায়ন রায়ের রাজবাড়ি,,rajbari,"[""heritage_structure""]",,,
 2388,,,,,,,,64,পুরোনো কুঠিবাড়ী,,house,"[""heritage_structure""]",,,
-2389,,,,,,,,64,মোমিন মসজিদ,,mosque,[],,,
+2389,,,,,,,41,64,মোমিন মসজিদ,,mosque,[],,,
 2390,,,,,,,,62,উজির আলী শাহ্ দরগা,,shrine,[],,,
 2391,,,,,,,,61,তালতলীর বৌদ্ধ মন্দির,Taltali Buddhist Temple,temple,[],21.98704684456236,90.0866628196576,beautifulbangladesh_point_unverified
 2392,,,,,,,,61,"পাথরঘাটা, বামনা, বেতাগী, আমতলী, হরিণঘাটা, লালদিয়া চর",,island,[],,,
@@ -2235,3 +2222,363 @@
 2501,,,,,,,,62,সোনাকাটা ইকো পার্ক,Shonakata Eco Park,park,[],21.896406386941408,90.04036724933916,beautifulbangladesh_point_unverified
 2502,,,,,,,,1,চন্দনপুরা মসজিদ,Chandanpura Masjid,mosque,[],22.38960064084368,91.80968265617592,beautifulbangladesh_point_unverified
 2503,,,,,,,,42,রংকুট মঠ,Rangkut Monastery,monastery,[],21.443057350346983,92.11713210674088,beautifulbangladesh_point_unverified
+2504,,,,,,,215,30,পরিত্যক্ত ভিটা (ওয়ারী গ্রামের উত্তর- পশ্চিম দিকের বাসিন্দা আবদুস সালাম পাঠানের বাড়ি সংলগ্ন পশ্চিম অংশ),,house,"[""heritage_structure""]",,,
+2505,,,,,,,21,30,রামনগর বড় জামে মসজিদ,,mosque,"[""heritage_structure""]",,,
+2506,,,,,,,16,23,দরদরিয়া দূর্গ,,fort,"[""heritage_structure""]",,,
+2507,,,,,,,389,32,মনষা মন্দির (মনসা মন্দির),,temple,"[""heritage_structure""]",,,
+2508,,,,,,,389,32,দুর্গা মন্দির,,temple,"[""heritage_structure""]",,,
+2509,,,,,,,221,32,চারআনি মসজিদ,,mosque,"[""heritage_structure""]",,,
+2510,,,,,,,221,32,চারআনি মসজিদ সংলগ্ন এক গম্বুজ বিশিষ্ট মসজিদ এবং মাদ্রাসা পুরাকীর্তি,,mosque,"[""heritage_structure""]",,,
+2511,,,,,,,389,32,কালী মন্দির,,temple,"[""heritage_structure""]",,,
+2512,,,,,,,389,32,আবাসিক টোল,,house,"[""heritage_structure""]",,,
+2513,,,3661,,,211,213,29,টাকশাল,,house,"[""heritage_structure""]",,,
+2514,,,,,,,213,29,পোদ্দার বাড়ী,,house,"[""heritage_structure""]",,,
+2515,,,,,,,213,29,মহজমপুর মসজিদ,,mosque,"[""heritage_structure""]",,,
+2516,,,,,,,457,29,হাজী বাবা সালেহ মসজিদ ও সমাধি,,shrine,"[""heritage_structure""]",23.6113056,90.5121944,area_point
+2517,,,,,,,457,29,গাজীর ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2518,,,,,,,214,29,মঠচন্ডি মন্ডপ ও পটি মন্দির,,temple,"[""heritage_structure""]",23.7810833,90.51925,area_point
+2519,,,,,,,200,25,শাহ মোহাম্মদ মসজিদ,,mosque,"[""heritage_structure""]",24.2614167,90.6638889,area_point
+2520,,,,,,,201,25,সাহেব বাড়ী জামে মসজিদ,,mosque,"[""heritage_structure""]",24.5679167,90.8964167,area_point
+2521,,,,,,,201,25,পুরাতন জামে মসজিদ,,mosque,"[""heritage_structure""]",,,
+2522,,,,,,,197,25,বিশিষ্ট চলচ্চিত্রকার সত্যজিত রায়ের পৈত্রিক বসত বাড়ি,,house,"[""heritage_structure""]",,,
+2523,39891,,,2156,,,200,25,রঘুনাথ ভবন,,house,"[""heritage_structure""]",,,
+2524,,,,,,,195,25,আনন্দ মোহন বসুর বাড়ি,,house,"[""heritage_structure""]",,,
+2525,46735,,,2259,,,205,27,মাচাইন শাহী জামে মসজিদ,,mosque,"[""heritage_structure""]",,,
+2526,,,,,3,,,3,লালবাগ দুর্গের দক্ষিণ-পূর্ব তোরণ,,fort,"[""heritage_structure""]",,,
+2527,,,,,3,,,3,লালবাগ দুর্গ মসজিদ,,mosque,"[""heritage_structure""]",,,
+2528,,,,,3,,,3,লালবাগ দুর্গের হাম্মাম,,fort,"[""heritage_structure""]",,,
+2529,,,,,5,,,3,সূত্রাপুর জমিদার বাড়ী,,zamindar_house,"[""heritage_structure""]",23.7045556,90.4186111,area_point
+2530,,,,,5,,,3,রাধাকৃষ্ণ মন্দির,,temple,"[""heritage_structure""]",,,
+2531,,,,,5,,,3,ভজহরি লজ,,house,"[""heritage_structure""]",,,
+2532,,,,,24,,,3,দেওয়ান বাজার কলেজ মসজিদ,,mosque,"[""heritage_structure""]",,,
+2533,,,,,44,,,3,বেরাইদ ভূইয়াপাড়া জামে মসজিদ-এর ‘আদি অংশটুকু’,,mosque,"[""heritage_structure""]",,,
+2534,,,,,,,58,3,খোলারাম দাতার মন্দির (খেলারাম দাতার মন্দির),,temple,"[""heritage_structure""]",,,
+2535,,,,,,,57,3,জিঞ্জিরা প্যালেস প্রবেশ দ্বার,,house,"[""heritage_structure""]",,,
+2536,,,,,,,57,3,জিঞ্জিরা প্যালেস হাম্মামখানা,,house,"[""heritage_structure""]",,,
+2537,,,,,,,58,3,জমিদার বাড়ি (ব্রজ নিকেতন),,zamindar_house,"[""heritage_structure""]",,,
+2538,,,,,,,211,28,মীর কাদিম সেতু,,bridge,"[""heritage_structure""]",23.5481111,90.47725,area_point
+2539,,,,,,,,28,শ্যামসিসির মঠ,,temple,"[""heritage_structure""]",,,
+2540,,,,,,,380,26,নীলকুঠি,,house,"[""heritage_structure""]",,,
+2541,,,,,,,380,26,প্রাচীন হিন্দু জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,
+2542,,,,2012,,,376,24,মঠবাড়ী মন্দির,,temple,"[""heritage_structure""]",,,
+2543,,,,,,,458,24,জাতির জনক বঙ্গবন্ধু শেখ মুজিবুর রহমান এবং তাঁর পূর্ব পুরুষদের আবাসস্থল পুরাকীর্তি,,house,"[""heritage_structure""]",22.9061389,89.8961667,area_point
+2544,,,,,,,17,24,পুরাতন কাচারীবাড়ী,,house,"[""heritage_structure""]",,,
+2545,,,,969,,,472,10,শালবন রাজার প্রাসাদ (শালবন বিহার),,archaeological_site,"[""heritage_structure""]",,,
+2546,,,,968,,,472,10,বালাগাজীর মুড়া,,archaeological_site,"[""heritage_structure""]",,,
+2547,,,,968,,,472,10,চন্ডী মুড়া (মন্দির),,archaeological_site,"[""heritage_structure""]",,,
+2548,,,,969,,,472,10,পাক্কা মুড়া,,archaeological_site,"[""heritage_structure""]",23.42,91.1138333,area_point
+2549,,,,,,,472,10,উজিরপুর ঢিবি,,archaeological_site,"[""heritage_structure""]",23.4286944,91.1172222,area_point
+2550,,,,,,,472,10,ময়নামতি মাউন্ড - ১,,archaeological_site,"[""heritage_structure""]",,,
+2551,,,,,,,472,10,ময়নামতি মাউন্ড - ১খ,,archaeological_site,"[""heritage_structure""]",,,
+2552,,,,,,,472,10,ময়নামতি মাউন্ড - ২ক,,archaeological_site,"[""heritage_structure""]",,,
+2553,,,,,,,472,10,ময়নামতি মাউন্ড - ২খ,,archaeological_site,"[""heritage_structure""]",,,
+2554,,,,968,,,472,10,কর্ণেলের মুড়া,,archaeological_site,"[""heritage_structure""]",,,
+2555,,,,,,,471,10,প্রখ্যাত সংগীত শিল্পী শচীন দেব বর্মণ-এর বাড়ি,,house,"[""heritage_structure""]",23.4559722,91.1887222,area_point
+2556,,,1440,,,68,99,10,অর্জুন তলা মসজিদ,,mosque,"[""heritage_structure""]",,,
+2557,,,,,,,,10,পাঁচথুবি মন্তের মুড়া (মহন্তের মুড়া),,archaeological_site,"[""heritage_structure""]",,,
+2558,,,,,,,402,43,শর্শদী শাহী মসজিদ,,mosque,"[""heritage_structure""]",23.0636111,91.3386667,area_point
+2559,,,1781,,,98,261,43,সাত মঠ,,temple,"[""heritage_structure""]",23.0370833,91.5118611,area_point
+2560,24268,,,3198,,,261,43,শিলুয়া ঢিবি (পাথর),,archaeological_site,"[""heritage_structure""]",23.02075,91.4598056,area_point
+2561,9264,,,3024,,,25,40,বাড়িউড়া প্রাচীন পুল,,bridge,"[""heritage_structure""]",,,
+2562,,,,3023,,,25,40,প্রখ্যাত বিপ্লবী উল্লাসকর দত্তের সার্ধ-শতবর্ষের বাড়ি,,house,"[""heritage_structure""]",24.0868611,91.1138889,area_point
+2563,64045,,,1273,,,478,12,রমজান মিয়া জামে মসজিদ (বায়তুল আমান জামে মসজিদ),,mosque,"[""heritage_structure""]",22.8522222,91.2329167,area_point
+2564,,,,3042,,,400,41,ছোট সুন্দর মসজিদ,,mosque,"[""heritage_structure""]",23.2346389,90.7618611,area_point
+2565,,,,,,,251,41,আলীপুর শাহী মসজিদ,,mosque,"[""heritage_structure""]",23.2246667,90.7972778,area_point
+2566,,,1101,,,45,253,41,সত্যরাম মজুমদারের মঠ,,temple,"[""heritage_structure""]",23.24,90.9730556,area_point
+2567,10087,,,3080,,,252,41,বখতিয়ার খাঁর মসজিদ,,mosque,"[""heritage_structure""]",23.3714722,90.9273611,area_point
+2568,,,,3082,,,252,41,যাত্রা মুনির মঠ,,temple,"[""heritage_structure""]",23.3245556,90.9083333,area_point
+2569,12434,,,69,,,47,1,শমসের গাজীর কেল্লা,,fort,"[""heritage_structure""]",,,
+2570,,,,431,,,68,5,কবি মাইকেল মধুসূদন দত্তের বাড়ি,,house,"[""heritage_structure""]",22.8193333,89.16325,area_point
+2571,,,,431,,,68,5,কবি মাইকেল মধুসূদন দত্তের স্মৃতিতে ট্যাবলেটসহ স্তম্ভ,,house,"[""heritage_structure""]",22.8193333,89.16325,area_point
+2572,32475,,,433,,,68,5,মির্জানগরস্থ নবাব বাড়ীর ৪ কামরা বিশিষ্ট হাম্মাম খানা,,house,"[""heritage_structure""]",22.8978611,89.1469722,area_point
+2573,32483,,,449,,,69,5,দমদম পীরের স্থান ঢিবি,,archaeological_site,"[""heritage_structure""]",23.0788333,89.2331944,area_point
+2574,31449,,,385,,,353,5,১১টি শিব মন্দির,,temple,"[""heritage_structure""]",23.0097778,89.43325,area_point
+2575,,,,384,,,353,5,পীর খান জাহান আলী (রা:) জামে মসজিদ,,mosque,"[""heritage_structure""]",22.9977222,89.4675,area_point
+2576,,,,,,,68,5,ডালিঝাড়া বৌদ্ধবিহার মন্দির কমপেক্স,Dalijhara Buddhist Bihara-Temple complex,archaeological_site,"[""heritage_structure""]",22.8405889,89.340875,area_point
+2577,,,,,,,398,39,অন্নপূর্ণা মন্দির,,temple,"[""heritage_structure""]",22.7039444,89.0881389,area_point
+2578,,,,2905,,,398,39,জমিদার বাড়ি জামে মসজিদ (লাবসা জামে মসজিদ),,mosque,"[""heritage_structure""]",22.7461944,89.0558333,area_point
+2579,,,,,,,245,39,ঝুড়িঝাড়া ঢিবি,,archaeological_site,"[""heritage_structure""]",22.7841667,89.2635556,area_point
+2580,,,,,,,245,39,দরবার স্তম্ভ,,house,"[""heritage_structure""]",,,
+2581,76047,,,2908,,,24,39,"হাম্মামখানা ও তৎসংলগ্ন প্রত্নতাত্ত্বিক ধবংসাবশেষ, জাহাজঘাটা",,archaeological_site,"[""heritage_structure""]",22.3814722,89.08675,area_point
+2582,76222,,,4577,,,24,39,গোবিন্দ দেবের মন্দির তৎসংলগ্ন ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2583,75392,,,2884,,,243,39,কোঠা বাড়ির থান,,house,"[""heritage_structure""]",22.9275556,88.9919722,area_point
+2584,,,,2835,,,396,38,জোড় বাংলা মন্দির (কোটাকোল),,temple,"[""heritage_structure""]",23.1244722,89.6690833,area_point
+2585,57153,,,2852,,,397,38,কথিত পাতাল ভেদি রাজার রাজবাড়ী ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2586,,,,,,,396,38,হযরত শাহ দেওয়ান ফয়জুল্লাহ (রহ.) এর নির্মিত নিদর্শন,,house,"[""heritage_structure""]",23.18443,89.63306,area_point
+2587,,,,2841,,,396,38,রায়গ্রাম ঘোষবাড়ি শিব মন্দির,,temple,"[""heritage_structure""]",,,
+2588,,,,2841,,,396,38,রায়গ্রাম ঘোষবাড়ি জোড়বাংলা মন্দির,,temple,"[""heritage_structure""]",23.21575,89.58598,area_point
+2589,,,,,,,395,38,রাণী রাশমণি এস্টেটের কাচারি বাড়ি,,house,"[""heritage_structure""]",23.02837,89.72595,area_point
+2590,,,,,,,396,38,সরকারি আদর্শ মহাবিদ্যালয় লোহাগড়া প্রাঙ্গণে জোড়বাংলা মন্দির,,temple,"[""heritage_structure""]",,,
+2591,,,,,,,397,38,নড়াইল সরকারি ভিক্টোরিয়া কলেজের প্রাচীন ভবনসমূহ,,house,"[""heritage_structure""]",23.1627778,89.5001111,area_point
+2592,,,,,,,395,38,উদর শংকর ও রবি শংকরের পৈতৃক বাড়ি,,house,"[""heritage_structure""]",,,
+2593,,,,,,,396,38,"রাণী রাশমণি কাচারি, দোলমঞ্চ ও দিঘি",,lake,"[""heritage_structure""]",,,
+2594,,,,,,,230,34,চারুলিয়া হযরত মেহমান শাহ (র:) মাজার সংলগ্ন প্রত্নঢিবি,,archaeological_site,"[""heritage_structure""]",23.6354722,88.6921944,area_point
+2595,13419,,,2674,,,391,34,কালুপোল রাজার ভিটা,,house,"[""heritage_structure""]",23.5585,88.9150833,area_point
+2596,43201,,,1556,,,147,16,বিশ্ব কবি রবীন্দ্রনাথ ঠাকুরের স্মৃতি বিজড়িত মহর্ষী চ্যারিটেবল ডিসপেন্সারী (দাতব্য চিকিৎসালয়),,,"[""heritage_structure""]",23.9240278,89.2235278,area_point
+2597,43201,,,1556,,,147,16,বিশ্ব কবি রবীন্দ্রনাথ ঠাকুরের স্মৃতি বিজড়িত কাছারী বাড়ি (তহশিল খানা),,house,"[""heritage_structure""]",23.9226111,89.2245833,area_point
+2598,,,,,,,147,16,প্রতিমাদেবী বালিকা বিদ্যালয়,,house,"[""heritage_structure""]",23.9150556,89.2279167,area_point
+2599,,,,,,,147,16,প্রতিমাদেবী বালিকা বিদ্যালয় সংলগ্ন শ্রী শ্রী গোপিনাথ মন্দির,,temple,"[""heritage_structure""]",23.9147778,89.2281667,area_point
+2600,,,,,,,147,16,প্রতিমাদেবী বালিকা বিদ্যালয় সংলগ্ন শ্রী শ্রী শিব মন্দির,,temple,"[""heritage_structure""]",23.9150833,89.2275833,area_point
+2601,,,,,,,147,16,প্রতিমাদেবী বালিকা বিদ্যালয় সংলগ্ন শ্রী শ্রী রাধাকৃষ্ণ স্নান ঘর।,,house,"[""heritage_structure""]",23.9150278,89.2281944,area_point
+2602,,,5522,,,167,147,16,সাংবাদিক কাঙাল হরিনাথ মজুমদারের বাড়ি,,house,"[""heritage_structure""]",,,
+2603,45942,,,2772,,,238,36,"রাজা সীতারাম রায়ের বিগ্রহ বাটী, দশভূজা, কৃষ্ণ মন্দির, দোল মঞ্চ, পুকুর ও কাছারী বাড়ি",,temple,"[""heritage_structure""]",23.4046111,89.5956944,area_point
+2604,45778,,,2767,,,237,36,ভাত-ভিটা ঢিবি,,archaeological_site,"[""heritage_structure""]",23.3886667,89.3695,area_point
+2605,,,,,,,142,15,হযরত খানজাহান আলী (রহঃ) (পয়গ্রাম কসবা) জামে মসজিদ,,mosque,"[""heritage_structure""]",23.0076389,89.4483056,area_point
+2606,38295,,,1516,,,143,15,বিশ্বকবি রবীন্দ্রনাথ ঠাকুরের পূর্ব পুরুষের বসতভিটা,,house,"[""heritage_structure""]",22.8098611,89.6494167,area_point
+2607,191,,,2649,,,229,33,উলুখ খান জাহান (র.) এর বসতবাড়ি,,house,"[""heritage_structure""]",22.6782778,89.743,area_point
+2608,192,,,2649,,,229,33,উলুখ খানজাহান (র) কর্তৃক নির্মিত প্রাচীন রাস্তা,,house,"[""heritage_structure""]",,,
+2609,,,,,,,229,33,সাবেক প্রার্থনা কক্ষ (পুরাতন জামে মসজিদ),,mosque,"[""heritage_structure""]",22.6846389,89.7642222,area_point
+2610,,,,,,,229,33,আদিনা প্রত্ন ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2611,,,,,,,449,33,রবার্ট মোরেল এর কুঠিবাড়ি,,house,"[""heritage_structure""]",22.4477389,89.8622111,area_point
+2612,,,,,,,229,33,ছিলিয়াখানা (ছিল্লাখানা)/ অস্ত্রাগার প্রত্নঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2613,,,,2717,,,392,35,পঞ্চরত্ন মন্দির (বিষ্ণু মন্দির),,temple,"[""heritage_structure""]",23.4410278,89.1651667,area_point
+2614,,,,,,,233,35,খড়ের দীঘি (মাতারাণীর দীঘি) ঢিবি,,lake,"[""heritage_structure""]",23.3012778,89.1515,area_point
+2615,33786,,,4022,,,233,35,মনোহর দীঘি ঢিবি (মসজিদ),,archaeological_site,"[""heritage_structure""]",26.3650278,88.6384444,area_point
+2616,33771,,,4022,,,233,35,বাদেডিহি ঢিবি,,archaeological_site,"[""heritage_structure""]",23.3038889,89.1570833,area_point
+2617,33831,,,4026,,,233,35,নামাজগাঁও,,,"[""heritage_structure""]",23.31275,89.1375278,area_point
+2618,,,,,,,233,35,ধোপের ঢিবি (ঘোপের ঢিবি),,archaeological_site,"[""heritage_structure""]",23.3006111,89.1290556,area_point
+2619,,,,,,,233,35,সিংদহা আউলিয়া মসজিদ,,mosque,"[""heritage_structure""]",23.4316111,89.1055278,area_point
+2620,33778,,,4022,,,233,35,জাহাজ ঘাট,,house,"[""heritage_structure""]",23.29925,89.1368333,area_point
+2621,33776,,,4022,,,233,35,নুনগোলা ঢিবি (মসজিদ),,archaeological_site,"[""heritage_structure""]",23.2980833,89.1471389,area_point
+2622,,,5157,,,138,232,35,দিগনগর ঢিবি,,archaeological_site,"[""heritage_structure""]",23.6672778,89.0553333,area_point
+2623,34490,,,2751,,,236,35,ইলা মিত্রের বাড়ি,,house,"[""heritage_structure""]",23.6122222,89.26525,area_point
+2624,,,,,,,437,57,"খালপাড়া, প্রাচীন ঢিবি",,archaeological_site,"[""heritage_structure""]",,,
+2625,,,,,,,437,57,মর্কদম গড়,,archaeological_site,"[""heritage_structure""]",26.4569444,88.6126111,area_point
+2626,,,,,,,437,57,আবেষ্টনী দেওয়াল,,house,"[""heritage_structure""]",26.4246667,88.6101667,area_point
+2627,,,,,,,437,57,মডেল বাজার গড়,,archaeological_site,"[""heritage_structure""]",26.4319167,88.6195556,area_point
+2628,,,,,,,437,57,মেহেনা ভিটা গড়,,archaeological_site,"[""heritage_structure""]",,,
+2629,,,,,,,310,57,ইমামবাড়া (মির্জাপুর ইমামবাড়া),,house,"[""heritage_structure""]",26.2853611,88.4435278,area_point
+2630,,,,,,,8,8,রামসাগর মন্দির (রামসাগরের উত্তর পাশে),,temple,"[""heritage_structure""]",25.5601944,88.6241111,area_point
+2631,,,,,,,8,8,গোপালগঞ্জ মন্দির (শ্রী গোপাল মন্দির) (গোপালগঞ্জ শিবমন্দির),,temple,"[""heritage_structure""]",25.6710278,88.6547222,area_point
+2632,,,,714,,,362,8,বার পাইকের গড়,,archaeological_site,"[""heritage_structure""]",25.29575,89.23725,area_point
+2633,,,,,,,87,8,সিতাকোট স্তুপ (বিহার),,archaeological_site,"[""heritage_structure""]",25.4141667,89.0515833,area_point
+2634,,,,,,,87,8,অরুনধাপ,,archaeological_site,"[""heritage_structure""]",25.3776389,89.1566944,area_point
+2635,,,,,,,87,8,কাঞ্চির হাড়ি ঢিবি,,archaeological_site,"[""heritage_structure""]",25.3791667,89.1512222,area_point
+2636,,,,,,,87,8,শিব মণ্ডপ,,,"[""heritage_structure""]",,,
+2637,,,,,,,84,8,চোর চক্রবর্তী ঢিবি,,archaeological_site,"[""heritage_structure""]",25.4246667,88.99925,area_point
+2638,,,,716,,,363,8,বৈগ্রাম মন্দির (শিব মন্দির),,temple,"[""heritage_structure""]",25.2971944,89.0261389,area_point
+2639,,,,,,,86,8,জয়শঙ্কর রায় চৌধুরীর জমিদার বাড়ী,,zamindar_house,"[""heritage_structure""]",,,
+2640,,,,,,,304,55,গিলাবাড়ি ঐতিহাসিক প্রাচীন মসজিদ,,mosque,"[""heritage_structure""]",,,
+2641,,,,,,,436,56,নীলফামারী বড় মসজিদ,,mosque,"[""heritage_structure""]",25.9372222,88.8501944,area_point
+2642,,,,,,,307,56,নীলফামারী সরকারি উচ্চ বিদ্যালয়,,house,"[""heritage_structure""]",25.9354444,88.85475,area_point
+2643,,,,,,,296,53,কাদিরবক্স মন্ডলের মসজিদ,,mosque,"[""heritage_structure""]",,,
+2644,,,,,,,427,53,বিরাট রাজার ঢিবি,,archaeological_site,"[""heritage_structure""]",25.1488611,89.2475,area_point
+2645,89853,,,4204,,,438,58,ঢোলহাট মন্দির,,temple,"[""heritage_structure""]",26.1271389,88.4244444,area_point
+2646,,,,,,,314,58,হরিপুর জমিদার বাড়ী সংলগ্ন নাট মন্দির (বড় তরফ),,temple,"[""heritage_structure""]",,,
+2647,,,,,,,345,2,লালবিবির কবর,,shrine,"[""heritage_structure""]",25.6951944,89.2783333,area_point
+2648,,,,,,,55,2,কাটাদুয়ার/বাগদুয়ার দরগাহ,,shrine,"[""heritage_structure""]",,,
+2649,,,,229,,,55,2,শাহ ইসমাইল গাজীর দরগাহ,,shrine,"[""heritage_structure""]",25.5058611,89.2894167,area_point
+2650,,,,209,,,346,2,বড় মসজিদ (মিঠাপুকুর মসজিদ),,mosque,"[""heritage_structure""]",25.5782222,89.2697222,area_point
+2651,,,,217,,,346,2,ফুলচৌকি মসজিদ,,mosque,"[""heritage_structure""]",25.5873333,89.1685278,area_point
+2652,,,,,,,346,2,কুন্ডি এবং বাতাসন (পরগনার দুর্গ প্রাচীর),,fort,"[""heritage_structure""]",,,
+2653,74142,,,211,,,346,2,বাগদুয়ার মাউন্ড,,archaeological_site,"[""heritage_structure""]",25.5294444,89.2426944,area_point
+2654,,,,,,,52,2,চাপড়াকোট মাউন্ড,,archaeological_site,"[""heritage_structure""]",25.7265278,88.9808056,area_point
+2655,,,,,,,430,54,সর্দারপাড়া জামে মসজিদ,,mosque,"[""heritage_structure""]",25.8439722,89.5845556,area_point
+2656,,,,,,,301,54,নাওডাঙ্গা শিব মন্দির,,temple,"[""heritage_structure""]",,,
+2657,,,,3984,,,432,54,প্রাচীন কাজীর মসজিদ,,mosque,"[""heritage_structure""]",25.6961667,89.5638611,area_point
+2658,,,,,,,302,54,ছিনাই চতুর্ভুজ শিব মন্দির,,temple,"[""heritage_structure""]",24.8640889,89.5685444,area_point
+2659,,,,,,,29,49,শাহজাদপুর দরগাহ মসজিদ (হযরত মখদুম মসজিদ),,mosque,"[""heritage_structure""]",24.1776944,89.6059722,area_point
+2660,,,,,,,29,49,হযরত মখদুম শাহদ্দৌলা এর ওস্তাদ শামছুদ্দিন তাবরিজি এর মাজার শরীফ,,shrine,"[""heritage_structure""]",24.1777778,89.6061944,area_point
+2661,79141,,,3557,,,417,49,বিরাট রাজার বাড়ী ও পাশ্ববর্তী এলাকায় অবস্থিত পুরাকীর্তি,,house,"[""heritage_structure""]",,,
+2662,,,,,,,369,14,তাড়াস ভবন,,house,"[""heritage_structure""]",24.0048611,89.2336944,area_point
+2663,,,,1414,,,11,14,জগন্নাথ মন্দির,Handial Jagannath Temple,temple,"[""heritage_structure""]",24.3167222,89.3592222,area_point
+2664,,,,1414,,,11,14,বাংলা মন্দির (বাংলা ঘর),,temple,"[""heritage_structure""]",,,
+2665,,,,1389,,,133,14,বেরুয়ান জামে মসজিদ,,mosque,"[""heritage_structure""]",24.1068333,89.1948056,area_point
+2666,,,,,,,135,14,শম্ভুচাঁদ ঠাকুরের সমাধি আশ্রম,,shrine,"[""heritage_structure""]",,,
+2667,,,,,,,137,14,সুজানগরের জমিদার আজিম চৌধুরীর বাড়ি,,zamindar_house,"[""heritage_structure""]",23.9491667,89.5180556,area_point
+2668,,,,1415,,,11,14,প্রমথ চৌধুরীর বসতভিটাসহ অন্যান্য স্থাপনা,,house,"[""heritage_structure""]",24.2539361,89.23565,area_point
+2669,,,,,,,369,14,কবি বন্দে আলী মিয়ার বসতভিটা ও অন্যান্য স্থাপনা,,house,"[""heritage_structure""]",24.2980472,89.4023167,area_point
+2670,,,,,,,124,13,রাজা গোপীনাথের ধাপ,,archaeological_site,"[""heritage_structure""]",,,
+2671,,,,1288,,,124,13,নিতাই ধোপানীর ঘাট,Netai Dhopanir Dhap,house,"[""heritage_structure""]",24.9358056,89.3421389,area_point
+2672,,,,1288,,,124,13,খামার ধাপ,,archaeological_site,"[""heritage_structure""]",24.9332222,89.3369167,area_point
+2673,,,,1288,,,124,13,ষষ্ঠিতলা (ষষ্ঠিতলা মন্দির),Sasti Tala,temple,"[""heritage_structure""]",24.9327778,89.3129167,area_point
+2674,,,,1288,,,124,13,রাসমঞ্চ (রাসমঞ্চ মন্দির),Dolmancha/Rashmancha,temple,"[""heritage_structure""]",24.9323611,89.3123333,area_point
+2675,,,,1292,,,124,13,কাঁচের আঙ্গিনা (শিঙ্গীনাথের ধাপ),Singhinather Dhap,archaeological_site,"[""heritage_structure""]",24.9322778,89.3096389,area_point
+2676,,,,1292,,,124,13,সওদাগরের ভিটা,Chand Saudagarer Bari,house,"[""heritage_structure""]",24.9310278,89.3105556,area_point
+2677,,,,1292,,,124,13,ধন ভান্ডার (ভান্ডার ঢিবি),Dhana Bhandar,archaeological_site,"[""heritage_structure""]",24.9296667,89.3086111,area_point
+2678,,,,1290,,,124,13,দুলু মাঝির ভিটা,Dulur Bari/Dulu majhir Bhita,house,"[""heritage_structure""]",24.9370556,89.3127222,area_point
+2679,,,,1290,,,124,13,খুল্লনার ধাপ,Khulnar Dhap,archaeological_site,"[""heritage_structure""]",24.9615556,89.3262222,area_point
+2680,,,,1290,,,124,13,মাদারির দরগাহ,Madarir Than/Darga,shrine,"[""heritage_structure""]",24.9564167,89.3295278,area_point
+2681,,,,1376,,,132,13,বিষ মর্দন,Bismardan,,"[""heritage_structure""]",24.9582778,89.3356944,area_point
+2682,,,,1376,,,132,13,ডাকিনির ধাপ (যোগীনির ধাপ/ কাউয়া দিঘির ধাপ),Yoginir/Dakinir Dhap,archaeological_site,"[""heritage_structure""]",24.9736778,89.3209917,area_point
+2683,,,,1376,,,132,13,ধনিকের ধাপ,Dhaniker Dhap,archaeological_site,"[""heritage_structure""]",24.9736667,89.321,area_point
+2684,,,,1290,,,124,13,নরপতির ধাপ (টেংরা),Nara Dhap/Narpatir Dhap,archaeological_site,"[""heritage_structure""]",24.94711667,89.3023,area_point
+2685,,,,1290,,,124,13,মঙ্গলকোট,Mangalkot,,"[""heritage_structure""]",24.9423889,89.3244444,area_point
+2686,,,,,,,124,13,মোহাম্মদ আলী প্যালেস (নওয়াব বাড়ি),,house,"[""heritage_structure""]",24.8484722,89.3765556,area_point
+2687,5624,,,1290,,,124,13,ছাগলনাইয়া ঢিবি,Chagannaiya Dhap,archaeological_site,"[""heritage_structure""]",24.9628611,89.3243333,area_point
+2688,,,,,,,131,13,জামুর ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2689,,,,,,,132,13,মহাস্থান মসজিদ (ফরুখশিয়ার মসজিদ),,mosque,"[""heritage_structure""]",24.9497222,89.3481111,area_point
+2690,,,,1376,,,132,13,ডোল মঞ্চ ঢিবি (দোল মঞ্চ ঢিবি),Dolmancha,archaeological_site,"[""heritage_structure""]",24.9323611,89.3123333,area_point
+2691,7499,,,1373,,,132,13,মাদারতলা নিশানঘাটি,Nishanghata,house,"[""heritage_structure""]",24.97555,89.3041667,area_point
+2692,6557,,,1333,,,128,13,শালিবাহন রাজবাড়ী স্তুপ,Shalban Rajar Bari,rajbari,"[""heritage_structure""]",24.9053611,89.2761111,area_point
+2693,7145,,,1358,,,468,13,সাজাপুর ঢিবি,,archaeological_site,"[""heritage_structure""]",24.7727778,89.3979389,area_point
+2694,,,,,,,63,4,বাগধানী ঐতিহাসিক জামে মসজিদ,,mosque,"[""heritage_structure""]",,,
+2695,,,,,,,352,4,গোবিন্দ মন্দির (বড় গোবিন্দ মন্দির),,temple,"[""heritage_structure""]",,,
+2696,,,,,,,352,4,গোপাল মন্দির ও জগধাত্রী মন্দির,,temple,"[""heritage_structure""]",24.3693889,88.8393333,area_point
+2697,,,,,,,352,4,শিব মন্দির (বড় শিব),,temple,"[""heritage_structure""]",,,
+2698,,,,,,,352,4,ছোট শিব মন্দির,,temple,"[""heritage_structure""]",,,
+2699,,,,,,,352,4,গোপাল মন্দির,,temple,"[""heritage_structure""]",,,
+2700,,,8515,,,279,352,4,গোপাল মন্দির (সালামের মঠ),,temple,"[""heritage_structure""]",,,
+2701,,,8515,,,279,352,4,শিব মন্দির (খিতিশ চন্দ্রের মঠ),,temple,"[""heritage_structure""]",,,
+2702,,,,,,,352,4,কেষ্ট খেপার মঠ,,temple,"[""heritage_structure""]",,,
+2703,71397,,,376,,,352,4,হাওয়া খানা,,,"[""heritage_structure""]",24.3709722,88.8144167,area_point
+2704,,,,,,,350,4,কিসমত মারিয়া মসজিদ এবং বিবির ঘর,,mosque,"[""heritage_structure""]",24.4258056,88.7801389,area_point
+2705,,,,,,,351,4,কুমারপুর ঢিবি মাজার (আলী কুলি বেগের মাজার),,archaeological_site,"[""heritage_structure""]",,,
+2706,,,,,,,351,4,উপর বাড়ি মাউন্ড এবং মকরমা মাউন্ড,,archaeological_site,"[""heritage_structure""]",,,
+2707,,,,,,,351,4,দেওপাড়া দিঘি ও দরগাহ,,shrine,"[""heritage_structure""]",,,
+2708,,,,,,,64,4,ধানোরা ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2709,,,,,,,64,4,বিহারৌল ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2710,,,,,,,349,4,বীরকুৎসা জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",24.5609167,88.9572222,area_point
+2711,,,,,,,349,4,গোয়ালকান্দি জমিদার বাড়ী,,zamindar_house,"[""heritage_structure""]",,,
+2712,,,,,,,352,4,মহারাণী হহম্নত কুমারীর মহল ও ঘাটঃ ক) রাণী মহল খ) রাণীর ঘাট,,house,"[""heritage_structure""]",,,
+2713,,,,,,,352,4,পাঁচআনী রাজবাড়ির অতিথিশালা,,rajbari,"[""heritage_structure""]",,,
+2714,,,,,,,352,4,পাঁচআনী রাজবাড়ির প্রাচীন পরেশ নারায়ণ স্কুল (পুরাতন ভবন),,rajbari,"[""heritage_structure""]",,,
+2715,,,,,,,27,45,তুলসীগঙ্গা নদীর তীরে ছোট্ট ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2716,,,,,,,27,45,নওপুকুরিয়ার প্রত্নতাত্ত্বিক ধ্বংসাবশেষ,,archaeological_site,"[""heritage_structure""]",,,
+2717,,,,,,,27,45,উছাই গ্রামের প্রত্নতাত্ত্বিক ধ্বংসাবশেষ (মহীপাল),,archaeological_site,"[""heritage_structure""]",,,
+2718,,,,,,,27,45,কাশিয়া বাড়ি ঢিবি (কাশিয়া বাড়ি ধাপ),,archaeological_site,"[""heritage_structure""]",,,
+2719,,,,,,,28,48,দুধ পুকুর ঢিবি (দুধ পুকুর মাউন্ড),,archaeological_site,"[""heritage_structure""]",,,
+2720,11827,,,3523,,,28,48,খোজার ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2721,,,,,,,28,48,টিয়াকাটি কালভার্ট-১,,house,"[""heritage_structure""]",,,
+2722,,,,,,,28,48,টিয়াকাটি কালভার্ট-২,,house,"[""heritage_structure""]",,,
+2723,,,,,,,28,48,কমুরা দীঘি ঢিবি (কামার দিঘি মাউন্ড),,archaeological_site,"[""heritage_structure""]",,,
+2724,11827,,,3523,,,28,48,গৌড়স্থ দুর্গ প্রাচীর,,fort,"[""heritage_structure""]",,,
+2725,,,,3491,,,280,48,রহনপুর প্রাচীন সৌধ,,house,"[""heritage_structure""]",24.8249722,88.3346944,area_point
+2726,,,,,,,276,46,সত্যপীরের ভিটা,,house,"[""heritage_structure""]",25.0306111,88.9814167,area_point
+2727,,,,,,,274,46,ধাপের ঢিবি,,archaeological_site,"[""heritage_structure""]",,,
+2728,,,,,,,274,46,কালির থান,,house,"[""heritage_structure""]",,,
+2729,,,,,,,274,46,যোগী ঘোপা,,,"[""heritage_structure""]",,,
+2730,,,,,,,455,46,চৌজা মসজিদ,,mosque,"[""heritage_structure""]",,,
+2731,,,,,,,271,46,মহীসন্তোষ মসজিদ (ঢিবি),,mosque,"[""heritage_structure""]",,,
+2732,,,,,,,271,46,আগ্রাদ্বিগুন মাউন্ড,,archaeological_site,"[""heritage_structure""]",25.178,88.7039444,area_point
+2733,,,,,,,271,46,বাদল পিলার/গরুড় পিলার (ভীমের পান্টি),,,"[""heritage_structure""]",25.1053611,88.9345278,area_point
+2734,,,,,,,270,46,ইসলামগাথী জামে মসজিদ,,mosque,"[""heritage_structure""]",24.589,89.0298611,area_point
+2735,,,,4509,,,337,63,গালুয়া পাকা মসজিদ,,mosque,"[""heritage_structure""]",22.51325,90.1128611,area_point
+2736,,,,,,,337,63,খাঁনবাড়ী পুরাতন জামে মসজিদ কমপ্লেক্স,Khanbari Old Jame Mosque Complex,mosque,"[""heritage_structure""]",22.5468889,90.1520278,area_point
+2737,,,,4512,,,337,63,শেরে বাংলা এ. কে. ফজলুল হকে এর জন্মভবন,,house,"[""heritage_structure""]",22.5777222,90.0581667,area_point
+2738,68143,,,1753,,,163,18,কাছিছিড়া জামে মসজিদ,,mosque,"[""heritage_structure""]",22.3869444,90.2866111,area_point
+2739,68179,,,1757,,,163,18,সিকদার বাড়ী জামে মসজিদ,,mosque,"[""heritage_structure""]",22.3380278,90.4221944,area_point
+2740,,,,1729,,,460,18,শ্রীরামপুর মসজিদ,Srirampur Moque,mosque,"[""heritage_structure""]",22.4224444,90.3730278,area_point
+2741,,,,1729,,,460,18,দোচালা সমাধি সৌধ,,shrine,"[""heritage_structure""]",22.4224444,90.3739722,area_point
+2742,,,,1729,,,460,18,প্রাচীন পুল,,bridge,"[""heritage_structure""]",22.4211389,90.3704722,area_point
+2743,,,,,,,160,18,আমিরুল্লাাহ মুন্সিবাড়ি জামে মসজিদ,Amirullah Munshibari Jame Mosque,mosque,"[""heritage_structure""]",22.338,90.5346944,area_point
+2744,,,,,,,339,64,জোমাদ্দার বাড়ি শাহী জামে মসজিদ,,mosque,"[""heritage_structure""]",22.6329722,90.0873333,area_point
+2745,,,,,,,338,64,মিয়া বাড়ি সংলগ্ন ঐতিহাসিক মসজিদ,,mosque,"[""heritage_structure""]",22.4884444,90.0821111,area_point
+2746,,,,,,,338,64,কাজী বাড়ী সংলগ্ন ঐতিহাসিক মসজিদ,,mosque,"[""heritage_structure""]",,,
+2747,,,,,,,338,64,শেখ ভেলাই মসজিদ,,mosque,"[""heritage_structure""]",,,
+2748,68314,,,4516,,,338,64,রাজপাশা সরদার বাড়ি প্রাচীন মসজিদ,,mosque,"[""heritage_structure""]",,,
+2749,,,,,,,114,11,"কালেক্টরেট ভবন, বরিশাল",,house,"[""heritage_structure""]",22.7014167,90.3729167,area_point
+2750,,,,1116,,,111,11,নসরত গাজীর মসজিদ,,mosque,"[""heritage_structure""]",22.5525278,90.4398889,area_point
+2751,,,,1133,,,10,11,কমলাপুর মসজিদ,Kamalapur Mosque,mosque,"[""heritage_structure""]",23.0466111,90.2280278,area_point
+2752,4389,,,1131,,,10,11,সরকারের মঠ (মাহিলারা মঠ),,temple,"[""heritage_structure""]",22.9236389,90.2460278,area_point
+2753,,,,1140,,,113,11,কাউরিয়া বড়দান্ত মিত্রের পঞ্চরত্ন মঠ,,temple,"[""heritage_structure""]",22.9236944,90.4661389,area_point
+2754,4727,,,1168,,,115,11,উলানিয়া চৌধুরী বাড়ি পাক্কা বাড়ি ও কাচারিবাড়ি,,house,"[""heritage_structure""]",22.8585556,90.6082222,area_point
+2755,,,,,,,112,11,শের-ই-বাংলা এ. কে ফজলুল হকের বিশ্রামাগার,,,"[""heritage_structure""]",22.8066667,90.1936111,area_point
+2756,,,,,,,77,6,তিন মন্দির (রাজা গম্ভীর সিং এর তিন মন্দির),,temple,"[""heritage_structure""]",24.8971389,91.8614444,area_point
+2757,,,,,,,75,6,মেগালিথিক টম্ব বা আদি প্রস্তরযুগীয় পাথরের তৈয়ারী স্মৃতিসৌধ। জৈন্তাশ্বর বাড়ীর সম্মুখস্ত রাস্তার দক্ষিণ পার্শ্বে লম্বা পাথর ৩টি ডিম্বাকৃতির ২টি,,house,"[""heritage_structure""]",25.1351389,92.1226944,area_point
+2758,,,,,,,75,6,মেগালেথিক টম্ব বা আদি প্রস্তরযুগীয় পাথরের তৈরী স্মৃতিসৌধ। জৈন্তাশ্বও বাড়ীর দক্ষিণ সংলগ্ন। লম্বা পাথর ৯টি চৌকোনাকৃতির ৯টি ডিম্বাকৃতির ১টি,,house,"[""heritage_structure""]",25.1349167,92.1225278,area_point
+2759,,,,,,,75,6,মেগালেথিক টম্ব বা আদি প্রস্তরযুগীয় পাথরের তৈরী স্মৃতিসৌধ। বুটের তল। তামাবিল রোডের পূর্ব সংলগ্ন। লম্বা পাথর ৩টি চৌনাকৃতির ১টি ডিম্বাকৃতির ৪টি,,house,"[""heritage_structure""]",25.1395833,92.1199722,area_point
+2760,,,,,,,75,6,মেগালেথিক টম্ব বা আদি প্রস্তরযুগীয় পাথরের তৈরী স্মৃতিসৌধ। লম্বা পাথর ৮টি ডিম্বাকৃতির ১৪টি জৈন্তাশ্বর বাড়ীর সম্মুখস্থ রাস্তার পূর্ব পার্শ্বে।,,house,"[""heritage_structure""]",25.1347222,92.1224722,area_point
+2761,,,,,,,75,6,মেগালেথিক টম্ব বা আদি প্রস্তরযুগীয় পাথরের স্মৃতিসৌধ মন্ত্রী বাড়ীর সম্মুখে উত্তর-দক্ষিণ রাস্তার পূর্ব সংলগ্ন লম্বা পাথর ২টি চৌকোনাকৃতির ২টি,,house,"[""heritage_structure""]",25.1347222,92.1266389,area_point
+2762,,,,,,,75,6,ইরাবতি পান্থশালা,,house,"[""heritage_structure""]",25.0975833,92.1175,area_point
+2763,83841,,,488,,,71,6,বাহাদুরপুর পুরান বাড়ী জামে মসজিদ,,mosque,"[""heritage_structure""]",24.7774444,92.1495,area_point
+2764,,,,559,,,78,6,গায়েবী দিঘীর প্রাচীন মসজিদ,,mosque,"[""heritage_structure""]",,,
+2765,48960,,,3712,,,456,51,ভাটেরা টিলা মাউন্ড,,archaeological_site,"[""heritage_structure""]",24.6195278,91.9850833,area_point
+2766,83404,,,3828,,,295,52,হাওলি রাজবাড়ি/ আওলী রাজবাড়ী (প্রাচীন লাউর রাজ্যের রাজধানী),,rajbari,"[""heritage_structure""]",25.1721944,91.1978611,area_point
+2767,,,,,,,213,29,ছোট সর্দার বাড়ী,,house,"[""heritage_structure""]",,,
+2768,,,,,,,213,29,নীলকুঠির,,house,"[""heritage_structure""]",23.6575278,90.6020833,area_point
+2769,,,,,,,377,25,কবি দ্বীজবংশী দাসের মন্দির,,temple,"[""heritage_structure""]",24.4955556,90.8010278,area_point
+2770,,,,,,,200,25,আওরঙ্গজেব মসজিদ,,mosque,"[""heritage_structure""]",24.4955556,90.8010278,area_point
+2771,,,,2293,,,206,27,জাতীয় কবি কাজী নজরুল পত্নী প্রমীলার স্মৃতি বিজড়িত তেওতা জমিদার বাড়ীর নবরত্ন মন্দির পুরাকীর্তি,,zamindar_house,"[""heritage_structure""]",23.8586111,89.7780556,area_point
+2772,,,,,33,,,3,সাত মসজিদ সন্নিকটস্থ সমাধিসৌধ,,shrine,"[""heritage_structure""]",23.7582778,90.36,area_point
+2773,,,,,3,,,3,পরিবিবির মাজার,,shrine,"[""heritage_structure""]",,,
+2774,,,,,1,,,3,ওয়াইজ হাউস বর্তমানে ললিতকলা একাডেমি,,house,"[""heritage_structure""]",23.70725,90.4076944,area_point
+2775,,,,,20,,,3,হাজী খাজা শাহবাজের সমাধি ও মসজিদ,,mosque,"[""heritage_structure""]",23.7293333,90.4003611,area_point
+2776,,,,,20,,,3,নিমতলী দেউরী,,house,"[""heritage_structure""]",23.7244444,90.4024167,area_point
+2777,51174,,,2374,,,211,28,নাটেশ্বর দেউল/ প্রত্নঢিবি,,archaeological_site,"[""heritage_structure""]",23.5184444,90.2500833,area_point
+2778,50984,,,2358,,,210,28,বালাসুর জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,
+2779,,,,2050,,,17,24,মহারাজপুর জমিদার বাড়ি,,zamindar_house,"[""heritage_structure""]",,,
+2780,,,,,,,25,40,আরিফুল (আরিফাইল) মাজার শরিফ (জোড় কবর),,,"[""heritage_structure""]",24.0695,91.1074167,area_point
+2781,,,,,,,45,1,আলওয়াল মসজিদ,,mosque,"[""heritage_structure""]",22.4824444,91.8124722,area_point
+2782,,,,,,,229,33,পীর খান জাহান আলীর মাজার সংলগ্ন এক গম্বুজ জামে মসজিদ,,mosque,"[""heritage_structure""]",22.6609722,89.7583333,area_point
+2783,33831,,,4026,,,233,35,পাঠাগার ঢিবি (মসজিদ),,archaeological_site,"[""heritage_structure""]",23.3040556,89.1491667,area_point
+2784,,,,4022,,,233,35,জোড়বাংলা ঢিবি (মসজিদ),,archaeological_site,"[""heritage_structure""]",23.3058333,89.1364444,area_point
+2785,33778,,,4022,,,233,35,দমদম ঢিবি,,archaeological_site,"[""heritage_structure""]",23.3014167,89.1421111,area_point
+2786,33831,,,4026,,,233,35,পীর পুকুর ঢিবি (মসজিদ),,archaeological_site,"[""heritage_structure""]",23.3025278,89.1448056,area_point
+2787,,,,,,,364,8,প্রাচীন মন্দির (কান্তজিউ মন্দির সংলগ্ন অর্চনা মন্দির),,temple,"[""heritage_structure""]",25.7913611,88.6669722,area_point
+2788,,,,,,,86,8,আওকরা মসজিদ,,mosque,"[""heritage_structure""]",,,
+2789,,,,3599,,,283,49,বাংলা ঘর (বাংলা মন্দির),,temple,"[""heritage_structure""]",24.4334444,89.5528611,area_point
+2790,,,,3599,,,283,49,ছোট শিব মন্দির,,temple,"[""heritage_structure""]",24.43325,89.5530833,area_point
+2791,,,,3599,,,283,49,বড় শিব মন্দির,,temple,"[""heritage_structure""]",24.4319167,89.5518889,area_point
+2792,7831,,,1376,,,132,13,লহনার ধাপ,,archaeological_site,"[""heritage_structure""]",24.9658056,89.3241111,area_point
+2793,,,,,,,352,4,দোল মন্দির,,temple,"[""heritage_structure""]",24.3629444,88.8373056,area_point
+2794,,,,,,,352,4,রথ মন্দির,,temple,"[""heritage_structure""]",24.3638611,88.8373056,area_point
+2795,,,,,,,352,4,ছোট আহ্নিক মন্দির,,temple,"[""heritage_structure""]",24.3615278,88.8363611,area_point
+2796,,,,,,,352,4,আহ্নিক মন্দির (বড় আহ্নিক মন্দির),,temple,"[""heritage_structure""]",24.3622778,88.83475,area_point
+2797,,,,,,,352,4,গোবিন্দ মন্দির,,temple,"[""heritage_structure""]",24.3623333,88.8348889,area_point
+2798,,,,,,,28,48,ছোট সোনা মসজিদের নিকটস্থ পাথরের সমাধি,,shrine,"[""heritage_structure""]",24.81375,88.1436389,area_point
+2799,,,,,,,28,48,শাহ নেয়ামত উল্লাহ ওয়ালীর সমাধি,,shrine,"[""heritage_structure""]",24.8185833,88.1394167,area_point
+2800,,,,,,,28,48,দারাস বাড়ী মসজিদ সংলগ্ন মাদ্রাসা ঢিবি,,archaeological_site,"[""heritage_structure""]",24.8329167,88.1385,area_point
+2801,,,,,,,270,46,কালীগ্রাম রথীন্দ্রনাথ ইনস্টিউশন,,house,"[""heritage_structure""]",24.61575,89.0878611,area_point
+2802,,,,,,,95,9,হররামেশ্বর মন্দির (রাজেশ্বরী মন্দির),,temple,"[""heritage_structure""]",24.7695833,90.2553611,area_point
+2803,,,,,,,95,9,পাথরের শিব মন্দির,,temple,"[""heritage_structure""]",24.7698333,90.2555,area_point
+2804,,,,,,,95,9,জোড়া মন্দির,,temple,"[""heritage_structure""]",24.7674444,90.25575,area_point
+2805,,,,,,,95,9,তিন শিব মন্দির,,temple,"[""heritage_structure""]",24.7683056,90.2554722,area_point
+2806,,,,,,,95,9,এন. এন. পাইলট উচ্চ বালিকা বিদ্যালয়,,house,"[""heritage_structure""]",24.7663056,90.2545833,area_point
+2807,62106,,,4269,,,321,59,ডেঙ্গু মিয়া নেয়ামত বিবির মাজার,,shrine,"[""heritage_structure""]",24.6175833,90.7853889,area_point
+2808,,,,,,,69,5,,Khedapara Mound,archaeological_site,"[""heritage_structure""]",23.03363889,89.15730556,area_point
+2809,,,,,,,68,5,,Bharat Rajar Bari,archaeological_site,"[""heritage_structure""]",22.83966667,89.33269444,area_point
+2810,,,,,,,245,39,,Majhiara Mound,archaeological_site,"[""heritage_structure""]",22.76605556,89.2545,area_point
+2811,,,,,,,245,39,,Mollapara Bhita,archaeological_site,"[""heritage_structure""]",22.76435,89.25331944,area_point
+2812,,,,,,,24,39,,Structural mound on the bank of Kholpetua River,archaeological_site,"[""heritage_structure""]",22.22081944,89.23983056,area_point
+2813,,,,,,,24,39,,Aangrakona 1,archaeological_site,"[""heritage_structure""]",22.02108889,89.27896111,area_point
+2814,,,,,,,24,39,,Aangrakona 2,archaeological_site,"[""heritage_structure""]",22.02481111,89.11315278,area_point
+2815,,,,,,,24,39,,Aanrakona 3,archaeological_site,"[""heritage_structure""]",22.01005,89.27423056,area_point
+2816,,,,,,,24,39,,Sindukkhali 1,archaeological_site,"[""heritage_structure""]",22.01726111,89.28396944,area_point
+2817,,,,,,,24,39,,Sindukkhali 2,archaeological_site,"[""heritage_structure""]",22.01938889,89.28651944,area_point
+2818,,,,,,,24,39,,Angrakona-Sindukkhali 1,archaeological_site,"[""heritage_structure""]",22.00833889,89.2763,area_point
+2819,,,,,,,24,39,,Angrakona-Sindukkhali 2,archaeological_site,"[""heritage_structure""]",22.00833889,89.2763,area_point
+2820,,,,,,,141,15,,Rezakpur cluster,archaeological_site,"[""heritage_structure""]",22.69738889,89.31666667,area_point
+2821,,,,,,,141,15,,Kapilmuni Mound,archaeological_site,"[""heritage_structure""]",22.68005556,89.30661111,area_point
+2822,,,,,,,141,15,,Ramnagar Dhibi,archaeological_site,"[""heritage_structure""]",22.70641667,89.32005556,area_point
+2823,,,,,,,141,15,,Nathpara Supari Bagan,archaeological_site,"[""heritage_structure""]",,,
+2824,,,,,,,140,15,,Pratapadityer Garh (Barobari),archaeological_site,"[""heritage_structure""]",22.30948611,89.30694722,area_point
+2825,,,,,,,244,39,,Eidgah Mound,archaeological_site,"[""heritage_structure""]",22.42781944,89.07803056,area_point
+2826,,,,,,,24,39,,Bangshipur Shahi Mosque,mosque,"[""heritage_structure""]",22.33208056,89.1036,area_point
+2827,,,,,,,140,15,,Shekhertek Temple and mound,temple,"[""heritage_structure""]",22.32741111,89.48093333,area_point
+2828,,,,,,,132,13,,The temple to the southeast of Bairagir Bhita,temple,"[""heritage_structure""]",,,
+2829,,,,,,,132,13,,Mazar of Shah Sultan Mahisawar,shrine,"[""heritage_structure""]",,,
+2830,,,,1288,,,124,13,,Pir Borhan Ali Majar,shrine,"[""heritage_structure""]",24.94739167,89.34558889,area_point
+2831,,,,1288,,,124,13,,Mathura-Palashbari,archaeological_site,"[""heritage_structure""]",,,
+2832,,,,1288,,,124,13,,Paursuramer Sabhabati,archaeological_site,"[""heritage_structure""]",24.95184722,89.33672778,area_point
+2833,,,,1288,,,124,13,,Dhap,archaeological_site,"[""heritage_structure""]",24.97377778,89.33177778,area_point
+2834,,,,1288,,,124,13,,Ramsahar,archaeological_site,"[""heritage_structure""]",,,
+2835,,,,1290,,,124,13,,Panch Pirer Dhap,archaeological_site,"[""heritage_structure""]",24.94378333,89.31778333,area_point
+2836,,,,1290,,,124,13,,Kutir Ara Dhap,archaeological_site,"[""heritage_structure""]",24.94258333,89.30636111,area_point
+2837,,,,1290,,,124,13,,Madya Para Masjid Dhap,archaeological_site,"[""heritage_structure""]",24.9426,89.30717778,area_point
+2839,,,,1290,,,124,13,,Andhar kota,archaeological_site,"[""heritage_structure""]",24.96172222,89.33513889,area_point
+2840,,,,1290,,,124,13,,Yogir Dhap,archaeological_site,"[""heritage_structure""]",24.97367778,89.32099167,area_point
+2841,,,,1290,,,124,13,,Chander Dhap,archaeological_site,"[""heritage_structure""]",24.95112778,89.29887222,area_point
+2842,,,,1290,,,124,13,,Gonsayer Dhap,archaeological_site,"[""heritage_structure""]",24.95408611,89.30137222,area_point
+2843,,,,1290,,,124,13,,Kutir Dhap,archaeological_site,"[""heritage_structure""]",24.94258333,89.30636111,area_point
+2844,,,,1376,,,132,13,,Lizanir Dhap,archaeological_site,"[""heritage_structure""]",24.97001389,89.32983889,area_point
+2845,,,,1376,,,132,13,,Malinir Dhap,archaeological_site,"[""heritage_structure""]",24.96938333,89.32378333,area_point
+2846,,,,1376,,,132,13,,Mal Pukuria Dhap,archaeological_site,"[""heritage_structure""]",24.97181389,89.31481944,area_point
+2847,,,,1376,,,132,13,,Lahonar Dhap,archaeological_site,"[""heritage_structure""]",24.9658,89.32411667,area_point
+2849,,,,,,,132,13,,Dheep,archaeological_site,"[""heritage_structure""]",24.97377778,89.33177778,area_point
+2850,,,,,,,132,13,,Gokarna Rajar Bari,archaeological_site,"[""heritage_structure""]",25.10988889,89.31241111,area_point
+2851,,,,1333,,,128,13,,Arola Dhap,archaeological_site,"[""heritage_structure""]",24.90991944,89.27758889,area_point
+2852,,,,1333,,,128,13,,Shalban Rajar Kachari,archaeological_site,"[""heritage_structure""]",24.92661111,89.29101944,area_point
+2853,,,,1333,,,128,13,,Ghopa Dhap,archaeological_site,"[""heritage_structure""]",24.91626944,89.29283056,area_point
+2854,,,,1326,,,128,13,,Devkunda,archaeological_site,"[""heritage_structure""]",24.79433056,89.19681667,area_point
+2855,,,,,,,283,49,,Hatikumrul Bangla Ghara Temple,temple,"[""heritage_structure""]",24.43191667,89.55183333,area_point
+2856,,,,,,,396,38,,Chaklanabish Siva Temple,temple,"[""heritage_structure""]",23.27575,89.63722222,area_point
+2857,,,,,,,283,49,,Hatikumrul Bara Siva Temple,temple,"[""heritage_structure""]",24.43191667,89.55183333,area_point
+2858,,,,,,,396,38,,Chaklanabish Bhairaba Temple,temple,"[""heritage_structure""]",23.27563889,89.63725,area_point
+2859,,,,,,,396,38,,Chaklanabish Dola Temple,temple,"[""heritage_structure""]",23.27575,89.63733333,area_point
+2860,,,,,,,283,49,,Hatikumrul Chota Siva Temple,temple,"[""heritage_structure""]",24.43319444,89.55291667,area_point
+2861,,,,,,,132,13,মহাস্থান প্রত্নতাত্ত্বিক জাদুঘর,,museum,"[""archaeological_museum"",""heritage_structure""]",,,
+2862,,,,,,,132,13,জাহাজঘাটা প্রত্নস্থল,,archaeological_site,"[""heritage_structure""]",,,
+2863,,,,,,,270,46,পতিসর রবীন্দ্র স্মৃতি জাদুঘর,,museum,"[""archaeological_museum"",""heritage_structure""]",,,
+2864,,,,,,,60,4,বাঘা জাদুঘর,,museum,"[""archaeological_museum"",""heritage_structure""]",,,
+2865,,,,,,,,11,বরিশাল বিভাগীয় জাদুঘর,,museum,"[""archaeological_museum"",""heritage_structure""]",,,
