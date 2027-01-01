@@ -1629,8 +1629,7 @@ function touristFilter(params,active,activeTag){
  return filterForm('/tourist-places',{...clean,...(branch?{branch}:{})},['branch','type','tag'],
   filterSelect('branch',L('শাখা','Branch'),branchOptions)
   +(subOptions?filterSelect('type',L('ধরন','Type'),subOptions):'')
-  +(tagOptions&&tagOptions.includes('<option value="')&&touristType.BRANCHES.find(x=>x[0]===branch)[4].length
-    ?filterSelect('tag',L('বিশেষ','Special'),tagOptions):''));
+  );
 }
 function mergedFilter(table,params,active){
  const opts=table==='education-institutions'
