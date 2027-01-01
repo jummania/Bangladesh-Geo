@@ -1,0 +1,3773 @@
+[
+ {
+  "id": 1,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "school",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 2,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 3,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "school_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 4,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "madrasa",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 5,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "technical",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 6,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "public_university",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 7,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "private_university",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 8,
+  "scope": "education_institutions",
+  "field": "type",
+  "slug": "professional",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 9,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "secondary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 10,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "junior_secondary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 11,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "govt_primary_pre_to_eight",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 12,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "degree_pass",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 13,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "higher_secondary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 14,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "degree_honors",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 15,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "masters",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 16,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "alim",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 17,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "dakhil",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 18,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "fazil",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 19,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "kamil",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 20,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "fazil_pass",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 21,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "technical_school_and_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 22,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "diploma",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 23,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "h_s_c_vocational_independent",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 24,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "institute_of_health_technology",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 25,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "s_s_c_vocational",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 26,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "textile_institute",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 27,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "national_skillfull_basic_360",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 28,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "agriculture_diploma",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 29,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "agriculture_training_institute",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 30,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "one_year_certificate",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 31,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "h_s_c_b_m_t",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 32,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "polytechnic_institute",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 33,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "institute_of_technology",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 34,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "nurshing_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 35,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "other",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 36,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "s_s_c_vocational_independent",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 37,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "national_skilful_basic_trade",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 38,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "diploma_in_commerce",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 39,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "vtti",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 40,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "technical_training_center",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 41,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "h_s_c_b_m_independent",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 42,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "nursing_training_institute",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 43,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "library_and_information_science",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 44,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "textile_technology_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 45,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "homeopathic_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 46,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "unani_and_auvedic_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 47,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "law_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 48,
+  "scope": "education_institutions",
+  "field": "level",
+  "slug": "art_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 49,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "non_government",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 50,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "cristian_missionary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 51,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "government",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 52,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "local_government",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 53,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "autonomous",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 54,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "other",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 55,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "cantonment_board",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 56,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "ngo",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 57,
+  "scope": "education_institutions",
+  "field": "management",
+  "slug": "experimental",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 58,
+  "scope": "education_institutions",
+  "field": "category",
+  "slug": "primary_school",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 59,
+  "scope": "education_institutions",
+  "field": "category",
+  "slug": "university",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 60,
+  "scope": "education_institutions",
+  "field": "primary_type",
+  "slug": "government",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 61,
+  "scope": "education_institutions",
+  "field": "primary_type",
+  "slug": "nationalized",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 62,
+  "scope": "education_institutions",
+  "field": "primary_type",
+  "slug": "experimental",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 63,
+  "scope": "education_institutions",
+  "field": "university_type",
+  "slug": "public",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 64,
+  "scope": "education_institutions",
+  "field": "university_type",
+  "slug": "private",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 65,
+  "scope": "education_institutions",
+  "field": "university_type",
+  "slug": "international",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 66,
+  "scope": "education_institutions",
+  "field": "university_type",
+  "slug": "cbhe",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 67,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "divisional_level_office",
+  "name_bn": "বিভাগীয় পর্যায়ের অফিস",
+  "name_en": "Divisional Level Office",
+  "code": null
+ },
+ {
+  "id": 68,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "directorate_general_or_directorate",
+  "name_bn": "মহাপরিচালকের কার্যালয় বা অধিদপ্তর",
+  "name_en": "Directorate General or Directorate",
+  "code": null
+ },
+ {
+  "id": 69,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "public_health_institution",
+  "name_bn": "জনস্বাস্থ্য প্রতিষ্ঠান",
+  "name_en": "Public Health Institution",
+  "code": null
+ },
+ {
+  "id": 70,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "postgraduate_institute_hospital",
+  "name_bn": "স্নাতকোত্তর ইনস্টিটিউট ও হাসপাতাল",
+  "name_en": "Postgraduate Institute & Hospital",
+  "code": null
+ },
+ {
+  "id": 71,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "specialized_health_center",
+  "name_bn": "বিশেষায়িত স্বাস্থ্যকেন্দ্র",
+  "name_en": "Specialized Health Center",
+  "code": null
+ },
+ {
+  "id": 72,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "urban_dispensary",
+  "name_bn": "আরবান ডিসপেনসারি",
+  "name_en": "Urban Dispensary",
+  "code": null
+ },
+ {
+  "id": 73,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "school_health_clinic",
+  "name_bn": "স্কুল হেলথ ক্লিনিক",
+  "name_en": "School Health Clinic",
+  "code": null
+ },
+ {
+  "id": 74,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "other_hospital",
+  "name_bn": "অন্যান্য হাসপাতাল",
+  "name_en": "Other Hospital",
+  "code": null
+ },
+ {
+  "id": 75,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "port_health_office",
+  "name_bn": "বন্দর স্বাস্থ্য অফিস",
+  "name_en": "Port Health Office",
+  "code": null
+ },
+ {
+  "id": 76,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "district_level_office",
+  "name_bn": "জেলা পর্যায়ের অফিস",
+  "name_en": "District Level Office",
+  "code": null
+ },
+ {
+  "id": 77,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "dental_college",
+  "name_bn": "ডেন্টাল কলেজ",
+  "name_en": "Dental College",
+  "code": null
+ },
+ {
+  "id": 78,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "dental_college_hospital",
+  "name_bn": "ডেন্টাল কলেজ হাসপাতাল",
+  "name_en": "Dental College Hospital",
+  "code": null
+ },
+ {
+  "id": 79,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "college_of_alternative_medicine",
+  "name_bn": "বিকল্প চিকিৎসা কলেজ",
+  "name_en": "College of Alternative Medicine",
+  "code": null
+ },
+ {
+  "id": 80,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "institute_of_health_technology",
+  "name_bn": "ইনস্টিটিউট অব হেলথ টেকনোলজি",
+  "name_en": "Institute of Health Technology",
+  "code": null
+ },
+ {
+  "id": 81,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "leprosy_hospital",
+  "name_bn": "কুষ্ঠ হাসপাতাল",
+  "name_en": "Leprosy Hospital",
+  "code": null
+ },
+ {
+  "id": 82,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "medical_college",
+  "name_bn": "মেডিকেল কলেজ",
+  "name_en": "Medical College",
+  "code": null
+ },
+ {
+  "id": 83,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "medical_college_hospital",
+  "name_bn": "মেডিকেল কলেজ হাসপাতাল",
+  "name_en": "Medical College Hospital",
+  "code": null
+ },
+ {
+  "id": 84,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "special_purpose_hospital",
+  "name_bn": "বিশেষ উদ্দেশ্যের হাসপাতাল",
+  "name_en": "Special Purpose Hospital",
+  "code": null
+ },
+ {
+  "id": 85,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "specialized_hospital",
+  "name_bn": "বিশেষায়িত হাসপাতাল",
+  "name_en": "Specialized Hospital",
+  "code": null
+ },
+ {
+  "id": 86,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "31_bed_hospital",
+  "name_bn": "৩১ শয্যা হাসপাতাল",
+  "name_en": "31-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 87,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "chest_disease_hospital",
+  "name_bn": "বক্ষব্যাধি হাসপাতাল",
+  "name_en": "Chest Disease Hospital",
+  "code": null
+ },
+ {
+  "id": 88,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "union_health_sub_center",
+  "name_bn": "ইউনিয়ন স্বাস্থ্য উপকেন্দ্র",
+  "name_en": "Union Health Sub Center",
+  "code": null
+ },
+ {
+  "id": 89,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "upazila_health_complex",
+  "name_bn": "উপজেলা স্বাস্থ্য কমপ্লেক্স",
+  "name_en": "Upazila Health Complex",
+  "code": null
+ },
+ {
+  "id": 90,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "infectious_disease_hospital",
+  "name_bn": "সংক্রামক ব্যাধি হাসপাতাল",
+  "name_en": "Infectious Disease Hospital",
+  "code": null
+ },
+ {
+  "id": 91,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "union_health_family_welfare_center_uh_fwc",
+  "name_bn": "ইউনিয়ন স্বাস্থ্য ও পরিবার কল্যাণ কেন্দ্র",
+  "name_en": "Union Health & Family Welfare Center (UH&FWC)",
+  "code": null
+ },
+ {
+  "id": 92,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "20_bed_hospital",
+  "name_bn": "২০ শয্যা হাসপাতাল",
+  "name_en": "20-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 93,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "upazila_level_office",
+  "name_bn": "উপজেলা পর্যায়ের অফিস",
+  "name_en": "Upazila Level Office",
+  "code": null
+ },
+ {
+  "id": 94,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "district_general_hospital",
+  "name_bn": "জেলা/জেনারেল হাসপাতাল",
+  "name_en": "District/General Hospital",
+  "code": null
+ },
+ {
+  "id": 95,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "medical_assistants_training_school",
+  "name_bn": "মেডিকেল অ্যাসিস্ট্যান্ট প্রশিক্ষণ স্কুল",
+  "name_en": "Medical Assistants` Training School",
+  "code": null
+ },
+ {
+  "id": 96,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "chest_disease_clinic",
+  "name_bn": "বক্ষব্যাধি ক্লিনিক",
+  "name_en": "Chest Disease Clinic",
+  "code": null
+ },
+ {
+  "id": 97,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "trauma_center",
+  "name_bn": "ট্রমা সেন্টার",
+  "name_en": "Trauma Center",
+  "code": null
+ },
+ {
+  "id": 98,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "general_hospital_non_district_hospital",
+  "name_bn": "জেনারেল হাসপাতাল",
+  "name_en": "General Hospital (Non District Hospital)",
+  "code": null
+ },
+ {
+  "id": 99,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "other",
+  "name_bn": "অন্যান্য",
+  "name_en": "Other",
+  "code": null
+ },
+ {
+  "id": 100,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "10_bed_hospital",
+  "name_bn": "১০ শয্যা হাসপাতাল",
+  "name_en": "10-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 101,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "medical_sub_depot",
+  "name_bn": "মেডিকেল সাব ডিপো",
+  "name_en": "Medical Sub Depot",
+  "code": null
+ },
+ {
+  "id": 102,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "30_bed_hospital",
+  "name_bn": "৩০ শয্যা হাসপাতাল",
+  "name_en": "30-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 103,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "50_bed_hospital",
+  "name_bn": "৫০ শয্যা হাসপাতাল",
+  "name_en": "50-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 104,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "knowledge_management",
+  "name_bn": "জ্ঞান ব্যবস্থাপনা",
+  "name_en": "Knowledge Management",
+  "code": null
+ },
+ {
+  "id": 105,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "hospital_of_alternative_medicine",
+  "name_bn": "বিকল্প চিকিৎসা হাসপাতাল",
+  "name_en": "Hospital of Alternative Medicine",
+  "code": null
+ },
+ {
+  "id": 106,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "community_clinic",
+  "name_bn": "কমিউনিটি ক্লিনিক",
+  "name_en": "Community Clinic",
+  "code": null
+ },
+ {
+  "id": 107,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "medical_university",
+  "name_bn": "মেডিকেল বিশ্ববিদ্যালয়",
+  "name_en": "Medical University",
+  "code": null
+ },
+ {
+  "id": 108,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "union_health_center",
+  "name_bn": "ইউনিয়ন স্বাস্থ্যকেন্দ্র",
+  "name_en": "Union Health Center",
+  "code": null
+ },
+ {
+  "id": 109,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "consultancy_diagnostic_center",
+  "name_bn": "পরামর্শ ও ডায়াগনস্টিক সেন্টার",
+  "name_en": "Consultancy & Diagnostic Center",
+  "code": null
+ },
+ {
+  "id": 110,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "25_bed_hospital",
+  "name_bn": "২৫ শয্যা হাসপাতাল",
+  "name_en": "25-bed Hospital",
+  "code": null
+ },
+ {
+  "id": 111,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "private_hospital_clinic",
+  "name_bn": "বেসরকারি হাসপাতাল / ক্লিনিক",
+  "name_en": "Private Hospital / Clinic",
+  "code": null
+ },
+ {
+  "id": 112,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "ngo_hospital_clinic",
+  "name_bn": "এনজিও হাসপাতাল/ক্লিনিক",
+  "name_en": "NGO Hospital/Clinic",
+  "code": null
+ },
+ {
+  "id": 113,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "blood_bank",
+  "name_bn": "ব্লাড ব্যাংক",
+  "name_en": "Blood Bank",
+  "code": null
+ },
+ {
+  "id": 114,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "nursing_institute_ni",
+  "name_bn": "নার্সিং ইনস্টিটিউট",
+  "name_en": "Nursing Institute (NI)",
+  "code": null
+ },
+ {
+  "id": 115,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "head_office",
+  "name_bn": "প্রধান কার্যালয়",
+  "name_en": "Head Office",
+  "code": null
+ },
+ {
+  "id": 116,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "health_infrastructure_development",
+  "name_bn": "স্বাস্থ্য অবকাঠামো উন্নয়ন",
+  "name_en": "Health Infrastructure Development",
+  "code": null
+ },
+ {
+  "id": 117,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "maternal_child_welfare_centre_mcwc",
+  "name_bn": "মা ও শিশু কল্যাণ কেন্দ্র",
+  "name_en": "Maternal & Child Welfare Centre (MCWC)",
+  "code": null
+ },
+ {
+  "id": 118,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "temo",
+  "name_bn": "টেমো",
+  "name_en": "TEMO",
+  "code": null
+ },
+ {
+  "id": 119,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "research_organization",
+  "name_bn": "গবেষণা প্রতিষ্ঠান",
+  "name_en": "Research Organization",
+  "code": null
+ },
+ {
+  "id": 120,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "ngo_for_government_health_service_support",
+  "name_bn": "সরকারি স্বাস্থ্যসেবা সহায়তায় এনজিও",
+  "name_en": "NGO for Government Health Service support",
+  "code": null
+ },
+ {
+  "id": 121,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "family_planning_clinic",
+  "name_bn": "পরিবার পরিকল্পনা ক্লিনিক",
+  "name_en": "Family Planning Clinic",
+  "code": null
+ },
+ {
+  "id": 122,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "upazila_field_service",
+  "name_bn": "উপজেলা মাঠসেবা",
+  "name_en": "Upazila Field Service",
+  "code": null
+ },
+ {
+  "id": 123,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "nursing_college_nc",
+  "name_bn": "নার্সিং কলেজ",
+  "name_en": "Nursing College ( NC)",
+  "code": null
+ },
+ {
+  "id": 124,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "jail_hospital",
+  "name_bn": "কারা হাসপাতাল",
+  "name_en": "Jail Hospital",
+  "code": null
+ },
+ {
+  "id": 125,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "municipality",
+  "name_bn": "পৌরসভা",
+  "name_en": "Municipality",
+  "code": null
+ },
+ {
+  "id": 126,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "city_corporation_municipality_hospital",
+  "name_bn": "সিটি কর্পোরেশন / পৌরসভা হাসপাতাল",
+  "name_en": "City Corporation / Municipality Hospital",
+  "code": null
+ },
+ {
+  "id": 127,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "urban_primary_health_care_center",
+  "name_bn": "আরবান প্রাথমিক স্বাস্থ্যসেবা কেন্দ্র",
+  "name_en": "Urban Primary Health Care Center",
+  "code": null
+ },
+ {
+  "id": 128,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "combined_military_hospital",
+  "name_bn": "সম্মিলিত সামরিক হাসপাতাল",
+  "name_en": "Combined Military Hospital",
+  "code": null
+ },
+ {
+  "id": 129,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "family_welfare_visitor_training_institute",
+  "name_bn": "পরিবার কল্যাণ পরিদর্শিকা প্রশিক্ষণ ইনস্টিটিউট",
+  "name_en": "Family Welfare Visitor Training Institute",
+  "code": null
+ },
+ {
+  "id": 130,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "regional_training_center",
+  "name_bn": "আঞ্চলিক প্রশিক্ষণ কেন্দ্র",
+  "name_en": "Regional Training Center",
+  "code": null
+ },
+ {
+  "id": 131,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "private_practice",
+  "name_bn": "বেসরকারি চিকিৎসা",
+  "name_en": "Private practice",
+  "code": null
+ },
+ {
+  "id": 132,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "institute_of_population_research_training",
+  "name_bn": "জনসংখ্যা গবেষণা ও প্রশিক্ষণ ইনস্টিটিউট",
+  "name_en": "Institute of Population Research & Training",
+  "code": null
+ },
+ {
+  "id": 133,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "nursing_college_nursing_institute",
+  "name_bn": "নার্সিং কলেজ/নার্সিং ইনস্টিটিউট",
+  "name_en": "Nursing College/Nursing Institute",
+  "code": null
+ },
+ {
+  "id": 134,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "divisional_office",
+  "name_bn": "বিভাগীয় অফিস",
+  "name_en": "Divisional Office",
+  "code": null
+ },
+ {
+  "id": 135,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "city_corporation_zone",
+  "name_bn": "সিটি কর্পোরেশন জোন",
+  "name_en": "City Corporation Zone",
+  "code": null
+ },
+ {
+  "id": 136,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "district_office",
+  "name_bn": "জেলা অফিস",
+  "name_en": "District Office",
+  "code": null
+ },
+ {
+  "id": 137,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "drug_testing_laboratory",
+  "name_bn": "ওষুধ পরীক্ষাগার",
+  "name_en": "Drug Testing Laboratory",
+  "code": null
+ },
+ {
+  "id": 138,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "national_institute_of_nursing_nin",
+  "name_bn": "জাতীয় নার্সিং ইনস্টিটিউট",
+  "name_en": "National Institute Of Nursing  (NIN)",
+  "code": null
+ },
+ {
+  "id": 139,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "training_institute_ti",
+  "name_bn": "প্রশিক্ষণ ইনস্টিটিউট",
+  "name_en": "Training Institute (TI)",
+  "code": null
+ },
+ {
+  "id": 140,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "regional_population_training_institute_rpti",
+  "name_bn": "আঞ্চলিক জনসংখ্যা প্রশিক্ষণ ইনস্টিটিউট",
+  "name_en": "Regional Population Training Institute (RPTI)",
+  "code": null
+ },
+ {
+  "id": 141,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "drug_administration",
+  "name_bn": "ঔষধ প্রশাসন",
+  "name_en": "Drug Administration",
+  "code": null
+ },
+ {
+  "id": 142,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "regional_training_center_rtc",
+  "name_bn": "আঞ্চলিক প্রশিক্ষণ কেন্দ্র",
+  "name_en": "Regional Training Center (RTC)",
+  "code": null
+ },
+ {
+  "id": 143,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "project",
+  "name_bn": "প্রকল্প",
+  "name_en": "Project",
+  "code": null
+ },
+ {
+  "id": 144,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "city_corporation",
+  "name_bn": "সিটি কর্পোরেশন",
+  "name_en": "City Corporation",
+  "code": null
+ },
+ {
+  "id": 145,
+  "scope": "health_facilities",
+  "field": "type",
+  "slug": "refugee_camp",
+  "name_bn": "শরণার্থী শিবির",
+  "name_en": "Refugee Camp",
+  "code": null
+ },
+ {
+  "id": 146,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGHS",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 147,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "No Agency",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 148,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "MOPA",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 149,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "Directly under MOHFW",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 150,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGDA",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 151,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGHEU",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 152,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGFP",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 153,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGNM",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 154,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "NIPORT",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 155,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "HED",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 156,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "TEMO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 157,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "DGME",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 158,
+  "scope": "health_facilities",
+  "field": "agency",
+  "slug": "Ministry Of Home Affair",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 159,
+  "scope": "health_facilities",
+  "field": "category",
+  "slug": "medical_college",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 160,
+  "scope": "health_facilities",
+  "field": "medical_type",
+  "slug": "public",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 161,
+  "scope": "health_facilities",
+  "field": "medical_type",
+  "slug": "armed_forces",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 162,
+  "scope": "health_facilities",
+  "field": "medical_type",
+  "slug": "private",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 163,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "ab_bank_plc",
+  "name_bn": null,
+  "name_en": "AB Bank PLC.",
+  "code": "41"
+ },
+ {
+  "id": 164,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "agrani_bank_plc",
+  "name_bn": null,
+  "name_en": "Agrani Bank PLC.",
+  "code": "11"
+ },
+ {
+  "id": 165,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "al_arafah_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "Al-arafah Islami Bank PLC.",
+  "code": "57"
+ },
+ {
+  "id": 166,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bangladesh_commerce_bank_limited",
+  "name_bn": null,
+  "name_en": "Bangladesh Commerce Bank Limited",
+  "code": "64"
+ },
+ {
+  "id": 167,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bangladesh_development_bank_plc",
+  "name_bn": null,
+  "name_en": "Bangladesh Development Bank PLC.",
+  "code": "36"
+ },
+ {
+  "id": 168,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bangladesh_krishi_bank",
+  "name_bn": null,
+  "name_en": "Bangladesh Krishi Bank",
+  "code": "31"
+ },
+ {
+  "id": 169,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bank_al_falah_limited",
+  "name_bn": null,
+  "name_en": "Bank Al-falah Limited",
+  "code": "75"
+ },
+ {
+  "id": 170,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bank_asia_plc",
+  "name_bn": null,
+  "name_en": "Bank Asia PLC.",
+  "code": "68"
+ },
+ {
+  "id": 171,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "basic_bank_plc",
+  "name_bn": null,
+  "name_en": "Basic Bank PLC.",
+  "code": "35"
+ },
+ {
+  "id": 172,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "bengal_commercial_bank_plc",
+  "name_bn": null,
+  "name_en": "Bengal Commercial Bank PLC.",
+  "code": "140"
+ },
+ {
+  "id": 173,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "brac_bank_plc",
+  "name_bn": null,
+  "name_en": "Brac Bank PLC.",
+  "code": "72"
+ },
+ {
+  "id": 174,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "citibank_n_a",
+  "name_bn": null,
+  "name_en": "Citibank, N.A.",
+  "code": "26"
+ },
+ {
+  "id": 175,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "citizens_bank_plc",
+  "name_bn": null,
+  "name_en": "Citizens Bank PLC.",
+  "code": "141"
+ },
+ {
+  "id": 176,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "city_bank_plc",
+  "name_bn": null,
+  "name_en": "City Bank PLC.",
+  "code": "44"
+ },
+ {
+  "id": 177,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "commercial_bank_of_ceylon_ltd",
+  "name_bn": null,
+  "name_en": "Commercial Bank OF Ceylon LTD.",
+  "code": "27"
+ },
+ {
+  "id": 178,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "community_bank_bangladesh_plc",
+  "name_bn": null,
+  "name_en": "Community Bank Bangladesh PLC.",
+  "code": "139"
+ },
+ {
+  "id": 179,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "dhaka_bank_plc",
+  "name_bn": null,
+  "name_en": "Dhaka Bank PLC.",
+  "code": "56"
+ },
+ {
+  "id": 180,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "dutch_bangla_bank_plc",
+  "name_bn": null,
+  "name_en": "Dutch-bangla Bank PLC.",
+  "code": "59"
+ },
+ {
+  "id": 181,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "eastern_bank_plc",
+  "name_bn": null,
+  "name_en": "Eastern Bank PLC.",
+  "code": "52"
+ },
+ {
+  "id": 182,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "export_import_bank_of_bangladesh_plc",
+  "name_bn": null,
+  "name_en": "Export Import Bank OF Bangladesh PLC.",
+  "code": "63"
+ },
+ {
+  "id": 183,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "first_security_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "First Security Islami Bank PLC.",
+  "code": "67"
+ },
+ {
+  "id": 184,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "global_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "Global Islami Bank PLC.",
+  "code": "84"
+ },
+ {
+  "id": 185,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "habib_bank_ltd",
+  "name_bn": null,
+  "name_en": "Habib Bank LTD.",
+  "code": "25"
+ },
+ {
+  "id": 186,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "icb_islamic_bank_ltd",
+  "name_bn": null,
+  "name_en": "ICB Islamic Bank LTD.",
+  "code": "49"
+ },
+ {
+  "id": 187,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "ific_bank_plc",
+  "name_bn": null,
+  "name_en": "Ific Bank PLC.",
+  "code": "45"
+ },
+ {
+  "id": 188,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "islami_bank_bangladesh_plc",
+  "name_bn": null,
+  "name_en": "Islami Bank Bangladesh PLC.",
+  "code": "42"
+ },
+ {
+  "id": 189,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "jamuna_bank_plc",
+  "name_bn": null,
+  "name_en": "Jamuna Bank PLC.",
+  "code": "71"
+ },
+ {
+  "id": 190,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "janata_bank_plc",
+  "name_bn": null,
+  "name_en": "Janata Bank PLC.",
+  "code": "12"
+ },
+ {
+  "id": 191,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "meghna_bank_plc",
+  "name_bn": null,
+  "name_en": "Meghna Bank PLC.",
+  "code": "78"
+ },
+ {
+  "id": 192,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "mercantile_bank_plc",
+  "name_bn": null,
+  "name_en": "Mercantile Bank PLC.",
+  "code": "60"
+ },
+ {
+  "id": 193,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "midland_bank_plc",
+  "name_bn": null,
+  "name_en": "Midland Bank PLC.",
+  "code": "79"
+ },
+ {
+  "id": 194,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "modhumoti_bank_plc",
+  "name_bn": null,
+  "name_en": "Modhumoti Bank PLC.",
+  "code": "85"
+ },
+ {
+  "id": 195,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "mutual_trust_bank_plc",
+  "name_bn": null,
+  "name_en": "Mutual Trust Bank PLC.",
+  "code": "65"
+ },
+ {
+  "id": 196,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "national_bank_of_pakistan",
+  "name_bn": null,
+  "name_en": "National Bank OF Pakistan",
+  "code": "28"
+ },
+ {
+  "id": 197,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "national_bank_plc",
+  "name_bn": null,
+  "name_en": "National Bank PLC.",
+  "code": "43"
+ },
+ {
+  "id": 198,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "national_credit_and_commerce_bank_plc",
+  "name_bn": null,
+  "name_en": "National Credit And Commerce Bank PLC.",
+  "code": "53"
+ },
+ {
+  "id": 199,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "nrb_bank_plc",
+  "name_bn": null,
+  "name_en": "NRB Bank PLC.",
+  "code": "83"
+ },
+ {
+  "id": 200,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "nrbc_bank_plc",
+  "name_bn": null,
+  "name_en": "NRBC Bank PLC.",
+  "code": "76"
+ },
+ {
+  "id": 201,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "one_bank_plc",
+  "name_bn": null,
+  "name_en": "One Bank PLC.",
+  "code": "62"
+ },
+ {
+  "id": 202,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "padma_bank_plc",
+  "name_bn": null,
+  "name_en": "Padma Bank PLC.",
+  "code": "80"
+ },
+ {
+  "id": 203,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "prime_bank_plc",
+  "name_bn": null,
+  "name_en": "Prime Bank PLC.",
+  "code": "54"
+ },
+ {
+  "id": 204,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "probashi_kallyan_bank",
+  "name_bn": null,
+  "name_en": "Probashi Kallyan Bank",
+  "code": "138"
+ },
+ {
+  "id": 205,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "pubali_bank_plc",
+  "name_bn": null,
+  "name_en": "Pubali Bank PLC.",
+  "code": "47"
+ },
+ {
+  "id": 206,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "rajshahi_krishi_unnayan_bank",
+  "name_bn": null,
+  "name_en": "Rajshahi Krishi Unnayan Bank",
+  "code": "33"
+ },
+ {
+  "id": 207,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "rupali_bank_plc",
+  "name_bn": null,
+  "name_en": "Rupali Bank PLC.",
+  "code": "14"
+ },
+ {
+  "id": 208,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "sbac_bank_plc",
+  "name_bn": null,
+  "name_en": "SBAC Bank PLC.",
+  "code": "77"
+ },
+ {
+  "id": 209,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "shahjalal_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "Shahjalal Islami Bank PLC.",
+  "code": "70"
+ },
+ {
+  "id": 210,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "shimanto_bank_plc",
+  "name_bn": null,
+  "name_en": "Shimanto Bank PLC.",
+  "code": "50"
+ },
+ {
+  "id": 211,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "social_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "Social Islami Bank PLC.",
+  "code": "58"
+ },
+ {
+  "id": 212,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "sonali_bank_plc",
+  "name_bn": null,
+  "name_en": "Sonali Bank PLC.",
+  "code": "15"
+ },
+ {
+  "id": 213,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "southeast_bank_plc",
+  "name_bn": null,
+  "name_en": "Southeast Bank PLC.",
+  "code": "55"
+ },
+ {
+  "id": 214,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "standard_chartered_bank",
+  "name_bn": null,
+  "name_en": "Standard Chartered Bank",
+  "code": "23"
+ },
+ {
+  "id": 215,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "standard_islami_bank_plc",
+  "name_bn": null,
+  "name_en": "Standard Islami Bank PLC.",
+  "code": "61"
+ },
+ {
+  "id": 216,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "state_bank_of_india",
+  "name_bn": null,
+  "name_en": "State Bank OF India",
+  "code": "24"
+ },
+ {
+  "id": 217,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "the_hong_kong_shanghai_banking_corporation_ltd_hsbc",
+  "name_bn": null,
+  "name_en": "The Hong Kong & Shanghai Banking Corporation LTD. (HSBC)",
+  "code": "74"
+ },
+ {
+  "id": 218,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "the_premier_bank_plc",
+  "name_bn": null,
+  "name_en": "The Premier Bank PLC.",
+  "code": "66"
+ },
+ {
+  "id": 219,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "trust_bank_plc",
+  "name_bn": null,
+  "name_en": "Trust Bank PLC.",
+  "code": "69"
+ },
+ {
+  "id": 220,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "union_bank_plc",
+  "name_bn": null,
+  "name_en": "Union Bank PLC.",
+  "code": "82"
+ },
+ {
+  "id": 221,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "united_commercial_bank_plc",
+  "name_bn": null,
+  "name_en": "United Commercial Bank PLC.",
+  "code": "46"
+ },
+ {
+  "id": 222,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "uttara_bank_plc",
+  "name_bn": null,
+  "name_en": "Uttara Bank PLC.",
+  "code": "48"
+ },
+ {
+  "id": 223,
+  "scope": "bank_branches",
+  "field": "bank",
+  "slug": "woori_bank",
+  "name_bn": null,
+  "name_en": "Woori Bank",
+  "code": "73"
+ },
+ {
+  "id": 224,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "TSO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 225,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "GPO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 226,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "HO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 227,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "SO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 228,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "EDBO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 229,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "UPO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 230,
+  "scope": "post_offices",
+  "field": "type",
+  "slug": "EDSO",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 231,
+  "scope": "thanas",
+  "field": "type_bn",
+  "slug": "মেট্রোপলিটন থানা",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 232,
+  "scope": "thanas",
+  "field": "type_bn",
+  "slug": "নন-মেট্রোপলিটন থানা",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 233,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "barishal_sadar_thana",
+  "name_bn": "কোতোয়ালী থানা",
+  "name_en": "Barishal Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 234,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bayejid_bostami_thana",
+  "name_bn": "বায়েজিদ বোস্তামী থানা",
+  "name_en": "Bayejid Bostami Thana",
+  "code": null
+ },
+ {
+  "id": 235,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "chandgaon_thana",
+  "name_bn": "চান্দগাঁও থানা",
+  "name_en": "Chandgaon Thana",
+  "code": null
+ },
+ {
+  "id": 236,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "chalk_bazar_thana",
+  "name_bn": "চকবাজার থানা",
+  "name_en": "Chalk Bazar Thana",
+  "code": null
+ },
+ {
+  "id": 237,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "panchlaish_thana",
+  "name_bn": "পাঁচলাইশ থানা",
+  "name_en": "Panchlaish Thana",
+  "code": null
+ },
+ {
+  "id": 238,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khulshi_thana",
+  "name_bn": "খুলশী থানা",
+  "name_en": "Khulshi Thana",
+  "code": null
+ },
+ {
+  "id": 239,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "akbarshah_thana",
+  "name_bn": "আকবর শাহ থানা",
+  "name_en": "Akbarshah Thana",
+  "code": null
+ },
+ {
+  "id": 240,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "pahartali_thana",
+  "name_bn": "পাহাড়তলী থানা",
+  "name_en": "Pahartali Thana",
+  "code": null
+ },
+ {
+  "id": 241,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "halishahar_thana",
+  "name_bn": "হালিশহর থানা",
+  "name_en": "Halishahar Thana",
+  "code": null
+ },
+ {
+  "id": 242,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kotwali_thana",
+  "name_bn": "কোতোয়ালী থানা",
+  "name_en": "Kotwali Thana",
+  "code": null
+ },
+ {
+  "id": 243,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bakalia_thana",
+  "name_bn": "বাকলিয়া থানা",
+  "name_en": "Bakalia Thana",
+  "code": null
+ },
+ {
+  "id": 244,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "doublemooring_thana",
+  "name_bn": "ডবলমুরিং থানা",
+  "name_en": "Doublemooring Thana",
+  "code": null
+ },
+ {
+  "id": 245,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "sadarghat_thana",
+  "name_bn": "সদরঘাট থানা",
+  "name_en": "Sadarghat Thana",
+  "code": null
+ },
+ {
+  "id": 246,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "chattogram_port_thana",
+  "name_bn": "বন্দর থানা",
+  "name_en": "Chattogram Port Thana",
+  "code": null
+ },
+ {
+  "id": 247,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "epz_thana",
+  "name_bn": "ইপিজেড থানা",
+  "name_en": "Epz Thana",
+  "code": null
+ },
+ {
+  "id": 248,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "patenga_thana",
+  "name_bn": "পতেঙ্গা থানা",
+  "name_en": "Patenga Thana",
+  "code": null
+ },
+ {
+  "id": 249,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "adarsha_sadar_thana",
+  "name_bn": "কোতোয়ালী থানা",
+  "name_en": "Adarsha Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 250,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "sadar_dakkhin_thana",
+  "name_bn": "কুমিল্লা সদর দক্ষিণ থানা",
+  "name_en": "Sadar Dakkhin Thana",
+  "code": null
+ },
+ {
+  "id": 251,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "uttra_pashchim_thana",
+  "name_bn": "উত্তরা পশ্চিম থানা",
+  "name_en": "Uttra Pashchim Thana",
+  "code": null
+ },
+ {
+  "id": 252,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bimanbandar_thana",
+  "name_bn": "বিমানবন্দর থানা, ঢাকা",
+  "name_en": "Bimanbandar Thana",
+  "code": null
+ },
+ {
+  "id": 253,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "uttara_purba_thana",
+  "name_bn": "উত্তরা পূর্ব থানা",
+  "name_en": "Uttara Purba Thana",
+  "code": null
+ },
+ {
+  "id": 254,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "pallabi_thana",
+  "name_bn": "পল্লবী থানা",
+  "name_en": "Pallabi Thana",
+  "code": null
+ },
+ {
+  "id": 255,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kafrul_thana",
+  "name_bn": "কাফরুল থানা",
+  "name_en": "Kafrul Thana",
+  "code": null
+ },
+ {
+  "id": 256,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "rupnagar_thana",
+  "name_bn": "রূপনগর থানা",
+  "name_en": "Rupnagar Thana",
+  "code": null
+ },
+ {
+  "id": 257,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shah_ali_thana",
+  "name_bn": "শাহ আলী থানা",
+  "name_en": "Shah Ali Thana",
+  "code": null
+ },
+ {
+  "id": 258,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "mirpur_thana",
+  "name_bn": "মিরপুর থানা",
+  "name_en": "Mirpur Thana",
+  "code": null
+ },
+ {
+  "id": 259,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "darussalam_thana",
+  "name_bn": "দারুস সালাম থানা",
+  "name_en": "Darussalam Thana",
+  "code": null
+ },
+ {
+  "id": 260,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bhasantek_thana",
+  "name_bn": "ভাষানটেক থানা",
+  "name_en": "Bhasantek Thana",
+  "code": null
+ },
+ {
+  "id": 261,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "cantonment_thana",
+  "name_bn": "ক্যান্টনমেন্ট থানা",
+  "name_en": "Cantonment Thana",
+  "code": null
+ },
+ {
+  "id": 262,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bhatara_thana",
+  "name_bn": "ভাটারা থানা",
+  "name_en": "Bhatara Thana",
+  "code": null
+ },
+ {
+  "id": 263,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khilkhet_thana",
+  "name_bn": "খিলক্ষেত থানা",
+  "name_en": "Khilkhet Thana",
+  "code": null
+ },
+ {
+  "id": 264,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "gulshan_thana",
+  "name_bn": "গুলশান থানা",
+  "name_en": "Gulshan Thana",
+  "code": null
+ },
+ {
+  "id": 265,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "banani_thana",
+  "name_bn": "বনানী থানা",
+  "name_en": "Banani Thana",
+  "code": null
+ },
+ {
+  "id": 266,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "tejgaon_shilpa_elaka_thana",
+  "name_bn": "তেজগাঁও শিল্পাঞ্চল থানা",
+  "name_en": "Tejgaon Shilpa Elaka Thana",
+  "code": null
+ },
+ {
+  "id": 267,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "badda_thana",
+  "name_bn": "বাড্ডা থানা",
+  "name_en": "Badda Thana",
+  "code": null
+ },
+ {
+  "id": 268,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "rampura_thana",
+  "name_bn": "রামপুরা থানা",
+  "name_en": "Rampura Thana",
+  "code": null
+ },
+ {
+  "id": 269,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "hatirjheel_thana",
+  "name_bn": "হাতিরঝিল থানা",
+  "name_en": "Hatirjheel Thana",
+  "code": null
+ },
+ {
+  "id": 270,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "tejgaon_thana",
+  "name_bn": "তেজগাঁও থানা",
+  "name_en": "Tejgaon Thana",
+  "code": null
+ },
+ {
+  "id": 271,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shere_bangla_nagar_thana",
+  "name_bn": "শেরে বাংলা নগর থানা",
+  "name_en": "Shere Bangla Nagar Thana",
+  "code": null
+ },
+ {
+  "id": 272,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "mohammadpur_thana",
+  "name_bn": "মোহাম্মদপুর থানা",
+  "name_en": "Mohammadpur Thana",
+  "code": null
+ },
+ {
+  "id": 273,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "adabar_thana",
+  "name_bn": "আদাবর থানা",
+  "name_en": "Adabar Thana",
+  "code": null
+ },
+ {
+  "id": 274,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "dhanmondi_thana",
+  "name_bn": "ধানমন্ডি থানা",
+  "name_en": "Dhanmondi Thana",
+  "code": null
+ },
+ {
+  "id": 275,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "ramna_thana",
+  "name_bn": "রমনা থানা",
+  "name_en": "Ramna Thana",
+  "code": null
+ },
+ {
+  "id": 276,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "uttarkhan_thana",
+  "name_bn": "উত্তরখান থানা",
+  "name_en": "Uttarkhan Thana",
+  "code": null
+ },
+ {
+  "id": 277,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "dakkhinkhan_thana",
+  "name_bn": "দক্ষিণখান থানা",
+  "name_en": "Dakkhinkhan Thana",
+  "code": null
+ },
+ {
+  "id": 278,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "turag_thana",
+  "name_bn": "তুরাগ থানা",
+  "name_en": "Turag Thana",
+  "code": null
+ },
+ {
+  "id": 279,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khilgaon_thana",
+  "name_bn": "খিলগাঁও থানা",
+  "name_en": "Khilgaon Thana",
+  "code": null
+ },
+ {
+  "id": 280,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "sabujbag_thana",
+  "name_bn": "সবুজবাগ থানা",
+  "name_en": "Sabujbag Thana",
+  "code": null
+ },
+ {
+  "id": 281,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "mugda_thana",
+  "name_bn": "মুগদা থানা",
+  "name_en": "Mugda Thana",
+  "code": null
+ },
+ {
+  "id": 282,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "motijheel_thana",
+  "name_bn": "মতিঝিল থানা",
+  "name_en": "Motijheel Thana",
+  "code": null
+ },
+ {
+  "id": 283,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shahjahanpur_thana",
+  "name_bn": "শাহজাহানপুর থানা",
+  "name_en": "Shahjahanpur Thana",
+  "code": null
+ },
+ {
+  "id": 284,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "paltan_thana",
+  "name_bn": "পল্টন থানা",
+  "name_en": "Paltan Thana",
+  "code": null
+ },
+ {
+  "id": 285,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "hazaribag_thana",
+  "name_bn": "হাজারীবাগ থানা",
+  "name_en": "Hazaribag Thana",
+  "code": null
+ },
+ {
+  "id": 286,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kalabagan_thana",
+  "name_bn": "কলাবাগান থানা",
+  "name_en": "Kalabagan Thana",
+  "code": null
+ },
+ {
+  "id": 287,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "newmarket_thana",
+  "name_bn": "নিউ মার্কেট থানা",
+  "name_en": "Newmarket Thana",
+  "code": null
+ },
+ {
+  "id": 288,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shahbag_thana",
+  "name_bn": "শাহবাগ থানা",
+  "name_en": "Shahbag Thana",
+  "code": null
+ },
+ {
+  "id": 289,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "lalbag_thana",
+  "name_bn": "লালবাগ থানা",
+  "name_en": "Lalbag Thana",
+  "code": null
+ },
+ {
+  "id": 290,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "chakbazar_thana",
+  "name_bn": "চকবাজার থানা",
+  "name_en": "Chakbazar Thana",
+  "code": null
+ },
+ {
+  "id": 291,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bangshal_thana",
+  "name_bn": "বংশাল থানা",
+  "name_en": "Bangshal Thana",
+  "code": null
+ },
+ {
+  "id": 292,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "wari_thana",
+  "name_bn": "ওয়ারী থানা",
+  "name_en": "Wari Thana",
+  "code": null
+ },
+ {
+  "id": 293,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "gendaria_thana",
+  "name_bn": "গেন্ডারিয়া থানা",
+  "name_en": "Gendaria Thana",
+  "code": null
+ },
+ {
+  "id": 294,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "jatrabari_thana",
+  "name_bn": "যাত্রাবাড়ী থানা",
+  "name_en": "Jatrabari Thana",
+  "code": null
+ },
+ {
+  "id": 295,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "sutrapur_thana",
+  "name_bn": "সূত্রাপুর থানা",
+  "name_en": "Sutrapur Thana",
+  "code": null
+ },
+ {
+  "id": 296,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shyampur_thana",
+  "name_bn": "শ্যামপুর থানা",
+  "name_en": "Shyampur Thana",
+  "code": null
+ },
+ {
+  "id": 297,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kadamtali_thana",
+  "name_bn": "কদমতলী থানা",
+  "name_en": "Kadamtali Thana",
+  "code": null
+ },
+ {
+  "id": 298,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kamrangichar_thana",
+  "name_bn": "কামরাঙ্গীরচর থানা",
+  "name_en": "Kamrangichar Thana",
+  "code": null
+ },
+ {
+  "id": 299,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "demra_thana",
+  "name_bn": "ডেমরা থানা",
+  "name_en": "Demra Thana",
+  "code": null
+ },
+ {
+  "id": 300,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kashimpur_thana",
+  "name_bn": "কাশিমপুর থানা",
+  "name_en": "Kashimpur Thana",
+  "code": null
+ },
+ {
+  "id": 301,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "konabari_thana",
+  "name_bn": "কোনাবাড়ী থানা",
+  "name_en": "Konabari Thana",
+  "code": null
+ },
+ {
+  "id": 302,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "basan_thana",
+  "name_bn": "বাসন থানা",
+  "name_en": "Basan Thana",
+  "code": null
+ },
+ {
+  "id": 303,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "joydebpur_thana",
+  "name_bn": "জয়দেবপুর থানা",
+  "name_en": "Joydebpur Thana",
+  "code": null
+ },
+ {
+  "id": 304,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "gachha_thana",
+  "name_bn": "গাছা থানা",
+  "name_en": "Gachha Thana",
+  "code": null
+ },
+ {
+  "id": 305,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "pubail_thana",
+  "name_bn": "পূবাইল থানা",
+  "name_en": "Pubail Thana",
+  "code": null
+ },
+ {
+  "id": 306,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "tongi_purba_thana",
+  "name_bn": "টঙ্গী পূর্ব থানা",
+  "name_en": "Tongi Purba Thana",
+  "code": null
+ },
+ {
+  "id": 307,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "tongi_pashchim_thana",
+  "name_bn": "টঙ্গী পশ্চিম থানা",
+  "name_en": "Tongi Pashchim Thana",
+  "code": null
+ },
+ {
+  "id": 308,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "narayanganj_sadar_thana",
+  "name_bn": "নারায়ণগঞ্জ সদর মডেল থানা",
+  "name_en": "Narayanganj Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 309,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bandar_thana",
+  "name_bn": "বন্দর থানা",
+  "name_en": "Bandar Thana",
+  "code": null
+ },
+ {
+  "id": 310,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "daulatpur_thana",
+  "name_bn": "দৌলতপুর থানা",
+  "name_en": "Daulatpur Thana",
+  "code": null
+ },
+ {
+  "id": 311,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khan_jahan_ali_thana",
+  "name_bn": "খানজাহান আলী থানা",
+  "name_en": "Khan Jahan Ali Thana",
+  "code": null
+ },
+ {
+  "id": 312,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khalishpur_thana",
+  "name_bn": "খালিশপুর থানা",
+  "name_en": "Khalishpur Thana",
+  "code": null
+ },
+ {
+  "id": 313,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "sonadanga_thana",
+  "name_bn": "সোনাডাঙ্গা থানা",
+  "name_en": "Sonadanga Thana",
+  "code": null
+ },
+ {
+  "id": 314,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "khulna_sadar_thana",
+  "name_bn": "কোতোয়ালী থানা",
+  "name_en": "Khulna Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 315,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "mymensingh_sadar_thana",
+  "name_bn": "কোতোয়ালী থানা",
+  "name_en": "Mymensingh Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 316,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "kashiadanga_thana",
+  "name_bn": "কাশিয়াডাঙ্গা থানা",
+  "name_en": "Kashiadanga Thana",
+  "code": null
+ },
+ {
+  "id": 317,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "rajpara_thana",
+  "name_bn": "রাজপাড়া থানা",
+  "name_en": "Rajpara Thana",
+  "code": null
+ },
+ {
+  "id": 318,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "boalia_thana",
+  "name_bn": "বোয়ালিয়া থানা",
+  "name_en": "Boalia Thana",
+  "code": null
+ },
+ {
+  "id": 319,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "chandrima_thana",
+  "name_bn": "চন্দ্রিমা থানা",
+  "name_en": "Chandrima Thana",
+  "code": null
+ },
+ {
+  "id": 320,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shah_makhdum_thana",
+  "name_bn": "শাহমখদুম থানা",
+  "name_en": "Shah Makhdum Thana",
+  "code": null
+ },
+ {
+  "id": 321,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "matihar_thana",
+  "name_bn": "মতিহার থানা",
+  "name_en": "Matihar Thana",
+  "code": null
+ },
+ {
+  "id": 322,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "hajirhat_thana",
+  "name_bn": "হাজিরহাট থানা",
+  "name_en": "Hajirhat Thana",
+  "code": null
+ },
+ {
+  "id": 323,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "parshuram_thana",
+  "name_bn": "পরশুরাম থানা",
+  "name_en": "Parshuram Thana",
+  "code": null
+ },
+ {
+  "id": 324,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "haragachh_thana",
+  "name_bn": "হারাগাছ থানা",
+  "name_en": "Haragachh Thana",
+  "code": null
+ },
+ {
+  "id": 325,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "tajhat_thana",
+  "name_bn": "তাজহাট থানা",
+  "name_en": "Tajhat Thana",
+  "code": null
+ },
+ {
+  "id": 326,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "mahiganj_thana",
+  "name_bn": "মাহিগঞ্জ থানা",
+  "name_en": "Mahiganj Thana",
+  "code": null
+ },
+ {
+  "id": 327,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "airport_thana",
+  "name_bn": "বিমানবন্দর থানা",
+  "name_en": "Airport Thana",
+  "code": null
+ },
+ {
+  "id": 328,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "jalalabad_thana",
+  "name_bn": "জালালাবাদ থানা",
+  "name_en": "Jalalabad Thana",
+  "code": null
+ },
+ {
+  "id": 329,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "shahparan_thana",
+  "name_bn": "শাহপরাণ থানা",
+  "name_en": "Shahparan Thana",
+  "code": null
+ },
+ {
+  "id": 330,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "dakkhin_surma_thana",
+  "name_bn": "দক্ষিণ সুরমা থানা",
+  "name_en": "Dakkhin Surma Thana",
+  "code": null
+ },
+ {
+  "id": 331,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "moglabazar_thana",
+  "name_bn": "মোগলাবাজার থানা",
+  "name_en": "Moglabazar Thana",
+  "code": null
+ },
+ {
+  "id": 332,
+  "scope": "city_areas",
+  "field": "thana",
+  "slug": "bogura_sadar_thana",
+  "name_bn": "বগুড়া সদর থানা",
+  "name_en": "Bogura Sadar Thana",
+  "code": null
+ },
+ {
+  "id": 333,
+  "scope": "tourist_places",
+  "field": "nature_kind",
+  "slug": "waterfall",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 334,
+  "scope": "tourist_places",
+  "field": "nature_kind",
+  "slug": "hill",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 335,
+  "scope": "tourist_places",
+  "field": "forest_type",
+  "slug": "wildlife_sanctuary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 336,
+  "scope": "tourist_places",
+  "field": "forest_type",
+  "slug": "ecopark",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 337,
+  "scope": "tourist_places",
+  "field": "forest_type",
+  "slug": "national_park",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 338,
+  "scope": "tourist_places",
+  "field": "forest_type",
+  "slug": "safari_park",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 339,
+  "scope": "tourist_places",
+  "field": "forest_type",
+  "slug": "other",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 340,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "exact_place",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 341,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "area_point",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 342,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "upazila_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 343,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "district_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 344,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "union_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 345,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "travelerbd_point_unverified",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 346,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "village_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 347,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "city_area_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 348,
+  "scope": "tourist_places",
+  "field": "coordinate_precision",
+  "slug": "beautifulbangladesh_point_unverified",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 349,
+  "scope": "hatbazars",
+  "field": "coordinate_precision",
+  "slug": "exact_place",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 350,
+  "scope": "hatbazars",
+  "field": "coordinate_precision",
+  "slug": "travelerbd_point_unverified",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 351,
+  "scope": "unions",
+  "field": "coordinate_precision",
+  "slug": "village_mean_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 352,
+  "scope": "unions",
+  "field": "coordinate_precision",
+  "slug": "upazila_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 353,
+  "scope": "upazilas",
+  "field": "coordinate_precision",
+  "slug": "village_mean_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 354,
+  "scope": "upazilas",
+  "field": "coordinate_precision",
+  "slug": "approximate",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 355,
+  "scope": "districts",
+  "field": "coordinate_precision",
+  "slug": "village_mean_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 356,
+  "scope": "divisions",
+  "field": "coordinate_precision",
+  "slug": "village_mean_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 357,
+  "scope": "postcodes",
+  "field": "coordinate_precision",
+  "slug": "approximate_area",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 358,
+  "scope": "municipalities",
+  "field": "coordinate_precision",
+  "slug": "upazila_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 359,
+  "scope": "municipalities",
+  "field": "coordinate_precision",
+  "slug": "municipality_area_mean_centroid",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 360,
+  "scope": "bus_terminals",
+  "field": "coordinate_precision",
+  "slug": "approximate",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 361,
+  "scope": "bus_terminals",
+  "field": "type",
+  "slug": "central",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 362,
+  "scope": "bus_terminals",
+  "field": "type",
+  "slug": "tourist",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 363,
+  "scope": "bus_terminals",
+  "field": "type",
+  "slug": "inter_district",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 364,
+  "scope": "bus_terminals",
+  "field": "type",
+  "slug": "international",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 365,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "river_station",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 366,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "temporary",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 367,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "epz_station",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 368,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "satellite",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 369,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "modern",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 370,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "land_cum_river",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 371,
+  "scope": "fire_stations",
+  "field": "type",
+  "slug": "mini",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 372,
+  "scope": "chars",
+  "field": "type",
+  "slug": "detached_char",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 373,
+  "scope": "chars",
+  "field": "type",
+  "slug": "attached_char",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 374,
+  "scope": "islands",
+  "field": "status",
+  "slug": "existing",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 375,
+  "scope": "islands",
+  "field": "status",
+  "slug": "vanished",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 376,
+  "scope": "ports",
+  "field": "type",
+  "slug": "sea",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 377,
+  "scope": "ports",
+  "field": "type",
+  "slug": "land",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 378,
+  "scope": "ports",
+  "field": "type",
+  "slug": "river",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 379,
+  "scope": "ports",
+  "field": "status",
+  "slug": "operational",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 380,
+  "scope": "ports",
+  "field": "status",
+  "slug": "under_construction",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 381,
+  "scope": "ports",
+  "field": "status",
+  "slug": "operational_bot",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 382,
+  "scope": "ports",
+  "field": "status",
+  "slug": "declared_awaiting_activation",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 383,
+  "scope": "ports",
+  "field": "status",
+  "slug": "suspended",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 384,
+  "scope": "ports",
+  "field": "status",
+  "slug": "declared_not_operational",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 385,
+  "scope": "ports",
+  "field": "status",
+  "slug": "closed",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 386,
+  "scope": "ports",
+  "field": "status",
+  "slug": "declared",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 387,
+  "scope": "ports",
+  "field": "status",
+  "slug": "declared_reconstruction",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 388,
+  "scope": "ports",
+  "field": "status",
+  "slug": "declared_closed_awaiting_reopening",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 389,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Chattogram Port Authority",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 390,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Mongla Port Authority",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 391,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Payra Port Authority",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 392,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Bangladesh Land Port Authority (BLPA)",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 393,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Bangladesh Inland Water Transport Authority (BIWTA)",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 394,
+  "scope": "ports",
+  "field": "authority",
+  "slug": "Chattogram Port Authority / BIWTA (inland container terminal)",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 395,
+  "scope": "railway_stations",
+  "field": "type",
+  "slug": "railway_station",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 396,
+  "scope": "airports",
+  "field": "type",
+  "slug": "international",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 397,
+  "scope": "airports",
+  "field": "type",
+  "slug": "domestic",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 398,
+  "scope": "airports",
+  "field": "type",
+  "slug": "domestic_prior_approval",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 399,
+  "scope": "airports",
+  "field": "type",
+  "slug": "domestic_no_service",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 400,
+  "scope": "airports",
+  "field": "type",
+  "slug": "planned",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 401,
+  "scope": "airports",
+  "field": "operator_en",
+  "slug": "Civil Aviation Authority of Bangladesh",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 402,
+  "scope": "airports",
+  "field": "operator_en",
+  "slug": "Civil Aviation Authority, Bangladesh",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 403,
+  "scope": "airports",
+  "field": "operator_en",
+  "slug": "Bangladesh Air Force",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 404,
+  "scope": "export_processing_zones",
+  "field": "type",
+  "slug": "epz",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 405,
+  "scope": "export_processing_zones",
+  "field": "type",
+  "slug": "economic_zone",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 406,
+  "scope": "special_units",
+  "field": "type",
+  "slug": "forest_range",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 407,
+  "scope": "special_units",
+  "field": "type",
+  "slug": "cantonment",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 408,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "coal",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 409,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "nuclear",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 410,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "gas",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 411,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "gas_hsd",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 412,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "hfo",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 413,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "hydro",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 414,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "solar",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 415,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "hsd",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 416,
+  "scope": "power_plants",
+  "field": "fuel",
+  "slug": "wind",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 417,
+  "scope": "power_plants",
+  "field": "ownership",
+  "slug": "joint_venture",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 418,
+  "scope": "power_plants",
+  "field": "ownership",
+  "slug": "private",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ },
+ {
+  "id": 419,
+  "scope": "power_plants",
+  "field": "ownership",
+  "slug": "government",
+  "name_bn": null,
+  "name_en": null,
+  "code": null
+ }
+]

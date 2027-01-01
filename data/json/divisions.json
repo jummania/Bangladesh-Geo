@@ -1,82 +1,82 @@
 [
-  {
-    "id": 1,
-    "name_bn": "ঢাকা",
-    "name_en": "Dhaka",
-    "formed_year": 1829,
-    "bbs_code": "30",
-    "latitude": 23.80387863,
-    "longitude": 90.22482809,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 2,
-    "name_bn": "চট্টগ্রাম",
-    "name_en": "Chattogram",
-    "formed_year": 1829,
-    "bbs_code": "20",
-    "latitude": 22.84219578,
-    "longitude": 91.59236648,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 3,
-    "name_bn": "রাজশাহী",
-    "name_en": "Rajshahi",
-    "formed_year": 1829,
-    "bbs_code": "50",
-    "latitude": 24.60754519,
-    "longitude": 89.04447965,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 4,
-    "name_bn": "খুলনা",
-    "name_en": "Khulna",
-    "formed_year": 1960,
-    "bbs_code": "40",
-    "latitude": 23.13476968,
-    "longitude": 89.2582143,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 5,
-    "name_bn": "বরিশাল",
-    "name_en": "Barishal",
-    "formed_year": 1993,
-    "bbs_code": "10",
-    "latitude": 22.49284663,
-    "longitude": 90.28179831,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 6,
-    "name_bn": "সিলেট",
-    "name_en": "Sylhet",
-    "formed_year": 1995,
-    "bbs_code": "70",
-    "latitude": 24.71826231,
-    "longitude": 91.6952345,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 7,
-    "name_bn": "রংপুর",
-    "name_en": "Rangpur",
-    "formed_year": 2010,
-    "bbs_code": "55",
-    "latitude": 25.75208908,
-    "longitude": 89.13276765,
-    "coordinate_precision": "village_mean_centroid"
-  },
-  {
-    "id": 8,
-    "name_bn": "ময়মনসিংহ",
-    "name_en": "Mymensingh",
-    "formed_year": 2015,
-    "bbs_code": "45",
-    "latitude": 24.8687665,
-    "longitude": 90.40910044,
-    "coordinate_precision": "village_mean_centroid"
-  }
+ {
+  "id": 1,
+  "name_bn": "ঢাকা",
+  "name_en": "Dhaka",
+  "formed_year": 1829,
+  "bbs_code": "30",
+  "latitude": 23.80387863,
+  "longitude": 90.22482809,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 2,
+  "name_bn": "চট্টগ্রাম",
+  "name_en": "Chattogram",
+  "formed_year": 1829,
+  "bbs_code": "20",
+  "latitude": 22.84219578,
+  "longitude": 91.59236648,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 3,
+  "name_bn": "রাজশাহী",
+  "name_en": "Rajshahi",
+  "formed_year": 1829,
+  "bbs_code": "50",
+  "latitude": 24.60754519,
+  "longitude": 89.04447965,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 4,
+  "name_bn": "খুলনা",
+  "name_en": "Khulna",
+  "formed_year": 1960,
+  "bbs_code": "40",
+  "latitude": 23.13476968,
+  "longitude": 89.2582143,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 5,
+  "name_bn": "বরিশাল",
+  "name_en": "Barishal",
+  "formed_year": 1993,
+  "bbs_code": "10",
+  "latitude": 22.49284663,
+  "longitude": 90.28179831,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 6,
+  "name_bn": "সিলেট",
+  "name_en": "Sylhet",
+  "formed_year": 1995,
+  "bbs_code": "70",
+  "latitude": 24.71826231,
+  "longitude": 91.6952345,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 7,
+  "name_bn": "রংপুর",
+  "name_en": "Rangpur",
+  "formed_year": 2010,
+  "bbs_code": "55",
+  "latitude": 25.75208908,
+  "longitude": 89.13276765,
+  "coordinate_precision_category_id": 356
+ },
+ {
+  "id": 8,
+  "name_bn": "ময়মনসিংহ",
+  "name_en": "Mymensingh",
+  "formed_year": 2015,
+  "bbs_code": "45",
+  "latitude": 24.8687665,
+  "longitude": 90.40910044,
+  "coordinate_precision_category_id": 356
+ }
 ]

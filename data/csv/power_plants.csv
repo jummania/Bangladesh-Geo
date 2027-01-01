@@ -1,137 +1,137 @@
-﻿id,union_id,thana_id,municipality_id,upazila_id,district_id,division_id,name_bn,name_en,fuel,owner_en,ownership
-1,,,,161,,,পটুয়াখালী তাপবিদ্যুৎ কেন্দ্র,Patuakhali Thermal Power Plant (RNPL),coal,RNPL,joint_venture
-2,,,,161,,,পায়রা তাপ বিদ্যুৎ কেন্দ্র,Payra Thermal Power Plant,coal,BCPCL,joint_venture
-3,,,,227,,,রামপাল তাপ বিদ্যুৎ প্রকল্প,Maitree Super Thermal Power Plant (Rampal),coal,BIFPCL,joint_venture
-4,,,,42,,,,SS Power Plant (Banshkhali),coal,SS Power,private
-5,,,,136,,,রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র,Rooppur Nuclear Power Plant,nuclear,NPCBL,government
-6,,,,257,,,মাতারবাড়ি তাপবিদ্যুৎ কেন্দ্র,Matarbari Thermal Power Plant,coal,CPGCBL,government
-7,,,,213,,,,Meghnaghat 718 MW CCPP (JERA),gas,JERA,private
-8,,,213,,,,,"Ghorasal Thermal Power Plant (Units 3, 4 & 5)",gas,BPDB,government
-9,,,,213,,,,Unique Meghnaghat 584 MW CCPP,gas,Unique Power,private
-10,,,,213,,,,Meghnaghat 583 MW CCPP (Summit),gas,Summit Power,private
-11,,,,343,,,,Chattogram Thermal Power Plant (Raozan),gas,BPDB,government
-12,,,,418,,,,Sirajganj 414 MW CCPP (Sembcorp),gas,Sembcorp,private
-13,,,,457,,,,Haripur 412 MW CCPP,gas,EGCB,government
-14,,,,145,,,,Bheramara 410 MW CCPP (NWPGCL),gas,NWPGCL,government
-15,,,,462,,,আশুগঞ্জ তাপ বিদ্যুৎ কেন্দ্র,Ashuganj 400 MW CCPP East (APSCL),gas,APSCL,government
-16,,,,288,,,,Bibiyana-III 400 MW CCPP,gas,BPDB,government
-17,,,,288,,,,Bibiyana South 383 MW CCPP,gas,BPDB,government
-18,,,213,,,,,Ghorasal 365 MW CCPP,gas,BPDB,government
-19,,,,462,,,,Ashuganj 360 MW CCPP North (APSCL),gas,APSCL,government
-20,,,,462,,,,Ashuganj 360 MW CCPP South (APSCL),gas,APSCL,government
-21,,,,288,,,,Bibiyana-II 341 MW CCPP (Summit),gas,Summit Power,private
-22,,,,,15,,,Khulna 330 MW CCPP (BPDB),gas_hsd,BPDB,government
-23,,,,213,,,,Meghnaghat 335 MW CCPP (Summit),gas,Summit Power,private
-24,,75,,,,,,Siddhirganj 335 MW CCPP (EGCB),gas,EGCB,government
-25,,,,287,,,,Shahjibazar 330 MW CCPP,gas,BPDB,government
-26,,,,486,,,,Barishal Electric 307 MW Coal Power Plant (Taltali),coal,BEPCL,private
-27,,,,5,,,,Anwara 300 MW Power Plant (United),hfo,United Power,private
-28,,,,185,,,,Kodda Summit Power Plant Unit-2,hfo,Summit Power,private
-29,,,,88,,,বড়পুকুরিয়া তাপবিদ্যুৎ কেন্দ্র,Barapukuria Thermal Power Plant Unit-3,coal,BPDB,government
-30,,,,88,,,,Barapukuria Thermal Power Plant (Units 1 & 2),coal,BPDB,government
-31,,,,77,,,,Sylhet 225 MW CCPP (Kumargaon),gas,BPDB,government
-32,,,,179,,,কাপ্তাই জলবিদ্যুৎ কেন্দ্র,Karnaphuli Hydro Power Plant (Kaptai),hydro,BPDB,government
-33,,,,,15,,,Khulna 225 MW Power Plant (NWPGCL),gas_hsd,NWPGCL,government
-34,,,,489,,,,Shikalbaha 225 MW CCPP,gas,BPDB,government
-35,,,,462,,,,Ashuganj 221 MW Power Plant (APSCL),gas,APSCL,government
-36,,,,331,,,,Bhola Nutan Bidyut Power Plant,gas_hsd,Nutan Bidyut,private
-37,,,,418,,,,Sirajganj Power Plant Unit-2 (NWPGCL),gas,NWPGCL,government
-38,,,,418,,,,Sirajganj Power Plant Unit-3 (NWPGCL),gas,NWPGCL,government
-39,,,,365,,,,RPCL Mymensingh Power Plant,gas,RPCL,government
-40,,75,,,,,,Siddhirganj 210 MW GTPP (EGCB),gas,EGCB,government
-41,,75,,,,,,Siddhirganj Thermal Power Plant,gas,BPDB,government
-42,,,,418,,,,Sirajganj Power Plant Unit-1 (NWPGCL),gas,NWPGCL,government
-43,,,,400,,,,Chandpur 200 MW Power Plant (Desh Energy),hfo,Desh Energy,private
-44,,,,365,,,,Mymensingh 200 MW Power Plant (United),hfo,United Power,private
-45,,,,429,,,,Teesta 200 MW Solar Power Plant,solar,Teesta Solar,private
-46,,,,462,,,,Ashuganj 195 MW Power Plant (United),gas,United Power,private
-47,,,,331,,,,Bhola 194 MW Power Plant (BPDB),gas,BPDB,government
-48,,,,29,,,,Baghabari GTPP,gas,BPDB,government
-49,,,,400,,,,Chandpur 163 MW Power Plant (BPDB),gas,BPDB,government
-50,,,,2,,,,Kushiara Power Plant,gas,Kushiara Power,private
-51,,,,47,,,,Mirsharai 163 MW Power Plant (BR-Powergen),hfo,BR-Powergen,government
-52,,,,207,,,,Manikganj 162 MW Power Plant (MPGL),hfo,MPGL,private
-53,,,,34,,,,Saidpur 150 MW Power Plant (BPDB),hsd,BPDB,government
-54,,,,188,,,,Sripur 160 MW Power Plant (BR-Powergen),hfo,BR-Powergen,government
-55,,,,462,,,,Ashuganj 150 MW Power Plant (Midland),hfo,Midland Power,private
-56,,,,161,,,,Patuakhali 150 MW Power Plant (United),hfo,United Power,private
-57,,,,489,,,,Shikalbaha 150 MW Peaking Power Plant,gas,BPDB,government
-58,,,,185,,,,Kodda 149 MW Power Plant (BR-Powergen),hfo,BR-Powergen,government
-59,,,,185,,,,Kodda Summit Power Plant Unit-1,hfo,Summit Power,private
-60,,,,48,,,,Chattogram 116 MW Power Plant (Anlima),hfo,Anlima Energy,private
-61,,,,400,,,,Chandpur 115 MW Power Plant (Doreen),hfo,Doreen Power,private
-62,,,,168,,,,Jamalpur 115 MW Power Plant (United),hfo,United Power,private
-63,,,,438,,,,Thakurgaon 115 MW Power Plant (Energypac),hfo,Energypac Power,private
-64,,,,402,,,,Feni 114 MW Power Plant (Lakdhanavi),hfo,Lakdhanavi,private
-65,,,,468,,,,Bogura Confidence Power Plant Unit-1,hfo,Confidence Power,private
-66,,,,468,,,,Bogura Confidence Power Plant Unit-2,hfo,Confidence Power,private
-67,,,,118,,,,Chowmuhani 113 MW Power Plant,hfo,Chowmuhani Power,private
-68,,,,,2,,,Rangpur 113 MW Power Plant (Confidence),hfo,Confidence Power,private
-69,,,,114,,,,Barishal 110 MW Power Plant (Summit),hfo,Summit Power,private
-70,,,,489,,,,Karnaphuli Power Plant (110 MW),hfo,Karnaphuli Power,private
-71,,,,376,,,,Gopalganj 109 MW Peaking Power Plant,hfo,BPDB,government
-72,,,,48,,,,Chattogram 108 MW Power Plant (ECPV),hfo,ECPV,private
-73,,,213,,,,ঘোড়াশাল রিজেন্ট,Ghorashal Regent Power Plant,gas,Regent Power,private
-74,,,,185,,,,Gazipur 105 MW Power Plant (RPCL),hfo,RPCL,government
-75,,,,225,,,,Madhumati 105 MW Power Plant (NWPGCL),hfo,NWPGCL,government
-76,,,,143,,,,Rupsha 105 MW Power Plant (Orion),hfo,Orion Power,private
-77,,,,489,,,,Shikalbaha 105 MW Power Plant (Baraka),hfo,Baraka Power,private
-78,,,,,23,,,Tongi 105 MW GTPP,gas,BPDB,government
-79,,,,413,,,,Chapainawabganj 104 MW Power Plant,hfo,Chapainawabganj Power,private
-80,,,,2,,,,Fenchuganj Power Plant Phase-2,gas,BPDB,government
-81,,,,213,,,,Meghnaghat 104 MW Power Plant (OPSL),hfo,OPSL,private
-82,,,,44,,,,Dohazari-Kaliaish 102 MW Power Plant,hfo,Dohazari Power,private
-83,2399,,,,,,,Gagnagar 102 MW Power Plant (Digital Power),hfo,Digital Power,private
-84,,,,489,,,,Juldah Power Plant Unit-2 (Acorn),hfo,Acorn Infrastructure,private
-85,,,,489,,,,Juldah Power Plant Unit-3 (Acorn),hfo,Acorn Infrastructure,private
-86,,,,226,,,,Mongla 100 MW Solar Power Plant (Orion),solar,Orion Power,private
-87,,,,369,,,,Pabna 100 MW Solar Power Plant,solar,Pabna Solar,private
-88,,,,287,,,,Shahjibazar 100 MW GT Power Plant,gas,BPDB,government
-89,,,,45,,,,Hathazari 98 MW Power Plant,hfo,Hathazari Power,private
-90,,,,2,,,,Fenchuganj Power Plant Phase-1,gas,BPDB,government
-91,,,,287,,,,Shahjibazar 86 MW Power Plant (NENP),gas,NENP,private
-92,,,,264,,,,Sonagazi Solar Power Plant (EGCB),solar,EGCB,government
-93,,,,134,,,,Bera 71 MW Power Plant,hfo,Bera Power,private
-94,,,,287,,,,Shahjibazar 70 MW GT Power Plant,gas,BPDB,government
-95,,,,418,,,,Sirajganj 68 MW Solar Park (BCRECL),solar,BCRECL,private
-96,,,,137,,,,Pabna 64 MW Solar Power Plant,solar,Pabna Solar,private
-97,,,,255,,,,Cox's Bazar Wind Power Plant,wind,US-DK Green Energy,private
-98,,,,462,,,,Ashuganj 55 MW Power Plant (Precision),gas,Precision Energy,private
-99,,,,214,,,কাঞ্চন পূর্বাচল পাওয়ার জেনারেশন লিমিটেড,Kanchan Purbachal Power Plant,hfo,Kanchan Purbachal,private
-100,,,,,29,,,Madanganj 55 MW Power Plant (Summit),hfo,Summit Power,private
-101,,,,207,,,,Manikganj 55 MW Power Plant (Northern Power),hfo,Northern Power,private
-102,,,,58,,,,Nababganj 55 MW Power Plant (Southern Power),hfo,Southern Power,private
-103,,,,193,,,,Bhairab 54 MW Power Plant,hfo,Bhairab Power,private
-104,,,,82,,,,Faridpur 54 MW Power Plant,hfo,Faridpur Power,private
-105,,,,,28,,,Kamalaghat 54 MW Power Plant (Banco Energy),hfo,Banco Energy,private
-106,,,,489,,,,Shikalbaha 54 MW Power Plant (Jodiac),hfo,Jodiac Power,private
-107,,,,462,,,,Ashuganj 53 MW Power Plant (APSCL),gas,APSCL,government
-108,,,,29,,,,Baghabari 50 MW Peaking Power Plant,hfo,BPDB,government
-109,,,,185,,,,Gazipur 52 MW Power Plant (RPCL),hfo,RPCL,government
-110,,,,472,,,,Jangalia 52 MW Power Plant (Lakdhanavi),hfo,Lakdhanavi,private
-111,,,,410,,,,Natore 52 MW Power Plant (Rajlanka),hfo,Rajlanka Power,private
-112,,,,104,,,,Titas 52 MW Peaking Power Plant,hfo,BPDB,government
-113,,,,462,,,,Ashuganj 51 MW Power Plant (Midland),gas,Midland Power,private
-114,,,275,,,,,Katakhali 50 MW Power Plant,hfo,Katakhali Power,private
-115,,163,,,,,,Patenga 50 MW Power Plant (Baraka),hfo,Baraka Power,private
-116,,,28,,,,,Santahar 50 MW Power Plant,hfo,Santahar Power,private
-117,,,,9,,,,Sutiakhali 50 MW Solar Power Plant,solar,HDFC Sinpower,private
-118,,57,,,,,,Summit Power Ashulia,gas,Summit Power,private
-119,,,,206,,,,Manikganj 35 MW Solar Power Plant (Spectra),solar,Spectra Solar,private
-120,,123,,,,,,Summit Power Madhabdi,gas,Summit Power,private
-121,,,,433,,,,Lalmonirhat 30 MW Solar Power Plant (Intraco),solar,Intraco Solar,private
-122,,,,102,,,,Cumilla 25 MW Power Plant (Summit),gas,Summit Power,private
-123,,,,343,,,,Raozan 25 MW Power Plant (RPCL),hfo,RPCL,government
-124,,,,77,,,,Shahjahanullah Power Plant,gas,Shahjahanullah Power,private
-125,,,,371,,,,Tangail 22 MW Power Plant (PPGL),hfo,Tangail Palli Power,private
-126,,,,95,,,,Muktagacha 20 MW Solar Power Plant (Solartech),solar,Solartech,private
-127,,,,,2,,,Rangpur 20 MW Power Plant (BPDB),hsd,BPDB,government
-128,,,,34,,,,Saidpur 20 MW Power Plant (BPDB),hsd,BPDB,government
-129,,,,77,,,,Sylhet 20 MW GTPP (Kumargaon),gas,BPDB,government
-130,,,,259,,,,Teknaf Solar Power Plant (Solartech),solar,Solartech,private
-131,,,,421,,,,Moulvibazar 10 MW Solar Power Plant,solar,Moulvibazar Solar,private
-132,,,,312,,,,Tetulia Solar Power Plant (Sympa),solar,Sympa Solar,private
-133,,,,179,,,,Kaptai Solar Power Plant,solar,BPDB,government
-134,,,,418,,,,Sirajganj Solar Power Plant (NWPGCL),solar,NWPGCL,government
-135,,,,171,,,,Sarishabari Solar Power Plant,solar,Sarishabari Solar,private
-136,,,,,11,,,Barishal 1 MW Solar Power Plant (BPDB),solar,BPDB,government
+﻿id,union_id,thana_id,municipality_id,upazila_id,district_id,division_id,name_bn,name_en,owner_en,fuel_category_id,ownership_category_id
+1,,,,161,,,পটুয়াখালী তাপবিদ্যুৎ কেন্দ্র,Patuakhali Thermal Power Plant (RNPL),RNPL,408,417
+2,,,,161,,,পায়রা তাপ বিদ্যুৎ কেন্দ্র,Payra Thermal Power Plant,BCPCL,408,417
+3,,,,227,,,রামপাল তাপ বিদ্যুৎ প্রকল্প,Maitree Super Thermal Power Plant (Rampal),BIFPCL,408,417
+4,,,,42,,,,SS Power Plant (Banshkhali),SS Power,408,418
+5,,,,136,,,রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্র,Rooppur Nuclear Power Plant,NPCBL,409,419
+6,,,,257,,,মাতারবাড়ি তাপবিদ্যুৎ কেন্দ্র,Matarbari Thermal Power Plant,CPGCBL,408,419
+7,,,,213,,,,Meghnaghat 718 MW CCPP (JERA),JERA,410,418
+8,,,213,,,,,"Ghorasal Thermal Power Plant (Units 3, 4 & 5)",BPDB,410,419
+9,,,,213,,,,Unique Meghnaghat 584 MW CCPP,Unique Power,410,418
+10,,,,213,,,,Meghnaghat 583 MW CCPP (Summit),Summit Power,410,418
+11,,,,343,,,,Chattogram Thermal Power Plant (Raozan),BPDB,410,419
+12,,,,418,,,,Sirajganj 414 MW CCPP (Sembcorp),Sembcorp,410,418
+13,,,,457,,,,Haripur 412 MW CCPP,EGCB,410,419
+14,,,,145,,,,Bheramara 410 MW CCPP (NWPGCL),NWPGCL,410,419
+15,,,,462,,,আশুগঞ্জ তাপ বিদ্যুৎ কেন্দ্র,Ashuganj 400 MW CCPP East (APSCL),APSCL,410,419
+16,,,,288,,,,Bibiyana-III 400 MW CCPP,BPDB,410,419
+17,,,,288,,,,Bibiyana South 383 MW CCPP,BPDB,410,419
+18,,,213,,,,,Ghorasal 365 MW CCPP,BPDB,410,419
+19,,,,462,,,,Ashuganj 360 MW CCPP North (APSCL),APSCL,410,419
+20,,,,462,,,,Ashuganj 360 MW CCPP South (APSCL),APSCL,410,419
+21,,,,288,,,,Bibiyana-II 341 MW CCPP (Summit),Summit Power,410,418
+22,,,,,15,,,Khulna 330 MW CCPP (BPDB),BPDB,411,419
+23,,,,213,,,,Meghnaghat 335 MW CCPP (Summit),Summit Power,410,418
+24,,75,,,,,,Siddhirganj 335 MW CCPP (EGCB),EGCB,410,419
+25,,,,287,,,,Shahjibazar 330 MW CCPP,BPDB,410,419
+26,,,,486,,,,Barishal Electric 307 MW Coal Power Plant (Taltali),BEPCL,408,418
+27,,,,5,,,,Anwara 300 MW Power Plant (United),United Power,412,418
+28,,,,185,,,,Kodda Summit Power Plant Unit-2,Summit Power,412,418
+29,,,,88,,,বড়পুকুরিয়া তাপবিদ্যুৎ কেন্দ্র,Barapukuria Thermal Power Plant Unit-3,BPDB,408,419
+30,,,,88,,,,Barapukuria Thermal Power Plant (Units 1 & 2),BPDB,408,419
+31,,,,77,,,,Sylhet 225 MW CCPP (Kumargaon),BPDB,410,419
+32,,,,179,,,কাপ্তাই জলবিদ্যুৎ কেন্দ্র,Karnaphuli Hydro Power Plant (Kaptai),BPDB,413,419
+33,,,,,15,,,Khulna 225 MW Power Plant (NWPGCL),NWPGCL,411,419
+34,,,,489,,,,Shikalbaha 225 MW CCPP,BPDB,410,419
+35,,,,462,,,,Ashuganj 221 MW Power Plant (APSCL),APSCL,410,419
+36,,,,331,,,,Bhola Nutan Bidyut Power Plant,Nutan Bidyut,411,418
+37,,,,418,,,,Sirajganj Power Plant Unit-2 (NWPGCL),NWPGCL,410,419
+38,,,,418,,,,Sirajganj Power Plant Unit-3 (NWPGCL),NWPGCL,410,419
+39,,,,365,,,,RPCL Mymensingh Power Plant,RPCL,410,419
+40,,75,,,,,,Siddhirganj 210 MW GTPP (EGCB),EGCB,410,419
+41,,75,,,,,,Siddhirganj Thermal Power Plant,BPDB,410,419
+42,,,,418,,,,Sirajganj Power Plant Unit-1 (NWPGCL),NWPGCL,410,419
+43,,,,400,,,,Chandpur 200 MW Power Plant (Desh Energy),Desh Energy,412,418
+44,,,,365,,,,Mymensingh 200 MW Power Plant (United),United Power,412,418
+45,,,,429,,,,Teesta 200 MW Solar Power Plant,Teesta Solar,414,418
+46,,,,462,,,,Ashuganj 195 MW Power Plant (United),United Power,410,418
+47,,,,331,,,,Bhola 194 MW Power Plant (BPDB),BPDB,410,419
+48,,,,29,,,,Baghabari GTPP,BPDB,410,419
+49,,,,400,,,,Chandpur 163 MW Power Plant (BPDB),BPDB,410,419
+50,,,,2,,,,Kushiara Power Plant,Kushiara Power,410,418
+51,,,,47,,,,Mirsharai 163 MW Power Plant (BR-Powergen),BR-Powergen,412,419
+52,,,,207,,,,Manikganj 162 MW Power Plant (MPGL),MPGL,412,418
+53,,,,34,,,,Saidpur 150 MW Power Plant (BPDB),BPDB,415,419
+54,,,,188,,,,Sripur 160 MW Power Plant (BR-Powergen),BR-Powergen,412,419
+55,,,,462,,,,Ashuganj 150 MW Power Plant (Midland),Midland Power,412,418
+56,,,,161,,,,Patuakhali 150 MW Power Plant (United),United Power,412,418
+57,,,,489,,,,Shikalbaha 150 MW Peaking Power Plant,BPDB,410,419
+58,,,,185,,,,Kodda 149 MW Power Plant (BR-Powergen),BR-Powergen,412,419
+59,,,,185,,,,Kodda Summit Power Plant Unit-1,Summit Power,412,418
+60,,,,48,,,,Chattogram 116 MW Power Plant (Anlima),Anlima Energy,412,418
+61,,,,400,,,,Chandpur 115 MW Power Plant (Doreen),Doreen Power,412,418
+62,,,,168,,,,Jamalpur 115 MW Power Plant (United),United Power,412,418
+63,,,,438,,,,Thakurgaon 115 MW Power Plant (Energypac),Energypac Power,412,418
+64,,,,402,,,,Feni 114 MW Power Plant (Lakdhanavi),Lakdhanavi,412,418
+65,,,,468,,,,Bogura Confidence Power Plant Unit-1,Confidence Power,412,418
+66,,,,468,,,,Bogura Confidence Power Plant Unit-2,Confidence Power,412,418
+67,,,,118,,,,Chowmuhani 113 MW Power Plant,Chowmuhani Power,412,418
+68,,,,,2,,,Rangpur 113 MW Power Plant (Confidence),Confidence Power,412,418
+69,,,,114,,,,Barishal 110 MW Power Plant (Summit),Summit Power,412,418
+70,,,,489,,,,Karnaphuli Power Plant (110 MW),Karnaphuli Power,412,418
+71,,,,376,,,,Gopalganj 109 MW Peaking Power Plant,BPDB,412,419
+72,,,,48,,,,Chattogram 108 MW Power Plant (ECPV),ECPV,412,418
+73,,,213,,,,ঘোড়াশাল রিজেন্ট,Ghorashal Regent Power Plant,Regent Power,410,418
+74,,,,185,,,,Gazipur 105 MW Power Plant (RPCL),RPCL,412,419
+75,,,,225,,,,Madhumati 105 MW Power Plant (NWPGCL),NWPGCL,412,419
+76,,,,143,,,,Rupsha 105 MW Power Plant (Orion),Orion Power,412,418
+77,,,,489,,,,Shikalbaha 105 MW Power Plant (Baraka),Baraka Power,412,418
+78,,,,,23,,,Tongi 105 MW GTPP,BPDB,410,419
+79,,,,413,,,,Chapainawabganj 104 MW Power Plant,Chapainawabganj Power,412,418
+80,,,,2,,,,Fenchuganj Power Plant Phase-2,BPDB,410,419
+81,,,,213,,,,Meghnaghat 104 MW Power Plant (OPSL),OPSL,412,418
+82,,,,44,,,,Dohazari-Kaliaish 102 MW Power Plant,Dohazari Power,412,418
+83,2399,,,,,,,Gagnagar 102 MW Power Plant (Digital Power),Digital Power,412,418
+84,,,,489,,,,Juldah Power Plant Unit-2 (Acorn),Acorn Infrastructure,412,418
+85,,,,489,,,,Juldah Power Plant Unit-3 (Acorn),Acorn Infrastructure,412,418
+86,,,,226,,,,Mongla 100 MW Solar Power Plant (Orion),Orion Power,414,418
+87,,,,369,,,,Pabna 100 MW Solar Power Plant,Pabna Solar,414,418
+88,,,,287,,,,Shahjibazar 100 MW GT Power Plant,BPDB,410,419
+89,,,,45,,,,Hathazari 98 MW Power Plant,Hathazari Power,412,418
+90,,,,2,,,,Fenchuganj Power Plant Phase-1,BPDB,410,419
+91,,,,287,,,,Shahjibazar 86 MW Power Plant (NENP),NENP,410,418
+92,,,,264,,,,Sonagazi Solar Power Plant (EGCB),EGCB,414,419
+93,,,,134,,,,Bera 71 MW Power Plant,Bera Power,412,418
+94,,,,287,,,,Shahjibazar 70 MW GT Power Plant,BPDB,410,419
+95,,,,418,,,,Sirajganj 68 MW Solar Park (BCRECL),BCRECL,414,418
+96,,,,137,,,,Pabna 64 MW Solar Power Plant,Pabna Solar,414,418
+97,,,,255,,,,Cox's Bazar Wind Power Plant,US-DK Green Energy,416,418
+98,,,,462,,,,Ashuganj 55 MW Power Plant (Precision),Precision Energy,410,418
+99,,,,214,,,কাঞ্চন পূর্বাচল পাওয়ার জেনারেশন লিমিটেড,Kanchan Purbachal Power Plant,Kanchan Purbachal,412,418
+100,,,,,29,,,Madanganj 55 MW Power Plant (Summit),Summit Power,412,418
+101,,,,207,,,,Manikganj 55 MW Power Plant (Northern Power),Northern Power,412,418
+102,,,,58,,,,Nababganj 55 MW Power Plant (Southern Power),Southern Power,412,418
+103,,,,193,,,,Bhairab 54 MW Power Plant,Bhairab Power,412,418
+104,,,,82,,,,Faridpur 54 MW Power Plant,Faridpur Power,412,418
+105,,,,,28,,,Kamalaghat 54 MW Power Plant (Banco Energy),Banco Energy,412,418
+106,,,,489,,,,Shikalbaha 54 MW Power Plant (Jodiac),Jodiac Power,412,418
+107,,,,462,,,,Ashuganj 53 MW Power Plant (APSCL),APSCL,410,419
+108,,,,29,,,,Baghabari 50 MW Peaking Power Plant,BPDB,412,419
+109,,,,185,,,,Gazipur 52 MW Power Plant (RPCL),RPCL,412,419
+110,,,,472,,,,Jangalia 52 MW Power Plant (Lakdhanavi),Lakdhanavi,412,418
+111,,,,410,,,,Natore 52 MW Power Plant (Rajlanka),Rajlanka Power,412,418
+112,,,,104,,,,Titas 52 MW Peaking Power Plant,BPDB,412,419
+113,,,,462,,,,Ashuganj 51 MW Power Plant (Midland),Midland Power,410,418
+114,,,275,,,,,Katakhali 50 MW Power Plant,Katakhali Power,412,418
+115,,163,,,,,,Patenga 50 MW Power Plant (Baraka),Baraka Power,412,418
+116,,,28,,,,,Santahar 50 MW Power Plant,Santahar Power,412,418
+117,,,,9,,,,Sutiakhali 50 MW Solar Power Plant,HDFC Sinpower,414,418
+118,,57,,,,,,Summit Power Ashulia,Summit Power,410,418
+119,,,,206,,,,Manikganj 35 MW Solar Power Plant (Spectra),Spectra Solar,414,418
+120,,123,,,,,,Summit Power Madhabdi,Summit Power,410,418
+121,,,,433,,,,Lalmonirhat 30 MW Solar Power Plant (Intraco),Intraco Solar,414,418
+122,,,,102,,,,Cumilla 25 MW Power Plant (Summit),Summit Power,410,418
+123,,,,343,,,,Raozan 25 MW Power Plant (RPCL),RPCL,412,419
+124,,,,77,,,,Shahjahanullah Power Plant,Shahjahanullah Power,410,418
+125,,,,371,,,,Tangail 22 MW Power Plant (PPGL),Tangail Palli Power,412,418
+126,,,,95,,,,Muktagacha 20 MW Solar Power Plant (Solartech),Solartech,414,418
+127,,,,,2,,,Rangpur 20 MW Power Plant (BPDB),BPDB,415,419
+128,,,,34,,,,Saidpur 20 MW Power Plant (BPDB),BPDB,415,419
+129,,,,77,,,,Sylhet 20 MW GTPP (Kumargaon),BPDB,410,419
+130,,,,259,,,,Teknaf Solar Power Plant (Solartech),Solartech,414,418
+131,,,,421,,,,Moulvibazar 10 MW Solar Power Plant,Moulvibazar Solar,414,418
+132,,,,312,,,,Tetulia Solar Power Plant (Sympa),Sympa Solar,414,418
+133,,,,179,,,,Kaptai Solar Power Plant,BPDB,414,419
+134,,,,418,,,,Sirajganj Solar Power Plant (NWPGCL),NWPGCL,414,419
+135,,,,171,,,,Sarishabari Solar Power Plant,Sarishabari Solar,414,418
+136,,,,,11,,,Barishal 1 MW Solar Power Plant (BPDB),BPDB,414,419

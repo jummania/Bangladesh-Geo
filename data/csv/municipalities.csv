@@ -1,4 +1,4 @@
-﻿id,upazila_id,name_bn,name_en,formed_year,bbs_code,latitude,longitude,coordinate_precision
+﻿id,upazila_id,name_bn,name_en,formed_year,bbs_code,latitude,longitude,coordinate_precision_category_id
 1,229,বাগেরহাট পৌরসভা,Bagerhat Paurashava,,25,22.65677624,89.79175255,
 2,226,মোংলা পৌরসভা,Mongla Paurashava,,50,22.47684997,89.60670108,
 3,449,মোড়েলগঞ্জ পৌরসভা,Morelganj Paurashava,,75,22.45425645,89.86056931,
@@ -110,12 +110,12 @@
 111,190,কোটালীপাড়া পৌরসভা,Kotalipara Paurashava,,50,22.98780712,90.00367977,
 112,17,মুকসুদপুর পৌরসভা,Muksudpur Paurashava,,65,23.31411594,89.87389469,
 113,458,টুঙ্গিপাড়া পৌরসভা,Tungipara Paurashava,,75,22.89967006,89.89495705,
-114,284,আজমিরীগঞ্জ পৌরসভা,Ajmiriganj Paurashava,,12,24.5467,91.25,upazila_centroid
+114,284,আজমিরীগঞ্জ পৌরসভা,Ajmiriganj Paurashava,,12,24.5467,91.25,358
 115,285,চুনারুঘাট পৌরসভা,Chunarughat Paurashava,,16,24.19988335,91.51681152,
 116,491,হবিগঞ্জ পৌরসভা,Habiganj Paurashava,,20,24.38066908,91.41496703,
 117,287,মাধবপুর পৌরসভা,Madhabpur Paurashava,,40,24.10193283,91.29533939,
 118,288,নবীগঞ্জ পৌরসভা,Nabiganj Paurashava,,60,24.56728785,91.51573553,
-119,491,শায়েস্তাগঞ্জ পৌরসভা,Shayestaganj Paurashava,,80,24.2733,91.4464,upazila_centroid
+119,491,শায়েস্তাগঞ্জ পৌরসভা,Shayestaganj Paurashava,,80,24.2733,91.4464,358
 120,165,৫নং বকসীগঞ্জ পৌরসভা,Bakshiganj Paurashava,,11,25.18942236,89.86875177,
 121,166,৮নং দেওয়ানগঞ্জ পৌরসভা,Dewanganj Paurashava,,16,25.15958254,89.76021617,
 122,170,হাজরাবাড়ি পৌরসভা,Hazrabari Paurashava,,26,24.91932088,89.82347955,
@@ -134,12 +134,12 @@
 135,353,নোয়াপাড়া পৌরসভা,Noapara Paurashava,,83,23.02586994,89.39378389,
 136,442,,Jhalokathi Paurashava,,33,22.64297293,90.19550916,
 137,336,নলছিটি,Nalchhity Paurashava,1865,66,22.63644222,90.28649159,
-138,232,হরিণাকুন্ডু পৌরসভা,Harinakundu Paurashava,,12,23.64013082,89.08531659,municipality_area_mean_centroid
-139,392,ঝিনাইদহ পৌরসভা,Jhenaidah Paurashava,,16,23.51729389,89.15812974,municipality_area_mean_centroid
-140,233,কালিগঞ্জ পৌরসভা,Kaliganj Paurashava,,32,23.37241465,89.15715265,municipality_area_mean_centroid
-141,234,কোটচাঁদপুর পৌরসভা,Kotchandpur Paurashava,,50,23.44874739,88.99972763,municipality_area_mean_centroid
-142,235,মহেশপুর পৌরসভা,Maheshpur Paurashava,,66,23.31230269,88.8490757,municipality_area_mean_centroid
-143,236,শৈলকুপা পৌরসভা,Shailkupa Paurashava,,83,23.66412617,89.24506824,municipality_area_mean_centroid
+138,232,হরিণাকুন্ডু পৌরসভা,Harinakundu Paurashava,,12,23.64013082,89.08531659,359
+139,392,ঝিনাইদহ পৌরসভা,Jhenaidah Paurashava,,16,23.51729389,89.15812974,359
+140,233,কালিগঞ্জ পৌরসভা,Kaliganj Paurashava,,32,23.37241465,89.15715265,359
+141,234,কোটচাঁদপুর পৌরসভা,Kotchandpur Paurashava,,50,23.44874739,88.99972763,359
+142,235,মহেশপুর পৌরসভা,Maheshpur Paurashava,,66,23.31230269,88.8490757,359
+143,236,শৈলকুপা পৌরসভা,Shailkupa Paurashava,,83,23.66412617,89.24506824,359
 144,268,আক্কেলপুর পৌরসভা,Akkelpur Paurashava,,25,24.9658215,89.02794305,
 145,404,জয়পুরহাট পৌরসভা,Joypurhat Paurashava,,50,25.10124059,89.02693382,
 146,405,কালাই পৌরসভা,Kalai Paurashava,,60,25.06084917,89.1730662,

@@ -52,7 +52,7 @@
 51,,Andasora Beel,99.45,1
 52,,Andha Beel,10.48,1
 53,,Andol Beel,139.12,1
-54,,Andura Beel,17.0,1
+54,,Andura Beel,17,1
 55,,Angan Beel,30.58,1
 56,,Angar Beel,27.29,1
 57,,Angaria Beel,7.44,1
@@ -112,7 +112,7 @@
 111,,Baga Beel,10.14,1
 112,,Bagachapar Beel,3.39,1
 113,,Bagadara Beel,1.33,1
-114,,Bagadubi Beel,1.0,3
+114,,Bagadubi Beel,1,3
 115,,Bagadubi Beel,5.74,3
 116,,Bagahar Beel,13.36,1
 117,,Bagail Beel,12.19,3
@@ -298,7 +298,7 @@
 297,,Bara Ghagtia Beel,37.93,2
 298,বড়গোপ বিল,Bara Gop Beel,7.43,1
 299,,Bara Kasima Beel,5.97,1
-300,,Bara Kathalir Beel,31.0,1
+300,,Bara Kathalir Beel,31,1
 301,,Bara Khada Beel,5.66,1
 302,,Bara Nagar Beel,21.33,1
 303,,Bara Nainda Beel,56.76,6
@@ -319,7 +319,7 @@
 318,,Barachara Beel,4.45,2
 319,,Baradair Beel Beel,8.5,1
 320,,Baradal Beel,196.51,2
-321,,Baradala Beel,3.0,1
+321,,Baradala Beel,3,1
 322,,Baradalla Beel,6.78,1
 323,,Baradanga Beel,10.51,1
 324,,Baradhali Beel,4.58,1
@@ -605,7 +605,7 @@
 604,,ChaitaBeel,74.28,1
 605,,Chaitalia Beel,4.96,1
 606,চৈত্রকোল বিল,Chaitrakol Beel,71.59,1
-607,,Chaitta Beel,3.0,1
+607,,Chaitta Beel,3,1
 608,,Chaitykbali Beel,2.8,1
 609,,Chaiya Beel,27.87,2
 610,,Chak Sara Beel,18.57,1
@@ -687,8 +687,8 @@
 686,চরিয়া বিল,Charia Beel,3.86,1
 687,,Charla Beel,1.07,1
 688,,Charpo Baliar Beel,5.08,1
-689,,Charrali Beel,7.0,1
-690,,Charu Beel,6.0,1
+689,,Charrali Beel,7,1
+690,,Charu Beel,6,1
 691,,Charua Beel,13.41,1
 692,,Charua Beel,6.32,1
 693,,Charua Beel,13.4,2
@@ -763,7 +763,7 @@
 762,,Chhota Beel Nala,3.1,1
 763,,Chhota Bhara Beel,4.29,1
 764,,Chhota Boysha Beel,37.7,1
-765,,Chhota Bua Beel,1.0,1
+765,,Chhota Bua Beel,1,1
 766,,Chhota Harla Beel,1.28,1
 767,,Chhota Nagar Beel,7.33,1
 768,,Chhota Ruher Beel,4.37,1
@@ -961,10 +961,10 @@
 960,,Diga Beel,2.7,1
 961,,Diga Beel,0.63,1
 962,,Digali Beel,3.89,1
-963,,Digba Beel,6.0,1
+963,,Digba Beel,6,1
 964,,Digha Beel,2.66,1
 965,দিঘা বিল,Digha Beel,4.11,1
-966,,Digha Beel,1.0,1
+966,,Digha Beel,1,1
 967,,Digha Beel,0.35,1
 968,,Digha Beel,4.85,1
 969,,Digha Beel,25.74,5
@@ -975,7 +975,7 @@
 974,,Dighar Beel,7.49,1
 975,,Digher Beel,40.12,1
 976,,Dighi Beel,1.49,1
-977,,Dighiamuri Beel,14.0,1
+977,,Dighiamuri Beel,14,1
 978,,Digiaduar Beel,3.15,1
 979,,Digli Beel,11.17,1
 980,,Digni Beel,2.64,1
@@ -987,7 +987,7 @@
 986,,Dimarkuri Beel,5.25,1
 987,,Dirai Beel,122.91,1
 988,,Do Beel,19.3,1
-989,,Doba Beel,28.0,2
+989,,Doba Beel,28,2
 990,,Doba Beel,5.33,3
 991,,Doba Beel,19.93,1
 992,,Doba Beel,23.13,2
@@ -1044,7 +1044,7 @@
 1043,,Dulia Beel,16.21,1
 1044,ধুলিয়া বিল,Dulia Beel,5.91,1
 1045,,Duliaghat Beel,0.99,1
-1046,,Dulijhar Beel,26.0,1
+1046,,Dulijhar Beel,26,1
 1047,,Dulla Beel,5.2,1
 1048,,Dulla Beel,268.47,2
 1049,দুল্লী বিল,Dulli Beel,1.12,1
@@ -1131,7 +1131,7 @@
 1130,,Gap Beel,0.57,1
 1131,,Gara Beel,31.61,1
 1132,,Garali Beel,28.79,1
-1133,,Garanbaita Beel,3.0,1
+1133,,Garanbaita Beel,3,1
 1134,,Garar Garia Beel,10.36,1
 1135,,Garbhanga Beel,31.03,1
 1136,,Gardair Beel,2.42,2
@@ -1149,7 +1149,7 @@
 1148,,Gauradoar Beel,13.26,1
 1149,,Gayarra Beel,13.34,1
 1150,,Gaylar Beel,14.32,2
-1151,,Gazar Garia Beel,20.0,1
+1151,,Gazar Garia Beel,20,1
 1152,,Gazaria Bara Beel,25.03,1
 1153,গজারিয়া বিল,Gazaria Beel,8.29,2
 1154,গজারিয়া বিল,Gazaria Beel,0.6,1
@@ -1208,7 +1208,7 @@
 1207,,Gol Beel,12.47,2
 1208,,Gol Beel,68.69,1
 1209,,Gol Beel,5.75,3
-1210,,Gola Beel,27.0,1
+1210,,Gola Beel,27,1
 1211,,Gola Beel,4.77,1
 1212,,Golaghat Beel,60.63,1
 1213,,Golar Beel,17.54,1
@@ -1217,7 +1217,7 @@
 1216,,Golarmari Beel,2.71,1
 1217,,Goldwar Beel,2.89,1
 1218,,Gop Beel,3.05,2
-1219,গোপালহাটি বিল,Gopalhati Beel,2.0,1
+1219,গোপালহাটি বিল,Gopalhati Beel,2,1
 1220,গোপালপুর বিল,Gopalpur Beel,6.47,1
 1221,,Gopsona Beel,71.53,1
 1222,,Gora Beel,23.85,1
@@ -1322,7 +1322,7 @@
 1321,,Hautala Beel,2.12,1
 1322,,Hawa Beel,1.11,1
 1323,,Hawagulaiya Beel,25.29,1
-1324,,Hawar Beel,11.0,1
+1324,,Hawar Beel,11,1
 1325,,Hazardighi Beel,16.69,1
 1326,,Healir Beel,0.32,1
 1327,,Heda Beel,33.63,1
@@ -1339,7 +1339,7 @@
 1338,,Hilluar Beel,3.22,1
 1339,,Hina Beel,249.27,3
 1340,,Hindura Beel,0.57,1
-1341,,Hingitali Beel,6.0,1
+1341,,Hingitali Beel,6,1
 1342,,Hingkuri Beel,1.24,1
 1343,,Hingra Beel,3.29,2
 1344,,Hiralirgop Beel,1.45,2
@@ -1546,7 +1546,7 @@
 1545,,Kalar Beel,85.97,3
 1546,কলসদহ বিল,Kalasdaha Beel,7.97,1
 1547,,Kalashmar Beel,20.98,2
-1548,,Kalay Beel,90.0,2
+1548,,Kalay Beel,90,2
 1549,,Kalaydhar Beel,1.72,1
 1550,,Kalchatal Beel,0.66,1
 1551,,Kalda Beel,27.83,1
@@ -1562,7 +1562,7 @@
 1561,,Kaliara Hugle Beel,12.07,1
 1562,,Kalidaha Beel,14.78,1
 1563,,Kalidao Beel,9.22,1
-1564,কালিদাসপুর বিল,Kalidaspur Beel,58.0,1
+1564,কালিদাসপুর বিল,Kalidaspur Beel,58,1
 1565,,Kalidhaha Beel,0.39,1
 1566,কালিগ্রাম বিল,Kaligram Beel,210.58,2
 1567,,Kalkuri Beel,0.4,1
@@ -1573,7 +1573,7 @@
 1572,,Kalmari Beel,2.86,1
 1573,,Kalna Beel,2.67,1
 1574,,Kalon Beel,13.4,1
-1575,,Kaltia Beel,6.0,1
+1575,,Kaltia Beel,6,1
 1576,,Kalua Beel,3.57,1
 1577,,Kalua Beel,20.15,1
 1578,,Kalvardoha Beel,9.14,1
@@ -1727,7 +1727,7 @@
 1726,,Khalsir Beel,19.45,2
 1727,,Khamal Ballal Beel,0.23,1
 1728,,Khamar Beel,34.49,1
-1729,,Khan Kiajuri Beel,9.0,1
+1729,,Khan Kiajuri Beel,9,1
 1730,,Khaniergaon Beel,1.08,1
 1731,,Khanipuri Beel,0.84,1
 1732,,Khanthana Beel,19.06,1
@@ -1828,7 +1828,7 @@
 1827,,Kuniar Beel,17.81,2
 1828,,Kunidigha Beel,3.69,1
 1829,,Kunta Beel,12.54,1
-1830,,Kuoar Beel,1.0,1
+1830,,Kuoar Beel,1,1
 1831,,Kura Beel,0.07,1
 1832,,Kura Beel,6.93,1
 1833,,Kuralia Beel,109.75,1
@@ -1987,7 +1987,7 @@
 1986,,Marameshwar Beel,44.06,2
 1987,,Marar Beel,4.09,1
 1988,,Marawti Beel,2.65,1
-1989,,Marcha Beel,4.0,1
+1989,,Marcha Beel,4,1
 1990,,Marda Beel,6.38,1
 1991,,Margangni N,57.67,3
 1992,,Mariakhali Beel,2.38,2
@@ -1998,7 +1998,7 @@
 1997,,Markas Beel,123.23,1
 1998,,Marshi Beel,11.54,1
 1999,,Marua Beel,1.42,1
-2000,,Marulla Beel,6.0,1
+2000,,Marulla Beel,6,1
 2001,,Masala Beel,0.85,1
 2002,,Masatala Beel,1.94,1
 2003,,Masharghop Beel,1.78,1
@@ -2336,7 +2336,7 @@
 2335,,Phata Beel,6.68,1
 2336,,Phatakuri Beel,1.06,1
 2337,,Phatamedi Beel,14.82,1
-2338,,Phenara Beel,32.0,1
+2338,,Phenara Beel,32,1
 2339,,Phenkai Beel,4.15,2
 2340,,Pheora Beel,5.42,1
 2341,,Pheta Beel,48.12,1
@@ -2528,7 +2528,7 @@
 2527,,Salkomra Beel,25.81,1
 2528,,Salla Beel,23.85,2
 2529,,Sallar Beel,36.25,1
-2530,,Salmaca Beel,26.0,1
+2530,,Salmaca Beel,26,1
 2531,,Salmar Beel,5.46,2
 2532,,Salmara Beel,34.42,1
 2533,সলুয়া বিল,Salua Beel,0.26,1
@@ -2671,7 +2671,7 @@
 2670,,Sonaria Beel,7.84,1
 2671,,Sonarthal Beel,42.93,1
 2672,,Sonatala Bangar,67.53,1
-2673,,Sonauka Beel,5.0,1
+2673,,Sonauka Beel,5,1
 2674,,Sonawa Beel,5.38,1
 2675,,Sonir Beel,13.53,1
 2676,,Sosa Beel,16.01,1
@@ -2726,7 +2726,7 @@
 2725,,Tarakuri Beel,1.31,1
 2726,,Tarani Beel,0.46,1
 2727,তারদহ বিল,Tardaha Beel,8.74,1
-2728,,Tari Beel,13.0,1
+2728,,Tari Beel,13,1
 2729,,Taruba G,4.44,3
 2730,,Tatua Beel,44.1,3
 2731,,Taula Beel,1.69,1
@@ -2796,7 +2796,7 @@
 2795,,Ul Beel,41.21,1
 2796,,Ular Beel,14.77,1
 2797,,Ulauli Beel,88.28,1
-2798,,Ulia Beel,1.0,1
+2798,,Ulia Beel,1,1
 2799,,Ulir Beel,0.6,1
 2800,,Ulir Beel,88.54,1
 2801,,Ulu Beel,1.87,2

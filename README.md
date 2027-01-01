@@ -108,6 +108,7 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `bank_branches` | ব্যাংক শাখা | 11,533 |
 | `hatbazars` | হাটবাজার | 8,499 |
 | `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
+| `categories` | ক্যাটাগরি (label lookup) | 419 |
 
 Many-to-many relations: 31 junction tables (e.g. `tourist_place_districts`, `education_institution_districts`, `port_rivers`) in the same folders.
 
@@ -115,7 +116,7 @@ Many-to-many relations: 31 junction tables (e.g. `tourist_place_districts`, `edu
 |---|---|---|
 | JSON | [`data/json/`](data/json/) | Apps, websites, APIs |
 | CSV | [`data/csv/`](data/csv/) | Spreadsheets, analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (67 tables, PKs, parent indexes) |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (68 tables, PKs, parent indexes) |
 | API/website | [`api-server/`](api-server/) | Deployed API + UI source |
 
 ### Schema
@@ -124,7 +125,7 @@ Same table/field names in JSON, CSV and SQL. Main tables: `id`, `name_bn`, `name
 
 | Field | Present in | Meaning |
 |---|---|---|
-| `id` | all 67 tables | Primary key; stable, never reused |
+| `id` | all 68 tables | Primary key; stable, never reused |
 | `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Smallest evidenced parent; unused alternatives `null` |
 | `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | Parent river; postcode |
 | `name_bn`, `name_en` | all 36 main tables | Bengali / English name; may be `null` |

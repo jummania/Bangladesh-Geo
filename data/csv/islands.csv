@@ -1,109 +1,109 @@
-﻿id,name_bn,name_en,area_ha,status
-1,দুবলার চর,Dubla Island,7351.0,existing
-2,,Alor Kol,100.0,existing
-3,,Maher Ali,23.0,existing
-4,,Majer Kella,32.0,existing
-5,,Office Kella,9.0,existing
-6,,Dimer Char,295.0,existing
-7,,Pakkhir Char,428.0,existing
-8,ভাসানচর,Bhasan Char,5000.0,existing
-10,সন্দ্বীপ,Sandwip,23947.0,existing
-11,,Char Amanullah,206.0,existing
-12,,Huridrakhali,,existing
-13,হারামিয়া,Haramia,,existing
-14,মগধরা,Magdhara,,existing
-15,রহমতপুর,Rahmatpur,,existing
-16,সারিকাইত,Sarikait,,existing
-17,উড়িরচর,Urir Char,10527.0,existing
-18,,Char Badu,,existing
-19,,Char Pir Bakshi,,existing
-20,কুতুবদিয়া দ্বীপ,Kutubdia,,existing
-21,মহেশখালী দ্বীপ,Moheshkhali,16075.0,existing
-22,সেন্ট মার্টিন দ্বীপ,Saint Martin,,existing
-23,পুটনির দ্বীপ,Putney Island,315.0,existing
-24,,Balur Char,,existing
-25,ভোলা দ্বীপ,Bhola,144062.0,existing
-26,চর আইচা,Char Aicha,338.2,existing
-27,,Char Chakrimara,,existing
-28,,Char Darbesh,,existing
-29,চর ঢাল,Char Dhal,500.0,existing
-30,,Char Kabir,,existing
-31,কুকরি-মুকরি,Char Kukri Mukri,2536.0,existing
-32,,Char Mamun,,existing
-33,,Char Moazzem,,existing
-34,চর মতাহার,Char Motahar,1800.0,existing
-35,,Char Neamatpur,,existing
-36,চর নিজাম,Char Nizam,357.0,existing
-37,,Char Patila,1143.0,existing
-38,,Char Tufania,75.0,existing
-39,,Char Uril,,existing
-40,চর জহির উদ্দিন,Char Zahiruddin,3840.0,existing
-41,মনপুরা দ্বীপ,Manpura,37319.0,existing
-42,,Char Changa,269.0,existing
-43,,Char Goala,,existing
-44,,Gangalia,,existing
-45,হাজীর হাট,Hazir Hat,5143.0,existing
-46,,Sakuchia,1800.0,existing
-47,,Puber Char,,existing
-48,,Char Bhusan Bhanga,,existing
-49,,Ramdaspur,730.77,existing
-50,,Sonar Char,945.0,existing
-51,,Totar Char,,existing
-52,,Badner Char,504.0,existing
-53,,Bakshi Majhir Char,,existing
-55,চর নুরুল ইসলাম,Char Nurul Islam,,existing
-56,চর পিয়া,Char Piya,,existing
-57,,Char Romani Mohan,5814.0,existing
-58,,Char Parvez,,existing
-59,,Damar Char,,existing
-60,,Ghosair Char,,existing
-61,হাতিয়া দ্বীপ,Hatia,37069.0,existing
-62,বুড়িরচর চর,Burir Char,869.0,existing
-63,চর ঈশ্বর,Char Iswar,,existing
-64,চর জাহাজমারা,Char Jahajmara,,existing
-65,চর কিং,Char King,5510.0,existing
-66,হরণী,Harni,,existing
-67,,Nilchira,,existing
-68,সোনাদিয়া,Sonadia,,existing
-69,,South Hatia,2700.0,existing
-70,,Suk Char,,existing
-71,জাহাজির চর,Jahajjir Char,18100.0,existing
-72,চর ক্লার্ক,Char Clark,,existing
-73,,Moulovir Char,,existing
-74,,Dhal Char,500.0,existing
-75,নিঝুম দ্বীপ,Nijhum Dwip,,existing
-76,,Char Muktaria,,existing
-77,,Shahebnir Char,,existing
-78,,Char Burham,,existing
-79,,Char Hare,,existing
-80,চর কচুয়া,Char Kachua,2897.0,existing
-81,,Jaliar Char,,existing
-82,চর কাশেম,Char Kasem,727.0,existing
-83,চর মোন্তাজ,Char Montaz,6570.0,existing
-84,চর বেস্টিন,Char Bastin,313.0,existing
-85,,Char Rustam,,existing
-86,,Char Taposhi,,existing
-87,,Char Yunus,,existing
-88,,Chhota Baisdia,6786.0,existing
-89,,Char Bangla/Halder,536.0,existing
-90,চর হালিম,Char Halim,814.0,existing
-91,রাঙ্গাবালী,Rangabali,10868.0,existing
-92,,Taktabunia,2129.0,existing
-93,,Rupar Char,,existing
-94,,Shibar Char,1337.0,existing
-95,চর বিশ্বাস,Char Biswas,1908.0,existing
-96,চর কাজল,Char Kazal,,existing
-97,,Char Monohar,,existing
-98,চর নজির,Char Nazir,676.0,existing
-99,,Char Nilkamal,,existing
-100,,North Char,,existing
-101,,Sonar Char,,existing
-102,,Under Char,,existing
-103,ছেঁড়া দ্বীপ,Chhera Dwip,,existing
-104,জালিয়ার দ্বীপ,Jaliar Dwip,,existing
-105,মাতারবাড়ী দ্বীপ,Matarbari Island,,existing
-106,শাহপরীর দ্বীপ,Shah Porir Dwip,,existing
-107,বিহঙ্গ দ্বীপ,Bihanga Dwip,,existing
-108,ডাল চর,Dal Char,,existing
-109,চর বাকলিয়া,Char Baklia,42.5,existing
-110,পূর্বাশা দ্বীপ,Purbasha Dwip (South Talpatti),800,vanished
+﻿id,name_bn,name_en,area_ha,status_category_id
+1,দুবলার চর,Dubla Island,7351,374
+2,,Alor Kol,100,374
+3,,Maher Ali,23,374
+4,,Majer Kella,32,374
+5,,Office Kella,9,374
+6,,Dimer Char,295,374
+7,,Pakkhir Char,428,374
+8,ভাসানচর,Bhasan Char,5000,374
+10,সন্দ্বীপ,Sandwip,23947,374
+11,,Char Amanullah,206,374
+12,,Huridrakhali,,374
+13,হারামিয়া,Haramia,,374
+14,মগধরা,Magdhara,,374
+15,রহমতপুর,Rahmatpur,,374
+16,সারিকাইত,Sarikait,,374
+17,উড়িরচর,Urir Char,10527,374
+18,,Char Badu,,374
+19,,Char Pir Bakshi,,374
+20,কুতুবদিয়া দ্বীপ,Kutubdia,,374
+21,মহেশখালী দ্বীপ,Moheshkhali,16075,374
+22,সেন্ট মার্টিন দ্বীপ,Saint Martin,,374
+23,পুটনির দ্বীপ,Putney Island,315,374
+24,,Balur Char,,374
+25,ভোলা দ্বীপ,Bhola,144062,374
+26,চর আইচা,Char Aicha,338.2,374
+27,,Char Chakrimara,,374
+28,,Char Darbesh,,374
+29,চর ঢাল,Char Dhal,500,374
+30,,Char Kabir,,374
+31,কুকরি-মুকরি,Char Kukri Mukri,2536,374
+32,,Char Mamun,,374
+33,,Char Moazzem,,374
+34,চর মতাহার,Char Motahar,1800,374
+35,,Char Neamatpur,,374
+36,চর নিজাম,Char Nizam,357,374
+37,,Char Patila,1143,374
+38,,Char Tufania,75,374
+39,,Char Uril,,374
+40,চর জহির উদ্দিন,Char Zahiruddin,3840,374
+41,মনপুরা দ্বীপ,Manpura,37319,374
+42,,Char Changa,269,374
+43,,Char Goala,,374
+44,,Gangalia,,374
+45,হাজীর হাট,Hazir Hat,5143,374
+46,,Sakuchia,1800,374
+47,,Puber Char,,374
+48,,Char Bhusan Bhanga,,374
+49,,Ramdaspur,730.77,374
+50,,Sonar Char,945,374
+51,,Totar Char,,374
+52,,Badner Char,504,374
+53,,Bakshi Majhir Char,,374
+55,চর নুরুল ইসলাম,Char Nurul Islam,,374
+56,চর পিয়া,Char Piya,,374
+57,,Char Romani Mohan,5814,374
+58,,Char Parvez,,374
+59,,Damar Char,,374
+60,,Ghosair Char,,374
+61,হাতিয়া দ্বীপ,Hatia,37069,374
+62,বুড়িরচর চর,Burir Char,869,374
+63,চর ঈশ্বর,Char Iswar,,374
+64,চর জাহাজমারা,Char Jahajmara,,374
+65,চর কিং,Char King,5510,374
+66,হরণী,Harni,,374
+67,,Nilchira,,374
+68,সোনাদিয়া,Sonadia,,374
+69,,South Hatia,2700,374
+70,,Suk Char,,374
+71,জাহাজির চর,Jahajjir Char,18100,374
+72,চর ক্লার্ক,Char Clark,,374
+73,,Moulovir Char,,374
+74,,Dhal Char,500,374
+75,নিঝুম দ্বীপ,Nijhum Dwip,,374
+76,,Char Muktaria,,374
+77,,Shahebnir Char,,374
+78,,Char Burham,,374
+79,,Char Hare,,374
+80,চর কচুয়া,Char Kachua,2897,374
+81,,Jaliar Char,,374
+82,চর কাশেম,Char Kasem,727,374
+83,চর মোন্তাজ,Char Montaz,6570,374
+84,চর বেস্টিন,Char Bastin,313,374
+85,,Char Rustam,,374
+86,,Char Taposhi,,374
+87,,Char Yunus,,374
+88,,Chhota Baisdia,6786,374
+89,,Char Bangla/Halder,536,374
+90,চর হালিম,Char Halim,814,374
+91,রাঙ্গাবালী,Rangabali,10868,374
+92,,Taktabunia,2129,374
+93,,Rupar Char,,374
+94,,Shibar Char,1337,374
+95,চর বিশ্বাস,Char Biswas,1908,374
+96,চর কাজল,Char Kazal,,374
+97,,Char Monohar,,374
+98,চর নজির,Char Nazir,676,374
+99,,Char Nilkamal,,374
+100,,North Char,,374
+101,,Sonar Char,,374
+102,,Under Char,,374
+103,ছেঁড়া দ্বীপ,Chhera Dwip,,374
+104,জালিয়ার দ্বীপ,Jaliar Dwip,,374
+105,মাতারবাড়ী দ্বীপ,Matarbari Island,,374
+106,শাহপরীর দ্বীপ,Shah Porir Dwip,,374
+107,বিহঙ্গ দ্বীপ,Bihanga Dwip,,374
+108,ডাল চর,Dal Char,,374
+109,চর বাকলিয়া,Char Baklia,42.5,374
+110,পূর্বাশা দ্বীপ,Purbasha Dwip (South Talpatti),800,375

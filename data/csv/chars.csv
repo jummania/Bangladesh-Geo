@@ -1,82 +1,82 @@
-﻿id,name_bn,name_en,area_ha,type
-2,,Kachubariar Char,87.0,detached_char
-3,,Char Gopalpur and Jangalia,6931.0,detached_char
-4,,Darichar Khajuria,1898.0,detached_char
-5,ধুলখোলা,Dhulkhola,3030.0,detached_char
-6,সায়েস্তাবাদ,Shayestabad,2770.0,detached_char
-7,,Char Monai,4162.0,detached_char
-8,চর ভৈরবী,Char Bhairabi,,detached_char
-9,চর নীলকমল,Char Nilkamal,4272.0,detached_char
-10,,Rishkatwali,,detached_char
-11,,Ishan Bala,,detached_char
-12,চর কোরালিয়া,Char Koralia,734.0,detached_char
-13,,Char Abdullah,4029.0,detached_char
-14,চর গজারিয়া,Char Gajaria,933.0,detached_char
-15,,Taillar Char,,detached_char
-16,,Majher Char,303.0,detached_char
-17,চর কাচিকাঁটা,Char Kachikata,1063.97,detached_char
-18,আলিমাবাদ,Alimabad,4886.0,attached_char
-19,,Andharmanika,1898.0,attached_char
-21,গোবিন্দপুর,Gobindapur,4284.0,attached_char
-22,হরিনাথপুর,Harinathpur,11218.0,attached_char
-23,হিজলা গৌরাব্দি,Hizla Gurabdi,11218.0,attached_char
-24,,Bholar Char,300.0,attached_char
-25,,Boro Ambaria,,attached_char
-26,,Choto Ambaria,0.6,attached_char
-27,,Kotkar Khot,,attached_char
-28,,Kobor Khali,4.0,attached_char
-29,,Kokilmoni,,attached_char
-30,,Mujib Nagar Char (Bashtali),600.0,attached_char
-31,,Narikel Baria,4.0,attached_char
-32,,Passur Nadir Char,300.0,attached_char
-33,,Selar Char,11.0,attached_char
-34,,Bhanga,269.0,attached_char
-35,চর নীলকমল,Char Nilkamal,1143,attached_char
-36,,Char Velumia,338.2,attached_char
-37,গজারিয়া,Gazaria,52.0,attached_char
-38,গাজীপুর,Gazipur,448.58,attached_char
-39,হাইম চর,Haim Char,17456.0,attached_char
-40,,Hanar Char,,attached_char
-41,,Ibrahimpur,2165.0,attached_char
-42,রাজরাজেশ্বর,Rajrajeshwar,3951.0,attached_char
-43,সাখুয়া,Sakhua,2165.0,attached_char
-44,,Banskhali,32307.0,attached_char
-45,চকরিয়া,Chakaria,57526.0,attached_char
-46,সোনাদিয়া দ্বীপ,Sonadia,,attached_char
-47,,Ukhia,17468.0,attached_char
-48,মুহুরীর চর,Muhurir Char,23518.0,attached_char
-49,,Bagalir Char,17.0,attached_char
-50,,Bhadra Nadir Char,2400.0,attached_char
-51,,Chunkuri,81.0,attached_char
-52,,Chunkuri Char,81.0,attached_char
-53,,Dacope Nadir Char,5.0,attached_char
-54,দক্ষিণ বাণীশান্তা চর,Dakhin Banishanta Char,41.0,attached_char
-55,,Dashalia,40.0,attached_char
-56,,Haliabaranpara,300.0,attached_char
-57,,Koyra Nadir Char,15.0,attached_char
-58,,Kuchanadir Char,2000.0,attached_char
-59,,Tildanga Jaliakhali Char,200.0,attached_char
-60,চর আলেকজান্ডার,Char Alexander,3326.0,attached_char
-61,চর আলগী,Char Algi,3326.0,attached_char
-62,,Char Falkon,3326.0,attached_char
-63,চর গাজী,Char Gazi,5159.0,attached_char
-64,চর কালকিনি,Char Kalkini,2822.0,attached_char
-65,,Jaliar Char,951.0,attached_char
-66,,Patar Char,,attached_char
-67,,Char Baggardona – II,20.83,attached_char
-68,,Char Batirtek,1785.0,attached_char
-69,,Char Bouya,5510.0,attached_char
-70,,Char Gangchil-Torabali,874.0,attached_char
-71,চর মজিদ,Char Majid,1028.0,attached_char
-72,,Char Mora Dona,1982.0,attached_char
-73,,Muhuri Accreted Area,2000.0,attached_char
-74,,Bara Baisdia,13360.0,attached_char
-75,চালিতাবুনিয়া,Chalita Bunia,1325.0,attached_char
-76,চর গঙ্গা,Char Ganga,1802.0,attached_char
-77,কলাপাড়া,Kalapara,48347.0,attached_char
-78,,"Char lakhakathi, Soyna Raghunathpur, Nileti Bijoynagar",,attached_char
-79,চাকলা,Chakla,30.0,attached_char
-80,,Chuna Nadir Char,2.0,attached_char
-81,,Char Jalapur,702.0,attached_char
-82,চর কুমারিয়া,Char Kumaria,3212.0,attached_char
-83,,Char Tarabunia,2129.0,attached_char
+﻿id,name_bn,name_en,area_ha,type_category_id
+2,,Kachubariar Char,87,372
+3,,Char Gopalpur and Jangalia,6931,372
+4,,Darichar Khajuria,1898,372
+5,ধুলখোলা,Dhulkhola,3030,372
+6,সায়েস্তাবাদ,Shayestabad,2770,372
+7,,Char Monai,4162,372
+8,চর ভৈরবী,Char Bhairabi,,372
+9,চর নীলকমল,Char Nilkamal,4272,372
+10,,Rishkatwali,,372
+11,,Ishan Bala,,372
+12,চর কোরালিয়া,Char Koralia,734,372
+13,,Char Abdullah,4029,372
+14,চর গজারিয়া,Char Gajaria,933,372
+15,,Taillar Char,,372
+16,,Majher Char,303,372
+17,চর কাচিকাঁটা,Char Kachikata,1063.97,372
+18,আলিমাবাদ,Alimabad,4886,373
+19,,Andharmanika,1898,373
+21,গোবিন্দপুর,Gobindapur,4284,373
+22,হরিনাথপুর,Harinathpur,11218,373
+23,হিজলা গৌরাব্দি,Hizla Gurabdi,11218,373
+24,,Bholar Char,300,373
+25,,Boro Ambaria,,373
+26,,Choto Ambaria,0.6,373
+27,,Kotkar Khot,,373
+28,,Kobor Khali,4,373
+29,,Kokilmoni,,373
+30,,Mujib Nagar Char (Bashtali),600,373
+31,,Narikel Baria,4,373
+32,,Passur Nadir Char,300,373
+33,,Selar Char,11,373
+34,,Bhanga,269,373
+35,চর নীলকমল,Char Nilkamal,1143,373
+36,,Char Velumia,338.2,373
+37,গজারিয়া,Gazaria,52,373
+38,গাজীপুর,Gazipur,448.58,373
+39,হাইম চর,Haim Char,17456,373
+40,,Hanar Char,,373
+41,,Ibrahimpur,2165,373
+42,রাজরাজেশ্বর,Rajrajeshwar,3951,373
+43,সাখুয়া,Sakhua,2165,373
+44,,Banskhali,32307,373
+45,চকরিয়া,Chakaria,57526,373
+46,সোনাদিয়া দ্বীপ,Sonadia,,373
+47,,Ukhia,17468,373
+48,মুহুরীর চর,Muhurir Char,23518,373
+49,,Bagalir Char,17,373
+50,,Bhadra Nadir Char,2400,373
+51,,Chunkuri,81,373
+52,,Chunkuri Char,81,373
+53,,Dacope Nadir Char,5,373
+54,দক্ষিণ বাণীশান্তা চর,Dakhin Banishanta Char,41,373
+55,,Dashalia,40,373
+56,,Haliabaranpara,300,373
+57,,Koyra Nadir Char,15,373
+58,,Kuchanadir Char,2000,373
+59,,Tildanga Jaliakhali Char,200,373
+60,চর আলেকজান্ডার,Char Alexander,3326,373
+61,চর আলগী,Char Algi,3326,373
+62,,Char Falkon,3326,373
+63,চর গাজী,Char Gazi,5159,373
+64,চর কালকিনি,Char Kalkini,2822,373
+65,,Jaliar Char,951,373
+66,,Patar Char,,373
+67,,Char Baggardona – II,20.83,373
+68,,Char Batirtek,1785,373
+69,,Char Bouya,5510,373
+70,,Char Gangchil-Torabali,874,373
+71,চর মজিদ,Char Majid,1028,373
+72,,Char Mora Dona,1982,373
+73,,Muhuri Accreted Area,2000,373
+74,,Bara Baisdia,13360,373
+75,চালিতাবুনিয়া,Chalita Bunia,1325,373
+76,চর গঙ্গা,Char Ganga,1802,373
+77,কলাপাড়া,Kalapara,48347,373
+78,,"Char lakhakathi, Soyna Raghunathpur, Nileti Bijoynagar",,373
+79,চাকলা,Chakla,30,373
+80,,Chuna Nadir Char,2,373
+81,,Char Jalapur,702,373
+82,চর কুমারিয়া,Char Kumaria,3212,373
+83,,Char Tarabunia,2129,373

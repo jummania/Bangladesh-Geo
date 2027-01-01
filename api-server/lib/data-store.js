@@ -48,6 +48,37 @@ function schema(table) {
   }
   return cols;
 }
+// Categories lookup (2027-01-01): repeated labels stored once in
+// categories; rows carry <field>_category_id only. Hydrate the old
+// label fields back here so API/UI/filter/search are unchanged.
+let catCache=null;
+function categories(){
+  if(catCache)return catCache;
+  catCache={byId:new Map(),byScopeField:new Map()};
+  try{
+    for(const c of open().prepare('SELECT * FROM categories').all()){
+      catCache.byId.set(c.id,c);
+      const k=c.scope+'\0'+c.field;
+      if(!catCache.byScopeField.has(k))catCache.byScopeField.set(k,[]);
+      catCache.byScopeField.get(k).push(c);
+    }
+  }catch{/* DB before categories */}
+  return catCache;
+}
+const PAIRED={'health_facilities.type':c=>({type:c.name_en,type_bn:c.name_bn}),
+ 'bank_branches.bank':c=>({bank_en:c.name_en,bank_code:c.code}),
+ 'city_areas.thana':c=>({thana_bn:c.name_bn,thana_en:c.name_en})};
+function hydrateCategories(table,out){
+  const cats=categories();
+  for(const k of Object.keys(out)){
+    if(!k.endsWith('_category_id'))continue;
+    const field=k.slice(0,-12), c=cats.byId.get(out[k]);
+    const paired=PAIRED[table+'.'+field];
+    if(paired)Object.assign(out,c?paired(c):{});
+    else out[field]=c?c.slug:null;
+    if(paired&&!c)for(const f of Object.keys(paired({})))out[f]=null;
+  }
+}
 function convert(table, raw) {
   const out = {};
   for (const c of schema(table)) {
@@ -59,10 +90,11 @@ function convert(table, raw) {
     }
     out[c.name] = v === undefined ? null : v;
   }
+  if(table!=='categories')hydrateCategories(table,out);
   return out;
 }
 
-const META_TABLES = new Set(['totals', 'aggregates', 'related_counts']);
+const META_TABLES = new Set(['totals', 'aggregates']);
 function loadMetaObject(name) {
   if (name === 'totals') {
     const out = {};
@@ -80,13 +112,7 @@ function loadMetaObject(name) {
       sums[r.table_name + ':' + r.row_id] = JSON.parse(r.value_json);
     return { v: 1, pop, sums };
   }
-  const counts = {};
-  for (const r of stmt('SELECT * FROM _related_counts').all()) {
-    const byParent = counts[r.field] || (counts[r.field] = {});
-    const byTable = byParent[r.parent_id] || (byParent[r.parent_id] = {});
-    byTable[r.table_name] = r.row_count;
-  }
-  return { v: 1, counts };
+  return null;
 }
 
 function load(name, hydrate) {
@@ -207,22 +233,17 @@ function aggregateSums(table, id) {
     .get(table, Number(id));
   return r ? JSON.parse(r.value_json) : null;
 }
-function relatedCounts(field, parentId) {
-  const rows = stmt('SELECT table_name,row_count FROM _related_counts WHERE field=? AND parent_id=?')
-    .all(field, Number(parentId));
-  const out = {};
-  for (const r of rows) out[r.table_name] = r.row_count;
-  return out;
-}
-function relatedFirst(field, parentId, table) {
-  const r = stmt('SELECT ids_json FROM _related_first WHERE field=? AND parent_id=? AND table_name=?')
-    .get(field, Number(parentId), table);
-  return r ? JSON.parse(r.ids_json) : null;
-}
 function sortOrderIds(kind, table, field, direction) {
-  const r = stmt('SELECT ids_json FROM _sort_orders WHERE kind=? AND table_name=? AND field=? AND direction=?')
-    .get(kind, table, field, direction);
-  return r ? JSON.parse(r.ids_json) : null;
+  // One stored copy: asc only, shared by page and API (smart fix
+  // 2027-01-01). Desc is the non-null segment reversed; missing
+  // names stay last in both directions (null_count stored).
+  const r = stmt('SELECT ids_json,null_count FROM _sort_orders WHERE table_name=? AND field=?')
+    .get(table, field);
+  if (!r) return null;
+  const ids = JSON.parse(r.ids_json);
+  if (direction !== 'desc') return ids;
+  const cut = ids.length - (r.null_count || 0);
+  return ids.slice(0, cut).reverse().concat(ids.slice(cut));
 }
 function analysisPage() {
   const r = stmt("SELECT value FROM _geo_meta WHERE key='analysis_page'").get();
@@ -250,6 +271,8 @@ function lightRows(name, cols, hydrate) {
     .map(raw => {
       const o = {};
       for (const c of cols) o[c] = raw[c] === undefined ? null : raw[c];
+      for (const c of schema(name)) if(c.name.endsWith('_category_id'))o[c.name]=raw[c.name]??null;
+      hydrateCategories(name,o);
       return o;
     });
   if (hydrate && rows.length) hydrate(name, rows);
@@ -260,7 +283,7 @@ function lightRows(name, cols, hydrate) {
 // generic-table candidates.
 function lightRowsByIds(name, ids, cols, hydrate) {
   const stored = new Set(schema(name).map(c => c.name));
-  const use = [...new Set(['id', ...cols])].filter(c => stored.has(c));
+  const use = [...new Set(['id', ...cols, ...schema(name).map(c=>c.name).filter(c=>c.endsWith('_category_id'))])].filter(c => stored.has(c));
   const want = [...new Set(ids.map(Number).filter(Number.isFinite))];
   const rows = [];
   for (let i = 0; i < want.length; i += 500) {
@@ -271,6 +294,8 @@ function lightRowsByIds(name, ids, cols, hydrate) {
     for (const raw of got) {
       const o = {};
       for (const c of cols) o[c] = raw[c] === undefined ? null : raw[c];
+      for (const c of use) if(c.endsWith('_category_id'))o[c]=raw[c]??null;
+      hydrateCategories(name,o);
       o.id = raw.id;
       rows.push(o);
     }
@@ -481,9 +506,44 @@ function sortedIdsPage(table, name, field, direction, offset, limit) {
 }
 
 // Direct stored-field equality with JS String(value) semantics.
+function categoryIdsFor(name, field, value){
+  // Old filter value (slug or label or code) -> category ids.
+  const cats=categories(), out=[];
+  for(const [k,list] of cats.byScopeField){
+    const [scope,f]=k.split('\0'); if(scope!==name)continue;
+    const paired=PAIRED[scope+'.'+f];
+    const fields=paired?Object.keys(paired({})):[f];
+    if(!fields.includes(field))continue;
+    for(const c of list)
+      if([c.slug,c.name_bn,c.name_en,c.code].some(v=>v!=null&&String(v)===value))
+        out.push([f+'_category_id',c.id]);
+  }
+  return out;
+}
 function idsWhereStored(name, field, value) {
   const stored = new Map(schema(name).map(c => [c.name, c.type]));
-  if (!stored.has(field)) return null;
+  if (!stored.has(field)) {
+    const pairs=categoryIdsFor(name,field,value);
+    if(!pairs.length){
+      // Field is a category field but value unknown / null filter.
+      const isCat=[...categories().byScopeField.keys()].some(k=>{
+        const [scope,f]=k.split('\0'); if(scope!==name)return false;
+        const paired=PAIRED[scope+'.'+f];
+        return (paired?Object.keys(paired({})):[f]).includes(field);});
+      if(!isCat)return null;
+      if(value==='null'){
+        const idField=[...categories().byScopeField.keys()]
+          .map(k=>k.split('\0')).find(([scope,f])=>scope===name&&
+            ((PAIRED[scope+'.'+f]?Object.keys(PAIRED[scope+'.'+f]({})):[f]).includes(field)))[1]+'_category_id';
+        return new Set(stmt(`SELECT id FROM ${q(name)} WHERE ${q(idField)} IS NULL`).all().map(r=>r.id));
+      }
+      return new Set();
+    }
+    const out=new Set();
+    for(const [idField,cid] of pairs)
+      for(const r of stmt(`SELECT id FROM ${q(name)} WHERE ${q(idField)}=?`).all(cid))out.add(r.id);
+    return out;
+  }
   const type = stored.get(field);
   let rows;
   if (value === 'null') rows = stmt(`SELECT id FROM ${q(name)} WHERE ${q(field)} IS NULL`).all();
@@ -549,10 +609,40 @@ function searchIds(name, cols, term, ft, foldFn) {
   const rows = hasFold
     ? open().prepare(sql).all(...exactArgs, name, ft)
     : open().prepare(sql).all(...args);
-  return new Set(rows.map(r => r.id));
+  const out=new Set(rows.map(r => r.id));
+  // Category label match by id (labels are not copied into the
+  // haystack): exact slug/label/code, plus short aliases.
+  const ALIAS={government:['সরকারি','government','govt'],nationalized:['জাতীয়করণকৃত','nationalized'],
+    experimental:['পরীক্ষণ','experimental'],university:['বিশ্ববিদ্যালয়','university','universities'],
+    primary_school:['প্রাথমিক বিদ্যালয়','সরকারি প্রাথমিক বিদ্যালয়','primary school','government primary school'],
+    medical_college:['মেডিকেল কলেজ','medical college','medical colleges'],
+    hill:['পাহাড়','hill','hills'],waterfall:['ঝরনা','waterfall','waterfalls'],
+    public:['সরকারি','public'],private:['বেসরকারি','private']};
+  for(const [k,list] of categories().byScopeField){
+    const [scope,f]=k.split('\0'); if(scope!==name)continue;
+    for(const c of list){
+      const labels=[c.slug,c.name_bn,c.name_en,c.code,
+        String(c.slug).replace(/_/g,' '),...(ALIAS[c.slug]||[])]
+        .filter(v=>v!=null).map(v=>String(v).toLowerCase());
+      if(labels.includes(term)||(ft&&foldFn&&labels.map(foldFn).includes(ft)))
+        for(const r of stmt(`SELECT id FROM ${q(name)} WHERE ${q(f+'_category_id')}=?`).all(c.id))
+          out.add(r.id);
+    }
+  }
+  return out;
 }
 function distinctValues(name, field) {
-  if (!schema(name).some(c => c.name === field)) return [];
+  if (!schema(name).some(c => c.name === field)) {
+    const vals=[];
+    for(const [k,list] of categories().byScopeField){
+      const [scope,f]=k.split('\0'); if(scope!==name)continue;
+      const paired=PAIRED[scope+'.'+f];
+      const fields=paired?Object.keys(paired({})):[f];
+      if(!fields.includes(field))continue;
+      for(const c of list)vals.push(paired?paired(c)[field]:c.slug);
+    }
+    return [...new Set(vals.filter(v=>v!=null))];
+  }
   return stmt(`SELECT DISTINCT ${q(field)} v FROM ${q(name)} WHERE ${q(field)} IS NOT NULL`)
     .all().map(r => r.v);
 }
@@ -587,7 +677,7 @@ function stats() {
 
 module.exports = {
   load, loadRows, rowById, firstRows, scanHeaders, peek, hasColumn, singleton, stats,
-  totalsFor, aggregatePop, aggregateSums, relatedCounts, relatedFirst,
+  totalsFor, aggregatePop, aggregateSums,
   sortOrderIds, analysisPayload, analysisPage, commonNames, allIds, lightRows, lightRowsByIds, populationRank,
   idsMatching, maxIdBy, groupTop, parentLinkCounts, rangeIds, rowsSlice, sortedIds, sortedIdsPage, idsWhereStored, searchIds, distinctValues,
   get COUNTS() { return counts(); },

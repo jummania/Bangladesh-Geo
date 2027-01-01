@@ -1,85 +1,85 @@
-﻿id,village_id,city_area_id,municipality_area_id,union_id,union_ids,thana_id,thana_ids,municipality_id,city_corporation_id,name_bn,name_en,type,latitude,longitude,opened_year,declared_date,status,authority
-1,,,,,[],160,[160],,,চট্টগ্রাম বন্দর,Chattogram Port,sea,22.313,91.8,1887,,operational,Chattogram Port Authority
-2,,,,,[],397,[397],,,মোংলা বন্দর,Mongla Port,sea,22.48889,89.59528,1950,,operational,Mongla Port Authority
-3,,,,1735,"[1735, 1741, 1734, 1737, 1740]",,[],,,পায়রা বন্দর,Payra Port,sea,21.989,90.2792,2016,,operational,Payra Port Authority
-4,,,,3160,[3160],233,[233],,,মাতারবাড়ি বন্দর,Matarbari Port,sea,21.6914,91.859,,,under_construction,Chattogram Port Authority
-5,,,,,[],382,[382],,,বেনাপোল স্থলবন্দর,Benapole Land Port,land,,,2002,2002-01-12,operational,Bangladesh Land Port Authority (BLPA)
-6,,,,4068,[4068],,[],,,বুড়িমারী স্থলবন্দর,Burimari Land Port,land,,,2010,2002-01-12,operational,Bangladesh Land Port Authority (BLPA)
-7,,,,,[],271,[271],,,আখাউড়া স্থলবন্দর,Akhaura Land Port,land,,,2010,2002-01-12,operational,Bangladesh Land Port Authority (BLPA)
-8,,,,2898,[2898],,[],,,ভোমরা স্থলবন্দর,Bhomra Land Port,land,,,2013,2002-01-12,operational,Bangladesh Land Port Authority (BLPA)
-9,,,,,[],444,[444],,,তামাবিল স্থলবন্দর,Tamabil Land Port,land,,,2017,2002-01-12,operational,Bangladesh Land Port Authority (BLPA)
-10,,,,3925,[3925],,[],,,সোনাহাট স্থলবন্দর,Sonahat Land Port,land,,,,2012-10-25,operational,Bangladesh Land Port Authority (BLPA)
-11,,,,4343,[4343],629,[629],,,নাকুগাঁও স্থলবন্দর,Nakugaon Land Port,land,,,2015,2010-09-30,operational,Bangladesh Land Port Authority (BLPA)
-12,,,,822,"[822, 817]",610,[610],,,গোবরাকুড়া-কড়ইতলী স্থলবন্দর,Gobrakura-Koroitali Land Port,land,,,,2010-06-14,operational,Bangladesh Land Port Authority (BLPA)
-13,,,,,[],222,[222],101,,বিলোনিয়া স্থলবন্দর,Belonia Land Port,land,,,,2009-02-23,operational,Bangladesh Land Port Authority (BLPA)
-14,,,,486,[486],450,[450],,,শেওলা স্থলবন্দর,Sheola Land Port,land,,,,2015-06-30,operational,Bangladesh Land Port Authority (BLPA)
-15,,,,1781,[1781],,[],,,ধানুয়া-কামালপুর স্থলবন্দর,Dhanua-Kamalpur Land Port,land,,,,2015-05-21,operational,Bangladesh Land Port Authority (BLPA)
-16,,,,,[],443,[443],,,ভোলাগঞ্জ স্থলবন্দর,Bholaganj Land Port,land,,,2025,2019-07-29,operational,Bangladesh Land Port Authority (BLPA)
-17,,,,3523,[3523],354,[354],,,সোনামসজিদ স্থলবন্দর,Sonamasjid Land Port,land,,,2006,2002-01-12,operational_bot,Bangladesh Land Port Authority (BLPA)
-18,,,,,[],505,[505],89,,হিলি স্থলবন্দর,Hili Land Port,land,,,2007,2002-01-12,operational_bot,Bangladesh Land Port Authority (BLPA)
-19,,,,4166,[4166],,[],,,বাংলাবান্ধা স্থলবন্দর,Banglabandha Land Port,land,,,,2002-01-12,operational_bot,Bangladesh Land Port Authority (BLPA)
-20,,,,3184,[3184],225,[225],,,টেকনাফ স্থলবন্দর,Teknaf Land Port,land,,,2006,2002-01-12,operational_bot,Bangladesh Land Port Authority (BLPA)
-21,,,,964,[964],,[],,,বিবিরবাজার স্থলবন্দর,Bibirbazar Land Port,land,,,,2002-11-18,operational_bot,Bangladesh Land Port Authority (BLPA)
-22,,,,,[],249,[249],,,রামগড় স্থলবন্দর,Ramgarh Land Port,land,,,,2010-11-07,declared_awaiting_activation,Bangladesh Land Port Authority (BLPA)
-23,,,,3638,[3638],473,[473],,,বাল্লা স্থলবন্দর,Balla Land Port,land,,,,2016-03-23,suspended,Bangladesh Land Port Authority (BLPA)
-24,,,,677,[677],501,[501],,,বিরল স্থলবন্দর,Birol Land Port,land,,,,2002-01-12,declared_not_operational,Bangladesh Land Port Authority (BLPA)
-25,,,,,[],433,[433],,,দর্শনা স্থলবন্দর,Darshana Land Port,land,,,,2002-01-12,declared_not_operational,Bangladesh Land Port Authority (BLPA)
-26,,,,4069,[4069],510,[510],,,চিলাহাটি স্থলবন্দর,Chilahati Land Port,land,,,,2013-07-28,closed,Bangladesh Land Port Authority (BLPA)
-27,,,,,[],432,[432],,,দৌলতগঞ্জ স্থলবন্দর,Daulatganj Land Port,land,,,,2013-07-31,closed,Bangladesh Land Port Authority (BLPA)
-28,,,,,[],242,[242],,,তেগামুখ স্থলবন্দর,Tegamukh Land Port,land,,,,2013-06-30,closed,Bangladesh Land Port Authority (BLPA)
-29,,,,,[],1,[1],,,ঢাকা নদীবন্দর,Dhaka River Port,river,,,,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-30,,,,,[],53,[53],,,পানগাঁও বন্দর,Pangaon Port,river,,,2013,,declared,Chattogram Port Authority / BIWTA (inland container terminal)
-31,,,,,[],547,[547],,,বরিশাল নদীবন্দর,Barishal River Port,river,,,,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-32,,,,,[],70,[70],,,নারায়ণগঞ্জ নদীবন্দর,Narayanganj River Port,river,,,1862,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-33,,,,,[],262,[262],,,চাঁদপুর নদীবন্দর,Chandpur River Port,river,,,,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-34,,,,,[],365,[365],,,খুলনা নদীবন্দর,Khulna River Port,river,,,1960,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-35,,,,,[],,[],,,টঙ্গী নদীবন্দর,Tongi River Port,river,,,,1960-09-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-36,,,,,[],561,[561],,,পটুয়াখালী নদীবন্দর,Patuakhali River Port,river,,,,1975-11-22,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-37,,,,,[],272,"[272, 121]",,,আশুগঞ্জ-ভৈরববাজার নদীবন্দর,Ashuganj-Bhairab Bazar River Port,river,,,2004,2004-10-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-38,,,,,[],,[],,,আরিচা নদীবন্দর,Aricha River Port,river,,,1983,1983-07-05,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-39,,,,,[],,[],,,বাঘাবাড়ী নদীবন্দর,Baghabari River Port,river,,,1981,1981-11-17,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-40,,,,2491,[2491],,[],,,দৌলতদিয়া নদীবন্দর,Daulatdia River Port,river,,,,1983-07-05,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-41,,,,,[],,[],,,মাওয়া নদীবন্দর,Mawa River Port,river,,,,2004-05-05,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-42,,,,,[],,[],,,নগরবাড়ী-কাজীরহাট নদীবন্দর,Nagarbari-Kazirhat River Port,river,,,,1983-07-05,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-43,,,,,[],122,[122],,,নরসিংদী নদীবন্দর,Narsingdi River Port,river,,,,1989-07-30,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-44,,,,,[],570,[570],,,ভোলা নদীবন্দর,Bhola River Port,river,,,,2004-04-21,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-45,,,,,[],89,[89],,,মীরকাদিম নদীবন্দর,Mirkadim River Port,river,,,,2004-04-29,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-46,,,,,[],381,[381],135,,নওয়াপাড়া নদীবন্দর,Noapara River Port,river,,,2004,2004-04-29,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-47,,,,,[],580,[580],7,,বরগুনা নদীবন্দর,Barguna River Port,river,,,,2004-10-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-48,,,,2211,[2211],,[],,,চরজানাজাত নদীবন্দর,Charjanajat River Port,river,,,,2004-10-20,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-49,,,,,[],467,[467],305,,ছাতক নদীবন্দর,Chhatak River Port,river,,,,2006-08-01,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-50,,,,2391,[2391],,[],,,মেঘনাঘাট নদীবন্দর,Meghnaghat River Port,river,,,,2006-08-01,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-51,,,,,[],223,[223],77,,কক্সবাজার (কস্তরাঘাট) নদীবন্দর,Cox's Bazar (Kasturaghat) River Port,river,,,,2010-02-03,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-52,,,,611,[611],,[],,,ফরিদপুর নদীবন্দর,Faridpur River Port,river,,,,2015-08-16,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-53,,,,,[],124,[124],213,,ঘোড়াশাল নদীবন্দর,Ghorashal River Port,river,,,,2015-08-16,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-54,,,,,[],92,[92],,,শিমুলিয়া নদীবন্দর,Shimulia River Port,river,,,,2016-03-28,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-55,,,,,[],225,[225],79,,টেকনাফ নদীবন্দর,Teknaf River Port,river,,,,2016-07-17,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-56,,,,3827,[3827],,[],,,টেকেরঘাট নদীবন্দর,Tekerhat River Port,river,,,,2016-09-25,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-57,,,,3937,[3937],,[],,,চিলমারী নদীবন্দর,Chilmari River Port,river,,,,2016-12-08,declared_reconstruction,Bangladesh Inland Water Transport Authority (BIWTA)
-58,,,,3250,[3250],,[],,,মজু চৌধুরীরহাট নদীবন্দর,Moju Chowdhury Hat River Port,river,,,,2017-01-16,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-59,,,,,[],459,[459],308,,সুনামগঞ্জ নদীবন্দর,Sunamganj River Port,river,,,,2017-05-11,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-60,,,,1429,[1429],,[],,,রূপপুর নদীবন্দর,Ruppur River Port,river,,,,2018-07-22,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-61,,,,3545,"[3545, 3549]",,[],,,মেঘাইঘাট-নাটুয়াপাড়া নদীবন্দর,Meghaighat-Natuapara River Port,river,,,,2019-01-13,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-62,,,,,[],,[],,,মীরসরাই-রাসমনি নদীবন্দর,Mirsarai-Rasmoni River Port,river,,,,2020-03-03,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-63,,,,477,[477],,[],,,বালাগঞ্জ নদীবন্দর,Balaganj River Port,river,,,,2020-06-28,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-64,,,,,[],,[],,,মংলা-ঘষিয়াখালী নদীবন্দর,Mongla-Ghosiakhali River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-65,,,,,[],,[],,,রাজশাহী নদীবন্দর,Rajshahi River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-66,,,,2529,[2529],,[],,,নরসিংহপুর (আলুবাজার) নদীবন্দর,Narsingpur (Alubazar) River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-67,,,,,[],,[],273,,সুলতানগঞ্জ (গোদাগাড়ী) নদীবন্দর,Sultanganj (Godagari) River Port,river,,,2024,,declared_closed_awaiting_reopening,Bangladesh Inland Water Transport Authority (BIWTA)
-68,,,,,[],276,[276],,,বাঞ্ছারামপুর (কড়ইকান্দি) নদীবন্দর,Bancharampur (Koroikandi) River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-69,,,,1458,[1458],,[],,,নাজিরগঞ্জ নদীবন্দর,Nazirganj River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-70,,,,2516,[2516],,[],,,ধাওয়াপাড়া (জৌকুড়া) নদীবন্দর,Dhawapara (Joukura) River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-71,,,,4413,[4413],,[],,,ইলিশা নদীবন্দর,Ilisha River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-72,,,,,[],,[],,,রৌমারী-রাজীবপুর নদীবন্দর,Rowmari-Rajibpur River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-73,,,,4292,[4292],,[],,,মোহনগঞ্জ (গাগলাজুর) নদীবন্দর,Mohanganj (Gaglajur) River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-74,,,,,[],,[],,,বসন্তপুর নদীবন্দর,Basantapur River Port,river,,,2023,2022-10-10,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-75,,,,,[],,[],,,গাজীপুর নদীবন্দর,Gazipur River Port,river,,,,2022-04-13,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-76,,,,,[],,[],,,কোম্পানীগঞ্জ-সোনাগাজী নদীবন্দর,Companiganj-Sonagazi River Port,river,,,,2021-10-24,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-77,,,,,[],150,[150],,,গোসাইরহাট-পট্টি নদীবন্দর,Gosairhat-Patti River Port,river,,,2023,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-78,,,,4472,[4472],,[],,,চরফ্যাশন (বেতুয়া) নদীবন্দর,Char Fasson (Betua) River Port,river,,,,2021-10-12,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-79,,,,,[],,[],71,,দাউদকান্দি-বাউশিয়া নদীবন্দর,Daudkandi-Baushia River Port,river,,,,2018-02-11,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-80,,,,,[],443,[443],,,ভোলাগঞ্জ নদীবন্দর,Bholaganj River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-81,,,,,[],188,[188],61,,সন্দ্বীপ নদীবন্দর,Sandwip River Port,river,,,,,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-82,,,,1229,[1229],,[],,,হাতিয়া উপকূলীয় নদীবন্দর,Hatiya Coastal River Port,river,,,,2025,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-83,,,,1350,"[1350, 1344, 1346, 1347]",,[],29,,সারিয়াকান্দি নদীবন্দর,Sariakandi River Port,river,,,,2026-07-08,declared,Bangladesh Inland Water Transport Authority (BIWTA)
-84,,,,1347,"[1347, 1343, 1301]",,[],,,ধুনট নদীবন্দর,Dhunat River Port,river,,,,2026-07-08,declared,Bangladesh Inland Water Transport Authority (BIWTA)
+﻿id,village_id,city_area_id,municipality_area_id,union_id,union_ids,thana_id,thana_ids,municipality_id,city_corporation_id,name_bn,name_en,latitude,longitude,opened_year,declared_date,type_category_id,status_category_id,authority_category_id
+1,,,,,[],160,[160],,,চট্টগ্রাম বন্দর,Chattogram Port,22.313,91.8,1887,,376,379,389
+2,,,,,[],397,[397],,,মোংলা বন্দর,Mongla Port,22.48889,89.59528,1950,,376,379,390
+3,,,,1735,"[1735,1741,1734,1737,1740]",,[],,,পায়রা বন্দর,Payra Port,21.989,90.2792,2016,,376,379,391
+4,,,,3160,[3160],233,[233],,,মাতারবাড়ি বন্দর,Matarbari Port,21.6914,91.859,,,376,380,389
+5,,,,,[],382,[382],,,বেনাপোল স্থলবন্দর,Benapole Land Port,,,2002,2002-01-12,377,379,392
+6,,,,4068,[4068],,[],,,বুড়িমারী স্থলবন্দর,Burimari Land Port,,,2010,2002-01-12,377,379,392
+7,,,,,[],271,[271],,,আখাউড়া স্থলবন্দর,Akhaura Land Port,,,2010,2002-01-12,377,379,392
+8,,,,2898,[2898],,[],,,ভোমরা স্থলবন্দর,Bhomra Land Port,,,2013,2002-01-12,377,379,392
+9,,,,,[],444,[444],,,তামাবিল স্থলবন্দর,Tamabil Land Port,,,2017,2002-01-12,377,379,392
+10,,,,3925,[3925],,[],,,সোনাহাট স্থলবন্দর,Sonahat Land Port,,,,2012-10-25,377,379,392
+11,,,,4343,[4343],629,[629],,,নাকুগাঁও স্থলবন্দর,Nakugaon Land Port,,,2015,2010-09-30,377,379,392
+12,,,,822,"[822,817]",610,[610],,,গোবরাকুড়া-কড়ইতলী স্থলবন্দর,Gobrakura-Koroitali Land Port,,,,2010-06-14,377,379,392
+13,,,,,[],222,[222],101,,বিলোনিয়া স্থলবন্দর,Belonia Land Port,,,,2009-02-23,377,379,392
+14,,,,486,[486],450,[450],,,শেওলা স্থলবন্দর,Sheola Land Port,,,,2015-06-30,377,379,392
+15,,,,1781,[1781],,[],,,ধানুয়া-কামালপুর স্থলবন্দর,Dhanua-Kamalpur Land Port,,,,2015-05-21,377,379,392
+16,,,,,[],443,[443],,,ভোলাগঞ্জ স্থলবন্দর,Bholaganj Land Port,,,2025,2019-07-29,377,379,392
+17,,,,3523,[3523],354,[354],,,সোনামসজিদ স্থলবন্দর,Sonamasjid Land Port,,,2006,2002-01-12,377,381,392
+18,,,,,[],505,[505],89,,হিলি স্থলবন্দর,Hili Land Port,,,2007,2002-01-12,377,381,392
+19,,,,4166,[4166],,[],,,বাংলাবান্ধা স্থলবন্দর,Banglabandha Land Port,,,,2002-01-12,377,381,392
+20,,,,3184,[3184],225,[225],,,টেকনাফ স্থলবন্দর,Teknaf Land Port,,,2006,2002-01-12,377,381,392
+21,,,,964,[964],,[],,,বিবিরবাজার স্থলবন্দর,Bibirbazar Land Port,,,,2002-11-18,377,381,392
+22,,,,,[],249,[249],,,রামগড় স্থলবন্দর,Ramgarh Land Port,,,,2010-11-07,377,382,392
+23,,,,3638,[3638],473,[473],,,বাল্লা স্থলবন্দর,Balla Land Port,,,,2016-03-23,377,383,392
+24,,,,677,[677],501,[501],,,বিরল স্থলবন্দর,Birol Land Port,,,,2002-01-12,377,384,392
+25,,,,,[],433,[433],,,দর্শনা স্থলবন্দর,Darshana Land Port,,,,2002-01-12,377,384,392
+26,,,,4069,[4069],510,[510],,,চিলাহাটি স্থলবন্দর,Chilahati Land Port,,,,2013-07-28,377,385,392
+27,,,,,[],432,[432],,,দৌলতগঞ্জ স্থলবন্দর,Daulatganj Land Port,,,,2013-07-31,377,385,392
+28,,,,,[],242,[242],,,তেগামুখ স্থলবন্দর,Tegamukh Land Port,,,,2013-06-30,377,385,392
+29,,,,,[],1,[1],,,ঢাকা নদীবন্দর,Dhaka River Port,,,,1960-09-12,378,386,393
+30,,,,,[],53,[53],,,পানগাঁও বন্দর,Pangaon Port,,,2013,,378,386,394
+31,,,,,[],547,[547],,,বরিশাল নদীবন্দর,Barishal River Port,,,,1960-09-12,378,386,393
+32,,,,,[],70,[70],,,নারায়ণগঞ্জ নদীবন্দর,Narayanganj River Port,,,1862,1960-09-12,378,386,393
+33,,,,,[],262,[262],,,চাঁদপুর নদীবন্দর,Chandpur River Port,,,,1960-09-12,378,386,393
+34,,,,,[],365,[365],,,খুলনা নদীবন্দর,Khulna River Port,,,1960,1960-09-12,378,386,393
+35,,,,,[],,[],,,টঙ্গী নদীবন্দর,Tongi River Port,,,,1960-09-12,378,386,393
+36,,,,,[],561,[561],,,পটুয়াখালী নদীবন্দর,Patuakhali River Port,,,,1975-11-22,378,386,393
+37,,,,,[],272,"[272,121]",,,আশুগঞ্জ-ভৈরববাজার নদীবন্দর,Ashuganj-Bhairab Bazar River Port,,,2004,2004-10-12,378,386,393
+38,,,,,[],,[],,,আরিচা নদীবন্দর,Aricha River Port,,,1983,1983-07-05,378,386,393
+39,,,,,[],,[],,,বাঘাবাড়ী নদীবন্দর,Baghabari River Port,,,1981,1981-11-17,378,386,393
+40,,,,2491,[2491],,[],,,দৌলতদিয়া নদীবন্দর,Daulatdia River Port,,,,1983-07-05,378,386,393
+41,,,,,[],,[],,,মাওয়া নদীবন্দর,Mawa River Port,,,,2004-05-05,378,386,393
+42,,,,,[],,[],,,নগরবাড়ী-কাজীরহাট নদীবন্দর,Nagarbari-Kazirhat River Port,,,,1983-07-05,378,386,393
+43,,,,,[],122,[122],,,নরসিংদী নদীবন্দর,Narsingdi River Port,,,,1989-07-30,378,386,393
+44,,,,,[],570,[570],,,ভোলা নদীবন্দর,Bhola River Port,,,,2004-04-21,378,386,393
+45,,,,,[],89,[89],,,মীরকাদিম নদীবন্দর,Mirkadim River Port,,,,2004-04-29,378,386,393
+46,,,,,[],381,[381],135,,নওয়াপাড়া নদীবন্দর,Noapara River Port,,,2004,2004-04-29,378,386,393
+47,,,,,[],580,[580],7,,বরগুনা নদীবন্দর,Barguna River Port,,,,2004-10-12,378,386,393
+48,,,,2211,[2211],,[],,,চরজানাজাত নদীবন্দর,Charjanajat River Port,,,,2004-10-20,378,386,393
+49,,,,,[],467,[467],305,,ছাতক নদীবন্দর,Chhatak River Port,,,,2006-08-01,378,386,393
+50,,,,2391,[2391],,[],,,মেঘনাঘাট নদীবন্দর,Meghnaghat River Port,,,,2006-08-01,378,386,393
+51,,,,,[],223,[223],77,,কক্সবাজার (কস্তরাঘাট) নদীবন্দর,Cox's Bazar (Kasturaghat) River Port,,,,2010-02-03,378,386,393
+52,,,,611,[611],,[],,,ফরিদপুর নদীবন্দর,Faridpur River Port,,,,2015-08-16,378,386,393
+53,,,,,[],124,[124],213,,ঘোড়াশাল নদীবন্দর,Ghorashal River Port,,,,2015-08-16,378,386,393
+54,,,,,[],92,[92],,,শিমুলিয়া নদীবন্দর,Shimulia River Port,,,,2016-03-28,378,386,393
+55,,,,,[],225,[225],79,,টেকনাফ নদীবন্দর,Teknaf River Port,,,,2016-07-17,378,386,393
+56,,,,3827,[3827],,[],,,টেকেরঘাট নদীবন্দর,Tekerhat River Port,,,,2016-09-25,378,386,393
+57,,,,3937,[3937],,[],,,চিলমারী নদীবন্দর,Chilmari River Port,,,,2016-12-08,378,387,393
+58,,,,3250,[3250],,[],,,মজু চৌধুরীরহাট নদীবন্দর,Moju Chowdhury Hat River Port,,,,2017-01-16,378,386,393
+59,,,,,[],459,[459],308,,সুনামগঞ্জ নদীবন্দর,Sunamganj River Port,,,,2017-05-11,378,386,393
+60,,,,1429,[1429],,[],,,রূপপুর নদীবন্দর,Ruppur River Port,,,,2018-07-22,378,386,393
+61,,,,3545,"[3545,3549]",,[],,,মেঘাইঘাট-নাটুয়াপাড়া নদীবন্দর,Meghaighat-Natuapara River Port,,,,2019-01-13,378,386,393
+62,,,,,[],,[],,,মীরসরাই-রাসমনি নদীবন্দর,Mirsarai-Rasmoni River Port,,,,2020-03-03,378,386,393
+63,,,,477,[477],,[],,,বালাগঞ্জ নদীবন্দর,Balaganj River Port,,,,2020-06-28,378,386,393
+64,,,,,[],,[],,,মংলা-ঘষিয়াখালী নদীবন্দর,Mongla-Ghosiakhali River Port,,,,,378,386,393
+65,,,,,[],,[],,,রাজশাহী নদীবন্দর,Rajshahi River Port,,,,,378,386,393
+66,,,,2529,[2529],,[],,,নরসিংহপুর (আলুবাজার) নদীবন্দর,Narsingpur (Alubazar) River Port,,,,,378,386,393
+67,,,,,[],,[],273,,সুলতানগঞ্জ (গোদাগাড়ী) নদীবন্দর,Sultanganj (Godagari) River Port,,,2024,,378,388,393
+68,,,,,[],276,[276],,,বাঞ্ছারামপুর (কড়ইকান্দি) নদীবন্দর,Bancharampur (Koroikandi) River Port,,,,,378,386,393
+69,,,,1458,[1458],,[],,,নাজিরগঞ্জ নদীবন্দর,Nazirganj River Port,,,,,378,386,393
+70,,,,2516,[2516],,[],,,ধাওয়াপাড়া (জৌকুড়া) নদীবন্দর,Dhawapara (Joukura) River Port,,,,,378,386,393
+71,,,,4413,[4413],,[],,,ইলিশা নদীবন্দর,Ilisha River Port,,,,,378,386,393
+72,,,,,[],,[],,,রৌমারী-রাজীবপুর নদীবন্দর,Rowmari-Rajibpur River Port,,,,,378,386,393
+73,,,,4292,[4292],,[],,,মোহনগঞ্জ (গাগলাজুর) নদীবন্দর,Mohanganj (Gaglajur) River Port,,,,,378,386,393
+74,,,,,[],,[],,,বসন্তপুর নদীবন্দর,Basantapur River Port,,,2023,2022-10-10,378,386,393
+75,,,,,[],,[],,,গাজীপুর নদীবন্দর,Gazipur River Port,,,,2022-04-13,378,386,393
+76,,,,,[],,[],,,কোম্পানীগঞ্জ-সোনাগাজী নদীবন্দর,Companiganj-Sonagazi River Port,,,,2021-10-24,378,386,393
+77,,,,,[],150,[150],,,গোসাইরহাট-পট্টি নদীবন্দর,Gosairhat-Patti River Port,,,2023,,378,386,393
+78,,,,4472,[4472],,[],,,চরফ্যাশন (বেতুয়া) নদীবন্দর,Char Fasson (Betua) River Port,,,,2021-10-12,378,386,393
+79,,,,,[],,[],71,,দাউদকান্দি-বাউশিয়া নদীবন্দর,Daudkandi-Baushia River Port,,,,2018-02-11,378,386,393
+80,,,,,[],443,[443],,,ভোলাগঞ্জ নদীবন্দর,Bholaganj River Port,,,,,378,386,393
+81,,,,,[],188,[188],61,,সন্দ্বীপ নদীবন্দর,Sandwip River Port,,,,,378,386,393
+82,,,,1229,[1229],,[],,,হাতিয়া উপকূলীয় নদীবন্দর,Hatiya Coastal River Port,,,,2025,378,386,393
+83,,,,1350,"[1350,1344,1346,1347]",,[],29,,সারিয়াকান্দি নদীবন্দর,Sariakandi River Port,,,,2026-07-08,378,386,393
+84,,,,1347,"[1347,1343,1301]",,[],,,ধুনট নদীবন্দর,Dhunat River Port,,,,2026-07-08,378,386,393

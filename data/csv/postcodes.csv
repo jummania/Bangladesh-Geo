@@ -1,354 +1,354 @@
-﻿id,upazila_id,district_id,name_bn,name_en,postcode,latitude,longitude,coordinate_precision,upazila_en
-1,39,61,আমতলি,Amtali,8710,22.2962,90.0888,approximate_area,
-2,328,61,বামনা,Bamna,8730,22.3092,90.0943,approximate_area,
-3,440,61,বরগুনা সদর,Barguna Sadar,8700,22.3114,90.0993,approximate_area,
-4,440,61,নালী বন্দর,Nali Bandar,8701,22.3114,90.0993,approximate_area,
-5,329,61,বেতাগী,Betagi,8740,22.4153,90.1633,approximate_area,
-6,329,61,,Darul Ulam,8741,22.4153,90.1633,approximate_area,
-7,330,61,কাকচিঢ়া,Kakchira,8721,22.2249,90.0508,approximate_area,
-8,330,61,পাথরঘাটা,Patharghata,8720,22.2249,90.0508,approximate_area,
-9,109,11,আগৈলঝাড়া,Agailzhara,8240,22.9551,90.1842,approximate_area,
-10,109,11,গৈলা,Gaila,8241,22.9551,90.1842,approximate_area,
-11,109,11,,Paisarhat,8242,22.9551,90.1842,approximate_area,
-12,110,11,বাবুগঞ্জ,Babuganj,8210,22.8202,90.3221,approximate_area,
-13,110,11,বরিশাল ক্যাডেট,Barisal Cadet,8216,22.8202,90.3221,approximate_area,
-14,110,11,চাঁদপাশা,Chandpasha,8212,22.8202,90.3221,approximate_area,
-15,110,11,মাধবপাশা,Madhabpasha,8213,22.8202,90.3221,approximate_area,
-16,110,11,,Nizamuddin College,8215,22.8202,90.3221,approximate_area,
-17,110,11,রহমতপুর,Rahamatpur,8211,22.8202,90.3221,approximate_area,
-18,110,11,ঠাকুর মল্লিক,Thakur Mallik,8214,22.8202,90.3221,approximate_area,
-19,,11,বড়জালিয়া,Barajalia,8260,22.8225,90.3484,approximate_area,Barajalia
-20,,11,,Osman Manjil,8261,22.8225,90.3484,approximate_area,Barajalia
-21,114,11,বরিশাল সদর,Barisal Sadar,8200,22.7435,90.4393,approximate_area,
-22,114,11,চর বুখাইনগর,Bukhainagar,8201,22.745,90.461,approximate_area,
-23,114,11,,Jaguarhat,8206,22.7435,90.4393,approximate_area,
+﻿id,upazila_id,district_id,name_bn,name_en,postcode,latitude,longitude,upazila_en,coordinate_precision_category_id
+1,39,61,আমতলি,Amtali,8710,22.2962,90.0888,,357
+2,328,61,বামনা,Bamna,8730,22.3092,90.0943,,357
+3,440,61,বরগুনা সদর,Barguna Sadar,8700,22.3114,90.0993,,357
+4,440,61,নালী বন্দর,Nali Bandar,8701,22.3114,90.0993,,357
+5,329,61,বেতাগী,Betagi,8740,22.4153,90.1633,,357
+6,329,61,,Darul Ulam,8741,22.4153,90.1633,,357
+7,330,61,কাকচিঢ়া,Kakchira,8721,22.2249,90.0508,,357
+8,330,61,পাথরঘাটা,Patharghata,8720,22.2249,90.0508,,357
+9,109,11,আগৈলঝাড়া,Agailzhara,8240,22.9551,90.1842,,357
+10,109,11,গৈলা,Gaila,8241,22.9551,90.1842,,357
+11,109,11,,Paisarhat,8242,22.9551,90.1842,,357
+12,110,11,বাবুগঞ্জ,Babuganj,8210,22.8202,90.3221,,357
+13,110,11,বরিশাল ক্যাডেট,Barisal Cadet,8216,22.8202,90.3221,,357
+14,110,11,চাঁদপাশা,Chandpasha,8212,22.8202,90.3221,,357
+15,110,11,মাধবপাশা,Madhabpasha,8213,22.8202,90.3221,,357
+16,110,11,,Nizamuddin College,8215,22.8202,90.3221,,357
+17,110,11,রহমতপুর,Rahamatpur,8211,22.8202,90.3221,,357
+18,110,11,ঠাকুর মল্লিক,Thakur Mallik,8214,22.8202,90.3221,,357
+19,,11,বড়জালিয়া,Barajalia,8260,22.8225,90.3484,Barajalia,357
+20,,11,,Osman Manjil,8261,22.8225,90.3484,Barajalia,357
+21,114,11,বরিশাল সদর,Barisal Sadar,8200,22.7435,90.4393,,357
+22,114,11,চর বুখাইনগর,Bukhainagar,8201,22.745,90.461,,357
+23,114,11,,Jaguarhat,8206,22.7435,90.4393,,357
 24,114,11,কাশীপুর,Kashipur,8205,,,,
-25,114,11,পতাং,Patang,8204,22.6671,90.4673,approximate_area,
-26,114,11,সাহেবেরহাট,Saheberhat,8202,22.7435,90.4393,approximate_area,
-27,114,11,,Sugandia,8203,22.7114,90.2618,approximate_area,
-28,10,11,বাটাজোর,Batajor,8233,22.8975,90.2542,approximate_area,
-29,10,11,,Gouranadi,8230,22.8975,90.2542,approximate_area,
-30,10,11,,Kashemabad,8232,22.8975,90.2542,approximate_area,
-31,10,11,,Tarki Bandar,8231,22.8975,90.2542,approximate_area,
-32,115,11,,Langutia,8274,22.9264,90.4643,approximate_area,
+25,114,11,পতাং,Patang,8204,22.6671,90.4673,,357
+26,114,11,সাহেবেরহাট,Saheberhat,8202,22.7435,90.4393,,357
+27,114,11,,Sugandia,8203,22.7114,90.2618,,357
+28,10,11,বাটাজোর,Batajor,8233,22.8975,90.2542,,357
+29,10,11,,Gouranadi,8230,22.8975,90.2542,,357
+30,10,11,,Kashemabad,8232,22.8975,90.2542,,357
+31,10,11,,Tarki Bandar,8231,22.8975,90.2542,,357
+32,115,11,,Langutia,8274,22.9264,90.4643,,357
 33,115,11,লস্করপুর,Laskarpur,8271,,,,
-34,115,11,,Mahendiganj,8270,22.9264,90.4643,approximate_area,
-35,115,11,নলগোড়া,Nalgora,8273,22.8667,90.65,approximate_area,
-36,115,11,উলানিয়া,Ulania,8272,22.857,90.6019,approximate_area,
-37,116,11,,Charkalekhan,8252,22.8225,90.3484,approximate_area,
-38,116,11,কাজীরচর,Kazirchar,8251,22.8225,90.3484,approximate_area,
-39,116,11,মুলাদী,Muladi,8250,22.8225,90.3484,approximate_area,
-40,,11,,Charamandi,8281,22.5287,90.3567,approximate_area,Sahebganj
-41,,11,কলসকাটি,Kalaskati,8284,22.5287,90.3567,approximate_area,Sahebganj
-42,,11,পাদ্রী শিবপুর,Padri Shibpur,8282,22.5287,90.3567,approximate_area,Sahebganj
-43,,11,সাহেবগঞ্জ,Sahebganj,8280,22.5287,90.3567,approximate_area,Sahebganj
-44,,11,,Shialguni,8283,22.5287,90.3567,approximate_area,Sahebganj
-45,117,11,,Dakuarhat,8223,22.8537,90.2033,approximate_area,
-46,117,11,ধামুড়া,Dhamura,8221,22.8934,90.193,approximate_area,
-47,117,11,জুগিরকান্দা,Jugirkanda,8222,22.846,90.1701,approximate_area,
-48,117,11,শিকারপুর,Shikarpur,8224,22.8537,90.2033,approximate_area,
-49,117,11,উজিরপুর,Uzirpur,8220,22.8216,90.2466,approximate_area,
-50,441,62,ভোলা সদর,Bhola Sadar,8300,22.5703,90.6885,approximate_area,
-51,441,62,জয়নগর,Joynagar,8301,22.5703,90.6885,approximate_area,
-52,331,62,বোরহানউদ্দিন উপ,Borhanuddin UPO,8320,22.4833,90.8,approximate_area,
-53,331,62,,Mirzakalu,8321,22.4833,90.8,approximate_area,
-54,40,62,,Charfashion,8340,22.3183,90.7172,approximate_area,
-55,40,62,দুলারহাট,Dularhat,8341,22.3183,90.7172,approximate_area,
-56,40,62,,Keramatganj,8342,22.3183,90.7172,approximate_area,
+34,115,11,,Mahendiganj,8270,22.9264,90.4643,,357
+35,115,11,নলগোড়া,Nalgora,8273,22.8667,90.65,,357
+36,115,11,উলানিয়া,Ulania,8272,22.857,90.6019,,357
+37,116,11,,Charkalekhan,8252,22.8225,90.3484,,357
+38,116,11,কাজীরচর,Kazirchar,8251,22.8225,90.3484,,357
+39,116,11,মুলাদী,Muladi,8250,22.8225,90.3484,,357
+40,,11,,Charamandi,8281,22.5287,90.3567,Sahebganj,357
+41,,11,কলসকাটি,Kalaskati,8284,22.5287,90.3567,Sahebganj,357
+42,,11,পাদ্রী শিবপুর,Padri Shibpur,8282,22.5287,90.3567,Sahebganj,357
+43,,11,সাহেবগঞ্জ,Sahebganj,8280,22.5287,90.3567,Sahebganj,357
+44,,11,,Shialguni,8283,22.5287,90.3567,Sahebganj,357
+45,117,11,,Dakuarhat,8223,22.8537,90.2033,,357
+46,117,11,ধামুড়া,Dhamura,8221,22.8934,90.193,,357
+47,117,11,জুগিরকান্দা,Jugirkanda,8222,22.846,90.1701,,357
+48,117,11,শিকারপুর,Shikarpur,8224,22.8537,90.2033,,357
+49,117,11,উজিরপুর,Uzirpur,8220,22.8216,90.2466,,357
+50,441,62,ভোলা সদর,Bhola Sadar,8300,22.5703,90.6885,,357
+51,441,62,জয়নগর,Joynagar,8301,22.5703,90.6885,,357
+52,331,62,বোরহানউদ্দিন উপ,Borhanuddin UPO,8320,22.4833,90.8,,357
+53,331,62,,Mirzakalu,8321,22.4833,90.8,,357
+54,40,62,,Charfashion,8340,22.3183,90.7172,,357
+55,40,62,দুলারহাট,Dularhat,8341,22.3183,90.7172,,357
+56,40,62,,Keramatganj,8342,22.3183,90.7172,,357
 57,332,62,দৌলতখান,Doulatkhan,8310,,,,
 58,332,62,হাজীপুর,Hajipur,8311,,,,
-59,334,62,হাজীর হাট,Hajirhat,8360,,,,Hajirhat
-60,,62,,Hatshoshiganj,8350,22.3183,90.7172,approximate_area,Hatshoshiganj
-61,333,62,,Daurihat,8331,22.2868,90.7342,approximate_area,
-62,333,62,গজারিয়া,Gazaria,8332,22.2868,90.7342,approximate_area,
-63,333,62,লালমোহন উপ,Lalmohan UPO,8330,22.2868,90.7342,approximate_area,
-64,442,63,বাউকাঠি,Baukathi,8402,22.72,90.2048,approximate_area,
-66,442,63,,Jhalokathi Sadar,8400,22.72,90.2048,approximate_area,
-67,442,63,নবগ্রাম,Nabagram,8401,22.72,90.2048,approximate_area,
-68,442,63,,Shekherhat,8404,22.72,90.2048,approximate_area,
-69,453,63,আমুয়া,Amua,8431,22.3682,90.0784,approximate_area,
-70,453,63,কাঠালিয়া,Kathalia,8430,22.4016,90.1252,approximate_area,
-71,453,63,,Niamatee,8432,22.3849,90.1018,approximate_area,
-73,336,63,,Beerkathi,8421,22.637,90.2719,approximate_area,
-74,336,63,,Nalchhiti,8420,22.637,90.2719,approximate_area,
-75,337,63,রাজাপুর,Rajapur,8410,22.6267,90.2064,approximate_area,
-76,159,18,,Bagabandar,8621,22.4186,90.5547,approximate_area,
-77,159,18,বাউফল,Bauphal,8620,22.4159,90.5594,approximate_area,
-78,159,18,বীরপাশা,Birpasha,8622,22.451,90.5035,approximate_area,
-79,159,18,কালাইয়া,Kalaia,8624,22.3888,90.6012,approximate_area,
-80,159,18,,Kalishari,8623,22.4186,90.5547,approximate_area,
-81,160,18,দশমিনা,Dashmina,8630,22.245,90.3693,approximate_area,
-82,164,18,গলাচিপা,Galachipa,8640,22.245,90.3693,approximate_area,
-83,164,18,গাজীপুর বন্দর,Gazipur Bandar,8641,22.245,90.3693,approximate_area,
-84,,18,,Khepupara,8650,,,,Khepupara
-85,,18,মহিপুর,Mahipur,8651,,,,Khepupara
-86,163,18,,Dumkee,8602,22.245,90.3693,approximate_area,
-87,163,18,মৌকরণ,Moukaran,8601,22.245,90.3693,approximate_area,
-88,163,18,পটুয়াখালী সদর,Patuakhali Sadar,8600,22.245,90.3693,approximate_area,
-89,163,18,রহিমাবাদ,Rahimabad,8603,22.245,90.3693,approximate_area,
-90,,18,সুবিদখালী,Subidkhali,8610,,,,Subidkhali
-93,338,64,ভাণ্ডারিয়া,Bhandaria,8550,22.489,90.0627,approximate_area,
-94,338,64,ধাওয়া,Dhaoa,8552,22.468,90.0265,approximate_area,
-95,338,64,,Kanudashkathi,8551,22.4785,90.0446,approximate_area,
-96,339,64,জোলাগাতি,Jolagati,8513,22.6256,90.06,approximate_area,
-97,339,64,জয়কুল,Joykul,8512,22.6256,90.06,approximate_area,
-98,339,64,কাউখালি সদর,Kaukhali,8510,22.6256,90.06,approximate_area,
-99,339,64,,Keundia,8511,22.6256,90.06,approximate_area,
-100,41,64,বেতমোর নতুন হাট,Betmor Natun Hat,8565,22.2848,89.9709,approximate_area,
-101,41,64,গুলিশাখালী,Gulishakhali,8563,22.2508,89.9772,approximate_area,
-102,41,64,হলতা,Halta,8562,22.2391,90.012,approximate_area,
-103,41,64,মঠবাড়িয়া,Mathbaria,8560,22.2862,89.9588,approximate_area,
-104,41,64,,Shilarganj,8566,22.2848,89.9709,approximate_area,
-105,41,64,টিয়ারখালি,Tiarkhali,8564,22.2848,89.9709,approximate_area,
-106,41,64,তুষখালি,Tushkhali,8561,22.363,89.9358,approximate_area,
+59,334,62,হাজীর হাট,Hajirhat,8360,,,Hajirhat,
+60,,62,,Hatshoshiganj,8350,22.3183,90.7172,Hatshoshiganj,357
+61,333,62,,Daurihat,8331,22.2868,90.7342,,357
+62,333,62,গজারিয়া,Gazaria,8332,22.2868,90.7342,,357
+63,333,62,লালমোহন উপ,Lalmohan UPO,8330,22.2868,90.7342,,357
+64,442,63,বাউকাঠি,Baukathi,8402,22.72,90.2048,,357
+66,442,63,,Jhalokathi Sadar,8400,22.72,90.2048,,357
+67,442,63,নবগ্রাম,Nabagram,8401,22.72,90.2048,,357
+68,442,63,,Shekherhat,8404,22.72,90.2048,,357
+69,453,63,আমুয়া,Amua,8431,22.3682,90.0784,,357
+70,453,63,কাঠালিয়া,Kathalia,8430,22.4016,90.1252,,357
+71,453,63,,Niamatee,8432,22.3849,90.1018,,357
+73,336,63,,Beerkathi,8421,22.637,90.2719,,357
+74,336,63,,Nalchhiti,8420,22.637,90.2719,,357
+75,337,63,রাজাপুর,Rajapur,8410,22.6267,90.2064,,357
+76,159,18,,Bagabandar,8621,22.4186,90.5547,,357
+77,159,18,বাউফল,Bauphal,8620,22.4159,90.5594,,357
+78,159,18,বীরপাশা,Birpasha,8622,22.451,90.5035,,357
+79,159,18,কালাইয়া,Kalaia,8624,22.3888,90.6012,,357
+80,159,18,,Kalishari,8623,22.4186,90.5547,,357
+81,160,18,দশমিনা,Dashmina,8630,22.245,90.3693,,357
+82,164,18,গলাচিপা,Galachipa,8640,22.245,90.3693,,357
+83,164,18,গাজীপুর বন্দর,Gazipur Bandar,8641,22.245,90.3693,,357
+84,,18,,Khepupara,8650,,,Khepupara,
+85,,18,মহিপুর,Mahipur,8651,,,Khepupara,
+86,163,18,,Dumkee,8602,22.245,90.3693,,357
+87,163,18,মৌকরণ,Moukaran,8601,22.245,90.3693,,357
+88,163,18,পটুয়াখালী সদর,Patuakhali Sadar,8600,22.245,90.3693,,357
+89,163,18,রহিমাবাদ,Rahimabad,8603,22.245,90.3693,,357
+90,,18,সুবিদখালী,Subidkhali,8610,,,Subidkhali,
+93,338,64,ভাণ্ডারিয়া,Bhandaria,8550,22.489,90.0627,,357
+94,338,64,ধাওয়া,Dhaoa,8552,22.468,90.0265,,357
+95,338,64,,Kanudashkathi,8551,22.4785,90.0446,,357
+96,339,64,জোলাগাতি,Jolagati,8513,22.6256,90.06,,357
+97,339,64,জয়কুল,Joykul,8512,22.6256,90.06,,357
+98,339,64,কাউখালি সদর,Kaukhali,8510,22.6256,90.06,,357
+99,339,64,,Keundia,8511,22.6256,90.06,,357
+100,41,64,বেতমোর নতুন হাট,Betmor Natun Hat,8565,22.2848,89.9709,,357
+101,41,64,গুলিশাখালী,Gulishakhali,8563,22.2508,89.9772,,357
+102,41,64,হলতা,Halta,8562,22.2391,90.012,,357
+103,41,64,মঠবাড়িয়া,Mathbaria,8560,22.2862,89.9588,,357
+104,41,64,,Shilarganj,8566,22.2848,89.9709,,357
+105,41,64,টিয়ারখালি,Tiarkhali,8564,22.2848,89.9709,,357
+106,41,64,তুষখালি,Tushkhali,8561,22.363,89.9358,,357
 107,340,64,নাজিরপুর,Nazirpur,8540,,,,
 108,340,64,শ্রীরামকাঠী,Sriramkathi,8541,,,,
-109,341,64,,Hularhat,8501,22.4686,90.0342,approximate_area,
-110,341,64,পাড়েরহাট,Parerhat,8502,22.4686,90.0342,approximate_area,
-111,341,64,পিরোজপুর সদর,Pirojpur Sadar,8500,22.4686,90.0342,approximate_area,
-112,342,64,,Darus Sunnat,8521,22.7067,90.1025,approximate_area,Swarupkathi
-113,342,64,জলাবাড়ী,Jalabari,8523,22.7067,90.1025,approximate_area,Swarupkathi
-114,342,64,,Kaurikhara,8522,22.7067,90.1025,approximate_area,Swarupkathi
-115,342,64,স্বরুপকাঠী,Swarupkathi,8520,22.7067,90.1025,approximate_area,Swarupkathi
-116,172,20,আলীকদম,Alikadam,4650,21.6934,92.3963,approximate_area,
+109,341,64,,Hularhat,8501,22.4686,90.0342,,357
+110,341,64,পাড়েরহাট,Parerhat,8502,22.4686,90.0342,,357
+111,341,64,পিরোজপুর সদর,Pirojpur Sadar,8500,22.4686,90.0342,,357
+112,342,64,,Darus Sunnat,8521,22.7067,90.1025,Swarupkathi,357
+113,342,64,জলাবাড়ী,Jalabari,8523,22.7067,90.1025,Swarupkathi,357
+114,342,64,,Kaurikhara,8522,22.7067,90.1025,Swarupkathi,357
+115,342,64,স্বরুপকাঠী,Swarupkathi,8520,22.7067,90.1025,Swarupkathi,357
+116,172,20,আলীকদম,Alikadam,4650,21.6934,92.3963,,357
 117,372,20,বান্দরবান সদর,Bandarban Sadar,4600,,,,
 118,445,20,,Naikhong,4660,,,,
 119,446,20,,Roanchhari,4610,,,,
-120,447,20,রুমা,Ruma,4620,22.0492,92.4093,approximate_area,
-121,448,20,লামা,Lama,4641,21.7744,92.2191,approximate_area,
-122,448,20,থানচি,Thanchi,4630,21.839,92.3415,approximate_area,
-123,246,40,আখাউড়া,Akhaura,3450,23.8724,91.2077,approximate_area,
-124,246,40,আজমপুর,Azampur,3451,23.8529,91.2122,approximate_area,
-125,246,40,গঙ্গাসাগর,Gangasagar,3452,23.8333,91.2167,approximate_area,
+120,447,20,রুমা,Ruma,4620,22.0492,92.4093,,357
+121,448,20,লামা,Lama,4641,21.7744,92.2191,,357
+122,448,20,থানচি,Thanchi,4630,21.839,92.3415,,357
+123,246,40,আখাউড়া,Akhaura,3450,23.8724,91.2077,,357
+124,246,40,আজমপুর,Azampur,3451,23.8529,91.2122,,357
+125,246,40,গঙ্গাসাগর,Gangasagar,3452,23.8333,91.2167,,357
 126,247,40,বাঞ্ছারামপুর,Banchharampur,3420,,,,
-127,399,40,আশুগঞ্জ,Ashuganj,3402,24.0402,91.0117,approximate_area,
-128,399,40,,Ashuganj Share,3403,24.0402,91.0117,approximate_area,
-129,399,40,,Brahamanbaria Sadar,3400,24.0402,91.0117,approximate_area,
-130,399,40,,Poun,3404,24.0402,91.0117,approximate_area,
-131,399,40,তালশহর,Talshahar,3401,24.0402,91.0117,approximate_area,
-132,248,40,,Chandidar,3462,23.8014,91.1468,approximate_area,
-133,248,40,চারগাছ,Chargachh,3463,23.8014,91.1468,approximate_area,
-134,248,40,গোপীনাথপুর,Gopinathpur,3464,23.7943,91.183,approximate_area,
-135,248,40,কসবা,Kasba,3460,23.815,91.1417,approximate_area,
-136,248,40,কুটি,Kuti,3461,23.795,91.1158,approximate_area,
-138,249,40,কাইতলা,Kaitala,3417,23.8709,91.0719,approximate_area,
-139,249,40,,Laubfatehpur,3411,23.8455,90.9851,approximate_area,
-140,249,40,নবীনগর,Nabinagar,3410,23.8879,90.9679,approximate_area,
-141,249,40,রসুল্লাবাদ,Rasullabad,3412,23.8455,90.9851,approximate_area,
-142,249,40,রতনপুর,Ratanpur,3414,23.8455,90.9851,approximate_area,
-143,249,40,ছলিমগঞ্জ,Salimganj,3418,23.8455,90.9851,approximate_area,
-144,249,40,শাহাপুর,Shahapur,3415,23.7777,90.9153,approximate_area,
-145,249,40,,Shamgram,3413,23.8455,90.9851,approximate_area,
-146,250,40,ফান্দাউক,Fandauk,3441,24.2283,91.2428,approximate_area,
-147,250,40,নাসিরনগর,Nasirnagar,3440,24.2283,91.2428,approximate_area,
-148,25,40,চান্দুরা,Chandura,3432,24.0512,91.2331,approximate_area,
-149,25,40,,Sarial,3430,24.0512,91.2331,approximate_area,
-150,25,40,শাহবাজপুর,Shahbajpur,3431,24.0512,91.2331,approximate_area,
-151,400,41,বাবুরহাট,Baburhat,3602,23.2453,90.7281,approximate_area,
-152,400,41,চাঁদপুর সদর,Chandpur Sadar,3600,23.2453,90.7281,approximate_area,
-153,400,41,পূরণবাজার,Puranbazar,3601,23.2453,90.7281,approximate_area,
-154,400,41,,Sahatali,3603,23.2453,90.7281,approximate_area,
-155,26,41,চান্দ্রা,Chandra,3651,23.1356,90.7434,approximate_area,
-156,26,41,ফরিদগঞ্জ,Faridganj,3650,23.1356,90.7434,approximate_area,
-157,26,41,,Gridkaliandia,3653,23.1356,90.7434,approximate_area,
-158,26,41,,Islampur Shah Isain,3655,23.1356,90.7434,approximate_area,
-159,26,41,রামপুরবাজার,Rampurbazar,3654,23.1356,90.7434,approximate_area,
-160,26,41,রূপসা,Rupsha,3652,23.1356,90.7434,approximate_area,
-161,251,41,,Bolakhal,3611,23.2519,90.8551,approximate_area,
-162,251,41,হাজীগঞ্জ,Hajiganj,3610,23.2519,90.8551,approximate_area,
-163,401,41,গণ্ডামারা,Gandamara,3661,23.0768,90.681,approximate_area,
-164,401,41,,Hayemchar,3660,23.0768,90.681,approximate_area,
-165,252,41,কচুয়া,Kachua,3630,23.3485,90.9085,approximate_area,
-166,252,41,পাক শ্রীরামপুর,Pak Shrirampur,3631,23.3485,90.9085,approximate_area,
-167,252,41,,Rahima Nagar,3632,23.3485,90.9085,approximate_area,
-168,252,41,সাচার,Shachar,3633,23.3485,90.9085,approximate_area,
-169,,41,কালিপুর,Kalipur,3642,,,,Matlobganj
-170,,41,,Matlobganj,3640,23.4326,90.6163,approximate_area,Matlobganj
-171,,41,মোহনপুর,Mohanpur,3641,23.3986,90.5992,approximate_area,Matlobganj
-172,253,41,,Chotoshi,3623,23.2748,90.7355,approximate_area,
-173,253,41,,Islamia Madrasha,3624,23.2748,90.7355,approximate_area,
-174,253,41,খিলাবাজার,Khilabazar,3621,23.2748,90.7355,approximate_area,
-175,253,41,,Pashchim Kherihar Al,3622,23.2748,90.7355,approximate_area,
-176,253,41,শাহরাস্তি,Shahrasti,3620,23.2748,90.7355,approximate_area,
-177,5,1,,Anowara,4376,22.2433,91.88,approximate_area,
-178,5,1,বটতলি,Battali,4378,22.2183,91.8517,approximate_area,
-179,5,1,,Paroikora,4377,22.2451,91.8821,approximate_area,
-180,43,1,বোয়ালখালী,Boalkhali,4366,22.3357,91.9266,approximate_area,
-181,43,1,চরণদ্বীপ,Charandwip,4369,22.4192,91.9447,approximate_area,
-182,43,1,,Iqbal Park,4365,22.4075,91.9783,approximate_area,
-183,43,1,,Kadurkhal,4368,22.4075,91.9783,approximate_area,
-184,43,1,কানুনগোপাড়া,Kanungopara,4363,22.4075,91.9783,approximate_area,
-185,43,1,শাকপুরা,Sakpura,4367,22.4075,91.9783,approximate_area,
-186,43,1,,Saroatoli,4364,22.4075,91.9783,approximate_area,
-187,,1,,Al- Amin Baria Madra,4221,22.3948,91.8365,approximate_area,Chittagong Sadar
-188,,1,আমিন জুট মিলস,Amin Jute Mills,4211,22.3948,91.8365,approximate_area,Chittagong Sadar
-189,,1,,Anandabazar,4215,22.3948,91.8365,approximate_area,Chittagong Sadar
-190,,1,,Bayezid Bostami,4210,22.3948,91.8365,approximate_area,Chittagong Sadar
-191,,1,চাঁদগাঁও,Chandgaon,4212,22.3991,91.8604,approximate_area,Chittagong Sadar
-192,,1,চকবাজার,Chawkbazar,4203,22.3948,91.8365,approximate_area,Chittagong Sadar
-193,,1,চট্টগ্রাম ক্যান্টনমেন্ট,Chitt. Cantonment,4220,22.3948,91.8365,approximate_area,Chittagong Sadar
-194,,1,,Chitt. Customs Acca,4219,22.3948,91.8365,approximate_area,Chittagong Sadar
-195,,1,,Chitt. Politechnic In,4209,22.3948,91.8365,approximate_area,Chittagong Sadar
-196,,1,,Chitt. Sailers Colon,4218,22.3948,91.8365,approximate_area,Chittagong Sadar
-197,,1,চট্টগ্রাম বিমানবন্দর,Chittagong Airport,4205,22.3948,91.8365,approximate_area,Chittagong Sadar
-198,,1,চট্টগ্রাম বন্দর,Chittagong Bandar,4100,22.2225,91.8412,approximate_area,Chittagong Sadar
-199,,1,চট্টগ্রাম জিপিও,Chittagong GPO,4000,22.3455,91.8342,approximate_area,Chittagong Sadar
-200,,1,,Export Processing,4223,22.3948,91.8365,approximate_area,Chittagong Sadar
-201,,1,,Firozshah,4207,22.3948,91.8365,approximate_area,Chittagong Sadar
-202,,1,হালিশহর,Halishahar,4216,22.3948,91.8365,approximate_area,Chittagong Sadar
-203,,1,,Halishshar,4225,22.3948,91.8365,approximate_area,Chittagong Sadar
-204,,1,জালালাবাদ,Jalalabad,4214,22.3906,91.8126,approximate_area,Chittagong Sadar
-205,,1,,Jaldia Merine Accade,4206,22.3948,91.8365,approximate_area,Chittagong Sadar
-206,,1,,Middle Patenga,4222,22.3948,91.8365,approximate_area,Chittagong Sadar
-207,,1,,Mohard,4208,22.3948,91.8365,approximate_area,Chittagong Sadar
-208,,1,উত্তর হালিশহর,North Halishahar,4226,22.3948,91.8365,approximate_area,Chittagong Sadar
-209,,1,,North Katuli,4217,22.3948,91.8365,approximate_area,Chittagong Sadar
-210,,1,,Pahartoli,4202,22.3948,91.8365,approximate_area,Chittagong Sadar
-211,,1,পতেঙ্গা,Patenga,4204,22.3948,91.8365,approximate_area,Chittagong Sadar
-212,,1,রামপুরা টিএসও,Rampura TSO,4224,22.3948,91.8365,approximate_area,Chittagong Sadar
-213,,1,,Wazedia,4213,22.3948,91.8365,approximate_area,Chittagong Sadar
-214,,1,বর্মা,Barma,4383,,,,East Joara
-215,,1,দোহাজারি,Dohazari,4382,,,,East Joara
-216,,1,পূর্ব জোয়ারা,East Joara,4380,,,,East Joara
-217,,1,,Gachbaria,4381,,,,East Joara
-218,1,1,,Bhandar Sharif,4352,22.6746,91.8046,approximate_area,
-219,1,1,ফটিকছড়ি,Fatikchhari,4350,22.725,91.7675,approximate_area,
-220,1,1,হারুয়ালছড়ি,Harualchhari,4354,22.6746,91.8046,approximate_area,
-221,1,1,,Najirhat,4353,22.6746,91.8046,approximate_area,
-222,1,1,নানুপুর,Nanupur,4351,22.6243,91.8416,approximate_area,
-223,1,1,নারায়নহাট,Narayanhat,4355,22.6746,91.8046,approximate_area,
-224,45,1,,Chitt.University,4331,22.5264,91.8087,approximate_area,
-225,45,1,,Fatahabad,4335,22.5264,91.8087,approximate_area,
-226,45,1,,Gorduara,4332,22.5264,91.8087,approximate_area,
-227,45,1,হাটহাজারী,Hathazari,4330,22.5052,91.8134,approximate_area,
-228,45,1,,Katirhat,4333,22.5264,91.8087,approximate_area,
-230,45,1,মির্জাপুর,Mirzapur,4334,22.5476,91.804,approximate_area,
-231,45,1,,Nuralibari,4337,22.5264,91.8087,approximate_area,
-232,45,1,,Yunus Nagar,4338,22.5264,91.8087,approximate_area,
-233,,1,বাণীগ্রাম,Banigram,4393,,,,Jaldi
-234,,1,গুণাগরী,Gunagari,4392,,,,Jaldi
-235,,1,,Jaldi,4390,,,,Jaldi
-236,,1,,Khan Bahadur,4391,,,,Jaldi
-237,46,1,,Chunti,4398,22.058,92.0091,approximate_area,
-238,46,1,লোহাগাড়া,Lohagara,4396,22.0112,92.1009,approximate_area,
-239,46,1,পদুয়া,Padua,4397,22.0538,92.1151,approximate_area,
-240,47,1,,Abutorab,4321,22.8574,91.5332,approximate_area,
-241,47,1,আজমপুর,Azampur,4325,22.85,91.5,approximate_area,
-242,47,1,,Bharawazhat,4323,22.8574,91.5332,approximate_area,
-243,47,1,,Darrogahat,4322,22.8574,91.5332,approximate_area,
-244,47,1,জোয়ারগঞ্জ,Joarganj,4324,22.8574,91.5332,approximate_area,
-245,47,1,,Korerhat,4327,22.8574,91.5332,approximate_area,
-246,47,1,মীরসরাই,Mirsharai,4320,22.8647,91.5664,approximate_area,
-248,48,1,বুধপাড়া,Budhpara,4371,22.2737,91.9145,approximate_area,
-249,48,1,পটিয়া প্রধান অফিস,Patiya Head Office,4370,22.2451,91.8821,approximate_area,
-250,49,1,ধামইর,Dhamair,4361,22.4075,91.9783,approximate_area,
-251,49,1,,Rangunia,4360,22.4675,92.0636,approximate_area,
-252,343,1,,B.I.T Post Office,4349,22.5524,91.8716,approximate_area,
-253,343,1,বিনাজুরী,Beenajuri,4341,22.5524,91.8716,approximate_area,
-254,343,1,দেওয়ানপুর,Dewanpur,4347,22.5524,91.8716,approximate_area,
-255,343,1,ফতেপুর,Fatepur,4345,22.5801,91.8574,approximate_area,
-256,343,1,গহিরা,Gahira,4343,22.5247,91.8858,approximate_area,
-257,343,1,গুজরা নোয়াপাড়া,Guzra Noapara,4346,22.5524,91.8716,approximate_area,
-258,343,1,জগন্নাথ হাট,jagannath Hat,4344,22.5524,91.8716,approximate_area,
-259,343,1,,Kundeshwari,4342,22.5524,91.8716,approximate_area,
-260,343,1,,Mohamuni,4348,22.5524,91.8716,approximate_area,
-261,343,1,,Rouzan,4340,22.5524,91.8716,approximate_area,
-262,344,1,সন্দ্বীপ,Sandwip,4300,22.5141,91.4549,approximate_area,
-263,344,1,শিবেরহাট,Shiberhat,4301,22.5141,91.4549,approximate_area,
-264,344,1,উড়িরচর,Urirchar,4302,22.5141,91.4549,approximate_area,
-265,50,1,,Baitul Ijjat,4387,22.1201,92.0614,approximate_area,
-266,50,1,বাজালিয়া,Bazalia,4388,22.1201,92.0614,approximate_area,
-267,50,1,সাতকানিয়া,Satkania,4386,22.0764,92.0496,approximate_area,
-268,51,1,বারবকুন্ড,Barabkunda,4312,22.5808,91.6842,approximate_area,
-269,51,1,,Baroidhala,4311,22.504,91.7121,approximate_area,
-270,51,1,,Bawashbaria,4313,22.504,91.7121,approximate_area,
-271,51,1,,Bhatiari,4315,22.4281,91.7504,approximate_area,
-272,51,1,,Fouzdarhat,4316,22.504,91.7121,approximate_area,
+127,399,40,আশুগঞ্জ,Ashuganj,3402,24.0402,91.0117,,357
+128,399,40,,Ashuganj Share,3403,24.0402,91.0117,,357
+129,399,40,,Brahamanbaria Sadar,3400,24.0402,91.0117,,357
+130,399,40,,Poun,3404,24.0402,91.0117,,357
+131,399,40,তালশহর,Talshahar,3401,24.0402,91.0117,,357
+132,248,40,,Chandidar,3462,23.8014,91.1468,,357
+133,248,40,চারগাছ,Chargachh,3463,23.8014,91.1468,,357
+134,248,40,গোপীনাথপুর,Gopinathpur,3464,23.7943,91.183,,357
+135,248,40,কসবা,Kasba,3460,23.815,91.1417,,357
+136,248,40,কুটি,Kuti,3461,23.795,91.1158,,357
+138,249,40,কাইতলা,Kaitala,3417,23.8709,91.0719,,357
+139,249,40,,Laubfatehpur,3411,23.8455,90.9851,,357
+140,249,40,নবীনগর,Nabinagar,3410,23.8879,90.9679,,357
+141,249,40,রসুল্লাবাদ,Rasullabad,3412,23.8455,90.9851,,357
+142,249,40,রতনপুর,Ratanpur,3414,23.8455,90.9851,,357
+143,249,40,ছলিমগঞ্জ,Salimganj,3418,23.8455,90.9851,,357
+144,249,40,শাহাপুর,Shahapur,3415,23.7777,90.9153,,357
+145,249,40,,Shamgram,3413,23.8455,90.9851,,357
+146,250,40,ফান্দাউক,Fandauk,3441,24.2283,91.2428,,357
+147,250,40,নাসিরনগর,Nasirnagar,3440,24.2283,91.2428,,357
+148,25,40,চান্দুরা,Chandura,3432,24.0512,91.2331,,357
+149,25,40,,Sarial,3430,24.0512,91.2331,,357
+150,25,40,শাহবাজপুর,Shahbajpur,3431,24.0512,91.2331,,357
+151,400,41,বাবুরহাট,Baburhat,3602,23.2453,90.7281,,357
+152,400,41,চাঁদপুর সদর,Chandpur Sadar,3600,23.2453,90.7281,,357
+153,400,41,পূরণবাজার,Puranbazar,3601,23.2453,90.7281,,357
+154,400,41,,Sahatali,3603,23.2453,90.7281,,357
+155,26,41,চান্দ্রা,Chandra,3651,23.1356,90.7434,,357
+156,26,41,ফরিদগঞ্জ,Faridganj,3650,23.1356,90.7434,,357
+157,26,41,,Gridkaliandia,3653,23.1356,90.7434,,357
+158,26,41,,Islampur Shah Isain,3655,23.1356,90.7434,,357
+159,26,41,রামপুরবাজার,Rampurbazar,3654,23.1356,90.7434,,357
+160,26,41,রূপসা,Rupsha,3652,23.1356,90.7434,,357
+161,251,41,,Bolakhal,3611,23.2519,90.8551,,357
+162,251,41,হাজীগঞ্জ,Hajiganj,3610,23.2519,90.8551,,357
+163,401,41,গণ্ডামারা,Gandamara,3661,23.0768,90.681,,357
+164,401,41,,Hayemchar,3660,23.0768,90.681,,357
+165,252,41,কচুয়া,Kachua,3630,23.3485,90.9085,,357
+166,252,41,পাক শ্রীরামপুর,Pak Shrirampur,3631,23.3485,90.9085,,357
+167,252,41,,Rahima Nagar,3632,23.3485,90.9085,,357
+168,252,41,সাচার,Shachar,3633,23.3485,90.9085,,357
+169,,41,কালিপুর,Kalipur,3642,,,Matlobganj,
+170,,41,,Matlobganj,3640,23.4326,90.6163,Matlobganj,357
+171,,41,মোহনপুর,Mohanpur,3641,23.3986,90.5992,Matlobganj,357
+172,253,41,,Chotoshi,3623,23.2748,90.7355,,357
+173,253,41,,Islamia Madrasha,3624,23.2748,90.7355,,357
+174,253,41,খিলাবাজার,Khilabazar,3621,23.2748,90.7355,,357
+175,253,41,,Pashchim Kherihar Al,3622,23.2748,90.7355,,357
+176,253,41,শাহরাস্তি,Shahrasti,3620,23.2748,90.7355,,357
+177,5,1,,Anowara,4376,22.2433,91.88,,357
+178,5,1,বটতলি,Battali,4378,22.2183,91.8517,,357
+179,5,1,,Paroikora,4377,22.2451,91.8821,,357
+180,43,1,বোয়ালখালী,Boalkhali,4366,22.3357,91.9266,,357
+181,43,1,চরণদ্বীপ,Charandwip,4369,22.4192,91.9447,,357
+182,43,1,,Iqbal Park,4365,22.4075,91.9783,,357
+183,43,1,,Kadurkhal,4368,22.4075,91.9783,,357
+184,43,1,কানুনগোপাড়া,Kanungopara,4363,22.4075,91.9783,,357
+185,43,1,শাকপুরা,Sakpura,4367,22.4075,91.9783,,357
+186,43,1,,Saroatoli,4364,22.4075,91.9783,,357
+187,,1,,Al- Amin Baria Madra,4221,22.3948,91.8365,Chittagong Sadar,357
+188,,1,আমিন জুট মিলস,Amin Jute Mills,4211,22.3948,91.8365,Chittagong Sadar,357
+189,,1,,Anandabazar,4215,22.3948,91.8365,Chittagong Sadar,357
+190,,1,,Bayezid Bostami,4210,22.3948,91.8365,Chittagong Sadar,357
+191,,1,চাঁদগাঁও,Chandgaon,4212,22.3991,91.8604,Chittagong Sadar,357
+192,,1,চকবাজার,Chawkbazar,4203,22.3948,91.8365,Chittagong Sadar,357
+193,,1,চট্টগ্রাম ক্যান্টনমেন্ট,Chitt. Cantonment,4220,22.3948,91.8365,Chittagong Sadar,357
+194,,1,,Chitt. Customs Acca,4219,22.3948,91.8365,Chittagong Sadar,357
+195,,1,,Chitt. Politechnic In,4209,22.3948,91.8365,Chittagong Sadar,357
+196,,1,,Chitt. Sailers Colon,4218,22.3948,91.8365,Chittagong Sadar,357
+197,,1,চট্টগ্রাম বিমানবন্দর,Chittagong Airport,4205,22.3948,91.8365,Chittagong Sadar,357
+198,,1,চট্টগ্রাম বন্দর,Chittagong Bandar,4100,22.2225,91.8412,Chittagong Sadar,357
+199,,1,চট্টগ্রাম জিপিও,Chittagong GPO,4000,22.3455,91.8342,Chittagong Sadar,357
+200,,1,,Export Processing,4223,22.3948,91.8365,Chittagong Sadar,357
+201,,1,,Firozshah,4207,22.3948,91.8365,Chittagong Sadar,357
+202,,1,হালিশহর,Halishahar,4216,22.3948,91.8365,Chittagong Sadar,357
+203,,1,,Halishshar,4225,22.3948,91.8365,Chittagong Sadar,357
+204,,1,জালালাবাদ,Jalalabad,4214,22.3906,91.8126,Chittagong Sadar,357
+205,,1,,Jaldia Merine Accade,4206,22.3948,91.8365,Chittagong Sadar,357
+206,,1,,Middle Patenga,4222,22.3948,91.8365,Chittagong Sadar,357
+207,,1,,Mohard,4208,22.3948,91.8365,Chittagong Sadar,357
+208,,1,উত্তর হালিশহর,North Halishahar,4226,22.3948,91.8365,Chittagong Sadar,357
+209,,1,,North Katuli,4217,22.3948,91.8365,Chittagong Sadar,357
+210,,1,,Pahartoli,4202,22.3948,91.8365,Chittagong Sadar,357
+211,,1,পতেঙ্গা,Patenga,4204,22.3948,91.8365,Chittagong Sadar,357
+212,,1,রামপুরা টিএসও,Rampura TSO,4224,22.3948,91.8365,Chittagong Sadar,357
+213,,1,,Wazedia,4213,22.3948,91.8365,Chittagong Sadar,357
+214,,1,বর্মা,Barma,4383,,,East Joara,
+215,,1,দোহাজারি,Dohazari,4382,,,East Joara,
+216,,1,পূর্ব জোয়ারা,East Joara,4380,,,East Joara,
+217,,1,,Gachbaria,4381,,,East Joara,
+218,1,1,,Bhandar Sharif,4352,22.6746,91.8046,,357
+219,1,1,ফটিকছড়ি,Fatikchhari,4350,22.725,91.7675,,357
+220,1,1,হারুয়ালছড়ি,Harualchhari,4354,22.6746,91.8046,,357
+221,1,1,,Najirhat,4353,22.6746,91.8046,,357
+222,1,1,নানুপুর,Nanupur,4351,22.6243,91.8416,,357
+223,1,1,নারায়নহাট,Narayanhat,4355,22.6746,91.8046,,357
+224,45,1,,Chitt.University,4331,22.5264,91.8087,,357
+225,45,1,,Fatahabad,4335,22.5264,91.8087,,357
+226,45,1,,Gorduara,4332,22.5264,91.8087,,357
+227,45,1,হাটহাজারী,Hathazari,4330,22.5052,91.8134,,357
+228,45,1,,Katirhat,4333,22.5264,91.8087,,357
+230,45,1,মির্জাপুর,Mirzapur,4334,22.5476,91.804,,357
+231,45,1,,Nuralibari,4337,22.5264,91.8087,,357
+232,45,1,,Yunus Nagar,4338,22.5264,91.8087,,357
+233,,1,বাণীগ্রাম,Banigram,4393,,,Jaldi,
+234,,1,গুণাগরী,Gunagari,4392,,,Jaldi,
+235,,1,,Jaldi,4390,,,Jaldi,
+236,,1,,Khan Bahadur,4391,,,Jaldi,
+237,46,1,,Chunti,4398,22.058,92.0091,,357
+238,46,1,লোহাগাড়া,Lohagara,4396,22.0112,92.1009,,357
+239,46,1,পদুয়া,Padua,4397,22.0538,92.1151,,357
+240,47,1,,Abutorab,4321,22.8574,91.5332,,357
+241,47,1,আজমপুর,Azampur,4325,22.85,91.5,,357
+242,47,1,,Bharawazhat,4323,22.8574,91.5332,,357
+243,47,1,,Darrogahat,4322,22.8574,91.5332,,357
+244,47,1,জোয়ারগঞ্জ,Joarganj,4324,22.8574,91.5332,,357
+245,47,1,,Korerhat,4327,22.8574,91.5332,,357
+246,47,1,মীরসরাই,Mirsharai,4320,22.8647,91.5664,,357
+248,48,1,বুধপাড়া,Budhpara,4371,22.2737,91.9145,,357
+249,48,1,পটিয়া প্রধান অফিস,Patiya Head Office,4370,22.2451,91.8821,,357
+250,49,1,ধামইর,Dhamair,4361,22.4075,91.9783,,357
+251,49,1,,Rangunia,4360,22.4675,92.0636,,357
+252,343,1,,B.I.T Post Office,4349,22.5524,91.8716,,357
+253,343,1,বিনাজুরী,Beenajuri,4341,22.5524,91.8716,,357
+254,343,1,দেওয়ানপুর,Dewanpur,4347,22.5524,91.8716,,357
+255,343,1,ফতেপুর,Fatepur,4345,22.5801,91.8574,,357
+256,343,1,গহিরা,Gahira,4343,22.5247,91.8858,,357
+257,343,1,গুজরা নোয়াপাড়া,Guzra Noapara,4346,22.5524,91.8716,,357
+258,343,1,জগন্নাথ হাট,jagannath Hat,4344,22.5524,91.8716,,357
+259,343,1,,Kundeshwari,4342,22.5524,91.8716,,357
+260,343,1,,Mohamuni,4348,22.5524,91.8716,,357
+261,343,1,,Rouzan,4340,22.5524,91.8716,,357
+262,344,1,সন্দ্বীপ,Sandwip,4300,22.5141,91.4549,,357
+263,344,1,শিবেরহাট,Shiberhat,4301,22.5141,91.4549,,357
+264,344,1,উড়িরচর,Urirchar,4302,22.5141,91.4549,,357
+265,50,1,,Baitul Ijjat,4387,22.1201,92.0614,,357
+266,50,1,বাজালিয়া,Bazalia,4388,22.1201,92.0614,,357
+267,50,1,সাতকানিয়া,Satkania,4386,22.0764,92.0496,,357
+268,51,1,বারবকুন্ড,Barabkunda,4312,22.5808,91.6842,,357
+269,51,1,,Baroidhala,4311,22.504,91.7121,,357
+270,51,1,,Bawashbaria,4313,22.504,91.7121,,357
+271,51,1,,Bhatiari,4315,22.4281,91.7504,,357
+272,51,1,,Fouzdarhat,4316,22.504,91.7121,,357
 273,51,1,জাফরাবাদ,Jafrabad,4317,,,,
-274,51,1,কুমিরা,Kumira,4314,22.5038,91.7106,approximate_area,
-275,51,1,সীতাকুন্ড,Sitakunda,4310,22.62,91.6578,approximate_area,
-276,99,10,বরুড়া,Barura,3560,23.3683,91.0484,approximate_area,
-277,99,10,,Murdafarganj,3562,23.3683,91.0484,approximate_area,
-278,99,10,,Poyalgachha,3561,23.3683,91.0484,approximate_area,
-279,100,10,ব্রাহ্মণপাড়া,Brahmanpara,3526,23.6165,91.0679,approximate_area,
-280,101,10,বুড়িচং,Burichang,3520,23.5534,91.129,approximate_area,
-281,101,10,,Maynamoti bazar,3521,23.585,91.0985,approximate_area,
+274,51,1,কুমিরা,Kumira,4314,22.5038,91.7106,,357
+275,51,1,সীতাকুন্ড,Sitakunda,4310,22.62,91.6578,,357
+276,99,10,বরুড়া,Barura,3560,23.3683,91.0484,,357
+277,99,10,,Murdafarganj,3562,23.3683,91.0484,,357
+278,99,10,,Poyalgachha,3561,23.3683,91.0484,,357
+279,100,10,ব্রাহ্মণপাড়া,Brahmanpara,3526,23.6165,91.0679,,357
+280,101,10,বুড়িচং,Burichang,3520,23.5534,91.129,,357
+281,101,10,,Maynamoti bazar,3521,23.585,91.0985,,357
 282,102,10,চন্দিয়া,Chandia,3510,,,,
 283,102,10,মাধাইয়া বাজার,Madhaiabazar,3511,,,,
-284,103,10,,Batisa,3551,23.1957,91.3129,approximate_area,
-285,103,10,,Chiora,3552,23.2121,91.3214,approximate_area,
-286,103,10,চৌদ্দগ্রাম,Chouddagram,3550,23.2286,91.3298,approximate_area,
-287,,10,,Comilla Contoment,3501,23.3484,91.0583,approximate_area,Comilla Sadar
-288,,10,কুমিল্লা সদর,Comilla Sadar,3500,23.3484,91.0583,approximate_area,Comilla Sadar
-289,,10,কোর্টবাড়ি,Courtbari,3503,23.3484,91.0583,approximate_area,Comilla Sadar
-290,,10,হলিমানগর,Halimanagar,3502,23.3484,91.0583,approximate_area,Comilla Sadar
-291,,10,,Suaganj,3504,23.3484,91.0583,approximate_area,Comilla Sadar
-292,104,10,দশপাড়া,Dashpara,3518,23.539,90.7511,approximate_area,
-293,104,10,দাউদকান্দি,Daudkandi,3516,23.5355,90.7126,approximate_area,
-294,104,10,,Eliotganj,3519,23.539,90.7511,approximate_area,
-295,104,10,গৌরীপুর,Gouripur,3517,23.5425,90.7897,approximate_area,
-296,,10,বড়শালঘর,Barashalghar,3532,23.3484,91.0583,approximate_area,Davidhar
-297,,10,,Davidhar,3530,23.3484,91.0583,approximate_area,Davidhar
-298,,10,ধামতী,Dhamtee,3533,23.3484,91.0583,approximate_area,Davidhar
-299,,10,,Gangamandal,3531,23.3484,91.0583,approximate_area,Davidhar
-300,366,10,হোমনা,Homna,3546,23.4787,90.8045,approximate_area,
-301,106,10,বিপুলাসার,Bipulasar,3572,23.0746,91.1009,approximate_area,
-302,106,10,লাকসাম,Laksam,3570,23.2402,91.1214,approximate_area,
-303,106,10,লক্ষ্মণপুর,Lakshamanpur,3571,23.1574,91.1112,approximate_area,
-304,108,10,,Chhariabazar,3582,23.1084,91.2683,approximate_area,
-305,108,10,ঢালুয়া,Dhalua,3581,23.1254,91.2354,approximate_area,
-306,108,10,১১ নং গুনবতী,Gunabati,3583,23.0913,91.3013,approximate_area,
-307,108,10,,Langalkot,3580,23.1084,91.2683,approximate_area,
-308,107,10,বাংড়া,Bangra,3543,23.4787,90.8045,approximate_area,
-309,107,10,,Companyganj,3542,23.4787,90.8045,approximate_area,
-310,107,10,মুরাদনগর,Muradnagar,3540,23.486,90.8741,approximate_area,
-311,107,10,১০ নং পান্টিবাজার,Pantibazar,3545,23.4787,90.8045,approximate_area,
-312,107,10,,Ramchandarpur,3541,23.4787,90.8045,approximate_area,
+284,103,10,,Batisa,3551,23.1957,91.3129,,357
+285,103,10,,Chiora,3552,23.2121,91.3214,,357
+286,103,10,চৌদ্দগ্রাম,Chouddagram,3550,23.2286,91.3298,,357
+287,,10,,Comilla Contoment,3501,23.3484,91.0583,Comilla Sadar,357
+288,,10,কুমিল্লা সদর,Comilla Sadar,3500,23.3484,91.0583,Comilla Sadar,357
+289,,10,কোর্টবাড়ি,Courtbari,3503,23.3484,91.0583,Comilla Sadar,357
+290,,10,হলিমানগর,Halimanagar,3502,23.3484,91.0583,Comilla Sadar,357
+291,,10,,Suaganj,3504,23.3484,91.0583,Comilla Sadar,357
+292,104,10,দশপাড়া,Dashpara,3518,23.539,90.7511,,357
+293,104,10,দাউদকান্দি,Daudkandi,3516,23.5355,90.7126,,357
+294,104,10,,Eliotganj,3519,23.539,90.7511,,357
+295,104,10,গৌরীপুর,Gouripur,3517,23.5425,90.7897,,357
+296,,10,বড়শালঘর,Barashalghar,3532,23.3484,91.0583,Davidhar,357
+297,,10,,Davidhar,3530,23.3484,91.0583,Davidhar,357
+298,,10,ধামতী,Dhamtee,3533,23.3484,91.0583,Davidhar,357
+299,,10,,Gangamandal,3531,23.3484,91.0583,Davidhar,357
+300,366,10,হোমনা,Homna,3546,23.4787,90.8045,,357
+301,106,10,বিপুলাসার,Bipulasar,3572,23.0746,91.1009,,357
+302,106,10,লাকসাম,Laksam,3570,23.2402,91.1214,,357
+303,106,10,লক্ষ্মণপুর,Lakshamanpur,3571,23.1574,91.1112,,357
+304,108,10,,Chhariabazar,3582,23.1084,91.2683,,357
+305,108,10,ঢালুয়া,Dhalua,3581,23.1254,91.2354,,357
+306,108,10,১১ নং গুনবতী,Gunabati,3583,23.0913,91.3013,,357
+307,108,10,,Langalkot,3580,23.1084,91.2683,,357
+308,107,10,বাংড়া,Bangra,3543,23.4787,90.8045,,357
+309,107,10,,Companyganj,3542,23.4787,90.8045,,357
+310,107,10,মুরাদনগর,Muradnagar,3540,23.486,90.8741,,357
+311,107,10,১০ নং পান্টিবাজার,Pantibazar,3545,23.4787,90.8045,,357
+312,107,10,,Ramchandarpur,3541,23.4787,90.8045,,357
 313,107,10,সোনাকান্দা,Sonakanda,3544,,,,
-314,254,42,,Badarkali,4742,,,,Chiringga
-315,254,42,চিরিঙ্গা,Chiringga,4740,,,,Chiringga
-316,254,42,চিরিঙ্গা এসও,Chiringga S.O,4741,,,,Chiringga
-317,254,42,মালুমঘাট,Malumghat,4743,,,,Chiringga
-318,255,42,কক্স বাজার সদর,Coxs Bazar Sadar,4700,21.4397,92.0096,approximate_area,
-319,255,42,,Eidga,4702,21.4397,92.0096,approximate_area,
-320,255,42,,Zhilanja,4701,21.4397,92.0096,approximate_area,
-321,,42,,Gorakghat,4710,21.3576,92.0807,approximate_area,Gorakghat
-322,256,42,কুতুবদিয়া,Kutubdia,4720,21.816,91.8523,approximate_area,
-323,258,42,রামু,Ramu,4730,21.429,92.1062,approximate_area,
-324,259,42,,Hnila,4761,20.8583,92.2977,approximate_area,
-325,259,42,,St.Martin,4762,20.8583,92.2977,approximate_area,
-326,259,42,টেকনাফ,Teknaf,4760,20.8583,92.2977,approximate_area,
-327,260,42,,Ukhia,4750,21.245,92.1375,approximate_area,
-328,261,43,ছাগলনাইয়া,Chhagalnaia,3910,23.0248,91.5109,approximate_area,
-329,261,43,,Daraga Hat,3912,23.0248,91.5109,approximate_area,
-330,261,43,,Maharajganj,3911,23.0248,91.5109,approximate_area,
-331,261,43,,Puabashimulia,3913,23.0248,91.5109,approximate_area,
-332,262,43,ছিলোনিয়া,Chhilonia,3922,23.0119,91.2826,approximate_area,
-333,262,43,,Dagondhuia,3920,23.0119,91.2826,approximate_area,
-334,262,43,,Dudmukha,3921,23.0119,91.2826,approximate_area,
-335,262,43,রাজাপুর,Rajapur,3923,23.0119,91.2826,approximate_area,
-336,402,43,ফাজিলপুর,Fazilpur,3901,22.9511,91.4669,approximate_area,
-337,402,43,ফেনী সদর,Feni Sadar,3900,22.9511,91.4669,approximate_area,
-338,402,43,লস্করহাট,Laskarhat,3903,22.9511,91.4669,approximate_area,
-339,402,43,,Sharshadie,3902,22.9511,91.4669,approximate_area,
-341,263,43,মুন্সিরহাট,Munshirhat,3943,23.1167,91.4333,approximate_area,
-342,263,43,,Pashurampur,3940,23.1314,91.4371,approximate_area,
-343,263,43,,Shuarbazar,3941,23.1314,91.4371,approximate_area,
-344,264,43,আহমদপুর,Ahmadpur,3932,22.9,91.4333,approximate_area,
-345,264,43,কাজীরহাট,Kazirhat,3933,22.8759,91.4125,approximate_area,
-346,264,43,,Motiganj,3931,22.8759,91.4125,approximate_area,
-347,264,43,সোনাগাজী,Sonagazi,3930,22.8518,91.3916,approximate_area,
+314,254,42,,Badarkali,4742,,,Chiringga,
+315,254,42,চিরিঙ্গা,Chiringga,4740,,,Chiringga,
+316,254,42,চিরিঙ্গা এসও,Chiringga S.O,4741,,,Chiringga,
+317,254,42,মালুমঘাট,Malumghat,4743,,,Chiringga,
+318,255,42,কক্স বাজার সদর,Coxs Bazar Sadar,4700,21.4397,92.0096,,357
+319,255,42,,Eidga,4702,21.4397,92.0096,,357
+320,255,42,,Zhilanja,4701,21.4397,92.0096,,357
+321,,42,,Gorakghat,4710,21.3576,92.0807,Gorakghat,357
+322,256,42,কুতুবদিয়া,Kutubdia,4720,21.816,91.8523,,357
+323,258,42,রামু,Ramu,4730,21.429,92.1062,,357
+324,259,42,,Hnila,4761,20.8583,92.2977,,357
+325,259,42,,St.Martin,4762,20.8583,92.2977,,357
+326,259,42,টেকনাফ,Teknaf,4760,20.8583,92.2977,,357
+327,260,42,,Ukhia,4750,21.245,92.1375,,357
+328,261,43,ছাগলনাইয়া,Chhagalnaia,3910,23.0248,91.5109,,357
+329,261,43,,Daraga Hat,3912,23.0248,91.5109,,357
+330,261,43,,Maharajganj,3911,23.0248,91.5109,,357
+331,261,43,,Puabashimulia,3913,23.0248,91.5109,,357
+332,262,43,ছিলোনিয়া,Chhilonia,3922,23.0119,91.2826,,357
+333,262,43,,Dagondhuia,3920,23.0119,91.2826,,357
+334,262,43,,Dudmukha,3921,23.0119,91.2826,,357
+335,262,43,রাজাপুর,Rajapur,3923,23.0119,91.2826,,357
+336,402,43,ফাজিলপুর,Fazilpur,3901,22.9511,91.4669,,357
+337,402,43,ফেনী সদর,Feni Sadar,3900,22.9511,91.4669,,357
+338,402,43,লস্করহাট,Laskarhat,3903,22.9511,91.4669,,357
+339,402,43,,Sharshadie,3902,22.9511,91.4669,,357
+341,263,43,মুন্সিরহাট,Munshirhat,3943,23.1167,91.4333,,357
+342,263,43,,Pashurampur,3940,23.1314,91.4371,,357
+343,263,43,,Shuarbazar,3941,23.1314,91.4371,,357
+344,264,43,আহমদপুর,Ahmadpur,3932,22.9,91.4333,,357
+345,264,43,কাজীরহাট,Kazirhat,3933,22.8759,91.4125,,357
+346,264,43,,Motiganj,3931,22.8759,91.4125,,357
+347,264,43,সোনাগাজী,Sonagazi,3930,22.8518,91.3916,,357
 348,373,21,,Diginala,4420,,,,
-349,374,21,খাগড়াছড়ি সদর,Khagrachari Sadar,4400,23.0222,91.9808,approximate_area,
+349,374,21,খাগড়াছড়ি সদর,Khagrachari Sadar,4400,23.0222,91.9808,,357
 350,174,21,লক্ষীছড়ি,Laxmichhari,4470,,,,
-351,13,21,মহালছড়ি,Mahalchhari,4430,22.9352,92.0486,approximate_area,
+351,13,21,মহালছড়ি,Mahalchhari,4430,22.9352,92.0486,,357
 352,173,21,মানিকছড়ি,Manikchhari,4460,,,,
-353,175,21,মাটিরাঙ্গা,Matiranga,4450,23.1219,91.8767,approximate_area,
+353,175,21,মাটিরাঙ্গা,Matiranga,4450,23.1219,91.8767,,357
 354,375,21,পানছড়ি,Panchhari,4410,,,,
-355,,21,,Ramghar Head Office,4440,23.0222,91.9808,approximate_area,Ramghar Head Office
-356,,44,,Char Alexgander,3730,23.0922,90.8795,approximate_area,Char Alexgander
-357,,44,,Hajirghat,3731,23.0922,90.8795,approximate_area,Char Alexgander
-358,,44,,Ramgatirhat,3732,23.0922,90.8795,approximate_area,Char Alexgander
+355,,21,,Ramghar Head Office,4440,23.0222,91.9808,Ramghar Head Office,357
+356,,44,,Char Alexgander,3730,23.0922,90.8795,Char Alexgander,357
+357,,44,,Hajirghat,3731,23.0922,90.8795,Char Alexgander,357
+358,,44,,Ramgatirhat,3732,23.0922,90.8795,Char Alexgander,357
 359,403,44,,Amani Lakshimpur,3709,,,,
 360,403,44,ভবানীগঞ্জ,Bhabaniganj,3702,,,,
 361,403,44,চন্দ্রগঞ্জ,Chandraganj,3708,,,,
@@ -357,940 +357,940 @@
 364,403,44,,Duttapara,3706,,,,
 365,403,44,,Keramatganj,3704,,,,
 366,403,44,,Lakshimpur Sadar,3700,,,,
-367,403,44,মান্দারী,Mandari,3703,22.9362,90.905,approximate_area,
+367,403,44,মান্দারী,Mandari,3703,22.9362,90.905,,357
 368,403,44,,Rupchara,3705,,,,
-369,266,44,আলীপুর,Alipur,3721,23.0777,90.8991,approximate_area,
-370,266,44,,Dolta,3725,23.0633,90.8418,approximate_area,
-371,266,44,কাঞ্চনপুর,Kanchanpur,3723,23.0263,90.7808,approximate_area,
-372,266,44,নাগমুদ,Naagmud,3724,23.0633,90.8418,approximate_area,
-373,266,44,পানপাড়া,Panpara,3722,23.0488,90.8373,approximate_area,
-374,266,44,রামগঞ্জ,Ramganj,3720,23.1006,90.8499,approximate_area,
-375,265,44,,Bhuabari,3714,23.0391,90.7681,approximate_area,
-376,265,44,,Haydarganj,3713,23.0391,90.7681,approximate_area,
-377,265,44,,Nagerdighirpar,3712,23.0391,90.7681,approximate_area,
-378,265,44,রাখালিয়া,Rakhallia,3711,23.0391,90.7681,approximate_area,
-379,265,44,রায়পুর,Raypur,3710,23.0391,90.7681,approximate_area,
-380,120,12,,Basur Hat,3850,22.9907,91.1283,approximate_area,Basurhat
-381,120,12,,Charhajari,3851,22.9907,91.1283,approximate_area,Basurhat
-382,118,12,আলাইয়ারপুর,Alaiarpur,3831,22.95,91.3,approximate_area,
-384,118,12,বাংলাবাজার,Banglabazar,3822,22.9902,91.0859,approximate_area,
-385,118,12,বাজরা,Bazra,3824,22.9833,91.1,approximate_area,
-386,118,12,বেগমগঞ্জ,Begumganj,3820,23.0225,91.0747,approximate_area,
-387,118,12,ভবানী জীবনপুর,Bhabani Jibanpur,3837,23.0338,91.0738,approximate_area,
-388,118,12,,Choumohani,3821,22.9902,91.0859,approximate_area,
-389,118,12,ডাউটি,Dauti,3843,23.0114,91.0878,approximate_area,
-391,118,12,গোপালপুর,Gopalpur,3828,22.9217,91.0683,approximate_area,
-392,118,12,,Jamidar Hat,3825,22.9902,91.0859,approximate_area,
-393,118,12,জয়াগ,Joyag,3844,23.0802,91.005,approximate_area,
-394,118,12,জয়নারায়ণপুর,Joynarayanpur,3829,22.9902,91.0859,approximate_area,
-395,118,12,,Khalafat Bazar,3833,23.0338,91.0738,approximate_area,
-396,118,12,খালিশপুর,Khalishpur,3842,23.0114,91.0878,approximate_area,
-397,118,12,,Maheshganj,3838,23.0338,91.0738,approximate_area,
-398,118,12,,Mir Owarishpur,3823,22.9902,91.0859,approximate_area,
-399,118,12,নদোনা,Nadona,3839,23.0338,91.0738,approximate_area,
-400,118,12,নান্দিয়াপাড়া,Nandiapara,3841,23.0114,91.0878,approximate_area,
-401,118,12,,Oachhekpur,3835,23.0338,91.0738,approximate_area,
-402,118,12,রাজগঞ্জ,Rajganj,3834,22.8809,91.0132,approximate_area,
-403,118,12,সোনাইমুড়ী,Sonaimuri,3827,23.0332,91.1005,approximate_area,
+369,266,44,আলীপুর,Alipur,3721,23.0777,90.8991,,357
+370,266,44,,Dolta,3725,23.0633,90.8418,,357
+371,266,44,কাঞ্চনপুর,Kanchanpur,3723,23.0263,90.7808,,357
+372,266,44,নাগমুদ,Naagmud,3724,23.0633,90.8418,,357
+373,266,44,পানপাড়া,Panpara,3722,23.0488,90.8373,,357
+374,266,44,রামগঞ্জ,Ramganj,3720,23.1006,90.8499,,357
+375,265,44,,Bhuabari,3714,23.0391,90.7681,,357
+376,265,44,,Haydarganj,3713,23.0391,90.7681,,357
+377,265,44,,Nagerdighirpar,3712,23.0391,90.7681,,357
+378,265,44,রাখালিয়া,Rakhallia,3711,23.0391,90.7681,,357
+379,265,44,রায়পুর,Raypur,3710,23.0391,90.7681,,357
+380,120,12,,Basur Hat,3850,22.9907,91.1283,Basurhat,357
+381,120,12,,Charhajari,3851,22.9907,91.1283,Basurhat,357
+382,118,12,আলাইয়ারপুর,Alaiarpur,3831,22.95,91.3,,357
+384,118,12,বাংলাবাজার,Banglabazar,3822,22.9902,91.0859,,357
+385,118,12,বাজরা,Bazra,3824,22.9833,91.1,,357
+386,118,12,বেগমগঞ্জ,Begumganj,3820,23.0225,91.0747,,357
+387,118,12,ভবানী জীবনপুর,Bhabani Jibanpur,3837,23.0338,91.0738,,357
+388,118,12,,Choumohani,3821,22.9902,91.0859,,357
+389,118,12,ডাউটি,Dauti,3843,23.0114,91.0878,,357
+391,118,12,গোপালপুর,Gopalpur,3828,22.9217,91.0683,,357
+392,118,12,,Jamidar Hat,3825,22.9902,91.0859,,357
+393,118,12,জয়াগ,Joyag,3844,23.0802,91.005,,357
+394,118,12,জয়নারায়ণপুর,Joynarayanpur,3829,22.9902,91.0859,,357
+395,118,12,,Khalafat Bazar,3833,23.0338,91.0738,,357
+396,118,12,খালিশপুর,Khalishpur,3842,23.0114,91.0878,,357
+397,118,12,,Maheshganj,3838,23.0338,91.0738,,357
+398,118,12,,Mir Owarishpur,3823,22.9902,91.0859,,357
+399,118,12,নদোনা,Nadona,3839,23.0338,91.0738,,357
+400,118,12,নান্দিয়াপাড়া,Nandiapara,3841,23.0114,91.0878,,357
+401,118,12,,Oachhekpur,3835,23.0338,91.0738,,357
+402,118,12,রাজগঞ্জ,Rajganj,3834,22.8809,91.0132,,357
+403,118,12,সোনাইমুড়ী,Sonaimuri,3827,23.0332,91.1005,,357
 404,118,12,টঙ্গীরপাড়,Tangirpar,3832,,,,
-405,118,12,,Thanar Hat,3845,23.0114,91.0878,approximate_area,
-406,119,12,বানসা বাজার,Bansa Bazar,3879,23.0674,90.9911,approximate_area,
-407,119,12,,Bodalcourt,3873,23.0674,90.9911,approximate_area,
-408,119,12,চাটখিল,Chatkhil,3870,23.0524,90.9768,approximate_area,
-409,119,12,,Dosh Gharia,3878,23.0674,90.9911,approximate_area,
-410,119,12,কড়িহাটি,Karihati,3877,23.0255,91.0113,approximate_area,
-411,119,12,খিলপাড়া,Khilpara,3872,23.0674,90.9911,approximate_area,
-412,119,12,পাল্লা,Palla,3871,23.0915,90.9819,approximate_area,
-413,119,12,রেজ্জাকপুর,Rezzakpur,3874,23.0674,90.9911,approximate_area,
+405,118,12,,Thanar Hat,3845,23.0114,91.0878,,357
+406,119,12,বানসা বাজার,Bansa Bazar,3879,23.0674,90.9911,,357
+407,119,12,,Bodalcourt,3873,23.0674,90.9911,,357
+408,119,12,চাটখিল,Chatkhil,3870,23.0524,90.9768,,357
+409,119,12,,Dosh Gharia,3878,23.0674,90.9911,,357
+410,119,12,কড়িহাটি,Karihati,3877,23.0255,91.0113,,357
+411,119,12,খিলপাড়া,Khilpara,3872,23.0674,90.9911,,357
+412,119,12,পাল্লা,Palla,3871,23.0915,90.9819,,357
+413,119,12,রেজ্জাকপুর,Rezzakpur,3874,23.0674,90.9911,,357
 414,119,12,সাহাপুর,Sahapur,3881,,,,
 415,119,12,,Sampara,3882,,,,
-417,119,12,শোল্লা,Solla,3875,23.1,90.9943,approximate_area,
+417,119,12,শোল্লা,Solla,3875,23.1,90.9943,,357
 418,121,12,,Afazia,3891,,,,
 419,121,12,হাতিয়া,Hatiya,3890,,,,
 420,121,12,,Tamoraddi,3892,,,,
-421,367,12,চাপরাশিরহাট,Chaprashir Hat,3811,22.9907,91.1283,approximate_area,
-422,367,12,চর জব্বর,Char Jabbar,3812,22.9907,91.1283,approximate_area,
-423,367,12,,Charam Tua,3809,22.8062,91.1495,approximate_area,
-424,367,12,,Din Monir Hat,3803,22.8062,91.1495,approximate_area,
-425,367,12,কবিরহাট,Kabirhat,3807,22.7956,91.1989,approximate_area,
-426,367,12,,Khalifar Hat,3808,22.8062,91.1495,approximate_area,
-427,367,12,,Mriddarhat,3806,22.8062,91.1495,approximate_area,
-428,367,12,নোয়াখালী কলেজ,Noakhali College,3801,22.8062,91.1495,approximate_area,
-429,367,12,নোয়াখালী সদর,Noakhali Sadar,3800,22.8062,91.1495,approximate_area,
-430,367,12,,Pak Kishoreganj,3804,22.8062,91.1495,approximate_area,
-431,367,12,সোনাপুর,Sonapur,3802,22.8167,91.1,approximate_area,
-432,122,12,বিজবাগ,Beezbag,3862,22.991,91.2334,approximate_area,
-433,122,12,ছাতারপাইয়া,Chatarpaia,3864,22.991,91.2334,approximate_area,
-434,122,12,,Kallyandi,3861,22.991,91.2334,approximate_area,
-435,122,12,,Kankirhat,3863,22.991,91.2334,approximate_area,
-436,122,12,সেনবাগ,Senbag,3860,22.991,91.2334,approximate_area,
-437,122,12,,T.P. Lamua,3865,22.991,91.2334,approximate_area,
+421,367,12,চাপরাশিরহাট,Chaprashir Hat,3811,22.9907,91.1283,,357
+422,367,12,চর জব্বর,Char Jabbar,3812,22.9907,91.1283,,357
+423,367,12,,Charam Tua,3809,22.8062,91.1495,,357
+424,367,12,,Din Monir Hat,3803,22.8062,91.1495,,357
+425,367,12,কবিরহাট,Kabirhat,3807,22.7956,91.1989,,357
+426,367,12,,Khalifar Hat,3808,22.8062,91.1495,,357
+427,367,12,,Mriddarhat,3806,22.8062,91.1495,,357
+428,367,12,নোয়াখালী কলেজ,Noakhali College,3801,22.8062,91.1495,,357
+429,367,12,নোয়াখালী সদর,Noakhali Sadar,3800,22.8062,91.1495,,357
+430,367,12,,Pak Kishoreganj,3804,22.8062,91.1495,,357
+431,367,12,সোনাপুর,Sonapur,3802,22.8167,91.1,,357
+432,122,12,বিজবাগ,Beezbag,3862,22.991,91.2334,,357
+433,122,12,ছাতারপাইয়া,Chatarpaia,3864,22.991,91.2334,,357
+434,122,12,,Kallyandi,3861,22.991,91.2334,,357
+435,122,12,,Kankirhat,3863,22.991,91.2334,,357
+436,122,12,সেনবাগ,Senbag,3860,22.991,91.2334,,357
+437,122,12,,T.P. Lamua,3865,22.991,91.2334,,357
 438,178,22,,Barakal,4570,,,,
-439,184,22,,Bilaichhari,4550,22.5108,92.3452,approximate_area,
-440,180,22,,Jarachhari,4560,22.4934,92.2359,approximate_area,
-441,14,22,বেতবুনিয়া,Betbunia,4511,22.4934,92.2359,approximate_area,Kalampati
-442,14,22,৪ নং কলমপতি,Kalampati,4510,22.4934,92.2359,approximate_area,Kalampati
-443,179,22,১ নং চন্দ্রঘোনা,Chandraghona,4531,22.4752,92.1417,approximate_area,
-444,179,22,কাপ্তাই,Kaptai,4530,22.4942,92.2209,approximate_area,
-445,179,22,,Kaptai Nuton Bazar,4533,22.4847,92.1813,approximate_area,
-446,179,22,,Kaptai Project,4532,22.4847,92.1813,approximate_area,
-447,,22,,Longachh,4580,22.4934,92.2359,approximate_area,Longachh
-448,177,22,৩৩ নং মারিশ্যা,Marishya,4590,,,,Marishya
+439,184,22,,Bilaichhari,4550,22.5108,92.3452,,357
+440,180,22,,Jarachhari,4560,22.4934,92.2359,,357
+441,14,22,বেতবুনিয়া,Betbunia,4511,22.4934,92.2359,Kalampati,357
+442,14,22,৪ নং কলমপতি,Kalampati,4510,22.4934,92.2359,Kalampati,357
+443,179,22,১ নং চন্দ্রঘোনা,Chandraghona,4531,22.4752,92.1417,,357
+444,179,22,কাপ্তাই,Kaptai,4530,22.4942,92.2209,,357
+445,179,22,,Kaptai Nuton Bazar,4533,22.4847,92.1813,,357
+446,179,22,,Kaptai Project,4532,22.4847,92.1813,,357
+447,,22,,Longachh,4580,22.4934,92.2359,Longachh,357
+448,177,22,৩৩ নং মারিশ্যা,Marishya,4590,,,Marishya,
 449,181,22,,Nanichhar,4520,,,,
-450,183,22,,Rajsthali,4540,22.4934,92.2359,approximate_area,
-451,182,22,রাঙ্গামাটি সদর,Rangamati Sadar,4500,22.4934,92.2359,approximate_area,
-452,,3,ডেমরা,Demra,1360,23.7099,90.4546,approximate_area,Demra
-453,,3,,Matuail,1362,23.7121,90.4598,approximate_area,Demra
-454,,3,সারুলিয়া,Sarulia,1361,23.8429,90.3244,approximate_area,Demra
-455,,3,,Dhaka CantonmentTSO,1206,23.8179,90.4103,approximate_area,Dhaka Cantt.
-456,443,3,ধামরাই,Dhamrai,1350,23.9122,90.2683,approximate_area,
+450,183,22,,Rajsthali,4540,22.4934,92.2359,,357
+451,182,22,রাঙ্গামাটি সদর,Rangamati Sadar,4500,22.4934,92.2359,,357
+452,,3,ডেমরা,Demra,1360,23.7099,90.4546,Demra,357
+453,,3,,Matuail,1362,23.7121,90.4598,Demra,357
+454,,3,সারুলিয়া,Sarulia,1361,23.8429,90.3244,Demra,357
+455,,3,,Dhaka CantonmentTSO,1206,23.8179,90.4103,Dhaka Cantt.,357
+456,443,3,ধামরাই,Dhamrai,1350,23.9122,90.2683,,357
 457,443,3,কামালপুর,Kamalpur,1351,,,,
-458,,3,জিগাতলা টিএসও,Jigatala TSO,1209,23.7552,90.3731,approximate_area,Dhanmondi
-459,,3,বনানী টিএসও,Banani TSO,1213,23.7931,90.4048,approximate_area,Gulshan
-460,,3,গুলশান মডেল টাউন,Gulshan Model Town,1212,23.7916,90.4152,approximate_area,Gulshan
-462,,3,,Joypara,1330,,,,Joypara
-463,,3,নারিশা,Narisha,1332,,,,Joypara
-464,,3,পালামগঞ্জ,Palamganj,1331,,,,Joypara
-465,57,3,আটি,Ati,1312,23.7167,90.35,approximate_area,
-466,57,3,ঢাকা জুট মিলস,Dhaka Jute Mills,1311,23.7223,90.311,approximate_area,
-467,57,3,কলাতিয়া,Kalatia,1313,23.7279,90.2721,approximate_area,
-468,57,3,কেরাণীগঞ্জ,Keraniganj,1310,23.7223,90.311,approximate_area,
-469,,3,,KhilgaonTSO,1219,23.7518,90.4254,approximate_area,Khilgaon
-470,,3,,KhilkhetTSO,1229,23.8515,90.403,approximate_area,Khilkhet
-471,,3,পোস্তা টিএসও,Posta TSO,1211,,,,Lalbag
-472,,3,মিরপুর টিএসও,Mirpur TSO,1216,23.8219,90.3657,approximate_area,Mirpur
-473,,3,মোহাম্মদপুর হাউজিং,Mohammadpur Housing,1207,23.7701,90.3628,approximate_area,Mohammadpur
-475,,3,,BangabhabanTSO,1222,,,,Motijheel
-477,58,3,আগলা,Agla,1323,23.6503,90.2185,approximate_area,
-478,58,3,চুড়াইন,Churain,1325,23.6189,90.224,approximate_area,
+458,,3,জিগাতলা টিএসও,Jigatala TSO,1209,23.7552,90.3731,Dhanmondi,357
+459,,3,বনানী টিএসও,Banani TSO,1213,23.7931,90.4048,Gulshan,357
+460,,3,গুলশান মডেল টাউন,Gulshan Model Town,1212,23.7916,90.4152,Gulshan,357
+462,,3,,Joypara,1330,,,Joypara,
+463,,3,নারিশা,Narisha,1332,,,Joypara,
+464,,3,পালামগঞ্জ,Palamganj,1331,,,Joypara,
+465,57,3,আটি,Ati,1312,23.7167,90.35,,357
+466,57,3,ঢাকা জুট মিলস,Dhaka Jute Mills,1311,23.7223,90.311,,357
+467,57,3,কলাতিয়া,Kalatia,1313,23.7279,90.2721,,357
+468,57,3,কেরাণীগঞ্জ,Keraniganj,1310,23.7223,90.311,,357
+469,,3,,KhilgaonTSO,1219,23.7518,90.4254,Khilgaon,357
+470,,3,,KhilkhetTSO,1229,23.8515,90.403,Khilkhet,357
+471,,3,পোস্তা টিএসও,Posta TSO,1211,,,Lalbag,
+472,,3,মিরপুর টিএসও,Mirpur TSO,1216,23.8219,90.3657,Mirpur,357
+473,,3,মোহাম্মদপুর হাউজিং,Mohammadpur Housing,1207,23.7701,90.3628,Mohammadpur,357
+475,,3,,BangabhabanTSO,1222,,,Motijheel,
+477,58,3,আগলা,Agla,1323,23.6503,90.2185,,357
+478,58,3,চুড়াইন,Churain,1325,23.6189,90.224,,357
 479,58,3,দাউদপুর,Daudpur,1322,,,,
-480,58,3,হাসনাবাদ,Hasnabad,1321,23.6551,90.1055,approximate_area,
-481,58,3,খালপাড়,Khalpar,1324,23.6298,90.1313,approximate_area,
-482,58,3,নবাবগঞ্জ,Nawabganj,1320,23.663,90.1593,approximate_area,
-483,,3,নিউ মার্কেট টিএসও,New Market TSO,1205,23.7433,90.3841,approximate_area,New market
-484,,3,ঢাকা জিপিও,Dhaka GPO,1000,23.729,90.4112,approximate_area,Palton
-485,,3,,Shantinagr TSO,1217,23.726,90.4251,approximate_area,Ramna
-486,,3,,Basabo TSO,1214,23.7418,90.4277,approximate_area,Sabujbag
-488,59,3,ডেইরি ফার্ম,Dairy Farm,1341,23.8486,90.25,approximate_area,
-490,59,3,,Jahangirnagar Univer,1342,23.8486,90.25,approximate_area,
-493,59,3,সাভার,Savar,1340,23.8486,90.25,approximate_area,
-494,59,3,সাভার ক্যান্টনমেন্ট,Savar Canttonment,1344,23.8486,90.25,approximate_area,
-495,59,3,,Saver P.A.T.C,1343,23.8486,90.25,approximate_area,
-496,59,3,শিমুলিয়া,Shimulia,1345,23.8486,90.25,approximate_area,
-497,,3,ঢাকা সদর,Dhaka Sadar HO,1100,,,,Sutrapur
-498,,3,গেন্ডারিয়া টিএসও,Gendaria TSO,1204,23.7011,90.4263,approximate_area,Sutrapur
-499,,3,ওয়ারী টিএসও,Wari TSO,1203,23.7415,90.4276,approximate_area,Sutrapur
-500,,3,তেজগাঁও টিএসও,Tejgaon TSO,1215,23.7687,90.3901,approximate_area,Tejgaon
-501,,3,ঢাকা পলিটেকনিক,Dhaka Politechnic,1208,23.7591,90.4003,approximate_area,Tejgaon Industrial Area
-502,,3,,Uttara Model TwonTSO,1230,23.8667,90.4,approximate_area,Uttara
-503,355,7,আলফাডাঙ্গা,Alfadanga,7870,23.289,89.706,approximate_area,
-504,79,7,ভাঙ্গা,Bhanga,7830,23.3919,89.9839,approximate_area,
-505,80,7,বোয়ালমারী,Boalmari,7860,23.3921,89.6831,approximate_area,
-506,80,7,,Rupatpat,7861,23.3921,89.6831,approximate_area,
+480,58,3,হাসনাবাদ,Hasnabad,1321,23.6551,90.1055,,357
+481,58,3,খালপাড়,Khalpar,1324,23.6298,90.1313,,357
+482,58,3,নবাবগঞ্জ,Nawabganj,1320,23.663,90.1593,,357
+483,,3,নিউ মার্কেট টিএসও,New Market TSO,1205,23.7433,90.3841,New market,357
+484,,3,ঢাকা জিপিও,Dhaka GPO,1000,23.729,90.4112,Palton,357
+485,,3,,Shantinagr TSO,1217,23.726,90.4251,Ramna,357
+486,,3,,Basabo TSO,1214,23.7418,90.4277,Sabujbag,357
+488,59,3,ডেইরি ফার্ম,Dairy Farm,1341,23.8486,90.25,,357
+490,59,3,,Jahangirnagar Univer,1342,23.8486,90.25,,357
+493,59,3,সাভার,Savar,1340,23.8486,90.25,,357
+494,59,3,সাভার ক্যান্টনমেন্ট,Savar Canttonment,1344,23.8486,90.25,,357
+495,59,3,,Saver P.A.T.C,1343,23.8486,90.25,,357
+496,59,3,শিমুলিয়া,Shimulia,1345,23.8486,90.25,,357
+497,,3,ঢাকা সদর,Dhaka Sadar HO,1100,,,Sutrapur,
+498,,3,গেন্ডারিয়া টিএসও,Gendaria TSO,1204,23.7011,90.4263,Sutrapur,357
+499,,3,ওয়ারী টিএসও,Wari TSO,1203,23.7415,90.4276,Sutrapur,357
+500,,3,তেজগাঁও টিএসও,Tejgaon TSO,1215,23.7687,90.3901,Tejgaon,357
+501,,3,ঢাকা পলিটেকনিক,Dhaka Politechnic,1208,23.7591,90.4003,Tejgaon Industrial Area,357
+502,,3,,Uttara Model TwonTSO,1230,23.8667,90.4,Uttara,357
+503,355,7,আলফাডাঙ্গা,Alfadanga,7870,23.289,89.706,,357
+504,79,7,ভাঙ্গা,Bhanga,7830,23.3919,89.9839,,357
+505,80,7,বোয়ালমারী,Boalmari,7860,23.3921,89.6831,,357
+506,80,7,,Rupatpat,7861,23.3921,89.6831,,357
 507,81,7,,Charbadrashan,7810,,,,
-508,82,7,অম্বিকাপুর,Ambikapur,7802,23.55,89.7833,approximate_area,
-509,82,7,,Baitulaman Politecni,7803,23.55,89.7833,approximate_area,
-510,82,7,ফরিদপুর সদর,Faridpursadar,7800,23.55,89.7833,approximate_area,
-511,82,7,কানাইপুর,Kanaipur,7801,23.55,89.7833,approximate_area,
-512,83,7,,Kamarkali,7851,23.4224,89.8067,approximate_area,
-513,83,7,মধুখালী,Madukhali,7850,23.4224,89.8067,approximate_area,
-514,356,7,নগরকান্দা,Nagarkanda,7840,23.4888,89.8771,approximate_area,
-515,356,7,তালমা,Talma,7841,23.4888,89.8771,approximate_area,
-516,357,7,,Bishwa jaker Manjil,7822,23.4224,89.8067,approximate_area,
-517,357,7,,Hat Krishapur,7821,23.4224,89.8067,approximate_area,
-518,357,7,সদরপুর,Sadarpur,7820,23.4224,89.8067,approximate_area,
-519,,7,,Shriangan,7804,23.55,89.7833,approximate_area,Shriangan
-520,185,23,,B.O.F,1703,23.9874,90.4052,approximate_area,
-521,185,23,,B.R.R,1701,23.9874,90.4052,approximate_area,
-522,185,23,,Chandna,1702,23.9874,90.4052,approximate_area,
-523,185,23,গাজীপুর সদর,Gazipur Sadar,1700,23.9874,90.4052,approximate_area,
-524,185,23,জাতীয় বিশ্ববিদ্যালয়,National University,1704,23.9874,90.4052,approximate_area,
-525,186,23,,Kaliakaar,1750,24.0311,90.276,approximate_area,
-526,186,23,সফিপুর,Safipur,1751,24.0311,90.276,approximate_area,
-527,187,23,কালিগঞ্জ,Kaliganj,1720,23.923,90.5655,approximate_area,
-528,187,23,পুবাইল,Pubail,1721,23.9387,90.4744,approximate_area,
-529,187,23,সান্তানপাড়া,Santanpara,1722,23.9193,90.6112,approximate_area,
-530,187,23,,Vaoal Jamalpur,1723,23.927,90.5504,approximate_area,
-531,16,23,কাপাসিয়া,Kapashia,1730,24.0942,90.4858,approximate_area,
-532,,23,,Ershad Nagar,1712,24.0942,90.4858,approximate_area,Monnunagar
-533,,23,,Monnunagar,1710,24.0942,90.4858,approximate_area,Monnunagar
-534,,23,,Nishat Nagar,1711,24.0942,90.4858,approximate_area,Monnunagar
+508,82,7,অম্বিকাপুর,Ambikapur,7802,23.55,89.7833,,357
+509,82,7,,Baitulaman Politecni,7803,23.55,89.7833,,357
+510,82,7,ফরিদপুর সদর,Faridpursadar,7800,23.55,89.7833,,357
+511,82,7,কানাইপুর,Kanaipur,7801,23.55,89.7833,,357
+512,83,7,,Kamarkali,7851,23.4224,89.8067,,357
+513,83,7,মধুখালী,Madukhali,7850,23.4224,89.8067,,357
+514,356,7,নগরকান্দা,Nagarkanda,7840,23.4888,89.8771,,357
+515,356,7,তালমা,Talma,7841,23.4888,89.8771,,357
+516,357,7,,Bishwa jaker Manjil,7822,23.4224,89.8067,,357
+517,357,7,,Hat Krishapur,7821,23.4224,89.8067,,357
+518,357,7,সদরপুর,Sadarpur,7820,23.4224,89.8067,,357
+519,,7,,Shriangan,7804,23.55,89.7833,Shriangan,357
+520,185,23,,B.O.F,1703,23.9874,90.4052,,357
+521,185,23,,B.R.R,1701,23.9874,90.4052,,357
+522,185,23,,Chandna,1702,23.9874,90.4052,,357
+523,185,23,গাজীপুর সদর,Gazipur Sadar,1700,23.9874,90.4052,,357
+524,185,23,জাতীয় বিশ্ববিদ্যালয়,National University,1704,23.9874,90.4052,,357
+525,186,23,,Kaliakaar,1750,24.0311,90.276,,357
+526,186,23,সফিপুর,Safipur,1751,24.0311,90.276,,357
+527,187,23,কালিগঞ্জ,Kaliganj,1720,23.923,90.5655,,357
+528,187,23,পুবাইল,Pubail,1721,23.9387,90.4744,,357
+529,187,23,সান্তানপাড়া,Santanpara,1722,23.9193,90.6112,,357
+530,187,23,,Vaoal Jamalpur,1723,23.927,90.5504,,357
+531,16,23,কাপাসিয়া,Kapashia,1730,24.0942,90.4858,,357
+532,,23,,Ershad Nagar,1712,24.0942,90.4858,Monnunagar,357
+533,,23,,Monnunagar,1710,24.0942,90.4858,Monnunagar,357
+534,,23,,Nishat Nagar,1711,24.0942,90.4858,Monnunagar,357
 535,188,23,বরমী,Barmi,1743,,,,
 536,188,23,,Bashamur,1747,,,,
 537,188,23,,Boubi,1748,,,,
 538,188,23,,Kawraid,1745,,,,
-539,188,23,সাতখামাইর,Satkhamair,1744,24.2368,90.4903,approximate_area,
+539,188,23,সাতখামাইর,Satkhamair,1744,24.2368,90.4903,,357
 540,188,23,শ্রীপুর,Sreepur,1740,,,,
 541,188,23,রাজেন্দ্রপুর,Rajendrapur,1741,,,,
 542,188,23,,Rajendrapur Canttome,1742,,,,
-543,376,24,,Barfa,8102,23.0713,89.8345,approximate_area,
-545,376,24,গোপালগঞ্জ সদর,Gopalganj Sadar,8100,23.0713,89.8345,approximate_area,
-546,376,24,উলপুর,Ulpur,8101,23.0713,89.8345,approximate_area,
-547,189,24,জোনাপুর,Jonapur,8133,23.2357,89.7205,approximate_area,
-548,189,24,কাশিয়ানী,Kashiani,8130,23.2357,89.7205,approximate_area,
-549,189,24,রামদিয়া কলেজ,Ramdia College,8131,23.2357,89.7205,approximate_area,
-550,189,24,,Ratoil,8132,23.2357,89.7205,approximate_area,
-551,190,24,কোটালীপাড়া,Kotalipara,8110,23.1528,89.8974,approximate_area,
-552,17,24,,Batkiamari,8141,23.4086,90.0145,approximate_area,
-553,17,24,খান্দারপাড়া,Khandarpara,8142,23.2667,89.8667,approximate_area,
+543,376,24,,Barfa,8102,23.0713,89.8345,,357
+545,376,24,গোপালগঞ্জ সদর,Gopalganj Sadar,8100,23.0713,89.8345,,357
+546,376,24,উলপুর,Ulpur,8101,23.0713,89.8345,,357
+547,189,24,জোনাপুর,Jonapur,8133,23.2357,89.7205,,357
+548,189,24,কাশিয়ানী,Kashiani,8130,23.2357,89.7205,,357
+549,189,24,রামদিয়া কলেজ,Ramdia College,8131,23.2357,89.7205,,357
+550,189,24,,Ratoil,8132,23.2357,89.7205,,357
+551,190,24,কোটালীপাড়া,Kotalipara,8110,23.1528,89.8974,,357
+552,17,24,,Batkiamari,8141,23.4086,90.0145,,357
+553,17,24,খান্দারপাড়া,Khandarpara,8142,23.2667,89.8667,,357
 554,17,24,মকসুদপুর,Maksudpur,8140,,,,
-555,458,24,পাটগাতী,Patgati,8121,22.8927,89.897,approximate_area,
-556,458,24,টুঙ্গিপাড়া,Tungipara,8120,22.8998,89.9033,approximate_area,
-557,166,19,দেওয়ানগঞ্জ,Dewangonj,2030,25.1424,89.7622,approximate_area,
-558,166,19,,Dewangonj S. Mills,2031,25.1424,89.7622,approximate_area,
+555,458,24,পাটগাতী,Patgati,8121,22.8927,89.897,,357
+556,458,24,টুঙ্গিপাড়া,Tungipara,8120,22.8998,89.9033,,357
+557,166,19,দেওয়ানগঞ্জ,Dewangonj,2030,25.1424,89.7622,,357
+558,166,19,,Dewangonj S. Mills,2031,25.1424,89.7622,,357
 559,167,19,,Durmoot,2021,,,,
 560,167,19,গিলাবাড়ি,Gilabari,2022,,,,
-561,167,19,ইসলামপুর,Islampur,2020,25.0808,89.7947,approximate_area,
-562,168,19,জামালপুর,Jamalpur,2000,24.9197,89.9481,approximate_area,
-563,168,19,নান্দিনা,Nandina,2001,24.8672,90.0332,approximate_area,
-564,168,19,৬নং নরুন্দী,Narundi,2002,24.8529,90.1331,approximate_area,
-565,170,19,জামালপুর,Jamalpur,2011,24.9197,89.9481,approximate_area,
+561,167,19,ইসলামপুর,Islampur,2020,25.0808,89.7947,,357
+562,168,19,জামালপুর,Jamalpur,2000,24.9197,89.9481,,357
+563,168,19,নান্দিনা,Nandina,2001,24.8672,90.0332,,357
+564,168,19,৬নং নরুন্দী,Narundi,2002,24.8529,90.1331,,357
+565,170,19,জামালপুর,Jamalpur,2011,24.9197,89.9481,,357
 567,170,19,মালঞ্চা,Malancha,2012,,,,
 568,170,19,,Malandah,2010,,,,
 569,169,19,বালিঝুরি,Balijhuri,2041,,,,
 570,169,19,,Mathargonj,2040,,,,
-571,171,19,বাউসী,Bausee,2052,24.7199,89.7987,approximate_area,
-572,171,19,গুণেরবাড়ি,Gunerbari,2051,24.8247,89.7894,approximate_area,
-573,171,19,,Jagannath Ghat,2053,24.7199,89.7987,approximate_area,
-574,171,19,,Jamuna Sar Karkhana,2055,24.7199,89.7987,approximate_area,
-575,171,19,৫নং পিংনা,Pingna,2054,24.6151,89.808,approximate_area,
-576,171,19,,Shorishabari,2050,24.7199,89.7987,approximate_area,
-577,192,25,বাজিতপুর,Bajitpur,2336,24.2162,90.95,approximate_area,
-578,192,25,,Laksmipur,2338,24.2162,90.95,approximate_area,
-579,192,25,সরারচর,Sararchar,2337,24.2162,90.95,approximate_area,
+571,171,19,বাউসী,Bausee,2052,24.7199,89.7987,,357
+572,171,19,গুণেরবাড়ি,Gunerbari,2051,24.8247,89.7894,,357
+573,171,19,,Jagannath Ghat,2053,24.7199,89.7987,,357
+574,171,19,,Jamuna Sar Karkhana,2055,24.7199,89.7987,,357
+575,171,19,৫নং পিংনা,Pingna,2054,24.6151,89.808,,357
+576,171,19,,Shorishabari,2050,24.7199,89.7987,,357
+577,192,25,বাজিতপুর,Bajitpur,2336,24.2162,90.95,,357
+578,192,25,,Laksmipur,2338,24.2162,90.95,,357
+579,192,25,সরারচর,Sararchar,2337,24.2162,90.95,,357
 580,193,25,ভৈরব,Bhairab,2350,,,,
 581,194,25,হোসেনপুর,Hossenpur,2320,,,,
-582,195,25,ইটনা,Itna,2390,24.5269,91.096,approximate_area,
-583,196,25,করিমগঞ্জ,Karimganj,2310,24.4678,90.8705,approximate_area,
-584,197,25,,Gochhihata,2331,24.2162,90.95,approximate_area,
-585,197,25,কটিয়াদী,Katiadi,2330,24.2162,90.95,approximate_area,
-586,377,25,,Kishoreganj S.Mills,2301,24.3394,90.7603,approximate_area,
-587,377,25,কিশোরগঞ্জ সদর,Kishoreganj Sadar,2300,24.3394,90.7603,approximate_area,
-588,377,25,,Maizhati,2302,24.3394,90.7603,approximate_area,
-589,377,25,নীলগঞ্জ,Nilganj,2303,24.3394,90.7603,approximate_area,
-590,378,25,,Chhoysuti,2341,24.155,90.9,approximate_area,
-591,378,25,কুলিয়ারচর,Kuliarchar,2340,24.155,90.9,approximate_area,
-592,198,25,,Abdullahpur,2371,24.3895,91.1657,approximate_area,
-593,198,25,মিঠামইন,MIthamoin,2370,24.3895,91.1657,approximate_area,
-594,199,25,নিকলী,Nikli,2360,24.3491,90.9571,approximate_area,
-595,191,25,,Ostagram,2380,24.3491,90.9571,approximate_area,
+582,195,25,ইটনা,Itna,2390,24.5269,91.096,,357
+583,196,25,করিমগঞ্জ,Karimganj,2310,24.4678,90.8705,,357
+584,197,25,,Gochhihata,2331,24.2162,90.95,,357
+585,197,25,কটিয়াদী,Katiadi,2330,24.2162,90.95,,357
+586,377,25,,Kishoreganj S.Mills,2301,24.3394,90.7603,,357
+587,377,25,কিশোরগঞ্জ সদর,Kishoreganj Sadar,2300,24.3394,90.7603,,357
+588,377,25,,Maizhati,2302,24.3394,90.7603,,357
+589,377,25,নীলগঞ্জ,Nilganj,2303,24.3394,90.7603,,357
+590,378,25,,Chhoysuti,2341,24.155,90.9,,357
+591,378,25,কুলিয়ারচর,Kuliarchar,2340,24.155,90.9,,357
+592,198,25,,Abdullahpur,2371,24.3895,91.1657,,357
+593,198,25,মিঠামইন,MIthamoin,2370,24.3895,91.1657,,357
+594,199,25,নিকলী,Nikli,2360,24.3491,90.9571,,357
+595,191,25,,Ostagram,2380,24.3491,90.9571,,357
 596,200,25,পাকুন্দিয়া,Pakundia,2326,,,,
-597,201,25,,Tarial,2316,24.4678,90.8705,approximate_area,
-598,,26,বাহাদুরপুর,Bahadurpur,7932,23.2365,90.1424,approximate_area,Barhamganj
-599,,26,,Barhamganj,7930,23.2786,90.1741,approximate_area,Barhamganj
-600,,26,,Nilaksmibandar,7931,23.2786,90.1741,approximate_area,Barhamganj
-601,,26,উমেদপুর,Umedpur,7933,23.3208,90.2057,approximate_area,Barhamganj
-602,379,26,কালকিনি,Kalkini,7920,23.1,90.2667,approximate_area,
-604,380,26,,Charmugria,7901,23.1691,90.2258,approximate_area,
-605,380,26,হবিগঞ্জ,Habiganj,7903,23.1691,90.2258,approximate_area,
-606,380,26,কুলপদ্দি,Kulpaddi,7902,23.1691,90.2258,approximate_area,
-607,380,26,মাদারীপুর সদর,Madaripur Sadar,7900,23.1691,90.2258,approximate_area,
-608,380,26,মস্তফাপুর,Mustafapur,7904,23.1691,90.2258,approximate_area,
-609,381,26,খালিয়া,Khalia,7911,23.2221,90.0013,approximate_area,
-610,381,26,রাজৈর,Rajoir,7910,23.2069,90.0505,approximate_area,
-611,203,27,দৌলতপুর,Doulatpur,1860,23.8609,89.9366,approximate_area,
-612,,27,,Gheor,1840,23.8609,89.9366,approximate_area,Gheor
-613,205,27,ঝিটকা,Jhitka,1831,23.8609,89.9366,approximate_area,Lechhraganj
-614,205,27,লেছড়াগঞ্জ,Lechhraganj,1830,23.8609,89.9366,approximate_area,Lechhraganj
-615,382,27,বরঙ্গাইল,Barangail,1804,23.8447,89.8631,approximate_area,
-616,382,27,গোড়পাড়া,Gorpara,1802,23.8473,89.8707,approximate_area,
-617,382,27,মহাদেবপুর,Mahadebpur,1803,23.8499,89.8783,approximate_area,
-618,382,27,মানিকগঞ্জ বাজার,Manikganj Bazar,1801,23.8473,89.8707,approximate_area,
-619,382,27,মানিকগঞ্জ সদর,Manikganj Sadar,1800,23.8473,89.8707,approximate_area,
-620,383,27,বালিয়াটি,Baliati,1811,23.9939,90.0404,approximate_area,
+597,201,25,,Tarial,2316,24.4678,90.8705,,357
+598,,26,বাহাদুরপুর,Bahadurpur,7932,23.2365,90.1424,Barhamganj,357
+599,,26,,Barhamganj,7930,23.2786,90.1741,Barhamganj,357
+600,,26,,Nilaksmibandar,7931,23.2786,90.1741,Barhamganj,357
+601,,26,উমেদপুর,Umedpur,7933,23.3208,90.2057,Barhamganj,357
+602,379,26,কালকিনি,Kalkini,7920,23.1,90.2667,,357
+604,380,26,,Charmugria,7901,23.1691,90.2258,,357
+605,380,26,হবিগঞ্জ,Habiganj,7903,23.1691,90.2258,,357
+606,380,26,কুলপদ্দি,Kulpaddi,7902,23.1691,90.2258,,357
+607,380,26,মাদারীপুর সদর,Madaripur Sadar,7900,23.1691,90.2258,,357
+608,380,26,মস্তফাপুর,Mustafapur,7904,23.1691,90.2258,,357
+609,381,26,খালিয়া,Khalia,7911,23.2221,90.0013,,357
+610,381,26,রাজৈর,Rajoir,7910,23.2069,90.0505,,357
+611,203,27,দৌলতপুর,Doulatpur,1860,23.8609,89.9366,,357
+612,,27,,Gheor,1840,23.8609,89.9366,Gheor,357
+613,205,27,ঝিটকা,Jhitka,1831,23.8609,89.9366,Lechhraganj,357
+614,205,27,লেছড়াগঞ্জ,Lechhraganj,1830,23.8609,89.9366,Lechhraganj,357
+615,382,27,বরঙ্গাইল,Barangail,1804,23.8447,89.8631,,357
+616,382,27,গোড়পাড়া,Gorpara,1802,23.8473,89.8707,,357
+617,382,27,মহাদেবপুর,Mahadebpur,1803,23.8499,89.8783,,357
+618,382,27,মানিকগঞ্জ বাজার,Manikganj Bazar,1801,23.8473,89.8707,,357
+619,382,27,মানিকগঞ্জ সদর,Manikganj Sadar,1800,23.8473,89.8707,,357
+620,383,27,বালিয়াটি,Baliati,1811,23.9939,90.0404,,357
 621,383,27,সাটুরিয়া,Saturia,1810,,,,
-622,206,27,,Aricha,1851,23.8178,89.7866,approximate_area,
-623,206,27,শিবালয়,Shibaloy,1850,23.8178,89.7866,approximate_area,
-624,206,27,,Tewta,1852,23.8178,89.7866,approximate_area,
-625,206,27,,Uthli,1853,23.8178,89.7866,approximate_area,
-626,207,27,বাইড়া,Baira,1821,23.8206,90.0727,approximate_area,
-627,207,27,,Joymantop,1822,23.8167,90.1078,approximate_area,
-628,207,27,সিংগাইর,Singair,1820,23.8129,90.1428,approximate_area,
+622,206,27,,Aricha,1851,23.8178,89.7866,,357
+623,206,27,শিবালয়,Shibaloy,1850,23.8178,89.7866,,357
+624,206,27,,Tewta,1852,23.8178,89.7866,,357
+625,206,27,,Uthli,1853,23.8178,89.7866,,357
+626,207,27,বাইড়া,Baira,1821,23.8206,90.0727,,357
+627,207,27,,Joymantop,1822,23.8167,90.1078,,357
+628,207,27,সিংগাইর,Singair,1820,23.8129,90.1428,,357
 629,208,28,গজারিয়া,Gajaria,1510,,,,
-630,208,28,,Hossendi,1511,23.675,90.5462,approximate_area,
-631,208,28,রসুলপুর,Rasulpur,1512,23.5333,90.609,approximate_area,
-632,,28,,Gouragonj,1334,23.5412,90.2538,approximate_area,Lohajong
-633,,28,,Gouragonj,1534,23.45,90.325,approximate_area,Lohajong
-634,,28,হলদিয়া এসও,Haldia SO,1532,23.45,90.325,approximate_area,Lohajong
-635,,28,হাড়িদিয়া,Haridia,1333,23.4608,90.3835,approximate_area,Lohajong
-636,,28,,Haridia DESO,1533,23.45,90.325,approximate_area,Lohajong
-637,,28,,Korhati,1531,23.45,90.3,approximate_area,Lohajong
-638,,28,,Lohajang,1530,23.45,90.35,approximate_area,Lohajong
-639,,28,,Madini Mandal,1335,23.5412,90.2538,approximate_area,Lohajong
-640,,28,মেদিনীমন্ডল ইডিএসও,Medini Mandal EDSO,1535,23.45,90.325,approximate_area,Lohajong
-641,384,28,কথাখালী,Kathakhali,1503,23.55,90.4167,approximate_area,
-642,384,28,,Mirkadim,1502,23.55,90.4167,approximate_area,
-643,384,28,মুন্সীগঞ্জ সদর,Munshiganj Sadar,1500,23.55,90.4167,approximate_area,
-644,384,28,রিকাবীবাজার,Rikabibazar,1501,23.55,90.4167,approximate_area,
-645,209,28,,Ichapur,1542,23.5604,90.3444,approximate_area,
-646,209,28,কোলা,Kola,1541,23.5604,90.3444,approximate_area,
-647,209,28,মালখানগর,Malkha Nagar,1543,23.5604,90.3444,approximate_area,
-648,209,28,,Shekher Nagar,1544,23.5604,90.3444,approximate_area,
-649,209,28,সিরাজদিখান,Sirajdikhan,1540,23.5604,90.3444,approximate_area,
-650,210,28,বাঘড়া,Baghra,1557,23.5364,90.1919,approximate_area,
-651,210,28,,Barikhal,1551,23.5284,90.3663,approximate_area,
-653,210,28,,Hashara,1553,23.5284,90.3663,approximate_area,
-654,210,28,কোলাপাড়া,Kolapara,1554,23.4988,90.2571,approximate_area,
-655,210,28,কুমারভোগ,Kumarbhog,1555,23.5284,90.3663,approximate_area,
-656,210,28,,Mazpara,1552,23.5284,90.3663,approximate_area,
+630,208,28,,Hossendi,1511,23.675,90.5462,,357
+631,208,28,রসুলপুর,Rasulpur,1512,23.5333,90.609,,357
+632,,28,,Gouragonj,1334,23.5412,90.2538,Lohajong,357
+633,,28,,Gouragonj,1534,23.45,90.325,Lohajong,357
+634,,28,হলদিয়া এসও,Haldia SO,1532,23.45,90.325,Lohajong,357
+635,,28,হাড়িদিয়া,Haridia,1333,23.4608,90.3835,Lohajong,357
+636,,28,,Haridia DESO,1533,23.45,90.325,Lohajong,357
+637,,28,,Korhati,1531,23.45,90.3,Lohajong,357
+638,,28,,Lohajang,1530,23.45,90.35,Lohajong,357
+639,,28,,Madini Mandal,1335,23.5412,90.2538,Lohajong,357
+640,,28,মেদিনীমন্ডল ইডিএসও,Medini Mandal EDSO,1535,23.45,90.325,Lohajong,357
+641,384,28,কথাখালী,Kathakhali,1503,23.55,90.4167,,357
+642,384,28,,Mirkadim,1502,23.55,90.4167,,357
+643,384,28,মুন্সীগঞ্জ সদর,Munshiganj Sadar,1500,23.55,90.4167,,357
+644,384,28,রিকাবীবাজার,Rikabibazar,1501,23.55,90.4167,,357
+645,209,28,,Ichapur,1542,23.5604,90.3444,,357
+646,209,28,কোলা,Kola,1541,23.5604,90.3444,,357
+647,209,28,মালখানগর,Malkha Nagar,1543,23.5604,90.3444,,357
+648,209,28,,Shekher Nagar,1544,23.5604,90.3444,,357
+649,209,28,সিরাজদিখান,Sirajdikhan,1540,23.5604,90.3444,,357
+650,210,28,বাঘড়া,Baghra,1557,23.5364,90.1919,,357
+651,210,28,,Barikhal,1551,23.5284,90.3663,,357
+653,210,28,,Hashara,1553,23.5284,90.3663,,357
+654,210,28,কোলাপাড়া,Kolapara,1554,23.4988,90.2571,,357
+655,210,28,কুমারভোগ,Kumarbhog,1555,23.5284,90.3663,,357
+656,210,28,,Mazpara,1552,23.5284,90.3663,,357
 657,210,28,শ্রীনগর,Srinagar,1550,,,,
-658,210,28,,Vaggyakul SO,1556,23.5284,90.3663,approximate_area,
-659,211,28,,Bajrajugini,1523,23.4576,90.4677,approximate_area,
-661,211,28,বেতকাহাট,Betkahat,1521,23.4576,90.4677,approximate_area,
-662,211,28,দিঘিরপাড়,Dighirpar,1525,23.4249,90.4848,approximate_area,
-665,211,28,,Pura EDSO,1526,23.4576,90.4677,approximate_area,
-666,211,28,,Tangibari,1520,23.5126,90.4664,approximate_area,
-667,89,9,ভালুকা,Bhaluka,2240,24.4048,90.3862,approximate_area,
-668,91,9,ফুলবাড়িয়া,Fulbaria,2216,24.6323,90.269,approximate_area,
-669,92,9,,Duttarbazar,2234,24.3738,90.5918,approximate_area,
-670,92,9,,Gaforgaon,2230,24.3738,90.5918,approximate_area,
-671,92,9,কান্দিপাড়া,Kandipara,2233,24.3738,90.5918,approximate_area,
-672,92,9,শিবগঞ্জ,Shibganj,2231,24.3738,90.5918,approximate_area,
-673,92,9,,Usti,2232,24.3738,90.5918,approximate_area,
-674,9,9,গৌরীপুর,Gouripur,2270,24.7597,90.5684,approximate_area,
-677,93,9,হালুয়াঘাট,Haluaghat,2260,25.1171,90.3365,approximate_area,
-679,94,9,আঠারবাড়ি,Atharabari,2282,24.6266,90.7166,approximate_area,
-680,94,9,,Isshwargonj,2280,24.6629,90.6912,approximate_area,
-681,94,9,সোহাগী,Sohagi,2281,24.6992,90.6658,approximate_area,
-682,95,9,মুক্তাগাছা,Muktagachha,2210,24.7648,90.257,approximate_area,
-683,365,9,,Agriculture Universi,2202,24.7192,90.6501,approximate_area,
-684,365,9,,Biddyaganj,2204,24.7192,90.6501,approximate_area,
-685,365,9,,Kawatkhali,2201,24.7192,90.6501,approximate_area,
-686,365,9,ময়মনসিংহ সদর,Mymensingh Sadar,2200,24.7192,90.6501,approximate_area,
-687,365,9,পেয়ারপুর,Pearpur,2205,24.7192,90.6501,approximate_area,
-688,365,9,,Shombhuganj,2203,24.7192,90.6501,approximate_area,
-689,96,9,,Gangail,2291,24.5832,90.7609,approximate_area,
-690,96,9,নান্দাইল,Nandail,2290,24.569,90.6901,approximate_area,
-692,97,9,ফুলপুর,Phulpur,2250,24.9608,90.4552,approximate_area,
-693,97,9,তারাকান্দা,Tarakanda,2252,24.9439,90.4655,approximate_area,
-694,98,9,,Ahmadbad,2221,24.5571,90.4455,approximate_area,
-695,98,9,ধলা,Dhala,2223,24.5324,90.4961,approximate_area,
-696,98,9,রাম অমৃতগঞ্জ,Ram Amritaganj,2222,24.5571,90.4455,approximate_area,
-697,98,9,ত্রিশাল,Trishal,2220,24.5817,90.3948,approximate_area,
-698,212,29,আড়াইহাজার,Araihazar,1450,23.7941,90.6575,approximate_area,
-699,212,29,গোপালদী,Gopaldi,1451,23.8057,90.7103,approximate_area,
-700,,29,,Baidder Bazar,1440,23.7197,90.5634,approximate_area,Baidder Bazar
-701,,29,বড় নগর,Bara Nagar,1441,23.7197,90.5634,approximate_area,Baidder Bazar
-702,,29,,Barodi,1442,23.7197,90.5634,approximate_area,Baidder Bazar
-703,457,29,বন্দর,Bandar,1410,23.6173,90.5283,approximate_area,
-704,457,29,,BIDS,1413,23.6106,90.5234,approximate_area,
-705,457,29,,D.C Mills,1411,23.6106,90.5234,approximate_area,
-706,457,29,মদনগঞ্জ,Madanganj,1414,23.5858,90.522,approximate_area,
-707,457,29,নবীগঞ্জ,Nabiganj,1412,23.6286,90.5197,approximate_area,
-708,,29,ফতুল্লা বাজার,Fatulla Bazar,1421,23.65,90.49,approximate_area,Fatullah
-709,,29,ফতুল্লা,Fatullah,1420,23.65,90.49,approximate_area,Fatullah
-710,385,29,নারায়নগঞ্জ সদর,Narayanganj Sadar,1400,23.7197,90.5634,approximate_area,
-712,214,29,কাঞ্চন,Kanchan,1461,23.831,90.558,approximate_area,
-713,214,29,মুড়াপাড়া,Murapara,1464,23.7871,90.5252,approximate_area,
-714,214,29,,Nagri,1463,23.7986,90.5475,approximate_area,
-715,214,29,রূপগঞ্জ,Rupganj,1460,23.7986,90.5475,approximate_area,
-716,,29,,Adamjeenagar,1431,23.7197,90.5634,approximate_area,Siddirganj
-717,,29,,LN Mills,1432,23.7197,90.5634,approximate_area,Siddirganj
-718,,29,সিদ্ধিরগঞ্জ,Siddirganj,1430,23.7197,90.5634,approximate_area,Siddirganj
-719,215,30,বেলাবো,Belabo,1640,24.1035,90.8458,approximate_area,
-720,19,30,হাতিরদিয়া,Hatirdia,1651,24.1007,90.703,approximate_area,
-721,19,30,কাটাবাড়িয়া,Katabaria,1652,24.1508,90.7608,approximate_area,
-722,19,30,,Monohordi,1650,24.1155,90.7271,approximate_area,
-723,386,30,করিমপুর,Karimpur,1605,23.8874,90.7442,approximate_area,
-724,386,30,মাধবদী,Madhabdi,1604,23.999,90.6925,approximate_area,
-725,386,30,নরসিংদী কলেজ,Narsingdi College,1602,23.9282,90.6994,approximate_area,
-726,386,30,নরসিংদী সদর,Narsingdi Sadar,1600,23.9282,90.6994,approximate_area,
-727,386,30,পাঁচদোনা,Panchdona,1603,23.8983,90.6615,approximate_area,
-728,386,30,,UMC Jute Mills,1601,23.9282,90.6994,approximate_area,
-729,20,30,,Char Sindhur,1612,23.9456,90.6277,approximate_area,
-730,20,30,ঘোড়াশাল,Ghorashal,1613,23.9413,90.6304,approximate_area,
-731,20,30,,Ghorashal Urea Facto,1611,23.9456,90.6277,approximate_area,
-732,20,30,পলাশ,Palash,1610,23.95,90.625,approximate_area,
-733,21,30,বাজার হাসনাবাদ,Bazar Hasnabad,1631,24.0186,90.7129,approximate_area,
-734,21,30,রাধাগঞ্জ বাজার,Radhaganj bazar,1632,24.0186,90.7129,approximate_area,
-735,21,30,রায়পুরা,Raypura,1630,24.0186,90.7129,approximate_area,
+658,210,28,,Vaggyakul SO,1556,23.5284,90.3663,,357
+659,211,28,,Bajrajugini,1523,23.4576,90.4677,,357
+661,211,28,বেতকাহাট,Betkahat,1521,23.4576,90.4677,,357
+662,211,28,দিঘিরপাড়,Dighirpar,1525,23.4249,90.4848,,357
+665,211,28,,Pura EDSO,1526,23.4576,90.4677,,357
+666,211,28,,Tangibari,1520,23.5126,90.4664,,357
+667,89,9,ভালুকা,Bhaluka,2240,24.4048,90.3862,,357
+668,91,9,ফুলবাড়িয়া,Fulbaria,2216,24.6323,90.269,,357
+669,92,9,,Duttarbazar,2234,24.3738,90.5918,,357
+670,92,9,,Gaforgaon,2230,24.3738,90.5918,,357
+671,92,9,কান্দিপাড়া,Kandipara,2233,24.3738,90.5918,,357
+672,92,9,শিবগঞ্জ,Shibganj,2231,24.3738,90.5918,,357
+673,92,9,,Usti,2232,24.3738,90.5918,,357
+674,9,9,গৌরীপুর,Gouripur,2270,24.7597,90.5684,,357
+677,93,9,হালুয়াঘাট,Haluaghat,2260,25.1171,90.3365,,357
+679,94,9,আঠারবাড়ি,Atharabari,2282,24.6266,90.7166,,357
+680,94,9,,Isshwargonj,2280,24.6629,90.6912,,357
+681,94,9,সোহাগী,Sohagi,2281,24.6992,90.6658,,357
+682,95,9,মুক্তাগাছা,Muktagachha,2210,24.7648,90.257,,357
+683,365,9,,Agriculture Universi,2202,24.7192,90.6501,,357
+684,365,9,,Biddyaganj,2204,24.7192,90.6501,,357
+685,365,9,,Kawatkhali,2201,24.7192,90.6501,,357
+686,365,9,ময়মনসিংহ সদর,Mymensingh Sadar,2200,24.7192,90.6501,,357
+687,365,9,পেয়ারপুর,Pearpur,2205,24.7192,90.6501,,357
+688,365,9,,Shombhuganj,2203,24.7192,90.6501,,357
+689,96,9,,Gangail,2291,24.5832,90.7609,,357
+690,96,9,নান্দাইল,Nandail,2290,24.569,90.6901,,357
+692,97,9,ফুলপুর,Phulpur,2250,24.9608,90.4552,,357
+693,97,9,তারাকান্দা,Tarakanda,2252,24.9439,90.4655,,357
+694,98,9,,Ahmadbad,2221,24.5571,90.4455,,357
+695,98,9,ধলা,Dhala,2223,24.5324,90.4961,,357
+696,98,9,রাম অমৃতগঞ্জ,Ram Amritaganj,2222,24.5571,90.4455,,357
+697,98,9,ত্রিশাল,Trishal,2220,24.5817,90.3948,,357
+698,212,29,আড়াইহাজার,Araihazar,1450,23.7941,90.6575,,357
+699,212,29,গোপালদী,Gopaldi,1451,23.8057,90.7103,,357
+700,,29,,Baidder Bazar,1440,23.7197,90.5634,Baidder Bazar,357
+701,,29,বড় নগর,Bara Nagar,1441,23.7197,90.5634,Baidder Bazar,357
+702,,29,,Barodi,1442,23.7197,90.5634,Baidder Bazar,357
+703,457,29,বন্দর,Bandar,1410,23.6173,90.5283,,357
+704,457,29,,BIDS,1413,23.6106,90.5234,,357
+705,457,29,,D.C Mills,1411,23.6106,90.5234,,357
+706,457,29,মদনগঞ্জ,Madanganj,1414,23.5858,90.522,,357
+707,457,29,নবীগঞ্জ,Nabiganj,1412,23.6286,90.5197,,357
+708,,29,ফতুল্লা বাজার,Fatulla Bazar,1421,23.65,90.49,Fatullah,357
+709,,29,ফতুল্লা,Fatullah,1420,23.65,90.49,Fatullah,357
+710,385,29,নারায়নগঞ্জ সদর,Narayanganj Sadar,1400,23.7197,90.5634,,357
+712,214,29,কাঞ্চন,Kanchan,1461,23.831,90.558,,357
+713,214,29,মুড়াপাড়া,Murapara,1464,23.7871,90.5252,,357
+714,214,29,,Nagri,1463,23.7986,90.5475,,357
+715,214,29,রূপগঞ্জ,Rupganj,1460,23.7986,90.5475,,357
+716,,29,,Adamjeenagar,1431,23.7197,90.5634,Siddirganj,357
+717,,29,,LN Mills,1432,23.7197,90.5634,Siddirganj,357
+718,,29,সিদ্ধিরগঞ্জ,Siddirganj,1430,23.7197,90.5634,Siddirganj,357
+719,215,30,বেলাবো,Belabo,1640,24.1035,90.8458,,357
+720,19,30,হাতিরদিয়া,Hatirdia,1651,24.1007,90.703,,357
+721,19,30,কাটাবাড়িয়া,Katabaria,1652,24.1508,90.7608,,357
+722,19,30,,Monohordi,1650,24.1155,90.7271,,357
+723,386,30,করিমপুর,Karimpur,1605,23.8874,90.7442,,357
+724,386,30,মাধবদী,Madhabdi,1604,23.999,90.6925,,357
+725,386,30,নরসিংদী কলেজ,Narsingdi College,1602,23.9282,90.6994,,357
+726,386,30,নরসিংদী সদর,Narsingdi Sadar,1600,23.9282,90.6994,,357
+727,386,30,পাঁচদোনা,Panchdona,1603,23.8983,90.6615,,357
+728,386,30,,UMC Jute Mills,1601,23.9282,90.6994,,357
+729,20,30,,Char Sindhur,1612,23.9456,90.6277,,357
+730,20,30,ঘোড়াশাল,Ghorashal,1613,23.9413,90.6304,,357
+731,20,30,,Ghorashal Urea Facto,1611,23.9456,90.6277,,357
+732,20,30,পলাশ,Palash,1610,23.95,90.625,,357
+733,21,30,বাজার হাসনাবাদ,Bazar Hasnabad,1631,24.0186,90.7129,,357
+734,21,30,রাধাগঞ্জ বাজার,Radhaganj bazar,1632,24.0186,90.7129,,357
+735,21,30,রায়পুরা,Raypura,1630,24.0186,90.7129,,357
 736,216,30,শিবপুর,Shibpur,1620,,,,
 737,36,59,,Susnng Durgapur,2420,,,,
-738,317,59,আটপাড়া,Atpara,2470,24.8112,90.8616,approximate_area,
-739,318,59,বারহাট্টা,Barhatta,2440,24.8984,90.8865,approximate_area,
-740,,59,,Dharampasha,2450,24.8644,90.8339,approximate_area,Dharmapasha
-741,,59,ধোবাউড়া,Dhobaura,2416,,,,Dhobaura
-742,,59,,Sakoai,2417,,,,Dhobaura
-743,320,59,কলমাকান্দা,Kalmakanda,2430,25.0011,90.8077,approximate_area,
-744,321,59,কেন্দুয়া,Kendua,2480,24.6621,90.843,approximate_area,
+738,317,59,আটপাড়া,Atpara,2470,24.8112,90.8616,,357
+739,318,59,বারহাট্টা,Barhatta,2440,24.8984,90.8865,,357
+740,,59,,Dharampasha,2450,24.8644,90.8339,Dharmapasha,357
+741,,59,ধোবাউড়া,Dhobaura,2416,,,Dhobaura,
+742,,59,,Sakoai,2417,,,Dhobaura,
+743,320,59,কলমাকান্দা,Kalmakanda,2430,25.0011,90.8077,,357
+744,321,59,কেন্দুয়া,Kendua,2480,24.6621,90.843,,357
 745,319,59,,Khaliajhri,2460,,,,
-747,322,59,মদন,Madan,2490,24.7158,90.9489,approximate_area,
-748,,59,,Moddoynagar,2456,24.8644,90.8339,approximate_area,Moddhynagar
-749,37,59,মোহনগঞ্জ,Mohanganj,2446,24.8756,90.9777,approximate_area,
-750,323,59,,Baikherhati,2401,24.8644,90.8339,approximate_area,
-751,323,59,,Netrakona Sadar,2400,24.8644,90.8339,approximate_area,
-752,324,59,,Jaria Jhanjhail,2412,25.0867,90.5119,approximate_area,
-753,324,59,,Purbadhola,2410,25.0867,90.5119,approximate_area,
-754,324,59,,Shamgonj,2411,25.0867,90.5119,approximate_area,
-755,217,31,বালিয়াকান্দি,Baliakandi,7730,23.7252,89.7201,approximate_area,
-756,217,31,নালিয়া,Nalia,7731,23.6091,89.6226,approximate_area,
-757,388,31,মৃগীবাজার,Mrigibazar,7723,23.7808,89.4246,approximate_area,
-758,388,31,পাংশা,Pangsha,7720,23.7808,89.4246,approximate_area,
-759,388,31,রামকোল,Ramkol,7721,23.7968,89.3513,approximate_area,
-760,388,31,রতনদিয়া,Ratandia,7722,23.7648,89.4978,approximate_area,
-761,218,31,গোয়ালন্দ,Goalanda,7710,23.7241,89.765,approximate_area,
-762,218,31,খানখানাপুর,Khankhanapur,7711,23.6924,89.7064,approximate_area,
-763,218,31,রাজবাড়ী সদর,Rajbari Sadar,7700,23.7187,89.6105,approximate_area,
-764,219,32,,Bhedorganj,8030,23.2328,90.4242,approximate_area,
-765,22,32,ডামুড্যা,Damudhya,8040,23.2328,90.4242,approximate_area,
-766,220,32,গোসাইরহাট,Gosairhat,8050,23.0934,90.4468,approximate_area,
-767,390,32,জজিরা,Jajira,8010,23.2328,90.4242,approximate_area,
-768,221,32,ভোজেশ্বর,Bhozeshwar,8021,23.2709,90.453,approximate_area,
-769,221,32,ঘড়িষার,Gharisar,8022,23.2707,90.4776,approximate_area,
-770,221,32,কার্তিকপুর,Kartikpur,8024,23.2391,90.4729,approximate_area,
-771,221,32,নড়িয়া,Naria,8020,23.3029,90.4087,approximate_area,
-772,221,32,,Upshi,8023,23.2709,90.453,approximate_area,
-773,389,32,আঙ্গারিয়া,Angaria,8001,23.2578,90.3152,approximate_area,
-774,389,32,চিকন্দি,Chikandi,8002,23.2578,90.3152,approximate_area,
-775,389,32,শরিয়তপুর সদর,Shariatpur Sadar,8000,23.2578,90.3152,approximate_area,
-776,,60,,Bakshigonj,2140,25.0929,90.0827,approximate_area,Bakshigonj
-777,325,60,,Jhinaigati,2120,25.1856,90.0668,approximate_area,
-778,326,60,,Gonopaddi,2151,24.9714,90.1778,approximate_area,
-779,326,60,নকলা,Nakla,2150,24.9714,90.1778,approximate_area,
-780,327,60,হাতীবান্ধা,Hatibandha,2111,25.1311,90.0666,approximate_area,
-781,327,60,নালিতাবাড়ী,Nalitabari,2110,25.0833,90.0195,approximate_area,
-782,,60,,Sherpur Shadar,2100,25.0929,90.0827,approximate_area,Sherpur Shadar
-783,,60,,Shribardi,2130,25.0929,90.0827,approximate_area,Shribardi
-784,150,17,বাসাইল,Basail,1920,24.2857,90.0003,approximate_area,
-785,151,17,ভূঞাপুর,Bhuapur,1960,24.4604,89.8727,approximate_area,
-786,152,17,দেলদুয়ার,Delduar,1910,24.1597,89.9621,approximate_area,
-787,152,17,এলাসিন,Elasin,1913,24.0039,89.9928,approximate_area,
-789,152,17,জাঙ্গালিয়া,Jangalia,1911,23.9854,90.0662,approximate_area,
-790,152,17,,Lowhati,1915,24.0039,89.9928,approximate_area,
+747,322,59,মদন,Madan,2490,24.7158,90.9489,,357
+748,,59,,Moddoynagar,2456,24.8644,90.8339,Moddhynagar,357
+749,37,59,মোহনগঞ্জ,Mohanganj,2446,24.8756,90.9777,,357
+750,323,59,,Baikherhati,2401,24.8644,90.8339,,357
+751,323,59,,Netrakona Sadar,2400,24.8644,90.8339,,357
+752,324,59,,Jaria Jhanjhail,2412,25.0867,90.5119,,357
+753,324,59,,Purbadhola,2410,25.0867,90.5119,,357
+754,324,59,,Shamgonj,2411,25.0867,90.5119,,357
+755,217,31,বালিয়াকান্দি,Baliakandi,7730,23.7252,89.7201,,357
+756,217,31,নালিয়া,Nalia,7731,23.6091,89.6226,,357
+757,388,31,মৃগীবাজার,Mrigibazar,7723,23.7808,89.4246,,357
+758,388,31,পাংশা,Pangsha,7720,23.7808,89.4246,,357
+759,388,31,রামকোল,Ramkol,7721,23.7968,89.3513,,357
+760,388,31,রতনদিয়া,Ratandia,7722,23.7648,89.4978,,357
+761,218,31,গোয়ালন্দ,Goalanda,7710,23.7241,89.765,,357
+762,218,31,খানখানাপুর,Khankhanapur,7711,23.6924,89.7064,,357
+763,218,31,রাজবাড়ী সদর,Rajbari Sadar,7700,23.7187,89.6105,,357
+764,219,32,,Bhedorganj,8030,23.2328,90.4242,,357
+765,22,32,ডামুড্যা,Damudhya,8040,23.2328,90.4242,,357
+766,220,32,গোসাইরহাট,Gosairhat,8050,23.0934,90.4468,,357
+767,390,32,জজিরা,Jajira,8010,23.2328,90.4242,,357
+768,221,32,ভোজেশ্বর,Bhozeshwar,8021,23.2709,90.453,,357
+769,221,32,ঘড়িষার,Gharisar,8022,23.2707,90.4776,,357
+770,221,32,কার্তিকপুর,Kartikpur,8024,23.2391,90.4729,,357
+771,221,32,নড়িয়া,Naria,8020,23.3029,90.4087,,357
+772,221,32,,Upshi,8023,23.2709,90.453,,357
+773,389,32,আঙ্গারিয়া,Angaria,8001,23.2578,90.3152,,357
+774,389,32,চিকন্দি,Chikandi,8002,23.2578,90.3152,,357
+775,389,32,শরিয়তপুর সদর,Shariatpur Sadar,8000,23.2578,90.3152,,357
+776,,60,,Bakshigonj,2140,25.0929,90.0827,Bakshigonj,357
+777,325,60,,Jhinaigati,2120,25.1856,90.0668,,357
+778,326,60,,Gonopaddi,2151,24.9714,90.1778,,357
+779,326,60,নকলা,Nakla,2150,24.9714,90.1778,,357
+780,327,60,হাতীবান্ধা,Hatibandha,2111,25.1311,90.0666,,357
+781,327,60,নালিতাবাড়ী,Nalitabari,2110,25.0833,90.0195,,357
+782,,60,,Sherpur Shadar,2100,25.0929,90.0827,Sherpur Shadar,357
+783,,60,,Shribardi,2130,25.0929,90.0827,Shribardi,357
+784,150,17,বাসাইল,Basail,1920,24.2857,90.0003,,357
+785,151,17,ভূঞাপুর,Bhuapur,1960,24.4604,89.8727,,357
+786,152,17,দেলদুয়ার,Delduar,1910,24.1597,89.9621,,357
+787,152,17,এলাসিন,Elasin,1913,24.0039,89.9928,,357
+789,152,17,জাঙ্গালিয়া,Jangalia,1911,23.9854,90.0662,,357
+790,152,17,,Lowhati,1915,24.0039,89.9928,,357
 791,152,17,,Patharail,1912,,,,
-792,153,17,,D. Pakutia,1982,24.2857,90.0003,approximate_area,
-793,153,17,ধলাপাড়া,Dhalapara,1983,24.2857,90.0003,approximate_area,
-794,153,17,,Ghatial,1980,24.2857,90.0003,approximate_area,
-795,153,17,,Lohani,1984,24.2857,90.0003,approximate_area,
-796,153,17,,Zahidganj,1981,24.2857,90.0003,approximate_area,
-797,154,17,গোপালপুর,Gopalpur,1990,24.5601,89.9218,approximate_area,
-798,154,17,হেমনগর,Hemnagar,1992,24.5658,89.8525,approximate_area,
-799,154,17,,Jhowail,1991,24.5793,89.9353,approximate_area,
-800,155,17,বাল্লাবাজার,Ballabazar,1973,24.3824,90.0006,approximate_area,
-801,155,17,,Elinga,1974,24.3824,90.0006,approximate_area,
-802,155,17,কালিহাতী,Kalihati,1970,24.3824,90.0006,approximate_area,
-804,155,17,নগরবাড়ি এসও,Nagarbari SO,1976,24.3824,90.0006,approximate_area,
-805,155,17,নাগবাড়ি,Nagbari,1972,24.3451,90.0494,approximate_area,
-806,155,17,পলিশা,Palisha,1975,24.3824,90.0006,approximate_area,
-807,155,17,রাজাফৈর,Rajafair,1971,24.4,90.0333,approximate_area,
-808,,17,,Kashkawlia,1930,,,,Kashkaolia
-809,156,17,,Dhobari,1997,24.5793,89.9353,approximate_area,
-810,156,17,মধুপুর,Madhupur,1996,24.6119,90.0315,approximate_area,
-811,12,17,গোড়াই,Gorai,1941,24.0926,90.1623,approximate_area,
-812,12,17,,Jarmuki,1944,24.0977,90.1303,approximate_area,
-813,12,17,,M.C. College,1942,24.0977,90.1303,approximate_area,
-814,12,17,মির্জাপুর,Mirzapur,1940,24.1029,90.0984,approximate_area,
-815,12,17,,Mohera,1945,24.0977,90.1303,approximate_area,
-816,12,17,,Warri paikpara,1943,24.0977,90.1303,approximate_area,
-817,157,17,,Dhuburia,1937,24.0578,89.877,approximate_area,
-818,157,17,নাগরপুর,Nagarpur,1936,24.0578,89.877,approximate_area,
-819,157,17,সলিমাবাদ,Salimabad,1938,24.0578,89.877,approximate_area,
-820,158,17,,Kochua,1951,24.3199,90.1694,approximate_area,
-821,158,17,সখিপুর,Sakhipur,1950,24.3199,90.1694,approximate_area,
-822,371,17,কাগমারী,Kagmari,1901,24.3551,90.0386,approximate_area,
-823,371,17,,Korotia,1903,24.3551,90.0386,approximate_area,
-824,371,17,পুড়াবাড়ি,Purabari,1904,24.3551,90.0386,approximate_area,
-825,371,17,সন্তোষ,Santosh,1902,24.3551,90.0386,approximate_area,
-826,371,17,টাঙ্গাইল সদর,Tangail Sadar,1900,24.3551,90.0386,approximate_area,
-827,229,33,বাগেরহাট সদর,Bagerhat Sadar,9300,22.6953,89.7194,approximate_area,
-828,229,33,,P.C College,9301,22.6953,89.7194,approximate_area,
-829,229,33,,Rangdia,9302,22.6953,89.7194,approximate_area,
-830,,33,,Chalna Ankorage,9350,,,,Chalna Ankorage
-831,,33,মোংলা বন্দর,Mongla Port,9351,,,,Chalna Ankorage
-832,222,33,বড়বাড়িয়া,Barabaria,9361,22.7571,89.6683,approximate_area,
-833,222,33,চিতলমারী,Chitalmari,9360,22.7571,89.6683,approximate_area,
-834,223,33,,Bhanganpar Bazar,9372,22.786,89.689,approximate_area,
-835,223,33,ফকিরহাট,Fakirhat,9370,22.7785,89.7058,approximate_area,
-836,223,33,মানসা,Mansa,9371,22.7935,89.6723,approximate_area,
-837,224,33,কচুয়া,Kachua,9310,22.6526,89.8856,approximate_area,
-838,224,33,,Sonarkola,9311,22.6526,89.8856,approximate_area,
-839,225,33,চর কুলিয়া,Charkulia,9383,22.9044,89.7341,approximate_area,
-840,225,33,দারিয়ালা,Dariala,9382,22.9141,89.739,approximate_area,
-841,225,33,কাহালপুর,Kahalpur,9381,22.9044,89.7341,approximate_area,
-842,225,33,মোল্লাহাট,Mollahat,9380,22.9044,89.7341,approximate_area,
-843,225,33,নগরকান্দি,Nagarkandi,9384,22.8946,89.7292,approximate_area,
-844,225,33,,Pak Gangni,9385,22.9044,89.7341,approximate_area,
+792,153,17,,D. Pakutia,1982,24.2857,90.0003,,357
+793,153,17,ধলাপাড়া,Dhalapara,1983,24.2857,90.0003,,357
+794,153,17,,Ghatial,1980,24.2857,90.0003,,357
+795,153,17,,Lohani,1984,24.2857,90.0003,,357
+796,153,17,,Zahidganj,1981,24.2857,90.0003,,357
+797,154,17,গোপালপুর,Gopalpur,1990,24.5601,89.9218,,357
+798,154,17,হেমনগর,Hemnagar,1992,24.5658,89.8525,,357
+799,154,17,,Jhowail,1991,24.5793,89.9353,,357
+800,155,17,বাল্লাবাজার,Ballabazar,1973,24.3824,90.0006,,357
+801,155,17,,Elinga,1974,24.3824,90.0006,,357
+802,155,17,কালিহাতী,Kalihati,1970,24.3824,90.0006,,357
+804,155,17,নগরবাড়ি এসও,Nagarbari SO,1976,24.3824,90.0006,,357
+805,155,17,নাগবাড়ি,Nagbari,1972,24.3451,90.0494,,357
+806,155,17,পলিশা,Palisha,1975,24.3824,90.0006,,357
+807,155,17,রাজাফৈর,Rajafair,1971,24.4,90.0333,,357
+808,,17,,Kashkawlia,1930,,,Kashkaolia,
+809,156,17,,Dhobari,1997,24.5793,89.9353,,357
+810,156,17,মধুপুর,Madhupur,1996,24.6119,90.0315,,357
+811,12,17,গোড়াই,Gorai,1941,24.0926,90.1623,,357
+812,12,17,,Jarmuki,1944,24.0977,90.1303,,357
+813,12,17,,M.C. College,1942,24.0977,90.1303,,357
+814,12,17,মির্জাপুর,Mirzapur,1940,24.1029,90.0984,,357
+815,12,17,,Mohera,1945,24.0977,90.1303,,357
+816,12,17,,Warri paikpara,1943,24.0977,90.1303,,357
+817,157,17,,Dhuburia,1937,24.0578,89.877,,357
+818,157,17,নাগরপুর,Nagarpur,1936,24.0578,89.877,,357
+819,157,17,সলিমাবাদ,Salimabad,1938,24.0578,89.877,,357
+820,158,17,,Kochua,1951,24.3199,90.1694,,357
+821,158,17,সখিপুর,Sakhipur,1950,24.3199,90.1694,,357
+822,371,17,কাগমারী,Kagmari,1901,24.3551,90.0386,,357
+823,371,17,,Korotia,1903,24.3551,90.0386,,357
+824,371,17,পুড়াবাড়ি,Purabari,1904,24.3551,90.0386,,357
+825,371,17,সন্তোষ,Santosh,1902,24.3551,90.0386,,357
+826,371,17,টাঙ্গাইল সদর,Tangail Sadar,1900,24.3551,90.0386,,357
+827,229,33,বাগেরহাট সদর,Bagerhat Sadar,9300,22.6953,89.7194,,357
+828,229,33,,P.C College,9301,22.6953,89.7194,,357
+829,229,33,,Rangdia,9302,22.6953,89.7194,,357
+830,,33,,Chalna Ankorage,9350,,,Chalna Ankorage,
+831,,33,মোংলা বন্দর,Mongla Port,9351,,,Chalna Ankorage,
+832,222,33,বড়বাড়িয়া,Barabaria,9361,22.7571,89.6683,,357
+833,222,33,চিতলমারী,Chitalmari,9360,22.7571,89.6683,,357
+834,223,33,,Bhanganpar Bazar,9372,22.786,89.689,,357
+835,223,33,ফকিরহাট,Fakirhat,9370,22.7785,89.7058,,357
+836,223,33,মানসা,Mansa,9371,22.7935,89.6723,,357
+837,224,33,কচুয়া,Kachua,9310,22.6526,89.8856,,357
+838,224,33,,Sonarkola,9311,22.6526,89.8856,,357
+839,225,33,চর কুলিয়া,Charkulia,9383,22.9044,89.7341,,357
+840,225,33,দারিয়ালা,Dariala,9382,22.9141,89.739,,357
+841,225,33,কাহালপুর,Kahalpur,9381,22.9044,89.7341,,357
+842,225,33,মোল্লাহাট,Mollahat,9380,22.9044,89.7341,,357
+843,225,33,নগরকান্দি,Nagarkandi,9384,22.8946,89.7292,,357
+844,225,33,,Pak Gangni,9385,22.9044,89.7341,,357
 845,449,33,মোড়েলগঞ্জ,Morelganj,9320,,,,
 846,449,33,,Sannasi Bazar,9321,,,,
 847,449,33,,Telisatee,9322,,,,
-848,227,33,,Foylahat,9341,22.6686,89.6365,approximate_area,
-849,227,33,গৌরম্ভা,Gourambha,9343,22.6686,89.6365,approximate_area,
-850,227,33,রামপাল,Rampal,9340,22.6686,89.6365,approximate_area,
-851,227,33,সোনাতুনিয়া,Sonatunia,9342,22.6686,89.6365,approximate_area,
-852,228,33,রায়েন্দা,Rayenda,9330,22.3096,89.8421,approximate_area,Rayenda
-853,23,34,আলমডাঙ্গা,Alamdanga,7210,23.7899,88.9033,approximate_area,
-854,23,34,হারদী,Hardi,7211,23.7899,88.9033,approximate_area,
-855,391,34,চুয়াডাঙ্গা সদর,Chuadanga Sadar,7200,23.7144,88.8957,approximate_area,
-856,391,34,মুন্সীগঞ্জ,Munshiganj,7201,23.7144,88.8957,approximate_area,
-857,230,34,আন্দুলবাড়িয়া,Andulbaria,7222,23.4804,88.892,approximate_area,
-858,230,34,দামুড়হুদা,Damurhuda,7220,23.6101,88.7798,approximate_area,
-859,230,34,দর্শনা,Darshana,7221,23.5149,88.8019,approximate_area,
-860,,34,,Doulatganj,7230,23.6219,88.8545,approximate_area,Doulatganj
-861,65,5,বাঘারপাড়া,Bagharpara,7470,23.227,89.3375,approximate_area,
-862,65,5,গৌরনগর,Gouranagar,7471,23.227,89.3375,approximate_area,
-863,66,5,চৌগাছা,Chougachha,7410,23.2576,89.0201,approximate_area,
-864,354,5,বসুন্দিয়া,Basundia,7406,23.1245,89.3709,approximate_area,
-865,354,5,চাঁচড়া,Chanchra,7402,23.1484,89.2138,approximate_area,
-866,354,5,চূড়ামনকাটি,Churamankathi,7407,23.23,89.1558,approximate_area,
-867,354,5,,Jessore Airbach,7404,23.1586,89.2586,approximate_area,
-868,354,5,যশোর ক্যান্টনমেন্ট,Jessore canttonment,7403,23.1586,89.2586,approximate_area,
-869,354,5,যশোর সদর,Jessore Sadar,7400,23.1586,89.2586,approximate_area,
-870,354,5,,Jessore Upa-Shahar,7401,23.1586,89.2586,approximate_area,
-871,354,5,রূপদিয়া,Rupdia,7405,23.1315,89.294,approximate_area,
-872,67,5,ঝিকরগাছা,Jhikargachha,7420,23.1113,89.0906,approximate_area,
+848,227,33,,Foylahat,9341,22.6686,89.6365,,357
+849,227,33,গৌরম্ভা,Gourambha,9343,22.6686,89.6365,,357
+850,227,33,রামপাল,Rampal,9340,22.6686,89.6365,,357
+851,227,33,সোনাতুনিয়া,Sonatunia,9342,22.6686,89.6365,,357
+852,228,33,রায়েন্দা,Rayenda,9330,22.3096,89.8421,Rayenda,357
+853,23,34,আলমডাঙ্গা,Alamdanga,7210,23.7899,88.9033,,357
+854,23,34,হারদী,Hardi,7211,23.7899,88.9033,,357
+855,391,34,চুয়াডাঙ্গা সদর,Chuadanga Sadar,7200,23.7144,88.8957,,357
+856,391,34,মুন্সীগঞ্জ,Munshiganj,7201,23.7144,88.8957,,357
+857,230,34,আন্দুলবাড়িয়া,Andulbaria,7222,23.4804,88.892,,357
+858,230,34,দামুড়হুদা,Damurhuda,7220,23.6101,88.7798,,357
+859,230,34,দর্শনা,Darshana,7221,23.5149,88.8019,,357
+860,,34,,Doulatganj,7230,23.6219,88.8545,Doulatganj,357
+861,65,5,বাঘারপাড়া,Bagharpara,7470,23.227,89.3375,,357
+862,65,5,গৌরনগর,Gouranagar,7471,23.227,89.3375,,357
+863,66,5,চৌগাছা,Chougachha,7410,23.2576,89.0201,,357
+864,354,5,বসুন্দিয়া,Basundia,7406,23.1245,89.3709,,357
+865,354,5,চাঁচড়া,Chanchra,7402,23.1484,89.2138,,357
+866,354,5,চূড়ামনকাটি,Churamankathi,7407,23.23,89.1558,,357
+867,354,5,,Jessore Airbach,7404,23.1586,89.2586,,357
+868,354,5,যশোর ক্যান্টনমেন্ট,Jessore canttonment,7403,23.1586,89.2586,,357
+869,354,5,যশোর সদর,Jessore Sadar,7400,23.1586,89.2586,,357
+870,354,5,,Jessore Upa-Shahar,7401,23.1586,89.2586,,357
+871,354,5,রূপদিয়া,Rupdia,7405,23.1315,89.294,,357
+872,67,5,ঝিকরগাছা,Jhikargachha,7420,23.1113,89.0906,,357
 873,68,5,,Keshobpur,7450,,,,
-874,69,5,,Monirampur,7440,23.0263,89.234,approximate_area,
-875,354,5,,Bhugilhat,7462,,,,Noapara
-876,354,5,নোয়াপাড়া,Noapara,7460,23.1783,89.231,approximate_area,Noapara
-877,354,5,রাজঘাট,Rajghat,7461,,,,Noapara
-878,70,5,,Bag Achra,7433,22.9655,88.9701,approximate_area,
-879,70,5,বেনাপোল,Benapole,7431,23.047,88.9059,approximate_area,
-880,70,5,যাদবপুর,Jadabpur,7432,23.0487,89.0122,approximate_area,
-881,70,5,সারসা,Sarsa,7430,23.0572,88.9525,approximate_area,
-882,232,35,হরিণাকুন্ডু,Harinakundu,7310,23.451,89.1023,approximate_area,
-883,392,35,,Jinaidaha Cadet College,7301,23.451,89.1023,approximate_area,
-884,392,35,,Jinaidaha Sadar,7300,23.451,89.1023,approximate_area,
-885,234,35,কোটচাঁদপুর,Kotchandpur,7330,23.4023,89.0137,approximate_area,
-886,235,35,মহেশপুর,Maheshpur,7340,23.3529,88.9122,approximate_area,
-887,392,35,,Hatbar Bazar,7351,23.439,89.1684,approximate_area,Naldanga
-888,392,35,নলডাঙ্গা,Naldanga,7350,23.439,89.1684,approximate_area,Naldanga
-889,236,35,,Kumiradaha,7321,23.6098,89.3147,approximate_area,
-890,236,35,শৈলকুপা,Shailakupa,7320,23.6098,89.3147,approximate_area,
-891,,15,আলাইপুর,Alaipur,9240,22.8116,89.6364,approximate_area,Alaipur
-892,,15,,Belphulia,9242,22.8116,89.6364,approximate_area,Alaipur
-893,,15,রূপসা,Rupsha,9241,22.8116,89.6364,approximate_area,Alaipur
-894,370,15,,Batiaghat,9260,22.7442,89.4143,approximate_area,
-895,370,15,,Surkalee,9261,22.7442,89.4143,approximate_area,
-896,,15,বাজুয়া,Bajua,9272,,,,Chalna Bazar
-897,,15,চালনা বাজার,Chalna Bazar,9270,,,,Chalna Bazar
-898,,15,,Dakup,9271,,,,Chalna Bazar
-899,,15,নলিয়ান,Nalian,9273,,,,Chalna Bazar
-900,454,15,,Chandni Mahal,9221,22.9325,89.5598,approximate_area,
-901,454,15,,Digalia,9220,22.9325,89.5598,approximate_area,
-902,454,15,গাজীরহাট,Gazirhat,9224,22.9899,89.5696,approximate_area,
-903,454,15,,Ghoshghati,9223,22.9325,89.5598,approximate_area,
-904,454,15,সেনহাটি,Senhati,9222,22.8752,89.55,approximate_area,
-905,,15,,Atra Shilpa Area,9207,,,,Khulna Sadar
-906,,15,,BIT Khulna,9203,,,,Khulna Sadar
-907,,15,দৌলতপুর,Doulatpur,9202,,,,Khulna Sadar
-908,,15,,Jahanabad Canttonmen,9205,,,,Khulna Sadar
-909,,15,,Khula Sadar,9100,22.8174,89.5648,approximate_area,Khulna Sadar
-910,,15,,Khulna G.P.O,9000,22.8404,89.5392,approximate_area,Khulna Sadar
-911,,15,,Khulna Shipyard,9201,,,,Khulna Sadar
-912,,15,খুলনা বিশ্ববিদ্যালয়,Khulna University,9208,,,,Khulna Sadar
-913,,15,,Siramani,9204,22.916,89.5062,approximate_area,Khulna Sadar
-914,,15,,Sonali Jute Mills,9206,,,,Khulna Sadar
-915,,15,আমাদি,Amadee,9291,,,,Madinabad
-916,,15,,Madinabad,9290,,,,Madinabad
-917,141,15,,Chandkhali,9284,22.5338,89.2617,approximate_area,
-918,141,15,গড়ইখালী,Garaikhali,9285,22.5829,89.2827,approximate_area,
-919,141,15,,Godaipur,9281,22.5829,89.2827,approximate_area,
-920,141,15,,Kapilmoni,9282,22.5829,89.2827,approximate_area,
-921,141,15,কাটিপাড়া,Katipara,9283,22.6319,89.2579,approximate_area,
-922,141,15,পাইকগাছা,Paikgachha,9280,22.5831,89.3285,approximate_area,
-923,142,15,ফুলতলা,Phultala,9210,,,,Phultala
-924,,15,চুকনগর,Chuknagar,9252,22.8395,89.3086,approximate_area,Sajiara
-925,,15,,Ghonabanda,9251,,,,Sajiara
-926,,15,সাজিয়াড়া,Sajiara,9250,22.823,89.42,approximate_area,Sajiara
-927,,15,শাহাপুর,Shahapur,9253,,,,Sajiara
-928,144,15,,Pak Barasat,9231,22.9359,89.6706,approximate_area,
-929,144,15,,Terakhada,9230,22.9359,89.6706,approximate_area,
-930,145,16,আল্লার দর্গা,Allardarga,7042,24.0245,88.9923,approximate_area,
-931,145,16,ভেড়ামারা,Bheramara,7040,24.0245,88.9923,approximate_area,
-932,145,16,,Ganges Bheramara,7041,24.0245,88.9923,approximate_area,
-933,4,16,জানিপুর,Janipur,7020,23.8003,89.2815,approximate_area,Janipur
-934,4,16,খোকসা,Khoksa,7021,23.8003,89.2815,approximate_area,Janipur
-935,147,16,কুমারখালী,Kumarkhali,7010,23.8613,89.242,approximate_area,
-936,147,16,১০ নং পান্টি,Panti,7011,23.7681,89.2129,approximate_area,
-937,148,16,ইসলামী বিশ্ববিদ্যালয়,Islami University,7003,23.9086,89.1097,approximate_area,
-938,148,16,,Jagati,7002,23.8804,89.0925,approximate_area,
-939,148,16,,Kushtia Mohini,7001,23.9086,89.1097,approximate_area,
-940,148,16,কুষ্টিয়া সদর,Kustia Sadar,7000,23.9368,89.127,approximate_area,
-941,149,16,আমলা সদরপুর,Amla Sadarpur,7032,23.9017,89.0148,approximate_area,
-942,149,16,মিরপুর,Mirpur,7030,23.9372,88.9979,approximate_area,
-943,149,16,পোড়াদহ,Poradaha,7031,23.8662,89.0316,approximate_area,
-944,,16,,Khasmathurapur,7052,23.8843,89.1222,approximate_area,Rafayetpur
-945,,16,,Rafayetpur,7050,23.8843,89.1222,approximate_area,Rafayetpur
-946,,16,,Taragunia,7051,23.8843,89.1222,approximate_area,Rafayetpur
-947,239,36,আড়পাড়া,Arpara,7620,23.3732,89.3764,approximate_area,Arpara
-948,237,36,মাগুরা সদর,Magura Sadar,7600,23.3824,89.4612,approximate_area,
-949,238,36,বিনোদপুর,Binodpur,7631,23.4381,89.504,approximate_area,
-950,238,36,মোহাম্মদপুর,Mohammadpur,7630,23.387,89.5036,approximate_area,
-951,238,36,নহাটা,Nahata,7632,23.3359,89.5032,approximate_area,
-952,,36,,Langalbadh,7611,23.3824,89.4612,approximate_area,Shripur
-953,,36,নাচোল,Nachol,7612,23.3824,89.4612,approximate_area,Shripur
-954,,36,,Shripur,7610,23.3824,89.4612,approximate_area,Shripur
-955,393,37,গাংনী,Gangni,7110,23.7431,88.685,approximate_area,
-956,394,37,আমঝুপি,Amjhupi,7101,23.7431,88.685,approximate_area,
-958,394,37,মেহেরপুর সদর,Meherpur Sadar,7100,23.7431,88.685,approximate_area,
-959,394,37,মুজিবনগর কমপ্লেক্স,Mujib Nagar Complex,7102,23.7431,88.685,approximate_area,
-960,395,38,কালিয়া,Kalia,7520,23.043,89.6309,approximate_area,
-961,,38,বড়দিয়া,Baradia,7514,23.0878,89.6795,approximate_area,Laxmipasha
-962,,38,ইটনা,Itna,7512,23.1569,89.6935,approximate_area,Laxmipasha
-963,,38,,Laxmipasha,7510,23.1729,89.6408,approximate_area,Laxmipasha
-964,,38,লোহাগড়া,Lohagora,7511,23.1729,89.6408,approximate_area,Laxmipasha
-965,,38,নলদী,Naldi,7513,23.274,89.5492,approximate_area,Laxmipasha
-966,,38,,Mohajan,7521,23.043,89.6309,approximate_area,Mohajan
-967,397,38,নড়াইল সদর,Narail Sadar,7500,23.1404,89.6383,approximate_area,
-968,397,38,রতনগঞ্জ,Ratanganj,7501,23.1404,89.6383,approximate_area,
-969,241,39,আশাশুনি,Ashashuni,9460,22.5227,89.2455,approximate_area,
-970,241,39,বড়দল,Baradal,9461,22.5227,89.2455,approximate_area,
-971,242,39,দেবহাটা,Debbhata,9430,22.6297,89.1474,approximate_area,
-972,242,39,,Gurugram,9431,22.6297,89.1474,approximate_area,
-973,243,39,চন্দনপুর,Chandanpur,9415,22.7814,89.0952,approximate_area,
+874,69,5,,Monirampur,7440,23.0263,89.234,,357
+875,354,5,,Bhugilhat,7462,,,Noapara,
+876,354,5,নোয়াপাড়া,Noapara,7460,23.1783,89.231,Noapara,357
+877,354,5,রাজঘাট,Rajghat,7461,,,Noapara,
+878,70,5,,Bag Achra,7433,22.9655,88.9701,,357
+879,70,5,বেনাপোল,Benapole,7431,23.047,88.9059,,357
+880,70,5,যাদবপুর,Jadabpur,7432,23.0487,89.0122,,357
+881,70,5,সারসা,Sarsa,7430,23.0572,88.9525,,357
+882,232,35,হরিণাকুন্ডু,Harinakundu,7310,23.451,89.1023,,357
+883,392,35,,Jinaidaha Cadet College,7301,23.451,89.1023,,357
+884,392,35,,Jinaidaha Sadar,7300,23.451,89.1023,,357
+885,234,35,কোটচাঁদপুর,Kotchandpur,7330,23.4023,89.0137,,357
+886,235,35,মহেশপুর,Maheshpur,7340,23.3529,88.9122,,357
+887,392,35,,Hatbar Bazar,7351,23.439,89.1684,Naldanga,357
+888,392,35,নলডাঙ্গা,Naldanga,7350,23.439,89.1684,Naldanga,357
+889,236,35,,Kumiradaha,7321,23.6098,89.3147,,357
+890,236,35,শৈলকুপা,Shailakupa,7320,23.6098,89.3147,,357
+891,,15,আলাইপুর,Alaipur,9240,22.8116,89.6364,Alaipur,357
+892,,15,,Belphulia,9242,22.8116,89.6364,Alaipur,357
+893,,15,রূপসা,Rupsha,9241,22.8116,89.6364,Alaipur,357
+894,370,15,,Batiaghat,9260,22.7442,89.4143,,357
+895,370,15,,Surkalee,9261,22.7442,89.4143,,357
+896,,15,বাজুয়া,Bajua,9272,,,Chalna Bazar,
+897,,15,চালনা বাজার,Chalna Bazar,9270,,,Chalna Bazar,
+898,,15,,Dakup,9271,,,Chalna Bazar,
+899,,15,নলিয়ান,Nalian,9273,,,Chalna Bazar,
+900,454,15,,Chandni Mahal,9221,22.9325,89.5598,,357
+901,454,15,,Digalia,9220,22.9325,89.5598,,357
+902,454,15,গাজীরহাট,Gazirhat,9224,22.9899,89.5696,,357
+903,454,15,,Ghoshghati,9223,22.9325,89.5598,,357
+904,454,15,সেনহাটি,Senhati,9222,22.8752,89.55,,357
+905,,15,,Atra Shilpa Area,9207,,,Khulna Sadar,
+906,,15,,BIT Khulna,9203,,,Khulna Sadar,
+907,,15,দৌলতপুর,Doulatpur,9202,,,Khulna Sadar,
+908,,15,,Jahanabad Canttonmen,9205,,,Khulna Sadar,
+909,,15,,Khula Sadar,9100,22.8174,89.5648,Khulna Sadar,357
+910,,15,,Khulna G.P.O,9000,22.8404,89.5392,Khulna Sadar,357
+911,,15,,Khulna Shipyard,9201,,,Khulna Sadar,
+912,,15,খুলনা বিশ্ববিদ্যালয়,Khulna University,9208,,,Khulna Sadar,
+913,,15,,Siramani,9204,22.916,89.5062,Khulna Sadar,357
+914,,15,,Sonali Jute Mills,9206,,,Khulna Sadar,
+915,,15,আমাদি,Amadee,9291,,,Madinabad,
+916,,15,,Madinabad,9290,,,Madinabad,
+917,141,15,,Chandkhali,9284,22.5338,89.2617,,357
+918,141,15,গড়ইখালী,Garaikhali,9285,22.5829,89.2827,,357
+919,141,15,,Godaipur,9281,22.5829,89.2827,,357
+920,141,15,,Kapilmoni,9282,22.5829,89.2827,,357
+921,141,15,কাটিপাড়া,Katipara,9283,22.6319,89.2579,,357
+922,141,15,পাইকগাছা,Paikgachha,9280,22.5831,89.3285,,357
+923,142,15,ফুলতলা,Phultala,9210,,,Phultala,
+924,,15,চুকনগর,Chuknagar,9252,22.8395,89.3086,Sajiara,357
+925,,15,,Ghonabanda,9251,,,Sajiara,
+926,,15,সাজিয়াড়া,Sajiara,9250,22.823,89.42,Sajiara,357
+927,,15,শাহাপুর,Shahapur,9253,,,Sajiara,
+928,144,15,,Pak Barasat,9231,22.9359,89.6706,,357
+929,144,15,,Terakhada,9230,22.9359,89.6706,,357
+930,145,16,আল্লার দর্গা,Allardarga,7042,24.0245,88.9923,,357
+931,145,16,ভেড়ামারা,Bheramara,7040,24.0245,88.9923,,357
+932,145,16,,Ganges Bheramara,7041,24.0245,88.9923,,357
+933,4,16,জানিপুর,Janipur,7020,23.8003,89.2815,Janipur,357
+934,4,16,খোকসা,Khoksa,7021,23.8003,89.2815,Janipur,357
+935,147,16,কুমারখালী,Kumarkhali,7010,23.8613,89.242,,357
+936,147,16,১০ নং পান্টি,Panti,7011,23.7681,89.2129,,357
+937,148,16,ইসলামী বিশ্ববিদ্যালয়,Islami University,7003,23.9086,89.1097,,357
+938,148,16,,Jagati,7002,23.8804,89.0925,,357
+939,148,16,,Kushtia Mohini,7001,23.9086,89.1097,,357
+940,148,16,কুষ্টিয়া সদর,Kustia Sadar,7000,23.9368,89.127,,357
+941,149,16,আমলা সদরপুর,Amla Sadarpur,7032,23.9017,89.0148,,357
+942,149,16,মিরপুর,Mirpur,7030,23.9372,88.9979,,357
+943,149,16,পোড়াদহ,Poradaha,7031,23.8662,89.0316,,357
+944,,16,,Khasmathurapur,7052,23.8843,89.1222,Rafayetpur,357
+945,,16,,Rafayetpur,7050,23.8843,89.1222,Rafayetpur,357
+946,,16,,Taragunia,7051,23.8843,89.1222,Rafayetpur,357
+947,239,36,আড়পাড়া,Arpara,7620,23.3732,89.3764,Arpara,357
+948,237,36,মাগুরা সদর,Magura Sadar,7600,23.3824,89.4612,,357
+949,238,36,বিনোদপুর,Binodpur,7631,23.4381,89.504,,357
+950,238,36,মোহাম্মদপুর,Mohammadpur,7630,23.387,89.5036,,357
+951,238,36,নহাটা,Nahata,7632,23.3359,89.5032,,357
+952,,36,,Langalbadh,7611,23.3824,89.4612,Shripur,357
+953,,36,নাচোল,Nachol,7612,23.3824,89.4612,Shripur,357
+954,,36,,Shripur,7610,23.3824,89.4612,Shripur,357
+955,393,37,গাংনী,Gangni,7110,23.7431,88.685,,357
+956,394,37,আমঝুপি,Amjhupi,7101,23.7431,88.685,,357
+958,394,37,মেহেরপুর সদর,Meherpur Sadar,7100,23.7431,88.685,,357
+959,394,37,মুজিবনগর কমপ্লেক্স,Mujib Nagar Complex,7102,23.7431,88.685,,357
+960,395,38,কালিয়া,Kalia,7520,23.043,89.6309,,357
+961,,38,বড়দিয়া,Baradia,7514,23.0878,89.6795,Laxmipasha,357
+962,,38,ইটনা,Itna,7512,23.1569,89.6935,Laxmipasha,357
+963,,38,,Laxmipasha,7510,23.1729,89.6408,Laxmipasha,357
+964,,38,লোহাগড়া,Lohagora,7511,23.1729,89.6408,Laxmipasha,357
+965,,38,নলদী,Naldi,7513,23.274,89.5492,Laxmipasha,357
+966,,38,,Mohajan,7521,23.043,89.6309,Mohajan,357
+967,397,38,নড়াইল সদর,Narail Sadar,7500,23.1404,89.6383,,357
+968,397,38,রতনগঞ্জ,Ratanganj,7501,23.1404,89.6383,,357
+969,241,39,আশাশুনি,Ashashuni,9460,22.5227,89.2455,,357
+970,241,39,বড়দল,Baradal,9461,22.5227,89.2455,,357
+971,242,39,দেবহাটা,Debbhata,9430,22.6297,89.1474,,357
+972,242,39,,Gurugram,9431,22.6297,89.1474,,357
+973,243,39,চন্দনপুর,Chandanpur,9415,22.7814,89.0952,,357
 974,243,39,হামিদপুর,Hamidpur,9413,,,,
-975,243,39,ঝাউডাঙ্গা,Jhaudanga,9412,22.8089,89.0363,approximate_area,
-976,243,39,কলারোয়া,Kalaroa,9410,22.8593,89.043,approximate_area,
-977,243,39,,Khordo,9414,22.7814,89.0952,approximate_area,
+975,243,39,ঝাউডাঙ্গা,Jhaudanga,9412,22.8089,89.0363,,357
+976,243,39,কলারোয়া,Kalaroa,9410,22.8593,89.043,,357
+977,243,39,,Khordo,9414,22.7814,89.0952,,357
 978,243,39,মুরারিকাটী,Murarikati,9411,,,,
-979,244,39,কালিগঞ্জ উপ,Kaliganj UPO,9440,22.6297,89.1474,approximate_area,
-980,244,39,,Nalta Mubaroknagar,9441,22.6297,89.1474,approximate_area,
-981,244,39,রতনপুর,Ratanpur,9442,22.6297,89.1474,approximate_area,
-982,,39,বুড়িগোয়ালিনী,Buri Goalini,9453,22.3081,89.1964,approximate_area,Nakipur
-983,,39,গাবুরা,Gabura,9454,22.2847,89.2738,approximate_area,Nakipur
-984,,39,হবিনগর,Habinagar,9455,22.3081,89.1964,approximate_area,Nakipur
-985,,39,নকিপুর,Nakipur,9450,22.3314,89.1191,approximate_area,Nakipur
-986,,39,,Naobeki,9452,22.3081,89.1964,approximate_area,Nakipur
-987,,39,,Noornagar,9451,22.3081,89.1964,approximate_area,Nakipur
-988,398,39,,Budhhat,9403,22.6297,89.1474,approximate_area,
-989,398,39,গুণাকরকাটী,Gunakar kati,9402,22.6297,89.1474,approximate_area,
-990,398,39,,Satkhira Islamia Acc,9401,22.6297,89.1474,approximate_area,
-991,398,39,সাতক্ষীরা সদর,Satkhira Sadar,9400,22.6297,89.1474,approximate_area,
-992,245,39,পাটকেলঘাটা,Patkelghata,9421,22.7733,89.1605,approximate_area,
-993,245,39,তালা,Taala,9420,22.7733,89.1605,approximate_area,
-994,123,13,আদমদিঘি,Adamdighi,5890,24.8089,88.987,approximate_area,
-995,123,13,,Nasharatpur,5892,24.8089,88.987,approximate_area,
-996,123,13,সান্তাহার,Santahar,5891,24.8089,88.987,approximate_area,
-997,124,13,বোগরা ক্যান্টনমেন্ট,Bogra Canttonment,5801,24.806,89.3138,approximate_area,
-998,124,13,বোগরা সদর,Bogra Sadar,5800,24.806,89.3138,approximate_area,
-999,125,13,৬নং ধুনট সদর,Dhunat,5850,24.6859,89.5414,approximate_area,
+979,244,39,কালিগঞ্জ উপ,Kaliganj UPO,9440,22.6297,89.1474,,357
+980,244,39,,Nalta Mubaroknagar,9441,22.6297,89.1474,,357
+981,244,39,রতনপুর,Ratanpur,9442,22.6297,89.1474,,357
+982,,39,বুড়িগোয়ালিনী,Buri Goalini,9453,22.3081,89.1964,Nakipur,357
+983,,39,গাবুরা,Gabura,9454,22.2847,89.2738,Nakipur,357
+984,,39,হবিনগর,Habinagar,9455,22.3081,89.1964,Nakipur,357
+985,,39,নকিপুর,Nakipur,9450,22.3314,89.1191,Nakipur,357
+986,,39,,Naobeki,9452,22.3081,89.1964,Nakipur,357
+987,,39,,Noornagar,9451,22.3081,89.1964,Nakipur,357
+988,398,39,,Budhhat,9403,22.6297,89.1474,,357
+989,398,39,গুণাকরকাটী,Gunakar kati,9402,22.6297,89.1474,,357
+990,398,39,,Satkhira Islamia Acc,9401,22.6297,89.1474,,357
+991,398,39,সাতক্ষীরা সদর,Satkhira Sadar,9400,22.6297,89.1474,,357
+992,245,39,পাটকেলঘাটা,Patkelghata,9421,22.7733,89.1605,,357
+993,245,39,তালা,Taala,9420,22.7733,89.1605,,357
+994,123,13,আদমদিঘি,Adamdighi,5890,24.8089,88.987,,357
+995,123,13,,Nasharatpur,5892,24.8089,88.987,,357
+996,123,13,সান্তাহার,Santahar,5891,24.8089,88.987,,357
+997,124,13,বোগরা ক্যান্টনমেন্ট,Bogra Canttonment,5801,24.806,89.3138,,357
+998,124,13,বোগরা সদর,Bogra Sadar,5800,24.806,89.3138,,357
+999,125,13,৬নং ধুনট সদর,Dhunat,5850,24.6859,89.5414,,357
 1000,125,13,গোসাইবাড়ি,Gosaibari,5851,,,,
-1001,126,13,দুপচাঁচিয়া,Dupchachia,5880,24.8441,89.1789,approximate_area,
-1002,126,13,তালোড়া,Talora,5881,24.8441,89.1789,approximate_area,
-1003,127,13,,Gabtoli,5820,24.806,89.3138,approximate_area,
-1004,127,13,সুখানপুকুর,Sukhanpukur,5821,24.806,89.3138,approximate_area,
-1005,128,13,কাহালু,Kahalu,5870,24.806,89.3138,approximate_area,
-1006,129,13,নন্দীগ্রাম,Nandigram,5860,24.806,89.3138,approximate_area,
-1007,130,13,চন্দনবাইশা,Chandan Baisha,5831,24.8,89.5833,approximate_area,
-1008,130,13,সারিয়াকান্দি সদর,Sariakandi,5830,24.8846,89.57,approximate_area,
-1009,131,13,চান্দাইকোনা,Chandaikona,5841,24.5505,89.5063,approximate_area,
-1010,131,13,,Palli Unnyan Accadem,5842,24.6135,89.4611,approximate_area,
-1011,131,13,শেরপুর,Sherpur,5840,24.6765,89.4159,approximate_area,
-1012,132,13,শিবগঞ্জ,Shibganj,5810,25.0015,89.3227,approximate_area,
+1001,126,13,দুপচাঁচিয়া,Dupchachia,5880,24.8441,89.1789,,357
+1002,126,13,তালোড়া,Talora,5881,24.8441,89.1789,,357
+1003,127,13,,Gabtoli,5820,24.806,89.3138,,357
+1004,127,13,সুখানপুকুর,Sukhanpukur,5821,24.806,89.3138,,357
+1005,128,13,কাহালু,Kahalu,5870,24.806,89.3138,,357
+1006,129,13,নন্দীগ্রাম,Nandigram,5860,24.806,89.3138,,357
+1007,130,13,চন্দনবাইশা,Chandan Baisha,5831,24.8,89.5833,,357
+1008,130,13,সারিয়াকান্দি সদর,Sariakandi,5830,24.8846,89.57,,357
+1009,131,13,চান্দাইকোনা,Chandaikona,5841,24.5505,89.5063,,357
+1010,131,13,,Palli Unnyan Accadem,5842,24.6135,89.4611,,357
+1011,131,13,শেরপুর,Sherpur,5840,24.6765,89.4159,,357
+1012,132,13,শিবগঞ্জ,Shibganj,5810,25.0015,89.3227,,357
 1013,368,13,,Sonatola,5826,,,,
-1014,411,48,ভোলাহাট,Bholahat,6330,24.953,88.1957,approximate_area,
-1015,413,48,,Amnura,6303,24.6194,88.403,approximate_area,
-1016,413,48,,Chapinawbganj Sadar,6300,24.5992,88.2939,approximate_area,
-1017,413,48,রাজারামপুর,Rajarampur,6301,24.5797,88.2741,approximate_area,
-1018,413,48,রামচন্দ্রপুর,Ramchandrapur,6302,24.5987,88.2046,approximate_area,
-1019,412,48,,Mandumala,6311,24.7303,88.4203,approximate_area,
-1020,412,48,নাচোল,Nachol,6310,24.7303,88.4203,approximate_area,
-1021,,48,গোমস্তাপুর,Gomashtapur,6321,24.6962,88.2995,approximate_area,Rohanpur
-1022,,48,,Rohanpur,6320,24.6962,88.2995,approximate_area,Rohanpur
-1023,28,48,,Kansart,6341,24.6962,88.2995,approximate_area,
-1024,28,48,,Manaksha,6342,24.6962,88.2995,approximate_area,
-1025,28,48,,Shibganj U.P.O,6340,24.6962,88.2995,approximate_area,
-1026,268,45,,Akklepur,5940,25.0971,89.1033,approximate_area,
-1027,268,45,জামালগঞ্জ,Jamalganj,5941,25.0971,89.1033,approximate_area,
-1028,268,45,তিলকপুর,Tilakpur,5942,25.0971,89.1033,approximate_area,
-1029,404,45,জয়পুরহাট সদর,Joypurhat Sadar,5900,25.0971,89.1033,approximate_area,
-1030,405,45,কালাই,Kalai,5930,25.0617,89.1665,approximate_area,
-1031,269,45,ক্ষেতলাল,Khetlal,5920,25.0389,89.1214,approximate_area,
-1032,27,45,পাঁচবিবি,Panchbibi,5910,25.1907,89.0221,approximate_area,
-1033,270,46,আহসানগঞ্জ,Ahsanganj,6596,24.7398,88.9639,approximate_area,Ahsanganj
-1034,270,46,,Bandai,6597,24.7398,88.9639,approximate_area,Ahsanganj
-1035,276,46,বদলগাছী,Badalgachhi,6570,24.9678,88.9074,approximate_area,
+1014,411,48,ভোলাহাট,Bholahat,6330,24.953,88.1957,,357
+1015,413,48,,Amnura,6303,24.6194,88.403,,357
+1016,413,48,,Chapinawbganj Sadar,6300,24.5992,88.2939,,357
+1017,413,48,রাজারামপুর,Rajarampur,6301,24.5797,88.2741,,357
+1018,413,48,রামচন্দ্রপুর,Ramchandrapur,6302,24.5987,88.2046,,357
+1019,412,48,,Mandumala,6311,24.7303,88.4203,,357
+1020,412,48,নাচোল,Nachol,6310,24.7303,88.4203,,357
+1021,,48,গোমস্তাপুর,Gomashtapur,6321,24.6962,88.2995,Rohanpur,357
+1022,,48,,Rohanpur,6320,24.6962,88.2995,Rohanpur,357
+1023,28,48,,Kansart,6341,24.6962,88.2995,,357
+1024,28,48,,Manaksha,6342,24.6962,88.2995,,357
+1025,28,48,,Shibganj U.P.O,6340,24.6962,88.2995,,357
+1026,268,45,,Akklepur,5940,25.0971,89.1033,,357
+1027,268,45,জামালগঞ্জ,Jamalganj,5941,25.0971,89.1033,,357
+1028,268,45,তিলকপুর,Tilakpur,5942,25.0971,89.1033,,357
+1029,404,45,জয়পুরহাট সদর,Joypurhat Sadar,5900,25.0971,89.1033,,357
+1030,405,45,কালাই,Kalai,5930,25.0617,89.1665,,357
+1031,269,45,ক্ষেতলাল,Khetlal,5920,25.0389,89.1214,,357
+1032,27,45,পাঁচবিবি,Panchbibi,5910,25.1907,89.0221,,357
+1033,270,46,আহসানগঞ্জ,Ahsanganj,6596,24.7398,88.9639,Ahsanganj,357
+1034,270,46,,Bandai,6597,24.7398,88.9639,Ahsanganj,357
+1035,276,46,বদলগাছী,Badalgachhi,6570,24.9678,88.9074,,357
 1036,271,46,,Dhamuirhat,6580,,,,
-1037,272,46,মহাদেবপুর,Mahadebpur,6530,24.9186,88.7511,approximate_area,
+1037,272,46,মহাদেবপুর,Mahadebpur,6530,24.9186,88.7511,,357
 1038,406,46,নওগাঁ সদর,Naogaon Sadar,6500,,,,
-1039,273,46,নিয়ামতপুর,Niamatpur,6520,24.8354,88.5646,approximate_area,
-1040,273,46,নিতপুর,Nitpur,6550,25.0285,88.4611,approximate_area,
-1041,273,46,,Panguria,6552,25.0285,88.4611,approximate_area,
-1042,273,46,,Porsa,6551,25.0285,88.4611,approximate_area,
-1043,274,46,পত্নীতলা,Patnitala,6540,25.0462,88.7515,approximate_area,
-1044,455,46,বলিহার,Balihar,6512,24.816,88.7098,approximate_area,Prasadpur
-1045,455,46,মান্দা,Manda,6511,24.7989,88.7028,approximate_area,Prasadpur
-1046,455,46,প্রসাদপুর,Prasadpur,6510,24.833,88.7168,approximate_area,Prasadpur
-1047,275,46,কাশিমপুর,Kashimpur,6591,24.7398,88.9639,approximate_area,
-1048,275,46,রানীনগর,Raninagar,6590,24.7398,88.9639,approximate_area,
-1049,450,46,,Moduhil,6561,25.1198,88.6013,approximate_area,
-1050,450,46,সাপাহার,Sapahar,6560,25.1198,88.6013,approximate_area,
-1051,,47,আব্দুলপুর,Abdulpur,6422,24.2581,88.9859,approximate_area,Gopalpur UPO
-1052,,47,,Gopalpur U.P.O,6420,24.2581,88.9859,approximate_area,Gopalpur UPO
-1053,,47,লালপুর এসও,Lalpur S.O,6421,24.2581,88.9859,approximate_area,Gopalpur UPO
-1054,,47,বারইগ্রাম,Baraigram,6432,24.2952,89.0063,approximate_area,Harua
-1055,,47,দয়ারামপুর,Dayarampur,6431,24.2952,89.0063,approximate_area,Harua
-1056,,47,হারুয়া,Harua,6430,24.2952,89.0063,approximate_area,Harua
-1057,409,47,,Hatgurudaspur,6440,24.3519,89.0462,approximate_area,
-1058,,47,,Laxman,6410,24.3519,89.0462,approximate_area,Laxman
-1059,410,47,,Baiddyabal Gharia,6402,24.3519,89.0462,approximate_area,
-1060,410,47,,Digapatia,6401,24.3519,89.0462,approximate_area,
-1061,410,47,০২ নং মাধনগর,Madhnagar,6403,24.3519,89.0462,approximate_area,
-1062,410,47,নাটোর সদর,Natore Sadar,6400,24.3519,89.0462,approximate_area,
-1063,279,47,সিংড়া,Singra,6450,24.5026,89.1462,approximate_area,
-1064,135,14,বনওয়ারীনগর,Banwarinagar,6650,24.0793,89.4358,approximate_area,Banwarinagar
-1065,134,14,বেড়া,Bera,6680,24.0782,89.6326,approximate_area,
-1066,134,14,কাশীনাথপুর,Kashinathpur,6682,23.9657,89.6076,approximate_area,
-1067,134,14,চর নাকালিয়া,Nakalia,6681,24.0347,89.6655,approximate_area,
-1068,134,14,পুরান ভারেঙ্গা,Puran Bharenga,6683,24.0262,89.6352,approximate_area,
-1069,3,14,ভাঙ্গুড়া,Bhangura,6640,24.0793,89.4358,approximate_area,
-1070,11,14,চাটমোহর,Chatmohar,6630,24.2296,89.2911,approximate_area,
-1071,133,14,দেবোত্তর,Debottar,6610,24.0793,89.4358,approximate_area,Debottar
+1039,273,46,নিয়ামতপুর,Niamatpur,6520,24.8354,88.5646,,357
+1040,273,46,নিতপুর,Nitpur,6550,25.0285,88.4611,,357
+1041,273,46,,Panguria,6552,25.0285,88.4611,,357
+1042,273,46,,Porsa,6551,25.0285,88.4611,,357
+1043,274,46,পত্নীতলা,Patnitala,6540,25.0462,88.7515,,357
+1044,455,46,বলিহার,Balihar,6512,24.816,88.7098,Prasadpur,357
+1045,455,46,মান্দা,Manda,6511,24.7989,88.7028,Prasadpur,357
+1046,455,46,প্রসাদপুর,Prasadpur,6510,24.833,88.7168,Prasadpur,357
+1047,275,46,কাশিমপুর,Kashimpur,6591,24.7398,88.9639,,357
+1048,275,46,রানীনগর,Raninagar,6590,24.7398,88.9639,,357
+1049,450,46,,Moduhil,6561,25.1198,88.6013,,357
+1050,450,46,সাপাহার,Sapahar,6560,25.1198,88.6013,,357
+1051,,47,আব্দুলপুর,Abdulpur,6422,24.2581,88.9859,Gopalpur UPO,357
+1052,,47,,Gopalpur U.P.O,6420,24.2581,88.9859,Gopalpur UPO,357
+1053,,47,লালপুর এসও,Lalpur S.O,6421,24.2581,88.9859,Gopalpur UPO,357
+1054,,47,বারইগ্রাম,Baraigram,6432,24.2952,89.0063,Harua,357
+1055,,47,দয়ারামপুর,Dayarampur,6431,24.2952,89.0063,Harua,357
+1056,,47,হারুয়া,Harua,6430,24.2952,89.0063,Harua,357
+1057,409,47,,Hatgurudaspur,6440,24.3519,89.0462,,357
+1058,,47,,Laxman,6410,24.3519,89.0462,Laxman,357
+1059,410,47,,Baiddyabal Gharia,6402,24.3519,89.0462,,357
+1060,410,47,,Digapatia,6401,24.3519,89.0462,,357
+1061,410,47,০২ নং মাধনগর,Madhnagar,6403,24.3519,89.0462,,357
+1062,410,47,নাটোর সদর,Natore Sadar,6400,24.3519,89.0462,,357
+1063,279,47,সিংড়া,Singra,6450,24.5026,89.1462,,357
+1064,135,14,বনওয়ারীনগর,Banwarinagar,6650,24.0793,89.4358,Banwarinagar,357
+1065,134,14,বেড়া,Bera,6680,24.0782,89.6326,,357
+1066,134,14,কাশীনাথপুর,Kashinathpur,6682,23.9657,89.6076,,357
+1067,134,14,চর নাকালিয়া,Nakalia,6681,24.0347,89.6655,,357
+1068,134,14,পুরান ভারেঙ্গা,Puran Bharenga,6683,24.0262,89.6352,,357
+1069,3,14,ভাঙ্গুড়া,Bhangura,6640,24.0793,89.4358,,357
+1070,11,14,চাটমোহর,Chatmohar,6630,24.2296,89.2911,,357
+1071,133,14,দেবোত্তর,Debottar,6610,24.0793,89.4358,Debottar,357
 1072,136,14,,Dhapari,6621,,,,
 1073,136,14,ঈশ্বরদী,Ishwardi,6620,,,,
 1074,136,14,পাকশী,Pakshi,6622,,,,
 1075,136,14,রাজাপুর,Rajapur,6623,,,,
-1076,369,14,,Hamayetpur,6602,24.0034,89.2493,approximate_area,
-1077,369,14,,Kaliko Cotton Mills,6601,24.0034,89.2493,approximate_area,
-1078,369,14,পাবনা সদর,Pabna Sadar,6600,24.0034,89.2493,approximate_area,
-1079,452,14,,Sathia,6670,24.0793,89.4358,approximate_area,
-1080,137,14,সাগরকান্দি,Sagarkandi,6661,23.8505,89.5954,approximate_area,
-1081,137,14,সুজানগর,Sujanagar,6660,23.8505,89.5954,approximate_area,
-1082,60,4,০৬ নং আড়ানী,Arani,6281,24.2878,88.8621,approximate_area,
-1083,60,4,বাঘা,Bagha,6280,24.1978,88.8464,approximate_area,
-1084,349,4,ভবানীগঞ্জ,Bhabaniganj,6250,24.5837,88.8216,approximate_area,Bhabaniganj
-1085,349,4,,Taharpur,6251,24.5837,88.8216,approximate_area,Bhabaniganj
-1086,61,4,চারঘাট,Charghat,6270,24.2821,88.7585,approximate_area,
-1087,61,4,,Sarda,6271,24.2821,88.7585,approximate_area,
-1088,350,4,দুর্গাপুর,Durgapur,6240,24.4466,88.7636,approximate_area,
-1089,351,4,,Godagari,6290,24.4683,88.3236,approximate_area,
-1090,351,4,,Premtoli,6291,24.4683,88.3236,approximate_area,
-1091,,4,,Khodmohanpur,6220,24.4461,88.7166,approximate_area,Khod Mohanpur
-1092,,4,,Lalitganj,6210,,,,Lalitganj
-1093,,4,,Rajshahi Sugar Mills,6211,,,,Lalitganj
-1094,,4,শ্যামপুর,Shyampur,6212,,,,Lalitganj
-1095,352,4,পুটিয়া,Putia,6260,24.4461,88.7166,approximate_area,
-1096,,4,বিনোদপুর বাজার,Binodpur Bazar,6206,,,,Rajshahi Sadar
-1097,,4,ঘোড়ামারা,Ghuramara,6100,24.3663,88.605,approximate_area,Rajshahi Sadar
-1098,,4,কাজলা,Kazla,6204,,,,Rajshahi Sadar
-1099,,4,রাজশাহী ক্যান্টনমেন্ট,Rajshahi Canttonment,6202,,,,Rajshahi Sadar
-1100,,4,রাজশাহী কোর্ট,Rajshahi Court,6201,,,,Rajshahi Sadar
-1101,,4,রাজশাহী সদর,Rajshahi Sadar,6000,24.3644,88.6049,approximate_area,Rajshahi Sadar
-1102,,4,রাজশাহী বিশ্ববিদ্যালয়,Rajshahi University,6205,,,,Rajshahi Sadar
-1103,,4,সাপুরা,Sapura,6203,,,,Rajshahi Sadar
-1104,64,4,,Tanor,6230,24.5909,88.5778,approximate_area,
-1105,,49,,Baiddya Jam Toil,6730,24.4083,89.5358,approximate_area,Baiddya Jam Toil
-1106,281,49,বেলকুচি,Belkuchi,6740,24.2981,89.7041,approximate_area,
+1076,369,14,,Hamayetpur,6602,24.0034,89.2493,,357
+1077,369,14,,Kaliko Cotton Mills,6601,24.0034,89.2493,,357
+1078,369,14,পাবনা সদর,Pabna Sadar,6600,24.0034,89.2493,,357
+1079,452,14,,Sathia,6670,24.0793,89.4358,,357
+1080,137,14,সাগরকান্দি,Sagarkandi,6661,23.8505,89.5954,,357
+1081,137,14,সুজানগর,Sujanagar,6660,23.8505,89.5954,,357
+1082,60,4,০৬ নং আড়ানী,Arani,6281,24.2878,88.8621,,357
+1083,60,4,বাঘা,Bagha,6280,24.1978,88.8464,,357
+1084,349,4,ভবানীগঞ্জ,Bhabaniganj,6250,24.5837,88.8216,Bhabaniganj,357
+1085,349,4,,Taharpur,6251,24.5837,88.8216,Bhabaniganj,357
+1086,61,4,চারঘাট,Charghat,6270,24.2821,88.7585,,357
+1087,61,4,,Sarda,6271,24.2821,88.7585,,357
+1088,350,4,দুর্গাপুর,Durgapur,6240,24.4466,88.7636,,357
+1089,351,4,,Godagari,6290,24.4683,88.3236,,357
+1090,351,4,,Premtoli,6291,24.4683,88.3236,,357
+1091,,4,,Khodmohanpur,6220,24.4461,88.7166,Khod Mohanpur,357
+1092,,4,,Lalitganj,6210,,,Lalitganj,
+1093,,4,,Rajshahi Sugar Mills,6211,,,Lalitganj,
+1094,,4,শ্যামপুর,Shyampur,6212,,,Lalitganj,
+1095,352,4,পুটিয়া,Putia,6260,24.4461,88.7166,,357
+1096,,4,বিনোদপুর বাজার,Binodpur Bazar,6206,,,Rajshahi Sadar,
+1097,,4,ঘোড়ামারা,Ghuramara,6100,24.3663,88.605,Rajshahi Sadar,357
+1098,,4,কাজলা,Kazla,6204,,,Rajshahi Sadar,
+1099,,4,রাজশাহী ক্যান্টনমেন্ট,Rajshahi Canttonment,6202,,,Rajshahi Sadar,
+1100,,4,রাজশাহী কোর্ট,Rajshahi Court,6201,,,Rajshahi Sadar,
+1101,,4,রাজশাহী সদর,Rajshahi Sadar,6000,24.3644,88.6049,Rajshahi Sadar,357
+1102,,4,রাজশাহী বিশ্ববিদ্যালয়,Rajshahi University,6205,,,Rajshahi Sadar,
+1103,,4,সাপুরা,Sapura,6203,,,Rajshahi Sadar,
+1104,64,4,,Tanor,6230,24.5909,88.5778,,357
+1105,,49,,Baiddya Jam Toil,6730,24.4083,89.5358,Baiddya Jam Toil,357
+1106,281,49,বেলকুচি,Belkuchi,6740,24.2981,89.7041,,357
 1107,281,49,এনায়েতপুর,Enayetpur,6751,,,,
-1108,281,49,রাজাপুর,Rajapur,6742,24.3496,89.7059,approximate_area,
-1109,281,49,সোহাগপুর,Sohagpur,6741,24.3238,89.705,approximate_area,
-1110,281,49,স্থল,Sthal,6752,24.1972,89.7272,approximate_area,
-1111,,49,,Dhangora,6720,24.4083,89.5358,approximate_area,Dhangora
-1112,,49,,Malonga,6721,24.4083,89.5358,approximate_area,Dhangora
-1113,416,49,গান্দাইল,Gandail,6712,24.6115,89.6328,approximate_area,
-1114,416,49,কাজীপুর,Kazipur,6710,24.6115,89.6328,approximate_area,
-1115,416,49,,Shuvgachha,6711,24.6115,89.6328,approximate_area,
-1116,29,49,জার্মিতা,Jamirta,6772,24.1484,89.6499,approximate_area,
-1117,29,49,কৈজুরী,Kaijuri,6773,24.1525,89.649,approximate_area,
-1118,29,49,পোরজনা,Porjana,6771,24.1565,89.6481,approximate_area,
-1119,29,49,শাহজাদপুর,Shahjadpur,6770,24.1525,89.649,approximate_area,
+1108,281,49,রাজাপুর,Rajapur,6742,24.3496,89.7059,,357
+1109,281,49,সোহাগপুর,Sohagpur,6741,24.3238,89.705,,357
+1110,281,49,স্থল,Sthal,6752,24.1972,89.7272,,357
+1111,,49,,Dhangora,6720,24.4083,89.5358,Dhangora,357
+1112,,49,,Malonga,6721,24.4083,89.5358,Dhangora,357
+1113,416,49,গান্দাইল,Gandail,6712,24.6115,89.6328,,357
+1114,416,49,কাজীপুর,Kazipur,6710,24.6115,89.6328,,357
+1115,416,49,,Shuvgachha,6711,24.6115,89.6328,,357
+1116,29,49,জার্মিতা,Jamirta,6772,24.1484,89.6499,,357
+1117,29,49,কৈজুরী,Kaijuri,6773,24.1525,89.649,,357
+1118,29,49,পোরজনা,Porjana,6771,24.1565,89.6481,,357
+1119,29,49,শাহজাদপুর,Shahjadpur,6770,24.1525,89.649,,357
 1120,418,49,রাইপুর,Raipur,6701,,,,
 1121,418,49,রশিদাবাদ,Rashidabad,6702,,,,
 1122,418,49,সিরাজগঞ্জ সদর,Sirajganj Sadar,6700,,,,
-1123,282,49,,Tarash,6780,24.4303,89.3722,approximate_area,
-1124,283,49,লাহিড়ী মোহনপুর,Lahiri Mohanpur,6762,24.3016,89.5942,approximate_area,
-1125,283,49,সলপ,Salap,6763,24.2905,89.6183,approximate_area,
-1126,283,49,উল্লাপাড়া,Ullapara,6760,24.3128,89.5701,approximate_area,
-1127,283,49,,Ullapara R.S,6761,24.3016,89.5942,approximate_area,
-1128,,8,বাঙ্গলা হিলি,Bangla Hili,5270,,,,Bangla Hili
-1129,358,8,,Biral,5210,25.6252,88.5595,approximate_area,
-1130,84,8,বিরামপুর,Birampur,5266,25.3891,88.9933,approximate_area,
-1131,85,8,বীরগঞ্জ,Birganj,5220,25.8623,88.654,approximate_area,
-1132,360,8,,Chrirbandar,5240,25.5223,88.9504,approximate_area,
-1133,360,8,,Ranirbandar,5241,25.5223,88.9504,approximate_area,
+1123,282,49,,Tarash,6780,24.4303,89.3722,,357
+1124,283,49,লাহিড়ী মোহনপুর,Lahiri Mohanpur,6762,24.3016,89.5942,,357
+1125,283,49,সলপ,Salap,6763,24.2905,89.6183,,357
+1126,283,49,উল্লাপাড়া,Ullapara,6760,24.3128,89.5701,,357
+1127,283,49,,Ullapara R.S,6761,24.3016,89.5942,,357
+1128,,8,বাঙ্গলা হিলি,Bangla Hili,5270,,,Bangla Hili,
+1129,358,8,,Biral,5210,25.6252,88.5595,,357
+1130,84,8,বিরামপুর,Birampur,5266,25.3891,88.9933,,357
+1131,85,8,বীরগঞ্জ,Birganj,5220,25.8623,88.654,,357
+1132,360,8,,Chrirbandar,5240,25.5223,88.9504,,357
+1133,360,8,,Ranirbandar,5241,25.5223,88.9504,,357
 1134,8,8,দিনাজপুর রাজবাড়ি,Dinajpur Rajbari,5201,,,,
 1135,8,8,দিনাজপুর সদর,Dinajpur Sadar,5200,,,,
-1136,86,8,খানসামা,Khansama,5230,25.9248,88.7307,approximate_area,
-1137,86,8,,Pakarhat,5231,25.9248,88.7307,approximate_area,
-1138,,8,,Maharajganj,5226,,,,Maharajganj
-1139,87,8,দাউদপুর,Daudpur,5281,25.402,89.1115,approximate_area,
-1140,87,8,গোপালপুর,Gopalpur,5282,25.3627,89.0479,approximate_area,
-1141,87,8,নবাবগঞ্জ,Nababganj,5280,25.3824,89.0797,approximate_area,
-1142,,8,ঘোড়াঘাট,Ghoraghat,5291,,,,Osmanpur
-1143,,8,ওসমানপুর,Osmanpur,5290,,,,Osmanpur
-1144,88,8,পার্বতীপুর,Parbatipur,5250,25.6637,88.9309,approximate_area,
-1145,361,8,ফুলবাড়ি,Phulbari,5260,25.4998,88.9543,approximate_area,
-1146,359,8,,Setabganj,5216,25.6252,88.5595,approximate_area,Setabganj
-1147,297,53,বোনারপাড়া,Bonarpara,5750,,,,Bonarpara
-1148,297,53,সাঘাটা,Saghata,5751,,,,Bonarpara
+1136,86,8,খানসামা,Khansama,5230,25.9248,88.7307,,357
+1137,86,8,,Pakarhat,5231,25.9248,88.7307,,357
+1138,,8,,Maharajganj,5226,,,Maharajganj,
+1139,87,8,দাউদপুর,Daudpur,5281,25.402,89.1115,,357
+1140,87,8,গোপালপুর,Gopalpur,5282,25.3627,89.0479,,357
+1141,87,8,নবাবগঞ্জ,Nababganj,5280,25.3824,89.0797,,357
+1142,,8,ঘোড়াঘাট,Ghoraghat,5291,,,Osmanpur,
+1143,,8,ওসমানপুর,Osmanpur,5290,,,Osmanpur,
+1144,88,8,পার্বতীপুর,Parbatipur,5250,25.6637,88.9309,,357
+1145,361,8,ফুলবাড়ি,Phulbari,5260,25.4998,88.9543,,357
+1146,359,8,,Setabganj,5216,25.6252,88.5595,Setabganj,357
+1147,297,53,বোনারপাড়া,Bonarpara,5750,,,Bonarpara,
+1148,297,53,সাঘাটা,Saghata,5751,,,Bonarpara,
 1149,426,53,গাইবান্ধা সদর,Gaibandha Sadar,5700,,,,
 1150,427,53,,Gobindhaganj,5740,,,,
 1151,427,53,মহিমাগঞ্জ,Mahimaganj,5741,,,,
-1152,296,53,পলাশবাড়ি,Palashbari,5730,25.2821,89.353,approximate_area,
-1153,425,53,ভরতখালী,Bharatkhali,5761,25.1721,89.5866,approximate_area,
-1154,425,53,ফুলছড়ি,Phulchhari,5760,25.1721,89.5866,approximate_area,
-1155,428,53,নলডাঙ্গা,Naldanga,5711,25.4869,89.4661,approximate_area,
-1156,428,53,সাদুল্লাপুর,Saadullapur,5710,25.4869,89.4661,approximate_area,
-1157,429,53,বামনডাঙ্গা,Bamandanga,5721,25.535,89.4466,approximate_area,
-1158,429,53,সুন্দরগঞ্জ,Sundarganj,5720,25.568,89.5222,approximate_area,
-1159,298,54,ভূরুঙ্গামারী,Bhurungamari,5670,26.1198,89.6677,approximate_area,
-1160,300,54,চিলমারী,Chilmari,5630,25.5561,89.671,approximate_area,
-1161,300,54,,Jorgachh,5631,25.5561,89.671,approximate_area,
-1162,430,54,কুড়িগ্রাম সদর,Kurigram Sadar,5600,25.7244,89.6004,approximate_area,
-1163,430,54,পান্ডুল,Pandul,5601,25.7244,89.6004,approximate_area,
-1164,430,54,ফুলবাড়ি,Phulbari,5680,25.949,89.5559,approximate_area,
+1152,296,53,পলাশবাড়ি,Palashbari,5730,25.2821,89.353,,357
+1153,425,53,ভরতখালী,Bharatkhali,5761,25.1721,89.5866,,357
+1154,425,53,ফুলছড়ি,Phulchhari,5760,25.1721,89.5866,,357
+1155,428,53,নলডাঙ্গা,Naldanga,5711,25.4869,89.4661,,357
+1156,428,53,সাদুল্লাপুর,Saadullapur,5710,25.4869,89.4661,,357
+1157,429,53,বামনডাঙ্গা,Bamandanga,5721,25.535,89.4466,,357
+1158,429,53,সুন্দরগঞ্জ,Sundarganj,5720,25.568,89.5222,,357
+1159,298,54,ভূরুঙ্গামারী,Bhurungamari,5670,26.1198,89.6677,,357
+1160,300,54,চিলমারী,Chilmari,5630,25.5561,89.671,,357
+1161,300,54,,Jorgachh,5631,25.5561,89.671,,357
+1162,430,54,কুড়িগ্রাম সদর,Kurigram Sadar,5600,25.7244,89.6004,,357
+1163,430,54,পান্ডুল,Pandul,5601,25.7244,89.6004,,357
+1164,430,54,ফুলবাড়ি,Phulbari,5680,25.949,89.5559,,357
 1165,431,54,,Nageshwar,5660,,,,
-1166,302,54,নাজিমখাঁন,Nazimkhan,5611,25.7412,89.6513,approximate_area,
-1167,302,54,রাজারহাট,Rajarhat,5610,25.7412,89.6513,approximate_area,
-1168,299,54,রাজীবপুর,Rajibpur,5650,25.4388,89.7944,approximate_area,
+1166,302,54,নাজিমখাঁন,Nazimkhan,5611,25.7412,89.6513,,357
+1167,302,54,রাজারহাট,Rajarhat,5610,25.7412,89.6513,,357
+1168,299,54,রাজীবপুর,Rajibpur,5650,25.4388,89.7944,,357
 1169,303,54,রৌমারী,Roumari,5640,,,,
-1170,432,54,বাজারহাট,Bazarhat,5621,25.659,89.6183,approximate_area,
-1171,432,54,উলিপুর,Ulipur,5620,25.659,89.6183,approximate_area,
-1172,304,55,আদিতমারী,Aditmari,5510,25.9254,89.355,approximate_area,
-1173,305,55,হাতীবান্ধা,Hatibandha,5530,26.1249,89.1408,approximate_area,
+1170,432,54,বাজারহাট,Bazarhat,5621,25.659,89.6183,,357
+1171,432,54,উলিপুর,Ulipur,5620,25.659,89.6183,,357
+1172,304,55,আদিতমারী,Aditmari,5510,25.9254,89.355,,357
+1173,305,55,হাতীবান্ধা,Hatibandha,5530,26.1249,89.1408,,357
 1174,433,55,কুলাঘাট এসও,Kulaghat SO,5502,,,,
 1175,433,55,লালমনিরহাট সদর,Lalmonirhat Sadar,5500,,,,
 1176,433,55,মোগলহাট,Moghalhat,5501,,,,
-1177,434,55,বাউরা,Baura,5541,26.25,89.0833,approximate_area,
-1178,434,55,বুড়িমারী,Burimari,5542,26.3878,88.9254,approximate_area,
-1179,434,55,পাটগ্রাম,Patgram,5540,26.3488,89.0352,approximate_area,
-1180,306,55,তুষভান্ডার,Tushbhandar,5520,25.9646,89.197,approximate_area,Tushbhandar
-1181,309,56,ডিমলা,Dimla,5350,26.1269,88.94,approximate_area,
-1182,309,56,ঘাগা খড়িবাড়ি,Ghaga Kharibari,5351,26.1269,88.94,approximate_area,
-1183,435,56,চিলাহাটি,Chilahati,5341,26.2417,88.8026,approximate_area,
-1184,435,56,ডোমার,Domar,5340,26.106,88.8206,approximate_area,
-1185,307,56,জলঢাকা,Jaldhaka,5330,26.0223,89.0158,approximate_area,
-1186,308,56,,Kishoriganj,5320,25.9036,89.0314,approximate_area,
-1187,436,56,নীলফামারী সদর,Nilphamari Sadar,5300,26.0297,88.917,approximate_area,
-1188,436,56,,Nilphamari Sugar Mil,5301,26.0297,88.917,approximate_area,
-1189,34,56,সৈয়দপুর,Syedpur,5310,25.7777,88.8917,approximate_area,
-1190,34,56,সৈয়দপুর উপশহর,Syedpur Upashahar,5311,25.7777,88.8917,approximate_area,
-1191,35,57,বোদা,Boda,5010,26.1998,88.5552,approximate_area,
-1192,,57,,Chotto Dab,5040,,,,Chotto Dab
-1193,,57,মির্জাপুর,Mirjapur,5041,,,,Chotto Dab
-1194,311,57,,Dabiganj,5020,26.0631,88.6224,approximate_area,
+1177,434,55,বাউরা,Baura,5541,26.25,89.0833,,357
+1178,434,55,বুড়িমারী,Burimari,5542,26.3878,88.9254,,357
+1179,434,55,পাটগ্রাম,Patgram,5540,26.3488,89.0352,,357
+1180,306,55,তুষভান্ডার,Tushbhandar,5520,25.9646,89.197,Tushbhandar,357
+1181,309,56,ডিমলা,Dimla,5350,26.1269,88.94,,357
+1182,309,56,ঘাগা খড়িবাড়ি,Ghaga Kharibari,5351,26.1269,88.94,,357
+1183,435,56,চিলাহাটি,Chilahati,5341,26.2417,88.8026,,357
+1184,435,56,ডোমার,Domar,5340,26.106,88.8206,,357
+1185,307,56,জলঢাকা,Jaldhaka,5330,26.0223,89.0158,,357
+1186,308,56,,Kishoriganj,5320,25.9036,89.0314,,357
+1187,436,56,নীলফামারী সদর,Nilphamari Sadar,5300,26.0297,88.917,,357
+1188,436,56,,Nilphamari Sugar Mil,5301,26.0297,88.917,,357
+1189,34,56,সৈয়দপুর,Syedpur,5310,25.7777,88.8917,,357
+1190,34,56,সৈয়দপুর উপশহর,Syedpur Upashahar,5311,25.7777,88.8917,,357
+1191,35,57,বোদা,Boda,5010,26.1998,88.5552,,357
+1192,,57,,Chotto Dab,5040,,,Chotto Dab,
+1193,,57,মির্জাপুর,Mirjapur,5041,,,Chotto Dab,
+1194,311,57,,Dabiganj,5020,26.0631,88.6224,,357
 1195,437,57,পঞ্চগড় সদর,Panchagarh Sadar,5000,,,,
-1196,312,57,তেঁতুলিয়া,Tetulia,5030,26.4917,88.3397,approximate_area,
-1197,52,2,,Badarganj,5430,25.6742,89.0538,approximate_area,
+1196,312,57,তেঁতুলিয়া,Tetulia,5030,26.4917,88.3397,,357
+1197,52,2,,Badarganj,5430,25.6742,89.0538,,357
 1198,52,2,শ্যামপুর,Shyampur,5431,,,,
-1199,348,2,গংগাচড়া,Gangachara,5410,25.6974,89.301,approximate_area,
-1200,53,2,হারাগাছ,Haragachh,5441,25.8139,89.3364,approximate_area,
-1201,53,2,কাউনিয়া,Kaunia,5440,25.7742,89.4204,approximate_area,
-1202,346,2,মিঠাপুকুর,Mithapukur,5460,25.5724,89.2751,approximate_area,
-1203,54,2,পীরগাছা,Pirgachha,5450,25.6569,89.4309,approximate_area,
-1204,345,2,আলমনগর,Alamnagar,5402,25.732,89.2649,approximate_area,
-1205,345,2,মাহিগঞ্জ,Mahiganj,5403,25.7313,89.2875,approximate_area,
-1206,345,2,,Rangpur Cadet Colleg,5404,25.7317,89.2762,approximate_area,
-1207,345,2,,Rangpur Carmiecal Col,5405,25.7317,89.2762,approximate_area,
-1208,345,2,রংপুর সদর,Rangpur Sadar,5400,25.7317,89.2762,approximate_area,
-1209,345,2,,Rangpur Upa-Shahar,5401,25.7317,89.2762,approximate_area,
+1199,348,2,গংগাচড়া,Gangachara,5410,25.6974,89.301,,357
+1200,53,2,হারাগাছ,Haragachh,5441,25.8139,89.3364,,357
+1201,53,2,কাউনিয়া,Kaunia,5440,25.7742,89.4204,,357
+1202,346,2,মিঠাপুকুর,Mithapukur,5460,25.5724,89.2751,,357
+1203,54,2,পীরগাছা,Pirgachha,5450,25.6569,89.4309,,357
+1204,345,2,আলমনগর,Alamnagar,5402,25.732,89.2649,,357
+1205,345,2,মাহিগঞ্জ,Mahiganj,5403,25.7313,89.2875,,357
+1206,345,2,,Rangpur Cadet Colleg,5404,25.7317,89.2762,,357
+1207,345,2,,Rangpur Carmiecal Col,5405,25.7317,89.2762,,357
+1208,345,2,রংপুর সদর,Rangpur Sadar,5400,25.7317,89.2762,,357
+1209,345,2,,Rangpur Upa-Shahar,5401,25.7317,89.2762,,357
 1210,347,2,তারাগঞ্জ,Taraganj,5420,,,,
-1211,313,58,বালিয়াডাঙ্গী,Baliadangi,5140,26.0866,88.278,approximate_area,
-1212,313,58,,Lahiri,5141,26.1456,88.2941,approximate_area,
-1213,,58,জীবনপুর,Jibanpur,5130,,,,Jibanpur
-1214,315,58,পীরগঞ্জ,Pirganj,5110,25.8559,88.3594,approximate_area,
+1211,313,58,বালিয়াডাঙ্গী,Baliadangi,5140,26.0866,88.278,,357
+1212,313,58,,Lahiri,5141,26.1456,88.2941,,357
+1213,,58,জীবনপুর,Jibanpur,5130,,,Jibanpur,
+1214,315,58,পীরগঞ্জ,Pirganj,5110,25.8559,88.3594,,357
 1215,315,58,পীরগঞ্জ,Pirganj,5470,,,,
-1216,316,58,নেকমরদ,Nekmarad,5121,25.9801,88.2645,approximate_area,
-1217,316,58,রাণীশংকৈল,Rani Sankail,5120,25.9801,88.2645,approximate_area,
+1216,316,58,নেকমরদ,Nekmarad,5121,25.9801,88.2645,,357
+1217,316,58,রাণীশংকৈল,Rani Sankail,5120,25.9801,88.2645,,357
 1218,438,58,রুহিয়া,Ruhia,5103,,,,
 1219,438,58,শিবগঞ্জ,Shibganj,5102,,,,
 1220,438,58,ঠাকুরগাঁও রোড,Thakurgaon Road,5101,,,,
 1221,438,58,ঠাকুরগাঁও সদর,Thakurgaon Sadar,5100,,,,
 1222,284,50,,Azmireeganj,3360,,,,
-1223,419,50,বাহুবল,Bahubal,3310,24.3613,91.4365,approximate_area,
-1224,30,50,বানিয়াচং,Baniachang,3350,24.5186,91.3579,approximate_area,
-1225,30,50,যাত্রাপাশা,Jatrapasha,3351,24.5186,91.3579,approximate_area,
-1226,30,50,,Kadirganj,3352,24.5186,91.3579,approximate_area,
-1227,285,50,,Chandpurbagan,3321,24.1981,91.5199,approximate_area,
-1228,285,50,চুনারুঘাট,Chunarughat,3320,24.1981,91.5199,approximate_area,
-1229,285,50,নরপতি,Narapati,3322,24.1981,91.5199,approximate_area,
-1230,420,50,গোপায়া,Gopaya,3302,24.3331,91.4339,approximate_area,
-1231,420,50,,Hobiganj Sadar,3300,24.3331,91.4339,approximate_area,
-1232,420,50,শায়েস্তাগঞ্জ,Shaestaganj,3301,24.3331,91.4339,approximate_area,
-1233,,50,,Kalauk,3340,24.3613,91.4365,approximate_area,Kalauk
-1234,,50,লাখাই,Lakhai,3341,24.3613,91.4365,approximate_area,Kalauk
-1235,287,50,ইটাখোলা,Itakhola,3331,24.15,91.3667,approximate_area,
-1236,287,50,মাধবপুর,Madhabpur,3330,24.1004,91.2951,approximate_area,
-1237,287,50,,Saihamnagar,3333,24.1252,91.3309,approximate_area,
-1238,287,50,,Shahajibazar,3332,24.1252,91.3309,approximate_area,
-1239,288,50,দিগলবাক,Digalbak,3373,24.6146,91.541,approximate_area,
-1240,288,50,,Golduba,3372,24.6146,91.541,approximate_area,
-1241,288,50,গোপলার বাজার,Goplarbazar,3371,24.6146,91.541,approximate_area,
-1242,288,50,ইনাতগঞ্জ,Inathganj,3374,24.6625,91.5652,approximate_area,
-1243,288,50,নবীগঞ্জ,Nabiganj,3370,24.5667,91.5167,approximate_area,
+1223,419,50,বাহুবল,Bahubal,3310,24.3613,91.4365,,357
+1224,30,50,বানিয়াচং,Baniachang,3350,24.5186,91.3579,,357
+1225,30,50,যাত্রাপাশা,Jatrapasha,3351,24.5186,91.3579,,357
+1226,30,50,,Kadirganj,3352,24.5186,91.3579,,357
+1227,285,50,,Chandpurbagan,3321,24.1981,91.5199,,357
+1228,285,50,চুনারুঘাট,Chunarughat,3320,24.1981,91.5199,,357
+1229,285,50,নরপতি,Narapati,3322,24.1981,91.5199,,357
+1230,420,50,গোপায়া,Gopaya,3302,24.3331,91.4339,,357
+1231,420,50,,Hobiganj Sadar,3300,24.3331,91.4339,,357
+1232,420,50,শায়েস্তাগঞ্জ,Shaestaganj,3301,24.3331,91.4339,,357
+1233,,50,,Kalauk,3340,24.3613,91.4365,Kalauk,357
+1234,,50,লাখাই,Lakhai,3341,24.3613,91.4365,Kalauk,357
+1235,287,50,ইটাখোলা,Itakhola,3331,24.15,91.3667,,357
+1236,287,50,মাধবপুর,Madhabpur,3330,24.1004,91.2951,,357
+1237,287,50,,Saihamnagar,3333,24.1252,91.3309,,357
+1238,287,50,,Shahajibazar,3332,24.1252,91.3309,,357
+1239,288,50,দিগলবাক,Digalbak,3373,24.6146,91.541,,357
+1240,288,50,,Golduba,3372,24.6146,91.541,,357
+1241,288,50,গোপলার বাজার,Goplarbazar,3371,24.6146,91.541,,357
+1242,288,50,ইনাতগঞ্জ,Inathganj,3374,24.6625,91.5652,,357
+1243,288,50,নবীগঞ্জ,Nabiganj,3370,24.5667,91.5167,,357
 1244,289,51,বড়লেখা,Baralekha,3250,,,,
 1245,289,51,,Dhakkhinbag,3252,,,,
 1246,289,51,জুড়ী,Juri,3251,,,,
 1247,289,51,,Purbashahabajpur,3253,,,,
-1248,290,51,কমলগঞ্জ,Kamalganj,3220,24.3826,91.9019,approximate_area,
-1249,290,51,,Keramatnaga,3221,24.3826,91.9019,approximate_area,
-1250,290,51,,Munshibazar,3224,24.3826,91.9019,approximate_area,
-1251,290,51,পাতরাখোলা,Patrakhola,3222,24.3826,91.9019,approximate_area,
-1252,290,51,শমশেরনগর,Shamsher Nagar,3223,24.3826,91.9019,approximate_area,
-1254,456,51,,Kajaldhara,3234,24.5333,92.05,approximate_area,
-1255,456,51,করিমপুর,Karimpur,3235,24.5333,92.05,approximate_area,
-1256,456,51,কুলাউড়া,Kulaura,3230,24.5333,92.05,approximate_area,
-1257,456,51,,Langla,3232,24.5333,92.05,approximate_area,
-1258,456,51,,Prithimpasha,3233,24.5333,92.05,approximate_area,
-1259,456,51,টিলাগাঁও,Tillagaon,3231,24.5333,92.05,approximate_area,
-1260,421,51,,Afrozganj,3203,24.5268,91.8135,approximate_area,
-1261,421,51,বড়কাপন,Barakapan,3201,24.5268,91.8135,approximate_area,
-1262,421,51,,Monumukh,3202,24.5268,91.8135,approximate_area,
-1263,421,51,মৌলভীবাজার সদর,Moulvibazar Sadar,3200,24.5268,91.8135,approximate_area,
-1264,422,51,রাজনগর,Rajnagar,3240,24.5268,91.8135,approximate_area,
+1248,290,51,কমলগঞ্জ,Kamalganj,3220,24.3826,91.9019,,357
+1249,290,51,,Keramatnaga,3221,24.3826,91.9019,,357
+1250,290,51,,Munshibazar,3224,24.3826,91.9019,,357
+1251,290,51,পাতরাখোলা,Patrakhola,3222,24.3826,91.9019,,357
+1252,290,51,শমশেরনগর,Shamsher Nagar,3223,24.3826,91.9019,,357
+1254,456,51,,Kajaldhara,3234,24.5333,92.05,,357
+1255,456,51,করিমপুর,Karimpur,3235,24.5333,92.05,,357
+1256,456,51,কুলাউড়া,Kulaura,3230,24.5333,92.05,,357
+1257,456,51,,Langla,3232,24.5333,92.05,,357
+1258,456,51,,Prithimpasha,3233,24.5333,92.05,,357
+1259,456,51,টিলাগাঁও,Tillagaon,3231,24.5333,92.05,,357
+1260,421,51,,Afrozganj,3203,24.5268,91.8135,,357
+1261,421,51,বড়কাপন,Barakapan,3201,24.5268,91.8135,,357
+1262,421,51,,Monumukh,3202,24.5268,91.8135,,357
+1263,421,51,মৌলভীবাজার সদর,Moulvibazar Sadar,3200,24.5268,91.8135,,357
+1264,422,51,রাজনগর,Rajnagar,3240,24.5268,91.8135,,357
 1265,31,51,কালীঘাট,Kalighat,3212,,,,
 1266,31,51,,Khejurichhara,3213,,,,
 1267,31,51,,Narain Chora,3211,,,,
 1268,31,51,সাতগাঁও,Satgaon,3214,,,,
-1269,31,51,শ্রীমঙ্গল,Srimangal,3210,24.3065,91.7296,approximate_area,
+1269,31,51,শ্রীমঙ্গল,Srimangal,3210,24.3065,91.7296,,357
 1270,291,52,,Bishamsapur,3010,,,,
-1271,32,52,ছাতক,Chhatak,3080,24.8517,91.7191,approximate_area,
-1272,32,52,,Chhatak Cement Facto,3081,24.8517,91.7191,approximate_area,
-1273,32,52,,Chhatak Paper Mills,3082,24.8517,91.7191,approximate_area,
+1271,32,52,ছাতক,Chhatak,3080,24.8517,91.7191,,357
+1272,32,52,,Chhatak Cement Facto,3081,24.8517,91.7191,,357
+1273,32,52,,Chhatak Paper Mills,3082,24.8517,91.7191,,357
 1274,32,52,,Chourangi Bazar,3893,,,,
-1275,32,52,,Gabindaganj,3083,24.8517,91.7191,approximate_area,
-1276,32,52,,Gabindaganj Natun Ba,3084,24.8517,91.7191,approximate_area,
-1277,32,52,ইসলামাবাদ,Islamabad,3088,24.8517,91.7191,approximate_area,
-1278,32,52,জাহিদপুর,Jahidpur,3087,24.8333,91.65,approximate_area,
-1279,32,52,খুরমা,Khurma,3085,24.8701,91.7882,approximate_area,
-1280,32,52,,Moinpur,3086,24.8517,91.7191,approximate_area,
-1281,,52,,Dhirai Chandpur,3040,24.9086,91.5303,approximate_area,Dhirai Chandpur
-1282,,52,জগদল,Jagdal,3041,24.9086,91.5303,approximate_area,Dhirai Chandpur
-1283,451,52,দুয়ারা বাজার,Duara bazar,3070,24.9086,91.5303,approximate_area,
-1284,,52,,Ghungiar,3050,24.9086,91.5303,approximate_area,Ghungiar
-1285,293,52,,Atuajan,3062,24.9086,91.5303,approximate_area,
-1286,293,52,,Hasan Fatemapur,3063,24.9086,91.5303,approximate_area,
-1287,293,52,,Jagnnathpur,3060,24.9086,91.5303,approximate_area,
-1288,293,52,,Rasulganj,3064,24.9086,91.5303,approximate_area,
-1289,293,52,,Shiramsi,3065,24.9086,91.5303,approximate_area,
-1290,293,52,সৈয়দপুর,Syedpur,3061,24.9086,91.5303,approximate_area,
-1291,,52,সাচনা,Sachna,3020,25.0097,91.2356,approximate_area,Sachna
-1292,424,52,পাগলা,Pagla,3001,24.9212,91.4475,approximate_area,
-1293,424,52,পাথারিয়া,Patharia,3002,24.9212,91.4475,approximate_area,
-1294,424,52,সুনামগঞ্জ সদর,Sunamganj Sadar,3000,24.9212,91.4475,approximate_area,
+1275,32,52,,Gabindaganj,3083,24.8517,91.7191,,357
+1276,32,52,,Gabindaganj Natun Ba,3084,24.8517,91.7191,,357
+1277,32,52,ইসলামাবাদ,Islamabad,3088,24.8517,91.7191,,357
+1278,32,52,জাহিদপুর,Jahidpur,3087,24.8333,91.65,,357
+1279,32,52,খুরমা,Khurma,3085,24.8701,91.7882,,357
+1280,32,52,,Moinpur,3086,24.8517,91.7191,,357
+1281,,52,,Dhirai Chandpur,3040,24.9086,91.5303,Dhirai Chandpur,357
+1282,,52,জগদল,Jagdal,3041,24.9086,91.5303,Dhirai Chandpur,357
+1283,451,52,দুয়ারা বাজার,Duara bazar,3070,24.9086,91.5303,,357
+1284,,52,,Ghungiar,3050,24.9086,91.5303,Ghungiar,357
+1285,293,52,,Atuajan,3062,24.9086,91.5303,,357
+1286,293,52,,Hasan Fatemapur,3063,24.9086,91.5303,,357
+1287,293,52,,Jagnnathpur,3060,24.9086,91.5303,,357
+1288,293,52,,Rasulganj,3064,24.9086,91.5303,,357
+1289,293,52,,Shiramsi,3065,24.9086,91.5303,,357
+1290,293,52,সৈয়দপুর,Syedpur,3061,24.9086,91.5303,,357
+1291,,52,সাচনা,Sachna,3020,25.0097,91.2356,Sachna,357
+1292,424,52,পাগলা,Pagla,3001,24.9212,91.4475,,357
+1293,424,52,পাথারিয়া,Patharia,3002,24.9212,91.4475,,357
+1294,424,52,সুনামগঞ্জ সদর,Sunamganj Sadar,3000,24.9212,91.4475,,357
 1295,295,52,তাহিরপুর,Tahirpur,3030,,,,
-1296,6,6,বালাগঞ্জ,Balaganj,3120,24.6573,91.826,approximate_area,
-1297,6,6,বেগমপুর,Begumpur,3125,24.6996,91.7447,approximate_area,
-1298,6,6,,Brahman Shashon,3122,24.6996,91.7447,approximate_area,
-1299,6,6,গহরপুর,Gaharpur,3128,24.6996,91.7447,approximate_area,
-1300,6,6,গোয়ালাবাজার,Goala Bazar,3124,24.7061,91.7327,approximate_area,
-1301,6,6,কড়ুয়া,Karua,3121,24.6996,91.7447,approximate_area,
-1302,6,6,,Kathal Khair,3127,24.6996,91.7447,approximate_area,
-1303,6,6,নতুন বাজার,Natun Bazar,3129,24.6996,91.7447,approximate_area,
-1304,6,6,ওমরপুর,Omarpur,3126,24.7234,91.6749,approximate_area,
-1305,6,6,তাজপুর,Tajpur,3123,24.7117,91.7451,approximate_area,
-1306,71,6,,Bianibazar,3170,24.8333,92.1083,approximate_area,
-1307,71,6,চুরকাই,Churkai,3175,24.8333,92.1083,approximate_area,
-1308,71,6,,Jaldup,3171,24.8333,92.1083,approximate_area,
-1309,71,6,কুড়ারবাজার,Kurar bazar,3173,24.85,92.1,approximate_area,
-1310,71,6,মাথিউরা,Mathiura,3172,24.8167,92.1167,approximate_area,
-1311,71,6,সলিয়া বাজার,Salia bazar,3174,24.8333,92.1083,approximate_area,
-1312,72,6,বিশ্বনাথ,Bishwanath,3130,24.7809,91.8772,approximate_area,
-1313,72,6,দশঘর,Dashghar,3131,24.7809,91.8772,approximate_area,
-1314,72,6,দেওকলস,Deokalas,3133,24.7809,91.8772,approximate_area,
-1315,72,6,,Doulathpur,3132,24.7809,91.8772,approximate_area,
-1316,72,6,,Singer kanch,3134,24.7809,91.8772,approximate_area,
-1317,2,6,ফেঞ্চুগঞ্জ,Fenchuganj,3116,24.6972,91.9514,approximate_area,
-1318,2,6,,Fenchuganj SareKarkh,3117,24.6972,91.9514,approximate_area,
+1296,6,6,বালাগঞ্জ,Balaganj,3120,24.6573,91.826,,357
+1297,6,6,বেগমপুর,Begumpur,3125,24.6996,91.7447,,357
+1298,6,6,,Brahman Shashon,3122,24.6996,91.7447,,357
+1299,6,6,গহরপুর,Gaharpur,3128,24.6996,91.7447,,357
+1300,6,6,গোয়ালাবাজার,Goala Bazar,3124,24.7061,91.7327,,357
+1301,6,6,কড়ুয়া,Karua,3121,24.6996,91.7447,,357
+1302,6,6,,Kathal Khair,3127,24.6996,91.7447,,357
+1303,6,6,নতুন বাজার,Natun Bazar,3129,24.6996,91.7447,,357
+1304,6,6,ওমরপুর,Omarpur,3126,24.7234,91.6749,,357
+1305,6,6,তাজপুর,Tajpur,3123,24.7117,91.7451,,357
+1306,71,6,,Bianibazar,3170,24.8333,92.1083,,357
+1307,71,6,চুরকাই,Churkai,3175,24.8333,92.1083,,357
+1308,71,6,,Jaldup,3171,24.8333,92.1083,,357
+1309,71,6,কুড়ারবাজার,Kurar bazar,3173,24.85,92.1,,357
+1310,71,6,মাথিউরা,Mathiura,3172,24.8167,92.1167,,357
+1311,71,6,সলিয়া বাজার,Salia bazar,3174,24.8333,92.1083,,357
+1312,72,6,বিশ্বনাথ,Bishwanath,3130,24.7809,91.8772,,357
+1313,72,6,দশঘর,Dashghar,3131,24.7809,91.8772,,357
+1314,72,6,দেওকলস,Deokalas,3133,24.7809,91.8772,,357
+1315,72,6,,Doulathpur,3132,24.7809,91.8772,,357
+1316,72,6,,Singer kanch,3134,24.7809,91.8772,,357
+1317,2,6,ফেঞ্চুগঞ্জ,Fenchuganj,3116,24.6972,91.9514,,357
+1318,2,6,,Fenchuganj SareKarkh,3117,24.6972,91.9514,,357
 1319,75,6,চিকনাগুল,Chiknagul,3152,,,,
 1320,74,6,গোয়াইনঘাট,Gowainghat,3150,,,,
 1321,74,6,,Jaflong,3151,,,,
-1322,73,6,বাণীগ্রাম,Banigram,3164,24.7809,91.8772,approximate_area,
-1323,73,6,চন্দনপুর,Chandanpur,3165,24.7809,91.8772,approximate_area,
-1324,73,6,,Dakkhin Bhadashore,3162,24.7809,91.8772,approximate_area,
-1325,73,6,ঢাকাদক্ষিন,Dhaka Dakkhin,3161,24.7809,91.8772,approximate_area,
-1326,73,6,,Gopalgannj,3160,24.7809,91.8772,approximate_area,
-1327,73,6,,Ranaping,3163,24.7809,91.8772,approximate_area,
+1322,73,6,বাণীগ্রাম,Banigram,3164,24.7809,91.8772,,357
+1323,73,6,চন্দনপুর,Chandanpur,3165,24.7809,91.8772,,357
+1324,73,6,,Dakkhin Bhadashore,3162,24.7809,91.8772,,357
+1325,73,6,ঢাকাদক্ষিন,Dhaka Dakkhin,3161,24.7809,91.8772,,357
+1326,73,6,,Gopalgannj,3160,24.7809,91.8772,,357
+1327,73,6,,Ranaping,3163,24.7809,91.8772,,357
 1328,75,6,জৈন্তাপুর,Jaintapur,3156,,,,
 1329,78,6,ইছামতী,Ichhamati,3191,,,,
 1330,78,6,জকিগঞ্জ,Jakiganj,3190,,,,
@@ -1299,27 +1299,27 @@
 1333,76,6,কানাইঘাট,Kanaighat,3180,,,,
 1334,76,6,মানিকগঞ্জ,Manikganj,3182,,,,
 1335,7,6,,Kompanyganj,3140,,,,
-1336,77,6,বিরাহিমপুর,Birahimpur,3106,24.9328,91.8739,approximate_area,
-1337,77,6,জালালাবাদ,Jalalabad,3107,24.899,91.872,approximate_area,
-1338,77,6,,Jalalabad Cantoment,3104,24.9328,91.8739,approximate_area,
-1339,77,6,কদমতলি,Kadamtali,3111,24.6972,91.9514,approximate_area,
-1340,77,6,,Kamalbazer,3112,24.6972,91.9514,approximate_area,
-1341,77,6,খাদিমনগর,Khadimnagar,3103,24.9666,91.8759,approximate_area,
-1342,77,6,,Lalbazar,3113,24.6972,91.9514,approximate_area,
-1343,77,6,,Mogla,3108,24.9328,91.8739,approximate_area,
-1344,77,6,রঙ্গা হাজীগঞ্জ,Ranga Hajiganj,3109,24.9328,91.8739,approximate_area,
-1345,77,6,,Shahajalal Science &,3114,24.6972,91.9514,approximate_area,
-1346,77,6,সিলাম,Silam,3105,24.9328,91.8739,approximate_area,
-1347,77,6,,Sylhe Sadar,3100,24.9328,91.8739,approximate_area,
-1348,77,6,,Sylhet Biman Bondar,3102,24.9328,91.8739,approximate_area,
-1349,77,6,,Sylhet Cadet Col,3101,24.9328,91.8739,approximate_area,
-1350,,3,কারিগরি শিক্ষা বোর্ড,karigori shikkha board TSO,1210,,,,Sher-E-Banglanagar
-1351,,3,পল্লবী,Pallabi TSO,1221,,,,Pallabi
-1352,,3,ইসলামী আরবি বিশ্ববিদ্যালয়,islami arbi university TSO,1231,,,,Hazaribagh
-1353,,3,ধনিয়া,Dhania TSO,1236,,,,Kadamtoli
-1354,,3,ভাটারা,Vatara TSO,1245,,,,Vatara
+1336,77,6,বিরাহিমপুর,Birahimpur,3106,24.9328,91.8739,,357
+1337,77,6,জালালাবাদ,Jalalabad,3107,24.899,91.872,,357
+1338,77,6,,Jalalabad Cantoment,3104,24.9328,91.8739,,357
+1339,77,6,কদমতলি,Kadamtali,3111,24.6972,91.9514,,357
+1340,77,6,,Kamalbazer,3112,24.6972,91.9514,,357
+1341,77,6,খাদিমনগর,Khadimnagar,3103,24.9666,91.8759,,357
+1342,77,6,,Lalbazar,3113,24.6972,91.9514,,357
+1343,77,6,,Mogla,3108,24.9328,91.8739,,357
+1344,77,6,রঙ্গা হাজীগঞ্জ,Ranga Hajiganj,3109,24.9328,91.8739,,357
+1345,77,6,,Shahajalal Science &,3114,24.6972,91.9514,,357
+1346,77,6,সিলাম,Silam,3105,24.9328,91.8739,,357
+1347,77,6,,Sylhe Sadar,3100,24.9328,91.8739,,357
+1348,77,6,,Sylhet Biman Bondar,3102,24.9328,91.8739,,357
+1349,77,6,,Sylhet Cadet Col,3101,24.9328,91.8739,,357
+1350,,3,কারিগরি শিক্ষা বোর্ড,karigori shikkha board TSO,1210,,,Sher-E-Banglanagar,
+1351,,3,পল্লবী,Pallabi TSO,1221,,,Pallabi,
+1352,,3,ইসলামী আরবি বিশ্ববিদ্যালয়,islami arbi university TSO,1231,,,Hazaribagh,
+1353,,3,ধনিয়া,Dhania TSO,1236,,,Kadamtoli,
+1354,,3,ভাটারা,Vatara TSO,1245,,,Vatara,
 1355,59,3,ইপিজেড ঢাকা,EPZ Dhaka,1339,,,,
-1356,,28,বালিগাঁও,Baligaon SO,1528,,,,Tangibari
+1356,,28,বালিগাঁও,Baligaon SO,1528,,,Tangibari,
 1357,20,30,সান্তানপাড়া,Shantanpara EDSO,1614,,,,
 1358,185,23,বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়,Bangladesh Open University,1705,,,,
 1359,185,23,,BSMRAU SO,1706,,,,
@@ -1333,7 +1333,7 @@
 1367,365,9,,Sankipara SO,2207,,,,
 1368,365,9,,Khagdohor EDSO,2208,,,,
 1369,98,9,,Kabi Nazrul Islam University SO,2224,,,,
-1370,,59,কৃষ্ণপুর,Krishnopur SO,2461,,,,Khaliajuri
+1370,,59,কৃষ্ণপুর,Krishnopur SO,2461,,,Khaliajuri,
 1371,470,6,দক্ষিণ সুরমা,Dakshin Surma UPO,3110,,,,
 1372,456,51,ভাটেরা,Bhatera SO,3118,,,,
 1373,73,6,গোলাপগঞ্জ বাজার,Golapganj Bazar SO,3166,,,,
@@ -1355,10 +1355,10 @@
 1389,475,12,চর বাটা,Char Bata SO,3813,,,,
 1390,475,12,নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়,Noakhali Science and Technology University TSO,3814,,,,
 1391,118,12,দুর্গাপুর,Durgapur EDSO,3826,,,,
-1392,,12,আমিশাপাড়া,Amisha Para SO,3836,,,,Sonaimuri
+1392,,12,আমিশাপাড়া,Amisha Para SO,3836,,,Sonaimuri,
 1393,119,12,সিংবাহুরা,Singbahura EDSO,3876,,,,
 1394,466,43,ফুলগাজী,Fulgazi UPO,3950,,,,
-1395,,1,,IUC SO,4318,,,,Sitakunda
+1395,,1,,IUC SO,4318,,,Sitakunda,
 1396,47,1,,Mohajon hat SO,4326,,,,
 1397,47,1,,Biswadarbar SO,4329,,,,
 1398,45,1,মাদার্শা,Madarsha SO,4336,,,,
@@ -1370,7 +1370,7 @@
 1404,8,8,দিনাজপুর সরকারি কলেজ,Dinajpur Govt College TSO,5202,,,,
 1405,88,8,,Shahid Mahbub Cantt SO,5251,,,,
 1406,360,8,আমবাড়ি দৌলতপুর,Ambari Daulatpur SO,5261,,,,
-1407,,4,,Padma R/A TSO,6207,,,,Chandrima
+1407,,4,,Padma R/A TSO,6207,,,Chandrima,
 1408,63,4,নওহাটা,Naohata SO,6213,,,,
 1409,277,47,রাজাপুর,Rajapur SO,6423,,,,
 1410,277,47,,Ahmmedpur SO,6433,,,,

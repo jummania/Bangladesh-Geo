@@ -2807,9 +2807,16 @@ const relatedParamNames=(ch,t)=>ch&&t===ch[0]?['page','sort','order']
   :t==='tourist-places'?['touristPage','tsort','torder']
   :['page_'+t,'sort_'+t,'order_'+t];
 function relatedCountsFor(table,row){
- const fk=DETAIL_FK[table];
- const field=isRiverDetail(table,row)?'rivers':fk;
- return field?dataStore.relatedCounts(field,row.id):null;
+ // SQL ancestor sets (indexed idsMatching), no precompute table:
+ // counts are set sizes, first rows are the sorted set slice.
+ if(isRiverDetail(table,row)){
+  return {rivers:dataStore.idsMatching('rivers','parent_river_id',null,row.id,[]).size,
+   ports:dataStore.idsMatching('ports','river_id','river_ids',row.id,[]).size};
+ }
+ const fk=DETAIL_FK[table]; if(!fk)return null;
+ const ctx=ancestorCtx(fk,row.id),out={};
+ for(const t of RELATED[fk]||[])out[t]=ctx.setFor(t).size;
+ return out;
 }
 const relRowsCache=new Map(); // BN/EN/fragment/page variants re-render same section
 function relatedRowsFor(table,row,t){
@@ -2866,7 +2873,8 @@ function relatedFirstRows(table,row,t,need,offset){
  return rows;
 }
 function relatedFirstIds(table,row,t){
- return dataStore.relatedFirst(DETAIL_FK[table],row.id,t);
+ return [...ancestorCtx(DETAIL_FK[table],row.id).setFor(t)]
+  .sort((a,b)=>a-b).slice(0,10);
 }
 function sortOrderIds(table,field,order){
  return dataStore.sortOrderIds('page',table,field,order);
@@ -3409,10 +3417,9 @@ module.exports=async(req,res)=>{
         if(PARENT_FILTERS.has(f))ids=ancestorCtx(f,q[f]).setFor(table);
         else if(f==='tag'&&touristType.NATURE_ORDER.includes(q[f]))
           ids=dataStore.idsWhereStored(cfg.file,'nature_kind',q[f].slice(0,-1));
-        else if(['nature_kind','category','university_type','primary_type',
-                  'medical_type','forest_type','status'].includes(f)){
+        else if(CATEGORY_FIELDS.has(f)&&!f.startsWith('tags')){
           const exact=dataStore.idsWhereStored(cfg.file,f,String(q[f]));
-          if(exact&&exact.length)ids=exact; // label form falls back to full scan
+          if(exact&&exact.size)ids=exact; // label form falls back to full scan
         }
         else if(!CATEGORY_FIELDS.has(f)&&f!=='tag')
           ids=dataStore.idsWhereStored(cfg.file,f,String(q[f]));
@@ -3426,16 +3433,32 @@ module.exports=async(req,res)=>{
         const ids=dataStore.rangeIds(table,cfg.file,field,lo,hi);
         if(ids)startIds=startIds?new Set([...startIds].filter(id=>ids.has(id))):ids;
       }
-      if(startIds){
+      const represented=!q.q&&!sortState(q).sort&&cfg.filters.every(f=>
+        q[f]===undefined||PARENT_FILTERS.has(f)
+        ||(f==='tag'&&touristType.NATURE_ORDER.includes(q[f]))
+        ||((CATEGORY_FIELDS.has(f)&&!f.startsWith('tags'))
+            &&dataStore.idsWhereStored(cfg.file,f,String(q[f]))?.size)
+        ||(!CATEGORY_FIELDS.has(f)&&f!=='tag'));
+      if(startIds&&represented){
+        // SQL ids only; load just this page's rows (big-filter RAM).
+        const ids=[...startIds].sort((a,b)=>a-b);
+        total=ids.length;
+        const pg0=pageInfo(q,total);
+        const want=ids.slice(pg0.offset,pg0.offset+pg0.perPage);
+        const map=loadRows(cfg.file,want);
+        rows=want.map(id=>map.get(id)).filter(Boolean);rowsSliced=true;
+      }else if(startIds){
         const ids=[...startIds].sort((a,b)=>a-b);
         const map=loadRows(cfg.file,ids);
         rows=map?ids.map(id=>map.get(id)).filter(Boolean):load(cfg.file);
       }else rows=load(cfg.file);
-      for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f],table);
-      rows=applyRanges(table,rows,q);
-      rows=qFilter(rows,q.q,table);
-      rows=sortRows(table,rows,q);
-      total=rows.length;
+      if(!rowsSliced){
+       for(const f of cfg.filters)if(q[f]!==undefined)rows=applyFilter(rows,f,q[f],table);
+       rows=applyRanges(table,rows,q);
+       rows=qFilter(rows,q.q,table);
+       rows=sortRows(table,rows,q);
+       total=rows.length;
+      }
     }
     const parentHint=Object.keys(PARENT_TABLE).filter(f=>cfg.filters.includes(f)&&q[f])
       .map(f=>{const r=byId(PARENT_TABLE[f],q[f]);return r?nm(r):null;}).filter(Boolean).join(', ');

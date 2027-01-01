@@ -1,87 +1,87 @@
-﻿id,city_area_id,municipality_area_id,union_id,thana_id,municipality_id,upazila_id,district_id,division_id,name_bn,name_en,type,address_bn,address_en,latitude,longitude,coordinate_precision
-1,,,,618,,,,,নেত্রকোণা কেন্দ্রীয় বাস টার্মিনাল,Netrokona Central Bus Terminal,central,,"Netrokona Central Bus Terminal, Netrokona, Netrokona Sadar, Netrokona",24.8817,90.7271,approximate
-2,,,,628,,,,,শেরপুর কেন্দ্রীয় বাস টার্মিনাল,Sherpur Central Bus Terminal (Nabinagar),central,,"Nabinagar Central Bus Terminal, Sherpur, Nabinagar, Sherpur",25.0205,90.0153,approximate
-3,,,,611,,,,,জামালপুর কেন্দ্রীয় বাস টার্মিনাল,Jamalpur Central Bus Terminal,central,,"Jamalpur Central Bus Terminal, Jamalpur, Jamalpur Sadar, Jamalpur",24.9375,89.9378,approximate
-4,,,,,,365,,,ময়মনসিংহ পাটগুদাম ব্রিজ বাস টার্মিনাল,Mymensingh Patgudam Bridge Bus Terminal,,,"Patgudam Bridge More Bus Terminal, Mymensingh, Patgudam, Mymensingh",24.7478,90.4215,approximate
-5,,,,,,365,,,ময়মনসিংহ মাসকান্দা কেন্দ্রীয় বাস টার্মিনাল,Mymensingh Maskanda Central Bus Terminal,central,,"Maskanda Inter-District Bus Terminal, Mymensingh, Maskanda, Mymensingh",24.7318,90.4092,approximate
-6,,,,540,,,,,গাইবান্ধা কেন্দ্রীয় বাস টার্মিনাল,Gaibandha Central Bus Terminal,central,,"Gaibandha Central Bus Terminal, Gaibandha, Gaibandha Sadar, Gaibandha",25.3288,89.528,approximate
-7,,,,,235,,,,সৈয়দপুর কেন্দ্রীয় বাস টার্মিনাল,Saidpur Central Bus Terminal,central,,"Saidpur Central Bus Terminal, Nilphamari, Saidpur, Nilphamari",25.7785,88.8917,approximate
-8,,,,506,,,,,নীলফামারী কেন্দ্রীয় বাস টার্মিনাল,Nilphamari Central Bus Terminal,central,,"Nilphamari Central Bus Terminal, Nilphamari, Nilphamari Sadar, Nilphamari",25.9318,88.856,approximate
-9,,,,524,,,,,লালমনিরহাট কেন্দ্রীয় বাস টার্মিনাল,Lalmonirhat Central Bus Terminal (Mission More),central,,"Mission More Bus Terminal, Lalmonirhat, Mission More, Lalmonirhat",25.9923,89.2847,approximate
-10,,,,529,,,,,কুড়িগ্রাম কেন্দ্রীয় বাস টার্মিনাল,Kurigram Central Bus Terminal,central,,"Kurigram Central Bus Terminal, Kurigram, Kurigram Sadar, Kurigram",25.8054,89.6362,approximate
-11,,,,519,,,,,পঞ্চগড় কেন্দ্রীয় বাস টার্মিনাল,Panchagarh Central Bus Terminal,central,,"Panchagarh Central Bus Terminal, Panchagarh, Panchagarh Sadar, Panchagarh",26.3411,88.5542,approximate
-12,,,,512,,,,,ঠাকুরগাঁও কেন্দ্রীয় বাস টার্মিনাল,Thakurgaon Central Bus Terminal,central,,"Thakurgaon Central Bus Terminal, Thakurgaon, Thakurgaon Sadar, Thakurgaon",26.0337,88.4617,approximate
-13,,,,,86,,,,দিনাজপুর কেন্দ্রীয় বাস টার্মিনাল,Dinajpur Central Bus Terminal,central,,"Dinajpur Central Bus Terminal, Dinajpur, Dinajpur Sadar, Dinajpur",25.6217,88.6355,approximate
-14,,,,,,345,,,রংপুর কেন্দ্রীয় বাস টার্মিনাল,Rangpur Central Bus Terminal,central,,"Central Bus Terminal, Rangpur, Rangpur Sadar, Rangpur",25.7439,89.2752,approximate
-15,,,,459,,,,,সুনামগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Sunamganj Abdus Zahur Central Bus Terminal,central,,"Mallikpur Central Bus Terminal, Sunamganj, Sunamganj Sadar, Sunamganj",25.0658,91.395,approximate
-16,,,,471,,,,,হবিগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Habiganj Central Bus Terminal (Poudar),central,,"Habiganj Central Bus Terminal, Habiganj, Habiganj Sadar, Habiganj",24.3745,91.4155,approximate
-17,,,,452,,,,,মৌলভীবাজার কেন্দ্রীয় বাস টার্মিনাল,Moulvibazar Central Bus Terminal (Berirpar),central,,"Berirpar / Dhaka Bus Stand, Moulvibazar, Moulvibazar Sadar, Moulvibazar",24.4829,91.7774,approximate
-18,,,,,,77,,,সিলেট কুমারগাঁও বাস টার্মিনাল,Sylhet Kumargaon Bus Terminal,,,"Kumargaon Bus Stand, Sylhet–Sunamganj Highway, Kumargaon, Sylhet",24.9185,91.8152,approximate
-19,,,,570,,,,,ভোলা বীরশ্রেষ্ঠ মোস্তফা কামাল বাস টার্মিনাল,Bhola Bireshreshtha Mostofa Kamal Bus Terminal,,,"Bhola Central Bus Terminal, Bhola, Bhola Sadar, Bhola",22.6859,90.6482,approximate
-20,,,,580,,,,,বরগুনা কেন্দ্রীয় বাস টার্মিনাল,Barguna Central Bus Terminal,central,,"Barguna Central Bus Terminal, Barguna, Barguna Sadar, Barguna",22.1591,90.1257,approximate
-21,,,,,,,63,,ঝালকাঠি কেন্দ্রীয় বাস টার্মিনাল,Jhalokati Central Bus Terminal,central,,"Jhalokati Central Bus Terminal, Jhalokati, Jhalokati Sadar, Jhalokati",22.6406,90.1987,approximate
-22,,,,586,,,,,পিরোজপুর কেন্দ্রীয় বাস টার্মিনাল,Pirojpur Central Bus Terminal,central,,"Pirojpur Central Bus Terminal, Pirojpur, Pirojpur Sadar, Pirojpur",22.5841,89.972,approximate
-23,,,,562,,,,,কুয়াকাটা ট্যুরিস্ট বাস টার্মিনাল,Kuakata Tourist Bus Terminal,tourist,,"Kuakata Beach Bus Terminal, Kalapara, Patuakhali, Kuakata, Patuakhali",21.8174,90.1194,approximate
-24,,,,561,,,,,পটুয়াখালী কেন্দ্রীয় বাস টার্মিনাল,Patuakhali Central Bus Terminal,central,,"Patuakhali Central Bus Terminal, Patuakhali, Patuakhali Sadar, Patuakhali",22.3596,90.3299,approximate
-25,,,,,,114,,,বরিশাল রূপাতলী আন্তঃজেলা বাস টার্মিনাল,Barishal Rupatali Inter-District Bus Terminal,inter_district,,"Rupatali Bus Terminal, Barishal, Rupatali, Barishal",22.6845,90.3358,approximate
-26,,,,,,114,,,বরিশাল নথুল্লাবাদ কেন্দ্রীয় বাস টার্মিনাল,Barishal Nathullabad Central Bus Terminal,central,,"Nathullabad Central Bus Terminal, Barishal, Nathullabad, Barishal",22.7196,90.3485,approximate
-27,,,,389,,,,,নড়াইল রূপগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Narail Rupganj Central Bus Terminal,central,,"Rupganj Bus Terminal, Narail, Rupganj, Narail",23.1725,89.5127,approximate
-28,,,,416,,,,,মাগুরা ঢাকা রোড বাস টার্মিনাল,Magura Dhaka Road Bus Terminal,,,"Dhaka Road Central Bus Terminal, Magura, Dhaka Road, Magura",23.4873,89.4199,approximate
-29,,,,410,,,,,ঝিনাইদহ কেন্দ্রীয় বাস টার্মিনাল,Jhenaidah Central Bus Terminal,central,,"Jhenaidah Central Bus Terminal, Jhenaidah, Jhenaidah Sadar, Jhenaidah",23.5448,89.1539,approximate
-30,,,,420,,,,,মেহেরপুর কেন্দ্রীয় বাস টার্মিনাল,Meherpur Central Bus Terminal,central,,"Meherpur Municipal Bus Terminal, Meherpur, Meherpur Sadar, Meherpur",23.7622,88.6318,approximate
-31,,,,430,,,,,চুয়াডাঙ্গা কেন্দ্রীয় বাস টার্মিনাল,Chuadanga Central Bus Terminal,central,,"Chuadanga Central Bus Terminal, Chuadanga, Chuadanga Sadar, Chuadanga",23.6402,88.8418,approximate
-32,,,,393,,,,,বাগেরহাট কেন্দ্রীয় বাস টার্মিনাল,Bagerhat Central Bus Terminal,central,,"Bagerhat Central Bus Terminal, Bagerhat, Bagerhat Sadar, Bagerhat",22.6516,89.7859,approximate
-33,,,,402,,,,,সাতক্ষীরা কেন্দ্রীয় বাস টার্মিনাল,Satkhira Central Bus Terminal,central,,"Satkhira Central Bus Terminal, Satkhira, Satkhira Sadar, Satkhira",22.7185,89.0705,approximate
-34,,,,423,,,,,কুষ্টিয়া মজমপুর কেন্দ্রীয় বাস টার্মিনাল,Kushtia Majampur Central Bus Terminal,central,,"Majampur Gate Central Bus Terminal, Kushtia, Majampur, Kushtia",23.9013,89.1204,approximate
-35,,,,,129,,,,বেনাপোল আন্তর্জাতিক বাস টার্মিনাল,Benapole International Land Port Bus Terminal,international,,"Benapole Checkpost / Land Port Terminal, Jashore, Benapole, Jashore",23.0419,88.8981,approximate
-36,,,,,131,,,,যশোর কেন্দ্রীয় বাস টার্মিনাল (মনিহার),Jashore Central Bus Terminal (Monihar / New Terminal),central,,"Monihar / New Bus Terminal, Jashore, Monihar, Jashore",23.1685,89.2225,approximate
-37,,,,358,,,,,জয়পুরহাট কেন্দ্রীয় বাস টার্মিনাল,Joypurhat Central Bus Terminal,central,,"Joypurhat Central Bus Terminal, Joypurhat, Joypurhat Sadar, Joypurhat",25.0968,89.0227,approximate
-38,,,,353,,,,,চাঁপাইনবাবগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Chapainawabganj Central Bus Terminal (Dhaka Stand),central,,"Dhaka Bus Stand / Central Terminal, Chapainawabganj, Chapainawabganj Sadar, Chapainawabganj",24.5965,88.2775,approximate
-39,,,,335,,,,,নওগাঁ বালুডাঙ্গা কেন্দ্রীয় বাস টার্মিনাল,Naogaon Baludanga Central Bus Terminal,central,,"Baludanga Central Bus Terminal, Naogaon, Baludanga, Naogaon",24.8042,88.9486,approximate
-40,,,,346,,,,,নাটোর হরিশপুর কেন্দ্রীয় বাস টার্মিনাল,Natore Harishpur Central Bus Terminal,central,,"Harishpur Bypass Bus Terminal, Natore, Harishpur, Natore",24.4102,88.9995,approximate
-41,,,,323,,,,,সিরাজগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Sirajganj Central Bus Terminal (Rahmatganj),central,,"Sirajganj Central Bus Terminal, Sirajganj, Sirajganj Sadar, Sirajganj",24.4534,89.7007,approximate
-42,,,,312,,,,,পাবনা কেন্দ্রীয় নতুন বাস টার্মিনাল,Pabna Central New Bus Terminal,central,,"Pabna Central Bus Terminal, Pabna, Bypass, Pabna",24.0124,89.2542,approximate
-43,,,,299,,,,,বগুড়া ঠনঠনিয়া বাস টার্মিনাল,Bogura Thonthonia Bus Terminal,,,"Thonthonia Coach Terminal, Bogura, Thonthonia, Bogura",24.8351,89.3712,approximate
-44,,,,299,,,,,বগুড়া চারমাথা কেন্দ্রীয় বাস টার্মিনাল,Bogura Charmatha Central Bus Terminal,central,,"Charmatha Inter-District Bus Terminal, Bogura, Charmatha, Bogura",24.8492,89.3458,approximate
-45,,,,,,,4,,রাজশাহী নওদাপাড়া কেন্দ্রীয় বাস টার্মিনাল,Rajshahi Naodapara Central Bus Terminal,central,,"Naodapara Truck & Bus Terminal, Rajshahi, Naodapara, Rajshahi",24.4012,88.6185,approximate
-46,,,,,,,21,,খাগড়াছড়ি কেন্দ্রীয় বাস টার্মিনাল,Khagrachari Central Bus Terminal,central,,"Khagrachari Central Bus Terminal, Khagrachari, Shapla Chattar, Khagrachari",23.1128,91.9812,approximate
-47,,,,255,,,,,বান্দরবান কেন্দ্রীয় বাস স্টেশন,Bandarban Central Bus Station,central,,"Bandarban Central Bus Terminal, Bandarban, Bandarban Sadar, Bandarban",22.1953,92.2184,approximate
-48,,,,,283,,,,রাঙ্গামাটি কেন্দ্রীয় বাস টার্মিনাল,Rangamati Central Bus Terminal (Reserve Bazar),central,,"Reserve Bazar / Tabalchhari Bus Terminal, Rangamati, Reserve Bazar, Rangamati",22.6533,92.1789,approximate
-49,,,,270,,,,,ব্রাহ্মণবাড়িয়া কাউতলী বাস টার্মিনাল,Brahmanbaria Kautoli Bus Terminal,,,"Kautoli Bus Terminal, Brahmanbaria, Kautoli, Brahmanbaria",23.9571,91.1119,approximate
-50,,,,262,,,,,চাঁদপুর কেন্দ্রীয় বাস টার্মিনাল,Chandpur Central Bus Terminal,central,,"Chandpur Sadar Bus Terminal, Chandpur, Chandpur Sadar, Chandpur",23.2333,90.6713,approximate
-51,,,,633,,,,,লক্ষ্মীপুর ঝুমুর কেন্দ্রীয় বাস টার্মিনাল,Lakshmipur Jhumur Central Bus Terminal,central,,"Jhumur Cinema Hall Bus Terminal, Lakshmipur, Jhumur, Lakshmipur",22.9447,90.8282,approximate
-52,,,,,241,,,,মাইজদী নতুন বাস টার্মিনাল (নোয়াখালী),Maijdee New Bus Terminal (Noakhali),,,"Maijdee New Bus Terminal, Noakhali, Maijdee, Noakhali",22.8724,91.0973,approximate
-53,,,,,241,,,,নোয়াখালী সোনাপুর কেন্দ্রীয় বাস টার্মিনাল,Noakhali Sonapur Central Bus Terminal,central,,"Sonapur Zero Point Bus Terminal, Noakhali, Sonapur, Noakhali",22.8289,91.1038,approximate
-54,,,,217,,,,,ফেনী মহিপাল কেন্দ্রীয় বাস টার্মিনাল,Feni Mohipal Central Bus Terminal,central,,"Mohipal Dhaka–Chattogram Highway Terminal, Feni, Mohipal, Feni",23.0159,91.3842,approximate
-55,,,,,,,10,,কুমিল্লা শাসনগাছা বাস টার্মিনাল,Cumilla Shashongachha Bus Terminal,,,"Shashongachha Bus Terminal, Cumilla, Shashongachha, Cumilla",23.4658,91.1682,approximate
-56,591,,,,,,,,কুমিল্লা জাঙ্গালিয়া কেন্দ্রীয় বাস টার্মিনাল,Cumilla Jangalia Central Bus Terminal,central,,"Jangalia Bus Terminal, Cumilla, Jangalia, Cumilla",23.4465,91.1742,approximate
-57,,,,225,,,,,টেকনাফ বাস টার্মিনাল,Teknaf Bus Terminal,,,"Teknaf Upazila Bus Terminal, Cox's Bazar, Teknaf, Cox's Bazar",20.8644,92.2977,approximate
-58,,,,223,,,,,কক্সবাজার কেন্দ্রীয় বাস টার্মিনাল (লারপাড়া),Cox's Bazar Central Bus Terminal (Larpara),central,,"Larpara Central Bus Terminal, Cox's Bazar, Larpara, Cox's Bazar",21.4342,92.0085,approximate
-59,,,,165,,,,,অক্সিজেন মোড় বাস টার্মিনাল,Oxygen More Bus Terminal (Hill Tracts Hub),,,"Oxygen Intersection, Bayezid, Chattogram, Oxygen More, Chattogram",22.3924,91.8211,approximate
-60,,,,164,,,,,শাহ আমানত সেতু (নতুন ব্রিজ) বাস টার্মিনাল,Shah Amanat Bridge (Notun Bridge) Bus Terminal,,,"Shah Amanat Bridge Approach, Bakalia, Chattogram, Notun Bridge, Chattogram",22.3264,91.8558,approximate
-61,,,,159,,,,,কদমতলী আন্তঃজেলা বাস টার্মিনাল (চট্টগ্রাম),Kadamtali Inter-District Bus Terminal (Chattogram),inter_district,,"Kadamtali, Double Mooring, Chattogram, Kadamtali, Chattogram",22.3372,91.8165,approximate
-62,,,,158,,,,,বহদ্দারহাট কেন্দ্রীয় বাস টার্মিনাল,Bahaddarhat Central Bus Terminal,central,,"Bahaddarhat Intersection, Chattogram, Bahaddarhat, Chattogram",22.3694,91.8442,approximate
-63,,,,138,,,,,রাজবাড়ী কেন্দ্রীয় বাস টার্মিনাল,Rajbari Central Bus Terminal (Murgi Farm),central,,"Sripor Bus Terminal, Rajbari, Rajbari Sadar, Rajbari",23.7574,89.6445,approximate
-64,,,,,293,,,,শরীয়তপুর কেন্দ্রীয় বাস টার্মিনাল,Shariatpur Central Bus Terminal,central,,"Shariatpur Sadar Bus Terminal, Shariatpur, Palong, Shariatpur",23.2423,90.4348,approximate
-65,,,,143,,,,,মাদারীপুর নতুন বাস টার্মিনাল,Madaripur New Bus Terminal,,,"Mostafapur / New Bus Terminal, Madaripur, Madaripur Sadar, Madaripur",23.1641,90.1897,approximate
-66,,,,77,,,,,গোপালগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Gopalganj Central Bus Terminal (Police Line),central,,"Police Line Bus Terminal, Gopalganj, Gopalganj Sadar, Gopalganj",23.0051,89.8266,approximate
-67,,,,,95,,,,ফরিদপুর নতুন বাস টার্মিনাল,Faridpur New Bus Terminal,,,"Goalchamot Central Bus Terminal, Faridpur, Faridpur Sadar, Faridpur",23.607,89.8429,approximate
-68,,,,89,,,,,মুন্সিগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Munshiganj Central Bus Terminal,central,,"Muktarpur – Sadar Bus Terminal, Munshiganj, Munshiganj Sadar, Munshiganj",23.5422,90.5305,approximate
-69,,,,82,,,,,মানিকগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Manikganj Central Bus Terminal,central,,"Manikganj Bus Stand, Dhaka–Aricha Highway, Manikganj Sadar, Manikganj",23.8617,90.0003,approximate
-70,,,,122,,,,,নরসিংদী আন্তঃজেলা বাস টার্মিনাল,Narsingdi Inter-District Bus Terminal,inter_district,,"Velanagar Bus Terminal, Narsingdi, Velanagar, Narsingdi",23.9322,90.7151,approximate
-71,,,,109,,,,,কিশোরগঞ্জ গাইটাল বাস টার্মিনাল,Kishoreganj Gaital Central Bus Terminal,central,,"Gaital Inter-District Bus Terminal, Kishoreganj, Gaital, Kishoreganj",24.4449,90.7766,approximate
-72,,,,96,,,,,টাঙ্গাইল নতুন বাস টার্মিনাল,Tangail New Central Bus Terminal,central,,"Dhaka–Tangail Highway, Tangail Sadar, New Bus Terminal, Tangail",24.2498,89.9165,approximate
-73,,,,,,385,,,নারায়ণগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Narayanganj Central Bus Terminal (2 No. Rail Gate),central,,"2 No. Rail Gate, Narayanganj Sadar, 2 No. Rail Gate, Narayanganj",23.6194,90.5038,approximate
-74,,,,58,,,,,গাজীপুর চৌরাস্তা বাস টার্মিনাল,Gazipur Chowrasta Central Bus Terminal,central,,"Joydebpur Chowrasta, Gazipur-1700, Joydebpur Chowrasta, Gazipur",23.9889,90.3811,approximate
-75,,,,51,,,,,সাভার কেন্দ্রীয় বাস টার্মিনাল,Savar Central Bus Stand & Terminal,central,,"Savar Bazar Bus Stand, Dhaka-1340, Savar, Dhaka",23.8583,90.2667,approximate
-76,,,,7,,,,,যাত্রাবাড়ী বাস টার্মিনাল,Jatrabari Bus Terminal & Highway Hub,,,"Jatrabari Intersection, Dhaka-1204, Jatrabari, Dhaka",23.7106,90.4349,approximate
-77,,,,46,,,,,আব্দুল্লাহপুর বাস টার্মিনাল,Abdullahpur Bus Terminal & Highway Hub,,,"Abdullahpur, Uttara, Dhaka-1230, Abdullahpur, Dhaka",23.8794,90.4005,approximate
-78,,,,4,,,,,ফুলবাড়িয়া কেন্দ্রীয় বাস টার্মিনাল,Fulbaria Central Bus Terminal,central,,"Fulbaria, Gulistan, Dhaka-1000, Fulbaria, Dhaka",23.7239,90.4087,approximate
-79,2898,,,,,,,,সোনাডাঙ্গা আন্তঃজেলা বাস টার্মিনাল,Sonadanga Inter-District Bus Terminal,inter_district,"সোনাডাঙ্গা, খুলনা ৯১০০","Sonadanga, Khulna 9100, Sonadanga, Khulna",22.8157,89.5468,approximate
-80,,,,279,,,,,শিরোইল কেন্দ্রীয় বাস টার্মিনাল,Shiroil Central Bus Terminal,central,"শিরোইল, বোয়ালিয়া, রাজশাহী ৬০০০","Shiroil, Boalia, Rajshahi 6000, Shiroil, Rajshahi",24.3745,88.6042,approximate
-81,,,,,,,42,,কলাতলী বাস টার্মিনাল ও ডলফিন মোড়,Kolatoli Bus Terminal & Dolphin Moor,,"কলাতলী রোড, ডলফিন মোড়, কক্সবাজার ৪৭০০","Kolatoli Road, Dolphin Moor, Cox's Bazar 4700, Kolatoli, Cox's Bazar",21.4167,91.9839,approximate
-82,,,,162,,,,,দামপাড়া বাস টার্মিনাল ও কাউন্টার হাব,Dampara Bus Terminal & Counter Hub,,"দামপাড়া, জাকির হোসেন রোড, চট্টগ্রাম ৪০০০","Dampara, Zakir Hossain Road, Chattogram 4000, Dampara, Chattogram",22.3534,91.8215,approximate
-83,,,,440,,,,,কদমতলী কেন্দ্রীয় বাস টার্মিনাল,Kadamtali Central Bus Terminal,central,"কদমতলী, দক্ষিণ সুরমা, সিলেট ৩১০০","Kadamtali, South Surma, Sylhet 3100, Kadamtali, Sylhet",24.8825,91.8726,approximate
-84,,,,34,,,,,মহাখালী আন্তঃজেলা বাস টার্মিনাল,Mohakhali Inter-District Bus Terminal,inter_district,"মহাখালী, তেজগাঁও, ঢাকা ১২১২","Mohakhali, Tejgaon, Dhaka 1212, Mohakhali, Dhaka",23.7782,90.4004,approximate
-85,,,,7,,,,,সায়েদাবাদ আন্তঃজেলা বাস টার্মিনাল,Sayedabad Inter-District Bus Terminal,inter_district,"সায়েদাবাদ, যাত্রাবাড়ী, ঢাকা ১২০৪","Sayedabad, Jatrabari, Dhaka 1204, Sayedabad, Dhaka",23.7155,90.4278,approximate
-86,,,,31,,,,,গাবতলী আন্তঃজেলা বাস টার্মিনাল,Gabtoli Inter-District Bus Terminal,inter_district,"গাবতলী, মিরপুর রোড, ঢাকা ১২১৬","Gabtoli, Mirpur Road, Dhaka 1216, Gabtoli, Dhaka",23.7837,90.3442,approximate
+﻿id,city_area_id,municipality_area_id,union_id,thana_id,municipality_id,upazila_id,district_id,division_id,name_bn,name_en,address_bn,address_en,latitude,longitude,coordinate_precision_category_id,type_category_id
+1,,,,618,,,,,নেত্রকোণা কেন্দ্রীয় বাস টার্মিনাল,Netrokona Central Bus Terminal,,"Netrokona Central Bus Terminal, Netrokona, Netrokona Sadar, Netrokona",24.8817,90.7271,360,361
+2,,,,628,,,,,শেরপুর কেন্দ্রীয় বাস টার্মিনাল,Sherpur Central Bus Terminal (Nabinagar),,"Nabinagar Central Bus Terminal, Sherpur, Nabinagar, Sherpur",25.0205,90.0153,360,361
+3,,,,611,,,,,জামালপুর কেন্দ্রীয় বাস টার্মিনাল,Jamalpur Central Bus Terminal,,"Jamalpur Central Bus Terminal, Jamalpur, Jamalpur Sadar, Jamalpur",24.9375,89.9378,360,361
+4,,,,,,365,,,ময়মনসিংহ পাটগুদাম ব্রিজ বাস টার্মিনাল,Mymensingh Patgudam Bridge Bus Terminal,,"Patgudam Bridge More Bus Terminal, Mymensingh, Patgudam, Mymensingh",24.7478,90.4215,360,
+5,,,,,,365,,,ময়মনসিংহ মাসকান্দা কেন্দ্রীয় বাস টার্মিনাল,Mymensingh Maskanda Central Bus Terminal,,"Maskanda Inter-District Bus Terminal, Mymensingh, Maskanda, Mymensingh",24.7318,90.4092,360,361
+6,,,,540,,,,,গাইবান্ধা কেন্দ্রীয় বাস টার্মিনাল,Gaibandha Central Bus Terminal,,"Gaibandha Central Bus Terminal, Gaibandha, Gaibandha Sadar, Gaibandha",25.3288,89.528,360,361
+7,,,,,235,,,,সৈয়দপুর কেন্দ্রীয় বাস টার্মিনাল,Saidpur Central Bus Terminal,,"Saidpur Central Bus Terminal, Nilphamari, Saidpur, Nilphamari",25.7785,88.8917,360,361
+8,,,,506,,,,,নীলফামারী কেন্দ্রীয় বাস টার্মিনাল,Nilphamari Central Bus Terminal,,"Nilphamari Central Bus Terminal, Nilphamari, Nilphamari Sadar, Nilphamari",25.9318,88.856,360,361
+9,,,,524,,,,,লালমনিরহাট কেন্দ্রীয় বাস টার্মিনাল,Lalmonirhat Central Bus Terminal (Mission More),,"Mission More Bus Terminal, Lalmonirhat, Mission More, Lalmonirhat",25.9923,89.2847,360,361
+10,,,,529,,,,,কুড়িগ্রাম কেন্দ্রীয় বাস টার্মিনাল,Kurigram Central Bus Terminal,,"Kurigram Central Bus Terminal, Kurigram, Kurigram Sadar, Kurigram",25.8054,89.6362,360,361
+11,,,,519,,,,,পঞ্চগড় কেন্দ্রীয় বাস টার্মিনাল,Panchagarh Central Bus Terminal,,"Panchagarh Central Bus Terminal, Panchagarh, Panchagarh Sadar, Panchagarh",26.3411,88.5542,360,361
+12,,,,512,,,,,ঠাকুরগাঁও কেন্দ্রীয় বাস টার্মিনাল,Thakurgaon Central Bus Terminal,,"Thakurgaon Central Bus Terminal, Thakurgaon, Thakurgaon Sadar, Thakurgaon",26.0337,88.4617,360,361
+13,,,,,86,,,,দিনাজপুর কেন্দ্রীয় বাস টার্মিনাল,Dinajpur Central Bus Terminal,,"Dinajpur Central Bus Terminal, Dinajpur, Dinajpur Sadar, Dinajpur",25.6217,88.6355,360,361
+14,,,,,,345,,,রংপুর কেন্দ্রীয় বাস টার্মিনাল,Rangpur Central Bus Terminal,,"Central Bus Terminal, Rangpur, Rangpur Sadar, Rangpur",25.7439,89.2752,360,361
+15,,,,459,,,,,সুনামগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Sunamganj Abdus Zahur Central Bus Terminal,,"Mallikpur Central Bus Terminal, Sunamganj, Sunamganj Sadar, Sunamganj",25.0658,91.395,360,361
+16,,,,471,,,,,হবিগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Habiganj Central Bus Terminal (Poudar),,"Habiganj Central Bus Terminal, Habiganj, Habiganj Sadar, Habiganj",24.3745,91.4155,360,361
+17,,,,452,,,,,মৌলভীবাজার কেন্দ্রীয় বাস টার্মিনাল,Moulvibazar Central Bus Terminal (Berirpar),,"Berirpar / Dhaka Bus Stand, Moulvibazar, Moulvibazar Sadar, Moulvibazar",24.4829,91.7774,360,361
+18,,,,,,77,,,সিলেট কুমারগাঁও বাস টার্মিনাল,Sylhet Kumargaon Bus Terminal,,"Kumargaon Bus Stand, Sylhet–Sunamganj Highway, Kumargaon, Sylhet",24.9185,91.8152,360,
+19,,,,570,,,,,ভোলা বীরশ্রেষ্ঠ মোস্তফা কামাল বাস টার্মিনাল,Bhola Bireshreshtha Mostofa Kamal Bus Terminal,,"Bhola Central Bus Terminal, Bhola, Bhola Sadar, Bhola",22.6859,90.6482,360,
+20,,,,580,,,,,বরগুনা কেন্দ্রীয় বাস টার্মিনাল,Barguna Central Bus Terminal,,"Barguna Central Bus Terminal, Barguna, Barguna Sadar, Barguna",22.1591,90.1257,360,361
+21,,,,,,,63,,ঝালকাঠি কেন্দ্রীয় বাস টার্মিনাল,Jhalokati Central Bus Terminal,,"Jhalokati Central Bus Terminal, Jhalokati, Jhalokati Sadar, Jhalokati",22.6406,90.1987,360,361
+22,,,,586,,,,,পিরোজপুর কেন্দ্রীয় বাস টার্মিনাল,Pirojpur Central Bus Terminal,,"Pirojpur Central Bus Terminal, Pirojpur, Pirojpur Sadar, Pirojpur",22.5841,89.972,360,361
+23,,,,562,,,,,কুয়াকাটা ট্যুরিস্ট বাস টার্মিনাল,Kuakata Tourist Bus Terminal,,"Kuakata Beach Bus Terminal, Kalapara, Patuakhali, Kuakata, Patuakhali",21.8174,90.1194,360,362
+24,,,,561,,,,,পটুয়াখালী কেন্দ্রীয় বাস টার্মিনাল,Patuakhali Central Bus Terminal,,"Patuakhali Central Bus Terminal, Patuakhali, Patuakhali Sadar, Patuakhali",22.3596,90.3299,360,361
+25,,,,,,114,,,বরিশাল রূপাতলী আন্তঃজেলা বাস টার্মিনাল,Barishal Rupatali Inter-District Bus Terminal,,"Rupatali Bus Terminal, Barishal, Rupatali, Barishal",22.6845,90.3358,360,363
+26,,,,,,114,,,বরিশাল নথুল্লাবাদ কেন্দ্রীয় বাস টার্মিনাল,Barishal Nathullabad Central Bus Terminal,,"Nathullabad Central Bus Terminal, Barishal, Nathullabad, Barishal",22.7196,90.3485,360,361
+27,,,,389,,,,,নড়াইল রূপগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Narail Rupganj Central Bus Terminal,,"Rupganj Bus Terminal, Narail, Rupganj, Narail",23.1725,89.5127,360,361
+28,,,,416,,,,,মাগুরা ঢাকা রোড বাস টার্মিনাল,Magura Dhaka Road Bus Terminal,,"Dhaka Road Central Bus Terminal, Magura, Dhaka Road, Magura",23.4873,89.4199,360,
+29,,,,410,,,,,ঝিনাইদহ কেন্দ্রীয় বাস টার্মিনাল,Jhenaidah Central Bus Terminal,,"Jhenaidah Central Bus Terminal, Jhenaidah, Jhenaidah Sadar, Jhenaidah",23.5448,89.1539,360,361
+30,,,,420,,,,,মেহেরপুর কেন্দ্রীয় বাস টার্মিনাল,Meherpur Central Bus Terminal,,"Meherpur Municipal Bus Terminal, Meherpur, Meherpur Sadar, Meherpur",23.7622,88.6318,360,361
+31,,,,430,,,,,চুয়াডাঙ্গা কেন্দ্রীয় বাস টার্মিনাল,Chuadanga Central Bus Terminal,,"Chuadanga Central Bus Terminal, Chuadanga, Chuadanga Sadar, Chuadanga",23.6402,88.8418,360,361
+32,,,,393,,,,,বাগেরহাট কেন্দ্রীয় বাস টার্মিনাল,Bagerhat Central Bus Terminal,,"Bagerhat Central Bus Terminal, Bagerhat, Bagerhat Sadar, Bagerhat",22.6516,89.7859,360,361
+33,,,,402,,,,,সাতক্ষীরা কেন্দ্রীয় বাস টার্মিনাল,Satkhira Central Bus Terminal,,"Satkhira Central Bus Terminal, Satkhira, Satkhira Sadar, Satkhira",22.7185,89.0705,360,361
+34,,,,423,,,,,কুষ্টিয়া মজমপুর কেন্দ্রীয় বাস টার্মিনাল,Kushtia Majampur Central Bus Terminal,,"Majampur Gate Central Bus Terminal, Kushtia, Majampur, Kushtia",23.9013,89.1204,360,361
+35,,,,,129,,,,বেনাপোল আন্তর্জাতিক বাস টার্মিনাল,Benapole International Land Port Bus Terminal,,"Benapole Checkpost / Land Port Terminal, Jashore, Benapole, Jashore",23.0419,88.8981,360,364
+36,,,,,131,,,,যশোর কেন্দ্রীয় বাস টার্মিনাল (মনিহার),Jashore Central Bus Terminal (Monihar / New Terminal),,"Monihar / New Bus Terminal, Jashore, Monihar, Jashore",23.1685,89.2225,360,361
+37,,,,358,,,,,জয়পুরহাট কেন্দ্রীয় বাস টার্মিনাল,Joypurhat Central Bus Terminal,,"Joypurhat Central Bus Terminal, Joypurhat, Joypurhat Sadar, Joypurhat",25.0968,89.0227,360,361
+38,,,,353,,,,,চাঁপাইনবাবগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Chapainawabganj Central Bus Terminal (Dhaka Stand),,"Dhaka Bus Stand / Central Terminal, Chapainawabganj, Chapainawabganj Sadar, Chapainawabganj",24.5965,88.2775,360,361
+39,,,,335,,,,,নওগাঁ বালুডাঙ্গা কেন্দ্রীয় বাস টার্মিনাল,Naogaon Baludanga Central Bus Terminal,,"Baludanga Central Bus Terminal, Naogaon, Baludanga, Naogaon",24.8042,88.9486,360,361
+40,,,,346,,,,,নাটোর হরিশপুর কেন্দ্রীয় বাস টার্মিনাল,Natore Harishpur Central Bus Terminal,,"Harishpur Bypass Bus Terminal, Natore, Harishpur, Natore",24.4102,88.9995,360,361
+41,,,,323,,,,,সিরাজগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Sirajganj Central Bus Terminal (Rahmatganj),,"Sirajganj Central Bus Terminal, Sirajganj, Sirajganj Sadar, Sirajganj",24.4534,89.7007,360,361
+42,,,,312,,,,,পাবনা কেন্দ্রীয় নতুন বাস টার্মিনাল,Pabna Central New Bus Terminal,,"Pabna Central Bus Terminal, Pabna, Bypass, Pabna",24.0124,89.2542,360,361
+43,,,,299,,,,,বগুড়া ঠনঠনিয়া বাস টার্মিনাল,Bogura Thonthonia Bus Terminal,,"Thonthonia Coach Terminal, Bogura, Thonthonia, Bogura",24.8351,89.3712,360,
+44,,,,299,,,,,বগুড়া চারমাথা কেন্দ্রীয় বাস টার্মিনাল,Bogura Charmatha Central Bus Terminal,,"Charmatha Inter-District Bus Terminal, Bogura, Charmatha, Bogura",24.8492,89.3458,360,361
+45,,,,,,,4,,রাজশাহী নওদাপাড়া কেন্দ্রীয় বাস টার্মিনাল,Rajshahi Naodapara Central Bus Terminal,,"Naodapara Truck & Bus Terminal, Rajshahi, Naodapara, Rajshahi",24.4012,88.6185,360,361
+46,,,,,,,21,,খাগড়াছড়ি কেন্দ্রীয় বাস টার্মিনাল,Khagrachari Central Bus Terminal,,"Khagrachari Central Bus Terminal, Khagrachari, Shapla Chattar, Khagrachari",23.1128,91.9812,360,361
+47,,,,255,,,,,বান্দরবান কেন্দ্রীয় বাস স্টেশন,Bandarban Central Bus Station,,"Bandarban Central Bus Terminal, Bandarban, Bandarban Sadar, Bandarban",22.1953,92.2184,360,361
+48,,,,,283,,,,রাঙ্গামাটি কেন্দ্রীয় বাস টার্মিনাল,Rangamati Central Bus Terminal (Reserve Bazar),,"Reserve Bazar / Tabalchhari Bus Terminal, Rangamati, Reserve Bazar, Rangamati",22.6533,92.1789,360,361
+49,,,,270,,,,,ব্রাহ্মণবাড়িয়া কাউতলী বাস টার্মিনাল,Brahmanbaria Kautoli Bus Terminal,,"Kautoli Bus Terminal, Brahmanbaria, Kautoli, Brahmanbaria",23.9571,91.1119,360,
+50,,,,262,,,,,চাঁদপুর কেন্দ্রীয় বাস টার্মিনাল,Chandpur Central Bus Terminal,,"Chandpur Sadar Bus Terminal, Chandpur, Chandpur Sadar, Chandpur",23.2333,90.6713,360,361
+51,,,,633,,,,,লক্ষ্মীপুর ঝুমুর কেন্দ্রীয় বাস টার্মিনাল,Lakshmipur Jhumur Central Bus Terminal,,"Jhumur Cinema Hall Bus Terminal, Lakshmipur, Jhumur, Lakshmipur",22.9447,90.8282,360,361
+52,,,,,241,,,,মাইজদী নতুন বাস টার্মিনাল (নোয়াখালী),Maijdee New Bus Terminal (Noakhali),,"Maijdee New Bus Terminal, Noakhali, Maijdee, Noakhali",22.8724,91.0973,360,
+53,,,,,241,,,,নোয়াখালী সোনাপুর কেন্দ্রীয় বাস টার্মিনাল,Noakhali Sonapur Central Bus Terminal,,"Sonapur Zero Point Bus Terminal, Noakhali, Sonapur, Noakhali",22.8289,91.1038,360,361
+54,,,,217,,,,,ফেনী মহিপাল কেন্দ্রীয় বাস টার্মিনাল,Feni Mohipal Central Bus Terminal,,"Mohipal Dhaka–Chattogram Highway Terminal, Feni, Mohipal, Feni",23.0159,91.3842,360,361
+55,,,,,,,10,,কুমিল্লা শাসনগাছা বাস টার্মিনাল,Cumilla Shashongachha Bus Terminal,,"Shashongachha Bus Terminal, Cumilla, Shashongachha, Cumilla",23.4658,91.1682,360,
+56,591,,,,,,,,কুমিল্লা জাঙ্গালিয়া কেন্দ্রীয় বাস টার্মিনাল,Cumilla Jangalia Central Bus Terminal,,"Jangalia Bus Terminal, Cumilla, Jangalia, Cumilla",23.4465,91.1742,360,361
+57,,,,225,,,,,টেকনাফ বাস টার্মিনাল,Teknaf Bus Terminal,,"Teknaf Upazila Bus Terminal, Cox's Bazar, Teknaf, Cox's Bazar",20.8644,92.2977,360,
+58,,,,223,,,,,কক্সবাজার কেন্দ্রীয় বাস টার্মিনাল (লারপাড়া),Cox's Bazar Central Bus Terminal (Larpara),,"Larpara Central Bus Terminal, Cox's Bazar, Larpara, Cox's Bazar",21.4342,92.0085,360,361
+59,,,,165,,,,,অক্সিজেন মোড় বাস টার্মিনাল,Oxygen More Bus Terminal (Hill Tracts Hub),,"Oxygen Intersection, Bayezid, Chattogram, Oxygen More, Chattogram",22.3924,91.8211,360,
+60,,,,164,,,,,শাহ আমানত সেতু (নতুন ব্রিজ) বাস টার্মিনাল,Shah Amanat Bridge (Notun Bridge) Bus Terminal,,"Shah Amanat Bridge Approach, Bakalia, Chattogram, Notun Bridge, Chattogram",22.3264,91.8558,360,
+61,,,,159,,,,,কদমতলী আন্তঃজেলা বাস টার্মিনাল (চট্টগ্রাম),Kadamtali Inter-District Bus Terminal (Chattogram),,"Kadamtali, Double Mooring, Chattogram, Kadamtali, Chattogram",22.3372,91.8165,360,363
+62,,,,158,,,,,বহদ্দারহাট কেন্দ্রীয় বাস টার্মিনাল,Bahaddarhat Central Bus Terminal,,"Bahaddarhat Intersection, Chattogram, Bahaddarhat, Chattogram",22.3694,91.8442,360,361
+63,,,,138,,,,,রাজবাড়ী কেন্দ্রীয় বাস টার্মিনাল,Rajbari Central Bus Terminal (Murgi Farm),,"Sripor Bus Terminal, Rajbari, Rajbari Sadar, Rajbari",23.7574,89.6445,360,361
+64,,,,,293,,,,শরীয়তপুর কেন্দ্রীয় বাস টার্মিনাল,Shariatpur Central Bus Terminal,,"Shariatpur Sadar Bus Terminal, Shariatpur, Palong, Shariatpur",23.2423,90.4348,360,361
+65,,,,143,,,,,মাদারীপুর নতুন বাস টার্মিনাল,Madaripur New Bus Terminal,,"Mostafapur / New Bus Terminal, Madaripur, Madaripur Sadar, Madaripur",23.1641,90.1897,360,
+66,,,,77,,,,,গোপালগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Gopalganj Central Bus Terminal (Police Line),,"Police Line Bus Terminal, Gopalganj, Gopalganj Sadar, Gopalganj",23.0051,89.8266,360,361
+67,,,,,95,,,,ফরিদপুর নতুন বাস টার্মিনাল,Faridpur New Bus Terminal,,"Goalchamot Central Bus Terminal, Faridpur, Faridpur Sadar, Faridpur",23.607,89.8429,360,
+68,,,,89,,,,,মুন্সিগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Munshiganj Central Bus Terminal,,"Muktarpur – Sadar Bus Terminal, Munshiganj, Munshiganj Sadar, Munshiganj",23.5422,90.5305,360,361
+69,,,,82,,,,,মানিকগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Manikganj Central Bus Terminal,,"Manikganj Bus Stand, Dhaka–Aricha Highway, Manikganj Sadar, Manikganj",23.8617,90.0003,360,361
+70,,,,122,,,,,নরসিংদী আন্তঃজেলা বাস টার্মিনাল,Narsingdi Inter-District Bus Terminal,,"Velanagar Bus Terminal, Narsingdi, Velanagar, Narsingdi",23.9322,90.7151,360,363
+71,,,,109,,,,,কিশোরগঞ্জ গাইটাল বাস টার্মিনাল,Kishoreganj Gaital Central Bus Terminal,,"Gaital Inter-District Bus Terminal, Kishoreganj, Gaital, Kishoreganj",24.4449,90.7766,360,361
+72,,,,96,,,,,টাঙ্গাইল নতুন বাস টার্মিনাল,Tangail New Central Bus Terminal,,"Dhaka–Tangail Highway, Tangail Sadar, New Bus Terminal, Tangail",24.2498,89.9165,360,361
+73,,,,,,385,,,নারায়ণগঞ্জ কেন্দ্রীয় বাস টার্মিনাল,Narayanganj Central Bus Terminal (2 No. Rail Gate),,"2 No. Rail Gate, Narayanganj Sadar, 2 No. Rail Gate, Narayanganj",23.6194,90.5038,360,361
+74,,,,58,,,,,গাজীপুর চৌরাস্তা বাস টার্মিনাল,Gazipur Chowrasta Central Bus Terminal,,"Joydebpur Chowrasta, Gazipur-1700, Joydebpur Chowrasta, Gazipur",23.9889,90.3811,360,361
+75,,,,51,,,,,সাভার কেন্দ্রীয় বাস টার্মিনাল,Savar Central Bus Stand & Terminal,,"Savar Bazar Bus Stand, Dhaka-1340, Savar, Dhaka",23.8583,90.2667,360,361
+76,,,,7,,,,,যাত্রাবাড়ী বাস টার্মিনাল,Jatrabari Bus Terminal & Highway Hub,,"Jatrabari Intersection, Dhaka-1204, Jatrabari, Dhaka",23.7106,90.4349,360,
+77,,,,46,,,,,আব্দুল্লাহপুর বাস টার্মিনাল,Abdullahpur Bus Terminal & Highway Hub,,"Abdullahpur, Uttara, Dhaka-1230, Abdullahpur, Dhaka",23.8794,90.4005,360,
+78,,,,4,,,,,ফুলবাড়িয়া কেন্দ্রীয় বাস টার্মিনাল,Fulbaria Central Bus Terminal,,"Fulbaria, Gulistan, Dhaka-1000, Fulbaria, Dhaka",23.7239,90.4087,360,361
+79,2898,,,,,,,,সোনাডাঙ্গা আন্তঃজেলা বাস টার্মিনাল,Sonadanga Inter-District Bus Terminal,"সোনাডাঙ্গা, খুলনা ৯১০০","Sonadanga, Khulna 9100, Sonadanga, Khulna",22.8157,89.5468,360,363
+80,,,,279,,,,,শিরোইল কেন্দ্রীয় বাস টার্মিনাল,Shiroil Central Bus Terminal,"শিরোইল, বোয়ালিয়া, রাজশাহী ৬০০০","Shiroil, Boalia, Rajshahi 6000, Shiroil, Rajshahi",24.3745,88.6042,360,361
+81,,,,,,,42,,কলাতলী বাস টার্মিনাল ও ডলফিন মোড়,Kolatoli Bus Terminal & Dolphin Moor,"কলাতলী রোড, ডলফিন মোড়, কক্সবাজার ৪৭০০","Kolatoli Road, Dolphin Moor, Cox's Bazar 4700, Kolatoli, Cox's Bazar",21.4167,91.9839,360,
+82,,,,162,,,,,দামপাড়া বাস টার্মিনাল ও কাউন্টার হাব,Dampara Bus Terminal & Counter Hub,"দামপাড়া, জাকির হোসেন রোড, চট্টগ্রাম ৪০০০","Dampara, Zakir Hossain Road, Chattogram 4000, Dampara, Chattogram",22.3534,91.8215,360,
+83,,,,440,,,,,কদমতলী কেন্দ্রীয় বাস টার্মিনাল,Kadamtali Central Bus Terminal,"কদমতলী, দক্ষিণ সুরমা, সিলেট ৩১০০","Kadamtali, South Surma, Sylhet 3100, Kadamtali, Sylhet",24.8825,91.8726,360,361
+84,,,,34,,,,,মহাখালী আন্তঃজেলা বাস টার্মিনাল,Mohakhali Inter-District Bus Terminal,"মহাখালী, তেজগাঁও, ঢাকা ১২১২","Mohakhali, Tejgaon, Dhaka 1212, Mohakhali, Dhaka",23.7782,90.4004,360,363
+85,,,,7,,,,,সায়েদাবাদ আন্তঃজেলা বাস টার্মিনাল,Sayedabad Inter-District Bus Terminal,"সায়েদাবাদ, যাত্রাবাড়ী, ঢাকা ১২০৪","Sayedabad, Jatrabari, Dhaka 1204, Sayedabad, Dhaka",23.7155,90.4278,360,363
+86,,,,31,,,,,গাবতলী আন্তঃজেলা বাস টার্মিনাল,Gabtoli Inter-District Bus Terminal,"গাবতলী, মিরপুর রোড, ঢাকা ১২১৬","Gabtoli, Mirpur Road, Dhaka 1216, Gabtoli, Dhaka",23.7837,90.3442,360,363

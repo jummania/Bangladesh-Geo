@@ -10,7 +10,7 @@
   "division_id": null,
   "name_bn": "সিদ্দিকবাজার ফায়ার স্টেশন",
   "name_en": "Siddik Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 2,
@@ -23,7 +23,7 @@
   "division_id": null,
   "name_bn": "সদরঘাট ফায়ার স্টেশন",
   "name_en": "Sadarghat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 3,
@@ -36,7 +36,7 @@
   "division_id": null,
   "name_bn": "সদরঘাট নদী ফায়ার স্টেশন",
   "name_en": "Sadarghat River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 4,
@@ -49,7 +49,7 @@
   "division_id": null,
   "name_bn": "পোস্তগোলা ফায়ার স্টেশন",
   "name_en": "Postogola Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 5,
@@ -62,7 +62,7 @@
   "division_id": null,
   "name_bn": "লালবাগ ফায়ার স্টেশন",
   "name_en": "Lalbagh Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 6,
@@ -75,7 +75,7 @@
   "division_id": null,
   "name_bn": "পলাশী ব্যারাক ফায়ার স্টেশন",
   "name_en": "Palashi Barrack Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 7,
@@ -88,7 +88,7 @@
   "division_id": null,
   "name_bn": "খিলগাঁও ফায়ার স্টেশন",
   "name_en": "Khilgaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 8,
@@ -101,7 +101,7 @@
   "division_id": null,
   "name_bn": "তেজগাঁও ফায়ার স্টেশন",
   "name_en": "Tejgaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 9,
@@ -114,7 +114,7 @@
   "division_id": null,
   "name_bn": "মোহাম্মদপুর ফায়ার স্টেশন",
   "name_en": "Mohammadpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 10,
@@ -127,7 +127,7 @@
   "division_id": null,
   "name_bn": "মিরপুর ফায়ার স্টেশন",
   "name_en": "Mirpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 11,
@@ -140,7 +140,7 @@
   "division_id": null,
   "name_bn": "কুর্মিটোলা ফায়ার স্টেশন",
   "name_en": "Kurmitola Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 12,
@@ -153,7 +153,7 @@
   "division_id": null,
   "name_bn": "উত্তরা ফায়ার স্টেশন",
   "name_en": "Uttara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 13,
@@ -166,7 +166,7 @@
   "division_id": null,
   "name_bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর অস্থায়ী ফায়ার স্টেশন",
   "name_en": "Hazrat Shahjalal International Airport Temporary Fire Station",
-  "type": "temporary"
+  "type_category_id": 366
  },
  {
   "id": 14,
@@ -179,7 +179,7 @@
   "division_id": null,
   "name_bn": "ডিইপিজেড ফায়ার স্টেশন",
   "name_en": "DEPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 15,
@@ -192,7 +192,7 @@
   "division_id": null,
   "name_bn": "ডেমরা ফায়ার স্টেশন",
   "name_en": "Demra Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 16,
@@ -205,7 +205,7 @@
   "division_id": null,
   "name_bn": "বারিধারা ফায়ার স্টেশন",
   "name_en": "Baridhara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 17,
@@ -218,7 +218,7 @@
   "division_id": null,
   "name_bn": "সাভার ফায়ার স্টেশন",
   "name_en": "Savar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 18,
@@ -231,7 +231,7 @@
   "division_id": null,
   "name_bn": "দোহার ফায়ার স্টেশন",
   "name_en": "Dohar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 19,
@@ -244,7 +244,7 @@
   "division_id": null,
   "name_bn": "হাজারীবাগ ফায়ার স্টেশন",
   "name_en": "Hazaribagh Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 20,
@@ -257,7 +257,7 @@
   "division_id": null,
   "name_bn": "ধামরাই ফায়ার স্টেশন",
   "name_en": "Dhamrai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 21,
@@ -270,7 +270,7 @@
   "division_id": null,
   "name_bn": "কেরানীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Keraniganj Model Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 22,
@@ -283,7 +283,7 @@
   "division_id": null,
   "name_bn": "কেরানীগঞ্জ স্যাটেলাইট ফায়ার স্টেশন",
   "name_en": "Keraniganj Satellite Fire Station",
-  "type": "satellite"
+  "type_category_id": 368
  },
  {
   "id": 23,
@@ -296,7 +296,7 @@
   "division_id": null,
   "name_bn": "সচিবালয় ফায়ার স্টেশন",
   "name_en": "Secretariat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 24,
@@ -309,7 +309,7 @@
   "division_id": null,
   "name_bn": "সূত্রাপুর ফায়ার স্টেশন",
   "name_en": "Sutrapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 25,
@@ -322,7 +322,7 @@
   "division_id": null,
   "name_bn": "কল্যাণপুর ফায়ার স্টেশন",
   "name_en": "Kalyanpur-1 Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 26,
@@ -335,7 +335,7 @@
   "division_id": null,
   "name_bn": "চামড়া শিল্পনগরী ফায়ার স্টেশন",
   "name_en": "Chamra Shilpanagari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 27,
@@ -348,7 +348,7 @@
   "division_id": null,
   "name_bn": "ভাষানটেক ফায়ার স্টেশন",
   "name_en": "Bhasantek Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 28,
@@ -361,7 +361,7 @@
   "division_id": null,
   "name_bn": "সাভার (জিরাবো) ফায়ার স্টেশন",
   "name_en": "Savar (Zirabo) Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 29,
@@ -374,7 +374,7 @@
   "division_id": null,
   "name_bn": "পল্লবী ফায়ার স্টেশন",
   "name_en": "Pallabi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 30,
@@ -387,7 +387,7 @@
   "division_id": null,
   "name_bn": "নারায়ণগঞ্জ ফায়ার স্টেশন",
   "name_en": "Narayanganj Sadar Model Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 31,
@@ -400,7 +400,7 @@
   "division_id": null,
   "name_bn": "কাঁচপুর মডার্ন ফায়ার স্টেশন",
   "name_en": "Kanchpur Modern Fire Station",
-  "type": "modern"
+  "type_category_id": 369
  },
  {
   "id": 32,
@@ -413,7 +413,7 @@
   "division_id": null,
   "name_bn": "হাজীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Hajiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 33,
@@ -426,7 +426,7 @@
   "division_id": null,
   "name_bn": "বন্দর ফায়ার স্টেশন",
   "name_en": "Bandar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 34,
@@ -439,7 +439,7 @@
   "division_id": null,
   "name_bn": "নারায়ণগঞ্জ নদী ফায়ার স্টেশন",
   "name_en": "Narayanganj River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 35,
@@ -452,7 +452,7 @@
   "division_id": null,
   "name_bn": "কাঞ্চন নদী ফায়ার স্টেশন",
   "name_en": "Kanchan River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 36,
@@ -465,7 +465,7 @@
   "division_id": null,
   "name_bn": "আদমজী (ইপিজেড) ফায়ার স্টেশন",
   "name_en": "Adamjee (EPZ) Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 37,
@@ -478,7 +478,7 @@
   "division_id": null,
   "name_bn": "আড়াইহাজার ফায়ার স্টেশন",
   "name_en": "Araihazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 38,
@@ -491,7 +491,7 @@
   "division_id": null,
   "name_bn": "ফতুল্লা ফায়ার স্টেশন",
   "name_en": "Fatullah Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 39,
@@ -504,7 +504,7 @@
   "division_id": null,
   "name_bn": "পাগলা স্থল কাম নদী ফায়ার স্টেশন",
   "name_en": "Pagla Land-cum-River Fire Station",
-  "type": "land_cum_river"
+  "type_category_id": 370
  },
  {
   "id": 40,
@@ -517,7 +517,7 @@
   "division_id": null,
   "name_bn": "সোনারগাঁও ফায়ার স্টেশন",
   "name_en": "Sonargaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 41,
@@ -530,7 +530,7 @@
   "division_id": null,
   "name_bn": "পূর্বাচল ফায়ার স্টেশন",
   "name_en": "Purbachal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 42,
@@ -543,7 +543,7 @@
   "division_id": null,
   "name_bn": "জয়দেবপুর ফায়ার স্টেশন",
   "name_en": "Joydebpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 43,
@@ -556,7 +556,7 @@
   "division_id": null,
   "name_bn": "টঙ্গী ফায়ার স্টেশন",
   "name_en": "Tongi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 44,
@@ -569,7 +569,7 @@
   "division_id": null,
   "name_bn": "কালিয়াকৈর ফায়ার স্টেশন",
   "name_en": "Kaliakair Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 45,
@@ -582,7 +582,7 @@
   "division_id": null,
   "name_bn": "শ্রীপুর ফায়ার স্টেশন",
   "name_en": "Sreepur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 46,
@@ -595,7 +595,7 @@
   "division_id": null,
   "name_bn": "কালীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kaliganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 47,
@@ -608,7 +608,7 @@
   "division_id": null,
   "name_bn": "সমরাস্ত্র কারখানা ফায়ার স্টেশন",
   "name_en": "Samorastro Karkhana Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 48,
@@ -621,7 +621,7 @@
   "division_id": null,
   "name_bn": "কাশিমপুর মিনি ফায়ার স্টেশন",
   "name_en": "Kashimpur Mini Fire Station",
-  "type": "mini"
+  "type_category_id": 371
  },
  {
   "id": 49,
@@ -634,7 +634,7 @@
   "division_id": null,
   "name_bn": "কাপাসিয়া ফায়ার স্টেশন",
   "name_en": "Kapasia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 50,
@@ -647,7 +647,7 @@
   "division_id": null,
   "name_bn": "গাজীপুর চৌরাস্তা মডার্ন ফায়ার স্টেশন",
   "name_en": "Gazipur Chowrasta Modern Fire Station",
-  "type": "modern"
+  "type_category_id": 369
  },
  {
   "id": 51,
@@ -660,7 +660,7 @@
   "division_id": null,
   "name_bn": "কোনাবাড়ী মডার্ন ফায়ার স্টেশন",
   "name_en": "Konabari Modern Fire Station",
-  "type": "modern"
+  "type_category_id": 369
  },
  {
   "id": 52,
@@ -673,7 +673,7 @@
   "division_id": null,
   "name_bn": "সারাবো (কাশিমপুর) ফায়ার স্টেশন",
   "name_en": "Sarabo (Kashimpur) Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 53,
@@ -686,7 +686,7 @@
   "division_id": null,
   "name_bn": "মুন্সীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Munshiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 54,
@@ -699,7 +699,7 @@
   "division_id": null,
   "name_bn": "কমলাঘাট নদী ফায়ার স্টেশন",
   "name_en": "Kamalaghat River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 55,
@@ -712,7 +712,7 @@
   "division_id": null,
   "name_bn": "শ্রীনগর ফায়ার স্টেশন",
   "name_en": "Sreenagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 56,
@@ -725,7 +725,7 @@
   "division_id": null,
   "name_bn": "গজারিয়া ফায়ার স্টেশন",
   "name_en": "Gajaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 57,
@@ -738,7 +738,7 @@
   "division_id": null,
   "name_bn": "গজারিয়া বিসিক ফায়ার স্টেশন",
   "name_en": "Gajaria BSCIC Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 58,
@@ -751,7 +751,7 @@
   "division_id": null,
   "name_bn": "সিরাজদিখান ফায়ার স্টেশন",
   "name_en": "Sirajdikhan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 59,
@@ -764,7 +764,7 @@
   "division_id": null,
   "name_bn": "লৌহজং ফায়ার স্টেশন",
   "name_en": "Louhajanj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 60,
@@ -777,7 +777,7 @@
   "division_id": null,
   "name_bn": "নরসিংদী ফায়ার স্টেশন",
   "name_en": "Narsingdi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 61,
@@ -790,7 +790,7 @@
   "division_id": null,
   "name_bn": "মনোহরদী ফায়ার স্টেশন",
   "name_en": "Monohardi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 62,
@@ -803,7 +803,7 @@
   "division_id": null,
   "name_bn": "পলাশ ফায়ার স্টেশন",
   "name_en": "Palash Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 63,
@@ -816,7 +816,7 @@
   "division_id": null,
   "name_bn": "মাধবদী ফায়ার স্টেশন",
   "name_en": "Madhabdi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 64,
@@ -829,7 +829,7 @@
   "division_id": null,
   "name_bn": "রায়পুরা ফায়ার স্টেশন",
   "name_en": "Raipura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 65,
@@ -842,7 +842,7 @@
   "division_id": null,
   "name_bn": "শিবপুর ফায়ার স্টেশন",
   "name_en": "Shibpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 66,
@@ -855,7 +855,7 @@
   "division_id": null,
   "name_bn": "বেলাবো ফায়ার স্টেশন",
   "name_en": "Belabo Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 67,
@@ -868,7 +868,7 @@
   "division_id": null,
   "name_bn": "মানিকগঞ্জ ফায়ার স্টেশন",
   "name_en": "Manikganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 68,
@@ -881,7 +881,7 @@
   "division_id": null,
   "name_bn": "ঘিওর ফায়ার স্টেশন",
   "name_en": "Gior Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 69,
@@ -894,7 +894,7 @@
   "division_id": null,
   "name_bn": "আরিচা স্থল-কাম-নদী ফায়ার স্টেশন",
   "name_en": "Aricha Land-cum-River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 70,
@@ -907,7 +907,7 @@
   "division_id": null,
   "name_bn": "হরিরামপুর ফায়ার স্টেশন",
   "name_en": "Harirampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 71,
@@ -920,7 +920,7 @@
   "division_id": null,
   "name_bn": "সিংগাইর ফায়ার স্টেশন",
   "name_en": "Singiar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 72,
@@ -933,7 +933,7 @@
   "division_id": null,
   "name_bn": "দৌলতপুর ফায়ার স্টেশন",
   "name_en": "Daulatpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 73,
@@ -946,7 +946,7 @@
   "division_id": null,
   "name_bn": "সাটুরিয়া ফায়ার স্টেশন",
   "name_en": "Saturia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 74,
@@ -959,7 +959,7 @@
   "division_id": null,
   "name_bn": "টাঙ্গাইল ফায়ার স্টেশন",
   "name_en": "Tangail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 75,
@@ -972,7 +972,7 @@
   "division_id": null,
   "name_bn": "মধুপুর ফায়ার স্টেশন",
   "name_en": "Madhupur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 76,
@@ -985,7 +985,7 @@
   "division_id": null,
   "name_bn": "মির্জাপুর ফায়ার স্টেশন",
   "name_en": "Mirzapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 77,
@@ -998,7 +998,7 @@
   "division_id": null,
   "name_bn": "বাসাইল ফায়ার স্টেশন",
   "name_en": "Basail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 78,
@@ -1011,7 +1011,7 @@
   "division_id": null,
   "name_bn": "সখিপুর ফায়ার স্টেশন",
   "name_en": "Sakhipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 79,
@@ -1024,7 +1024,7 @@
   "division_id": null,
   "name_bn": "নাগরপুর ফায়ার স্টেশন",
   "name_en": "Nagarpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 80,
@@ -1037,7 +1037,7 @@
   "division_id": null,
   "name_bn": "ভূঞাপুর ফায়ার স্টেশন",
   "name_en": "Bhuapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 81,
@@ -1050,7 +1050,7 @@
   "division_id": null,
   "name_bn": "ধনবাড়ী ফায়ার স্টেশন",
   "name_en": "Dhanbari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 82,
@@ -1063,7 +1063,7 @@
   "division_id": null,
   "name_bn": "কালিহাতী ফায়ার স্টেশন",
   "name_en": "Kalihati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 83,
@@ -1076,7 +1076,7 @@
   "division_id": null,
   "name_bn": "গোপালপুর ফায়ার স্টেশন",
   "name_en": "Gopalpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 84,
@@ -1089,7 +1089,7 @@
   "division_id": null,
   "name_bn": "ঘাটাইল ফায়ার স্টেশন",
   "name_en": "Ghatail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 85,
@@ -1102,7 +1102,7 @@
   "division_id": null,
   "name_bn": "এলেঙ্গা ফায়ার স্টেশন",
   "name_en": "Elenga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 86,
@@ -1115,7 +1115,7 @@
   "division_id": null,
   "name_bn": "দেলদুয়ার ফায়ার স্টেশন",
   "name_en": "Delduar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 87,
@@ -1128,7 +1128,7 @@
   "division_id": null,
   "name_bn": "ফরিদপুর ফায়ার স্টেশন",
   "name_en": "Faridpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 88,
@@ -1141,7 +1141,7 @@
   "division_id": null,
   "name_bn": "বোয়ালমারী ফায়ার স্টেশন",
   "name_en": "Boalmari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 89,
@@ -1154,7 +1154,7 @@
   "division_id": null,
   "name_bn": "ভাঙ্গা ফায়ার স্টেশন",
   "name_en": "Bhanga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 90,
@@ -1167,7 +1167,7 @@
   "division_id": null,
   "name_bn": "মধুখালী ফায়ার স্টেশন",
   "name_en": "Madhukhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 91,
@@ -1180,7 +1180,7 @@
   "division_id": null,
   "name_bn": "সদরপুর ফায়ার স্টেশন",
   "name_en": "Sadarpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 92,
@@ -1193,7 +1193,7 @@
   "division_id": null,
   "name_bn": "সালথা ফায়ার স্টেশন",
   "name_en": "Saltha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 93,
@@ -1206,7 +1206,7 @@
   "division_id": null,
   "name_bn": "নগরকান্দা ফায়ার স্টেশন",
   "name_en": "Nagarkanda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 94,
@@ -1219,7 +1219,7 @@
   "division_id": null,
   "name_bn": "চরভদ্রাসন ফায়ার স্টেশন",
   "name_en": "Charbhadrasan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 95,
@@ -1232,7 +1232,7 @@
   "division_id": null,
   "name_bn": "আলফাডাঙ্গা ফায়ার স্টেশন",
   "name_en": "Alfadanga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 96,
@@ -1245,7 +1245,7 @@
   "division_id": null,
   "name_bn": "পাংশা ফায়ার স্টেশন",
   "name_en": "Pangsa Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 97,
@@ -1258,7 +1258,7 @@
   "division_id": null,
   "name_bn": "রাজবাড়ী ফায়ার স্টেশন",
   "name_en": "Rajbari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 98,
@@ -1271,7 +1271,7 @@
   "division_id": null,
   "name_bn": "বালিয়াকান্দি ফায়ার স্টেশন",
   "name_en": "Baliakandi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 99,
@@ -1284,7 +1284,7 @@
   "division_id": null,
   "name_bn": "গোয়ালন্দ ফায়ার স্টেশন",
   "name_en": "Goalanda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 100,
@@ -1297,7 +1297,7 @@
   "division_id": null,
   "name_bn": "কালুখালী ফায়ার স্টেশন",
   "name_en": "Kalukhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 101,
@@ -1310,7 +1310,7 @@
   "division_id": null,
   "name_bn": "মাদারীপুর ফায়ার স্টেশন",
   "name_en": "Madaripur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 102,
@@ -1323,7 +1323,7 @@
   "division_id": null,
   "name_bn": "শিবচর ফায়ার স্টেশন",
   "name_en": "Shibchar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 103,
@@ -1336,7 +1336,7 @@
   "division_id": null,
   "name_bn": "রাজৈর ফায়ার স্টেশন",
   "name_en": "Rajoir Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 104,
@@ -1349,7 +1349,7 @@
   "division_id": null,
   "name_bn": "কালকিনি ফায়ার স্টেশন",
   "name_en": "Kalkini Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 105,
@@ -1362,7 +1362,7 @@
   "division_id": null,
   "name_bn": "টেকেরহাট বন্দর স্থল কাম নদী ফায়ার স্টেশন",
   "name_en": "Tekerhat Bandar Land-cum-River Fire Station",
-  "type": "land_cum_river"
+  "type_category_id": 370
  },
  {
   "id": 106,
@@ -1375,7 +1375,7 @@
   "division_id": null,
   "name_bn": "গোপালগঞ্জ ফায়ার স্টেশন",
   "name_en": "Gopalganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 107,
@@ -1388,7 +1388,7 @@
   "division_id": null,
   "name_bn": "টুঙ্গিপাড়া ফায়ার স্টেশন",
   "name_en": "Tungipara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 108,
@@ -1401,7 +1401,7 @@
   "division_id": null,
   "name_bn": "মুকসুদপুর ফায়ার স্টেশন",
   "name_en": "Muksudpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 109,
@@ -1414,7 +1414,7 @@
   "division_id": null,
   "name_bn": "কোটালীপাড়া ফায়ার স্টেশন",
   "name_en": "Kotalipara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 110,
@@ -1427,7 +1427,7 @@
   "division_id": null,
   "name_bn": "কাশিয়ানী ফায়ার স্টেশন",
   "name_en": "Kashiani Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 111,
@@ -1440,7 +1440,7 @@
   "division_id": null,
   "name_bn": "শরীয়তপুর ফায়ার স্টেশন",
   "name_en": "Shariatpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 112,
@@ -1453,7 +1453,7 @@
   "division_id": null,
   "name_bn": "ডামুড্যা ফায়ার স্টেশন",
   "name_en": "Damudya Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 113,
@@ -1466,7 +1466,7 @@
   "division_id": null,
   "name_bn": "গোসাইরহাট ফায়ার স্টেশন",
   "name_en": "Gosairhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 114,
@@ -1479,7 +1479,7 @@
   "division_id": null,
   "name_bn": "জাজিরা ফায়ার স্টেশন",
   "name_en": "Jajira Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 115,
@@ -1492,7 +1492,7 @@
   "division_id": null,
   "name_bn": "নড়িয়া ফায়ার স্টেশন",
   "name_en": "Naria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 116,
@@ -1505,7 +1505,7 @@
   "division_id": null,
   "name_bn": "ভেদরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Bhedarganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 117,
@@ -1518,7 +1518,7 @@
   "division_id": null,
   "name_bn": "কিশোরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kishoreganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 118,
@@ -1531,7 +1531,7 @@
   "division_id": null,
   "name_bn": "বাজিতপুর ফায়ার স্টেশন",
   "name_en": "Bajitpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 119,
@@ -1544,7 +1544,7 @@
   "division_id": null,
   "name_bn": "ভৈরব বাজার ফায়ার স্টেশন",
   "name_en": "Bhairab Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 120,
@@ -1557,7 +1557,7 @@
   "division_id": null,
   "name_bn": "ভৈরব নদী ফায়ার স্টেশন",
   "name_en": "Bhairab River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 121,
@@ -1570,7 +1570,7 @@
   "division_id": null,
   "name_bn": "কুলিয়ারচর ফায়ার স্টেশন",
   "name_en": "Kuliarchar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 122,
@@ -1583,7 +1583,7 @@
   "division_id": null,
   "name_bn": "তাড়াইল ফায়ার স্টেশন",
   "name_en": "Tarail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 123,
@@ -1596,7 +1596,7 @@
   "division_id": null,
   "name_bn": "কটিয়াদী ফায়ার স্টেশন",
   "name_en": "Katiadi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 124,
@@ -1609,7 +1609,7 @@
   "division_id": null,
   "name_bn": "পাকুন্দিয়া ফায়ার স্টেশন",
   "name_en": "Pakundia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 125,
@@ -1622,7 +1622,7 @@
   "division_id": null,
   "name_bn": "হোসেনপুর ফায়ার স্টেশন",
   "name_en": "Hossainpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 126,
@@ -1635,7 +1635,7 @@
   "division_id": null,
   "name_bn": "করিমগঞ্জ ফায়ার স্টেশন",
   "name_en": "Karimgonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 127,
@@ -1648,7 +1648,7 @@
   "division_id": null,
   "name_bn": "ইটনা ফায়ার স্টেশন",
   "name_en": "Itna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 128,
@@ -1661,7 +1661,7 @@
   "division_id": null,
   "name_bn": "মিঠামইন ফায়ার স্টেশন",
   "name_en": "Mithamoin Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 129,
@@ -1674,7 +1674,7 @@
   "division_id": null,
   "name_bn": "অষ্টগ্রাম ফায়ার স্টেশন",
   "name_en": "Austagram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 130,
@@ -1687,7 +1687,7 @@
   "division_id": null,
   "name_bn": "নিকলী স্থলকাম নদী ফায়ার স্টেশন",
   "name_en": "Nikli Land-cum-River Fire Station",
-  "type": "land_cum_river"
+  "type_category_id": 370
  },
  {
   "id": 131,
@@ -1700,7 +1700,7 @@
   "division_id": null,
   "name_bn": "আগ্রাবাদ ফায়ার স্টেশন",
   "name_en": "Agrabad Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 132,
@@ -1713,7 +1713,7 @@
   "division_id": null,
   "name_bn": "বন্দর ফায়ার স্টেশন",
   "name_en": "Bandar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 133,
@@ -1726,7 +1726,7 @@
   "division_id": null,
   "name_bn": "সিইপিজেড ফায়ার স্টেশন",
   "name_en": "CEPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 134,
@@ -1739,7 +1739,7 @@
   "division_id": null,
   "name_bn": "কেইপিজেড ফায়ার স্টেশন",
   "name_en": "KEPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 135,
@@ -1752,7 +1752,7 @@
   "division_id": null,
   "name_bn": "নন্দনকানন ফায়ার স্টেশন",
   "name_en": "Nandan Kanan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 136,
@@ -1765,7 +1765,7 @@
   "division_id": null,
   "name_bn": "পটিয়া ফায়ার স্টেশন",
   "name_en": "Patiya Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 137,
@@ -1778,7 +1778,7 @@
   "division_id": null,
   "name_bn": "লামার বাজার ফায়ার স্টেশন",
   "name_en": "Lamar Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 138,
@@ -1791,7 +1791,7 @@
   "division_id": null,
   "name_bn": "বোয়ালখালী ফায়ার স্টেশন",
   "name_en": "Boalkhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 139,
@@ -1804,7 +1804,7 @@
   "division_id": null,
   "name_bn": "বাঁশখালী ফায়ার স্টেশন",
   "name_en": "Banshkhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 140,
@@ -1817,7 +1817,7 @@
   "division_id": null,
   "name_bn": "আনোয়ারা ফায়ার স্টেশন",
   "name_en": "Anwara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 141,
@@ -1830,7 +1830,7 @@
   "division_id": null,
   "name_bn": "চন্দনাইশ ফায়ার স্টেশন",
   "name_en": "Chandanaish Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 142,
@@ -1843,7 +1843,7 @@
   "division_id": null,
   "name_bn": "সাতকানিয়া ফায়ার স্টেশন",
   "name_en": "Satkania Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 143,
@@ -1856,7 +1856,7 @@
   "division_id": null,
   "name_bn": "লোহাগাড়া ফায়ার স্টেশন",
   "name_en": "Lohagara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 144,
@@ -1869,7 +1869,7 @@
   "division_id": null,
   "name_bn": "চন্দনপুরা ফায়ার স্টেশন",
   "name_en": "Chandanpura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 145,
@@ -1882,7 +1882,7 @@
   "division_id": null,
   "name_bn": "কালুরঘাট ফায়ার স্টেশন",
   "name_en": "Kalurghat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 146,
@@ -1895,7 +1895,7 @@
   "division_id": null,
   "name_bn": "হাটহাজারী ফায়ার স্টেশন",
   "name_en": "Hathazari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 147,
@@ -1908,7 +1908,7 @@
   "division_id": null,
   "name_bn": "রাউজান ফায়ার স্টেশন",
   "name_en": "Raozan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 148,
@@ -1921,7 +1921,7 @@
   "division_id": null,
   "name_bn": "রাঙ্গুনিয়া ফায়ার স্টেশন",
   "name_en": "Rangunia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 149,
@@ -1934,7 +1934,7 @@
   "division_id": null,
   "name_bn": "ফটিকছড়ি ফায়ার স্টেশন",
   "name_en": "Fatikchhari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 150,
@@ -1947,7 +1947,7 @@
   "division_id": null,
   "name_bn": "কুমিরা ফায়ার স্টেশন",
   "name_en": "Kumira Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 151,
@@ -1960,7 +1960,7 @@
   "division_id": null,
   "name_bn": "বায়েজিদ ফায়ার স্টেশন",
   "name_en": "Bayezid Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 152,
@@ -1973,7 +1973,7 @@
   "division_id": null,
   "name_bn": "সীতাকুন্ড ফায়ার স্টেশন",
   "name_en": "Sitakunda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 153,
@@ -1986,7 +1986,7 @@
   "division_id": null,
   "name_bn": "সন্দ্বীপ ফায়ার স্টেশন",
   "name_en": "Sandwip Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 154,
@@ -1999,7 +1999,7 @@
   "division_id": null,
   "name_bn": "মীরসরাই ফায়ার স্টেশন",
   "name_en": "Mirsharai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 155,
@@ -2012,7 +2012,7 @@
   "division_id": null,
   "name_bn": "বারইয়ারহাট ফায়ার স্টেশন",
   "name_en": "Baraiyarhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 156,
@@ -2025,7 +2025,7 @@
   "division_id": null,
   "name_bn": "কক্সবাজার ফায়ার স্টেশন",
   "name_en": "Coxs Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 157,
@@ -2038,7 +2038,7 @@
   "division_id": null,
   "name_bn": "চকরিয়া ফায়ার স্টেশন",
   "name_en": "Chakaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 158,
@@ -2051,7 +2051,7 @@
   "division_id": null,
   "name_bn": "রামু ফায়ার স্টেশন",
   "name_en": "Ramu Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 159,
@@ -2064,7 +2064,7 @@
   "division_id": null,
   "name_bn": "পেকুয়া ফায়ার স্টেশন",
   "name_en": "Pekua Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 160,
@@ -2077,7 +2077,7 @@
   "division_id": null,
   "name_bn": "মহেশখালী ফায়ার স্টেশন",
   "name_en": "Moheshkhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 161,
@@ -2090,7 +2090,7 @@
   "division_id": null,
   "name_bn": "কুতুবদিয়া ফায়ার স্টেশন",
   "name_en": "Kutubdia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 162,
@@ -2103,7 +2103,7 @@
   "division_id": null,
   "name_bn": "উখিয়া ফায়ার স্টেশন",
   "name_en": "Ukhiya Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 163,
@@ -2116,7 +2116,7 @@
   "division_id": null,
   "name_bn": "টেকনাফ ফায়ার স্টেশন",
   "name_en": "Teknaf Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 164,
@@ -2129,7 +2129,7 @@
   "division_id": null,
   "name_bn": "বান্দরবান ফায়ার স্টেশন",
   "name_en": "Bandarban Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 165,
@@ -2142,7 +2142,7 @@
   "division_id": null,
   "name_bn": "আলীকদম ফায়ার স্টেশন",
   "name_en": "Alikadam Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 166,
@@ -2155,7 +2155,7 @@
   "division_id": null,
   "name_bn": "লামা ফায়ার স্টেশন",
   "name_en": "Lama Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 167,
@@ -2168,7 +2168,7 @@
   "division_id": null,
   "name_bn": "রোয়াংছড়ি ফায়ার স্টেশন",
   "name_en": "Rowangchhari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 168,
@@ -2181,7 +2181,7 @@
   "division_id": null,
   "name_bn": "রুমা ফায়ার স্টেশন",
   "name_en": "Ruma Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 169,
@@ -2194,7 +2194,7 @@
   "division_id": null,
   "name_bn": "নাইক্ষ্যংছড়ি ফায়ার স্টেশন",
   "name_en": "Naikhongchhari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 170,
@@ -2207,7 +2207,7 @@
   "division_id": null,
   "name_bn": "থানচি ফায়ার স্টেশন",
   "name_en": "Thanchi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 171,
@@ -2220,7 +2220,7 @@
   "division_id": null,
   "name_bn": "রাঙ্গামাটি ফায়ার স্টেশন",
   "name_en": "Rangamati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 172,
@@ -2233,7 +2233,7 @@
   "division_id": null,
   "name_bn": "কাপ্তাই ফায়ার স্টেশন",
   "name_en": "Kaptai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 173,
@@ -2246,7 +2246,7 @@
   "division_id": null,
   "name_bn": "কাউখালী ফায়ার স্টেশন",
   "name_en": "Kawkhali. Rangamati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 174,
@@ -2259,7 +2259,7 @@
   "division_id": null,
   "name_bn": "লংগদু ফায়ার স্টেশন",
   "name_en": "Langadu Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 175,
@@ -2272,7 +2272,7 @@
   "division_id": null,
   "name_bn": "খাগড়াছড়ি ফায়ার স্টেশন",
   "name_en": "Khagrachhari Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 176,
@@ -2285,7 +2285,7 @@
   "division_id": null,
   "name_bn": "দীঘিনালা ফায়ার স্টেশন",
   "name_en": "Dighinala Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 177,
@@ -2298,7 +2298,7 @@
   "division_id": null,
   "name_bn": "রামগড় ফায়ার স্টেশন",
   "name_en": "Ramgarh Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 178,
@@ -2311,7 +2311,7 @@
   "division_id": null,
   "name_bn": "মাটিরাঙ্গা ফায়ার স্টেশন",
   "name_en": "Matiranga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 179,
@@ -2324,7 +2324,7 @@
   "division_id": null,
   "name_bn": "লক্ষীছড়ি ফায়ার স্টেশন",
   "name_en": "Lakshmichhari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 180,
@@ -2337,7 +2337,7 @@
   "division_id": null,
   "name_bn": "পানছড়ি ফায়ার স্টেশন",
   "name_en": "Panchari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 181,
@@ -2350,7 +2350,7 @@
   "division_id": null,
   "name_bn": "কুমিল্লা ফায়ার স্টেশন",
   "name_en": "Cumilla District Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 182,
@@ -2363,7 +2363,7 @@
   "division_id": null,
   "name_bn": "কুমিল্লা ইপিজেড ফায়ার স্টেশন",
   "name_en": "Cumilla EPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 183,
@@ -2376,7 +2376,7 @@
   "division_id": null,
   "name_bn": "দৌলতগঞ্জ বাজার ফায়ার স্টেশন",
   "name_en": "Daulatganj Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 184,
@@ -2389,7 +2389,7 @@
   "division_id": null,
   "name_bn": "চৌদ্দগ্রাম ফায়ার স্টেশন",
   "name_en": "Chauddagram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 185,
@@ -2402,7 +2402,7 @@
   "division_id": null,
   "name_bn": "চৌয়ারা বাজার ফায়ার স্টেশন",
   "name_en": "Chouara Bazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 186,
@@ -2415,7 +2415,7 @@
   "division_id": null,
   "name_bn": "বরুড়া ফায়ার স্টেশন",
   "name_en": "Barura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 187,
@@ -2428,7 +2428,7 @@
   "division_id": null,
   "name_bn": "চান্দিনা ফায়ার স্টেশন",
   "name_en": "Chandina Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 188,
@@ -2441,7 +2441,7 @@
   "division_id": null,
   "name_bn": "দাউদকান্দি ফায়ার স্টেশন",
   "name_en": "Daudkandi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 189,
@@ -2454,7 +2454,7 @@
   "division_id": null,
   "name_bn": "মুরাদনগর ফায়ার স্টেশন",
   "name_en": "Muradnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 190,
@@ -2467,7 +2467,7 @@
   "division_id": null,
   "name_bn": "বুড়িচং ফায়ার স্টেশন",
   "name_en": "Burichang Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 191,
@@ -2480,7 +2480,7 @@
   "division_id": null,
   "name_bn": "হোমনা ফায়ার স্টেশন",
   "name_en": "Homna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 192,
@@ -2493,7 +2493,7 @@
   "division_id": null,
   "name_bn": "মেঘনা ফায়ার স্টেশন",
   "name_en": "Meghna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 193,
@@ -2506,7 +2506,7 @@
   "division_id": null,
   "name_bn": "মনোহরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Monohargonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 194,
@@ -2519,7 +2519,7 @@
   "division_id": null,
   "name_bn": "ব্রাহ্মণবাড়িয়া ফায়ার স্টেশন",
   "name_en": "Brahmanbaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 195,
@@ -2532,7 +2532,7 @@
   "division_id": null,
   "name_bn": "আশুগঞ্জ ফায়ার স্টেশন",
   "name_en": "Ashuganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 196,
@@ -2545,7 +2545,7 @@
   "division_id": null,
   "name_bn": "আখাউড়া ফায়ার স্টেশন",
   "name_en": "Akhaura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 197,
@@ -2558,7 +2558,7 @@
   "division_id": null,
   "name_bn": "কসবা ফায়ার স্টেশন",
   "name_en": "Kasba Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 198,
@@ -2571,7 +2571,7 @@
   "division_id": null,
   "name_bn": "সরাইল ফায়ার স্টেশন",
   "name_en": "Sarail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 199,
@@ -2584,7 +2584,7 @@
   "division_id": null,
   "name_bn": "বাঞ্ছারামপুর ফায়ার স্টেশন",
   "name_en": "Bancharampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 200,
@@ -2597,7 +2597,7 @@
   "division_id": null,
   "name_bn": "নবীনগর ফায়ার স্টেশন",
   "name_en": "Nabinagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 201,
@@ -2610,7 +2610,7 @@
   "division_id": null,
   "name_bn": "নাসিরনগর ফায়ার স্টেশন",
   "name_en": "Nasirnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 202,
@@ -2623,7 +2623,7 @@
   "division_id": null,
   "name_bn": "বিজয়নগর ফায়ার স্টেশন",
   "name_en": "Bijoynagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 203,
@@ -2636,7 +2636,7 @@
   "division_id": null,
   "name_bn": "চাঁদপুর উত্তর ফায়ার স্টেশন",
   "name_en": "Chandpur North Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 204,
@@ -2649,7 +2649,7 @@
   "division_id": null,
   "name_bn": "চাঁদপুর দক্ষিণ ফায়ার স্টেশন",
   "name_en": "Chandpur South Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 205,
@@ -2662,7 +2662,7 @@
   "division_id": null,
   "name_bn": "চাঁদপুর নদী ফায়ার স্টেশন",
   "name_en": "Chandpur River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 206,
@@ -2675,7 +2675,7 @@
   "division_id": null,
   "name_bn": "হাজীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Hajiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 207,
@@ -2688,7 +2688,7 @@
   "division_id": null,
   "name_bn": "কচুয়া ফায়ার স্টেশন",
   "name_en": "Kachua Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 208,
@@ -2701,7 +2701,7 @@
   "division_id": null,
   "name_bn": "শাহরাস্তি ফায়ার স্টেশন",
   "name_en": "Shahrasti Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 209,
@@ -2714,7 +2714,7 @@
   "division_id": null,
   "name_bn": "মতলব ফায়ার স্টেশন",
   "name_en": "Matlab Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 210,
@@ -2727,7 +2727,7 @@
   "division_id": null,
   "name_bn": "মতলব উত্তর ফায়ার স্টেশন",
   "name_en": "Matlab North Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 211,
@@ -2740,7 +2740,7 @@
   "division_id": null,
   "name_bn": "ফরিদগঞ্জ ফায়ার স্টেশন",
   "name_en": "Faridgonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 212,
@@ -2753,7 +2753,7 @@
   "division_id": null,
   "name_bn": "হাইমচর ফায়ার স্টেশন",
   "name_en": "Haimchar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 213,
@@ -2766,7 +2766,7 @@
   "division_id": null,
   "name_bn": "মাইজদী ফায়ার স্টেশন",
   "name_en": "Maijdee Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 214,
@@ -2779,7 +2779,7 @@
   "division_id": null,
   "name_bn": "চৌমুহনী ফায়ার স্টেশন",
   "name_en": "Choumuhani Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 215,
@@ -2792,7 +2792,7 @@
   "division_id": null,
   "name_bn": "চাটখিল ফায়ার স্টেশন",
   "name_en": "Chatkhil Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 216,
@@ -2805,7 +2805,7 @@
   "division_id": null,
   "name_bn": "সুবর্ণচর ফায়ার স্টেশন",
   "name_en": "Subarnachar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 217,
@@ -2818,7 +2818,7 @@
   "division_id": null,
   "name_bn": "সোনাইমুড়ী ফায়ার স্টেশন",
   "name_en": "Sonaimuri Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 218,
@@ -2831,7 +2831,7 @@
   "division_id": null,
   "name_bn": "কোম্পানীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Companiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 219,
@@ -2844,7 +2844,7 @@
   "division_id": null,
   "name_bn": "হাতিয়া ফায়ার স্টেশন",
   "name_en": "Hatia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 220,
@@ -2857,7 +2857,7 @@
   "division_id": null,
   "name_bn": "কবিরহাট ফায়ার স্টেশন",
   "name_en": "Kabirhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 221,
@@ -2870,7 +2870,7 @@
   "division_id": null,
   "name_bn": "সেনবাগ ফায়ার স্টেশন",
   "name_en": "Senbug Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 222,
@@ -2883,7 +2883,7 @@
   "division_id": null,
   "name_bn": "ফেনী ফায়ার স্টেশন",
   "name_en": "Feni Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 223,
@@ -2896,7 +2896,7 @@
   "division_id": null,
   "name_bn": "ছাগলনাইয়া ফায়ার স্টেশন",
   "name_en": "Chhagalnaiya Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 224,
@@ -2909,7 +2909,7 @@
   "division_id": null,
   "name_bn": "পরশুরাম ফায়ার স্টেশন",
   "name_en": "Parshuram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 225,
@@ -2922,7 +2922,7 @@
   "division_id": null,
   "name_bn": "সোনাগাজী ফায়ার স্টেশন",
   "name_en": "Sonagazi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 226,
@@ -2935,7 +2935,7 @@
   "division_id": null,
   "name_bn": "ফুলগাজী ফায়ার স্টেশন",
   "name_en": "Fulgazi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 227,
@@ -2948,7 +2948,7 @@
   "division_id": null,
   "name_bn": "লক্ষ্মীপুর ফায়ার স্টেশন",
   "name_en": "Lakshmipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 228,
@@ -2961,7 +2961,7 @@
   "division_id": null,
   "name_bn": "রায়পুর ফায়ার স্টেশন",
   "name_en": "Raipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 229,
@@ -2974,7 +2974,7 @@
   "division_id": null,
   "name_bn": "কমলনগর ফায়ার স্টেশন",
   "name_en": "Kamalnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 230,
@@ -2987,7 +2987,7 @@
   "division_id": null,
   "name_bn": "রামগঞ্জ ফায়ার স্টেশন",
   "name_en": "Ramganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 231,
@@ -3000,7 +3000,7 @@
   "division_id": null,
   "name_bn": "রামগতি ফায়ার স্টেশন",
   "name_en": "Ramgati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 232,
@@ -3013,7 +3013,7 @@
   "division_id": null,
   "name_bn": "খুলনা সদর ফায়ার স্টেশন",
   "name_en": "Khulna Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 233,
@@ -3026,7 +3026,7 @@
   "division_id": null,
   "name_bn": "খালিশপুর ফায়ার স্টেশন",
   "name_en": "Khalishpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 234,
@@ -3039,7 +3039,7 @@
   "division_id": null,
   "name_bn": "টুটপাড়া ফায়ার স্টেশন",
   "name_en": "Tutpara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 235,
@@ -3052,7 +3052,7 @@
   "division_id": null,
   "name_bn": "দৌলতপুর ফায়ার স্টেশন",
   "name_en": "Daulatpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 236,
@@ -3065,7 +3065,7 @@
   "division_id": null,
   "name_bn": "খুলনা স্থলকাম নদী ফায়ার স্টেশন",
   "name_en": "Khulna Land-cum-River Fire Station",
-  "type": "land_cum_river"
+  "type_category_id": 370
  },
  {
   "id": 237,
@@ -3078,7 +3078,7 @@
   "division_id": null,
   "name_bn": "খুলনা নদী ফায়ার স্টেশন",
   "name_en": "Khulna River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 238,
@@ -3091,7 +3091,7 @@
   "division_id": null,
   "name_bn": "রূপসা ফায়ার স্টেশন",
   "name_en": "Rupsha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 239,
@@ -3104,7 +3104,7 @@
   "division_id": null,
   "name_bn": "খানজাহান আলী ফায়ার স্টেশন",
   "name_en": "Khan Jahan Ali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 240,
@@ -3117,7 +3117,7 @@
   "division_id": null,
   "name_bn": "ডুমুরিয়া বটিয়াঘাটা ফায়ার স্টেশন",
   "name_en": "Dumuria Batiaghata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 241,
@@ -3130,7 +3130,7 @@
   "division_id": null,
   "name_bn": "দাকোপ ফায়ার স্টেশন",
   "name_en": "Dakop Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 242,
@@ -3143,7 +3143,7 @@
   "division_id": null,
   "name_bn": "বটিয়াঘাটা ফায়ার স্টেশন",
   "name_en": "Botiaghata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 243,
@@ -3156,7 +3156,7 @@
   "division_id": null,
   "name_bn": "তেরখাদা ফায়ার স্টেশন",
   "name_en": "Terokhada Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 244,
@@ -3169,7 +3169,7 @@
   "division_id": null,
   "name_bn": "কয়রা ফায়ার স্টেশন",
   "name_en": "Koyra Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 245,
@@ -3182,7 +3182,7 @@
   "division_id": null,
   "name_bn": "বাগেরহাট সদর ফায়ার স্টেশন",
   "name_en": "Bagerhat Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 246,
@@ -3195,7 +3195,7 @@
   "division_id": null,
   "name_bn": "রামপাল ফায়ার স্টেশন",
   "name_en": "Rampal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 247,
@@ -3208,7 +3208,7 @@
   "division_id": null,
   "name_bn": "মোংলা ইপিজেড ফায়ার স্টেশন",
   "name_en": "Mongla EPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 248,
@@ -3221,7 +3221,7 @@
   "division_id": null,
   "name_bn": "মোংলা ফায়ার স্টেশন",
   "name_en": "Mongla Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 249,
@@ -3234,7 +3234,7 @@
   "division_id": null,
   "name_bn": "শরণখোলা ফায়ার স্টেশন",
   "name_en": "Sarankhola Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 250,
@@ -3247,7 +3247,7 @@
   "division_id": null,
   "name_bn": "মোড়েলগঞ্জ ফায়ার স্টেশন",
   "name_en": "Morrelganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 251,
@@ -3260,7 +3260,7 @@
   "division_id": null,
   "name_bn": "কচুয়া ফায়ার স্টেশন",
   "name_en": "Kachua Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 252,
@@ -3273,7 +3273,7 @@
   "division_id": null,
   "name_bn": "মোল্লাহাট ফায়ার স্টেশন",
   "name_en": "Mollahat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 253,
@@ -3286,7 +3286,7 @@
   "division_id": null,
   "name_bn": "চিতলমারী ফায়ার স্টেশন",
   "name_en": "Chitalmari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 254,
@@ -3299,7 +3299,7 @@
   "division_id": null,
   "name_bn": "ফকিরহাট ফায়ার স্টেশন",
   "name_en": "Fakirhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 255,
@@ -3312,7 +3312,7 @@
   "division_id": null,
   "name_bn": "সাতক্ষীরা সদর ফায়ার স্টেশন",
   "name_en": "Satkhira Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 256,
@@ -3325,7 +3325,7 @@
   "division_id": null,
   "name_bn": "দেবহাটা ফায়ার স্টেশন",
   "name_en": "Debhata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 257,
@@ -3338,7 +3338,7 @@
   "division_id": null,
   "name_bn": "কালীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kaliganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 258,
@@ -3351,7 +3351,7 @@
   "division_id": null,
   "name_bn": "আশাশুনি ফায়ার স্টেশন",
   "name_en": "Assasuni Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 259,
@@ -3364,7 +3364,7 @@
   "division_id": null,
   "name_bn": "কলারোয়া ফায়ার স্টেশন",
   "name_en": "Kalaroa Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 260,
@@ -3377,7 +3377,7 @@
   "division_id": null,
   "name_bn": "শ্যামনগর ফায়ার স্টেশন",
   "name_en": "Shyamnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 261,
@@ -3390,7 +3390,7 @@
   "division_id": null,
   "name_bn": "তালা ফায়ার স্টেশন",
   "name_en": "Tala Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 262,
@@ -3403,7 +3403,7 @@
   "division_id": null,
   "name_bn": "যশোর সদর ফায়ার স্টেশন",
   "name_en": "Jessore Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 263,
@@ -3416,7 +3416,7 @@
   "division_id": null,
   "name_bn": "শার্শা ফায়ার স্টেশন",
   "name_en": "Sharsha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 264,
@@ -3429,7 +3429,7 @@
   "division_id": null,
   "name_bn": "নওয়াপাড়া ফায়ার স্টেশন",
   "name_en": "Noapara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 265,
@@ -3442,7 +3442,7 @@
   "division_id": null,
   "name_bn": "ঝিকরগাছা ফায়ার স্টেশন",
   "name_en": "Jhikargacha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 266,
@@ -3455,7 +3455,7 @@
   "division_id": null,
   "name_bn": "বেনাপোল ফায়ার স্টেশন",
   "name_en": "Benapole Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 267,
@@ -3468,7 +3468,7 @@
   "division_id": null,
   "name_bn": "মণিরামপুর ফায়ার স্টেশন",
   "name_en": "Manirampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 268,
@@ -3481,7 +3481,7 @@
   "division_id": null,
   "name_bn": "বাঘারপাড়া ফায়ার স্টেশন",
   "name_en": "Bagherpara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 269,
@@ -3494,7 +3494,7 @@
   "division_id": null,
   "name_bn": "কেশবপুর ফায়ার স্টেশন",
   "name_en": "Keshabpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 270,
@@ -3507,7 +3507,7 @@
   "division_id": null,
   "name_bn": "চৌগাছা ফায়ার স্টেশন",
   "name_en": "Chougachha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 271,
@@ -3520,7 +3520,7 @@
   "division_id": null,
   "name_bn": "নড়াইল সদর ফায়ার স্টেশন",
   "name_en": "Narail Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 272,
@@ -3533,7 +3533,7 @@
   "division_id": null,
   "name_bn": "লোহাগাড়া ফায়ার স্টেশন",
   "name_en": "Lohagara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 273,
@@ -3546,7 +3546,7 @@
   "division_id": null,
   "name_bn": "কালিয়া ফায়ার স্টেশন",
   "name_en": "Kalia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 274,
@@ -3559,7 +3559,7 @@
   "division_id": null,
   "name_bn": "ঝিনাইদহ সদর ফায়ার স্টেশন",
   "name_en": "Jhenaidah Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 275,
@@ -3572,7 +3572,7 @@
   "division_id": null,
   "name_bn": "শৈলকুপা ফায়ার স্টেশন",
   "name_en": "Shailkupa Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 276,
@@ -3585,7 +3585,7 @@
   "division_id": null,
   "name_bn": "কোটচাঁদপুর ফায়ার স্টেশন",
   "name_en": "Kotchandpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 277,
@@ -3598,7 +3598,7 @@
   "division_id": null,
   "name_bn": "হরিণাকুন্ডু ফায়ার স্টেশন",
   "name_en": "Harinakundu Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 278,
@@ -3611,7 +3611,7 @@
   "division_id": null,
   "name_bn": "মহেশপুর ফায়ার স্টেশন",
   "name_en": "Moheshpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 279,
@@ -3624,7 +3624,7 @@
   "division_id": null,
   "name_bn": "কালীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kaliganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 280,
@@ -3637,7 +3637,7 @@
   "division_id": null,
   "name_bn": "মাগুরা সদর ফায়ার স্টেশন",
   "name_en": "Magura Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 281,
@@ -3650,7 +3650,7 @@
   "division_id": null,
   "name_bn": "মহম্মদপুর ফায়ার স্টেশন",
   "name_en": "Mohammadpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 282,
@@ -3663,7 +3663,7 @@
   "division_id": null,
   "name_bn": "শ্রীপুর ফায়ার স্টেশন",
   "name_en": "Sreepur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 283,
@@ -3676,7 +3676,7 @@
   "division_id": null,
   "name_bn": "শালিখা ফায়ার স্টেশন",
   "name_en": "Shalikha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 284,
@@ -3689,7 +3689,7 @@
   "division_id": null,
   "name_bn": "কুষ্টিয়া সদর ফায়ার স্টেশন",
   "name_en": "Kushtia Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 285,
@@ -3702,7 +3702,7 @@
   "division_id": null,
   "name_bn": "খোকসা ফায়ার স্টেশন",
   "name_en": "Khoksa Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 286,
@@ -3715,7 +3715,7 @@
   "division_id": null,
   "name_bn": "ভেড়ামারা ফায়ার স্টেশন",
   "name_en": "Bheramara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 287,
@@ -3728,7 +3728,7 @@
   "division_id": null,
   "name_bn": "কুমারখালী ফায়ার স্টেশন",
   "name_en": "Kumarkhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 288,
@@ -3741,7 +3741,7 @@
   "division_id": null,
   "name_bn": "মিরপুর ফায়ার স্টেশন",
   "name_en": "Mirpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 289,
@@ -3754,7 +3754,7 @@
   "division_id": null,
   "name_bn": "চুয়াডাঙ্গা সদর ফায়ার স্টেশন",
   "name_en": "Chuadanga Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 290,
@@ -3767,7 +3767,7 @@
   "division_id": null,
   "name_bn": "আলমডাঙ্গা ফায়ার স্টেশন",
   "name_en": "Alamdanga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 291,
@@ -3780,7 +3780,7 @@
   "division_id": null,
   "name_bn": "জীবননগর ফায়ার স্টেশন",
   "name_en": "Jibannagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 292,
@@ -3793,7 +3793,7 @@
   "division_id": null,
   "name_bn": "দর্শনা ফায়ার স্টেশন",
   "name_en": "Darshana Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 293,
@@ -3806,7 +3806,7 @@
   "division_id": null,
   "name_bn": "মেহেরপুর সদর ফায়ার স্টেশন",
   "name_en": "Meherpur Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 294,
@@ -3819,7 +3819,7 @@
   "division_id": null,
   "name_bn": "বামুন্দি ফায়ার স্টেশন",
   "name_en": "Bamundi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 295,
@@ -3832,7 +3832,7 @@
   "division_id": null,
   "name_bn": "মুজিবনগর ফায়ার স্টেশন",
   "name_en": "Mujibnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 296,
@@ -3845,7 +3845,7 @@
   "division_id": null,
   "name_bn": "বরিশাল সদর ফায়ার স্টেশন",
   "name_en": "Barishal Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 297,
@@ -3858,7 +3858,7 @@
   "division_id": null,
   "name_bn": "বরিশাল দক্ষিণ ফায়ার স্টেশন",
   "name_en": "Barishal South Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 298,
@@ -3871,7 +3871,7 @@
   "division_id": null,
   "name_bn": "বরিশাল নদী ফায়ার স্টেশন",
   "name_en": "Barishal River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 299,
@@ -3884,7 +3884,7 @@
   "division_id": null,
   "name_bn": "গৌরনদী ফায়ার স্টেশন",
   "name_en": "Gournadi River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 300,
@@ -3897,7 +3897,7 @@
   "division_id": null,
   "name_bn": "বানারীপাড়া ফায়ার স্টেশন",
   "name_en": "Banaripara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 301,
@@ -3910,7 +3910,7 @@
   "division_id": null,
   "name_bn": "উজিরপুর ফায়ার স্টেশন",
   "name_en": "Wazirpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 302,
@@ -3923,7 +3923,7 @@
   "division_id": null,
   "name_bn": "মেহেন্দীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Mehendiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 303,
@@ -3936,7 +3936,7 @@
   "division_id": null,
   "name_bn": "বাবুগঞ্জ ফায়ার স্টেশন",
   "name_en": "Babuganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 304,
@@ -3949,7 +3949,7 @@
   "division_id": null,
   "name_bn": "বাকেরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Bakerganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 305,
@@ -3962,7 +3962,7 @@
   "division_id": null,
   "name_bn": "হিজলা ফায়ার স্টেশন",
   "name_en": "Hizla Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 306,
@@ -3975,7 +3975,7 @@
   "division_id": null,
   "name_bn": "মুলাদী ফায়ার স্টেশন",
   "name_en": "Muladi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 307,
@@ -3988,7 +3988,7 @@
   "division_id": null,
   "name_bn": "পিরোজপুর ফায়ার স্টেশন",
   "name_en": "Pirojpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 308,
@@ -4001,7 +4001,7 @@
   "division_id": null,
   "name_bn": "মঠবাড়ীয়া ফায়ার স্টেশন",
   "name_en": "Mathbaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 309,
@@ -4014,7 +4014,7 @@
   "division_id": null,
   "name_bn": "ভান্ডারিয়া ফায়ার স্টেশন",
   "name_en": "Bhandaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 310,
@@ -4027,7 +4027,7 @@
   "division_id": null,
   "name_bn": "কাউখালী ফায়ার স্টেশন",
   "name_en": "Kawkhali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 311,
@@ -4040,7 +4040,7 @@
   "division_id": null,
   "name_bn": "নাজিরপুর ফায়ার স্টেশন",
   "name_en": "Nazirpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 312,
@@ -4053,7 +4053,7 @@
   "division_id": null,
   "name_bn": "নেছারাবাদ ফায়ার স্টেশন",
   "name_en": "Nesarabad Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 313,
@@ -4066,7 +4066,7 @@
   "division_id": null,
   "name_bn": "জিয়ানগর ফায়ার স্টেশন",
   "name_en": "Jianagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 314,
@@ -4079,7 +4079,7 @@
   "division_id": null,
   "name_bn": "ঝালকাঠি ফায়ার স্টেশন",
   "name_en": "Jhalakathi Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 315,
@@ -4092,7 +4092,7 @@
   "division_id": null,
   "name_bn": "নলছিটি ফায়ার স্টেশন",
   "name_en": "Nalchity Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 316,
@@ -4105,7 +4105,7 @@
   "division_id": null,
   "name_bn": "কাঠালিয়া ফায়ার স্টেশন",
   "name_en": "Kathalia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 317,
@@ -4118,7 +4118,7 @@
   "division_id": null,
   "name_bn": "রাজাপুর ফায়ার স্টেশন",
   "name_en": "Rajapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 318,
@@ -4131,7 +4131,7 @@
   "division_id": null,
   "name_bn": "ভোলা ফায়ার স্টেশন",
   "name_en": "Bhola Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 319,
@@ -4144,7 +4144,7 @@
   "division_id": null,
   "name_bn": "বোরহানউদ্দিন ফায়ার স্টেশন",
   "name_en": "Borhanuddin Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 320,
@@ -4157,7 +4157,7 @@
   "division_id": null,
   "name_bn": "চরফ্যাশন ফায়ার স্টেশন",
   "name_en": "Charfesson Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 321,
@@ -4170,7 +4170,7 @@
   "division_id": null,
   "name_bn": "লালমোহন ফায়ার স্টেশন",
   "name_en": "Lalmohan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 322,
@@ -4183,7 +4183,7 @@
   "division_id": null,
   "name_bn": "দৌলতখান ফায়ার স্টেশন",
   "name_en": "Doulatkhan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 323,
@@ -4196,7 +4196,7 @@
   "division_id": null,
   "name_bn": "তজুমদ্দিন ফায়ার স্টেশন",
   "name_en": "Tazumuddin Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 324,
@@ -4209,7 +4209,7 @@
   "division_id": null,
   "name_bn": "মনপুরা ফায়ার স্টেশন",
   "name_en": "Monpura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 325,
@@ -4222,7 +4222,7 @@
   "division_id": null,
   "name_bn": "পটুয়াখালী সদর ফায়ার স্টেশন",
   "name_en": "Patuakhali Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 326,
@@ -4235,7 +4235,7 @@
   "division_id": null,
   "name_bn": "পটুয়াখালী নদী ফায়ার স্টেশন",
   "name_en": "Patuakhali River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 327,
@@ -4248,7 +4248,7 @@
   "division_id": null,
   "name_bn": "বাউফল ফায়ার স্টেশন",
   "name_en": "Bauphal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 328,
@@ -4261,7 +4261,7 @@
   "division_id": null,
   "name_bn": "মির্জাগঞ্জ ফায়ার স্টেশন",
   "name_en": "Mirzaganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 329,
@@ -4274,7 +4274,7 @@
   "division_id": null,
   "name_bn": "খেপুপাড়া ফায়ার স্টেশন",
   "name_en": "Khepupara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 330,
@@ -4287,7 +4287,7 @@
   "division_id": null,
   "name_bn": "দশমিনা ফায়ার স্টেশন",
   "name_en": "Dashmina Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 331,
@@ -4300,7 +4300,7 @@
   "division_id": null,
   "name_bn": "গলাচিপা ফায়ার স্টেশন",
   "name_en": "Galachipa Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 332,
@@ -4313,7 +4313,7 @@
   "division_id": null,
   "name_bn": "বরগুনা ফায়ার স্টেশন",
   "name_en": "Barguna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 333,
@@ -4326,7 +4326,7 @@
   "division_id": null,
   "name_bn": "আমতলী ফায়ার স্টেশন",
   "name_en": "Amtali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 334,
@@ -4339,7 +4339,7 @@
   "division_id": null,
   "name_bn": "পাথরঘাটা ফায়ার স্টেশন",
   "name_en": "Pathorghata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 335,
@@ -4352,7 +4352,7 @@
   "division_id": null,
   "name_bn": "বামনা ফায়ার স্টেশন",
   "name_en": "Bamna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 336,
@@ -4365,7 +4365,7 @@
   "division_id": null,
   "name_bn": "বেতাগী ফায়ার স্টেশন",
   "name_en": "Betagi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 337,
@@ -4378,7 +4378,7 @@
   "division_id": null,
   "name_bn": "তালতলী ফায়ার স্টেশন",
   "name_en": "Taltali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 338,
@@ -4391,7 +4391,7 @@
   "division_id": null,
   "name_bn": "রাজশাহী ফায়ার স্টেশন",
   "name_en": "Rajshahi District Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 339,
@@ -4404,7 +4404,7 @@
   "division_id": null,
   "name_bn": "রাজশাহী উত্তর ফায়ার স্টেশন",
   "name_en": "Rajshahi North Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 340,
@@ -4417,7 +4417,7 @@
   "division_id": null,
   "name_bn": "রাজশাহী বিশ্ববিদ্যালয় ফায়ার স্টেশন",
   "name_en": "Rajshahi University Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 341,
@@ -4430,7 +4430,7 @@
   "division_id": null,
   "name_bn": "নওহাটা ফায়ার স্টেশন",
   "name_en": "Naohata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 342,
@@ -4443,7 +4443,7 @@
   "division_id": null,
   "name_bn": "পুঠিয়া ফায়ার স্টেশন",
   "name_en": "Puthia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 343,
@@ -4456,7 +4456,7 @@
   "division_id": null,
   "name_bn": "চারঘাট ফায়ার স্টেশন",
   "name_en": "Charghat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 344,
@@ -4469,7 +4469,7 @@
   "division_id": null,
   "name_bn": "গোদাগাড়ী ফায়ার স্টেশন",
   "name_en": "Godagari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 345,
@@ -4482,7 +4482,7 @@
   "division_id": null,
   "name_bn": "তানোর ফায়ার স্টেশন",
   "name_en": "Tanore Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 346,
@@ -4495,7 +4495,7 @@
   "division_id": null,
   "name_bn": "বাগমারা ফায়ার স্টেশন",
   "name_en": "Bagmara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 347,
@@ -4508,7 +4508,7 @@
   "division_id": null,
   "name_bn": "দুর্গাপুর ফায়ার স্টেশন",
   "name_en": "Durgapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 348,
@@ -4521,7 +4521,7 @@
   "division_id": null,
   "name_bn": "বাঘা ফায়ার স্টেশন",
   "name_en": "Bagha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 349,
@@ -4534,7 +4534,7 @@
   "division_id": null,
   "name_bn": "মোহনপুর ফায়ার স্টেশন",
   "name_en": "Mohonpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 350,
@@ -4547,7 +4547,7 @@
   "division_id": null,
   "name_bn": "চাঁপাইনবাবগঞ্জ ফায়ার স্টেশন",
   "name_en": "Chapainawabganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 351,
@@ -4560,7 +4560,7 @@
   "division_id": null,
   "name_bn": "শিবগঞ্জ ফায়ার স্টেশন",
   "name_en": "Shibganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 352,
@@ -4573,7 +4573,7 @@
   "division_id": null,
   "name_bn": "গোমস্তাপুর ফায়ার স্টেশন",
   "name_en": "Gomostapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 353,
@@ -4586,7 +4586,7 @@
   "division_id": null,
   "name_bn": "ভোলাহাট ফায়ার স্টেশন",
   "name_en": "Bholahat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 354,
@@ -4599,7 +4599,7 @@
   "division_id": null,
   "name_bn": "নাচোল ফায়ার স্টেশন",
   "name_en": "Nachol Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 355,
@@ -4612,7 +4612,7 @@
   "division_id": null,
   "name_bn": "নাটোর ফায়ার স্টেশন",
   "name_en": "Natore Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 356,
@@ -4625,7 +4625,7 @@
   "division_id": null,
   "name_bn": "লালপুর ফায়ার স্টেশন",
   "name_en": "Lalpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 357,
@@ -4638,7 +4638,7 @@
   "division_id": null,
   "name_bn": "দয়ারামপুর ফায়ার স্টেশন",
   "name_en": "Dayarampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 358,
@@ -4651,7 +4651,7 @@
   "division_id": null,
   "name_bn": "গুরুদাসপুর ফায়ার স্টেশন",
   "name_en": "Gurudaspur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 359,
@@ -4664,7 +4664,7 @@
   "division_id": null,
   "name_bn": "বনপাড়া ফায়ার স্টেশন",
   "name_en": "Banpara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 360,
@@ -4677,7 +4677,7 @@
   "division_id": null,
   "name_bn": "সিংড়া ফায়ার স্টেশন",
   "name_en": "Singra Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 361,
@@ -4690,7 +4690,7 @@
   "division_id": null,
   "name_bn": "নলডাঙ্গা ফায়ার স্টেশন",
   "name_en": "Naldanga Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 362,
@@ -4703,7 +4703,7 @@
   "division_id": null,
   "name_bn": "নওগাঁ ফায়ার স্টেশন",
   "name_en": "Naogaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 363,
@@ -4716,7 +4716,7 @@
   "division_id": null,
   "name_bn": "পত্নীতলা ফায়ার স্টেশন",
   "name_en": "Patnitala Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 364,
@@ -4729,7 +4729,7 @@
   "division_id": null,
   "name_bn": "আত্রাই ফায়ার স্টেশন",
   "name_en": "Atrai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 365,
@@ -4742,7 +4742,7 @@
   "division_id": null,
   "name_bn": "নিয়ামতপুর ফায়ার স্টেশন",
   "name_en": "Niamatpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 366,
@@ -4755,7 +4755,7 @@
   "division_id": null,
   "name_bn": "মহাদেবপুর ফায়ার স্টেশন",
   "name_en": "Mohadevpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 367,
@@ -4768,7 +4768,7 @@
   "division_id": null,
   "name_bn": "রাণীনগর ফায়ার স্টেশন",
   "name_en": "Raninagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 368,
@@ -4781,7 +4781,7 @@
   "division_id": null,
   "name_bn": "মান্দা ফায়ার স্টেশন",
   "name_en": "Manda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 369,
@@ -4794,7 +4794,7 @@
   "division_id": null,
   "name_bn": "বদলগাছী ফায়ার স্টেশন",
   "name_en": "Badalgachi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 370,
@@ -4807,7 +4807,7 @@
   "division_id": null,
   "name_bn": "পোরশা ফায়ার স্টেশন",
   "name_en": "Porsha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 371,
@@ -4820,7 +4820,7 @@
   "division_id": null,
   "name_bn": "ধামইরহাট ফায়ার স্টেশন",
   "name_en": "Dhamoirhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 372,
@@ -4833,7 +4833,7 @@
   "division_id": null,
   "name_bn": "সাপাহার ফায়ার স্টেশন",
   "name_en": "Sapahar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 373,
@@ -4846,7 +4846,7 @@
   "division_id": null,
   "name_bn": "বগুড়া ফায়ার স্টেশন",
   "name_en": "Bogura District Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 374,
@@ -4859,7 +4859,7 @@
   "division_id": null,
   "name_bn": "সোনাতলা ফায়ার স্টেশন",
   "name_en": "Sonatala Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 375,
@@ -4872,7 +4872,7 @@
   "division_id": null,
   "name_bn": "শেরপুর ফায়ার স্টেশন",
   "name_en": "Sherpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 376,
@@ -4885,7 +4885,7 @@
   "division_id": null,
   "name_bn": "ধুনট ফায়ার স্টেশন",
   "name_en": "Dhunot Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 377,
@@ -4898,7 +4898,7 @@
   "division_id": null,
   "name_bn": "সারিয়াকান্দি ফায়ার স্টেশন",
   "name_en": "Shariakandi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 378,
@@ -4911,7 +4911,7 @@
   "division_id": null,
   "name_bn": "গাবতলী ফায়ার স্টেশন",
   "name_en": "Gabtali Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 379,
@@ -4924,7 +4924,7 @@
   "division_id": null,
   "name_bn": "শিবগঞ্জ ফায়ার স্টেশন",
   "name_en": "Shibganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 380,
@@ -4937,7 +4937,7 @@
   "division_id": null,
   "name_bn": "কাহালু ফায়ার স্টেশন",
   "name_en": "Kahaloo Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 381,
@@ -4950,7 +4950,7 @@
   "division_id": null,
   "name_bn": "নন্দীগ্রাম ফায়ার স্টেশন",
   "name_en": "Nandigram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 382,
@@ -4963,7 +4963,7 @@
   "division_id": null,
   "name_bn": "আদমদীঘি ফায়ার স্টেশন",
   "name_en": "Adamdighi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 383,
@@ -4976,7 +4976,7 @@
   "division_id": null,
   "name_bn": "দুপচাচিঁয়া ফায়ার স্টেশন",
   "name_en": "Dupchanchia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 384,
@@ -4989,7 +4989,7 @@
   "division_id": null,
   "name_bn": "শাজাহানপুর ফায়ার স্টেশন",
   "name_en": "Shajahanpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 385,
@@ -5002,7 +5002,7 @@
   "division_id": null,
   "name_bn": "জয়পুরহাট ফায়ার স্টেশন",
   "name_en": "Joypurhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 386,
@@ -5015,7 +5015,7 @@
   "division_id": null,
   "name_bn": "আক্কেলপুর ফায়ার স্টেশন",
   "name_en": "Akkelpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 387,
@@ -5028,7 +5028,7 @@
   "division_id": null,
   "name_bn": "পাঁচবিবি ফায়ার স্টেশন",
   "name_en": "Panchbibi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 388,
@@ -5041,7 +5041,7 @@
   "division_id": null,
   "name_bn": "কালাই ফায়ার স্টেশন",
   "name_en": "Kalai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 389,
@@ -5054,7 +5054,7 @@
   "division_id": null,
   "name_bn": "ক্ষেতলাল ফায়ার স্টেশন",
   "name_en": "Khetlal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 390,
@@ -5067,7 +5067,7 @@
   "division_id": null,
   "name_bn": "পাবনা ফায়ার স্টেশন",
   "name_en": "Pabna Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 391,
@@ -5080,7 +5080,7 @@
   "division_id": null,
   "name_bn": "ঈশ্বরদী ফায়ার স্টেশন",
   "name_en": "Ishurdi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 392,
@@ -5093,7 +5093,7 @@
   "division_id": null,
   "name_bn": "বেড়া ফায়ার স্টেশন",
   "name_en": "Bera Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 393,
@@ -5106,7 +5106,7 @@
   "division_id": null,
   "name_bn": "চাটমোহর ফায়ার স্টেশন",
   "name_en": "Chatmohar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 394,
@@ -5119,7 +5119,7 @@
   "division_id": null,
   "name_bn": "সুজানগর ফায়ার স্টেশন",
   "name_en": "Sujanagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 395,
@@ -5132,7 +5132,7 @@
   "division_id": null,
   "name_bn": "কাশিনাথপুর ফায়ার স্টেশন",
   "name_en": "Kashinathpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 396,
@@ -5145,7 +5145,7 @@
   "division_id": null,
   "name_bn": "ঈশ্বরদী ইপিজেড ফায়ার স্টেশন",
   "name_en": "Ishwardi EPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 397,
@@ -5158,7 +5158,7 @@
   "division_id": null,
   "name_bn": "সাঁথিয়া ফায়ার স্টেশন",
   "name_en": "Santhia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 398,
@@ -5171,7 +5171,7 @@
   "division_id": null,
   "name_bn": "ফরিদপুর ফায়ার স্টেশন",
   "name_en": "Faridpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 399,
@@ -5184,7 +5184,7 @@
   "division_id": null,
   "name_bn": "আটঘরিয়া ফায়ার স্টেশন",
   "name_en": "Atghoria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 400,
@@ -5197,7 +5197,7 @@
   "division_id": null,
   "name_bn": "গ্রীনসিটি ফায়ার স্টেশন",
   "name_en": "Green City Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 401,
@@ -5210,7 +5210,7 @@
   "division_id": null,
   "name_bn": "রূপপুর মডার্ন ফায়ার স্টেশন",
   "name_en": "Rooppur Modern Fire Station",
-  "type": "modern"
+  "type_category_id": 369
  },
  {
   "id": 402,
@@ -5223,7 +5223,7 @@
   "division_id": null,
   "name_bn": "রূপপুর ফায়ার স্টেশন",
   "name_en": "Rooppur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 403,
@@ -5236,7 +5236,7 @@
   "division_id": null,
   "name_bn": "সিরাজগঞ্জ ফায়ার স্টেশন",
   "name_en": "Sirajganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 404,
@@ -5249,7 +5249,7 @@
   "division_id": null,
   "name_bn": "বাঘাবাড়ী নদী ফায়ার স্টেশন",
   "name_en": "Baghabari River Fire Station",
-  "type": "river_station"
+  "type_category_id": 365
  },
  {
   "id": 405,
@@ -5262,7 +5262,7 @@
   "division_id": null,
   "name_bn": "উল্লাপাড়া ফায়ার স্টেশন",
   "name_en": "Ullapara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 406,
@@ -5275,7 +5275,7 @@
   "division_id": null,
   "name_bn": "শাহজাদপুর ফায়ার স্টেশন",
   "name_en": "Shahjadpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 407,
@@ -5288,7 +5288,7 @@
   "division_id": null,
   "name_bn": "কাজীপুর ফায়ার স্টেশন",
   "name_en": "Kazipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 408,
@@ -5301,7 +5301,7 @@
   "division_id": null,
   "name_bn": "রায়গঞ্জ ফায়ার স্টেশন",
   "name_en": "Raigonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 409,
@@ -5314,7 +5314,7 @@
   "division_id": null,
   "name_bn": "বেলকুচি ফায়ার স্টেশন",
   "name_en": "Belkuchi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 410,
@@ -5327,7 +5327,7 @@
   "division_id": null,
   "name_bn": "কামারখন্দ ফায়ার স্টেশন",
   "name_en": "Kamarkhand Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 411,
@@ -5340,7 +5340,7 @@
   "division_id": null,
   "name_bn": "তাড়াশ ফায়ার স্টেশন",
   "name_en": "Tarash Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 412,
@@ -5353,7 +5353,7 @@
   "division_id": null,
   "name_bn": "নর্থ ওয়েস্ট ফায়ার স্টেশন",
   "name_en": "North West Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 413,
@@ -5366,7 +5366,7 @@
   "division_id": null,
   "name_bn": "সিলেট ফায়ার স্টেশন",
   "name_en": "Sylhet Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 414,
@@ -5379,7 +5379,7 @@
   "division_id": null,
   "name_bn": "সিলেট দক্ষিণ ফায়ার স্টেশন",
   "name_en": "Sylhet South Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 415,
@@ -5392,7 +5392,7 @@
   "division_id": null,
   "name_bn": "সিলেট সেনানিবাস ফায়ার স্টেশন",
   "name_en": "Sylhet Cantonment Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 416,
@@ -5405,7 +5405,7 @@
   "division_id": null,
   "name_bn": "বিয়ানীবাজার ফায়ার স্টেশন",
   "name_en": "Beanibazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 417,
@@ -5418,7 +5418,7 @@
   "division_id": null,
   "name_bn": "জকিগঞ্জ ফায়ার স্টেশন",
   "name_en": "Zakiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 418,
@@ -5431,7 +5431,7 @@
   "division_id": null,
   "name_bn": "ওসমানীনগর ফায়ার স্টেশন",
   "name_en": "Osmani Nagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 419,
@@ -5444,7 +5444,7 @@
   "division_id": null,
   "name_bn": "ফেঞ্চুগঞ্জ ফায়ার স্টেশন",
   "name_en": "Fenchuganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 420,
@@ -5457,7 +5457,7 @@
   "division_id": null,
   "name_bn": "গোলাপগঞ্জ ফায়ার স্টেশন",
   "name_en": "Golapganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 421,
@@ -5470,7 +5470,7 @@
   "division_id": null,
   "name_bn": "জৈন্তাপুর ফায়ার স্টেশন",
   "name_en": "Jaintiapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 422,
@@ -5483,7 +5483,7 @@
   "division_id": null,
   "name_bn": "কানাইঘাট ফায়ার স্টেশন",
   "name_en": "Kanaighat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 423,
@@ -5496,7 +5496,7 @@
   "division_id": null,
   "name_bn": "বিশ্বনাথ ফায়ার স্টেশন",
   "name_en": "Bishwanath Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 424,
@@ -5509,7 +5509,7 @@
   "division_id": null,
   "name_bn": "কোম্পানীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Companiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 425,
@@ -5522,7 +5522,7 @@
   "division_id": null,
   "name_bn": "সুনামগঞ্জ ফায়ার স্টেশন",
   "name_en": "Sunamganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 426,
@@ -5535,7 +5535,7 @@
   "division_id": null,
   "name_bn": "ছাতক ফায়ার স্টেশন",
   "name_en": "Chhatak Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 427,
@@ -5548,7 +5548,7 @@
   "division_id": null,
   "name_bn": "জগন্নাথপুর ফায়ার স্টেশন",
   "name_en": "Jagannathpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 428,
@@ -5561,7 +5561,7 @@
   "division_id": null,
   "name_bn": "দক্ষিণ সুনামগঞ্জ ফায়ার স্টেশন",
   "name_en": "South Sunamganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 429,
@@ -5574,7 +5574,7 @@
   "division_id": null,
   "name_bn": "দিরাই ফায়ার স্টেশন",
   "name_en": "Derai Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 430,
@@ -5587,7 +5587,7 @@
   "division_id": null,
   "name_bn": "বিশ্বম্ভরপুর ফায়ার স্টেশন",
   "name_en": "Bishwambarpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 431,
@@ -5600,7 +5600,7 @@
   "division_id": null,
   "name_bn": "দোয়ারাবাজার ফায়ার স্টেশন",
   "name_en": "Dowarabazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 432,
@@ -5613,7 +5613,7 @@
   "division_id": null,
   "name_bn": "তাহিরপুর ফায়ার স্টেশন",
   "name_en": "Tahirpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 433,
@@ -5626,7 +5626,7 @@
   "division_id": null,
   "name_bn": "ধর্মপাশা ফায়ার স্টেশন",
   "name_en": "Dharmapasha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 434,
@@ -5639,7 +5639,7 @@
   "division_id": null,
   "name_bn": "জামালগঞ্জ ফায়ার স্টেশন",
   "name_en": "Jamalganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 435,
@@ -5652,7 +5652,7 @@
   "division_id": null,
   "name_bn": "শাল্লা ফায়ার স্টেশন",
   "name_en": "Shalla Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 436,
@@ -5665,7 +5665,7 @@
   "division_id": null,
   "name_bn": "মৌলভীবাজার ফায়ার স্টেশন",
   "name_en": "Moulvibazar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 437,
@@ -5678,7 +5678,7 @@
   "division_id": null,
   "name_bn": "কুলাউড়া ফায়ার স্টেশন",
   "name_en": "Kulaura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 438,
@@ -5691,7 +5691,7 @@
   "division_id": null,
   "name_bn": "কমলগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kamolganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 439,
@@ -5704,7 +5704,7 @@
   "division_id": null,
   "name_bn": "শ্রীমঙ্গল ফায়ার স্টেশন",
   "name_en": "Sreemangal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 440,
@@ -5717,7 +5717,7 @@
   "division_id": null,
   "name_bn": "বড়লেখা ফায়ার স্টেশন",
   "name_en": "Barlekha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 441,
@@ -5730,7 +5730,7 @@
   "division_id": null,
   "name_bn": "রাজনগর ফায়ার স্টেশন",
   "name_en": "Rajnagar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 442,
@@ -5743,7 +5743,7 @@
   "division_id": null,
   "name_bn": "জুড়ী ফায়ার স্টেশন",
   "name_en": "Juri Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 443,
@@ -5756,7 +5756,7 @@
   "division_id": null,
   "name_bn": "হবিগঞ্জ ফায়ার স্টেশন",
   "name_en": "Habiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 444,
@@ -5769,7 +5769,7 @@
   "division_id": null,
   "name_bn": "বানিয়াচং ফায়ার স্টেশন",
   "name_en": "Baniachong Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 445,
@@ -5782,7 +5782,7 @@
   "division_id": null,
   "name_bn": "মাধবপুর ফায়ার স্টেশন",
   "name_en": "Madhabpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 446,
@@ -5795,7 +5795,7 @@
   "division_id": null,
   "name_bn": "নবীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Nabiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 447,
@@ -5808,7 +5808,7 @@
   "division_id": null,
   "name_bn": "শায়েস্তাগঞ্জ ফায়ার স্টেশন",
   "name_en": "Shayestaganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 448,
@@ -5821,7 +5821,7 @@
   "division_id": null,
   "name_bn": "চুনারুঘাট ফায়ার স্টেশন",
   "name_en": "Chunarughat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 449,
@@ -5834,7 +5834,7 @@
   "division_id": null,
   "name_bn": "লাখাই স্থলকাম-নদী ফায়ার স্টেশন",
   "name_en": "Lakhai Land-cum-River Fire Station",
-  "type": "land_cum_river"
+  "type_category_id": 370
  },
  {
   "id": 450,
@@ -5847,7 +5847,7 @@
   "division_id": null,
   "name_bn": "বাহুবল ফায়ার স্টেশন",
   "name_en": "Bahubal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 451,
@@ -5860,7 +5860,7 @@
   "division_id": null,
   "name_bn": "রংপুর ফায়ার স্টেশন",
   "name_en": "Rangpur District Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 452,
@@ -5873,7 +5873,7 @@
   "division_id": null,
   "name_bn": "হারাগাছ ফায়ার স্টেশন",
   "name_en": "Haragachh Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 453,
@@ -5886,7 +5886,7 @@
   "division_id": null,
   "name_bn": "বদরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Badargonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 454,
@@ -5899,7 +5899,7 @@
   "division_id": null,
   "name_bn": "কাউনিয়া ফায়ার স্টেশন",
   "name_en": "Kaunia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 455,
@@ -5912,7 +5912,7 @@
   "division_id": null,
   "name_bn": "মিঠাপুকুর ফায়ার স্টেশন",
   "name_en": "Mithapukur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 456,
@@ -5925,7 +5925,7 @@
   "division_id": null,
   "name_bn": "পীরগাছা ফায়ার স্টেশন",
   "name_en": "Pirgacha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 457,
@@ -5938,7 +5938,7 @@
   "division_id": null,
   "name_bn": "পীরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Pirgonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 458,
@@ -5951,7 +5951,7 @@
   "division_id": null,
   "name_bn": "তারাগঞ্জ ফায়ার স্টেশন",
   "name_en": "Taragonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 459,
@@ -5964,7 +5964,7 @@
   "division_id": null,
   "name_bn": "গংগাচড়া ফায়ার স্টেশন",
   "name_en": "Gangachara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 460,
@@ -5977,7 +5977,7 @@
   "division_id": null,
   "name_bn": "গাইবান্ধা ফায়ার স্টেশন",
   "name_en": "Gaibandha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 461,
@@ -5990,7 +5990,7 @@
   "division_id": null,
   "name_bn": "গোবিন্দগঞ্জ ফায়ার স্টেশন",
   "name_en": "Gobindaganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 462,
@@ -6003,7 +6003,7 @@
   "division_id": null,
   "name_bn": "ফুলছড়ি ফায়ার স্টেশন",
   "name_en": "Phulchari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 463,
@@ -6016,7 +6016,7 @@
   "division_id": null,
   "name_bn": "সাঘাটা ফায়ার স্টেশন",
   "name_en": "Saghata Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 464,
@@ -6029,7 +6029,7 @@
   "division_id": null,
   "name_bn": "সুন্দরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Sundarganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 465,
@@ -6042,7 +6042,7 @@
   "division_id": null,
   "name_bn": "সাদুল্লাপুর ফায়ার স্টেশন",
   "name_en": "Sadullapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 466,
@@ -6055,7 +6055,7 @@
   "division_id": null,
   "name_bn": "পলাশবাড়ী ফায়ার স্টেশন",
   "name_en": "Palashbari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 467,
@@ -6068,7 +6068,7 @@
   "division_id": null,
   "name_bn": "কুড়িগ্রাম ফায়ার স্টেশন",
   "name_en": "Kurigram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 468,
@@ -6081,7 +6081,7 @@
   "division_id": null,
   "name_bn": "উলিপুর ফায়ার স্টেশন",
   "name_en": "Ulipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 469,
@@ -6094,7 +6094,7 @@
   "division_id": null,
   "name_bn": "নাগেশ্বরী ফায়ার স্টেশন",
   "name_en": "Nageshwari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 470,
@@ -6107,7 +6107,7 @@
   "division_id": null,
   "name_bn": "চিলমারী ফায়ার স্টেশন",
   "name_en": "Chilmari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 471,
@@ -6120,7 +6120,7 @@
   "division_id": null,
   "name_bn": "কত্তিমারী ফায়ার স্টেশন",
   "name_en": "Kattimari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 472,
@@ -6133,7 +6133,7 @@
   "division_id": null,
   "name_bn": "রাজারহাট ফায়ার স্টেশন",
   "name_en": "Rajarhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 473,
@@ -6146,7 +6146,7 @@
   "division_id": null,
   "name_bn": "ফুলবাড়ী ফায়ার স্টেশন",
   "name_en": "Phulbari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 474,
@@ -6159,7 +6159,7 @@
   "division_id": null,
   "name_bn": "রাজিবপুর ফায়ার স্টেশন",
   "name_en": "Rajibpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 475,
@@ -6172,7 +6172,7 @@
   "division_id": null,
   "name_bn": "লালমনিরহাট ফায়ার স্টেশন",
   "name_en": "Lalmonirhat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 476,
@@ -6185,7 +6185,7 @@
   "division_id": null,
   "name_bn": "পাটগ্রাম ফায়ার স্টেশন",
   "name_en": "Patgram Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 477,
@@ -6198,7 +6198,7 @@
   "division_id": null,
   "name_bn": "হাতীবান্ধা ফায়ার স্টেশন",
   "name_en": "Hatibandha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 478,
@@ -6211,7 +6211,7 @@
   "division_id": null,
   "name_bn": "কালীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kaliganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 479,
@@ -6224,7 +6224,7 @@
   "division_id": null,
   "name_bn": "আদিতমারী ফায়ার স্টেশন",
   "name_en": "Aditmari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 480,
@@ -6237,7 +6237,7 @@
   "division_id": null,
   "name_bn": "নীলফামারী ফায়ার স্টেশন",
   "name_en": "Nilphamari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 481,
@@ -6250,7 +6250,7 @@
   "division_id": null,
   "name_bn": "সৈয়দপুর ফায়ার স্টেশন",
   "name_en": "Syedpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 482,
@@ -6263,7 +6263,7 @@
   "division_id": null,
   "name_bn": "উত্তরা ইপিজেড ফায়ার স্টেশন",
   "name_en": "Uttara EPZ Fire Station",
-  "type": "epz_station"
+  "type_category_id": 367
  },
  {
   "id": 483,
@@ -6276,7 +6276,7 @@
   "division_id": null,
   "name_bn": "কিশোরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Kishorganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 484,
@@ -6289,7 +6289,7 @@
   "division_id": null,
   "name_bn": "জলঢাকা ফায়ার স্টেশন",
   "name_en": "Jaldhaka Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 485,
@@ -6302,7 +6302,7 @@
   "division_id": null,
   "name_bn": "ডোমার ফায়ার স্টেশন",
   "name_en": "Domar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 486,
@@ -6315,7 +6315,7 @@
   "division_id": null,
   "name_bn": "ডিমলা ফায়ার স্টেশন",
   "name_en": "Dimla Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 487,
@@ -6328,7 +6328,7 @@
   "division_id": null,
   "name_bn": "চিলাহাটি ফায়ার স্টেশন",
   "name_en": "Chilahati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 488,
@@ -6341,7 +6341,7 @@
   "division_id": null,
   "name_bn": "দিনাজপুর ফায়ার স্টেশন",
   "name_en": "Dinajpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 489,
@@ -6354,7 +6354,7 @@
   "division_id": null,
   "name_bn": "পার্বতীপুর ফায়ার স্টেশন",
   "name_en": "Parbatipur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 490,
@@ -6367,7 +6367,7 @@
   "division_id": null,
   "name_bn": "ফুলবাড়ী ফায়ার স্টেশন",
   "name_en": "Fulbari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 491,
@@ -6380,7 +6380,7 @@
   "division_id": null,
   "name_bn": "বিরামপুর ফায়ার স্টেশন",
   "name_en": "Birampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 492,
@@ -6393,7 +6393,7 @@
   "division_id": null,
   "name_bn": "সেতাবগঞ্জ ফায়ার স্টেশন",
   "name_en": "Setabganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 493,
@@ -6406,7 +6406,7 @@
   "division_id": null,
   "name_bn": "হিলি ফায়ার স্টেশন",
   "name_en": "Hili Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 494,
@@ -6419,7 +6419,7 @@
   "division_id": null,
   "name_bn": "বীরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Birganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 495,
@@ -6432,7 +6432,7 @@
   "division_id": null,
   "name_bn": "চিরিরবন্দর ফায়ার স্টেশন",
   "name_en": "Chirirbandar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 496,
@@ -6445,7 +6445,7 @@
   "division_id": null,
   "name_bn": "খানসামা ফায়ার স্টেশন",
   "name_en": "Khansama Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 497,
@@ -6458,7 +6458,7 @@
   "division_id": null,
   "name_bn": "ঘোড়াঘাট ফায়ার স্টেশন",
   "name_en": "Ghoraghat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 498,
@@ -6471,7 +6471,7 @@
   "division_id": null,
   "name_bn": "নবাবগঞ্জ ফায়ার স্টেশন",
   "name_en": "Nawabganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 499,
@@ -6484,7 +6484,7 @@
   "division_id": null,
   "name_bn": "কাহারোল ফায়ার স্টেশন",
   "name_en": "Kaharol Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 500,
@@ -6497,7 +6497,7 @@
   "division_id": null,
   "name_bn": "বিরল ফায়ার স্টেশন",
   "name_en": "Birol Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 501,
@@ -6510,7 +6510,7 @@
   "division_id": null,
   "name_bn": "ঠাকুরগাঁও ফায়ার স্টেশন",
   "name_en": "Thakurgaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 502,
@@ -6523,7 +6523,7 @@
   "division_id": null,
   "name_bn": "পীরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Pirganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 503,
@@ -6536,7 +6536,7 @@
   "division_id": null,
   "name_bn": "রাণীশংকৈল ফায়ার স্টেশন",
   "name_en": "Ranisankail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 504,
@@ -6549,7 +6549,7 @@
   "division_id": null,
   "name_bn": "বালিয়াডাঙ্গী ফায়ার স্টেশন",
   "name_en": "Baliadangi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 505,
@@ -6562,7 +6562,7 @@
   "division_id": null,
   "name_bn": "হরিপুর ফায়ার স্টেশন",
   "name_en": "Haripur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 506,
@@ -6575,7 +6575,7 @@
   "division_id": null,
   "name_bn": "পঞ্চগড় ফায়ার স্টেশন",
   "name_en": "Panchagarh Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 507,
@@ -6588,7 +6588,7 @@
   "division_id": null,
   "name_bn": "তেঁতুলিয়া ফায়ার স্টেশন",
   "name_en": "Tetulia Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 508,
@@ -6601,7 +6601,7 @@
   "division_id": null,
   "name_bn": "বোদা ফায়ার স্টেশন",
   "name_en": "Boda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 509,
@@ -6614,7 +6614,7 @@
   "division_id": null,
   "name_bn": "দেবীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Debiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 510,
@@ -6627,7 +6627,7 @@
   "division_id": null,
   "name_bn": "আটোয়ারী ফায়ার স্টেশন",
   "name_en": "Atwari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 511,
@@ -6640,7 +6640,7 @@
   "division_id": null,
   "name_bn": "ময়মনসিংহ ফায়ার স্টেশন",
   "name_en": "Mymensingh Sadar Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 512,
@@ -6653,7 +6653,7 @@
   "division_id": null,
   "name_bn": "মুক্তাগাছা ফায়ার স্টেশন",
   "name_en": "Muktagacha Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 513,
@@ -6666,7 +6666,7 @@
   "division_id": null,
   "name_bn": "ঈশ্বরগঞ্জ ফায়ার স্টেশন",
   "name_en": "Iswarganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 514,
@@ -6679,7 +6679,7 @@
   "division_id": null,
   "name_bn": "ভালুকা ফায়ার স্টেশন",
   "name_en": "Bhaluka Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 515,
@@ -6692,7 +6692,7 @@
   "division_id": null,
   "name_bn": "ফুলবাড়ীয়া ফায়ার স্টেশন",
   "name_en": "Fulbaria Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 516,
@@ -6705,7 +6705,7 @@
   "division_id": null,
   "name_bn": "ফুলপুর ফায়ার স্টেশন",
   "name_en": "Phulpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 517,
@@ -6718,7 +6718,7 @@
   "division_id": null,
   "name_bn": "গফরগাঁও ফায়ার স্টেশন",
   "name_en": "Gafargaon Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 518,
@@ -6731,7 +6731,7 @@
   "division_id": null,
   "name_bn": "হালুয়াঘাট ফায়ার স্টেশন",
   "name_en": "Haluaghat Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 519,
@@ -6744,7 +6744,7 @@
   "division_id": null,
   "name_bn": "ত্রিশাল ফায়ার স্টেশন",
   "name_en": "Trishal Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 520,
@@ -6757,7 +6757,7 @@
   "division_id": null,
   "name_bn": "ধোবাউড়া ফায়ার স্টেশন",
   "name_en": "Dhobaura Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 521,
@@ -6770,7 +6770,7 @@
   "division_id": null,
   "name_bn": "নান্দাইল ফায়ার স্টেশন",
   "name_en": "Nandail Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 522,
@@ -6783,7 +6783,7 @@
   "division_id": null,
   "name_bn": "কৃষি বিশ্ববিদ্যালয় ফায়ার স্টেশন",
   "name_en": "Agricultural University Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 523,
@@ -6796,7 +6796,7 @@
   "division_id": null,
   "name_bn": "গৌরীপুর ফায়ার স্টেশন",
   "name_en": "Gouripur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 524,
@@ -6809,7 +6809,7 @@
   "division_id": null,
   "name_bn": "জামালপুর ফায়ার স্টেশন",
   "name_en": "Jamalpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 525,
@@ -6822,7 +6822,7 @@
   "division_id": null,
   "name_bn": "সরিষাবাড়ী ফায়ার স্টেশন",
   "name_en": "Sarishabari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 526,
@@ -6835,7 +6835,7 @@
   "division_id": null,
   "name_bn": "ইসলামপুর ফায়ার স্টেশন",
   "name_en": "Islampur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 527,
@@ -6848,7 +6848,7 @@
   "division_id": null,
   "name_bn": "মেলান্দহ ফায়ার স্টেশন",
   "name_en": "Melandah Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 528,
@@ -6861,7 +6861,7 @@
   "division_id": null,
   "name_bn": "দেওয়ানগঞ্জ ফায়ার স্টেশন",
   "name_en": "Dewangonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 529,
@@ -6874,7 +6874,7 @@
   "division_id": null,
   "name_bn": "মাদারগঞ্জ ফায়ার স্টেশন",
   "name_en": "Madarganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 530,
@@ -6887,7 +6887,7 @@
   "division_id": null,
   "name_bn": "বকশীগঞ্জ ফায়ার স্টেশন",
   "name_en": "Bokshiganj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 531,
@@ -6900,7 +6900,7 @@
   "division_id": null,
   "name_bn": "শেরপুর ফায়ার স্টেশন",
   "name_en": "Sherpur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 532,
@@ -6913,7 +6913,7 @@
   "division_id": null,
   "name_bn": "নালিতাবাড়ী ফায়ার স্টেশন",
   "name_en": "Nalitabari Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 533,
@@ -6926,7 +6926,7 @@
   "division_id": null,
   "name_bn": "ঝিনাইগাতী ফায়ার স্টেশন",
   "name_en": "Jhenaigati Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 534,
@@ -6939,7 +6939,7 @@
   "division_id": null,
   "name_bn": "শ্রীবরদী ফায়ার স্টেশন",
   "name_en": "Sreebordi Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 535,
@@ -6952,7 +6952,7 @@
   "division_id": null,
   "name_bn": "নেত্রকোণা ফায়ার স্টেশন",
   "name_en": "Netrokona Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 536,
@@ -6965,7 +6965,7 @@
   "division_id": null,
   "name_bn": "মোহনগঞ্জ ফায়ার স্টেশন",
   "name_en": "Mohongonj Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 537,
@@ -6978,7 +6978,7 @@
   "division_id": null,
   "name_bn": "কেন্দুয়া ফায়ার স্টেশন",
   "name_en": "Kendua Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 538,
@@ -6991,7 +6991,7 @@
   "division_id": null,
   "name_bn": "কলমাকান্দা ফায়ার স্টেশন",
   "name_en": "Kalmakanda Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 539,
@@ -7004,7 +7004,7 @@
   "division_id": null,
   "name_bn": "মদন ফায়ার স্টেশন",
   "name_en": "Madan Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 540,
@@ -7017,7 +7017,7 @@
   "division_id": null,
   "name_bn": "দুর্গাপুর ফায়ার স্টেশন",
   "name_en": "Durgapur Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 541,
@@ -7030,7 +7030,7 @@
   "division_id": null,
   "name_bn": "আটপাড়া ফায়ার স্টেশন",
   "name_en": "Atpara Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 542,
@@ -7043,7 +7043,7 @@
   "division_id": null,
   "name_bn": "বারহাট্টা ফায়ার স্টেশন",
   "name_en": "Barhatta Fire Station",
-  "type": null
+  "type_category_id": null
  },
  {
   "id": 543,
@@ -7056,6 +7056,6 @@
   "division_id": null,
   "name_bn": "পূর্বধলা ফায়ার স্টেশন",
   "name_en": "Purbadhala Fire Station",
-  "type": null
+  "type_category_id": null
  }
 ]

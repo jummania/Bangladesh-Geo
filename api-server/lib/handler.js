@@ -1091,8 +1091,8 @@ function sortValue(table,row,key){
    const v=table==='mouzas'?dataStore.aggregatePop(row.id):dataStore.totalsFor(table,row.id);
    return v?v[f==='population'?0:1]:null;};
  switch(key){
-  case 'name_bn':return row.name_bn||row.name_en||null;
-  case 'name_en':return row.name_en||row.name_bn||null;
+  case 'name_bn':return row.name_bn||null; // unified with page: one sort copy
+  case 'name_en':return row.name_en||null;
   case 'population':return total('population');
   case 'households':return total('households');
   case 'formed_year':return row.formed_year!=null?Number(row.formed_year):null;
@@ -1278,8 +1278,8 @@ const listFirstCache=new Map();
 function sortOrderIds(table,field,order){
  return dataStore.sortOrderIds('api',table,field,order);
 }
-function relatedCountsFor(field,value){
- return dataStore.relatedCounts(field,value);
+function relatedCountsFor(field,value,table){
+ return {[table]:ancestorCtx(field,value).setFor(table).size};
 }
 
 // Canonical URL redirect (round 39): case, trailing/double slash,
@@ -1753,7 +1753,7 @@ module.exports=async(req,res)=>{
       &&RAW_FIRST_OK.has(parts[0])){
      let total=filterKeys.length===0?dataStore.COUNTS[cfg.file]:null;
      if(parentField){
-       const counts=relatedCountsFor(parentField,q[parentField]);
+       const counts=relatedCountsFor(parentField,q[parentField],parts[0]);
        total=counts?counts[parts[0]]:null;
      }
      if(total!=null){
@@ -1804,10 +1804,9 @@ module.exports=async(req,res)=>{
     if(PARENT_FILTERS.has(f))ids=ancestorCtx(f,q[f]).setFor(parts[0]);
      else if(f==='tag'&&touristType.NATURE_ORDER.includes(q[f]))
       ids=dataStore.idsWhereStored(cfg.file,'nature_kind',q[f].slice(0,-1));
-     else if(['nature_kind','category','university_type','primary_type',
-              'medical_type','forest_type','status'].includes(f)){
+     else if(CATEGORY_FIELDS.has(f)&&!f.startsWith('tags')){
       const exact=dataStore.idsWhereStored(cfg.file,f,String(q[f]));
-      if(exact&&exact.length)ids=exact;
+      if(exact&&exact.size)ids=exact;
      }
      else if(!CATEGORY_FIELDS.has(f)&&f!=='tag')
       ids=dataStore.idsWhereStored(cfg.file,f,String(q[f]));
@@ -1820,6 +1819,21 @@ module.exports=async(req,res)=>{
      const hi=q['max_'+field]!==undefined?parseRangeValue(q['max_'+field]):null;
      const ids=dataStore.rangeIds(parts[0],cfg.file,field,lo,hi);
      if(ids)startIds=startIds?new Set([...startIds].filter(id=>ids.has(id))):ids;
+   }
+   const represented=!(q.q&&norm(q.q))&&!q.sort&&cfg.filters.every(f=>
+     q[f]===undefined||PARENT_FILTERS.has(f)
+     ||(f==='tag'&&touristType.NATURE_ORDER.includes(q[f]))
+     ||((CATEGORY_FIELDS.has(f)&&!f.startsWith('tags'))
+         &&dataStore.idsWhereStored(cfg.file,f,String(q[f]))?.size)
+     ||(!CATEGORY_FIELDS.has(f)&&f!=='tag'));
+   if(startIds&&represented){
+     const ids=[...startIds].sort((a,b)=>a-b);
+     const page=pagination(q,ids.length);
+     const want=ids.slice(page.offset,page.offset+page.perPage);
+     const map=loadRows(cfg.file,want);
+     const slice=want.map(id=>map.get(id)).filter(Boolean);
+     prefetchParents(slice);
+     return send(res,200,{data:slice.map(r=>enrich(parts[0],r)),pagination:page});
    }
    if(startIds){
      const ids=[...startIds].sort((a,b)=>a-b);

@@ -1,504 +1,504 @@
-﻿id,district_id,name_bn,name_en,formed_year,bbs_code,latitude,longitude,coordinate_precision
-1,1,ফটিকছড়ি উপজেলা,Fatikchhari Upazila,1980,33,22.66533752,91.83010459,village_mean_centroid
-2,6,ফেঞ্চুগঞ্জ উপজেলা,Fenchuganj Upazila,1980,35,24.69275641,91.95009115,village_mean_centroid
-3,14,ভাঙ্গুড়া উপজেলা,Bhangura Upazila,1981,19,24.25007417,89.39529774,village_mean_centroid
-4,16,খোকসা উপজেলা,Khoksa Upazila,1981,63,23.81307711,89.30076602,village_mean_centroid
-5,1,আনোয়ারা উপজেলা,Anwara Upazila,1982,04,22.20837693,91.89159593,village_mean_centroid
-6,6,বালাগঞ্জ উপজেলা,Balaganj Upazila,1982,08,24.69125079,91.82344032,village_mean_centroid
-7,6,কোম্পানীগঞ্জ উপজেলা,Companiganj Upazila,1982,27,25.08957772,91.76810541,village_mean_centroid
-8,8,দিনাজপুর সদর উপজেলা,Dinajpur Sadar Upazila,1982,64,25.60606679,88.67455995,village_mean_centroid
-9,9,গৌরীপুর উপজেলা,Gouripur Upazila,1982,23,24.75500071,90.58766671,village_mean_centroid
-10,11,গৌরনদী উপজেলা,Gournadi Upazila,1982,32,22.9699282,90.23970412,village_mean_centroid
-11,14,চাটমোহর উপজেলা,Chatmohar Upazila,1982,22,24.22727673,89.31079055,village_mean_centroid
-12,17,মির্জাপুর উপজেলা,Mirzapur Upazila,1982,66,24.10720848,90.08393568,village_mean_centroid
-13,21,মহালছড়ি উপজেলা,Mohalchari Upazila,1982,65,22.97216544,92.03300809,village_mean_centroid
-14,22,কাউখালী উপজেলা,Kawkhali Upazila. Rangamati,1982,25,22.60788639,92.01721286,village_mean_centroid
-15,22,লংগদু উপজেলা,Langadu Upazila,1982,58,22.99613342,92.19624265,village_mean_centroid
-16,23,কাপাসিয়া উপজেলা,Kapasia Upazila,1982,36,24.14721829,90.60388582,village_mean_centroid
-17,24,মুকসুদপুর উপজেলা,Muksudpur Upazila,1982,58,23.267046,89.92247708,village_mean_centroid
-18,28,লৌহজং উপজেলা,Louhajanj Upazila,1982,44,23.48411924,90.3553545,village_mean_centroid
-19,30,মনোহরদী উপজেলা,Monohardi Upazila,1982,52,24.15378025,90.73341301,village_mean_centroid
-20,30,পলাশ উপজেলা,Palash Upazila,1982,63,23.95656373,90.66334408,village_mean_centroid
-21,30,রায়পুরা উপজেলা,Raipura Upazila,1982,64,23.96694138,90.86803815,village_mean_centroid
-22,32,ডামুড্যা উপজেলা,Damudya Upazila,1982,25,23.13947815,90.43455801,village_mean_centroid
-23,34,আলমডাঙ্গা উপজেলা,Alamdanga Upazila,1982,07,23.72902468,88.9092601,village_mean_centroid
-24,39,শ্যামনগর উপজেলা,Shyamnagar Upazila,1982,86,22.29986141,89.1385621,village_mean_centroid
-25,40,সরাইল উপজেলা,Sarail Upazila,1982,94,24.09377813,91.10795769,village_mean_centroid
-26,41,ফরিদগঞ্জ উপজেলা,Faridgonj Upazila,1982,45,23.15576092,90.77279671,village_mean_centroid
-27,45,পাঁচবিবি উপজেলা,Panchbibi Upazila,1982,74,25.20419707,89.07453576,village_mean_centroid
-28,48,শিবগঞ্জ উপজেলা,Shibganj Upazila,1982,88,24.71297576,88.15024239,village_mean_centroid
-29,49,শাহজাদপুর উপজেলা,Shahjadpur Upazila,1982,67,24.17414364,89.62793921,village_mean_centroid
-30,50,বানিয়াচং উপজেলা,Baniachong Upazila,1982,11,24.49286287,91.36769959,village_mean_centroid
-31,51,শ্রীমঙ্গল উপজেলা,Sreemangal Upazila,1982,83,24.29932545,91.68736657,village_mean_centroid
-32,52,ছাতক উপজেলা,Chhatak Upazila,1982,23,24.94414119,91.62180653,village_mean_centroid
-33,52,দিরাই উপজেলা,Derai Upazila,1982,29,24.78995331,91.33974606,village_mean_centroid
-34,56,সৈয়দপুর উপজেলা,Syedpur Upazila,1982,85,25.80762195,88.92745766,village_mean_centroid
-35,57,বোদা উপজেলা,Boda Upazila,1982,25,26.22184641,88.60999402,village_mean_centroid
-36,59,দুর্গাপুর উপজেলা,Durgapur Upazila,1982,18,25.08396311,90.68658564,village_mean_centroid
-37,59,মোহনগঞ্জ উপজেলা,Mohongonj Upazila,1982,63,24.83605399,91.01541226,village_mean_centroid
-38,60,শ্রীবরদী উপজেলা,Sreebordi Upazila,1982,90,25.15654494,89.95427503,village_mean_centroid
-39,61,আমতলী উপজেলা,Amtali Upazila,1982,09,22.14977068,90.26820813,village_mean_centroid
-40,62,চরফ্যাশন উপজেলা,Charfesson Upazila,1982,25,22.1056654,90.69707277,village_mean_centroid
-41,64,মঠবাড়ীয়া উপজেলা,Mathbaria Upazila,1982,58,22.28914048,89.95853092,village_mean_centroid
-42,1,বাঁশখালী উপজেলা,Banshkhali Upazila,1983,08,22.04690584,91.9237804,village_mean_centroid
-43,1,বোয়ালখালী উপজেলা,Boalkhali Upazila,1983,12,22.37746752,91.95028838,village_mean_centroid
-44,1,চন্দনাইশ উপজেলা,Chandanaish Upazila,1983,18,22.20397226,92.0210963,village_mean_centroid
-45,1,হাটহাজারী উপজেলা,Hathazari Upazila,1983,37,22.51359788,91.81720246,village_mean_centroid
-46,1,লোহাগাড়া উপজেলা,Lohagara Upazila,1983,47,21.99079929,92.11338913,village_mean_centroid
-47,1,মীরসরাই উপজেলা,Mirsharai Upazila,1983,53,22.79283377,91.54747661,village_mean_centroid
-48,1,পটিয়া উপজেলা,Patiya Upazila,1983,61,22.29161729,91.95182955,village_mean_centroid
-49,1,রাঙ্গুনিয়া উপজেলা,Rangunia Upazila,1983,70,22.47066134,92.06279562,village_mean_centroid
-50,1,সাতকানিয়া উপজেলা,Satkania Upazila,1983,82,22.11595655,92.04974691,village_mean_centroid
-51,1,সীতাকুন্ড উপজেলা,Sitakunda Upazila,1983,86,22.55637742,91.67289417,village_mean_centroid
-52,2,বদরগঞ্জ উপজেলা,Badargonj Upazila,1983,03,25.6566311,89.06179611,village_mean_centroid
-53,2,কাউনিয়া উপজেলা,Kaunia Upazila,1983,42,25.76401532,89.3888884,village_mean_centroid
-54,2,পীরগাছা উপজেলা,Pirgacha Upazila,1983,73,25.67353833,89.41550904,village_mean_centroid
-55,2,পীরগঞ্জ উপজেলা,Pirgonj Upazila,1983,76,25.42514799,89.2647464,village_mean_centroid
-56,3,দোহার উপজেলা,Dohar Upazila,1983,18,23.60138056,90.12270526,village_mean_centroid
-57,3,কেরাণীগঞ্জ উপজেলা,Keraniganj Upazila,1983,38,23.69661078,90.35386359,village_mean_centroid
-58,3,"নবাবগঞ্জ উপজেলা, ঢাকা","Nawabganj Upazila, Dhaka",1983,62,23.67023621,90.1439703,village_mean_centroid
-59,3,সাভার উপজেলা,Savar Upazila,1983,72,23.8752899,90.2721816,village_mean_centroid
-60,4,বাঘা উপজেলা,Bagha Upazila,1983,10,24.20637233,88.83488514,village_mean_centroid
-61,4,চারঘাট উপজেলা,Charghat Upazila,1983,25,24.30678421,88.77613904,village_mean_centroid
-62,4,মোহনপুর উপজেলা,Mohonpur Upazila,1983,53,24.55349728,88.64061969,village_mean_centroid
-63,4,পবা উপজেলা,Paba Upazila,1983,72,24.42404762,88.59160131,village_mean_centroid
-64,4,তানোর উপজেলা,Tanore Upazila,1983,94,24.63044574,88.53607508,village_mean_centroid
-65,5,বাঘারপাড়া উপজেলা,Bagherpara Upazila,1983,09,23.24066417,89.33154893,village_mean_centroid
-66,5,চৌগাছা উপজেলা,Chougachha Upazila,1983,11,23.26108172,89.02425803,village_mean_centroid
-67,5,ঝিকরগাছা উপজেলা,Jhikargacha Upazila,1983,23,23.06950674,89.05370862,village_mean_centroid
-68,5,কেশবপুর উপজেলা,Keshabpur Upazila,1983,38,22.87693006,89.23253885,village_mean_centroid
-69,5,মণিরামপুর উপজেলা,Manirampur Upazila,1983,61,23.01036814,89.22057367,village_mean_centroid
-70,5,শার্শা উপজেলা,Sharsha Upazila,1983,90,23.05543171,88.94846631,village_mean_centroid
-71,6,বিয়ানীবাজার উপজেলা,Beanibazar Upazila,1983,17,24.85046603,92.15429145,village_mean_centroid
-72,6,বিশ্বনাথ উপজেলা,Bishwanath Upazila,1983,20,24.84488937,91.72999373,village_mean_centroid
-73,6,গোলাপগঞ্জ উপজেলা,Golapganj Upazila,1983,38,24.80848844,92.01910804,village_mean_centroid
-74,6,গোয়াইনঘাট উপজেলা,Gowainghat Upazila,1983,41,25.07183065,91.96944885,village_mean_centroid
-75,6,জৈন্তাপুর উপজেলা,Jaintiapur Upazila,1983,53,25.081278,92.11106658,village_mean_centroid
-76,6,কানাইঘাট উপজেলা,Kanaighat Upazila,1983,59,24.9900426,92.2280437,village_mean_centroid
-77,6,সিলেট সদর উপজেলা,Sylhet Sadar Upazila,1983,62,24.94537906,91.84472756,village_mean_centroid
-78,6,জকিগঞ্জ উপজেলা,Zakiganj Upazila,1983,94,24.91633681,92.37710341,village_mean_centroid
-79,7,ভাঙ্গা উপজেলা,Bhanga Upazila,1983,10,23.39356849,90.00760694,village_mean_centroid
-80,7,বোয়ালমারী উপজেলা,Boalmari Upazila,1983,18,23.39732627,89.68633586,village_mean_centroid
-81,7,চরভদ্রাসন উপজেলা,Charbhadrasan Upazila,1983,21,23.57465326,89.9664884,village_mean_centroid
-82,7,ফরিদপুর সদর উপজেলা,Faridpur Sadar Upazila,1983,47,23.61172837,89.81390925,village_mean_centroid
-83,7,মধুখালী উপজেলা,Madhukhali Upazila,1983,56,23.54199876,89.60872906,village_mean_centroid
-84,8,বিরামপুর উপজেলা,Birampur Upazila,1983,10,25.37908141,88.96429811,village_mean_centroid
-85,8,বীরগঞ্জ উপজেলা,Birganj Upazila,1983,12,25.92692003,88.62890417,village_mean_centroid
-86,8,খানসামা উপজেলা,Khansama Upazila,1983,60,25.87509647,88.75341552,village_mean_centroid
-87,8,নবাবগঞ্জ উপজেলা,Nawabganj Upazila,1983,69,25.3970143,89.10339339,village_mean_centroid
-88,8,পার্বতীপুর উপজেলা,Parbatipur Upazila,1983,77,25.6029037,88.92884461,village_mean_centroid
-89,9,ভালুকা উপজেলা,Bhaluka Upazila,1983,13,24.39097334,90.3765844,village_mean_centroid
-90,9,ধোবাউড়া উপজেলা,Dhobaura Upazila,1983,16,25.09835187,90.51812341,village_mean_centroid
-91,9,ফুলবাড়ীয়া উপজেলা,Fulbaria Upazila,1983,20,24.61668682,90.24691743,village_mean_centroid
-92,9,গফরগাঁও উপজেলা,Gafargaon Upazila,1983,22,24.46023414,90.52110888,village_mean_centroid
-93,9,হালুয়াঘাট উপজেলা,Haluaghat Upazila,1983,24,25.08334417,90.34715711,village_mean_centroid
-94,9,ঈশ্বরগঞ্জ উপজেলা,Iswarganj Upazila,1983,31,24.64226098,90.60280922,village_mean_centroid
-95,9,মুক্তাগাছা উপজেলা,Muktagacha Upazila,1983,65,24.74365315,90.2053341,village_mean_centroid
-96,9,নান্দাইল উপজেলা,Nandail Upazila,1983,72,24.54216965,90.67874638,village_mean_centroid
-97,9,ফুলপুর উপজেলা,Phulpur Upazila,1983,81,24.94829309,90.35564066,village_mean_centroid
-98,9,ত্রিশাল উপজেলা,Trishal Upazila,1983,94,24.57703863,90.41906416,village_mean_centroid
-99,10,বরুড়া উপজেলা,Barura Upazila,1983,09,23.35220339,91.04193189,village_mean_centroid
-100,10,ব্রাহ্মণপাড়া উপজেলা,Brahmanpara Upazila,1983,15,23.64253267,91.09937595,village_mean_centroid
-101,10,বুড়িচং উপজেলা,Burichang Upazila,1983,18,23.52550263,91.11452373,village_mean_centroid
-102,10,চান্দিনা উপজেলা,Chandina Upazila,1983,27,23.44680678,90.94438055,village_mean_centroid
-103,10,চৌদ্দগ্রাম উপজেলা,Chauddagram Upazila,1983,31,23.2220914,91.28072232,village_mean_centroid
-104,10,দাউদকান্দি উপজেলা,Daudkandi Upazila,1983,36,23.49699676,90.77616216,village_mean_centroid
-105,10,দেবিদ্বার উপজেলা,Debidwar Upazila,1983,40,23.56942068,90.9977847,village_mean_centroid
-106,10,লাকসাম উপজেলা,Laksam Upazila,1983,72,23.22389027,91.10925365,village_mean_centroid
-107,10,মুরাদনগর উপজেলা,Muradnagar Upazila,1983,81,23.62409456,90.90355344,village_mean_centroid
-108,10,নাঙ্গলকোট উপজেলা,Nangalkot Upazila,1983,87,23.14044026,91.21714236,village_mean_centroid
-109,11,আগৈলঝাড়া উপজেলা,Agailjhara Upazila,1983,02,22.97194112,90.14860202,village_mean_centroid
-110,11,বাবুগঞ্জ উপজেলা,Babuganj Upazila,1983,03,22.81712581,90.31422042,village_mean_centroid
-111,11,বাকেরগঞ্জ উপজেলা,Bakerganj Upazila,1983,07,22.55272274,90.38576846,village_mean_centroid
-112,11,বানারীপাড়া উপজেলা,Banaripara Upazila,1983,10,22.8086103,90.14944453,village_mean_centroid
-113,11,হিজলা উপজেলা,Hizla Upazila,1983,36,22.95489378,90.53166376,village_mean_centroid
-114,11,বরিশাল সদর উপজেলা,Barishal Sadar Upazila,1983,51,22.71720507,90.40233294,village_mean_centroid
-115,11,মেহেন্দিগঞ্জ উপজেলা,Mehendiganj Upazila,1983,62,22.81795244,90.51077208,village_mean_centroid
-116,11,মুলাদী উপজেলা,Muladi Upazila,1983,69,22.9621245,90.38168683,village_mean_centroid
-117,11,উজিরপুর উপজেলা,Wazirpur Upazila,1983,94,22.85552975,90.1975447,village_mean_centroid
-118,12,বেগমগঞ্জ উপজেলা,Begumganj Upazila,1983,07,22.92726789,91.05137938,village_mean_centroid
-119,12,চাটখিল উপজেলা,Chatkhil Upazila,1983,10,23.05222254,90.96559745,village_mean_centroid
-120,12,কোম্পানীগঞ্জ উপজেলা,Companiganj Upazila,1983,21,22.80167622,91.27862596,village_mean_centroid
-121,12,হাতিয়া উপজেলা,Hatia Upazila,1983,36,22.3218759,91.10166732,village_mean_centroid
-122,12,সেনবাগ উপজেলা,Senbug Upazila,1983,80,22.99851572,91.21685194,village_mean_centroid
-123,13,আদমদিঘি উপজেলা,Adamdighi Upazila,1983,06,24.8048051,89.06226681,village_mean_centroid
-124,13,বগুড়া সদর উপজেলা,Bogura Sadar Upazila,1983,20,24.91017964,89.35034018,village_mean_centroid
-125,13,ধুনট উপজেলা,Dhunot Upazila,1983,27,24.66698638,89.55032143,village_mean_centroid
-126,13,দুপচাচিঁয়া উপজেলা,Dupchanchia Upazila,1983,33,24.88491648,89.13428211,village_mean_centroid
-127,13,গাবতলী উপজেলা,Gabtali Upazila,1983,40,24.90124579,89.46324004,village_mean_centroid
-128,13,কাহালু উপজেলা,Kahaloo Upazila,1983,54,24.83526992,89.24539003,village_mean_centroid
-129,13,নন্দিগ্রাম উপজেলা,Nondigram Upazila,1983,67,24.68544211,89.22255445,village_mean_centroid
-130,13,সারিয়াকান্দি উপজেলা,Shariakandi Upazila,1983,81,24.87196327,89.59500294,village_mean_centroid
-131,13,শেরপুর উপজেলা,Sherpur Upazila,1983,88,24.62562853,89.42343555,village_mean_centroid
-132,13,শিবগঞ্জ উপজেলা,"Shibganj Upazila, Bogura",1983,94,24.99695902,89.26727679,village_mean_centroid
-133,14,আটঘরিয়া উপজেলা,Atghoria Upazila,1983,05,24.11041379,89.27137535,village_mean_centroid
-134,14,বেড়া উপজেলা,Bera Upazila,1983,16,23.93270248,89.65542044,village_mean_centroid
-135,14,ফরিদপুর উপজেলা,Faridpur Upazila,1983,33,24.16005551,89.45269511,village_mean_centroid
-136,14,ঈশ্বরদী উপজেলা,Ishurdi Upazila,1983,39,24.09683786,89.10541733,village_mean_centroid
-137,14,সুজানগর উপজেলা,Sujanagar Upazila,1983,83,23.89405526,89.51299848,village_mean_centroid
-138,15,দাকোপ উপজেলা,Dakop Upazila,1983,17,22.53897871,89.49933239,village_mean_centroid
-139,15,ডুমুরিয়া উপজেলা,Dumuria Upazila,1983,30,22.78491217,89.39627077,village_mean_centroid
-140,15,কয়রা উপজেলা,Koyra Upazila,1983,53,22.39199075,89.30444086,village_mean_centroid
-141,15,পাইকগাছা উপজেলা,Paikgasa Upazila,1983,64,22.59443146,89.33684377,village_mean_centroid
-142,15,ফুলতলা উপজেলা,Fultola Upazila,1983,69,22.95696479,89.45496221,village_mean_centroid
-143,15,রূপসা উপজেলা,Rupsha Upazila,1983,75,22.81807644,89.62288535,village_mean_centroid
-144,15,তেরখাদা উপজেলা,Terokhada Upazila,1983,94,22.91902268,89.66998649,village_mean_centroid
-145,16,ভেড়ামারা উপজেলা,Bheramara Upazila,1983,15,24.05596244,88.97948251,village_mean_centroid
-146,16,দৌলতপুর উপজেলা,Daulatpur Upazila,1983,39,24.0169601,88.84689749,village_mean_centroid
-147,16,কুমারখালী উপজেলা,Kumarkhali Upazila,1983,71,23.85064062,89.21204504,village_mean_centroid
-148,16,কুষ্টিয়া সদর উপজেলা,Kushtia Sadar Upazila,1983,79,23.80283876,89.08071122,village_mean_centroid
-149,16,মিরপুর উপজেলা,Mirpur Upazila,1983,94,23.89248763,88.9869297,village_mean_centroid
-150,17,বাসাইল উপজেলা,Basail Upazila,1983,09,24.23488557,90.03271116,village_mean_centroid
-151,17,ভূঞাপুর উপজেলা,Bhuapur Upazila,1983,19,24.47140664,89.82761031,village_mean_centroid
-152,17,দেলদুয়ার উপজেলা,Delduar Upazila,1983,23,24.15188922,89.93955703,village_mean_centroid
-153,17,ঘাটাইল উপজেলা,Ghatail Upazila,1983,28,24.4669932,90.03060687,village_mean_centroid
-154,17,গোপালপুর উপজেলা,Gopalpur Upazila,1983,38,24.57433214,89.91121825,village_mean_centroid
-155,17,কালিহাতী উপজেলা,Kalihati Upazila,1983,47,24.36342684,89.96076053,village_mean_centroid
-156,17,মধুপুর উপজেলা,Madhupur Upazila,1983,57,24.64789101,90.06331955,village_mean_centroid
-157,17,নাগরপুর উপজেলা,Nagarpur Upazila,1983,76,24.04411141,89.87405896,village_mean_centroid
-158,17,সখিপুর উপজেলা,Sakhipur Upazila,1983,85,24.35197542,90.16354056,village_mean_centroid
-159,18,বাউফল উপজেলা,Bauphal Upazila,1983,38,22.44798375,90.51770162,village_mean_centroid
-160,18,দশমিনা উপজেলা,Dashmina Upazila,1983,52,22.27833869,90.53639267,village_mean_centroid
-161,18,কলাপাড়া উপজেলা,Kalapara Upazila,1983,66,21.92920185,90.21211533,village_mean_centroid
-162,18,মির্জাগঞ্জ উপজেলা,Mirzaganj Upazila,1983,76,22.36415681,90.22100356,village_mean_centroid
-163,18,পটুয়াখালী সদর উপজেলা,Patuakhali Sadar Upazila,1983,95,22.33668776,90.31138771,village_mean_centroid
-164,18,গলাচিপা উপজেলা,Galachipa Upazila,1983,57,22.17115931,90.44263134,village_mean_centroid
-165,19,বকশীগঞ্জ উপজেলা,Bokshiganj Upazila,1983,07,25.21675618,89.85404897,village_mean_centroid
-166,19,দেওয়ানগঞ্জ উপজেলা,Dewangonj Upazila,1983,15,25.26851717,89.77347888,village_mean_centroid
-167,19,ইসলামপুর উপজেলা,Islampur Upazila,1983,29,25.07973872,89.78478949,village_mean_centroid
-168,19,জামালপুর সদর উপজেলা,Jamalpur Sadar Upazila,1983,36,24.83466231,90.01113164,village_mean_centroid
-169,19,মাদারগঞ্জ উপজেলা,Madarganj Upazila,1983,58,24.87712222,89.75438571,village_mean_centroid
-170,19,মেলান্দহ উপজেলা,Melandah Upazila,1983,61,24.95695621,89.82970464,village_mean_centroid
-171,19,সরিষাবাড়ী উপজেলা,Sarishabari Upazila,1983,85,24.72533597,89.84087574,village_mean_centroid
-172,20,আলীকদম উপজেলা,Alikadam Upazila,1983,04,21.63009247,92.36645025,village_mean_centroid
-173,21,মানিকছড়ি উপজেলা,Manikchari Upazila,1983,67,22.85366978,91.81904243,village_mean_centroid
-174,21,লক্ষীছড়ি উপজেলা,Laxmichhari Upazila,1983,61,22.77446238,91.92131397,village_mean_centroid
-175,21,মাটিরাঙ্গা উপজেলা,Matiranga Upazila,1983,70,23.15258891,91.84732398,village_mean_centroid
-176,21,রামগড় উপজেলা,Ramgarh Upazila,1983,80,22.95279222,91.7700743,village_mean_centroid
-177,22,বাঘাইছড়ি উপজেলা,Baghaichari Upazila,1983,07,23.2779508,92.23706622,village_mean_centroid
-178,22,বরকল উপজেলা,Barkal Upazila,1983,21,22.82982498,92.36104348,village_mean_centroid
-179,22,কাপ্তাই উপজেলা,Kaptai Upazila,1983,36,22.47903823,92.17941454,village_mean_centroid
-180,22,জুরাছড়ি উপজেলা,Juraichari Upazila,1983,47,22.61196893,92.42876233,village_mean_centroid
-181,22,নানিয়ারচর উপজেলা,Naniarchar Upazila,1983,75,22.83764448,92.07204833,village_mean_centroid
-182,22,রাঙ্গামাটি সদর উপজেলা,Rangamati Sadar Upazila,1983,87,22.64735322,92.19503034,village_mean_centroid
-183,22,রাজস্থলী উপজেলা,Rajasthali Upazila,1983,78,22.37254331,92.25463695,village_mean_centroid
-184,22,বিলাইছড়ি উপজেলা,Belaichari Upazila,1983,29,22.37867272,92.4101625,village_mean_centroid
-185,23,গাজীপুর সদর উপজেলা,Gazipur Sadar Upazila,1983,30,24.07700888,90.41939777,village_mean_centroid
-186,23,কালিয়াকৈর উপজেলা,Kaliakair Upazila,1983,32,24.08805545,90.25800177,village_mean_centroid
-187,23,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,34,23.94615839,90.53937066,village_mean_centroid
-188,23,শ্রীপুর উপজেলা,Sreepur Upazila,1983,86,24.18633259,90.46139483,village_mean_centroid
-189,24,কাশিয়ানী উপজেলা,Kashiani Upazila,1983,43,23.20398874,89.79618716,village_mean_centroid
-190,24,কোটালীপাড়া উপজেলা,Kotalipara Upazila,1983,51,23.01101379,90.01483541,village_mean_centroid
-191,25,অষ্টগ্রাম উপজেলা,Austagram Upazila,1983,02,24.3100913,91.14688016,village_mean_centroid
-192,25,বাজিতপুর উপজেলা,Bajitpur Upazila,1983,06,24.21880528,90.93127395,village_mean_centroid
-193,25,ভৈরব উপজেলা,Bhairab Upazila,1983,11,24.10295074,90.97646708,village_mean_centroid
-194,25,হোসেনপুর উপজেলা,Hossainpur Upazila,1983,27,24.44831974,90.66383211,village_mean_centroid
-195,25,ইটনা উপজেলা,Itna Upazila,1983,33,24.54730412,91.09251691,village_mean_centroid
-196,25,করিমগঞ্জ উপজেলা,Karimgonj Upazila,1983,42,24.4556682,90.88647468,village_mean_centroid
-197,25,কটিয়াদী উপজেলা,Katiadi Upazila,1983,45,24.29958574,90.81706673,village_mean_centroid
-198,25,মিঠামইন উপজেলা,Mithamoin Upazila,1983,59,24.43936268,91.11869787,village_mean_centroid
-199,25,নিকলী উপজেলা,Nikli Upazila,1983,76,24.33697691,90.94458173,village_mean_centroid
-200,25,পাকুন্দিয়া উপজেলা,Pakundia Upazila,1983,79,24.31455975,90.7022467,village_mean_centroid
-201,25,তাড়াইল উপজেলা,Tarail Upazila,1983,92,24.54738176,90.88413415,village_mean_centroid
-202,26,শিবচর উপজেলা,Shibchar Upazila,1983,87,23.36269429,90.17751852,village_mean_centroid
-203,27,দৌলতপুর উপজেলা,Daulatpur Upazila,1983,10,23.95336703,89.82757981,village_mean_centroid
-204,27,ঘিওর উপজেলা,Gior Upazila,1983,22,23.87835174,89.90489325,village_mean_centroid
-205,27,হরিরামপুর উপজেলা,Harirampur Upazila,1983,28,23.74506308,89.94299888,village_mean_centroid
-206,27,শিবালয় উপজেলা,Shibaloy Upazila,1983,78,23.83020586,89.83276052,village_mean_centroid
-207,27,সিংগাইর উপজেলা,Singiar Upazila,1983,82,23.7792994,90.1649589,village_mean_centroid
-208,28,গজারিয়া উপজেলা,Gajaria Upazila,1983,24,23.55383863,90.63100974,village_mean_centroid
-209,28,সিরাজদিখান উপজেলা,Sirajdikhan Upazila,1983,74,23.59751994,90.35863355,village_mean_centroid
-210,28,শ্রীনগর উপজেলা,Sreenagar Upazila,1983,84,23.53557134,90.27813069,village_mean_centroid
-211,28,টংগিবাড়ী উপজেলা,Tongibari Upazila,1983,94,23.48237037,90.45220609,village_mean_centroid
-212,29,আড়াইহাজার উপজেলা,Araihazar Upazila,1983,02,23.77025735,90.65857001,village_mean_centroid
-213,29,সোনারগাঁ উপজেলা,Sonargaon Upazila,1983,04,23.68183889,90.5962336,village_mean_centroid
-214,29,রূপগঞ্জ উপজেলা,Rupganj Upazila,1983,68,23.81538014,90.53715721,village_mean_centroid
-215,30,বেলাবো উপজেলা,Belabo Upazila,1983,07,24.10384313,90.84321813,village_mean_centroid
-216,30,শিবপুর উপজেলা,Shibpur Upazila,1983,76,24.0260477,90.75406603,village_mean_centroid
-217,31,বালিয়াকান্দি উপজেলা,Baliakandi Upazila,1983,07,23.65517261,89.54203866,village_mean_centroid
-218,31,রাজবাড়ী সদর উপজেলা,Rajbari Sadar Upazila,1983,76,23.72408699,89.64966639,village_mean_centroid
-219,32,ভেদরগঞ্জ উপজেলা,Bhedarganj Upazila,1983,14,23.21998068,90.52016811,village_mean_centroid
-220,32,গোসাইরহাট উপজেলা,Gosairhat Upazila,1983,36,23.10012882,90.46947683,village_mean_centroid
-221,32,নড়িয়া উপজেলা,Naria Upazila,1983,65,23.28411978,90.40814216,village_mean_centroid
-222,33,চিতলমারী উপজেলা,Chitalmari Upazila,1983,14,22.80687519,89.87247199,village_mean_centroid
-223,33,ফকিরহাট উপজেলা,Fakirhat Upazila,1983,34,22.75527876,89.68106212,village_mean_centroid
-224,33,কচুয়া উপজেলা,Kachua Upazila,1983,38,22.64714374,89.86780507,village_mean_centroid
-225,33,মোল্লাহাট উপজেলা,Mollahat Upazila,1983,56,22.89227094,89.77396607,village_mean_centroid
-226,33,মোংলা উপজেলা,Mongla Upazila,1983,58,22.46756726,89.64975722,village_mean_centroid
-227,33,রামপাল উপজেলা,Rampal Upazila,1983,73,22.59936457,89.64557194,village_mean_centroid
-228,33,শরণখোলা উপজেলা,Sarankhola Upazila,1983,77,22.31247534,89.82896152,village_mean_centroid
-229,33,বাগেরহাট সদর উপজেলা,Bagerhat Sadar Upazila,1983,08,22.68245987,89.76955398,village_mean_centroid
-230,34,দামুড়হুদা উপজেলা,Damurhuda Upazila,1983,31,23.59394317,88.73345016,village_mean_centroid
-231,34,জীবননগর উপজেলা,Jibannagar Upazila,1983,55,23.44940955,88.85033352,village_mean_centroid
-232,35,হরিণাকুন্ডু উপজেলা,Harinakundu Upazila,1983,14,23.64013082,89.08531659,village_mean_centroid
-233,35,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,33,23.37241465,89.15715265,village_mean_centroid
-234,35,কোটচাঁদপুর উপজেলা,Kotchandpur Upazila,1983,42,23.44874739,88.99972763,village_mean_centroid
-235,35,মহেশপুর উপজেলা,Moheshpur Upazila,1983,71,23.31230269,88.8490757,village_mean_centroid
-236,35,শৈলকুপা উপজেলা,Shailkupa Upazila,1983,80,23.66412617,89.24506824,village_mean_centroid
-237,36,মাগুরা সদর উপজেলা,Magura Sadar Upazila,1983,57,23.45068115,89.41603851,village_mean_centroid
-238,36,মহম্মদপুর উপজেলা,Mohammadpur Upazila,1983,66,23.40632858,89.55600294,village_mean_centroid
-239,36,শালিখা উপজেলা,Shalikha Upazila,1983,85,23.35367187,89.35203756,village_mean_centroid
-240,36,শ্রীপুর উপজেলা,Sreepur Upazila,1983,95,23.60390005,89.4225736,village_mean_centroid
-241,39,আশাশুনি উপজেলা,Assasuni Upazila,1983,04,22.51874518,89.18681171,village_mean_centroid
-242,39,দেবহাটা উপজেলা,Debhata Upazila,1983,25,22.59158488,89.0133761,village_mean_centroid
-243,39,কলারোয়া উপজেলা,Kalaroa Upazila,1983,43,22.88300586,89.03001269,village_mean_centroid
-244,39,কালিগঞ্জ উপজেলা,Kaliganj Upazila,1983,47,22.43583678,89.05237116,village_mean_centroid
-245,39,তালা উপজেলা,Tala Upazila,1983,90,22.74598362,89.20261929,village_mean_centroid
-246,40,আখাউড়া উপজেলা,Akhaura Upazila,1983,02,23.83461673,91.20677796,village_mean_centroid
-247,40,বাঞ্ছারামপুর উপজেলা,Bancharampur Upazila,1983,04,23.78376341,90.81502209,village_mean_centroid
-248,40,কসবা উপজেলা,Kasba Upazila,1983,63,23.75271785,91.14121615,village_mean_centroid
-249,40,নবীনগর উপজেলা,Nabinagar Upazila,1983,85,23.86016264,90.97741585,village_mean_centroid
-250,40,নাসিরনগর উপজেলা,Nasirnagar Upazila,1983,90,24.18271521,91.18487464,village_mean_centroid
-251,41,হাজীগঞ্জ উপজেলা,Hajiganj Upazila,1983,49,23.26067611,90.83402152,village_mean_centroid
-252,41,কচুয়া উপজেলা,Kachua Upazila,1983,58,23.36361107,90.87932424,village_mean_centroid
-253,41,শাহরাস্তি উপজেলা,Shahrasti Upazila,1983,95,23.20307293,90.96360719,village_mean_centroid
-254,42,চকরিয়া উপজেলা,Chakaria Upazila,1983,16,21.75369748,92.07633497,village_mean_centroid
-255,42,কক্সবাজার সদর উপজেলা,Coxsbazar Sadar Upazila,1983,24,21.47314178,92.02687286,village_mean_centroid
-256,42,কুতুবদিয়া উপজেলা,Kutubdia Upazila,1983,45,21.8456695,91.86166528,village_mean_centroid
-257,42,মহেশখালী উপজেলা,Moheshkhali Upazila,1983,49,21.62583179,91.92471087,village_mean_centroid
-258,42,রামু উপজেলা,Ramu Upazila,1983,66,21.4409909,92.10601705,village_mean_centroid
-259,42,টেকনাফ উপজেলা,Teknaf Upazila,1983,90,20.9292164,92.252791,village_mean_centroid
-260,42,উখিয়া উপজেলা,Ukhiya Upazila,1983,94,21.23892114,92.12724453,village_mean_centroid
-261,43,ছাগলনাইয়া উপজেলা,Chhagalnaiya Upazila,1983,14,23.00466677,91.50670478,village_mean_centroid
-262,43,দাগনভূঞা উপজেলা,Daganbhuiyan Upazila,1983,25,22.97418715,91.30008484,village_mean_centroid
-263,43,পরশুরাম উপজেলা,Parshuram Upazila,1983,51,23.20790095,91.42463715,village_mean_centroid
-264,43,সোনাগাজী উপজেলা,Sonagazi Upazila,1983,94,22.88992707,91.39695289,village_mean_centroid
-265,44,রায়পুর উপজেলা,Raipur Upazila,1983,58,23.02119911,90.74141371,village_mean_centroid
-266,44,রামগঞ্জ উপজেলা,Ramganj Upazila,1983,65,23.09527185,90.87795048,village_mean_centroid
-267,44,রামগতি উপজেলা,Ramgati Upazila,1983,73,22.63817218,90.94770995,village_mean_centroid
-268,45,আক্কেলপুর উপজেলা,Akkelpur Upazila,1983,13,24.9192485,89.04403087,village_mean_centroid
-269,45,ক্ষেতলাল উপজেলা,Khetlal Upazila,1983,61,25.02141439,89.12370794,village_mean_centroid
-270,46,আত্রাই উপজেলা,Atrai Upazila,1983,03,24.62298454,88.99058295,village_mean_centroid
-271,46,ধামইরহাট উপজেলা,Dhamoirhat Upazila,1983,28,25.129339,88.81114627,village_mean_centroid
-272,46,মহাদেবপুর উপজেলা,Mohadevpur Upazila,1983,50,24.92453377,88.76568547,village_mean_centroid
-273,46,নিয়ামতপুর উপজেলা,Niamatpur Upazila,1983,69,24.82814247,88.55493487,village_mean_centroid
-274,46,পত্নীতলা উপজেলা,Patnitala Upazila,1983,75,25.07940165,88.71144958,village_mean_centroid
-275,46,রাণীনগর উপজেলা,Raninagar Upazila,1983,85,24.71150608,89.03084615,village_mean_centroid
-276,46,বদলগাছী উপজেলা,Badalgachi Upazila,1983,,24.967,88.9,approximate
-277,47,বড়াইগ্রাম উপজেলা,Baraigram Upazila,1983,15,24.2707447,89.15673603,village_mean_centroid
-278,47,লালপুর উপজেলা,Lalpur Upazila,1983,44,24.20696107,88.97642358,village_mean_centroid
-279,47,সিংড়া উপজেলা,Singra Upazila,1983,91,24.52290502,89.1745939,village_mean_centroid
-280,48,গোমস্তাপুর উপজেলা,Gomostapur Upazila,1983,37,24.84163297,88.32674021,village_mean_centroid
-281,49,বেলকুচি উপজেলা,Belkuchi Upazila,1983,11,24.30124936,89.69519154,village_mean_centroid
-282,49,তাড়াশ উপজেলা,Tarash Upazila,1983,89,24.44977844,89.37160413,village_mean_centroid
-283,49,উল্লাপাড়া উপজেলা,Ullapara Upazila,1983,94,24.32588036,89.52326277,village_mean_centroid
-284,50,আজমিরীগঞ্জ উপজেলা,Ajmiriganj Upazila,1983,02,24.5467,91.25,approximate
-285,50,চুনারুঘাট উপজেলা,Chunarughat Upazila,1983,26,24.19659898,91.52536579,village_mean_centroid
-286,50,লাখাই উপজেলা,Lakhai Upazila,1983,68,24.30073868,91.26790468,village_mean_centroid
-287,50,মাধবপুর উপজেলা,Madhabpur Upazila,1983,71,24.10315752,91.34232887,village_mean_centroid
-288,50,নবীগঞ্জ উপজেলা,Nabiganj Upazila,1983,77,24.578252,91.56288868,village_mean_centroid
-289,51,বড়লেখা উপজেলা,Barlekha Upazila,1983,14,24.72288702,92.18344748,village_mean_centroid
-290,51,কমলগঞ্জ উপজেলা,Kamolganj Upazila,1983,56,24.35052906,91.86057926,village_mean_centroid
-291,52,বিশ্বম্ভরপুর উপজেলা,Bishwambarpur Upazila,1983,18,25.114681,91.31137135,village_mean_centroid
-292,52,ধর্মপাশা উপজেলা,Dharmapasha Upazila,1983,32,24.94532392,91.0479718,village_mean_centroid
-293,52,জগন্নাথপুর উপজেলা,Jagannathpur Upazila,1983,47,24.75507491,91.57257518,village_mean_centroid
-294,52,শাল্লা উপজেলা,Shalla Upazila,1983,86,24.67860131,91.26198496,village_mean_centroid
-295,52,তাহিরপুর উপজেলা,Tahirpur Upazila,1983,92,25.13523674,91.17960569,village_mean_centroid
-296,53,পলাশবাড়ী উপজেলা,Palashbari Upazila,1983,67,25.26461309,89.38480152,village_mean_centroid
-297,53,সাঘাটা উপজেলা,Saghata Upazila,1983,88,25.12455267,89.55439113,village_mean_centroid
-298,54,ভূরুঙ্গামারী উপজেলা,Bhurungamari Upazila,1983,06,26.10936419,89.70882928,village_mean_centroid
-299,54,চর রাজিবপুর উপজেলা,Charrajibpur Upazila,1983,08,25.44358107,89.77930667,village_mean_centroid
-300,54,চিলমারী উপজেলা,Chilmari Upazila,1983,09,25.57953814,89.68952757,village_mean_centroid
-301,54,ফুলবাড়ী উপজেলা,Phulbari Upazila,1983,18,25.95249754,89.5762375,village_mean_centroid
-302,54,রাজারহাট উপজেলা,Rajarhat Upazila,1983,77,25.78593586,89.5400679,village_mean_centroid
-303,54,রৌমারী উপজেলা,Rowmari Upazila,1983,79,25.5821975,89.83066779,village_mean_centroid
-304,55,আদিতমারী উপজেলা,Aditmari Upazila,1983,02,25.94727642,89.37070297,village_mean_centroid
-305,55,হাতীবান্ধা উপজেলা,Hatibandha Upazila,1983,33,26.11480371,89.14362993,village_mean_centroid
-306,55,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,39,25.99224481,89.23803297,village_mean_centroid
-307,56,জলঢাকা উপজেলা,Jaldhaka Upazila,1983,36,26.02995636,88.98162158,village_mean_centroid
-308,56,কিশোরগঞ্জ উপজেলা,Kishorganj Upazila,1983,45,25.90117215,89.03033461,village_mean_centroid
-309,56,ডিমলা উপজেলা,Dimla Upazila,1983,12,26.17111036,88.9657325,village_mean_centroid
-310,57,আটোয়ারী উপজেলা,Atwari Upazila,1983,04,26.27472439,88.42922538,village_mean_centroid
-311,57,দেবীগঞ্জ উপজেলা,Debiganj Upazila,1983,34,26.12736772,88.71034882,village_mean_centroid
-312,57,তেঁতুলিয়া উপজেলা,Tetulia Upazila,1983,90,26.51003555,88.43440633,village_mean_centroid
-313,58,বালিয়াডাঙ্গী উপজেলা,Baliadangi Upazila,1983,08,26.10598379,88.26847359,village_mean_centroid
-314,58,হরিপুর উপজেলা,Haripur Upazila,1983,51,25.86506146,88.15669774,village_mean_centroid
-315,58,পীরগঞ্জ উপজেলা,Pirganj Upazila,1983,82,25.84240563,88.36693871,village_mean_centroid
-316,58,রাণীশংকৈল উপজেলা,Ranisankail Upazila,1983,86,25.92658527,88.2560976,village_mean_centroid
-317,59,আটপাড়া উপজেলা,Atpara Upazila,1983,04,24.79354704,90.86784491,village_mean_centroid
-318,59,বারহাট্টা উপজেলা,Barhatta Upazila,1983,09,24.92058878,90.88359978,village_mean_centroid
-319,59,খালিয়াজুরী উপজেলা,Khaliajuri Upazila,1983,38,24.70274233,91.13534845,village_mean_centroid
-320,59,কলমাকান্দা উপজেলা,Kalmakanda Upazila,1983,40,25.07822742,90.85477045,village_mean_centroid
-321,59,কেন্দুয়া উপজেলা,Kendua Upazila,1983,47,24.68162922,90.79156832,village_mean_centroid
-322,59,মদন উপজেলা,Madan Upazila,1983,56,24.67245663,90.95287168,village_mean_centroid
-323,59,নেত্রকোণা সদর উপজেলা,Netrokona Sadar Upazila,1983,74,24.87988953,90.73752156,village_mean_centroid
-324,59,পূর্বধলা উপজেলা,Purbadhala Upazila,1983,83,24.92776842,90.60421598,village_mean_centroid
-325,60,ঝিনাইগাতী উপজেলা,Jhenaigati Upazila,1983,37,25.16708175,90.05691747,village_mean_centroid
-326,60,নকলা উপজেলা,Nokla Upazila,1983,67,24.95337347,90.1858702,village_mean_centroid
-327,60,নালিতাবাড়ী উপজেলা,Nalitabari Upazila,1983,70,25.11522367,90.18860997,village_mean_centroid
-328,61,বামনা উপজেলা,Bamna Upazila,1983,19,22.27928507,90.05947735,village_mean_centroid
-329,61,বেতাগী উপজেলা,Betagi Upazila,1983,47,22.35404352,90.15188083,village_mean_centroid
-330,61,পাথরঘাটা উপজেলা,Pathorghata Upazila,1983,85,22.11568092,89.97365008,village_mean_centroid
-331,62,বোরহানউদ্দিন উপজেলা,Borhanuddin Upazila,1983,21,22.47550313,90.71676522,village_mean_centroid
-332,62,দৌলতখান উপজেলা,Doulatkhan Upazila,1983,29,22.63460664,90.720238,village_mean_centroid
-333,62,লালমোহন উপজেলা,Lalmohan Upazila,1983,54,22.3148662,90.76036552,village_mean_centroid
-334,62,মনপুরা উপজেলা,Monpura Upazila,1983,65,22.22836599,90.95889755,village_mean_centroid
-335,62,তজুমদ্দিন উপজেলা,Tazumuddin Upazila,1983,91,22.41718202,90.83503878,village_mean_centroid
-336,63,নলছিটি উপজেলা,Nalchity Upazila,1983,73,22.59758817,90.26926805,village_mean_centroid
-337,63,রাজাপুর উপজেলা,Rajapur Upazila,1983,84,22.55923694,90.13577871,village_mean_centroid
-338,64,ভান্ডারিয়া উপজেলা,Bhandaria Upazila,1983,14,22.46194634,90.03898657,village_mean_centroid
-339,64,কাউখালী উপজেলা,Kawkhali Upazila,1983,47,22.61598187,90.06200892,village_mean_centroid
-340,64,নাজিরপুর উপজেলা,Nazirpur Upazila,1983,76,22.76273276,89.97633806,village_mean_centroid
-341,64,পিরোজপুর সদর উপজেলা,Pirojpur Sadar Upazila,1983,80,22.61773328,89.9768305,village_mean_centroid
-342,64,নেছারাবাদ উপজেলা,Nesarabad Upazila,1983,87,22.72007022,90.0875969,village_mean_centroid
-343,1,রাউজান উপজেলা,Raozan Upazila,1984,74,22.50744349,91.91283974,village_mean_centroid
-344,1,সন্দ্বীপ উপজেলা,Sandwip Upazila,1984,78,22.52223521,91.46919626,village_mean_centroid
-345,2,রংপুর সদর উপজেলা,Rangpur Sadar Upazila,1984,49,25.74534688,89.15384412,village_mean_centroid
-346,2,মিঠাপুকুর উপজেলা,Mithapukur Upazila,1984,58,25.57562676,89.2664501,village_mean_centroid
-347,2,তারাগঞ্জ উপজেলা,Taragonj Upazila,1984,92,25.78732204,89.03382333,village_mean_centroid
-348,2,গংগাচড়া উপজেলা,Gangachara Upazila,1984,27,25.8660368,89.21716408,village_mean_centroid
-349,4,বাগমারা উপজেলা,Bagmara Upazila,1984,12,24.59845915,88.79888381,village_mean_centroid
-350,4,দুর্গাপুর উপজেলা,Durgapur Upazila,1984,31,24.46765019,88.76164298,village_mean_centroid
-351,4,গোদাগাড়ী উপজেলা,Godagari Upazila,1984,34,24.47452341,88.42360863,village_mean_centroid
-352,4,পুঠিয়া উপজেলা,Puthia Upazila,1984,82,24.42221244,88.82821072,village_mean_centroid
-353,5,অভয়নগর উপজেলা,Abhaynagar Upazila,1984,04,23.02299728,89.41455672,village_mean_centroid
-354,5,যশোর সদর উপজেলা,Jessore Sadar Upazila,1984,47,23.19107332,89.21638066,village_mean_centroid
-355,7,আলফাডাঙ্গা উপজেলা,Alfadanga Upazila,1984,03,23.30144235,89.66702438,village_mean_centroid
-356,7,নগরকান্দা উপজেলা,Nagarkanda Upazila,1984,62,23.4271615,89.89928666,village_mean_centroid
-357,7,সদরপুর উপজেলা,Sadarpur Upazila,1984,84,23.49710932,90.0348952,village_mean_centroid
-358,8,বিরল উপজেলা,Birol Upazila,1984,17,25.65117675,88.54982118,village_mean_centroid
-359,8,বোচাগঞ্জ উপজেলা,Bochaganj Upazila,1984,21,25.78323922,88.45830892,village_mean_centroid
-360,8,চিরিরবন্দর উপজেলা,Chirirbandar Upazila,1984,30,25.65024494,88.78473969,village_mean_centroid
-361,8,ফুলবাড়ী উপজেলা,Fulbari Upazila,1984,38,25.47093604,88.89603802,village_mean_centroid
-362,8,ঘোড়াঘাট উপজেলা,Ghoraghat Upazila,1984,43,25.29048424,89.20983099,village_mean_centroid
-363,8,হাকিমপুর উপজেলা,Hakimpur Upazila,1984,47,25.30037718,89.05489909,village_mean_centroid
-364,8,কাহারোল উপজেলা,Kaharol Upazila,1984,56,25.80310758,88.59109971,village_mean_centroid
-365,9,ময়মনসিংহ সদর উপজেলা,Mymensingh Sadar Upazila,1984,52,24.79013789,90.33275287,village_mean_centroid
-366,10,হোমনা উপজেলা,Homna Upazila,1984,54,23.68273131,90.82283226,village_mean_centroid
-367,12,নোয়াখালী সদর,Noakhali Sadar Upazila,1984,87,22.83498107,91.06663155,village_mean_centroid
-368,13,সোনাতলা উপজেলা,Sonatala Upazila,1984,95,24.99645473,89.50785603,village_mean_centroid
-369,14,পাবনা সদর উপজেলা,Pabna Sadar Upazila,1984,55,24.01342823,89.27236293,village_mean_centroid
-370,15,বটিয়াঘাটা উপজেলা,Botiaghata Upazila,1984,12,22.71448861,89.5175211,village_mean_centroid
-371,17,টাঙ্গাইল সদর উপজেলা,Tangail Sadar Upazila,1984,95,24.25880135,89.87335332,village_mean_centroid
-372,20,বান্দরবান সদর উপজেলা,Bandarban Sadar Upazila,1984,14,22.18396326,92.21394873,village_mean_centroid
-373,21,দীঘিনালা উপজেলা,Dighinala Upazila,1984,43,23.26869456,92.07366613,village_mean_centroid
-374,21,খাগড়াছড়ি সদর উপজেলা,Khagrachhari Sadar Upazila,1984,49,23.13651497,91.98103891,village_mean_centroid
-375,21,পানছড়ি উপজেলা,Panchari Upazila,1984,77,23.3298247,91.91019331,village_mean_centroid
-376,24,গোপালগঞ্জ সদর উপজেলা,Gopalganj Sadar Upazila,1984,32,23.06155051,89.84454447,village_mean_centroid
-377,25,কিশোরগঞ্জ সদর উপজেলা,Kishoreganj Sadar Upazila,1984,49,24.4204696,90.78291395,village_mean_centroid
-378,25,কুলিয়ারচর উপজেলা,Kuliarchar Upazila,1984,54,24.15326092,90.89344733,village_mean_centroid
-379,26,কালকিনি উপজেলা,Kalkini Upazila,1984,40,23.06919182,90.2857883,village_mean_centroid
-380,26,মাদারীপুর সদর উপজেলা,Madaripur Sadar Upazila,1984,54,23.18892823,90.16386865,village_mean_centroid
-381,26,রাজৈর উপজেলা,Rajoir Upazila,1984,80,23.21425345,90.0449247,village_mean_centroid
-382,27,মানিকগঞ্জ সদর উপজেলা,Manikganj Sadar Upazila,1984,46,23.83970122,90.02943577,village_mean_centroid
-383,27,সাটুরিয়া উপজেলা,Saturia Upazila,1984,70,23.95560459,90.01439235,village_mean_centroid
-384,28,মুন্সীগঞ্জ সদর উপজেলা,Munshiganj Sadar Upazila,1984,56,23.50033876,90.51710214,village_mean_centroid
-385,29,নারায়নগঞ্জ সদর উপজেলা,Narayanganj Sadar Upazila,1984,58,23.61952166,90.4756328,village_mean_centroid
-386,30,নরসিংদী সদর,Narsingdi Sadar Upazila,1984,60,23.87071199,90.68616007,village_mean_centroid
-387,31,গোয়ালন্দ উপজেলা,Goalanda Upazila,1984,29,23.73281295,89.76337519,village_mean_centroid
-388,31,পাংশা উপজেলা,Pangsa Upazila,1984,73,23.77417835,89.37572124,village_mean_centroid
-389,32,শরিয়তপুর সদর উপজেলা,Shariatpur Sadar Upazila,1984,69,23.22970764,90.30989203,village_mean_centroid
-390,32,জাজিরা উপজেলা,Zajira Upazila,1984,94,23.36282571,90.29752522,village_mean_centroid
-391,34,চুয়াডাঙ্গা সদর উপজেলা,Chuadanga Sadar Upazila,1984,23,23.58377141,88.89091667,village_mean_centroid
-392,35,ঝিনাইদহ সদর উপজেলা,Jhenaidah Sadar Upazila,1984,19,23.51729389,89.15812974,village_mean_centroid
-393,37,গাংনী উপজেলা,Gangni Upazila,1984,47,23.8522312,88.77943876,village_mean_centroid
-394,37,মেহেরপুর সদর উপজেলা,Meherpur Sadar Upazila,1984,87,23.76782049,88.6592682,village_mean_centroid
-395,38,কালিয়া উপজেলা,Kalia Upazila,1984,28,23.03141479,89.64803912,village_mean_centroid
-396,38,লোহাগড়া উপজেলা,Lohagara Upazila,1984,52,23.21461425,89.62340804,village_mean_centroid
-397,38,নড়াইল সদর উপজেলা,Narail Sadar Upazila,1984,76,23.16937509,89.49899179,village_mean_centroid
-398,39,সাতক্ষীরা সদর উপজেলা,Satkhira Sadar Upazila,1984,82,22.72735572,89.04744837,village_mean_centroid
-399,40,ব্রাহ্মণবাড়িয়া সদর উপজেলা,Brahmanbaria Sadar Upazila,1984,13,23.96322498,91.11546804,village_mean_centroid
-400,41,চাঁদপুর সদর উপজেলা,Chandpur Sadar Upazila,1984,22,23.22830774,90.67944302,village_mean_centroid
-401,41,হাইমচর উপজেলা,Haimchar Upazila,1984,47,23.0781344,90.60778033,village_mean_centroid
-402,43,ফেনী সদর উপজেলা,Feni Sadar Upazila,1984,29,22.99544309,91.40675421,village_mean_centroid
-403,44,লক্ষ্মীপুর সদর উপজেলা,Lakshmipur Sadar Upazila,1984,43,22.94021872,90.8400282,village_mean_centroid
-404,45,জয়পুরহাট সদর উপজেলা,Joypurhat Sadar Upazila,1984,47,25.10984942,89.0072244,village_mean_centroid
-405,45,কালাই উপজেলা,Kalai Upazila,1984,58,25.07883472,89.20317563,village_mean_centroid
-406,46,নওগাঁ সদর উপজেলা,Naogaon Sadar Upazila,1984,60,24.83265094,88.90233869,village_mean_centroid
-407,46,পোরশা উপজেলা,Porsha Upazila,1984,79,24.99661779,88.53688092,village_mean_centroid
-408,47,বাগাতিপাড়া উপজেলা,Bagatipara Upazila,1984,09,24.31708741,88.93953075,village_mean_centroid
-409,47,গুরুদাসপুর উপজেলা,Gurudaspur Upazila,1984,41,24.37077059,89.1909725,village_mean_centroid
-410,47,নাটোর সদর উপজেলা,Natore Sadar Upazila,1984,63,24.40057819,88.99228786,village_mean_centroid
-411,48,ভোলাহাট উপজেলা,Bholahat Upazila,1984,18,24.91073089,88.22250396,village_mean_centroid
-412,48,নাচোল উপজেলা,Nachol Upazila,1984,56,24.73019497,88.4006867,village_mean_centroid
-413,48,চাঁপাইনবাবগঞ্জ সদর উপজেলা,Chapainawabganj Sadar Upazila,1984,66,24.58419509,88.25431594,village_mean_centroid
-414,49,চৌহালি উপজেলা,Chauhali Upazila,1984,27,24.14719975,89.75823271,village_mean_centroid
-415,49,কামারখন্দ উপজেলা,Kamarkhand Upazila,1984,44,24.37988531,89.64155051,village_mean_centroid
-416,49,কাজীপুর উপজেলা,Kazipur Upazila,1984,50,24.66426377,89.66958013,village_mean_centroid
-417,49,রায়গঞ্জ উপজেলা,Raigonj Upazila,1984,61,24.49257937,89.5237184,village_mean_centroid
-418,49,সিরাজগঞ্জ সদর,Sirajganj Sadar Upazila,1984,78,24.48463251,89.67203851,village_mean_centroid
-419,50,বাহুবল উপজেলা,Bahubal Upazila,1984,05,24.34553278,91.5306419,village_mean_centroid
-420,50,হবিগঞ্জ সদর উপজেলা,Habiganj Sadar Upazila,1984,44,24.33317233,91.41731833,village_mean_centroid
-421,51,মৌলভীবাজার সদর উপজেলা,Moulvibazar Sadar Upazila,1984,74,24.50712757,91.71678489,village_mean_centroid
-422,51,রাজনগর উপজেলা,Rajnagar Upazila,1984,80,24.55405192,91.86262197,village_mean_centroid
-423,52,জামালগঞ্জ উপজেলা,Jamalganj Upazila,1984,50,24.97280302,91.22005964,village_mean_centroid
-424,52,সুনামগঞ্জ সদর উপজেলা,Sunamganj Sadar Upazila,1984,89,25.05833591,91.4020264,village_mean_centroid
-425,53,ফুলছড়ি উপজেলা,Phulchari Upazila,1984,21,25.2468668,89.63753338,village_mean_centroid
-426,53,গাইবান্ধা সদর উপজেলা,Gaibandha Sadar Upazila,1984,24,25.33605314,89.54195531,village_mean_centroid
-427,53,গোবিন্দগঞ্জ উপজেলা,Gobindaganj Upazila,1984,30,25.15750663,89.36155037,village_mean_centroid
-428,53,সাদুল্লাপুর উপজেলা,Sadullapur Upazila,1984,82,25.37635328,89.41308786,village_mean_centroid
-429,53,সুন্দরগঞ্জ উপজেলা,Sundarganj Upazila,1984,91,25.50924147,89.55789089,village_mean_centroid
-430,54,কুড়িগ্রাম সদর উপজেলা,Kurigram Sadar Upazila,1984,52,25.82756024,89.66349826,village_mean_centroid
-431,54,নাগেশ্বরী উপজেলা,Nageshwari Upazila,1984,61,25.96258003,89.72079804,village_mean_centroid
-432,54,উলিপুর উপজেলা,Ulipur Upazila,1984,94,25.67940695,89.63110687,village_mean_centroid
-433,55,লালমনিরহাট সদর উপজেলা,Lalmonirhat Sadar Upazila,1984,55,25.87549264,89.46465152,village_mean_centroid
-434,55,পাটগ্রাম উপজেলা,Patgram Upazila,1984,70,26.35097139,89.02824045,village_mean_centroid
-435,56,ডোমার উপজেলা,Domar Upazila,1984,15,26.14544916,88.82549695,village_mean_centroid
-436,56,নীলফামারী সদর উপজেলা,Nilphamari Sadar Upazila,1984,64,25.93346144,88.85705938,village_mean_centroid
-437,57,পঞ্চগড় সদর,Panchagarh Sadar Upazila,1984,73,26.36870727,88.58748864,village_mean_centroid
-438,58,ঠাকুরগাঁও সদর উপজেলা,Thakurgaon Sadar Upazila,1984,94,26.02484943,88.43571405,village_mean_centroid
-439,60,শেরপুর সদর উপজেলা,Sherpur Sadar Upazila,1984,88,25.00632454,90.02741346,village_mean_centroid
-440,61,বরগুনা সদর উপজেলা,Barguna Sadar Upazila,1984,28,22.13113025,90.10243916,village_mean_centroid
-441,62,ভোলা সদর উপজেলা,Bhola Sadar Upazila,1984,18,22.68964261,90.62821649,village_mean_centroid
-442,63,ঝালকাঠি সদর উপজেলা,Jhalakathi Sadar Upazila,1984,40,22.68166775,90.19430058,village_mean_centroid
-443,3,ধামরাই উপজেলা,Dhamrai Upazila,1985,14,23.9455678,90.13580877,village_mean_centroid
-444,20,লামা উপজেলা,Lama Upazila,1985,51,21.80885393,92.194417,village_mean_centroid
-445,20,নাইক্ষ্যংছড়ি উপজেলা,Naikhongchhari Upazila,1985,73,21.43824124,92.21457303,village_mean_centroid
-446,20,রোয়াংছড়ি উপজেলা,Rowangchhari Upazila,1985,89,22.19249238,92.33685562,village_mean_centroid
-447,20,রুমা উপজেলা,Ruma Upazila,1985,91,22.00985566,92.43051402,village_mean_centroid
-448,20,থানচি উপজেলা,Thanchi Upazila,1985,95,21.74669905,92.49069799,village_mean_centroid
-449,33,মোরেলগঞ্জ উপজেলা,Morrelganj Upazila,1985,60,22.49480131,89.84409325,village_mean_centroid
-450,46,সাপাহার উপজেলা,Sapahar Upazila,1985,86,25.11362692,88.53706734,village_mean_centroid
-451,52,দোয়ারাবাজার উপজেলা,Dowarabazar Upazila,1985,33,25.07213856,91.56402023,village_mean_centroid
-452,14,সাঁথিয়া উপজেলা,Santhia Upazila,1986,72,24.03907373,89.51422391,village_mean_centroid
-453,63,কাঠালিয়া উপজেলা,Kathalia Upazila,1986,43,22.4219993,90.10831839,village_mean_centroid
-454,15,দিঘলিয়া উপজেলা,Digholia Upazila,1987,40,22.92373612,89.54946431,village_mean_centroid
-455,46,মান্দা উপজেলা,Manda Upazila,1987,47,24.74217765,88.71012251,village_mean_centroid
-456,51,কুলাউড়া উপজেলা,Kulaura Upazila,1992,65,24.48969732,92.00052105,village_mean_centroid
-457,29,বন্দর উপজেলা,Bandar Upazila,1993,06,23.85444327,90.57375337,village_mean_centroid
-458,24,টুঙ্গিপাড়া উপজেলা,Tungipara Upazila,1995,91,22.91354445,89.91333479,village_mean_centroid
-459,10,মেঘনা উপজেলা,Meghna Upazila,1998,75,23.62352515,90.69794478,village_mean_centroid
-460,18,দুমকী উপজেলা,Dumki Upazila,2000,55,22.4564274,90.36814753,village_mean_centroid
-461,37,মুজিবনগর উপজেলা,Mujibnagar Upazila,2000,60,23.66594975,88.62168658,village_mean_centroid
-462,40,আশুগঞ্জ উপজেলা,Ashuganj Upazila,2000,33,24.01433054,91.02155478,village_mean_centroid
-463,41,"উপজেলা মতলব দক্ষিণ,চাঁদপুর",Matlab South Upazila,2000,76,23.35970582,90.76374963,village_mean_centroid
-464,41,মতলব উত্তর,Matlab North Upazila,2000,79,23.41211099,90.65942484,village_mean_centroid
-465,42,পেকুয়া উপজেলা,Pekua Upazila,2002,56,21.82968689,91.95496267,village_mean_centroid
-466,43,ফুলগাজী উপজেলা,Fulgazi Upazila,2002,41,23.11837049,91.4361952,village_mean_centroid
-467,64,জিয়ানগর উপজেলা,Zianagar Upazila,2002,90,22.47603863,89.94575596,village_mean_centroid
-468,13,শাজাহানপুর উপজেলা,Shajahanpur Upazila,2003,85,24.75317232,89.36901913,village_mean_centroid
-469,10,তিতাস উপজেলা,Titas Upazila,2004,94,23.59871018,90.79830789,village_mean_centroid
-470,6,দক্ষিণ সুরমা উপজেলা,Dakshin Surma Upazila,2005,31,24.82212625,91.85702114,village_mean_centroid
-471,10,আদর্শ সদর উপজেলা,"Adarsha Sadar Upazila , Cumilla",2005,67,23.467,91.183,approximate
-472,10,সদর দক্ষিণ উপজেলা,Sadar South Upazila,2005,33,23.39459363,91.22521655,village_mean_centroid
-473,10,মনোহরগঞ্জ উপজেলা,Monohargonj Upazila,2005,74,23.14156195,91.06286083,village_mean_centroid
-474,12,সোনাইমুড়ী উপজেলা,Sonaimuri Upazila,2005,83,23.02456996,91.06090751,village_mean_centroid
-475,12,সুবর্ণচর উপজেলা,Subarnachar Upazila,2005,85,22.63195601,91.12760302,village_mean_centroid
-476,51,জুড়ী উপজেলা,Juri Upazila,2005,35,24.54866855,92.14449086,village_mean_centroid
-477,7,সালথা উপজেলা,Saltha Upazila,2006,90,23.42752522,89.80146774,village_mean_centroid
-478,12,কবিরহাট উপজেলা,Kabirhat Upazila,2006,47,22.82234947,91.19699983,village_mean_centroid
-479,17,ধনবাড়ী উপজেলা,Dhanbari Upazila,2006,25,24.69218683,89.94004161,village_mean_centroid
-480,44,কমলনগর উপজেলা,Kamalnagar Upazila,2006,33,22.76595406,90.86040415,village_mean_centroid
-481,52,শান্তিগঞ্জ উপজেলা,Shantiganj Upazila,2006,87,24.90211178,91.4085406,village_mean_centroid
-482,31,কালুখালী উপজেলা,Kalukhali Upazila,2009,47,23.74126151,89.4740144,village_mean_centroid
-483,40,বিজয়নগর উপজেলা,Bijoynagar Upazila,2010,07,23.99337728,91.22714386,village_mean_centroid
-484,18,রাঙ্গাবালী উপজেলা,Rangabali Upazila,2011,97,21.95615147,90.4166163,village_mean_centroid
-485,9,তারাকান্দা উপজেলা,Tarakanda Upazila,2012,88,24.86876956,90.46653915,village_mean_centroid
-486,61,তালতলী উপজেলা,Taltali Upazila,2012,90,21.97697875,90.103949,village_mean_centroid
-487,47,নলডাঙ্গা উপজেলা,Naldanga Upazila,2013,55,24.50081583,88.9683194,village_mean_centroid
-488,6,ওসমানী নগর উপজেলা,Osmani Nagar Upazila,2014,95,24.7151,91.7456,approximate
-489,1,কর্ণফুলী উপজেলা,Karnafuli Upazila,2016,39,22.29273349,91.84639653,village_mean_centroid
-490,10,লালমাই উপজেলা,Lalmai Upazila,2017,73,23.29628383,91.16022222,village_mean_centroid
-491,50,শায়েস্তাগঞ্জ উপজেলা,Shayestaganj Upazila,2017,87,24.2733,91.4464,approximate
-492,21,গুইমারা উপজেলা,Guimara Upazila,2020,47,22.95801481,91.91450537,village_mean_centroid
-493,26,ডাসার উপজেলা,Dasar Upazila,2021,18,23.09038838,90.16334544,village_mean_centroid
-494,42,ঈদগাঁও উপজেলা,Eidgaon Upazila,2021,32,21.55954686,92.05408144,village_mean_centroid
-495,52,মধ্যনগর উপজেলা,Madhyanagar Upazila,2021,63,24.9,91.0167,approximate
-496,1,ফটিকছড়ি উত্তর উপজেলা,Fatikchhari Uttar Upazila,2026,34,22.7483,91.7383,approximate
-497,9,দক্ষিণ গফরগাঁও উপজেলা,South Gafargaon Upazila,2026,15,24.35808442,90.575902,village_mean_centroid
-498,10,বাঙ্গরা উপজেলা,Bangara Upazila,2026,06,23.7228,90.9512,approximate
-499,13,মোকামতলা উপজেলা,Mokamtala Upazila,2026,,25.01,89.37,approximate
-500,44,চন্দ্রগঞ্জ উপজেলা,Chandraganj Upazila,2026,14,22.9542,90.9978,approximate
-501,58,ভূল্লী উপজেলা,Bhulli Upazila,2026,15,26.1282,88.5362,approximate
-502,58,রুহিয়া উপজেলা,Ruhia Upazila,2026,89,26.169,88.4081,approximate
-503,42,মাতামুহুরী উপজেলা,Matamuhuri Upazila,2026,,21.7328,91.9539,approximate
+﻿id,district_id,name_bn,name_en,formed_year,bbs_code,latitude,longitude,coordinate_precision_category_id
+1,1,ফটিকছড়ি উপজেলা,Fatikchhari Upazila,1980,33,22.66533752,91.83010459,353
+2,6,ফেঞ্চুগঞ্জ উপজেলা,Fenchuganj Upazila,1980,35,24.69275641,91.95009115,353
+3,14,ভাঙ্গুড়া উপজেলা,Bhangura Upazila,1981,19,24.25007417,89.39529774,353
+4,16,খোকসা উপজেলা,Khoksa Upazila,1981,63,23.81307711,89.30076602,353
+5,1,আনোয়ারা উপজেলা,Anwara Upazila,1982,04,22.20837693,91.89159593,353
+6,6,বালাগঞ্জ উপজেলা,Balaganj Upazila,1982,08,24.69125079,91.82344032,353
+7,6,কোম্পানীগঞ্জ উপজেলা,Companiganj Upazila,1982,27,25.08957772,91.76810541,353
+8,8,দিনাজপুর সদর উপজেলা,Dinajpur Sadar Upazila,1982,64,25.60606679,88.67455995,353
+9,9,গৌরীপুর উপজেলা,Gouripur Upazila,1982,23,24.75500071,90.58766671,353
+10,11,গৌরনদী উপজেলা,Gournadi Upazila,1982,32,22.9699282,90.23970412,353
+11,14,চাটমোহর উপজেলা,Chatmohar Upazila,1982,22,24.22727673,89.31079055,353
+12,17,মির্জাপুর উপজেলা,Mirzapur Upazila,1982,66,24.10720848,90.08393568,353
+13,21,মহালছড়ি উপজেলা,Mohalchari Upazila,1982,65,22.97216544,92.03300809,353
+14,22,কাউখালী উপজেলা,Kawkhali Upazila. Rangamati,1982,25,22.60788639,92.01721286,353
+15,22,লংগদু উপজেলা,Langadu Upazila,1982,58,22.99613342,92.19624265,353
+16,23,কাপাসিয়া উপজেলা,Kapasia Upazila,1982,36,24.14721829,90.60388582,353
+17,24,মুকসুদপুর উপজেলা,Muksudpur Upazila,1982,58,23.267046,89.92247708,353
+18,28,লৌহজং উপজেলা,Louhajanj Upazila,1982,44,23.48411924,90.3553545,353
+19,30,মনোহরদী উপজেলা,Monohardi Upazila,1982,52,24.15378025,90.73341301,353
+20,30,পলাশ উপজেলা,Palash Upazila,1982,63,23.95656373,90.66334408,353
+21,30,রায়পুরা উপজেলা,Raipura Upazila,1982,64,23.96694138,90.86803815,353
+22,32,ডামুড্যা উপজেলা,Damudya Upazila,1982,25,23.13947815,90.43455801,353
+23,34,আলমডাঙ্গা উপজেলা,Alamdanga Upazila,1982,07,23.72902468,88.9092601,353
+24,39,শ্যামনগর উপজেলা,Shyamnagar Upazila,1982,86,22.29986141,89.1385621,353
+25,40,সরাইল উপজেলা,Sarail Upazila,1982,94,24.09377813,91.10795769,353
+26,41,ফরিদগঞ্জ উপজেলা,Faridgonj Upazila,1982,45,23.15576092,90.77279671,353
+27,45,পাঁচবিবি উপজেলা,Panchbibi Upazila,1982,74,25.20419707,89.07453576,353
+28,48,শিবগঞ্জ উপজেলা,Shibganj Upazila,1982,88,24.71297576,88.15024239,353
+29,49,শাহজাদপুর উপজেলা,Shahjadpur Upazila,1982,67,24.17414364,89.62793921,353
+30,50,বানিয়াচং উপজেলা,Baniachong Upazila,1982,11,24.49286287,91.36769959,353
+31,51,শ্রীমঙ্গল উপজেলা,Sreemangal Upazila,1982,83,24.29932545,91.68736657,353
+32,52,ছাতক উপজেলা,Chhatak Upazila,1982,23,24.94414119,91.62180653,353
+33,52,দিরাই উপজেলা,Derai Upazila,1982,29,24.78995331,91.33974606,353
+34,56,সৈয়দপুর উপজেলা,Syedpur Upazila,1982,85,25.80762195,88.92745766,353
+35,57,বোদা উপজেলা,Boda Upazila,1982,25,26.22184641,88.60999402,353
+36,59,দুর্গাপুর উপজেলা,Durgapur Upazila,1982,18,25.08396311,90.68658564,353
+37,59,মোহনগঞ্জ উপজেলা,Mohongonj Upazila,1982,63,24.83605399,91.01541226,353
+38,60,শ্রীবরদী উপজেলা,Sreebordi Upazila,1982,90,25.15654494,89.95427503,353
+39,61,আমতলী উপজেলা,Amtali Upazila,1982,09,22.14977068,90.26820813,353
+40,62,চরফ্যাশন উপজেলা,Charfesson Upazila,1982,25,22.1056654,90.69707277,353
+41,64,মঠবাড়ীয়া উপজেলা,Mathbaria Upazila,1982,58,22.28914048,89.95853092,353
+42,1,বাঁশখালী উপজেলা,Banshkhali Upazila,1983,08,22.04690584,91.9237804,353
+43,1,বোয়ালখালী উপজেলা,Boalkhali Upazila,1983,12,22.37746752,91.95028838,353
+44,1,চন্দনাইশ উপজেলা,Chandanaish Upazila,1983,18,22.20397226,92.0210963,353
+45,1,হাটহাজারী উপজেলা,Hathazari Upazila,1983,37,22.51359788,91.81720246,353
+46,1,লোহাগাড়া উপজেলা,Lohagara Upazila,1983,47,21.99079929,92.11338913,353
+47,1,মীরসরাই উপজেলা,Mirsharai Upazila,1983,53,22.79283377,91.54747661,353
+48,1,পটিয়া উপজেলা,Patiya Upazila,1983,61,22.29161729,91.95182955,353
+49,1,রাঙ্গুনিয়া উপজেলা,Rangunia Upazila,1983,70,22.47066134,92.06279562,353
+50,1,সাতকানিয়া উপজেলা,Satkania Upazila,1983,82,22.11595655,92.04974691,353
+51,1,সীতাকুন্ড উপজেলা,Sitakunda Upazila,1983,86,22.55637742,91.67289417,353
+52,2,বদরগঞ্জ উপজেলা,Badargonj Upazila,1983,03,25.6566311,89.06179611,353
+53,2,কাউনিয়া উপজেলা,Kaunia Upazila,1983,42,25.76401532,89.3888884,353
+54,2,পীরগাছা উপজেলা,Pirgacha Upazila,1983,73,25.67353833,89.41550904,353
+55,2,পীরগঞ্জ উপজেলা,Pirgonj Upazila,1983,76,25.42514799,89.2647464,353
+56,3,দোহার উপজেলা,Dohar Upazila,1983,18,23.60138056,90.12270526,353
+57,3,কেরাণীগঞ্জ উপজেলা,Keraniganj Upazila,1983,38,23.69661078,90.35386359,353
+58,3,"নবাবগঞ্জ উপজেলা, ঢাকা","Nawabganj Upazila, Dhaka",1983,62,23.67023621,90.1439703,353
+59,3,সাভার উপজেলা,Savar Upazila,1983,72,23.8752899,90.2721816,353
+60,4,বাঘা উপজেলা,Bagha Upazila,1983,10,24.20637233,88.83488514,353
+61,4,চারঘাট উপজেলা,Charghat Upazila,1983,25,24.30678421,88.77613904,353
+62,4,মোহনপুর উপজেলা,Mohonpur Upazila,1983,53,24.55349728,88.64061969,353
+63,4,পবা উপজেলা,Paba Upazila,1983,72,24.42404762,88.59160131,353
+64,4,তানোর উপজেলা,Tanore Upazila,1983,94,24.63044574,88.53607508,353
+65,5,বাঘারপাড়া উপজেলা,Bagherpara Upazila,1983,09,23.24066417,89.33154893,353
+66,5,চৌগাছা উপজেলা,Chougachha Upazila,1983,11,23.26108172,89.02425803,353
+67,5,ঝিকরগাছা উপজেলা,Jhikargacha Upazila,1983,23,23.06950674,89.05370862,353
+68,5,কেশবপুর উপজেলা,Keshabpur Upazila,1983,38,22.87693006,89.23253885,353
+69,5,মণিরামপুর উপজেলা,Manirampur Upazila,1983,61,23.01036814,89.22057367,353
+70,5,শার্শা উপজেলা,Sharsha Upazila,1983,90,23.05543171,88.94846631,353
+71,6,বিয়ানীবাজার উপজেলা,Beanibazar Upazila,1983,17,24.85046603,92.15429145,353
+72,6,বিশ্বনাথ উপজেলা,Bishwanath Upazila,1983,20,24.84488937,91.72999373,353
+73,6,গোলাপগঞ্জ উপজেলা,Golapganj Upazila,1983,38,24.80848844,92.01910804,353
+74,6,গোয়াইনঘাট উপজেলা,Gowainghat Upazila,1983,41,25.07183065,91.96944885,353
+75,6,জৈন্তাপুর উপজেলা,Jaintiapur Upazila,1983,53,25.081278,92.11106658,353
+76,6,কানাইঘাট উপজেলা,Kanaighat Upazila,1983,59,24.9900426,92.2280437,353
+77,6,সিলেট সদর উপজেলা,Sylhet Sadar Upazila,1983,62,24.94537906,91.84472756,353
+78,6,জকিগঞ্জ উপজেলা,Zakiganj Upazila,1983,94,24.91633681,92.37710341,353
+79,7,ভাঙ্গা উপজেলা,Bhanga Upazila,1983,10,23.39356849,90.00760694,353
+80,7,বোয়ালমারী উপজেলা,Boalmari Upazila,1983,18,23.39732627,89.68633586,353
+81,7,চরভদ্রাসন উপজেলা,Charbhadrasan Upazila,1983,21,23.57465326,89.9664884,353
+82,7,ফরিদপুর সদর উপজেলা,Faridpur Sadar Upazila,1983,47,23.61172837,89.81390925,353
+83,7,মধুখালী উপজেলা,Madhukhali Upazila,1983,56,23.54199876,89.60872906,353
+84,8,বিরামপুর উপজেলা,Birampur Upazila,1983,10,25.37908141,88.96429811,353
+85,8,বীরগঞ্জ উপজেলা,Birganj Upazila,1983,12,25.92692003,88.62890417,353
+86,8,খানসামা উপজেলা,Khansama Upazila,1983,60,25.87509647,88.75341552,353
+87,8,নবাবগঞ্জ উপজেলা,Nawabganj Upazila,1983,69,25.3970143,89.10339339,353
+88,8,পার্বতীপুর উপজেলা,Parbatipur Upazila,1983,77,25.6029037,88.92884461,353
+89,9,ভালুকা উপজেলা,Bhaluka Upazila,1983,13,24.39097334,90.3765844,353
+90,9,ধোবাউড়া উপজেলা,Dhobaura Upazila,1983,16,25.09835187,90.51812341,353
+91,9,ফুলবাড়ীয়া উপজেলা,Fulbaria Upazila,1983,20,24.61668682,90.24691743,353
+92,9,গফরগাঁও উপজেলা,Gafargaon Upazila,1983,22,24.46023414,90.52110888,353
+93,9,হালুয়াঘাট উপজেলা,Haluaghat Upazila,1983,24,25.08334417,90.34715711,353
+94,9,ঈশ্বরগঞ্জ উপজেলা,Iswarganj Upazila,1983,31,24.64226098,90.60280922,353
+95,9,মুক্তাগাছা উপজেলা,Muktagacha Upazila,1983,65,24.74365315,90.2053341,353
+96,9,নান্দাইল উপজেলা,Nandail Upazila,1983,72,24.54216965,90.67874638,353
+97,9,ফুলপুর উপজেলা,Phulpur Upazila,1983,81,24.94829309,90.35564066,353
+98,9,ত্রিশাল উপজেলা,Trishal Upazila,1983,94,24.57703863,90.41906416,353
+99,10,বরুড়া উপজেলা,Barura Upazila,1983,09,23.35220339,91.04193189,353
+100,10,ব্রাহ্মণপাড়া উপজেলা,Brahmanpara Upazila,1983,15,23.64253267,91.09937595,353
+101,10,বুড়িচং উপজেলা,Burichang Upazila,1983,18,23.52550263,91.11452373,353
+102,10,চান্দিনা উপজেলা,Chandina Upazila,1983,27,23.44680678,90.94438055,353
+103,10,চৌদ্দগ্রাম উপজেলা,Chauddagram Upazila,1983,31,23.2220914,91.28072232,353
+104,10,দাউদকান্দি উপজেলা,Daudkandi Upazila,1983,36,23.49699676,90.77616216,353
+105,10,দেবিদ্বার উপজেলা,Debidwar Upazila,1983,40,23.56942068,90.9977847,353
+106,10,লাকসাম উপজেলা,Laksam Upazila,1983,72,23.22389027,91.10925365,353
+107,10,মুরাদনগর উপজেলা,Muradnagar Upazila,1983,81,23.62409456,90.90355344,353
+108,10,নাঙ্গলকোট উপজেলা,Nangalkot Upazila,1983,87,23.14044026,91.21714236,353
+109,11,আগৈলঝাড়া উপজেলা,Agailjhara Upazila,1983,02,22.97194112,90.14860202,353
+110,11,বাবুগঞ্জ উপজেলা,Babuganj Upazila,1983,03,22.81712581,90.31422042,353
+111,11,বাকেরগঞ্জ উপজেলা,Bakerganj Upazila,1983,07,22.55272274,90.38576846,353
+112,11,বানারীপাড়া উপজেলা,Banaripara Upazila,1983,10,22.8086103,90.14944453,353
+113,11,হিজলা উপজেলা,Hizla Upazila,1983,36,22.95489378,90.53166376,353
+114,11,বরিশাল সদর উপজেলা,Barishal Sadar Upazila,1983,51,22.71720507,90.40233294,353
+115,11,মেহেন্দিগঞ্জ উপজেলা,Mehendiganj Upazila,1983,62,22.81795244,90.51077208,353
+116,11,মুলাদী উপজেলা,Muladi Upazila,1983,69,22.9621245,90.38168683,353
+117,11,উজিরপুর উপজেলা,Wazirpur Upazila,1983,94,22.85552975,90.1975447,353
+118,12,বেগমগঞ্জ উপজেলা,Begumganj Upazila,1983,07,22.92726789,91.05137938,353
+119,12,চাটখিল উপজেলা,Chatkhil Upazila,1983,10,23.05222254,90.96559745,353
+120,12,কোম্পানীগঞ্জ উপজেলা,Companiganj Upazila,1983,21,22.80167622,91.27862596,353
+121,12,হাতিয়া উপজেলা,Hatia Upazila,1983,36,22.3218759,91.10166732,353
+122,12,সেনবাগ উপজেলা,Senbug Upazila,1983,80,22.99851572,91.21685194,353
+123,13,আদমদিঘি উপজেলা,Adamdighi Upazila,1983,06,24.8048051,89.06226681,353
+124,13,বগুড়া সদর উপজেলা,Bogura Sadar Upazila,1983,20,24.91017964,89.35034018,353
+125,13,ধুনট উপজেলা,Dhunot Upazila,1983,27,24.66698638,89.55032143,353
+126,13,দুপচাচিঁয়া উপজেলা,Dupchanchia Upazila,1983,33,24.88491648,89.13428211,353
+127,13,গাবতলী উপজেলা,Gabtali Upazila,1983,40,24.90124579,89.46324004,353
+128,13,কাহালু উপজেলা,Kahaloo Upazila,1983,54,24.83526992,89.24539003,353
+129,13,নন্দিগ্রাম উপজেলা,Nondigram Upazila,1983,67,24.68544211,89.22255445,353
+130,13,সারিয়াকান্দি উপজেলা,Shariakandi Upazila,1983,81,24.87196327,89.59500294,353
+131,13,শেরপুর উপজেলা,Sherpur Upazila,1983,88,24.62562853,89.42343555,353
+132,13,শিবগঞ্জ উপজেলা,"Shibganj Upazila, Bogura",1983,94,24.99695902,89.26727679,353
+133,14,আটঘরিয়া উপজেলা,Atghoria Upazila,1983,05,24.11041379,89.27137535,353
+134,14,বেড়া উপজেলা,Bera Upazila,1983,16,23.93270248,89.65542044,353
+135,14,ফরিদপুর উপজেলা,Faridpur Upazila,1983,33,24.16005551,89.45269511,353
+136,14,ঈশ্বরদী উপজেলা,Ishurdi Upazila,1983,39,24.09683786,89.10541733,353
+137,14,সুজানগর উপজেলা,Sujanagar Upazila,1983,83,23.89405526,89.51299848,353
+138,15,দাকোপ উপজেলা,Dakop Upazila,1983,17,22.53897871,89.49933239,353
+139,15,ডুমুরিয়া উপজেলা,Dumuria Upazila,1983,30,22.78491217,89.39627077,353
+140,15,কয়রা উপজেলা,Koyra Upazila,1983,53,22.39199075,89.30444086,353
+141,15,পাইকগাছা উপজেলা,Paikgasa Upazila,1983,64,22.59443146,89.33684377,353
+142,15,ফুলতলা উপজেলা,Fultola Upazila,1983,69,22.95696479,89.45496221,353
+143,15,রূপসা উপজেলা,Rupsha Upazila,1983,75,22.81807644,89.62288535,353
+144,15,তেরখাদা উপজেলা,Terokhada Upazila,1983,94,22.91902268,89.66998649,353
+145,16,ভেড়ামারা উপজেলা,Bheramara Upazila,1983,15,24.05596244,88.97948251,353
+146,16,দৌলতপুর উপজেলা,Daulatpur Upazila,1983,39,24.0169601,88.84689749,353
+147,16,কুমারখালী উপজেলা,Kumarkhali Upazila,1983,71,23.85064062,89.21204504,353
+148,16,কুষ্টিয়া সদর উপজেলা,Kushtia Sadar Upazila,1983,79,23.80283876,89.08071122,353
+149,16,মিরপুর উপজেলা,Mirpur Upazila,1983,94,23.89248763,88.9869297,353
+150,17,বাসাইল উপজেলা,Basail Upazila,1983,09,24.23488557,90.03271116,353
+151,17,ভূঞাপুর উপজেলা,Bhuapur Upazila,1983,19,24.47140664,89.82761031,353
+152,17,দেলদুয়ার উপজেলা,Delduar Upazila,1983,23,24.15188922,89.93955703,353
+153,17,ঘাটাইল উপজেলা,Ghatail Upazila,1983,28,24.4669932,90.03060687,353
+154,17,গোপালপুর উপজেলা,Gopalpur Upazila,1983,38,24.57433214,89.91121825,353
+155,17,কালিহাতী উপজেলা,Kalihati Upazila,1983,47,24.36342684,89.96076053,353
+156,17,মধুপুর উপজেলা,Madhupur Upazila,1983,57,24.64789101,90.06331955,353
+157,17,নাগরপুর উপজেলা,Nagarpur Upazila,1983,76,24.04411141,89.87405896,353
+158,17,সখিপুর উপজেলা,Sakhipur Upazila,1983,85,24.35197542,90.16354056,353
+159,18,বাউফল উপজেলা,Bauphal Upazila,1983,38,22.44798375,90.51770162,353
+160,18,দশমিনা উপজেলা,Dashmina Upazila,1983,52,22.27833869,90.53639267,353
+161,18,কলাপাড়া উপজেলা,Kalapara Upazila,1983,66,21.92920185,90.21211533,353
+162,18,মির্জাগঞ্জ উপজেলা,Mirzaganj Upazila,1983,76,22.36415681,90.22100356,353
+163,18,পটুয়াখালী সদর উপজেলা,Patuakhali Sadar Upazila,1983,95,22.33668776,90.31138771,353
+164,18,গলাচিপা উপজেলা,Galachipa Upazila,1983,57,22.17115931,90.44263134,353
+165,19,বকশীগঞ্জ উপজেলা,Bokshiganj Upazila,1983,07,25.21675618,89.85404897,353
+166,19,দেওয়ানগঞ্জ উপজেলা,Dewangonj Upazila,1983,15,25.26851717,89.77347888,353
+167,19,ইসলামপুর উপজেলা,Islampur Upazila,1983,29,25.07973872,89.78478949,353
+168,19,জামালপুর সদর উপজেলা,Jamalpur Sadar Upazila,1983,36,24.83466231,90.01113164,353
+169,19,মাদারগঞ্জ উপজেলা,Madarganj Upazila,1983,58,24.87712222,89.75438571,353
+170,19,মেলান্দহ উপজেলা,Melandah Upazila,1983,61,24.95695621,89.82970464,353
+171,19,সরিষাবাড়ী উপজেলা,Sarishabari Upazila,1983,85,24.72533597,89.84087574,353
+172,20,আলীকদম উপজেলা,Alikadam Upazila,1983,04,21.63009247,92.36645025,353
+173,21,মানিকছড়ি উপজেলা,Manikchari Upazila,1983,67,22.85366978,91.81904243,353
+174,21,লক্ষীছড়ি উপজেলা,Laxmichhari Upazila,1983,61,22.77446238,91.92131397,353
+175,21,মাটিরাঙ্গা উপজেলা,Matiranga Upazila,1983,70,23.15258891,91.84732398,353
+176,21,রামগড় উপজেলা,Ramgarh Upazila,1983,80,22.95279222,91.7700743,353
+177,22,বাঘাইছড়ি উপজেলা,Baghaichari Upazila,1983,07,23.2779508,92.23706622,353
+178,22,বরকল উপজেলা,Barkal Upazila,1983,21,22.82982498,92.36104348,353
+179,22,কাপ্তাই উপজেলা,Kaptai Upazila,1983,36,22.47903823,92.17941454,353
+180,22,জুরাছড়ি উপজেলা,Juraichari Upazila,1983,47,22.61196893,92.42876233,353
+181,22,নানিয়ারচর উপজেলা,Naniarchar Upazila,1983,75,22.83764448,92.07204833,353
+182,22,রাঙ্গামাটি সদর উপজেলা,Rangamati Sadar Upazila,1983,87,22.64735322,92.19503034,353
+183,22,রাজস্থলী উপজেলা,Rajasthali Upazila,1983,78,22.37254331,92.25463695,353
+184,22,বিলাইছড়ি উপজেলা,Belaichari Upazila,1983,29,22.37867272,92.4101625,353
+185,23,গাজীপুর সদর উপজেলা,Gazipur Sadar Upazila,1983,30,24.07700888,90.41939777,353
+186,23,কালিয়াকৈর উপজেলা,Kaliakair Upazila,1983,32,24.08805545,90.25800177,353
+187,23,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,34,23.94615839,90.53937066,353
+188,23,শ্রীপুর উপজেলা,Sreepur Upazila,1983,86,24.18633259,90.46139483,353
+189,24,কাশিয়ানী উপজেলা,Kashiani Upazila,1983,43,23.20398874,89.79618716,353
+190,24,কোটালীপাড়া উপজেলা,Kotalipara Upazila,1983,51,23.01101379,90.01483541,353
+191,25,অষ্টগ্রাম উপজেলা,Austagram Upazila,1983,02,24.3100913,91.14688016,353
+192,25,বাজিতপুর উপজেলা,Bajitpur Upazila,1983,06,24.21880528,90.93127395,353
+193,25,ভৈরব উপজেলা,Bhairab Upazila,1983,11,24.10295074,90.97646708,353
+194,25,হোসেনপুর উপজেলা,Hossainpur Upazila,1983,27,24.44831974,90.66383211,353
+195,25,ইটনা উপজেলা,Itna Upazila,1983,33,24.54730412,91.09251691,353
+196,25,করিমগঞ্জ উপজেলা,Karimgonj Upazila,1983,42,24.4556682,90.88647468,353
+197,25,কটিয়াদী উপজেলা,Katiadi Upazila,1983,45,24.29958574,90.81706673,353
+198,25,মিঠামইন উপজেলা,Mithamoin Upazila,1983,59,24.43936268,91.11869787,353
+199,25,নিকলী উপজেলা,Nikli Upazila,1983,76,24.33697691,90.94458173,353
+200,25,পাকুন্দিয়া উপজেলা,Pakundia Upazila,1983,79,24.31455975,90.7022467,353
+201,25,তাড়াইল উপজেলা,Tarail Upazila,1983,92,24.54738176,90.88413415,353
+202,26,শিবচর উপজেলা,Shibchar Upazila,1983,87,23.36269429,90.17751852,353
+203,27,দৌলতপুর উপজেলা,Daulatpur Upazila,1983,10,23.95336703,89.82757981,353
+204,27,ঘিওর উপজেলা,Gior Upazila,1983,22,23.87835174,89.90489325,353
+205,27,হরিরামপুর উপজেলা,Harirampur Upazila,1983,28,23.74506308,89.94299888,353
+206,27,শিবালয় উপজেলা,Shibaloy Upazila,1983,78,23.83020586,89.83276052,353
+207,27,সিংগাইর উপজেলা,Singiar Upazila,1983,82,23.7792994,90.1649589,353
+208,28,গজারিয়া উপজেলা,Gajaria Upazila,1983,24,23.55383863,90.63100974,353
+209,28,সিরাজদিখান উপজেলা,Sirajdikhan Upazila,1983,74,23.59751994,90.35863355,353
+210,28,শ্রীনগর উপজেলা,Sreenagar Upazila,1983,84,23.53557134,90.27813069,353
+211,28,টংগিবাড়ী উপজেলা,Tongibari Upazila,1983,94,23.48237037,90.45220609,353
+212,29,আড়াইহাজার উপজেলা,Araihazar Upazila,1983,02,23.77025735,90.65857001,353
+213,29,সোনারগাঁ উপজেলা,Sonargaon Upazila,1983,04,23.68183889,90.5962336,353
+214,29,রূপগঞ্জ উপজেলা,Rupganj Upazila,1983,68,23.81538014,90.53715721,353
+215,30,বেলাবো উপজেলা,Belabo Upazila,1983,07,24.10384313,90.84321813,353
+216,30,শিবপুর উপজেলা,Shibpur Upazila,1983,76,24.0260477,90.75406603,353
+217,31,বালিয়াকান্দি উপজেলা,Baliakandi Upazila,1983,07,23.65517261,89.54203866,353
+218,31,রাজবাড়ী সদর উপজেলা,Rajbari Sadar Upazila,1983,76,23.72408699,89.64966639,353
+219,32,ভেদরগঞ্জ উপজেলা,Bhedarganj Upazila,1983,14,23.21998068,90.52016811,353
+220,32,গোসাইরহাট উপজেলা,Gosairhat Upazila,1983,36,23.10012882,90.46947683,353
+221,32,নড়িয়া উপজেলা,Naria Upazila,1983,65,23.28411978,90.40814216,353
+222,33,চিতলমারী উপজেলা,Chitalmari Upazila,1983,14,22.80687519,89.87247199,353
+223,33,ফকিরহাট উপজেলা,Fakirhat Upazila,1983,34,22.75527876,89.68106212,353
+224,33,কচুয়া উপজেলা,Kachua Upazila,1983,38,22.64714374,89.86780507,353
+225,33,মোল্লাহাট উপজেলা,Mollahat Upazila,1983,56,22.89227094,89.77396607,353
+226,33,মোংলা উপজেলা,Mongla Upazila,1983,58,22.46756726,89.64975722,353
+227,33,রামপাল উপজেলা,Rampal Upazila,1983,73,22.59936457,89.64557194,353
+228,33,শরণখোলা উপজেলা,Sarankhola Upazila,1983,77,22.31247534,89.82896152,353
+229,33,বাগেরহাট সদর উপজেলা,Bagerhat Sadar Upazila,1983,08,22.68245987,89.76955398,353
+230,34,দামুড়হুদা উপজেলা,Damurhuda Upazila,1983,31,23.59394317,88.73345016,353
+231,34,জীবননগর উপজেলা,Jibannagar Upazila,1983,55,23.44940955,88.85033352,353
+232,35,হরিণাকুন্ডু উপজেলা,Harinakundu Upazila,1983,14,23.64013082,89.08531659,353
+233,35,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,33,23.37241465,89.15715265,353
+234,35,কোটচাঁদপুর উপজেলা,Kotchandpur Upazila,1983,42,23.44874739,88.99972763,353
+235,35,মহেশপুর উপজেলা,Moheshpur Upazila,1983,71,23.31230269,88.8490757,353
+236,35,শৈলকুপা উপজেলা,Shailkupa Upazila,1983,80,23.66412617,89.24506824,353
+237,36,মাগুরা সদর উপজেলা,Magura Sadar Upazila,1983,57,23.45068115,89.41603851,353
+238,36,মহম্মদপুর উপজেলা,Mohammadpur Upazila,1983,66,23.40632858,89.55600294,353
+239,36,শালিখা উপজেলা,Shalikha Upazila,1983,85,23.35367187,89.35203756,353
+240,36,শ্রীপুর উপজেলা,Sreepur Upazila,1983,95,23.60390005,89.4225736,353
+241,39,আশাশুনি উপজেলা,Assasuni Upazila,1983,04,22.51874518,89.18681171,353
+242,39,দেবহাটা উপজেলা,Debhata Upazila,1983,25,22.59158488,89.0133761,353
+243,39,কলারোয়া উপজেলা,Kalaroa Upazila,1983,43,22.88300586,89.03001269,353
+244,39,কালিগঞ্জ উপজেলা,Kaliganj Upazila,1983,47,22.43583678,89.05237116,353
+245,39,তালা উপজেলা,Tala Upazila,1983,90,22.74598362,89.20261929,353
+246,40,আখাউড়া উপজেলা,Akhaura Upazila,1983,02,23.83461673,91.20677796,353
+247,40,বাঞ্ছারামপুর উপজেলা,Bancharampur Upazila,1983,04,23.78376341,90.81502209,353
+248,40,কসবা উপজেলা,Kasba Upazila,1983,63,23.75271785,91.14121615,353
+249,40,নবীনগর উপজেলা,Nabinagar Upazila,1983,85,23.86016264,90.97741585,353
+250,40,নাসিরনগর উপজেলা,Nasirnagar Upazila,1983,90,24.18271521,91.18487464,353
+251,41,হাজীগঞ্জ উপজেলা,Hajiganj Upazila,1983,49,23.26067611,90.83402152,353
+252,41,কচুয়া উপজেলা,Kachua Upazila,1983,58,23.36361107,90.87932424,353
+253,41,শাহরাস্তি উপজেলা,Shahrasti Upazila,1983,95,23.20307293,90.96360719,353
+254,42,চকরিয়া উপজেলা,Chakaria Upazila,1983,16,21.75369748,92.07633497,353
+255,42,কক্সবাজার সদর উপজেলা,Coxsbazar Sadar Upazila,1983,24,21.47314178,92.02687286,353
+256,42,কুতুবদিয়া উপজেলা,Kutubdia Upazila,1983,45,21.8456695,91.86166528,353
+257,42,মহেশখালী উপজেলা,Moheshkhali Upazila,1983,49,21.62583179,91.92471087,353
+258,42,রামু উপজেলা,Ramu Upazila,1983,66,21.4409909,92.10601705,353
+259,42,টেকনাফ উপজেলা,Teknaf Upazila,1983,90,20.9292164,92.252791,353
+260,42,উখিয়া উপজেলা,Ukhiya Upazila,1983,94,21.23892114,92.12724453,353
+261,43,ছাগলনাইয়া উপজেলা,Chhagalnaiya Upazila,1983,14,23.00466677,91.50670478,353
+262,43,দাগনভূঞা উপজেলা,Daganbhuiyan Upazila,1983,25,22.97418715,91.30008484,353
+263,43,পরশুরাম উপজেলা,Parshuram Upazila,1983,51,23.20790095,91.42463715,353
+264,43,সোনাগাজী উপজেলা,Sonagazi Upazila,1983,94,22.88992707,91.39695289,353
+265,44,রায়পুর উপজেলা,Raipur Upazila,1983,58,23.02119911,90.74141371,353
+266,44,রামগঞ্জ উপজেলা,Ramganj Upazila,1983,65,23.09527185,90.87795048,353
+267,44,রামগতি উপজেলা,Ramgati Upazila,1983,73,22.63817218,90.94770995,353
+268,45,আক্কেলপুর উপজেলা,Akkelpur Upazila,1983,13,24.9192485,89.04403087,353
+269,45,ক্ষেতলাল উপজেলা,Khetlal Upazila,1983,61,25.02141439,89.12370794,353
+270,46,আত্রাই উপজেলা,Atrai Upazila,1983,03,24.62298454,88.99058295,353
+271,46,ধামইরহাট উপজেলা,Dhamoirhat Upazila,1983,28,25.129339,88.81114627,353
+272,46,মহাদেবপুর উপজেলা,Mohadevpur Upazila,1983,50,24.92453377,88.76568547,353
+273,46,নিয়ামতপুর উপজেলা,Niamatpur Upazila,1983,69,24.82814247,88.55493487,353
+274,46,পত্নীতলা উপজেলা,Patnitala Upazila,1983,75,25.07940165,88.71144958,353
+275,46,রাণীনগর উপজেলা,Raninagar Upazila,1983,85,24.71150608,89.03084615,353
+276,46,বদলগাছী উপজেলা,Badalgachi Upazila,1983,,24.967,88.9,354
+277,47,বড়াইগ্রাম উপজেলা,Baraigram Upazila,1983,15,24.2707447,89.15673603,353
+278,47,লালপুর উপজেলা,Lalpur Upazila,1983,44,24.20696107,88.97642358,353
+279,47,সিংড়া উপজেলা,Singra Upazila,1983,91,24.52290502,89.1745939,353
+280,48,গোমস্তাপুর উপজেলা,Gomostapur Upazila,1983,37,24.84163297,88.32674021,353
+281,49,বেলকুচি উপজেলা,Belkuchi Upazila,1983,11,24.30124936,89.69519154,353
+282,49,তাড়াশ উপজেলা,Tarash Upazila,1983,89,24.44977844,89.37160413,353
+283,49,উল্লাপাড়া উপজেলা,Ullapara Upazila,1983,94,24.32588036,89.52326277,353
+284,50,আজমিরীগঞ্জ উপজেলা,Ajmiriganj Upazila,1983,02,24.5467,91.25,354
+285,50,চুনারুঘাট উপজেলা,Chunarughat Upazila,1983,26,24.19659898,91.52536579,353
+286,50,লাখাই উপজেলা,Lakhai Upazila,1983,68,24.30073868,91.26790468,353
+287,50,মাধবপুর উপজেলা,Madhabpur Upazila,1983,71,24.10315752,91.34232887,353
+288,50,নবীগঞ্জ উপজেলা,Nabiganj Upazila,1983,77,24.578252,91.56288868,353
+289,51,বড়লেখা উপজেলা,Barlekha Upazila,1983,14,24.72288702,92.18344748,353
+290,51,কমলগঞ্জ উপজেলা,Kamolganj Upazila,1983,56,24.35052906,91.86057926,353
+291,52,বিশ্বম্ভরপুর উপজেলা,Bishwambarpur Upazila,1983,18,25.114681,91.31137135,353
+292,52,ধর্মপাশা উপজেলা,Dharmapasha Upazila,1983,32,24.94532392,91.0479718,353
+293,52,জগন্নাথপুর উপজেলা,Jagannathpur Upazila,1983,47,24.75507491,91.57257518,353
+294,52,শাল্লা উপজেলা,Shalla Upazila,1983,86,24.67860131,91.26198496,353
+295,52,তাহিরপুর উপজেলা,Tahirpur Upazila,1983,92,25.13523674,91.17960569,353
+296,53,পলাশবাড়ী উপজেলা,Palashbari Upazila,1983,67,25.26461309,89.38480152,353
+297,53,সাঘাটা উপজেলা,Saghata Upazila,1983,88,25.12455267,89.55439113,353
+298,54,ভূরুঙ্গামারী উপজেলা,Bhurungamari Upazila,1983,06,26.10936419,89.70882928,353
+299,54,চর রাজিবপুর উপজেলা,Charrajibpur Upazila,1983,08,25.44358107,89.77930667,353
+300,54,চিলমারী উপজেলা,Chilmari Upazila,1983,09,25.57953814,89.68952757,353
+301,54,ফুলবাড়ী উপজেলা,Phulbari Upazila,1983,18,25.95249754,89.5762375,353
+302,54,রাজারহাট উপজেলা,Rajarhat Upazila,1983,77,25.78593586,89.5400679,353
+303,54,রৌমারী উপজেলা,Rowmari Upazila,1983,79,25.5821975,89.83066779,353
+304,55,আদিতমারী উপজেলা,Aditmari Upazila,1983,02,25.94727642,89.37070297,353
+305,55,হাতীবান্ধা উপজেলা,Hatibandha Upazila,1983,33,26.11480371,89.14362993,353
+306,55,কালীগঞ্জ উপজেলা,Kaliganj Upazila,1983,39,25.99224481,89.23803297,353
+307,56,জলঢাকা উপজেলা,Jaldhaka Upazila,1983,36,26.02995636,88.98162158,353
+308,56,কিশোরগঞ্জ উপজেলা,Kishorganj Upazila,1983,45,25.90117215,89.03033461,353
+309,56,ডিমলা উপজেলা,Dimla Upazila,1983,12,26.17111036,88.9657325,353
+310,57,আটোয়ারী উপজেলা,Atwari Upazila,1983,04,26.27472439,88.42922538,353
+311,57,দেবীগঞ্জ উপজেলা,Debiganj Upazila,1983,34,26.12736772,88.71034882,353
+312,57,তেঁতুলিয়া উপজেলা,Tetulia Upazila,1983,90,26.51003555,88.43440633,353
+313,58,বালিয়াডাঙ্গী উপজেলা,Baliadangi Upazila,1983,08,26.10598379,88.26847359,353
+314,58,হরিপুর উপজেলা,Haripur Upazila,1983,51,25.86506146,88.15669774,353
+315,58,পীরগঞ্জ উপজেলা,Pirganj Upazila,1983,82,25.84240563,88.36693871,353
+316,58,রাণীশংকৈল উপজেলা,Ranisankail Upazila,1983,86,25.92658527,88.2560976,353
+317,59,আটপাড়া উপজেলা,Atpara Upazila,1983,04,24.79354704,90.86784491,353
+318,59,বারহাট্টা উপজেলা,Barhatta Upazila,1983,09,24.92058878,90.88359978,353
+319,59,খালিয়াজুরী উপজেলা,Khaliajuri Upazila,1983,38,24.70274233,91.13534845,353
+320,59,কলমাকান্দা উপজেলা,Kalmakanda Upazila,1983,40,25.07822742,90.85477045,353
+321,59,কেন্দুয়া উপজেলা,Kendua Upazila,1983,47,24.68162922,90.79156832,353
+322,59,মদন উপজেলা,Madan Upazila,1983,56,24.67245663,90.95287168,353
+323,59,নেত্রকোণা সদর উপজেলা,Netrokona Sadar Upazila,1983,74,24.87988953,90.73752156,353
+324,59,পূর্বধলা উপজেলা,Purbadhala Upazila,1983,83,24.92776842,90.60421598,353
+325,60,ঝিনাইগাতী উপজেলা,Jhenaigati Upazila,1983,37,25.16708175,90.05691747,353
+326,60,নকলা উপজেলা,Nokla Upazila,1983,67,24.95337347,90.1858702,353
+327,60,নালিতাবাড়ী উপজেলা,Nalitabari Upazila,1983,70,25.11522367,90.18860997,353
+328,61,বামনা উপজেলা,Bamna Upazila,1983,19,22.27928507,90.05947735,353
+329,61,বেতাগী উপজেলা,Betagi Upazila,1983,47,22.35404352,90.15188083,353
+330,61,পাথরঘাটা উপজেলা,Pathorghata Upazila,1983,85,22.11568092,89.97365008,353
+331,62,বোরহানউদ্দিন উপজেলা,Borhanuddin Upazila,1983,21,22.47550313,90.71676522,353
+332,62,দৌলতখান উপজেলা,Doulatkhan Upazila,1983,29,22.63460664,90.720238,353
+333,62,লালমোহন উপজেলা,Lalmohan Upazila,1983,54,22.3148662,90.76036552,353
+334,62,মনপুরা উপজেলা,Monpura Upazila,1983,65,22.22836599,90.95889755,353
+335,62,তজুমদ্দিন উপজেলা,Tazumuddin Upazila,1983,91,22.41718202,90.83503878,353
+336,63,নলছিটি উপজেলা,Nalchity Upazila,1983,73,22.59758817,90.26926805,353
+337,63,রাজাপুর উপজেলা,Rajapur Upazila,1983,84,22.55923694,90.13577871,353
+338,64,ভান্ডারিয়া উপজেলা,Bhandaria Upazila,1983,14,22.46194634,90.03898657,353
+339,64,কাউখালী উপজেলা,Kawkhali Upazila,1983,47,22.61598187,90.06200892,353
+340,64,নাজিরপুর উপজেলা,Nazirpur Upazila,1983,76,22.76273276,89.97633806,353
+341,64,পিরোজপুর সদর উপজেলা,Pirojpur Sadar Upazila,1983,80,22.61773328,89.9768305,353
+342,64,নেছারাবাদ উপজেলা,Nesarabad Upazila,1983,87,22.72007022,90.0875969,353
+343,1,রাউজান উপজেলা,Raozan Upazila,1984,74,22.50744349,91.91283974,353
+344,1,সন্দ্বীপ উপজেলা,Sandwip Upazila,1984,78,22.52223521,91.46919626,353
+345,2,রংপুর সদর উপজেলা,Rangpur Sadar Upazila,1984,49,25.74534688,89.15384412,353
+346,2,মিঠাপুকুর উপজেলা,Mithapukur Upazila,1984,58,25.57562676,89.2664501,353
+347,2,তারাগঞ্জ উপজেলা,Taragonj Upazila,1984,92,25.78732204,89.03382333,353
+348,2,গংগাচড়া উপজেলা,Gangachara Upazila,1984,27,25.8660368,89.21716408,353
+349,4,বাগমারা উপজেলা,Bagmara Upazila,1984,12,24.59845915,88.79888381,353
+350,4,দুর্গাপুর উপজেলা,Durgapur Upazila,1984,31,24.46765019,88.76164298,353
+351,4,গোদাগাড়ী উপজেলা,Godagari Upazila,1984,34,24.47452341,88.42360863,353
+352,4,পুঠিয়া উপজেলা,Puthia Upazila,1984,82,24.42221244,88.82821072,353
+353,5,অভয়নগর উপজেলা,Abhaynagar Upazila,1984,04,23.02299728,89.41455672,353
+354,5,যশোর সদর উপজেলা,Jessore Sadar Upazila,1984,47,23.19107332,89.21638066,353
+355,7,আলফাডাঙ্গা উপজেলা,Alfadanga Upazila,1984,03,23.30144235,89.66702438,353
+356,7,নগরকান্দা উপজেলা,Nagarkanda Upazila,1984,62,23.4271615,89.89928666,353
+357,7,সদরপুর উপজেলা,Sadarpur Upazila,1984,84,23.49710932,90.0348952,353
+358,8,বিরল উপজেলা,Birol Upazila,1984,17,25.65117675,88.54982118,353
+359,8,বোচাগঞ্জ উপজেলা,Bochaganj Upazila,1984,21,25.78323922,88.45830892,353
+360,8,চিরিরবন্দর উপজেলা,Chirirbandar Upazila,1984,30,25.65024494,88.78473969,353
+361,8,ফুলবাড়ী উপজেলা,Fulbari Upazila,1984,38,25.47093604,88.89603802,353
+362,8,ঘোড়াঘাট উপজেলা,Ghoraghat Upazila,1984,43,25.29048424,89.20983099,353
+363,8,হাকিমপুর উপজেলা,Hakimpur Upazila,1984,47,25.30037718,89.05489909,353
+364,8,কাহারোল উপজেলা,Kaharol Upazila,1984,56,25.80310758,88.59109971,353
+365,9,ময়মনসিংহ সদর উপজেলা,Mymensingh Sadar Upazila,1984,52,24.79013789,90.33275287,353
+366,10,হোমনা উপজেলা,Homna Upazila,1984,54,23.68273131,90.82283226,353
+367,12,নোয়াখালী সদর,Noakhali Sadar Upazila,1984,87,22.83498107,91.06663155,353
+368,13,সোনাতলা উপজেলা,Sonatala Upazila,1984,95,24.99645473,89.50785603,353
+369,14,পাবনা সদর উপজেলা,Pabna Sadar Upazila,1984,55,24.01342823,89.27236293,353
+370,15,বটিয়াঘাটা উপজেলা,Botiaghata Upazila,1984,12,22.71448861,89.5175211,353
+371,17,টাঙ্গাইল সদর উপজেলা,Tangail Sadar Upazila,1984,95,24.25880135,89.87335332,353
+372,20,বান্দরবান সদর উপজেলা,Bandarban Sadar Upazila,1984,14,22.18396326,92.21394873,353
+373,21,দীঘিনালা উপজেলা,Dighinala Upazila,1984,43,23.26869456,92.07366613,353
+374,21,খাগড়াছড়ি সদর উপজেলা,Khagrachhari Sadar Upazila,1984,49,23.13651497,91.98103891,353
+375,21,পানছড়ি উপজেলা,Panchari Upazila,1984,77,23.3298247,91.91019331,353
+376,24,গোপালগঞ্জ সদর উপজেলা,Gopalganj Sadar Upazila,1984,32,23.06155051,89.84454447,353
+377,25,কিশোরগঞ্জ সদর উপজেলা,Kishoreganj Sadar Upazila,1984,49,24.4204696,90.78291395,353
+378,25,কুলিয়ারচর উপজেলা,Kuliarchar Upazila,1984,54,24.15326092,90.89344733,353
+379,26,কালকিনি উপজেলা,Kalkini Upazila,1984,40,23.06919182,90.2857883,353
+380,26,মাদারীপুর সদর উপজেলা,Madaripur Sadar Upazila,1984,54,23.18892823,90.16386865,353
+381,26,রাজৈর উপজেলা,Rajoir Upazila,1984,80,23.21425345,90.0449247,353
+382,27,মানিকগঞ্জ সদর উপজেলা,Manikganj Sadar Upazila,1984,46,23.83970122,90.02943577,353
+383,27,সাটুরিয়া উপজেলা,Saturia Upazila,1984,70,23.95560459,90.01439235,353
+384,28,মুন্সীগঞ্জ সদর উপজেলা,Munshiganj Sadar Upazila,1984,56,23.50033876,90.51710214,353
+385,29,নারায়নগঞ্জ সদর উপজেলা,Narayanganj Sadar Upazila,1984,58,23.61952166,90.4756328,353
+386,30,নরসিংদী সদর,Narsingdi Sadar Upazila,1984,60,23.87071199,90.68616007,353
+387,31,গোয়ালন্দ উপজেলা,Goalanda Upazila,1984,29,23.73281295,89.76337519,353
+388,31,পাংশা উপজেলা,Pangsa Upazila,1984,73,23.77417835,89.37572124,353
+389,32,শরিয়তপুর সদর উপজেলা,Shariatpur Sadar Upazila,1984,69,23.22970764,90.30989203,353
+390,32,জাজিরা উপজেলা,Zajira Upazila,1984,94,23.36282571,90.29752522,353
+391,34,চুয়াডাঙ্গা সদর উপজেলা,Chuadanga Sadar Upazila,1984,23,23.58377141,88.89091667,353
+392,35,ঝিনাইদহ সদর উপজেলা,Jhenaidah Sadar Upazila,1984,19,23.51729389,89.15812974,353
+393,37,গাংনী উপজেলা,Gangni Upazila,1984,47,23.8522312,88.77943876,353
+394,37,মেহেরপুর সদর উপজেলা,Meherpur Sadar Upazila,1984,87,23.76782049,88.6592682,353
+395,38,কালিয়া উপজেলা,Kalia Upazila,1984,28,23.03141479,89.64803912,353
+396,38,লোহাগড়া উপজেলা,Lohagara Upazila,1984,52,23.21461425,89.62340804,353
+397,38,নড়াইল সদর উপজেলা,Narail Sadar Upazila,1984,76,23.16937509,89.49899179,353
+398,39,সাতক্ষীরা সদর উপজেলা,Satkhira Sadar Upazila,1984,82,22.72735572,89.04744837,353
+399,40,ব্রাহ্মণবাড়িয়া সদর উপজেলা,Brahmanbaria Sadar Upazila,1984,13,23.96322498,91.11546804,353
+400,41,চাঁদপুর সদর উপজেলা,Chandpur Sadar Upazila,1984,22,23.22830774,90.67944302,353
+401,41,হাইমচর উপজেলা,Haimchar Upazila,1984,47,23.0781344,90.60778033,353
+402,43,ফেনী সদর উপজেলা,Feni Sadar Upazila,1984,29,22.99544309,91.40675421,353
+403,44,লক্ষ্মীপুর সদর উপজেলা,Lakshmipur Sadar Upazila,1984,43,22.94021872,90.8400282,353
+404,45,জয়পুরহাট সদর উপজেলা,Joypurhat Sadar Upazila,1984,47,25.10984942,89.0072244,353
+405,45,কালাই উপজেলা,Kalai Upazila,1984,58,25.07883472,89.20317563,353
+406,46,নওগাঁ সদর উপজেলা,Naogaon Sadar Upazila,1984,60,24.83265094,88.90233869,353
+407,46,পোরশা উপজেলা,Porsha Upazila,1984,79,24.99661779,88.53688092,353
+408,47,বাগাতিপাড়া উপজেলা,Bagatipara Upazila,1984,09,24.31708741,88.93953075,353
+409,47,গুরুদাসপুর উপজেলা,Gurudaspur Upazila,1984,41,24.37077059,89.1909725,353
+410,47,নাটোর সদর উপজেলা,Natore Sadar Upazila,1984,63,24.40057819,88.99228786,353
+411,48,ভোলাহাট উপজেলা,Bholahat Upazila,1984,18,24.91073089,88.22250396,353
+412,48,নাচোল উপজেলা,Nachol Upazila,1984,56,24.73019497,88.4006867,353
+413,48,চাঁপাইনবাবগঞ্জ সদর উপজেলা,Chapainawabganj Sadar Upazila,1984,66,24.58419509,88.25431594,353
+414,49,চৌহালি উপজেলা,Chauhali Upazila,1984,27,24.14719975,89.75823271,353
+415,49,কামারখন্দ উপজেলা,Kamarkhand Upazila,1984,44,24.37988531,89.64155051,353
+416,49,কাজীপুর উপজেলা,Kazipur Upazila,1984,50,24.66426377,89.66958013,353
+417,49,রায়গঞ্জ উপজেলা,Raigonj Upazila,1984,61,24.49257937,89.5237184,353
+418,49,সিরাজগঞ্জ সদর,Sirajganj Sadar Upazila,1984,78,24.48463251,89.67203851,353
+419,50,বাহুবল উপজেলা,Bahubal Upazila,1984,05,24.34553278,91.5306419,353
+420,50,হবিগঞ্জ সদর উপজেলা,Habiganj Sadar Upazila,1984,44,24.33317233,91.41731833,353
+421,51,মৌলভীবাজার সদর উপজেলা,Moulvibazar Sadar Upazila,1984,74,24.50712757,91.71678489,353
+422,51,রাজনগর উপজেলা,Rajnagar Upazila,1984,80,24.55405192,91.86262197,353
+423,52,জামালগঞ্জ উপজেলা,Jamalganj Upazila,1984,50,24.97280302,91.22005964,353
+424,52,সুনামগঞ্জ সদর উপজেলা,Sunamganj Sadar Upazila,1984,89,25.05833591,91.4020264,353
+425,53,ফুলছড়ি উপজেলা,Phulchari Upazila,1984,21,25.2468668,89.63753338,353
+426,53,গাইবান্ধা সদর উপজেলা,Gaibandha Sadar Upazila,1984,24,25.33605314,89.54195531,353
+427,53,গোবিন্দগঞ্জ উপজেলা,Gobindaganj Upazila,1984,30,25.15750663,89.36155037,353
+428,53,সাদুল্লাপুর উপজেলা,Sadullapur Upazila,1984,82,25.37635328,89.41308786,353
+429,53,সুন্দরগঞ্জ উপজেলা,Sundarganj Upazila,1984,91,25.50924147,89.55789089,353
+430,54,কুড়িগ্রাম সদর উপজেলা,Kurigram Sadar Upazila,1984,52,25.82756024,89.66349826,353
+431,54,নাগেশ্বরী উপজেলা,Nageshwari Upazila,1984,61,25.96258003,89.72079804,353
+432,54,উলিপুর উপজেলা,Ulipur Upazila,1984,94,25.67940695,89.63110687,353
+433,55,লালমনিরহাট সদর উপজেলা,Lalmonirhat Sadar Upazila,1984,55,25.87549264,89.46465152,353
+434,55,পাটগ্রাম উপজেলা,Patgram Upazila,1984,70,26.35097139,89.02824045,353
+435,56,ডোমার উপজেলা,Domar Upazila,1984,15,26.14544916,88.82549695,353
+436,56,নীলফামারী সদর উপজেলা,Nilphamari Sadar Upazila,1984,64,25.93346144,88.85705938,353
+437,57,পঞ্চগড় সদর,Panchagarh Sadar Upazila,1984,73,26.36870727,88.58748864,353
+438,58,ঠাকুরগাঁও সদর উপজেলা,Thakurgaon Sadar Upazila,1984,94,26.02484943,88.43571405,353
+439,60,শেরপুর সদর উপজেলা,Sherpur Sadar Upazila,1984,88,25.00632454,90.02741346,353
+440,61,বরগুনা সদর উপজেলা,Barguna Sadar Upazila,1984,28,22.13113025,90.10243916,353
+441,62,ভোলা সদর উপজেলা,Bhola Sadar Upazila,1984,18,22.68964261,90.62821649,353
+442,63,ঝালকাঠি সদর উপজেলা,Jhalakathi Sadar Upazila,1984,40,22.68166775,90.19430058,353
+443,3,ধামরাই উপজেলা,Dhamrai Upazila,1985,14,23.9455678,90.13580877,353
+444,20,লামা উপজেলা,Lama Upazila,1985,51,21.80885393,92.194417,353
+445,20,নাইক্ষ্যংছড়ি উপজেলা,Naikhongchhari Upazila,1985,73,21.43824124,92.21457303,353
+446,20,রোয়াংছড়ি উপজেলা,Rowangchhari Upazila,1985,89,22.19249238,92.33685562,353
+447,20,রুমা উপজেলা,Ruma Upazila,1985,91,22.00985566,92.43051402,353
+448,20,থানচি উপজেলা,Thanchi Upazila,1985,95,21.74669905,92.49069799,353
+449,33,মোরেলগঞ্জ উপজেলা,Morrelganj Upazila,1985,60,22.49480131,89.84409325,353
+450,46,সাপাহার উপজেলা,Sapahar Upazila,1985,86,25.11362692,88.53706734,353
+451,52,দোয়ারাবাজার উপজেলা,Dowarabazar Upazila,1985,33,25.07213856,91.56402023,353
+452,14,সাঁথিয়া উপজেলা,Santhia Upazila,1986,72,24.03907373,89.51422391,353
+453,63,কাঠালিয়া উপজেলা,Kathalia Upazila,1986,43,22.4219993,90.10831839,353
+454,15,দিঘলিয়া উপজেলা,Digholia Upazila,1987,40,22.92373612,89.54946431,353
+455,46,মান্দা উপজেলা,Manda Upazila,1987,47,24.74217765,88.71012251,353
+456,51,কুলাউড়া উপজেলা,Kulaura Upazila,1992,65,24.48969732,92.00052105,353
+457,29,বন্দর উপজেলা,Bandar Upazila,1993,06,23.85444327,90.57375337,353
+458,24,টুঙ্গিপাড়া উপজেলা,Tungipara Upazila,1995,91,22.91354445,89.91333479,353
+459,10,মেঘনা উপজেলা,Meghna Upazila,1998,75,23.62352515,90.69794478,353
+460,18,দুমকী উপজেলা,Dumki Upazila,2000,55,22.4564274,90.36814753,353
+461,37,মুজিবনগর উপজেলা,Mujibnagar Upazila,2000,60,23.66594975,88.62168658,353
+462,40,আশুগঞ্জ উপজেলা,Ashuganj Upazila,2000,33,24.01433054,91.02155478,353
+463,41,"উপজেলা মতলব দক্ষিণ,চাঁদপুর",Matlab South Upazila,2000,76,23.35970582,90.76374963,353
+464,41,মতলব উত্তর,Matlab North Upazila,2000,79,23.41211099,90.65942484,353
+465,42,পেকুয়া উপজেলা,Pekua Upazila,2002,56,21.82968689,91.95496267,353
+466,43,ফুলগাজী উপজেলা,Fulgazi Upazila,2002,41,23.11837049,91.4361952,353
+467,64,জিয়ানগর উপজেলা,Zianagar Upazila,2002,90,22.47603863,89.94575596,353
+468,13,শাজাহানপুর উপজেলা,Shajahanpur Upazila,2003,85,24.75317232,89.36901913,353
+469,10,তিতাস উপজেলা,Titas Upazila,2004,94,23.59871018,90.79830789,353
+470,6,দক্ষিণ সুরমা উপজেলা,Dakshin Surma Upazila,2005,31,24.82212625,91.85702114,353
+471,10,আদর্শ সদর উপজেলা,"Adarsha Sadar Upazila , Cumilla",2005,67,23.467,91.183,354
+472,10,সদর দক্ষিণ উপজেলা,Sadar South Upazila,2005,33,23.39459363,91.22521655,353
+473,10,মনোহরগঞ্জ উপজেলা,Monohargonj Upazila,2005,74,23.14156195,91.06286083,353
+474,12,সোনাইমুড়ী উপজেলা,Sonaimuri Upazila,2005,83,23.02456996,91.06090751,353
+475,12,সুবর্ণচর উপজেলা,Subarnachar Upazila,2005,85,22.63195601,91.12760302,353
+476,51,জুড়ী উপজেলা,Juri Upazila,2005,35,24.54866855,92.14449086,353
+477,7,সালথা উপজেলা,Saltha Upazila,2006,90,23.42752522,89.80146774,353
+478,12,কবিরহাট উপজেলা,Kabirhat Upazila,2006,47,22.82234947,91.19699983,353
+479,17,ধনবাড়ী উপজেলা,Dhanbari Upazila,2006,25,24.69218683,89.94004161,353
+480,44,কমলনগর উপজেলা,Kamalnagar Upazila,2006,33,22.76595406,90.86040415,353
+481,52,শান্তিগঞ্জ উপজেলা,Shantiganj Upazila,2006,87,24.90211178,91.4085406,353
+482,31,কালুখালী উপজেলা,Kalukhali Upazila,2009,47,23.74126151,89.4740144,353
+483,40,বিজয়নগর উপজেলা,Bijoynagar Upazila,2010,07,23.99337728,91.22714386,353
+484,18,রাঙ্গাবালী উপজেলা,Rangabali Upazila,2011,97,21.95615147,90.4166163,353
+485,9,তারাকান্দা উপজেলা,Tarakanda Upazila,2012,88,24.86876956,90.46653915,353
+486,61,তালতলী উপজেলা,Taltali Upazila,2012,90,21.97697875,90.103949,353
+487,47,নলডাঙ্গা উপজেলা,Naldanga Upazila,2013,55,24.50081583,88.9683194,353
+488,6,ওসমানী নগর উপজেলা,Osmani Nagar Upazila,2014,95,24.7151,91.7456,354
+489,1,কর্ণফুলী উপজেলা,Karnafuli Upazila,2016,39,22.29273349,91.84639653,353
+490,10,লালমাই উপজেলা,Lalmai Upazila,2017,73,23.29628383,91.16022222,353
+491,50,শায়েস্তাগঞ্জ উপজেলা,Shayestaganj Upazila,2017,87,24.2733,91.4464,354
+492,21,গুইমারা উপজেলা,Guimara Upazila,2020,47,22.95801481,91.91450537,353
+493,26,ডাসার উপজেলা,Dasar Upazila,2021,18,23.09038838,90.16334544,353
+494,42,ঈদগাঁও উপজেলা,Eidgaon Upazila,2021,32,21.55954686,92.05408144,353
+495,52,মধ্যনগর উপজেলা,Madhyanagar Upazila,2021,63,24.9,91.0167,354
+496,1,ফটিকছড়ি উত্তর উপজেলা,Fatikchhari Uttar Upazila,2026,34,22.7483,91.7383,354
+497,9,দক্ষিণ গফরগাঁও উপজেলা,South Gafargaon Upazila,2026,15,24.35808442,90.575902,353
+498,10,বাঙ্গরা উপজেলা,Bangara Upazila,2026,06,23.7228,90.9512,354
+499,13,মোকামতলা উপজেলা,Mokamtala Upazila,2026,,25.01,89.37,354
+500,44,চন্দ্রগঞ্জ উপজেলা,Chandraganj Upazila,2026,14,22.9542,90.9978,354
+501,58,ভূল্লী উপজেলা,Bhulli Upazila,2026,15,26.1282,88.5362,354
+502,58,রুহিয়া উপজেলা,Ruhia Upazila,2026,89,26.169,88.4081,354
+503,42,মাতামুহুরী উপজেলা,Matamuhuri Upazila,2026,,21.7328,91.9539,354
