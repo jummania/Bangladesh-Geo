@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "tourist_place_id": 2,
+    "district_id": 1
+  },
+  {
+    "id": 2,
+    "tourist_place_id": 25,
+    "district_id": 1
+  },
+  {
+    "id": 3,
+    "tourist_place_id": 39,
+    "district_id": 1
+  },
+  {
+    "id": 4,
+    "tourist_place_id": 40,
+    "district_id": 1
+  },
+  {
+    "id": 5,
+    "tourist_place_id": 46,
+    "district_id": 1
+  },
+  {
+    "id": 6,
+    "tourist_place_id": 47,
+    "district_id": 1
+  },
+  {
+    "id": 7,
+    "tourist_place_id": 80,
+    "district_id": 20
+  },
+  {
+    "id": 8,
+    "tourist_place_id": 82,
+    "district_id": 20
+  },
+  {
+    "id": 9,
+    "tourist_place_id": 87,
+    "district_id": 20
+  },
+  {
+    "id": 10,
+    "tourist_place_id": 100,
+    "district_id": 20
+  },
+  {
+    "id": 11,
+    "tourist_place_id": 102,
+    "district_id": 20
+  },
+  {
+    "id": 12,
+    "tourist_place_id": 103,
+    "district_id": 20
+  },
+  {
+    "id": 13,
+    "tourist_place_id": 105,
+    "district_id": 20
+  },
+  {
+    "id": 14,
+    "tourist_place_id": 107,
+    "district_id": 20
+  },
+  {
+    "id": 15,
+    "tourist_place_id": 110,
+    "district_id": 20
+  },
+  {
+    "id": 16,
+    "tourist_place_id": 111,
+    "district_id": 20
+  },
+  {
+    "id": 17,
+    "tourist_place_id": 123,
+    "district_id": 21
+  },
+  {
+    "id": 18,
+    "tourist_place_id": 141,
+    "district_id": 22
+  },
+  {
+    "id": 19,
+    "tourist_place_id": 145,
+    "district_id": 22
+  },
+  {
+    "id": 20,
+    "tourist_place_id": 146,
+    "district_id": 22
+  },
+  {
+    "id": 21,
+    "tourist_place_id": 150,
+    "district_id": 22
+  },
+  {
+    "id": 22,
+    "tourist_place_id": 151,
+    "district_id": 22
+  },
+  {
+    "id": 23,
+    "tourist_place_id": 175,
+    "district_id": 42
+  },
+  {
+    "id": 24,
+    "tourist_place_id": 705,
+    "district_id": 6
+  },
+  {
+    "id": 25,
+    "tourist_place_id": 729,
+    "district_id": 6
+  },
+  {
+    "id": 26,
+    "tourist_place_id": 734,
+    "district_id": 6
+  },
+  {
+    "id": 27,
+    "tourist_place_id": 745,
+    "district_id": 51
+  },
+  {
+    "id": 28,
+    "tourist_place_id": 746,
+    "district_id": 51
+  },
+  {
+    "id": 29,
+    "tourist_place_id": 747,
+    "district_id": 51
+  },
+  {
+    "id": 30,
+    "tourist_place_id": 863,
+    "district_id": 21
+  },
+  {
+    "id": 31,
+    "tourist_place_id": 1026,
+    "district_id": 1
+  },
+  {
+    "id": 32,
+    "tourist_place_id": 1706,
+    "district_id": 22
+  },
+  {
+    "id": 33,
+    "tourist_place_id": 1733,
+    "district_id": 10
+  },
+  {
+    "id": 34,
+    "tourist_place_id": 1864,
+    "district_id": 51
+  },
+  {
+    "id": 35,
+    "tourist_place_id": 2427,
+    "district_id": 20
+  },
+  {
+    "id": 36,
+    "tourist_place_id": 2430,
+    "district_id": 22
+  },
+  {
+    "id": 37,
+    "tourist_place_id": 2456,
+    "district_id": 20
+  },
+  {
+    "id": 38,
+    "tourist_place_id": 2474,
+    "district_id": 20
+  },
+  {
+    "id": 39,
+    "tourist_place_id": 2479,
+    "district_id": 20
+  },
+  {
+    "id": 40,
+    "tourist_place_id": 2492,
+    "district_id": 20
+  },
+  {
+    "id": 41,
+    "tourist_place_id": 10001,
+    "district_id": 6
+  },
+  {
+    "id": 42,
+    "tourist_place_id": 10007,
+    "district_id": 22
+  },
+  {
+    "id": 43,
+    "tourist_place_id": 10013,
+    "district_id": 21
+  },
+  {
+    "id": 44,
+    "tourist_place_id": 10014,
+    "district_id": 21
+  },
+  {
+    "id": 45,
+    "tourist_place_id": 10016,
+    "district_id": 21
+  },
+  {
+    "id": 46,
+    "tourist_place_id": 10017,
+    "district_id": 20
+  },
+  {
+    "id": 47,
+    "tourist_place_id": 10023,
+    "district_id": 20
+  },
+  {
+    "id": 48,
+    "tourist_place_id": 10024,
+    "district_id": 6
+  },
+  {
+    "id": 49,
+    "tourist_place_id": 10033,
+    "district_id": 22
+  },
+  {
+    "id": 50,
+    "tourist_place_id": 10038,
+    "district_id": 1
+  },
+  {
+    "id": 51,
+    "tourist_place_id": 10039,
+    "district_id": 20
+  },
+  {
+    "id": 52,
+    "tourist_place_id": 10040,
+    "district_id": 20
+  },
+  {
+    "id": 53,
+    "tourist_place_id": 11002,
+    "district_id": 20
+  },
+  {
+    "id": 54,
+    "tourist_place_id": 11004,
+    "district_id": 20
+  },
+  {
+    "id": 55,
+    "tourist_place_id": 11006,
+    "district_id": 22
+  },
+  {
+    "id": 56,
+    "tourist_place_id": 11007,
+    "district_id": 20
+  },
+  {
+    "id": 57,
+    "tourist_place_id": 11008,
+    "district_id": 22
+  },
+  {
+    "id": 58,
+    "tourist_place_id": 11009,
+    "district_id": 22
+  },
+  {
+    "id": 59,
+    "tourist_place_id": 11010,
+    "district_id": 20
+  },
+  {
+    "id": 60,
+    "tourist_place_id": 11011,
+    "district_id": 20
+  },
+  {
+    "id": 61,
+    "tourist_place_id": 11012,
+    "district_id": 20
+  },
+  {
+    "id": 62,
+    "tourist_place_id": 11013,
+    "district_id": 20
+  },
+  {
+    "id": 63,
+    "tourist_place_id": 11014,
+    "district_id": 20
+  },
+  {
+    "id": 64,
+    "tourist_place_id": 11018,
+    "district_id": 20
+  },
+  {
+    "id": 65,
+    "tourist_place_id": 11019,
+    "district_id": 20
+  },
+  {
+    "id": 66,
+    "tourist_place_id": 11022,
+    "district_id": 51
+  },
+  {
+    "id": 67,
+    "tourist_place_id": 11023,
+    "district_id": 59
+  },
+  {
+    "id": 68,
+    "tourist_place_id": 11023,
+    "district_id": 60
+  },
+  {
+    "id": 69,
+    "tourist_place_id": 11024,
+    "district_id": 59
+  },
+  {
+    "id": 70,
+    "tourist_place_id": 11025,
+    "district_id": 1
+  },
+  {
+    "id": 71,
+    "tourist_place_id": 11027,
+    "district_id": 1
+  },
+  {
+    "id": 72,
+    "tourist_place_id": 11029,
+    "district_id": 21
+  },
+  {
+    "id": 73,
+    "tourist_place_id": 11030,
+    "district_id": 20
+  },
+  {
+    "id": 74,
+    "tourist_place_id": 11032,
+    "district_id": 21
+  },
+  {
+    "id": 75,
+    "tourist_place_id": 11034,
+    "district_id": 20
+  },
+  {
+    "id": 76,
+    "tourist_place_id": 11035,
+    "district_id": 21
+  }
+]

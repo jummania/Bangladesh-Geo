@@ -1,6 +1,6 @@
 # Sources and update runbook
 
-How each Bangladesh Geo dataset was built and how to refresh it. Follow this file source by source: open the link, compare count and names, verify changes, then update JSON data, SQLite runtime DB, UI and sitemap in the same change. Never invent names, coordinates or parents; uncertain values stay null. After any main-table change, rebuild junction tables. Footer last-updated date is a single constant; update it when data changes. The runtime DB is `api-server/data/geo.sqlite` (read-only SQLite, plain259; proper indexes on every stored parent-id column and numeric sort/range field, ANALYZE statistics, schema user_version 2; `_search_fold` holds folded search haystacks for the 14 non-place lists, whose per-table `?q=` uses them since global search went place-only — 195,662 place rows in the search index, plain259), built from canonical `data/json` by `node api-server/scripts/build-sqlite.js`. After any data change: (1) run build-sqlite once, (2) regenerate the search index (`build-search-index.js`) and precomputes (`build-related-counts.js`, `build-related-first.js`, `build-sort-orders.js`, `build-analysis-payload.js`, `build-aggregates.js` — they read the DB and write only to a temp precompute dir, `GEO_PRECOMPUTE_DIR` or `os.tmpdir()`; no precompute artifact files are kept in the repo), (3) run build-sqlite again to embed the fresh precomputes, (4) regenerate the sitemap (`build-sitemap.js`; detail URLs carry the name-en slug, e.g. `/divisions/6/sylhet`; rows with no English name keep `/<table>/<id>`), (5) deploy the complete zip (DB + search index + code/static), restart Node, LiteSpeed Purge All.
+How each Bangladesh Geo dataset was built and how to refresh it. Follow this file source by source: open the link, compare count and names, verify changes, then update JSON data, SQLite runtime DB, UI and sitemap in the same change. Never invent names, coordinates or parents; uncertain values stay null. After any main-table change, rebuild junction tables. Footer last-updated date is a single constant; update it when data changes. The runtime DB is `api-server/data/geo.sqlite` (read-only SQLite, plain259/269; proper indexes on every stored parent-id column and numeric sort/range field, ANALYZE statistics, schema user_version 2; `_search_fold` holds folded search haystacks for the 11 non-place lists, whose per-table `?q=` uses them since global search went place-only — 195,573 place rows in the search index, plain269), built from canonical `data/json` by `node api-server/scripts/build-sqlite.js`. After any data change: (1) run build-sqlite once, (2) regenerate the search index (`build-search-index.js`) and precomputes (`build-related-counts.js`, `build-related-first.js`, `build-sort-orders.js`, `build-analysis-payload.js`, `build-aggregates.js` — they read the DB and write only to a temp precompute dir, `GEO_PRECOMPUTE_DIR` or `os.tmpdir()`; no precompute artifact files are kept in the repo), (3) run build-sqlite again to embed the fresh precomputes, (4) regenerate the sitemap (`build-sitemap.js`; detail URLs carry the name-en slug, e.g. `/divisions/6/sylhet`; rows with no English name keep `/<table>/<id>`), (5) deploy the complete zip (DB + search index + code/static), restart Node, LiteSpeed Purge All.
 
 Government source first: for country-wide lists the government source is the primary credit and update source wherever one exists; non-government sources are credited as supporting only, honestly. Where a government list exists but was not the base used, the update step names it as the future base.
 
@@ -96,13 +96,14 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Tourist Places — ভ্রমণের জায়গা
 
-- Tables / rows: `tourist-places` 2,523
+- Tables / rows: `tourist_places` 2,558
+- Waterfall/hill merge (1 January 2027, plain269): waterfalls (40) and hills (35) merged into tourist places as `nature_kind` rows (filters `tag=waterfalls`, `tag=hills`); rivers/haors/bils/islands/chars remain their own tables.
 - Duplicate removal (1 January 2027): 12 education rows that exist verbatim in the universities/medical-colleges lists were removed here (ids 30, 224, 315, 327, 329, 525, 783, 1268, 1533, 1823, 1839, 1841; 2,248 -> 2,236); those institutions remain in their own lists.
 - Archaeology/UNESCO addition (1 January 2027, plain266): Department of Archaeology protected-antiquities district PDFs (555 listed; 172 already present, 94 suspect/complex, 289 missing) + UNESCO tentative-list components (211; 91 missing) + archaeology museum list (31+1). Added 360 unique new rows (gov missing addable 264 + gov distinct structures 41 - 1 Chaklanabish cluster row, UNESCO-only 51 incl. 3 Chaklanabish temples, museum 5; 22 UNESCO components merged into the gov row instead of duplicating, 2 exact-name UNESCO duplicates merged), deleted 13 confirmed internal variant duplicates (merged ids redirect to keepers), filled parent/name/coordinate on existing rows from gov GPS/location where null or centroid. 2,236 -> 2,583. Names verbatim from source (25 gov names unfit from PDF converter garble/truncation, not added; Muzharul Islam 14 institution components held for decision, 2 universities already in universities list). Type counts now: archaeological_site 161, mosque 248, temple 158, house 198, null 565. heritage_structure tag 638.
 - Duplicate B-pair verification (1 January 2027, plain267): 102 possible-duplicate pairs checked online pair by pair with source proof: same place 62, inside/complex part 24, separate 11, unknown 5. Deleted 74 unique rows (same place or inside a specific complex, e.g. Lalbagh Fort audience hall/hammam; composite rows duplicating separate rows), merged null fields into keepers, removed ids 301-redirect to keepers. Separate attractions inside an area (Kuakata temple/Rakhain Palli/ecopark, Lovachora tea garden/quarry/zero point, Kochikhali beach, Barobazar ancient mosque) kept. Unknown 5 pairs kept. 2,583 -> 2,509.
 - Chikli merge (1 January 2027, plain268): bn.wikipedia চিকলি বিল ও পার্ক is one Rangpur City Corporation recreation centre at Hanumantala, water park its attraction; duplicate tourist row 1469 চিকলী পার্ক deleted, 301-redirect to 212, keeper renamed চিকলি বিল ও পার্ক per source title. 2,509 -> 2,508.
 - Three unknown-pair merges (1 January 2027, plain268): Chawkbazar Shahi Mosque 2201 kept (Chawk Mosque, 23.7160/90.3957, Chak Circular Road city area, Chawkbazar thana), generic শাহী মসজিদ 1181 with wrong coordinate deleted/redirected; Shukur Mallik Mosque 2376 kept (Hasilbag village, Barobazar union, Kaliganj upazila, Jhenaidah), Shukur Mallik Mound 2162 deleted/redirected; Burmese Market 2310 kept (Tekpara, Cox's Bazar municipality, 21.44232/91.98062), identical empty 2314 deleted/redirected. 2,508 -> 2,505.
-- Forest merge (1 January 2027, plain268): all 53 forests/national parks merged into tourist places — 32 duplicates matched to existing tourist rows (name variant + parent/coordinate; incl. Madhabkunda Ecopark=1582 not waterfall 745, Pirojpur Riverview=853 DC Park), 21 added as new rows (ids 2866-2887 except 2886), 3 tourist-internal duplicates deleted (1584->743 Lawachara, 1536->741 Satchari, 51->1032 Sitakunda). forest_type/area_ha/established_year kept on tourist rows; filter tag=forests_national_parks (বন ও জাতীয় উদ্যানসমূহ); /forests and /api/forests 301 to filter/keeper. Separate forests table and forest junctions removed: 41 main + 34 junction = 75 tables. Tourist places 2,505 -> 2,523.
+- Forest merge (1 January 2027, plain268): all 53 forests/national parks merged into tourist places — 32 duplicates matched to existing tourist rows (name variant + parent/coordinate; incl. Madhabkunda Ecopark=1582 not waterfall 745, Pirojpur Riverview=853 DC Park), 21 added as new rows (ids 2866-2887 except 2886), 3 tourist-internal duplicates deleted (1584->743 Lawachara, 1536->741 Satchari, 51->1032 Sitakunda). forest_type/area_ha/established_year kept on tourist rows; filter tag=forests_national_parks (বন ও জাতীয় উদ্যানসমূহ); /forests and /api/forests 301 to filter/keeper. Separate forests table and forest junctions removed (then 41 main + 34 junction = 75 tables; plain269 later made it 47). Tourist places 2,505 -> 2,523.
 - Type (2026-12-29): `type` derived only from a keyword in the Bengali name (জাদুঘর=museum, জমিদার=zamindar_house, মসজিদ=mosque, বিহার/ঢিবি/ধাপ=archaeological_site…), rules in `api-server/lib/tourist-type.js`; 1,675/2,236 classified, 561 null (2026-12-29 count) (no keyword in name, never guessed). Filter: `/tourist-places?type=museum`, `/api/tourist-places?type=museum`.
 - Special tags (2026-12-29, plain206): `tags` array for the six overlapping categories Jumman named — liberation_war_memorial 30, historic_fort 16, archaeological_museum 9, heritage_structure 278, pilgrimage_site 9, cultural_centre 15 — derived only from explicit evidence in name/type/description (rules in `api-server/lib/tourist-type.js` `classifyTags`); no evidence, no tag (a শহীদ মিনার is not a liberation-war memorial; religious places are not all pilgrimage sites). Filter: `/tourist-places?tag=historic_fort`, `/api/tourist-places?tag=historic_fort` (combines with `type=`). Also fixed কেল্লা শহীদ মাজার type fort→shrine.
 - Water tags (2026-12-29, plain207): the lake type (96 rows; কুমিরা ঘাট, সীতাকুণ্ড corrected lake→ghat — সীতাকুণ্ড is a place suffix, not কুণ্ড) split by name keyword into natural_lake 23, dighi 56, pond 14 (লেক ভিউ আইল্যান্ড, নরসুন্দা লেকসিটি, বার্গি লেক ভ্যালি untagged); reservoir 6 only where the description evidences artificial storage (কৃত্রিম হ্রদ/লেক, জলাধার, সেচ প্রকল্প — কাপ্তাই, মহামায়া, ফয়েজ, প্রান্তিক, বাওয়াছড়া, মাইজদী দীঘি). Heritage tag corrected 278→277 (কুমিরা-সন্দ্বীপ ঘাট: ঐতিহাসিক modifies সন্দ্বীপ দ্বীপ, not the ghat). Filter: `/tourist-places?tag=reservoir`, `/api/tourist-places?tag=reservoir`.
@@ -169,7 +170,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Hills, Waterfalls — পাহাড়, ঝরনা
 
-- Tables / rows: `hills` 35, `waterfalls` 40
+- Tables / rows: `tourist_places` `nature_kind=hill` 35, `nature_kind=waterfall` 40
 - Source: Bengali Wikipedia peak list and hill/waterfall categories — supporting only, no official complete list found (2026). Future base: Survey of Bangladesh / Geological Survey official list when found
 - সূত্র: বাংলা উইকিপিডিয়া — পর্বতের তালিকা ও পাহাড়/জলপ্রপাত বিষয়শ্রেণী (২০২৬)
 - Link: none verified in project reports — search the named source, verify, then add the URL here.
@@ -181,7 +182,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Forests & National Parks — বন ও জাতীয় উদ্যান
 
-- Tables / rows: `forests` 53
+- Tables / rows: `tourist_places` `tag=forests_national_parks` 53 (merged plain268)
 - Source: Forest Department declarations — government primary; list compiled with supporting Wikipedia protected areas lists (BN and EN) (2026)
 - সূত্র: বন অধিদপ্তরের ঘোষণা অনুযায়ী উইকিপিডিয়া সংরক্ষিত এলাকার তালিকা (বাংলা ও ইংরেজি) (২০২৬)
 - Link: none verified in project reports — search the named source, verify, then add the URL here.
@@ -230,7 +231,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Universities — বিশ্ববিদ্যালয়
 
-- Tables / rows: `universities` 181
+- Tables / rows: `education_institutions` `category=university` 181 (plain269 merge; junctions `education_institution_divisions`/`districts` 180, `upazilas` 94)
 - Source: University Grants Commission (UGC) lists — public, private, international, CBHE (2026)
 - সূত্র: বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC) তালিকা — সরকারি, বেসরকারি, আন্তর্জাতিক, CBHE (২০২৬)
 - Link: [UGC universities](https://www.ugc.gov.bd/universities)
@@ -243,7 +244,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Health Facilities — স্বাস্থ্য প্রতিষ্ঠান
 
-- Tables / rows: `health_facilities` 39,458
+- Tables / rows: `health_facilities` 39,479 (DGHS 39,458 + 21 DGME medical-college rows appended in the plain269 merge; `category=medical_college` 131)
 - Source: Directorate General of Health Services (DGHS) Facility Registry, Ministry of Health and Family Welfare (2026)
 - সূত্র: স্বাস্থ্য অধিদপ্তর (DGHS) Facility Registry, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয় (২০২৬)
 - Link: [DGHS Facility Registry](https://hrm.dghs.gov.bd/public/facility-registry/reports/organization-list)
@@ -255,7 +256,7 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Medical Colleges — মেডিকেল কলেজ
 
-- Tables / rows: `medical_colleges` 115 (public 40, private 68, armed forces 7)
+- Tables / rows: `health_facilities` `category=medical_college` 131; DGME source 115 (public 40, private 68, armed forces 7), 16 further DGHS rows categorized medical_college in the plain269 merge
 - Source: Directorate General of Medical Education (DGME) portal, public/private medical college list (2026)
 - সূত্র: স্বাস্থ্য শিক্ষা অধিদপ্তর (DGME) পোর্টালের সরকারি/বেসরকারি মেডিকেল কলেজের তালিকা (২০২৬)
 - Link: [DGME portal](https://portal.dgme.gov.bd/public?tab=student-summary)
@@ -299,11 +300,11 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Relation (junction) tables — Relation (junction) তালিকা
 
-- Tables / rows: 34 junction tables (river/haor/bil/island/char/hill/waterfall/forest/port/airport/railway-station/university × division/district/upazila, plus `port_rivers`)
+- Tables / rows: 31 junction tables (river/haor/bil/island/char/tourist-place/education-institution/port/airport/railway-station × division/district/upazila, plus `port_rivers`)
 - Source: Derived from the main tables above — no separate source (—)
 - সূত্র: উপরের মূল তালিকা থেকেই তৈরি — আলাদা সূত্র নেই (—)
 - Link: none verified in project reports — search the named source, verify, then add the URL here.
-- Taken: Which divisions-districts-upazilas each river/haor/bil/island/char/hill/waterfall/forest/port/airport/station/university flows through or sits in; which river each port is on
+- Taken: Which divisions-districts-upazilas each nature place (river/haor/bil/island/char/hill/waterfall)/port/airport/station/university flows through or sits in; which river each port is on
 - Method: Generated by program from main row parent data; not hand-written
 - Known limits: If a main table changes without junction rebuild, relations go stale
 - Update step: After any main table update, rebuild junctions + API/UI/sitemap in the same change
@@ -311,15 +312,15 @@ Public summary: https://geo.jummania.com/sources (preview: /sources on preview-p
 
 ## Education institutions (BANBEIS)
 
-- Tables / rows: `education_institutions` 36,534 (school 19,718, madrasa 9,259, college 3,362, school & college 1,514, technical 2,353, professional 173, public university 47, private university 108)
+- Tables / rows: `education_institutions` 101,750 — BANBEIS base 36,534 (school 19,718, madrasa 9,259, college 3,362, school & college 1,514, technical 2,353, professional 173, public university 47, private university 108) + plain269 merges: `category=university` 181 (UGC), `category=primary_school` 65,791 (IPEMIS)
 - Source: Bangladesh Bureau of Educational Information and Statistics (BANBEIS), list of educational institutions 2024 Excel files (banbeis.gov.bd): school, college/school & college, madrasa, government technical, independent technical, public/private university, professional
 - Method: 8 Excel files merged; 328 duplicate EIIN rows removed (government technical list is a subset of independent technical); parent matched by district + thana/upazila name with spelling-variant folding and verified aliases (thana 33,621, upazila 2,795, district-only 118); names English only as in source (title-cased), email not published
-- Limits: no separate primary-school list in BANBEIS Excel (primary/CCESD files are statistics chapters) — government primary schools are in `primary_schools` (IPEMIS, below); BANBEIS university names are older (155) than the UGC list in `universities` (181) — renamed universities appear under old names here
+- Limits: no primary-school list in BANBEIS Excel (primary/CCESD files are statistics chapters) — government primary schools came from IPEMIS (below) and merged in as `category=primary_school`; BANBEIS university names were older (155) than the UGC list (181) — plain269 matched them to the UGC rows, renamed universities under their UGC names
 - Update: re-download the BANBEIS Excel files and re-run the merge when a new survey year is published
 
 ## Govt. Primary Schools (IPEMIS) — সরকারি প্রাথমিক বিদ্যালয়
 
-- Tables / rows: `primary_schools` 65,569 (government 39,160, nationalized 26,344, experimental 65)
+- Tables / rows: `education_institutions` `category=primary_school` 65,791; IPEMIS source 65,569 (government 39,160, nationalized 26,344, experimental 65), 222 further existing education rows categorized primary_school in the plain269 merge
 - Source: Directorate of Primary Education (DPE), IPEMIS public school directory, collected district by district on 28 December 2026
 - সূত্র: প্রাথমিক শিক্ষা অধিদপ্তর (DPE), IPEMIS বিদ্যালয় তালিকা, ২৮ ডিসেম্বর ২০২৬ জেলাওয়ারী সংগৃহীত
 - Link: [IPEMIS school directory](https://ipemis.dpe.gov.bd/search-school)

@@ -30,11 +30,13 @@ for(const file of ['villages','city_areas','municipality_areas']){
 // --- numeric child sums per parent ---
 // [childTable, [[field, aggregateKey], ...], parentFields|null]
 // null parentFields = every geographic parent field the row matches.
+// plain269: nature/forest rows live in tourist_places; the 4th
+// element is the row predicate (nature_kind / forest marker).
 const SPECS=[
  ['export-processing-zones',[['area_acres','epz_area_acres']],null],
  ['haors',[['area_ha','haor_area_ha']],['division_id','district_id','upazila_id']],
  ['bils',[['area_ha','bil_area_ha']],['division_id','district_id','upazila_id']],
- ['tourist-places',[['area_ha','forest_area_ha']],['district_id','upazila_id']],
+ ['tourist-places',[['area_ha','forest_area_ha']],['district_id','upazila_id'],r=>!!r.forest_type||r.type==='forest'],
  ['islands',[['area_ha','island_area_ha']],['division_id','district_id','upazila_id']],
  ['chars',[['area_ha','char_area_ha']],['division_id','district_id','upazila_id']],
 ];
@@ -74,8 +76,9 @@ const addSum=(table,id,key,value)=>{
   const k=table+':'+id;const o=sums[k]||(sums[k]={});
   o[key]=Math.round(((o[key]||0)+Number(value))*1000)/1000;
 };
-for(const [table,fields,parentFields] of SPECS){
+for(const [table,fields,parentFields,predicate] of SPECS){
   for(const row of load(TABLES[table].file)){
+    if(predicate&&!predicate(row))continue;
     for(const field of (parentFields||GEO_FIELDS)){
       const parentTable=PARENT_TABLE[field];
       for(const parentId of ancestors(row,field))

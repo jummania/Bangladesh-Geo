@@ -44,11 +44,38 @@ const I18N = {
 };
 let lang = new URLSearchParams(location.search).get("lang") || storeGet("geo-lang") || "bn";
 let currentTab = "browse", currentSearch = "", applyingURL = false;
-const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","hills","waterfalls","railway-stations","airports","ports","universities","health-facilities","education-institutions","primary-schools","medical-colleges","gas-fields","gi-products","export-processing-zones","weather-stations","bank-branches","cantonments","power-plants","hatbazars","fire-stations","bus-terminals"];
-const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities", "education-institutions":"education-institutions", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "bank-branches":"bank-branches", cantonments:"cantonments",mouzas:"mouzas",hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals", "power-plants":"power-plants", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "medical-colleges":"medical-colleges", "gas-fields":"gas-fields", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "primary-schools":"primary-schools", special:"special-units" };
+const TABLES = ["divisions","districts","upazilas","unions","villages","city-corporations","city-areas","municipalities","municipality-areas","special-units","mass-graves","postcodes","thanas","post-offices","tourist-places","rivers","haors","bils","islands","chars","railway-stations","airports","ports","health-facilities","education-institutions","gas-fields","gi-products","export-processing-zones","weather-stations","bank-branches","cantonments","power-plants","hatbazars","fire-stations","bus-terminals","mouzas"];
+const TAB_TABLE = { browse:"divisions", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages", city:"city-corporations", "city-areas":"city-areas", municipality:"municipalities", "municipality-areas":"municipality-areas", massgraves:"mass-graves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", tourist:"tourist-places", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"tourist-places", waterfalls:"tourist-places", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"education-institutions", "health-facilities":"health-facilities", "education-institutions":"education-institutions", "medical-colleges":"health-facilities", "gas-fields":"gas-fields", "bank-branches":"bank-branches", cantonments:"cantonments",mouzas:"mouzas",hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals", "power-plants":"power-plants", "gi-products":"gi-products", "export-processing-zones":"export-processing-zones", "weather-stations":"weather-stations", "primary-schools":"education-institutions", special:"special-units" };
+const TAB_QUERY = { hills:"tag=hills",
+  waterfalls:"tag=waterfalls", universities:"category=university",
+  "primary-schools":"category=primary_school",
+  "medical-colleges":"category=medical_college" };
+// Merged list tab (hills/waterfalls/edu/health) from its tag/category filter; detail
+// kind is server-known only, so detail keeps the server-marked tab.
+function tabForRoute(table, params, isDetail){
+  if(table==="tourist-places"){
+    const tag=params.get("tag");
+    if(["hills","waterfalls"].includes(tag)) return tag;
+    return isDetail ? null : "tourist";
+  }
+  if(table==="education-institutions"){
+    const c=params.get("category");
+    if(c==="university") return "universities";
+    if(c==="primary_school") return "primary-schools";
+    return isDetail ? null : "education-institutions";
+  }
+  if(table==="health-facilities"){
+    if(params.get("category")==="medical_college") return "medical-colleges";
+    return isDetail ? null : "health-facilities";
+  }
+  return TABLE_TAB[table] || null;
+}
 const TABLE_TAB = { divisions:"browse", districts:"districts", upazilas:"upazilas", unions:"unions", villages:"villages",
   "city-corporations":"city", "city-areas":"city-areas", municipalities:"municipality", "municipality-areas":"municipality-areas",
-  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", hills:"hills", waterfalls:"waterfalls", "railway-stations":"railway-stations", airports:"airports", ports:"ports", universities:"universities", "health-facilities":"health-facilities" , "education-institutions":"education-institutions", "primary-schools":"primary-schools" , "bank-branches":"bank-branches", cantonments:"cantonments", "power-plants":"power-plants", hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals" };
+  "special-units":"special", "mass-graves":"massgraves", postcodes:"postcodes", thanas:"thanas", "post-offices":"post-offices", "tourist-places":"tourist", rivers:"rivers", haors:"haors", bils:"bils", islands:"islands", chars:"chars", "railway-stations":"railway-stations", airports:"airports", ports:"ports", "health-facilities":"health-facilities" , "education-institutions":"education-institutions", "bank-branches":"bank-branches", cantonments:"cantonments", "power-plants":"power-plants", hatbazars:"hatbazars","fire-stations":"fire-stations","bus-terminals":"bus-terminals",
+  "gas-fields":"gas-fields", "gi-products":"gi-products",
+  "export-processing-zones":"export-processing-zones",
+  "weather-stations":"weather-stations", mouzas:"mouzas" };
 let routeTable = null, routeId = null, routeParams = {}, routePage = 1, routePerPage = PAGE;
 function clampPerPage(v){const n=parseInt(v,10);return Number.isNaN(n)?PAGE:Math.max(5,Math.min(n,100));} // perPage=0 -> 5, same as API
 /* History/scroll: SPA swaps are async, so the browser's automatic scroll
@@ -192,6 +219,10 @@ function legacyRedirect(p){
   const det=p.get("detail");
   if(det && det.includes(":")){
     const [tb,id]=det.split(":");
+    if(["hills","waterfalls",
+        "universities","primary-schools","medical-colleges"].includes(tb) && id){
+      location.replace("/"+tb+"/"+id); return true; // server 301 to keeper
+    }
     if(TABLES.includes(tb) && id){ path="/"+tb+"/"+id; q = q || p.get(tab+"_filter") || p.get("filter") || ""; }
   } else if(tab==="browse"){
     if(p.get("union")){ path="/villages"; out.set("union_id",p.get("union")); }
@@ -209,6 +240,7 @@ function legacyRedirect(p){
     q = q || p.get("municipality_filter") || "";
   } else if(TAB_TABLE[tab]){
     path="/"+TAB_TABLE[tab]; q = q || p.get(tab+"_filter") || "";
+    if(TAB_QUERY[tab]) for(const [k,v] of new URLSearchParams(TAB_QUERY[tab])) out.set(k,v);
   } else if(q){ path="/search"; }
   if(q) out.set("q",q);
   history.replaceState({ spa: true, scrollY: window.scrollY },"",path+(out.toString()?"?"+out:"")+location.hash);
@@ -231,7 +263,9 @@ async function applyURL(){
     currentSearch=q; currentTab="browse";
   } else if(segs.length && TABLES.includes(segs[0])){
     routeTable=segs[0]; routeId=segs[1]?+segs[1]:null;
-    currentTab=TABLE_TAB[routeTable];
+    currentTab=tabForRoute(routeTable,p,!!segs[1])
+      || (document.querySelector(".tab-sub.active")||{}).dataset?.tab
+      || TABLE_TAB[routeTable];
     p.forEach((v,k)=>{ if(!["q","page","perPage","lang","limit","offset"].includes(k)) routeParams[k]=v; });
     if(p.has("limit") && !p.has("perPage")) routePerPage=clampPerPage(p.get("limit"));
   } else {
@@ -359,7 +393,7 @@ function spaUpdateRoute(url){
   if(segs[0] === "search"){ currentSearch = p.get("q") || ""; currentTab = "browse"; }
   else if(segs.length && TABLES.includes(segs[0])){
     routeTable = segs[0]; routeId = segs[1] ? +segs[1] : null;
-    currentTab = TABLE_TAB[routeTable] || currentTab;
+    currentTab = tabForRoute(routeTable,p,!!segs[1]) || currentTab;
     p.forEach((v,k)=>{ if(!["q","page","perPage","lang"].includes(k)) routeParams[k] = v; });
   } else if(segs[0] === "sources"){ currentTab = "sources"; }
   else currentTab = "browse";
@@ -477,6 +511,7 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
             link.setAttribute("href", u.pathname + u.search + u.hash);
           });
           spaUpdateRoute(path);
+          markTabs(currentTab);
           updateApiLinks(target);
           if(push){ saveScroll(scrollY); history.pushState({ spa: true, scrollY }, "", path + target.hash); }
           spaRenderedPath = path;
@@ -506,7 +541,9 @@ async function spaNavigate(url, push = true, regionName = null, restoreY = null)
              "postcode_id","city_corporation_id","municipality_id","postcode",
              "village_id","city_area_id","municipality_area_id","special_unit_id",
              "district_ids","division_ids","upazila_ids","parent_river_id",
-             "type","station_code","river_ids","union_ids","thana_ids","municipality_ids"]
+             "type","station_code","river_ids","union_ids","thana_ids","municipality_ids",
+             "tag","category","nature_kind","university_type","primary_type",
+             "medical_type","char_type","forest_type","status","mouza_id"]
               .forEach(k => { if(target.searchParams.has(k)) canonP.set(k, target.searchParams.get(k)); });
             if(target.searchParams.get("sort")){
               canonP.set("sort", target.searchParams.get("sort"));

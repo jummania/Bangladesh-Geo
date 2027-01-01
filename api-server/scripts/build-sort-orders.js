@@ -11,7 +11,7 @@ const handler=require('../lib/handler');
 const load=page._load,TABLES=page._TABLES,sortRows=page._sortRows;
 // API sortValue falls back name_bn<->name_en, page does not
 // (pre-existing difference, preserved exactly): two order sets.
-const BIG=['villages','mouzas','primary-schools','health-facilities','education-institutions'];
+const BIG=['villages','mouzas','health-facilities','education-institutions'];
 const orders={},apiOrders={};
 for(const t of BIG){
   const rows=load(TABLES[t].file);

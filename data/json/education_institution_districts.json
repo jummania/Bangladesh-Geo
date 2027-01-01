@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "education_institution_id": 200001,
+    "district_id": 3
+  },
+  {
+    "id": 2,
+    "education_institution_id": 36245,
+    "district_id": 4
+  },
+  {
+    "id": 3,
+    "education_institution_id": 36239,
+    "district_id": 9
+  },
+  {
+    "id": 4,
+    "education_institution_id": 36223,
+    "district_id": 3
+  },
+  {
+    "id": 5,
+    "education_institution_id": 36211,
+    "district_id": 1
+  },
+  {
+    "id": 6,
+    "education_institution_id": 36222,
+    "district_id": 3
+  },
+  {
+    "id": 7,
+    "education_institution_id": 36237,
+    "district_id": 16
+  },
+  {
+    "id": 8,
+    "education_institution_id": 36253,
+    "district_id": 6
+  },
+  {
+    "id": 9,
+    "education_institution_id": 36235,
+    "district_id": 15
+  },
+  {
+    "id": 10,
+    "education_institution_id": 200010,
+    "district_id": 3
+  },
+  {
+    "id": 11,
+    "education_institution_id": 36228,
+    "district_id": 23
+  },
+  {
+    "id": 12,
+    "education_institution_id": 36247,
+    "district_id": 8
+  },
+  {
+    "id": 13,
+    "education_institution_id": 36233,
+    "district_id": 17
+  },
+  {
+    "id": 14,
+    "education_institution_id": 36208,
+    "district_id": 18
+  },
+  {
+    "id": 15,
+    "education_institution_id": 36225,
+    "district_id": 3
+  },
+  {
+    "id": 16,
+    "education_institution_id": 36214,
+    "district_id": 1
+  },
+  {
+    "id": 17,
+    "education_institution_id": 36229,
+    "district_id": 23
+  },
+  {
+    "id": 18,
+    "education_institution_id": 200019,
+    "district_id": 15
+  },
+  {
+    "id": 19,
+    "education_institution_id": 36244,
+    "district_id": 4
+  },
+  {
+    "id": 20,
+    "education_institution_id": 200021,
+    "district_id": 3
+  },
+  {
+    "id": 21,
+    "education_institution_id": 36212,
+    "district_id": 1
+  },
+  {
+    "id": 22,
+    "education_institution_id": 36215,
+    "district_id": 10
+  },
+  {
+    "id": 23,
+    "education_institution_id": 36240,
+    "district_id": 9
+  },
+  {
+    "id": 24,
+    "education_institution_id": 36216,
+    "district_id": 12
+  },
+  {
+    "id": 25,
+    "education_institution_id": 36252,
+    "district_id": 6
+  },
+  {
+    "id": 26,
+    "education_institution_id": 36234,
+    "district_id": 5
+  },
+  {
+    "id": 27,
+    "education_institution_id": 36220,
+    "district_id": 3
+  },
+  {
+    "id": 28,
+    "education_institution_id": 36249,
+    "district_id": 2
+  },
+  {
+    "id": 29,
+    "education_institution_id": 36243,
+    "district_id": 14
+  },
+  {
+    "id": 30,
+    "education_institution_id": 200031,
+    "district_id": 3
+  },
+  {
+    "id": 31,
+    "education_institution_id": 36231,
+    "district_id": 24
+  },
+  {
+    "id": 32,
+    "education_institution_id": 36207,
+    "district_id": 11
+  },
+  {
+    "id": 33,
+    "education_institution_id": 36221,
+    "district_id": 1
+  },
+  {
+    "id": 34,
+    "education_institution_id": 36217,
+    "district_id": 22
+  },
+  {
+    "id": 35,
+    "education_institution_id": 36213,
+    "district_id": 1
+  },
+  {
+    "id": 36,
+    "education_institution_id": 36218,
+    "district_id": 19
+  },
+  {
+    "id": 37,
+    "education_institution_id": 36246,
+    "district_id": 49
+  },
+  {
+    "id": 38,
+    "education_institution_id": 200039,
+    "district_id": 4
+  },
+  {
+    "id": 39,
+    "education_institution_id": 36241,
+    "district_id": 59
+  },
+  {
+    "id": 40,
+    "education_institution_id": 200041,
+    "district_id": 6
+  },
+  {
+    "id": 41,
+    "education_institution_id": 36230,
+    "district_id": 23
+  },
+  {
+    "id": 42,
+    "education_institution_id": 36224,
+    "district_id": 55
+  },
+  {
+    "id": 43,
+    "education_institution_id": 36236,
+    "district_id": 15
+  },
+  {
+    "id": 44,
+    "education_institution_id": 36210,
+    "district_id": 41
+  },
+  {
+    "id": 45,
+    "education_institution_id": 36250,
+    "district_id": 50
+  },
+  {
+    "id": 46,
+    "education_institution_id": 200047,
+    "district_id": 15
+  },
+  {
+    "id": 47,
+    "education_institution_id": 36232,
+    "district_id": 25
+  },
+  {
+    "id": 48,
+    "education_institution_id": 200049,
+    "district_id": 44
+  },
+  {
+    "id": 49,
+    "education_institution_id": 36251,
+    "district_id": 52
+  },
+  {
+    "id": 50,
+    "education_institution_id": 200051,
+    "district_id": 32
+  },
+  {
+    "id": 51,
+    "education_institution_id": 36248,
+    "district_id": 54
+  },
+  {
+    "id": 52,
+    "education_institution_id": 36238,
+    "district_id": 37
+  },
+  {
+    "id": 53,
+    "education_institution_id": 36209,
+    "district_id": 64
+  },
+  {
+    "id": 54,
+    "education_institution_id": 200055,
+    "district_id": 58
+  },
+  {
+    "id": 55,
+    "education_institution_id": 36242,
+    "district_id": 46
+  },
+  {
+    "id": 56,
+    "education_institution_id": 200057,
+    "district_id": 29
+  },
+  {
+    "id": 57,
+    "education_institution_id": 200059,
+    "district_id": 13
+  },
+  {
+    "id": 58,
+    "education_institution_id": 36323,
+    "district_id": 3
+  },
+  {
+    "id": 59,
+    "education_institution_id": 200061,
+    "district_id": 3
+  },
+  {
+    "id": 60,
+    "education_institution_id": 36262,
+    "district_id": 1
+  },
+  {
+    "id": 61,
+    "education_institution_id": 36326,
+    "district_id": 3
+  },
+  {
+    "id": 62,
+    "education_institution_id": 36280,
+    "district_id": 3
+  },
+  {
+    "id": 63,
+    "education_institution_id": 36298,
+    "district_id": 3
+  },
+  {
+    "id": 64,
+    "education_institution_id": 36318,
+    "district_id": 3
+  },
+  {
+    "id": 65,
+    "education_institution_id": 36285,
+    "district_id": 3
+  },
+  {
+    "id": 66,
+    "education_institution_id": 36269,
+    "district_id": 1
+  },
+  {
+    "id": 67,
+    "education_institution_id": 36307,
+    "district_id": 3
+  },
+  {
+    "id": 68,
+    "education_institution_id": 36278,
+    "district_id": 3
+  },
+  {
+    "id": 69,
+    "education_institution_id": 36310,
+    "district_id": 3
+  },
+  {
+    "id": 70,
+    "education_institution_id": 36302,
+    "district_id": 3
+  },
+  {
+    "id": 71,
+    "education_institution_id": 200073,
+    "district_id": 3
+  },
+  {
+    "id": 72,
+    "education_institution_id": 36315,
+    "district_id": 3
+  },
+  {
+    "id": 73,
+    "education_institution_id": 36259,
+    "district_id": 1
+  },
+  {
+    "id": 74,
+    "education_institution_id": 200076,
+    "district_id": 3
+  },
+  {
+    "id": 75,
+    "education_institution_id": 36275,
+    "district_id": 3
+  },
+  {
+    "id": 76,
+    "education_institution_id": 36295,
+    "district_id": 3
+  },
+  {
+    "id": 77,
+    "education_institution_id": 36268,
+    "district_id": 1
+  },
+  {
+    "id": 78,
+    "education_institution_id": 36347,
+    "district_id": 13
+  },
+  {
+    "id": 79,
+    "education_institution_id": 36266,
+    "district_id": 1
+  },
+  {
+    "id": 80,
+    "education_institution_id": 36361,
+    "district_id": 6
+  },
+  {
+    "id": 81,
+    "education_institution_id": 36309,
+    "district_id": 3
+  },
+  {
+    "id": 82,
+    "education_institution_id": 36313,
+    "district_id": 3
+  },
+  {
+    "id": 83,
+    "education_institution_id": 36297,
+    "district_id": 29
+  },
+  {
+    "id": 84,
+    "education_institution_id": 36289,
+    "district_id": 3
+  },
+  {
+    "id": 85,
+    "education_institution_id": 36359,
+    "district_id": 6
+  },
+  {
+    "id": 86,
+    "education_institution_id": 36284,
+    "district_id": 3
+  },
+  {
+    "id": 87,
+    "education_institution_id": 36300,
+    "district_id": 3
+  },
+  {
+    "id": 88,
+    "education_institution_id": 36286,
+    "district_id": 3
+  },
+  {
+    "id": 89,
+    "education_institution_id": 36290,
+    "district_id": 3
+  },
+  {
+    "id": 90,
+    "education_institution_id": 36336,
+    "district_id": 29
+  },
+  {
+    "id": 91,
+    "education_institution_id": 36291,
+    "district_id": 3
+  },
+  {
+    "id": 92,
+    "education_institution_id": 36306,
+    "district_id": 3
+  },
+  {
+    "id": 93,
+    "education_institution_id": 36308,
+    "district_id": 3
+  },
+  {
+    "id": 94,
+    "education_institution_id": 36358,
+    "district_id": 6
+  },
+  {
+    "id": 95,
+    "education_institution_id": 36312,
+    "district_id": 3
+  },
+  {
+    "id": 96,
+    "education_institution_id": 36296,
+    "district_id": 3
+  },
+  {
+    "id": 97,
+    "education_institution_id": 36283,
+    "district_id": 3
+  },
+  {
+    "id": 98,
+    "education_institution_id": 36282,
+    "district_id": 3
+  },
+  {
+    "id": 99,
+    "education_institution_id": 36325,
+    "district_id": 3
+  },
+  {
+    "id": 100,
+    "education_institution_id": 36277,
+    "district_id": 3
+  },
+  {
+    "id": 101,
+    "education_institution_id": 36293,
+    "district_id": 3
+  },
+  {
+    "id": 102,
+    "education_institution_id": 36287,
+    "district_id": 3
+  },
+  {
+    "id": 103,
+    "education_institution_id": 36320,
+    "district_id": 3
+  },
+  {
+    "id": 104,
+    "education_institution_id": 200106,
+    "district_id": 3
+  },
+  {
+    "id": 105,
+    "education_institution_id": 36321,
+    "district_id": 3
+  },
+  {
+    "id": 106,
+    "education_institution_id": 36324,
+    "district_id": 3
+  },
+  {
+    "id": 107,
+    "education_institution_id": 36276,
+    "district_id": 3
+  },
+  {
+    "id": 108,
+    "education_institution_id": 36301,
+    "district_id": 3
+  },
+  {
+    "id": 109,
+    "education_institution_id": 36304,
+    "district_id": 3
+  },
+  {
+    "id": 110,
+    "education_institution_id": 36263,
+    "district_id": 1
+  },
+  {
+    "id": 111,
+    "education_institution_id": 36272,
+    "district_id": 10
+  },
+  {
+    "id": 112,
+    "education_institution_id": 36274,
+    "district_id": 43
+  },
+  {
+    "id": 113,
+    "education_institution_id": 36354,
+    "district_id": 49
+  },
+  {
+    "id": 114,
+    "education_institution_id": 36341,
+    "district_id": 15
+  },
+  {
+    "id": 115,
+    "education_institution_id": 36319,
+    "district_id": 3
+  },
+  {
+    "id": 116,
+    "education_institution_id": 36299,
+    "district_id": 3
+  },
+  {
+    "id": 117,
+    "education_institution_id": 36288,
+    "district_id": 3
+  },
+  {
+    "id": 118,
+    "education_institution_id": 36338,
+    "district_id": 34
+  },
+  {
+    "id": 119,
+    "education_institution_id": 36333,
+    "district_id": 28
+  },
+  {
+    "id": 120,
+    "education_institution_id": 36331,
+    "district_id": 25
+  },
+  {
+    "id": 121,
+    "education_institution_id": 36357,
+    "district_id": 6
+  },
+  {
+    "id": 122,
+    "education_institution_id": 36342,
+    "district_id": 15
+  },
+  {
+    "id": 123,
+    "education_institution_id": 36264,
+    "district_id": 1
+  },
+  {
+    "id": 124,
+    "education_institution_id": 36316,
+    "district_id": 3
+  },
+  {
+    "id": 125,
+    "education_institution_id": 36353,
+    "district_id": 4
+  },
+  {
+    "id": 126,
+    "education_institution_id": 36337,
+    "district_id": 32
+  },
+  {
+    "id": 127,
+    "education_institution_id": 36346,
+    "district_id": 19
+  },
+  {
+    "id": 128,
+    "education_institution_id": 36265,
+    "district_id": 1
+  },
+  {
+    "id": 129,
+    "education_institution_id": 36270,
+    "district_id": 42
+  },
+  {
+    "id": 130,
+    "education_institution_id": 36350,
+    "district_id": 48
+  },
+  {
+    "id": 131,
+    "education_institution_id": 36281,
+    "district_id": 3
+  },
+  {
+    "id": 132,
+    "education_institution_id": 36328,
+    "district_id": 23
+  },
+  {
+    "id": 133,
+    "education_institution_id": 36352,
+    "district_id": 4
+  },
+  {
+    "id": 134,
+    "education_institution_id": 36303,
+    "district_id": 3
+  },
+  {
+    "id": 135,
+    "education_institution_id": 36349,
+    "district_id": 47
+  },
+  {
+    "id": 136,
+    "education_institution_id": 36335,
+    "district_id": 29
+  },
+  {
+    "id": 137,
+    "education_institution_id": 36327,
+    "district_id": 7
+  },
+  {
+    "id": 138,
+    "education_institution_id": 200140,
+    "district_id": 3
+  },
+  {
+    "id": 139,
+    "education_institution_id": 36271,
+    "district_id": 10
+  },
+  {
+    "id": 140,
+    "education_institution_id": 36348,
+    "district_id": 47
+  },
+  {
+    "id": 141,
+    "education_institution_id": 36355,
+    "district_id": 56
+  },
+  {
+    "id": 142,
+    "education_institution_id": 36273,
+    "district_id": 10
+  },
+  {
+    "id": 143,
+    "education_institution_id": 36279,
+    "district_id": 3
+  },
+  {
+    "id": 144,
+    "education_institution_id": 36254,
+    "district_id": 11
+  },
+  {
+    "id": 145,
+    "education_institution_id": 36332,
+    "district_id": 27
+  },
+  {
+    "id": 146,
+    "education_institution_id": 36345,
+    "district_id": 16
+  },
+  {
+    "id": 147,
+    "education_institution_id": 36260,
+    "district_id": 1
+  },
+  {
+    "id": 148,
+    "education_institution_id": 36292,
+    "district_id": 3
+  },
+  {
+    "id": 149,
+    "education_institution_id": 36322,
+    "district_id": 3
+  },
+  {
+    "id": 150,
+    "education_institution_id": 36314,
+    "district_id": 3
+  },
+  {
+    "id": 151,
+    "education_institution_id": 36317,
+    "district_id": 3
+  },
+  {
+    "id": 152,
+    "education_institution_id": 36255,
+    "district_id": 11
+  },
+  {
+    "id": 153,
+    "education_institution_id": 200155,
+    "district_id": 3
+  },
+  {
+    "id": 154,
+    "education_institution_id": 36340,
+    "district_id": 15
+  },
+  {
+    "id": 155,
+    "education_institution_id": 36256,
+    "district_id": 11
+  },
+  {
+    "id": 156,
+    "education_institution_id": 36258,
+    "district_id": 40
+  },
+  {
+    "id": 157,
+    "education_institution_id": 200159,
+    "district_id": 29
+  },
+  {
+    "id": 158,
+    "education_institution_id": 36294,
+    "district_id": 3
+  },
+  {
+    "id": 159,
+    "education_institution_id": 36257,
+    "district_id": 20
+  },
+  {
+    "id": 160,
+    "education_institution_id": 36360,
+    "district_id": 6
+  },
+  {
+    "id": 161,
+    "education_institution_id": 36339,
+    "district_id": 15
+  },
+  {
+    "id": 162,
+    "education_institution_id": 36330,
+    "district_id": 25
+  },
+  {
+    "id": 163,
+    "education_institution_id": 36311,
+    "district_id": 3
+  },
+  {
+    "id": 164,
+    "education_institution_id": 36344,
+    "district_id": 16
+  },
+  {
+    "id": 165,
+    "education_institution_id": 200167,
+    "district_id": 3
+  },
+  {
+    "id": 166,
+    "education_institution_id": 36329,
+    "district_id": 23
+  },
+  {
+    "id": 167,
+    "education_institution_id": 36267,
+    "district_id": 1
+  },
+  {
+    "id": 168,
+    "education_institution_id": 36227,
+    "district_id": 23
+  },
+  {
+    "id": 169,
+    "education_institution_id": 36226,
+    "district_id": 23
+  },
+  {
+    "id": 170,
+    "education_institution_id": 36219,
+    "district_id": 3
+  },
+  {
+    "id": 171,
+    "education_institution_id": 200173,
+    "district_id": 3
+  },
+  {
+    "id": 172,
+    "education_institution_id": 36334,
+    "district_id": 29
+  },
+  {
+    "id": 173,
+    "education_institution_id": 36351,
+    "district_id": 4
+  },
+  {
+    "id": 174,
+    "education_institution_id": 200176,
+    "district_id": 4
+  },
+  {
+    "id": 175,
+    "education_institution_id": 36261,
+    "district_id": 1
+  },
+  {
+    "id": 176,
+    "education_institution_id": 36356,
+    "district_id": 2
+  },
+  {
+    "id": 177,
+    "education_institution_id": 36343,
+    "district_id": 16
+  },
+  {
+    "id": 178,
+    "education_institution_id": 200180,
+    "district_id": 3
+  },
+  {
+    "id": 179,
+    "education_institution_id": 36305,
+    "district_id": 3
+  },
+  {
+    "id": 180,
+    "education_institution_id": 200183,
+    "district_id": 3
+  }
+]

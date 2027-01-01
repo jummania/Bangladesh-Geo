@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "tourist_place_id": 2,
+    "upazila_id": 47
+  },
+  {
+    "id": 2,
+    "tourist_place_id": 39,
+    "upazila_id": 51
+  },
+  {
+    "id": 3,
+    "tourist_place_id": 40,
+    "upazila_id": 51
+  },
+  {
+    "id": 4,
+    "tourist_place_id": 46,
+    "upazila_id": 47
+  },
+  {
+    "id": 5,
+    "tourist_place_id": 47,
+    "upazila_id": 51
+  },
+  {
+    "id": 6,
+    "tourist_place_id": 80,
+    "upazila_id": 447
+  },
+  {
+    "id": 7,
+    "tourist_place_id": 82,
+    "upazila_id": 448
+  },
+  {
+    "id": 8,
+    "tourist_place_id": 87,
+    "upazila_id": 172
+  },
+  {
+    "id": 9,
+    "tourist_place_id": 100,
+    "upazila_id": 447
+  },
+  {
+    "id": 10,
+    "tourist_place_id": 102,
+    "upazila_id": 447
+  },
+  {
+    "id": 11,
+    "tourist_place_id": 103,
+    "upazila_id": 448
+  },
+  {
+    "id": 12,
+    "tourist_place_id": 105,
+    "upazila_id": 172
+  },
+  {
+    "id": 13,
+    "tourist_place_id": 107,
+    "upazila_id": 372
+  },
+  {
+    "id": 14,
+    "tourist_place_id": 110,
+    "upazila_id": 172
+  },
+  {
+    "id": 15,
+    "tourist_place_id": 111,
+    "upazila_id": 447
+  },
+  {
+    "id": 16,
+    "tourist_place_id": 123,
+    "upazila_id": 373
+  },
+  {
+    "id": 17,
+    "tourist_place_id": 141,
+    "upazila_id": 177
+  },
+  {
+    "id": 18,
+    "tourist_place_id": 145,
+    "upazila_id": 177
+  },
+  {
+    "id": 19,
+    "tourist_place_id": 146,
+    "upazila_id": 184
+  },
+  {
+    "id": 20,
+    "tourist_place_id": 150,
+    "upazila_id": 184
+  },
+  {
+    "id": 21,
+    "tourist_place_id": 151,
+    "upazila_id": 178
+  },
+  {
+    "id": 22,
+    "tourist_place_id": 175,
+    "upazila_id": 255
+  },
+  {
+    "id": 23,
+    "tourist_place_id": 705,
+    "upazila_id": 74
+  },
+  {
+    "id": 24,
+    "tourist_place_id": 729,
+    "upazila_id": 74
+  },
+  {
+    "id": 25,
+    "tourist_place_id": 734,
+    "upazila_id": 76
+  },
+  {
+    "id": 26,
+    "tourist_place_id": 745,
+    "upazila_id": 289
+  },
+  {
+    "id": 27,
+    "tourist_place_id": 746,
+    "upazila_id": 290
+  },
+  {
+    "id": 28,
+    "tourist_place_id": 747,
+    "upazila_id": 456
+  },
+  {
+    "id": 29,
+    "tourist_place_id": 863,
+    "upazila_id": 175
+  },
+  {
+    "id": 30,
+    "tourist_place_id": 1706,
+    "upazila_id": 184
+  },
+  {
+    "id": 31,
+    "tourist_place_id": 1733,
+    "upazila_id": 101
+  },
+  {
+    "id": 32,
+    "tourist_place_id": 1733,
+    "upazila_id": 490
+  },
+  {
+    "id": 33,
+    "tourist_place_id": 1864,
+    "upazila_id": 289
+  },
+  {
+    "id": 34,
+    "tourist_place_id": 2427,
+    "upazila_id": 448
+  },
+  {
+    "id": 35,
+    "tourist_place_id": 2430,
+    "upazila_id": 177
+  },
+  {
+    "id": 36,
+    "tourist_place_id": 2456,
+    "upazila_id": 447
+  },
+  {
+    "id": 37,
+    "tourist_place_id": 2474,
+    "upazila_id": 447
+  },
+  {
+    "id": 38,
+    "tourist_place_id": 2479,
+    "upazila_id": 446
+  },
+  {
+    "id": 39,
+    "tourist_place_id": 2492,
+    "upazila_id": 448
+  },
+  {
+    "id": 40,
+    "tourist_place_id": 10001,
+    "upazila_id": 75
+  },
+  {
+    "id": 41,
+    "tourist_place_id": 10007,
+    "upazila_id": 14
+  },
+  {
+    "id": 42,
+    "tourist_place_id": 10013,
+    "upazila_id": 373
+  },
+  {
+    "id": 43,
+    "tourist_place_id": 10014,
+    "upazila_id": 373
+  },
+  {
+    "id": 44,
+    "tourist_place_id": 10016,
+    "upazila_id": 175
+  },
+  {
+    "id": 45,
+    "tourist_place_id": 10017,
+    "upazila_id": 447
+  },
+  {
+    "id": 46,
+    "tourist_place_id": 10023,
+    "upazila_id": 448
+  },
+  {
+    "id": 47,
+    "tourist_place_id": 10024,
+    "upazila_id": 75
+  },
+  {
+    "id": 48,
+    "tourist_place_id": 10033,
+    "upazila_id": 177
+  },
+  {
+    "id": 49,
+    "tourist_place_id": 10038,
+    "upazila_id": 47
+  },
+  {
+    "id": 50,
+    "tourist_place_id": 10039,
+    "upazila_id": 372
+  },
+  {
+    "id": 51,
+    "tourist_place_id": 10040,
+    "upazila_id": 445
+  },
+  {
+    "id": 52,
+    "tourist_place_id": 11002,
+    "upazila_id": 448
+  },
+  {
+    "id": 53,
+    "tourist_place_id": 11004,
+    "upazila_id": 448
+  },
+  {
+    "id": 54,
+    "tourist_place_id": 11006,
+    "upazila_id": 184
+  },
+  {
+    "id": 55,
+    "tourist_place_id": 11007,
+    "upazila_id": 447
+  },
+  {
+    "id": 56,
+    "tourist_place_id": 11008,
+    "upazila_id": 184
+  },
+  {
+    "id": 57,
+    "tourist_place_id": 11009,
+    "upazila_id": 184
+  },
+  {
+    "id": 58,
+    "tourist_place_id": 11010,
+    "upazila_id": 448
+  },
+  {
+    "id": 59,
+    "tourist_place_id": 11011,
+    "upazila_id": 447
+  },
+  {
+    "id": 60,
+    "tourist_place_id": 11012,
+    "upazila_id": 447
+  },
+  {
+    "id": 61,
+    "tourist_place_id": 11013,
+    "upazila_id": 446
+  },
+  {
+    "id": 62,
+    "tourist_place_id": 11014,
+    "upazila_id": 448
+  },
+  {
+    "id": 63,
+    "tourist_place_id": 11018,
+    "upazila_id": 172
+  },
+  {
+    "id": 64,
+    "tourist_place_id": 11019,
+    "upazila_id": 448
+  },
+  {
+    "id": 65,
+    "tourist_place_id": 11022,
+    "upazila_id": 456
+  },
+  {
+    "id": 66,
+    "tourist_place_id": 11023,
+    "upazila_id": 38
+  },
+  {
+    "id": 67,
+    "tourist_place_id": 11023,
+    "upazila_id": 325
+  },
+  {
+    "id": 68,
+    "tourist_place_id": 11023,
+    "upazila_id": 327
+  },
+  {
+    "id": 69,
+    "tourist_place_id": 11024,
+    "upazila_id": 320
+  },
+  {
+    "id": 70,
+    "tourist_place_id": 11025,
+    "upazila_id": 51
+  },
+  {
+    "id": 71,
+    "tourist_place_id": 11027,
+    "upazila_id": 5
+  },
+  {
+    "id": 72,
+    "tourist_place_id": 11029,
+    "upazila_id": 374
+  },
+  {
+    "id": 73,
+    "tourist_place_id": 11030,
+    "upazila_id": 172
+  },
+  {
+    "id": 74,
+    "tourist_place_id": 11032,
+    "upazila_id": 374
+  },
+  {
+    "id": 75,
+    "tourist_place_id": 11034,
+    "upazila_id": 448
+  },
+  {
+    "id": 76,
+    "tourist_place_id": 11035,
+    "upazila_id": 175
+  }
+]

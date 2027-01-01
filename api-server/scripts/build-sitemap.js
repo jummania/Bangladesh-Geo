@@ -16,7 +16,7 @@ const slugifyEn = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, ''
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const slugifyBn = v => String(v).normalize('NFC').toLowerCase()
   .replace(/[^\p{L}\p{M}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
-const TABLE_EN = { rivers: 'River', 'mass-graves': 'Killing Field & Mass Grave' };
+const TABLE_EN = { 'mass-graves': 'Killing Field & Mass Grave' };
 const slugOf = (row, table) => (row.name_en && slugifyEn(row.name_en))
   || (row.name_bn && slugifyBn(row.name_bn))
   || (row.local_name && slugifyBn(row.local_name))
@@ -29,14 +29,12 @@ const TABLES = {
   municipalities: 'municipalities', 'municipality-areas': 'municipality_areas',
   'special-units': 'special_units', 'mass-graves': 'mass_graves',
   postcodes: 'postcodes', thanas: 'thanas', 'post-offices': 'post_offices',
-  'tourist-places': 'tourist_places', rivers: 'rivers', haors: 'haors',
-  bils: 'bils', islands: 'islands', chars: 'chars', hills: 'hills',
-  waterfalls: 'waterfalls',
+  'tourist-places': 'tourist_places',
+  rivers: 'rivers', haors: 'haors', bils: 'bils', islands: 'islands', chars: 'chars',
   'railway-stations': 'railway_stations', airports: 'airports',
-  ports: 'ports', universities: 'universities',
+  ports: 'ports',
   'health-facilities': 'health_facilities',
   'education-institutions': 'education_institutions',
-  'primary-schools': 'primary_schools',
   'power-plants': 'power_plants',
   cantonments: 'cantonments',
   hatbazars: 'hatbazars',
@@ -44,7 +42,7 @@ const TABLES = {
   'bus-terminals': 'bus_terminals',
   mouzas: 'mouzas',
   'bank-branches': 'bank_branches',
-  'medical-colleges': 'medical_colleges', 'gas-fields': 'gas_fields',
+  'gas-fields': 'gas_fields',
   'gi-products': 'gi_products',
   'export-processing-zones': 'export_processing_zones',
   'weather-stations': 'weather_stations',
@@ -53,9 +51,8 @@ const TABLES = {
 const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
   'city-corporations', 'city-areas', 'municipalities', 'municipality-areas',
   'thanas', 'special-units', 'mass-graves', 'postcodes', 'post-offices',
-  'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'hills',
-  'waterfalls', 'railway-stations', 'airports', 'ports',
-  'universities', 'health-facilities', 'education-institutions', 'primary-schools', 'power-plants', 'cantonments', 'bank-branches', 'mouzas', 'medical-colleges', 'gas-fields', 'hatbazars', 'fire-stations', 'bus-terminals',
+  'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'railway-stations', 'airports', 'ports',
+  'health-facilities', 'education-institutions', 'power-plants', 'cantonments', 'bank-branches', 'mouzas', 'gas-fields', 'hatbazars', 'fire-stations', 'bus-terminals',
   'gi-products', 'export-processing-zones', 'weather-stations'];
 const rowsOf = t => JSON.parse(fs.readFileSync(
   path.join(root, 'data', 'json', TABLES[t] + '.json'), 'utf8'));

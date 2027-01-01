@@ -174,6 +174,8 @@ function classify(nameBn){
 // memorial, and the 451 religious places are not all called
 // pilgrimage sites; only rows whose own text says তীর্থ get that tag.
 const TAG_LABELS={
+ hills:['পাহাড়সমূহ','Hills'],
+ waterfalls:['ঝরনাসমূহ','Waterfalls'],
  liberation_war_memorial:['মুক্তিযুদ্ধের স্মৃতিস্তম্ভ','Liberation War memorial'],
  historic_fort:['ঐতিহাসিক দুর্গ','Historic fort'],
  archaeological_museum:['প্রত্নতাত্ত্বিক জাদুঘর','Archaeological museum'],
@@ -186,6 +188,7 @@ const TAG_LABELS={
  pond:['পুকুর ও জলাশয়','Pond & waterbody'],
  reservoir:['জলাধার','Reservoir'],
 };
+const NATURE_ORDER=['hills','waterfalls'];
 const TAG_ORDER=['liberation_war_memorial','historic_fort',
  'archaeological_museum','heritage_structure','pilgrimage_site',
  'cultural_centre','forests_national_parks'];
@@ -202,6 +205,11 @@ const STRUCTURE_TYPES=new Set(['house','mosque','temple','shrine',
 function classifyTags(row,type){
  const name=String(row.name_bn||''),desc=String(row.description||'');
  const text=name+' '+desc,tags=[];
+ // Only hills/waterfalls are merged into tourist places; they keep
+ // their identity in nature_kind, plural tag = old list filter.
+ // Rivers/haors/bils/islands/chars are their own tables again.
+ if(row.nature_kind==='hill'||row.nature_kind==='waterfall')
+   tags.push(row.nature_kind+'s');
  // Memorial/sculpture (or a named স্তম্ভ/স্মৃতি কমপ্লেক্স) whose own
  // text ties it to 1971: মুক্তিযুদ্ধ, বধ্যভূমি, গণকবর, বীরশ্রেষ্ঠ…
  const memorialLike=type==='memorial'||type==='sculpture'
@@ -262,4 +270,4 @@ function classifyTags(row,type){
  if(row.forest_type||type==='forest')tags.push('forests_national_parks');
  return tags;
 }
-module.exports={LABELS,ORDER,GROUPS,groupOf,classify,TAG_LABELS,TAG_ORDER,WATER_ORDER,classifyTags};
+module.exports={LABELS,ORDER,GROUPS,groupOf,classify,TAG_LABELS,TAG_ORDER,NATURE_ORDER,WATER_ORDER,classifyTags};

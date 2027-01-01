@@ -1,0 +1,472 @@
+[
+  {
+    "id": 1,
+    "education_institution_id": 36239,
+    "upazila_id": 365
+  },
+  {
+    "id": 2,
+    "education_institution_id": 36211,
+    "upazila_id": 45
+  },
+  {
+    "id": 3,
+    "education_institution_id": 36222,
+    "upazila_id": 59
+  },
+  {
+    "id": 4,
+    "education_institution_id": 36237,
+    "upazila_id": 148
+  },
+  {
+    "id": 5,
+    "education_institution_id": 36253,
+    "upazila_id": 77
+  },
+  {
+    "id": 6,
+    "education_institution_id": 36228,
+    "upazila_id": 185
+  },
+  {
+    "id": 7,
+    "education_institution_id": 36247,
+    "upazila_id": 8
+  },
+  {
+    "id": 8,
+    "education_institution_id": 36233,
+    "upazila_id": 371
+  },
+  {
+    "id": 9,
+    "education_institution_id": 36208,
+    "upazila_id": 460
+  },
+  {
+    "id": 10,
+    "education_institution_id": 36214,
+    "upazila_id": 343
+  },
+  {
+    "id": 11,
+    "education_institution_id": 36229,
+    "upazila_id": 185
+  },
+  {
+    "id": 12,
+    "education_institution_id": 36215,
+    "upazila_id": 472
+  },
+  {
+    "id": 13,
+    "education_institution_id": 36240,
+    "upazila_id": 98
+  },
+  {
+    "id": 14,
+    "education_institution_id": 36216,
+    "upazila_id": 367
+  },
+  {
+    "id": 15,
+    "education_institution_id": 36252,
+    "upazila_id": 77
+  },
+  {
+    "id": 16,
+    "education_institution_id": 36234,
+    "upazila_id": 354
+  },
+  {
+    "id": 17,
+    "education_institution_id": 36249,
+    "upazila_id": 345
+  },
+  {
+    "id": 18,
+    "education_institution_id": 36243,
+    "upazila_id": 369
+  },
+  {
+    "id": 19,
+    "education_institution_id": 36231,
+    "upazila_id": 376
+  },
+  {
+    "id": 20,
+    "education_institution_id": 36207,
+    "upazila_id": 114
+  },
+  {
+    "id": 21,
+    "education_institution_id": 36221,
+    "upazila_id": 51
+  },
+  {
+    "id": 22,
+    "education_institution_id": 36217,
+    "upazila_id": 14
+  },
+  {
+    "id": 23,
+    "education_institution_id": 36213,
+    "upazila_id": 51
+  },
+  {
+    "id": 24,
+    "education_institution_id": 36218,
+    "upazila_id": 170
+  },
+  {
+    "id": 25,
+    "education_institution_id": 36246,
+    "upazila_id": 29
+  },
+  {
+    "id": 26,
+    "education_institution_id": 36241,
+    "upazila_id": 323
+  },
+  {
+    "id": 27,
+    "education_institution_id": 200041,
+    "upazila_id": 470
+  },
+  {
+    "id": 28,
+    "education_institution_id": 36230,
+    "upazila_id": 186
+  },
+  {
+    "id": 29,
+    "education_institution_id": 36224,
+    "upazila_id": 433
+  },
+  {
+    "id": 30,
+    "education_institution_id": 36236,
+    "upazila_id": 454
+  },
+  {
+    "id": 31,
+    "education_institution_id": 36210,
+    "upazila_id": 400
+  },
+  {
+    "id": 32,
+    "education_institution_id": 36250,
+    "upazila_id": 420
+  },
+  {
+    "id": 33,
+    "education_institution_id": 36232,
+    "upazila_id": 377
+  },
+  {
+    "id": 34,
+    "education_institution_id": 200049,
+    "upazila_id": 403
+  },
+  {
+    "id": 35,
+    "education_institution_id": 200049,
+    "upazila_id": 500
+  },
+  {
+    "id": 36,
+    "education_institution_id": 36251,
+    "upazila_id": 481
+  },
+  {
+    "id": 37,
+    "education_institution_id": 200051,
+    "upazila_id": 389
+  },
+  {
+    "id": 38,
+    "education_institution_id": 36248,
+    "upazila_id": 430
+  },
+  {
+    "id": 39,
+    "education_institution_id": 36238,
+    "upazila_id": 394
+  },
+  {
+    "id": 40,
+    "education_institution_id": 36238,
+    "upazila_id": 461
+  },
+  {
+    "id": 41,
+    "education_institution_id": 36209,
+    "upazila_id": 341
+  },
+  {
+    "id": 42,
+    "education_institution_id": 200055,
+    "upazila_id": 438
+  },
+  {
+    "id": 43,
+    "education_institution_id": 36242,
+    "upazila_id": 406
+  },
+  {
+    "id": 44,
+    "education_institution_id": 200057,
+    "upazila_id": 385
+  },
+  {
+    "id": 45,
+    "education_institution_id": 200059,
+    "upazila_id": 124
+  },
+  {
+    "id": 46,
+    "education_institution_id": 36269,
+    "upazila_id": 51
+  },
+  {
+    "id": 47,
+    "education_institution_id": 36307,
+    "upazila_id": 59
+  },
+  {
+    "id": 48,
+    "education_institution_id": 36310,
+    "upazila_id": 59
+  },
+  {
+    "id": 49,
+    "education_institution_id": 36259,
+    "upazila_id": 44
+  },
+  {
+    "id": 50,
+    "education_institution_id": 36347,
+    "upazila_id": 124
+  },
+  {
+    "id": 51,
+    "education_institution_id": 36309,
+    "upazila_id": 59
+  },
+  {
+    "id": 52,
+    "education_institution_id": 36313,
+    "upazila_id": 59
+  },
+  {
+    "id": 53,
+    "education_institution_id": 36297,
+    "upazila_id": 214
+  },
+  {
+    "id": 54,
+    "education_institution_id": 36359,
+    "upazila_id": 470
+  },
+  {
+    "id": 55,
+    "education_institution_id": 36336,
+    "upazila_id": 214
+  },
+  {
+    "id": 56,
+    "education_institution_id": 36308,
+    "upazila_id": 59
+  },
+  {
+    "id": 57,
+    "education_institution_id": 36358,
+    "upazila_id": 77
+  },
+  {
+    "id": 58,
+    "education_institution_id": 36287,
+    "upazila_id": 59
+  },
+  {
+    "id": 59,
+    "education_institution_id": 36272,
+    "upazila_id": 472
+  },
+  {
+    "id": 60,
+    "education_institution_id": 36274,
+    "upazila_id": 402
+  },
+  {
+    "id": 61,
+    "education_institution_id": 36338,
+    "upazila_id": 391
+  },
+  {
+    "id": 62,
+    "education_institution_id": 36333,
+    "upazila_id": 208
+  },
+  {
+    "id": 63,
+    "education_institution_id": 36331,
+    "upazila_id": 377
+  },
+  {
+    "id": 64,
+    "education_institution_id": 36353,
+    "upazila_id": 63
+  },
+  {
+    "id": 65,
+    "education_institution_id": 36337,
+    "upazila_id": 219
+  },
+  {
+    "id": 66,
+    "education_institution_id": 36346,
+    "upazila_id": 168
+  },
+  {
+    "id": 67,
+    "education_institution_id": 36270,
+    "upazila_id": 255
+  },
+  {
+    "id": 68,
+    "education_institution_id": 36350,
+    "upazila_id": 413
+  },
+  {
+    "id": 69,
+    "education_institution_id": 36328,
+    "upazila_id": 185
+  },
+  {
+    "id": 70,
+    "education_institution_id": 36349,
+    "upazila_id": 410
+  },
+  {
+    "id": 71,
+    "education_institution_id": 36335,
+    "upazila_id": 385
+  },
+  {
+    "id": 72,
+    "education_institution_id": 36327,
+    "upazila_id": 82
+  },
+  {
+    "id": 73,
+    "education_institution_id": 36271,
+    "upazila_id": 471
+  },
+  {
+    "id": 74,
+    "education_institution_id": 36348,
+    "upazila_id": 408
+  },
+  {
+    "id": 75,
+    "education_institution_id": 36355,
+    "upazila_id": 34
+  },
+  {
+    "id": 76,
+    "education_institution_id": 36273,
+    "upazila_id": 472
+  },
+  {
+    "id": 77,
+    "education_institution_id": 36254,
+    "upazila_id": 114
+  },
+  {
+    "id": 78,
+    "education_institution_id": 36332,
+    "upazila_id": 207
+  },
+  {
+    "id": 79,
+    "education_institution_id": 36345,
+    "upazila_id": 148
+  },
+  {
+    "id": 80,
+    "education_institution_id": 36255,
+    "upazila_id": 114
+  },
+  {
+    "id": 81,
+    "education_institution_id": 36256,
+    "upazila_id": 114
+  },
+  {
+    "id": 82,
+    "education_institution_id": 36258,
+    "upazila_id": 399
+  },
+  {
+    "id": 83,
+    "education_institution_id": 36257,
+    "upazila_id": 372
+  },
+  {
+    "id": 84,
+    "education_institution_id": 36360,
+    "upazila_id": 77
+  },
+  {
+    "id": 85,
+    "education_institution_id": 36339,
+    "upazila_id": 142
+  },
+  {
+    "id": 86,
+    "education_institution_id": 36330,
+    "upazila_id": 193
+  },
+  {
+    "id": 87,
+    "education_institution_id": 36311,
+    "upazila_id": 59
+  },
+  {
+    "id": 88,
+    "education_institution_id": 36344,
+    "upazila_id": 148
+  },
+  {
+    "id": 89,
+    "education_institution_id": 36329,
+    "upazila_id": 185
+  },
+  {
+    "id": 90,
+    "education_institution_id": 36227,
+    "upazila_id": 185
+  },
+  {
+    "id": 91,
+    "education_institution_id": 36226,
+    "upazila_id": 185
+  },
+  {
+    "id": 92,
+    "education_institution_id": 36334,
+    "upazila_id": 385
+  },
+  {
+    "id": 93,
+    "education_institution_id": 36356,
+    "upazila_id": 345
+  },
+  {
+    "id": 94,
+    "education_institution_id": 36343,
+    "upazila_id": 147
+  }
+]

@@ -1,6 +1,6 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for Bangladesh: 41 main tables (359,714 rows) + 34 junction tables — administration, nature, transport, education, health, places, services and economy.
+Open dataset, REST API and website for Bangladesh: 36 main tables (359,046 rows) + 31 junction tables (377,581 rows total) — administration, nature, transport, education, health, places, services and economy.
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
@@ -19,9 +19,9 @@ Open dataset, REST API and website for Bangladesh: 41 main tables (359,714 rows)
 Bangladesh as lists you can browse, search and build with:
 
 - **Administration** — division → district → upazila → union → village and mouza, plus city corporations and their areas, municipalities and their areas, thanas and special units. Every place is linked to the bigger place it belongs to.
-- **Nature & water** — rivers, haors, bils, islands, chars, hills, waterfalls and weather stations (forests & national parks are in tourist places, filter `tag=forests_national_parks`).
+- **Nature & water** — rivers, haors, bils, islands, chars, hills and waterfalls live in tourist places (`nature_kind`, filter `tag=rivers` / `tag=haors` / …; forests & national parks `tag=forests_national_parks`), plus weather stations.
 - **Transport** — railway stations, airports, river, sea and land ports, and bus terminals.
-- **Education & health** — universities, schools, colleges and madrasas, government primary schools, medical colleges and health facilities.
+- **Education & health** — education institutions (universities `category=university`, government primary schools `category=primary_school`, plus schools/colleges/madrasas) and health facilities (medical colleges `category=medical_college`).
 - **Places & services** — tourist places, post offices and postcodes, 1971 mass graves (বধ্যভূমি / গণকবর), cantonments and fire stations.
 - **Economy & resources** — GI products, EPZs, gas fields, bank branches, hatbazars and power plants.
 
@@ -64,8 +64,8 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `bils` | বিল | 2,844 |
 | `islands` | দ্বীপ | 108 |
 | `chars` | চর | 81 |
-| `hills` | পাহাড় | 35 |
-| `waterfalls` | ঝরনা | 40 |
+| `tourist_places` (`tag=hills`) | পাহাড় | 35 |
+| `tourist_places` (`tag=waterfalls`) | ঝরনা | 40 |
 | `weather_stations` | আবহাওয়া কেন্দ্র | 51 |
 
 **Transport (যাতায়াত)**
@@ -81,17 +81,17 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 
 | Table | বাংলা | Rows |
 |---|---|---:|
-| `universities` | বিশ্ববিদ্যালয় | 181 |
-| `education_institutions` | শিক্ষা প্রতিষ্ঠান | 36,534 |
-| `primary_schools` | সরকারি প্রাথমিক বিদ্যালয় | 65,569 |
-| `medical_colleges` | মেডিকেল কলেজ | 115 |
-| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,458 |
+| `education_institutions` | শিক্ষা প্রতিষ্ঠান | 101,750 |
+| `education_institutions` (`category=university`) | বিশ্ববিদ্যালয় | 181 |
+| `education_institutions` (`category=primary_school`) | সরকারি প্রাথমিক বিদ্যালয় | 65,791 |
+| `health_facilities` | স্বাস্থ্য প্রতিষ্ঠান | 39,479 |
+| `health_facilities` (`category=medical_college`) | মেডিকেল কলেজ | 131 |
 
 **Places & Services (জায়গা ও সেবা)**
 
 | Table | বাংলা | Rows |
 |---|---|---:|
-| `tourist_places` | ভ্রমণের জায়গা | 2,523 |
+| `tourist_places` | ভ্রমণের জায়গা | 2,558 |
 | `post_offices` | পোস্ট অফিস | 9,788 |
 | `postcodes` | পোস্টকোড | 1,404 |
 | `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 |
@@ -109,13 +109,13 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `hatbazars` | হাটবাজার | 8,499 |
 | `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
 
-Many-to-many relations: 34 junction tables (e.g. `river_districts`, `haor_upazilas`) in the same folders.
+Many-to-many relations: 31 junction tables (e.g. `tourist_place_districts`, `education_institution_districts`, `port_rivers`) in the same folders.
 
 | Format | Location | Use |
 |---|---|---|
 | JSON | [`data/json/`](data/json/) | Apps, websites, APIs |
 | CSV | [`data/csv/`](data/csv/) | Spreadsheets, analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (75 tables, PKs, parent indexes) |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (67 tables, PKs, parent indexes) |
 | API/website | [`api-server/`](api-server/) | Deployed API + UI source |
 
 ### Schema
@@ -124,21 +124,22 @@ Same table/field names in JSON, CSV and SQL. Main tables: `id`, `name_bn`, `name
 
 | Field | Present in | Meaning |
 |---|---|---|
-| `id` | all 75 tables | Primary key; stable, never reused |
+| `id` | all 67 tables | Primary key; stable, never reused |
 | `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Smallest evidenced parent; unused alternatives `null` |
 | `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | Parent river; postcode |
-| `name_bn`, `name_en` | all 41 main tables | Bengali / English name; may be `null` |
-| `type`, `status`, `tags` | 17, 2 and 1 main tables | Category/status code; array if multi-category |
+| `name_bn`, `name_en` | all 36 main tables | Bengali / English name; may be `null` |
+| `type`, `status`, `tags` | 12, 2 and 1 main tables | Category/status code; array if multi-category |
+| `nature_kind`, `category` | `tourist_places`; `education_institutions`, `health_facilities` | Merged-list kind (`river`/`haor`/…; `university`/`primary_school`/`medical_college`) |
 | `formed_year` | 8 administrative tables | Year formed, where documented |
 | `bbs_code` | 10 administrative tables | Official BBS/geocode id |
 | `code`, `eiin`, `station_code`, `bank_code`, `branch_code`, `iata`, `icao`, `wmo_id`, `registration_no`, `postcode` | various | Official code |
 | `latitude`, `longitude` | 20 main tables | Decimal degrees; `null` if unverified |
-| `coordinate_precision` | 4 main tables | Exact / approximate / centroid |
+| `coordinate_precision` | 9 main tables | Exact / approximate / centroid |
 | `households`, `population`, `population_male`, `population_female`, `population_hijra` | `villages`, `city_areas`, `municipality_areas` | Census 2022 counts |
-| `description_bn`, `description_en`, `description` | 2 main tables (rivers, mass graves) | Source text |
+| `description_bn`, `description_en`, `description` | `tourist_places`, `mass_graves` | Source text |
 | `address_bn`, `address_en`, `location_text` | various | Address / location text |
 
-Table-specific examples: `ward`/`ward_code`, `mauza_en`/`mauza_code`/`village_code`, `length_km`/`source_mouth`/`outfall_mouth` (rivers), `area_ha`/`area_acres`, `height_m`, `segments` (haors/bils), `line_bn`/`line_en` (railway), `level`/`management`/`is_mpo` (education), `agency`/`is_private` (health), `cluster_bn`/`cluster_en` (primary), `fuel`/`ownership` (power), `registered_name_bn/en` (GI).
+Table-specific examples: `ward`/`ward_code`, `mauza_en`/`mauza_code`/`village_code`, `length_km`/`source_mouth`/`outfall_mouth`/`local_name` (river rows), `area_ha`/`area_acres`, `height_m`, `segments` (haor/bil rows), `char_type` (char rows), `line_bn`/`line_en` (railway), `level`/`management`/`is_mpo`/`university_type`/`primary_type` (education), `agency`/`is_private`/`medical_type` (health), `cluster_bn`/`cluster_en` (primary rows), `fuel`/`ownership` (power), `registered_name_bn/en` (GI).
 
 Field order: `id`, parent ids (smallest→largest), `name_bn`, `name_en`, rest. Junctions: `id`, entity id, parent id. Many-to-many is canonical in junctions, not id arrays (except `ports` `union_ids`/`thana_ids`).
 
@@ -168,19 +169,21 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/postcodes?postcode=` · `/api/post-offices?district_id=` | Postcodes / post offices |
 | `GET /api/mass-graves?district_id=` | 1971 mass graves |
 | `GET /api/special-units` | Cantonments, reserved forests |
-| `GET /api/tourist-places?district_id=&type=&tag=` | Tourist places (type/tag filters, e.g. `type=museum`, `tag=historic_fort`) |
-| `GET /api/rivers?district_ids=` | Rivers (also `haors`, `bils`, `islands`, `chars`, `hills`, `waterfalls`) |
-| `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`, `universities`) |
-| `GET /api/primary-schools?code=&type=` | Primary schools (also `education-institutions`, `health-facilities`, `medical-colleges`) |
+| `GET /api/tourist-places?district_id=&type=&tag=` | Tourist places incl. nature (e.g. `tag=rivers`, `tag=haors`, `type=museum`, `tag=historic_fort`; `nature_kind=`, `parent_river_id=`) |
+| `GET /api/tourist-places?tag=bils&district_ids=` | Nature subsets by tag (rivers/haors/bils/islands/chars/hills/waterfalls) |
+| `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`) |
+| `GET /api/education-institutions?category=university` | Universities (also `category=primary_school`); `GET /api/health-facilities?category=medical_college` medical colleges |
 | `GET /api/hatbazars?district_id=&type=` | Hatbazars (also `mouzas`, `bank-branches`, `cantonments`, `power-plants`, `gas-fields`, `gi-products`, `export-processing-zones`, `weather-stations`) |
 | `GET /api/fire-stations?district_id=&type=` | Fire stations |
 | `GET /api/bus-terminals?district_id=&type=` | Bus terminals (unverified source) |
-| `GET /api/river-districts?river_id=` | Junctions: `<entity>-divisions/districts/upazilas`, `port-rivers` |
+| `GET /api/tourist-place-districts?tourist_place_id=` | Junctions: `<entity>-divisions/districts/upazilas` (tourist-place, education-institution, port, airport, railway-station), `port-rivers` |
 | `GET /api/analysis` | Division/district comparison (UI: `/analysis`) |
 | `GET /api/<table>/<id>` | One row |
-| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,662 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
+| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,573 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
 
 Parent filters resolve through the chain (e.g. `/api/villages?district_id=`); same on UI URLs. `type`/`status` filters accept code, Bengali or English label, exact match only. Numeric ranges: `min_<field>`/`max_<field>` (e.g. `min_population`, `min_length_km`); inapplicable/inverted → `400`.
+
+Rebuild everything from `data/json` (CSV, MySQL SQL dump, SQLite, search index, sitemap) with one command: `node api-server/scripts/build-all.js`.
 
 ## Examples
 
@@ -193,7 +196,7 @@ curl "https://geo.jummania.com/api/search?q=gulshan"
 
 ## Data quality
 
-- 42 main + 34 junction tables; JSON/CSV/SQL match: 378,249 rows.
+- 36 main + 31 junction tables; 377,581 rows. Old waterfall/hill/university/primary/medical URLs 301 to the merged tag/category lists and keeper rows.
 - Census 2022: 90,049 villages, population 165,158,616.
 - Smallest evidenced parent; unverified values stay `null`, never guessed.
 - Partial sources labelled; completeness not claimed.
@@ -219,7 +222,11 @@ curl "https://geo.jummania.com/api/search?q=gulshan"
 | Bus terminals | AllOfBD (allofbd.com/bus) — private, 'Unverified', completeness not claimed |
 | Hatbazars | gov.bd upazila portals; OpenStreetMap (ODbL 1.0, © contributors) 1,526 rows + 1,862 coordinates; SocialBangla 2,771 rows |
 | Primary schools | DPE IPEMIS directory, 28 Dec 2026 |
-| Tourist, nature, transport, universities | Government first (Parjatan, official river list, Fisheries/DBHWD, WARPO, Forest Dept, Railway, CAAB, BLPA/BIWTA, UGC); supporting labelled — [docs/SOURCES.md](docs/SOURCES.md), https://geo.jummania.com/sources |
+| Universities | UGC list (181) |
+| Medical colleges | DGME list (115 source rows; 131 categorized) |
+| Education institutions | BANBEIS 2024 + UGC + DPE IPEMIS, merged by `category` |
+| Health facilities | DGHS registry + DGME, merged by `category` |
+| Tourist, nature, transport | Government first (Parjatan, official river list, Fisheries/DBHWD, WARPO, Forest Dept, Railway, CAAB, BLPA/BIWTA, UGC); supporting labelled — [docs/SOURCES.md](docs/SOURCES.md), https://geo.jummania.com/sources |
 
 Government data remains its publishers'. Wikipedia/Wikivoyage text: CC BY-SA 4.0. GeoNames: CC BY 4.0. OSM hatbazar data: ODbL 1.0.
 

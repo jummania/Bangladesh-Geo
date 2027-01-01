@@ -39,7 +39,7 @@ function ancestors(row,field,depth){
 }
 const counts={};
 for(const field of FIELDS)counts[field]={};
-counts.rivers={};
+counts['rivers']={}; // river detail counts
 for(const [field,tables] of Object.entries(RELATED)){
   for(const t of tables){
     for(const row of load(TABLES[t].file)){
@@ -53,12 +53,12 @@ for(const [field,tables] of Object.entries(RELATED)){
 // Rivers: distributaries (parent_river_id) and ports on the river.
 for(const row of load('rivers')){
   if(row.parent_river_id==null)continue;
-  const byParent=counts.rivers[row.parent_river_id]||(counts.rivers[row.parent_river_id]={});
-  byParent.rivers=(byParent.rivers||0)+1;
+  const byParent=counts['rivers'][row.parent_river_id]||(counts['rivers'][row.parent_river_id]={});
+  byParent['rivers']=(byParent['rivers']||0)+1;
 }
 for(const row of load('ports')){
   for(const riverId of row.river_ids||[]){
-    const byParent=counts.rivers[riverId]||(counts.rivers[riverId]={});
+    const byParent=counts['rivers'][riverId]||(counts['rivers'][riverId]={});
     byParent.ports=(byParent.ports||0)+1;
   }
 }

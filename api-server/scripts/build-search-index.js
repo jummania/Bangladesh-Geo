@@ -23,8 +23,8 @@ const load=handler._load,TABLES=handler._TABLES,searchEntry=handler._searchEntry
 const SUPPLEMENT=/\bst\.?\s|ward|ওয়ার্ড|chittagong|chottogram|comilla|barisal|dacca|cox|jessore|bogra|shylet|বড়ই|ড়|ঢ়/;
 const tables=[],ids=[],fParts=[],supIdx=[],supParts=[];
 for(const [table,cfg] of Object.entries(TABLES)){
-  // Global search is place-only (plain259): 28 place tables,
-  // 195,662 rows. Junction rows and the 14 non-place lists
+  // Global search is place-only (plain259): 20 place tables,
+  // 195,573 rows. Junction rows and the 11 non-place lists
   // (school/hospital/bank/…) are not in the global index; their
   // per-table ?q= search scans their own table instead.
   if(!PLACE_TABLES.has(table))continue;
