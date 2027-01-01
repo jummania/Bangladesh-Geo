@@ -1628,7 +1628,7 @@ function touristFilter(params,active,activeTag){
  }
  return filterForm('/tourist-places',{...clean,...(branch?{branch}:{})},['branch','type','tag'],
   filterSelect('branch',L('শাখা','Branch'),branchOptions)
-  +(subOptions?filterSelect('type',L('ধরন','Type'),subOptions):'')
+  +(subOptions&&branch!=='other'?filterSelect('type',L('ধরন','Type'),subOptions):'')
   );
 }
 function mergedFilter(table,params,active){
