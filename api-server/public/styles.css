@@ -281,3 +281,6 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 .analysis-index{list-style:none;margin:12px 0;padding:0}
 .analysis-index li{border-bottom:1px solid var(--line)}
 .analysis-index a{display:block;padding:12px 4px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none}
+.chip.active{background:var(--green,#166534);color:#fff}

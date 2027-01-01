@@ -1635,10 +1635,12 @@ function mergedFilter(table,params,active){
    ?{university:181,primary_school:65791}:{medical_college:131}):{};
  if(!plain)for(const r of base)if(r.category)counts[r.category]=(counts[r.category]||0)+1;
  const totalAll=plain?(table==='education-institutions'?101750:39479):base.length;
- const options=filterOption('',L('সব','All'),totalAll,!active)
-  +opts.map(([v,bn,en])=>filterOption(v,isEn()?en:bn,counts[v]||0,active===v)).join('');
- return filterForm('/'+table,params,['category'],
-  filterSelect('category',L('বিশেষ তালিকা','Merged lists'),options));
+ const keep=Object.entries(params||{})
+  .filter(([k])=>k!=='category'&&k!=='page')
+  .map(([k,v])=>`${k}=${encodeURIComponent(v)}`).join('&');
+ const chip=(v,label,n)=>`<a class="chip${active===v||(!active&&!v)?' active':''}" href="/${table}?${keep?keep+'&':''}${v?'category='+v:''}#table-main">${esc(label)} (${bnNum(n)})</a>`;
+ return `<p class="chips">${chip('',L('সব','All'),totalAll)}`
+  +opts.map(([v,bn,en])=>chip(v,isEn()?en:bn,counts[v]||0)).join('')+'</p>';
 }
 // City areas carry thana as text only (no thana_id in data). Link it
 // only on evidenced resolution in the district of the row's city
