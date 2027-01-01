@@ -180,6 +180,7 @@ const TAG_LABELS={
  heritage_structure:['ঐতিহ্যবাহী স্থাপনা','Heritage structure'],
  pilgrimage_site:['ধর্মীয় তীর্থস্থান','Religious pilgrimage site'],
  cultural_centre:['সাংস্কৃতিক কেন্দ্র','Cultural centre'],
+ forests_national_parks:['বন ও জাতীয় উদ্যানসমূহ','Forests & national parks'],
  natural_lake:['হ্রদ','Lake'],
  dighi:['দীঘি','Dighi'],
  pond:['পুকুর ও জলাশয়','Pond & waterbody'],
@@ -187,7 +188,7 @@ const TAG_LABELS={
 };
 const TAG_ORDER=['liberation_war_memorial','historic_fort',
  'archaeological_museum','heritage_structure','pilgrimage_site',
- 'cultural_centre'];
+ 'cultural_centre','forests_national_parks'];
 // Water tags (Jumman, 2026-12-29, plain207): হ্রদ, জলাধার and the
 // forest types were asked after the six special tags. The lake type
 // mixes lakes, dighis and ponds (96 rows), so these tags split it by
@@ -255,6 +256,10 @@ function classifyTags(row,type){
   if(/কৃত্রিম হ্রদ|কৃত্রিম লেক|জলাধার|সেচ প্রকল্প/.test(desc))
    tags.push('reservoir');
  }
+ // Forests & national parks (plain268): former forests table merged
+ // into tourist places; forest_type carries the old type, and rows
+ // already typed forest by name belong to the same filter.
+ if(row.forest_type||type==='forest')tags.push('forests_national_parks');
  return tags;
 }
 module.exports={LABELS,ORDER,GROUPS,groupOf,classify,TAG_LABELS,TAG_ORDER,WATER_ORDER,classifyTags};

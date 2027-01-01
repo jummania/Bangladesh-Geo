@@ -1,6 +1,6 @@
 # Bangladesh Geo
 
-Open dataset, REST API and website for Bangladesh: 42 main tables (359,753 rows) + 37 junction tables — administration, nature, transport, education, health, places, services and economy.
+Open dataset, REST API and website for Bangladesh: 41 main tables (359,714 rows) + 34 junction tables — administration, nature, transport, education, health, places, services and economy.
 
 [![Live website](https://img.shields.io/badge/website-live-006a4e?style=flat-square)](https://geo.jummania.com/)
 [![API](https://img.shields.io/badge/API-free%2C%20no%20key-1f6feb?style=flat-square)](https://geo.jummania.com/api)
@@ -19,7 +19,7 @@ Open dataset, REST API and website for Bangladesh: 42 main tables (359,753 rows)
 Bangladesh as lists you can browse, search and build with:
 
 - **Administration** — division → district → upazila → union → village and mouza, plus city corporations and their areas, municipalities and their areas, thanas and special units. Every place is linked to the bigger place it belongs to.
-- **Nature & water** — rivers, haors, bils, islands, chars, hills, waterfalls, forests and weather stations.
+- **Nature & water** — rivers, haors, bils, islands, chars, hills, waterfalls and weather stations (forests & national parks are in tourist places, filter `tag=forests_national_parks`).
 - **Transport** — railway stations, airports, river, sea and land ports, and bus terminals.
 - **Education & health** — universities, schools, colleges and madrasas, government primary schools, medical colleges and health facilities.
 - **Places & services** — tourist places, post offices and postcodes, 1971 mass graves (বধ্যভূমি / গণকবর), cantonments and fire stations.
@@ -66,7 +66,6 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `chars` | চর | 81 |
 | `hills` | পাহাড় | 35 |
 | `waterfalls` | ঝরনা | 40 |
-| `forests` | বন ও জাতীয় উদ্যান | 53 |
 | `weather_stations` | আবহাওয়া কেন্দ্র | 51 |
 
 **Transport (যাতায়াত)**
@@ -92,7 +91,7 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 
 | Table | বাংলা | Rows |
 |---|---|---:|
-| `tourist_places` | ভ্রমণের জায়গা | 2,509 |
+| `tourist_places` | ভ্রমণের জায়গা | 2,523 |
 | `post_offices` | পোস্ট অফিস | 9,788 |
 | `postcodes` | পোস্টকোড | 1,404 |
 | `mass_graves` | বধ্যভূমি ও গণকবর | 3,058 |
@@ -110,13 +109,13 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `hatbazars` | হাটবাজার | 8,499 |
 | `power_plants` | বিদ্যুৎকেন্দ্র | 136 |
 
-Many-to-many relations: 37 junction tables (e.g. `river_districts`, `haor_upazilas`) in the same folders.
+Many-to-many relations: 34 junction tables (e.g. `river_districts`, `haor_upazilas`) in the same folders.
 
 | Format | Location | Use |
 |---|---|---|
 | JSON | [`data/json/`](data/json/) | Apps, websites, APIs |
 | CSV | [`data/csv/`](data/csv/) | Spreadsheets, analysis |
-| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (79 tables, PKs, parent indexes) |
+| SQL | [`data/jummania_bd_geo.sql`](data/jummania_bd_geo.sql) | MySQL/MariaDB (75 tables, PKs, parent indexes) |
 | API/website | [`api-server/`](api-server/) | Deployed API + UI source |
 
 ### Schema
@@ -125,10 +124,10 @@ Same table/field names in JSON, CSV and SQL. Main tables: `id`, `name_bn`, `name
 
 | Field | Present in | Meaning |
 |---|---|---|
-| `id` | all 79 tables | Primary key; stable, never reused |
+| `id` | all 75 tables | Primary key; stable, never reused |
 | `mouza_id`, `village_id`, `city_area_id`, `municipality_area_id`, `union_id`, `thana_id`, `municipality_id`, `city_corporation_id`, `special_unit_id`, `upazila_id`, `district_id`, `division_id` | tables with a place parent | Smallest evidenced parent; unused alternatives `null` |
 | `parent_river_id`, `postcode_id` | `rivers`, `post_offices` | Parent river; postcode |
-| `name_bn`, `name_en` | all 42 main tables | Bengali / English name; may be `null` |
+| `name_bn`, `name_en` | all 41 main tables | Bengali / English name; may be `null` |
 | `type`, `status`, `tags` | 17, 2 and 1 main tables | Category/status code; array if multi-category |
 | `formed_year` | 8 administrative tables | Year formed, where documented |
 | `bbs_code` | 10 administrative tables | Official BBS/geocode id |
@@ -170,7 +169,7 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/mass-graves?district_id=` | 1971 mass graves |
 | `GET /api/special-units` | Cantonments, reserved forests |
 | `GET /api/tourist-places?district_id=&type=&tag=` | Tourist places (type/tag filters, e.g. `type=museum`, `tag=historic_fort`) |
-| `GET /api/rivers?district_ids=` | Rivers (also `haors`, `bils`, `islands`, `chars`, `hills`, `waterfalls`, `forests`) |
+| `GET /api/rivers?district_ids=` | Rivers (also `haors`, `bils`, `islands`, `chars`, `hills`, `waterfalls`) |
 | `GET /api/railway-stations?district_ids=` | Railway stations (also `airports`, `ports`, `universities`) |
 | `GET /api/primary-schools?code=&type=` | Primary schools (also `education-institutions`, `health-facilities`, `medical-colleges`) |
 | `GET /api/hatbazars?district_id=&type=` | Hatbazars (also `mouzas`, `bank-branches`, `cantonments`, `power-plants`, `gas-fields`, `gi-products`, `export-processing-zones`, `weather-stations`) |
@@ -179,7 +178,7 @@ Pagination: `page`, `perPage` 5–100 (default 10; `per_page` alias; legacy `lim
 | `GET /api/river-districts?river_id=` | Junctions: `<entity>-divisions/districts/upazilas`, `port-rivers` |
 | `GET /api/analysis` | Division/district comparison (UI: `/analysis`) |
 | `GET /api/<table>/<id>` | One row |
-| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,701 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
+| `GET /api/search?q=` | Place search only (admin incl. mouzas, nature, tourist places, mass graves, hatbazars, transport places; 195,662 rows), BN/EN, multiword place+parent, generic words (`নদী`, `waterfall`). Other lists (schools, hospitals, banks…) keep per-table `?q=` on their own endpoint |
 
 Parent filters resolve through the chain (e.g. `/api/villages?district_id=`); same on UI URLs. `type`/`status` filters accept code, Bengali or English label, exact match only. Numeric ranges: `min_<field>`/`max_<field>` (e.g. `min_population`, `min_length_km`); inapplicable/inverted → `400`.
 
@@ -194,7 +193,7 @@ curl "https://geo.jummania.com/api/search?q=gulshan"
 
 ## Data quality
 
-- 42 main + 37 junction tables; JSON/CSV/SQL match: 378,201 rows.
+- 42 main + 34 junction tables; JSON/CSV/SQL match: 378,249 rows.
 - Census 2022: 90,049 villages, population 165,158,616.
 - Smallest evidenced parent; unverified values stay `null`, never guessed.
 - Partial sources labelled; completeness not claimed.

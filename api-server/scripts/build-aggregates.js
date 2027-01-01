@@ -34,7 +34,7 @@ const SPECS=[
  ['export-processing-zones',[['area_acres','epz_area_acres']],null],
  ['haors',[['area_ha','haor_area_ha']],['division_id','district_id','upazila_id']],
  ['bils',[['area_ha','bil_area_ha']],['division_id','district_id','upazila_id']],
- ['forests',[['area_ha','forest_area_ha']],['division_id','district_id','upazila_id']],
+ ['tourist-places',[['area_ha','forest_area_ha']],['district_id','upazila_id']],
  ['islands',[['area_ha','island_area_ha']],['division_id','district_id','upazila_id']],
  ['chars',[['area_ha','char_area_ha']],['division_id','district_id','upazila_id']],
 ];

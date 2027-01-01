@@ -14,7 +14,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode']},
  thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn']},
  'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type']},
- 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','tag']},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','city_corporation_id','district_id','division_id','type','tag','forest_type','area_ha','established_year']},
  rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id','length_km','source_mouth','outfall_mouth']},
  haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha']},
  bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha']},
@@ -25,7 +25,6 @@ const TABLES={
  'hill-districts':{file:'hill_districts',filters:['district_id','division_id','hill_id']},
  'hill-upazilas':{file:'hill_upazilas',filters:['upazila_id','district_id','division_id','hill_id']},
  waterfalls:{file:'waterfalls',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids']},
- forests:{file:'forests',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','type','area_ha','established_year']},
  'railway-stations':{file:'railway_stations',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','station_code','type','line_en','line_bn','opened_year','closed_year']},
  'railway-station-divisions':{file:'railway_station_divisions',filters:['division_id','railway_station_id']},
  'railway-station-districts':{file:'railway_station_districts',filters:['district_id','division_id','railway_station_id']},
@@ -58,9 +57,6 @@ const TABLES={
  'university-divisions':{file:'university_divisions',filters:['division_id','university_id']},
  'university-districts':{file:'university_districts',filters:['district_id','division_id','university_id']},
  'university-upazilas':{file:'university_upazilas',filters:['upazila_id','district_id','division_id','university_id']},
- 'forest-divisions':{file:'forest_divisions',filters:['division_id','forest_id']},
- 'forest-districts':{file:'forest_districts',filters:['district_id','division_id','forest_id']},
- 'forest-upazilas':{file:'forest_upazilas',filters:['upazila_id','district_id','division_id','forest_id']},
  'waterfall-divisions':{file:'waterfall_divisions',filters:['division_id','waterfall_id']},
  'waterfall-districts':{file:'waterfall_districts',filters:['district_id','division_id','waterfall_id']},
  'waterfall-upazilas':{file:'waterfall_upazilas',filters:['upazila_id','district_id','division_id','waterfall_id']},
@@ -146,17 +142,17 @@ const wardFold=(fv,ft)=>fv===ft||(/^\d+$/.test(ft)&&fv.replace(/^ward/,'').inclu
 // place-only, plain259). No scoring at all: exact/prefix/contains/
 // folded matches are equal, a generic table word gets no boost,
 // and name length does not matter. Within one table, id order.
-const TABLE_RANK={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,forests:19,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
+const TABLE_RANK={villages:0,'city-areas':1,'municipality-areas':2,unions:3,thanas:4,municipalities:5,'city-corporations':6,upazilas:7,districts:8,divisions:9,'special-units':10,'tourist-places':11,rivers:12,haors:13,bils:14,islands:15,chars:16,hills:17,waterfalls:18,'mass-graves':20,hatbazars:21,mouzas:22,postcodes:23,'railway-stations':24,airports:25,ports:26,'bus-terminals':27,'fire-stations':28,'bank-branches':29,'post-offices':30,'health-facilities':31,'medical-colleges':32,universities:33,'education-institutions':34,'primary-schools':35,cantonments:36,'power-plants':37,'gas-fields':38,'weather-stations':39,'export-processing-zones':40,'gi-products':41};
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
-// hatbazars and transport places: 28 tables, 195,701 rows. The
+// hatbazars and transport places: 27 tables, 195,662 rows. The
 // other 14 lists (school, hospital, bank, post office, fire
 // station, university, GI, EPZ, gas, power, cantonment, weather…:
 // 164,052 rows) stay in the site/API/tables/details and keep their
 // own per-table ?q= search; they are only out of global search, so
 // the RAM search index and generic-query floods shrink with them.
-const PLACE_TABLES=new Set(['divisions','districts','upazilas','unions','villages','mouzas','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','rivers','haors','bils','islands','chars','hills','waterfalls','forests','tourist-places','mass-graves','hatbazars','railway-stations','airports','ports','bus-terminals']);
+const PLACE_TABLES=new Set(['divisions','districts','upazilas','unions','villages','mouzas','city-corporations','city-areas','municipalities','municipality-areas','thanas','special-units','postcodes','rivers','haors','bils','islands','chars','hills','waterfalls','tourist-places','mass-graves','hatbazars','railway-stations','airports','ports','bus-terminals']);
 const GENERIC_TABLE={};
 for(const [words,table] of [
  [['বিভাগ','বিভাগসমূহ','division','divisions'],'divisions'],
@@ -172,7 +168,6 @@ for(const [words,table] of [
  [['চর','চরসমূহ','char','chars'],'chars'],
  [['পাহাড়','পাহাড়সমূহ','hill','hills'],'hills'],
  [['ঝর্ণা','ঝরনা','জলপ্রপাত','ঝর্ণাসমূহ','জলপ্রপাতসমূহ','waterfall','waterfalls'],'waterfalls'],
- [['বন','বনসমূহ','forest','forests'],'forests'],
  [['বিশ্ববিদ্যালয়','বিশ্ববিদ্যালয়সমূহ','ইউনিভার্সিটি','ইউনিভার্সিটিসমূহ','university','universities'],'universities'],
  [['বিমানবন্দর','বিমানবন্দরসমূহ','airport','airports'],'airports'],
  [['বন্দর','নদী-বন্দর','port','ports'],'ports'],
@@ -456,7 +451,7 @@ function candidateIdSet(table,term,ft){
 // (and no binary push) is needed: candidates still come from the
 // index, and this layer only re-matches / adds rows the index cannot
 // express (generic table words, parent names, curated river aliases).
-const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন tourist place',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall',forests:'বন জাতীয় উদ্যান forest national park','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','medical-colleges':'মেডিকেল কলেজ medical college','gas-fields':'গ্যাসক্ষেত্র গ্যাস ক্ষেত্র gas field','gi-products':'জিআই পণ্য ভৌগোলিক নির্দেশক gi product','export-processing-zones':'রপ্তানি প্রক্রিয়াকরণ অঞ্চল ইপিজেড epz export processing zone','weather-stations':'আবহাওয়া কেন্দ্র আবহাওয়া স্টেশন weather station observatory','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school','bank-branches':'ব্যাংক শাখা ব্যাংক bank branch bank branches',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments',hatbazars:'হাটবাজার হাট-বাজার hatbazar marketplace','fire-stations':'ফায়ার স্টেশন ফায়ার সার্ভিস fire station fire service','bus-terminals':'বাস টার্মিনাল বাস স্ট্যান্ড bus terminal bus stand',mouzas:'মৌজা mouza mauza','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
+const TABLE_LABEL={divisions:'বিভাগ division',districts:'জেলা district',upazilas:'উপজেলা upazila',unions:'ইউনিয়ন union',villages:'গ্রাম village','city-corporations':'সিটি কর্পোরেশন city corporation','city-areas':'সিটি এলাকা city area',municipalities:'পৌরসভা municipality','municipality-areas':'পৌর এলাকা municipality area','special-units':'বিশেষ ইউনিট special unit','mass-graves':'বধ্যভূমি গণকবর mass grave killing field',postcodes:'পোস্টকোড postcode',thanas:'থানা thana police station','post-offices':'পোস্ট অফিস ডাকঘর post office','tourist-places':'ভ্রমণ পর্যটন বন জাতীয় উদ্যান tourist place forest national park',rivers:'নদী river',haors:'হাওর haor',bils:'বিল bil beel',islands:'দ্বীপ island',chars:'চর char',hills:'পাহাড় hill',waterfalls:'ঝর্ণা জলপ্রপাত waterfall','railway-stations':'রেলস্টেশন রেলওয়ে স্টেশন railway station',airports:'বিমানবন্দর airport',ports:'বন্দর নদী-বন্দর port river port',universities:'বিশ্ববিদ্যালয় ইউনিভার্সিটি university','health-facilities':'হাসপাতাল ক্লিনিক স্বাস্থ্য প্রতিষ্ঠান hospital clinic health facility','medical-colleges':'মেডিকেল কলেজ medical college','gas-fields':'গ্যাসক্ষেত্র গ্যাস ক্ষেত্র gas field','gi-products':'জিআই পণ্য ভৌগোলিক নির্দেশক gi product','export-processing-zones':'রপ্তানি প্রক্রিয়াকরণ অঞ্চল ইপিজেড epz export processing zone','weather-stations':'আবহাওয়া কেন্দ্র আবহাওয়া স্টেশন weather station observatory','education-institutions':'শিক্ষা প্রতিষ্ঠান স্কুল কলেজ মাদ্রাসা কারিগরি education institution school college madrasa technical','primary-schools':'সরকারি প্রাথমিক বিদ্যালয় প্রাথমিক স্কুল govt primary school government primary school','bank-branches':'ব্যাংক শাখা ব্যাংক bank branch bank branches',cantonments:'সেনানিবাস ক্যান্টনমেন্ট cantonment cantonments',hatbazars:'হাটবাজার হাট-বাজার hatbazar marketplace','fire-stations':'ফায়ার স্টেশন ফায়ার সার্ভিস fire station fire service','bus-terminals':'বাস টার্মিনাল বাস স্ট্যান্ড bus terminal bus stand',mouzas:'মৌজা mouza mauza','power-plants':'বিদ্যুৎকেন্দ্র বিদ্যুৎ কেন্দ্র power plant power plants power station'};
 const TABLE_LABEL_FOLDED={};for(const [t,v] of Object.entries(TABLE_LABEL))TABLE_LABEL_FOLDED[t]=foldBn(v);
 // Rivers carry no name_en in the data (official list is Bengali), so a
 // Latin query cannot reach পদ্মা at all. Curated major-river aliases
@@ -747,7 +742,7 @@ function reorderRow(row){
 // postcode_id) and ports type_bn/type_en (via type). They are derived
 // here at load so API/UI/search/detail keep the same fields; raw
 // JSON/CSV/SQL carry only the smallest parent + junction rows.
-const JUNCTION_ENTITY={airports:'airport',bils:'bil',chars:'char',forests:'forest',haors:'haor',hills:'hill',islands:'island',ports:'port',railway_stations:'railway_station',rivers:'river',universities:'university',waterfalls:'waterfall'};
+const JUNCTION_ENTITY={airports:'airport',bils:'bil',chars:'char',haors:'haor',hills:'hill',islands:'island',ports:'port',railway_stations:'railway_station',rivers:'river',universities:'university',waterfalls:'waterfall'};
 const PORT_TYPE_LABEL={sea:['সমুদ্রবন্দর','Sea port'],river:['নদীবন্দর','River port'],land:['স্থলবন্দর','Land port']};
 function hydrate(name,data){
  if(!Array.isArray(data))return data;
@@ -1017,7 +1012,7 @@ const RANGE_FIELDS={
  mouzas:['population','households'],
  rivers:['length_km'],haors:['area_ha'],bils:['area_ha'],
  islands:['area_ha'],chars:['area_ha'],hills:['height_m'],
- waterfalls:['height_m'],forests:['area_ha','established_year'],
+ waterfalls:['height_m'],'tourist-places':['area_ha','established_year'],
  'railway-stations':['opened_year','closed_year'],
  airports:['opened_year','elevation_m'],ports:['opened_year'],
  universities:['established_year'],'gas-fields':['discovery_year'],'gi-products':['registration_no','application_year','certificate_year'],'export-processing-zones':['established_year','area_acres'],'weather-stations':['established_year','altitude_m']};
@@ -1268,7 +1263,7 @@ function relatedCountsFor(field,value){
 // duplicate 200. MERGED_IDS: duplicate rows deleted in the tourist /
 // mass-grave dedupe rounds, mapped to the keeper row that absorbed
 // them, so old shared/indexed URLs keep working. Ids are never reused.
-const MERGED_IDS={'tourist-places':{255:248,594:376,611:907,680:675,731:762,816:849,868:771,876:681,880:819,884:619,929:907,934:699,975:681,998:667,1027:82,1028:1,1031:25,1033:49,1046:162,1075:131,1076:130,1077:132,1079:205,1082:206,1096:124,1120:1032,1130:332,1131:278,1192:339,1264:433,1270:428,1288:458,1295:467,1312:466,1332:499,1333:506,1345:516,1377:379,1384:830,1428:773,1464:226,1474:1467,1477:1470,1482:226,1496:628,1509:724,1523:700,1527:702,1539:703,1559:738,1567:735,1607:756,1608:281,1642:366,1659:514,1662:354,1668:416,1702:150,1716:110,1740:196,1743:202,1774:568,1785:588,1803:1406,1819:1798,1822:819,1833:829,1868:770,1883:636,1903:631,1907:933,1915:935,1963:532,1968:325,1970:278,1971:278,1979:303,1982:321,2011:490,2017:466,2030:441,2036:439,2039:1423,2056:1029,2070:1722,2082:60,2107:737,2128:639,2140:609,2168:82,2169:80,2175:570,1034:32,354:2174,950:604,2104:1532,1935:222,2023:1414,2079:59,1122:63,870:545,1648:443,1278:445,1039:164,1112:182,53:2493,86:2424,207:1084,393:1617,533:1961,579:869,707:2452,723:1532,877:948,911:643,963:599,1004:655,1011:674,1017:674,1038:1756,1149:1978,1157:2205,1185:300,1272:2050,1275:450,1290:453,1302:461,1305:469,1317:1632,1322:1630,1324:485,1364:377,1366:370,1430:806,1499:1961,1518:728,1552:740,1563:2399,1590:2433,1599:759,1649:2259,1669:417,1683:1685,1712:78,1715:104,1762:1042,1787:581,1972:278,1984:2194,1985:2194,1988:306,1989:306,1998:2210,2000:314,2004:2229,2006:476,2014:1632,2019:1314,2041:2040,2048:1357,2064:197,2069:61,2086:2271,2095:864,2127:637,2139:973,2145:684,2165:3,2167:76,2172:442,2186:1978,2187:1983,2195:1969,2258:466,2273:2063,2323:2426,2370:664,2402:2494,2409:1582},'mass-graves':{377:821,1047:596,1154:627},'hatbazars':{79:88,91:89,187:164,570:569,698:709,773:769,776:754,777:767,779:755,782:757,785:765,787:768,790:771,791:756,793:772,794:763,926:915,962:969,963:973,964:967,972:961,1746:1761,1749:1748,1991:1971,2748:2739,2770:2769,2775:2781,2822:2806,2824:2820,3053:3052,3176:3175,3371:3353,3494:3491,3912:3903,4087:4076,4100:4080,4103:4078,4192:4190,4243:4242,4257:4259,4260:4258,4261:5966,4262:5966,4271:332,4274:355,4275:349,4279:352,4280:355,4286:4285,4302:4301,4309:4308,4310:425,4313:4312,4315:432,4317:422,4323:423,4327:4316,4329:4319,4333:3135,4334:3138,4342:4346,4355:462,4356:4354,4357:469,4360:4359,4369:4370,4384:4383,4403:4448,4408:4458,4424:4423,4475:4474,4504:4491,4514:4515,4527:4529,4528:4529,4570:607,4585:712,4594:862,4601:6293,4603:55,4608:3294,4663:4662,4673:6412,4683:4682,4691:1058,4727:3334,4741:4734,4801:6574,4842:1341,4863:1415,4864:5370,4884:1434,4885:1444,4891:1446,4919:4918,4926:116,4936:6887,4941:1490,4943:1500,4992:6995,5010:5013,5015:123,5057:5056,5090:7182,5103:1754,5107:1763,5109:3405,5127:5128,5129:1842,5135:5134,5137:5136,5146:1872,5155:7305,5183:1997,5185:1996,5186:1996,5214:5213,5299:379,5300:379,5314:5312,5320:5319,5347:3644,5349:3624,5357:5359,5373:5365,5381:5380,5386:5384,5401:3649,5404:4188,5408:5407,5415:2564,5427:2579,5432:2611,5433:5430,5467:5463,5491:203,5501:2682,5508:5509,5516:5511,5518:5507,5520:8154,5541:5536,5566:3162,5600:5599,5608:2836,5609:2841,5610:2835,5612:5611,5613:3839,5619:3835,5666:5662,5673:2932,5676:2957,5683:8517,5684:8517,5691:2963,5705:3005,5707:5698,5709:3004,5715:2994,5721:5720,5740:5739,5749:5748,5752:5751,5753:5751,5773:5763,5780:5779,5802:5771,5853:4028,6522:6521,6866:6860,6867:6861,6869:6865,7036:7035,7109:7108,7510:7509,7568:7567,7708:7707,7761:7760,7769:7768,7781:7780,7783:7780,7853:7852,7858:7857,7871:7870,8250:8249}};
+const MERGED_IDS={'tourist-places':{255:248,594:376,611:907,680:675,731:762,816:849,868:771,876:681,880:819,884:619,929:907,934:699,975:681,998:667,1027:82,1028:1,1031:25,1033:49,1046:162,1075:131,1076:130,1077:132,1079:205,1082:206,1096:124,1120:1032,1130:332,1131:278,1192:339,1264:433,1270:428,1288:458,1295:467,1312:466,1332:499,1333:506,1345:516,1377:379,1384:830,1428:773,1464:226,1474:1467,1477:1470,1482:226,1496:628,1509:724,1523:700,1527:702,1539:703,1559:738,1567:735,1607:756,1608:281,1642:366,1659:514,1662:354,1668:416,1702:150,1716:110,1740:196,1743:202,1774:568,1785:588,1803:1406,1819:1798,1822:819,1833:829,1868:770,1883:636,1903:631,1907:933,1915:935,1963:532,1968:325,1970:278,1971:278,1979:303,1982:321,2011:490,2017:466,2030:441,2036:439,2039:1423,2056:1029,2070:1722,2082:60,2107:737,2128:639,2140:609,2168:82,2169:80,2175:570,1034:32,354:2174,950:604,2104:1532,1935:222,2023:1414,2079:59,1122:63,870:545,1648:443,1278:445,1039:164,1112:182,53:2493,86:2424,207:1084,393:1617,533:1961,579:869,707:2452,723:1532,877:948,911:643,963:599,1004:655,1011:674,1017:674,1038:1756,1149:1978,1157:2205,1185:300,1272:2050,1275:450,1290:453,1302:461,1305:469,1317:1632,1322:1630,1324:485,1364:377,1366:370,1430:806,1499:1961,1518:728,1552:740,1563:2399,1590:2433,1599:759,1649:2259,1669:417,1683:1685,1712:78,1715:104,1762:1042,1787:581,1972:278,1984:2194,1985:2194,1988:306,1989:306,1998:2210,2000:314,2004:2229,2006:476,2014:1632,2019:1314,2041:2040,2048:1357,2064:197,2069:61,2086:2271,2095:864,2127:637,2139:973,2145:684,2165:3,2167:76,2172:442,2186:1978,2187:1983,2195:1969,2258:466,2273:2063,2323:2426,2370:664,2402:2494,2409:1582,1469:212,1181:2201,2162:2376,2314:2310,1584:743,1536:741,51:1032,2886:853},'mass-graves':{377:821,1047:596,1154:627},'hatbazars':{79:88,91:89,187:164,570:569,698:709,773:769,776:754,777:767,779:755,782:757,785:765,787:768,790:771,791:756,793:772,794:763,926:915,962:969,963:973,964:967,972:961,1746:1761,1749:1748,1991:1971,2748:2739,2770:2769,2775:2781,2822:2806,2824:2820,3053:3052,3176:3175,3371:3353,3494:3491,3912:3903,4087:4076,4100:4080,4103:4078,4192:4190,4243:4242,4257:4259,4260:4258,4261:5966,4262:5966,4271:332,4274:355,4275:349,4279:352,4280:355,4286:4285,4302:4301,4309:4308,4310:425,4313:4312,4315:432,4317:422,4323:423,4327:4316,4329:4319,4333:3135,4334:3138,4342:4346,4355:462,4356:4354,4357:469,4360:4359,4369:4370,4384:4383,4403:4448,4408:4458,4424:4423,4475:4474,4504:4491,4514:4515,4527:4529,4528:4529,4570:607,4585:712,4594:862,4601:6293,4603:55,4608:3294,4663:4662,4673:6412,4683:4682,4691:1058,4727:3334,4741:4734,4801:6574,4842:1341,4863:1415,4864:5370,4884:1434,4885:1444,4891:1446,4919:4918,4926:116,4936:6887,4941:1490,4943:1500,4992:6995,5010:5013,5015:123,5057:5056,5090:7182,5103:1754,5107:1763,5109:3405,5127:5128,5129:1842,5135:5134,5137:5136,5146:1872,5155:7305,5183:1997,5185:1996,5186:1996,5214:5213,5299:379,5300:379,5314:5312,5320:5319,5347:3644,5349:3624,5357:5359,5373:5365,5381:5380,5386:5384,5401:3649,5404:4188,5408:5407,5415:2564,5427:2579,5432:2611,5433:5430,5467:5463,5491:203,5501:2682,5508:5509,5516:5511,5518:5507,5520:8154,5541:5536,5566:3162,5600:5599,5608:2836,5609:2841,5610:2835,5612:5611,5613:3839,5619:3835,5666:5662,5673:2932,5676:2957,5683:8517,5684:8517,5691:2963,5705:3005,5707:5698,5709:3004,5715:2994,5721:5720,5740:5739,5749:5748,5752:5751,5753:5751,5773:5763,5780:5779,5802:5771,5853:4028,6522:6521,6866:6860,6867:6861,6869:6865,7036:7035,7109:7108,7510:7509,7568:7567,7708:7707,7761:7760,7769:7768,7781:7780,7783:7780,7853:7852,7858:7857,7871:7870,8250:8249}};
 function canonId(s){
  try{s=decodeURIComponent(s);}catch(e){return null;}
  s=s.trim().replace(/[০-৯]/g,c=>'০১২৩৪৫৬৭৮৯'.indexOf(c));
@@ -1328,6 +1323,15 @@ module.exports=async(req,res)=>{
  if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,{error:'method not allowed'});
  if((new URL(req.url,'http://x')).searchParams.get('q')?.length>200)return send(res,400,{error:'q too long'});
  const url=new URL(req.url,'http://x');
+ // plain268: forests merged into tourist places; old /api/forests
+ // links 301 to the বন ও জাতীয় উদ্যানসমূহ filter / keeper row.
+ {const _raw=(url.pathname==='/api/index'?(url.searchParams.get('path')||''):url.pathname.replace(/^\/api\/?/,''));
+  const _segs=_raw.split('/').filter(Boolean);
+  if(_segs[0]==='forests'||_segs[0]==='forest-divisions'||_segs[0]==='forest-districts'||_segs[0]==='forest-upazilas'){
+   const FM={1:404,2:380,3:227,4:175,5:743,6:133,7:76,8:2866,9:741,10:712,11:2867,12:2868,13:1937,14:2460,15:1800,16:568,17:2869,18:2870,19:2871,20:735,21:843,22:2872,23:2873,24:2874,25:2875,26:27,27:2876,28:2877,29:35,30:2878,31:2879,32:833,33:2880,34:2881,35:1886,36:829,37:2882,38:2883,39:702,40:2884,41:414,42:187,43:1582,44:1515,45:2885,46:807,47:1032,48:36,49:1840,50:1598,51:595,52:853,53:2887};
+   const id=_segs[1]?canonId(_segs[1]):null;
+   const target=_segs[0]==='forests'&&id&&FM[id]?'/api/tourist-places/'+FM[id]:'/api/tourist-places?tag=forests_national_parks';
+   return redirect301(req,res,target);}}
  // plain153: duplicate parameters are a 400, never last-one-wins —
  // ?page=1&page=2 silently served page 2. The Vercel rewrite injects
  // ?path= exactly once, so a duplicate is always the client's.
@@ -1422,7 +1426,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100,parameters:['page','perPage','per_page','limit','offset','sort','order','q']},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2236,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569,'bank-branches':11533,cantonments:34,'power-plants':136,mouzas:63238,hatbazars:8499,'fire-stations':543,'bus-terminals':86}},'public, max-age=300, s-maxage=300, stale-while-revalidate=604800');
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2523,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569,'bank-branches':11533,cantonments:34,'power-plants':136,mouzas:63238,hatbazars:8499,'fire-stations':543,'bus-terminals':86}},'public, max-age=300, s-maxage=300, stale-while-revalidate=604800');
  }
 
  if(parts[0]==='analysis'){
@@ -1438,7 +1442,7 @@ module.exports=async(req,res)=>{
    // they span (same basis as the /analysis page note).
    const nature={rivers:load('rivers'),haors:load('haors'),bils:load('bils'),
      islands:load('islands'),chars:load('chars'),hills:load('hills'),
-     waterfalls:load('waterfalls'),forests:load('forests')};
+     waterfalls:load('waterfalls')};
    const services={railway_stations:load('railway_stations'),airports:load('airports'),
      ports:load('ports'),universities:load('universities')};
    const primarySchools=load('primary_schools');
@@ -1533,7 +1537,7 @@ module.exports=async(req,res)=>{
          postcodes:c('postcodes')[d.id]||0,tourist_places:c('tourist_places')[d.id]||0,
          rivers:c('rivers')[d.id]||0,haors:c('haors')[d.id]||0,bils:c('bils')[d.id]||0,
          islands:c('islands')[d.id]||0,chars:c('chars')[d.id]||0,hills:c('hills')[d.id]||0,
-         waterfalls:c('waterfalls')[d.id]||0,forests:c('forests')[d.id]||0,
+         waterfalls:c('waterfalls')[d.id]||0,
          railway_stations:c('railway_stations')[d.id]||0,airports:c('airports')[d.id]||0,
          ports:c('ports')[d.id]||0,universities:c('universities')[d.id]||0,
          post_offices:c('post_offices')[d.id]||0,primary_schools:c('primary_schools')[d.id]||0,cantonments:c('cantonments')[d.id]||0,power_plants:c('power_plants')[d.id]||0,bank_branches:c('bank_branches')[d.id]||0,mouzas:c('mouzas')[d.id]||0,hatbazars:c('hatbazars')[d.id]||0,fire_stations:c('fire_stations')[d.id]||0,bus_terminals:c('bus_terminals')[d.id]||0,health_facilities:c('health_facilities')[d.id]||0,medical_colleges:c('medical_colleges')[d.id]||0,gas_fields:c('gas_fields')[d.id]||0,gi_products:c('gi_products')[d.id]||0,export_processing_zones:c('export_processing_zones')[d.id]||0,weather_stations:c('weather_stations')[d.id]||0,education_institutions:c('education_institutions')[d.id]||0,

@@ -31,7 +31,7 @@ const TABLES = {
   postcodes: 'postcodes', thanas: 'thanas', 'post-offices': 'post_offices',
   'tourist-places': 'tourist_places', rivers: 'rivers', haors: 'haors',
   bils: 'bils', islands: 'islands', chars: 'chars', hills: 'hills',
-  waterfalls: 'waterfalls', forests: 'forests',
+  waterfalls: 'waterfalls',
   'railway-stations': 'railway_stations', airports: 'airports',
   ports: 'ports', universities: 'universities',
   'health-facilities': 'health_facilities',
@@ -54,7 +54,7 @@ const DETAIL_ORDER = ['divisions', 'districts', 'upazilas', 'unions',
   'city-corporations', 'city-areas', 'municipalities', 'municipality-areas',
   'thanas', 'special-units', 'mass-graves', 'postcodes', 'post-offices',
   'tourist-places', 'rivers', 'haors', 'bils', 'islands', 'chars', 'hills',
-  'waterfalls', 'forests', 'railway-stations', 'airports', 'ports',
+  'waterfalls', 'railway-stations', 'airports', 'ports',
   'universities', 'health-facilities', 'education-institutions', 'primary-schools', 'power-plants', 'cantonments', 'bank-branches', 'mouzas', 'medical-colleges', 'gas-fields', 'hatbazars', 'fire-stations', 'bus-terminals',
   'gi-products', 'export-processing-zones', 'weather-stations'];
 const rowsOf = t => JSON.parse(fs.readFileSync(

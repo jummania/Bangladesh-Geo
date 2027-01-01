@@ -1,7 +1,7 @@
 'use strict';
 // Build api-server/data/geo.sqlite — the read-only runtime database
 // (plain257, SQLite only; no legacy bundle/precompute files kept). Canonical data stays data/json/*.json
-// (79 tables); this script is the only bridge from canonical JSON +
+// (75 tables); this script is the only bridge from canonical JSON +
 // build-time precomputes to the runtime file, so a data change is:
 //   1. update data/json (+ csv/sql/sitemap as before)
 //   2. node api-server/scripts/build-sqlite.js        (tables + meta)
@@ -15,7 +15,7 @@
 //
 // Schema: one real table per JSON file, columns in stored key order,
 // id INTEGER PRIMARY KEY (stored ids are unique + ascending in all
-// 79 files, verified at build). Declared types carry the JS kind:
+// 75 files, verified at build). Declared types carry the JS kind:
 // INTEGER / REAL / TEXT / BOOLEAN (0/1) / JSON (array/object text).
 // Precomputes are normalized lookup tables, not whole-object blobs,
 // so a detail page reads one row instead of parsing megabytes:
@@ -150,7 +150,7 @@ function computeCommonNames() {
 
 function main() {
   const files = fs.readdirSync(JSON_DIR).filter(f => f.endsWith('.json')).sort();
-  if (files.length !== 79) throw new Error(`expected 79 JSON tables, found ${files.length}`);
+  if (files.length !== 75) throw new Error(`expected 75 JSON tables, found ${files.length}`);
   fs.rmSync(TMP, { force: true });
   const db = new DatabaseSync(TMP);
   let totalRows = 0;
@@ -363,6 +363,6 @@ function main() {
   db.close();
   fs.renameSync(TMP, OUT);
   const bytes = fs.statSync(OUT).size;
-  console.log(`geo.sqlite: 79 tables, ${totalRows} rows, ${(bytes / 1048576).toFixed(1)}MB -> ${OUT}`);
+  console.log(`geo.sqlite: 75 tables, ${totalRows} rows, ${(bytes / 1048576).toFixed(1)}MB -> ${OUT}`);
 }
 main();
