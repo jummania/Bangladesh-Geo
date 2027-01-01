@@ -1105,8 +1105,8 @@ const analysisNote=()=>`<p class="analysis-note"><strong>${L('বিশেষ �
 const ANALYSIS_SECTIONS=[
  ['divisions','বিভাগীয় তুলনা','Divisional comparison'],
  ['districts','জেলার তুলনা','District comparison'],
- ['nature-divisions','প্রকৃতি ও জল: বিভাগ অনুযায়ী','Nature & water by division'],
- ['nature-districts','প্রকৃতি ও জল: জেলা অনুযায়ী','Nature & water by district'],
+ ['nature-divisions','নদী ও জলাশয়: বিভাগ অনুযায়ী','Rivers & waterbodies by division'],
+ ['nature-districts','নদী ও জলাশয়: জেলা অনুযায়ী','Rivers & waterbodies by district'],
  ['places-divisions','জায়গা ও সেবা: বিভাগ অনুযায়ী','Places & services by division'],
  ['places-districts','জায়গা ও সেবা: জেলা অনুযায়ী','Places & services by district'],
  ['extremes','সবচেয়ে বড়, ছোট ও পুরনো','Largest, smallest and oldest'],
@@ -1370,7 +1370,7 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
 const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:'Open Data · উন্মুক্ত তথ্য',
  heroTitle:'Every village of Bangladesh, in one place',
  heroSub:'From division to village — complete administrative information with population, households and location. Plus nature and travel.',
- search:'Search',browse:'Divisions',adminGroup:'Administration',natureGroup:'Nature & Water',placesGroup:'Places & Services',transportGroup:'Transport',eduHealthGroup:'Education & Health',economyGroup:'Economy & Resources',analysisTab:'Analysis',specialTab:'Special Units',city:'City Corporations',
+ search:'Search',browse:'Divisions',adminGroup:'Administration',natureGroup:'Rivers & Waterbodies',placesGroup:'Places & Services',transportGroup:'Transport',eduHealthGroup:'Education & Health',economyGroup:'Economy & Resources',analysisTab:'Analysis',specialTab:'Special Units',city:'City Corporations',
  municipality:'Municipalities',massgraves:'Killing Fields & Mass Graves',postcodesTab:'Post Offices & Postcodes',
  thanasTab:'Thanas',postOfficesTab:'Post Offices',touristTab:'Tourist Places',touristTitle:'Tourist Places',massgravesTitle:'Killing Fields & Mass Graves',
  postcodesTitle:'Postcodes',thanasTitle:'Thanas (Police Stations)',postOfficesTitle:'Post Offices',
@@ -1860,14 +1860,14 @@ const TABLE_COLS={
 // Numeric/code list columns (round 53): rendered without the num
 // class, so they wrapped like text and ballooned under auto layout
 // (postcode column 145px for "1000"); population/households/# had it.
-const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','fuel','owner_en','ownership','category','forest_type','nature_kind','cluster','line','ward_code','eiin']);
+const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','fuel','owner_en','ownership','category','forest_type','nature_kind','cluster','line','ward_code','eiin','bank_en']);
 const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist-places','rivers','haors','bils','islands','chars','railway-stations','airports','ports','health-facilities','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','bank-branches','cantonments','power-plants','hatbazars','fire-stations','bus-terminals']);
 // Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
 // pagination so JS on/off show the same order. Header click toggles
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','is_government','level','category','fuel','owner_en','ownership','forest_type','nature_kind','cluster','line','ward_code','eiin','code']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','is_government','level','category','fuel','owner_en','ownership','forest_type','nature_kind','cluster','line','ward_code','eiin','code','bank_en']);
 const NUMERIC_SORT={population:'population',households:'households',formed_year:'formed_year',length_km:'length_km',height_m:'height_m',area_ha:'area_ha',established_year:'established_year',discovery_year:'discovery_year',registration_no:'registration_no',application_year:'application_year',area_acres:'area_acres',postcode:'postcode'};
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';

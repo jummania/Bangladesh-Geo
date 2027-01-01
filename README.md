@@ -19,7 +19,7 @@ Open dataset, REST API and website for Bangladesh: 36 main tables (359,046 rows)
 Bangladesh as lists you can browse, search and build with:
 
 - **Administration** — division → district → upazila → union → village and mouza, plus city corporations and their areas, municipalities and their areas, thanas and special units. Every place is linked to the bigger place it belongs to.
-- **Nature & water** — rivers, haors, bils, islands, chars, hills and waterfalls live in tourist places (`nature_kind`, filter `tag=rivers` / `tag=haors` / …; forests & national parks `tag=forests_national_parks`), plus weather stations.
+- **Rivers & waterbodies** — rivers, haors, bils, islands, chars, hills and waterfalls live in tourist places (`nature_kind`, filter `tag=rivers` / `tag=haors` / …; forests & national parks `tag=forests_national_parks`), plus weather stations.
 - **Transport** — railway stations, airports, river, sea and land ports, and bus terminals.
 - **Education & health** — education institutions (universities `category=university`, government primary schools `category=primary_school`, plus schools/colleges/madrasas) and health facilities (medical colleges `category=medical_college`).
 - **Places & services** — tourist places, post offices and postcodes, 1971 mass graves (বধ্যভূমি / গণকবর), cantonments and fire stations.
@@ -55,7 +55,7 @@ Published as JSON/CSV/SQL in this repo, a free keyless REST API, and a Bengali/E
 | `thanas` | থানা | 639 |
 | `special_units` | সেনানিবাস, সংরক্ষিত বন | 12 |
 
-**Nature & Water (প্রকৃতি ও জল)**
+**Rivers & Waterbodies (নদী ও জলাশয়)**
 
 | Table | বাংলা | Rows |
 |---|---|---:|
