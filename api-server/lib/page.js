@@ -1860,14 +1860,14 @@ const TABLE_COLS={
 // Numeric/code list columns (round 53): rendered without the num
 // class, so they wrapped like text and ballooned under auto layout
 // (postcode column 145px for "1000"); population/households/# had it.
-const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres']);
+const NUM_COLS=new Set(['formed_year','ward','postcode','length_km','area_ha','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','fuel','owner_en','ownership','category','forest_type','nature_kind','cluster','line','ward_code','eiin']);
 const NO_POP=new Set(['mass-graves','postcodes','thanas','post-offices','tourist-places','rivers','haors','bils','islands','chars','railway-stations','airports','ports','health-facilities','gas-fields','gi-products','export-processing-zones','weather-stations','education-institutions','bank-branches','cantonments','power-plants','hatbazars','fire-stations','bus-terminals']);
 // Table sorting: ?sort=<column>&order=asc|desc, applied server-side before
 // pagination so JS on/off show the same order. Header click toggles
 // ছোট থেকে বড় (asc) <-> বড় থেকে ছোট (desc); missing values stay last.
 const SORT_KEYS=new Set(['name_bn','name_en','population','households','formed_year',
  'division','district','upazila','union','mauza','ward','thana','city_corporation',
- 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','is_government','level','category']);
+ 'municipality','type','status','location','postcode','length_km','source_mouth','outfall_mouth','area_ha','nearest_parent','parent_river','river','height_m','established_year','station_code','iata','discovery_year','registration_no','application_year','area_acres','is_government','level','category','fuel','owner_en','ownership','forest_type','nature_kind','cluster','line','ward_code','eiin','code']);
 const NUMERIC_SORT={population:'population',households:'households',formed_year:'formed_year',length_km:'length_km',height_m:'height_m',area_ha:'area_ha',established_year:'established_year',discovery_year:'discovery_year',registration_no:'registration_no',application_year:'application_year',area_acres:'area_acres',postcode:'postcode'};
 function sortState(params,sortParam,orderParam){
  const sp=sortParam||'sort',op=orderParam||'order';
