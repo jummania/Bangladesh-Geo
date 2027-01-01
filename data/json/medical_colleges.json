@@ -10,8 +10,7 @@
     "division_id": null,
     "name_bn": "চাঁদপুর মেডিকেল কলেজ",
     "name_en": "Chandpur Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 2,
@@ -24,8 +23,7 @@
     "division_id": null,
     "name_bn": "চট্টগ্রাম মেডিকেল কলেজ",
     "name_en": "Chittagong Medical College",
-    "type": "public",
-    "seats": 285
+    "type": "public"
   },
   {
     "id": 3,
@@ -38,8 +36,7 @@
     "division_id": null,
     "name_bn": "কক্সবাজার মেডিকেল কলেজ",
     "name_en": "Cox's Bazar Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 4,
@@ -52,8 +49,7 @@
     "division_id": null,
     "name_bn": "কুমিল্লা মেডিকেল কলেজ",
     "name_en": "Cumilla Medical College",
-    "type": "public",
-    "seats": 200
+    "type": "public"
   },
   {
     "id": 5,
@@ -66,8 +62,7 @@
     "division_id": null,
     "name_bn": "ঢাকা মেডিকেল কলেজ",
     "name_en": "Dhaka Medical College",
-    "type": "public",
-    "seats": 225
+    "type": "public"
   },
   {
     "id": 6,
@@ -80,8 +75,7 @@
     "division_id": null,
     "name_bn": "দিনাজপুর মেডিকেল কলেজ",
     "name_en": "Dinajpur Medical College",
-    "type": "public",
-    "seats": 200
+    "type": "public"
   },
   {
     "id": 7,
@@ -94,8 +88,7 @@
     "division_id": null,
     "name_bn": "ফরিদপুর মেডিকেল কলেজ",
     "name_en": "Faridpur Medical College",
-    "type": "public",
-    "seats": 200
+    "type": "public"
   },
   {
     "id": 8,
@@ -108,8 +101,7 @@
     "division_id": null,
     "name_bn": "গোপালগঞ্জ মেডিকেল কলেজ",
     "name_en": "Gopalganj Medical College",
-    "type": "public",
-    "seats": 125
+    "type": "public"
   },
   {
     "id": 9,
@@ -122,8 +114,7 @@
     "division_id": null,
     "name_bn": "হবিগঞ্জ মেডিকেল কলেজ",
     "name_en": "Habiganj Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 10,
@@ -136,8 +127,7 @@
     "division_id": null,
     "name_bn": "জামালপুর মেডিকেল কলেজ",
     "name_en": "Jamalpur Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 11,
@@ -150,8 +140,7 @@
     "division_id": null,
     "name_bn": "যশোর মেডিকেল কলেজ",
     "name_en": "Jashore Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 12,
@@ -164,8 +153,7 @@
     "division_id": null,
     "name_bn": "খুলনা মেডিকেল কলেজ",
     "name_en": "Khulna Medical College",
-    "type": "public",
-    "seats": 200
+    "type": "public"
   },
   {
     "id": 13,
@@ -178,8 +166,7 @@
     "division_id": null,
     "name_bn": "কুষ্টিয়া মেডিকেল কলেজ",
     "name_en": "Kushtia Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 14,
@@ -192,8 +179,7 @@
     "division_id": null,
     "name_bn": "মাগুরা মেডিকেল কলেজ",
     "name_en": "Magura Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 15,
@@ -206,8 +192,7 @@
     "division_id": null,
     "name_bn": "মানিকগঞ্জ মেডিকেল কলেজ",
     "name_en": "Manikganj Medical College",
-    "type": "public",
-    "seats": 125
+    "type": "public"
   },
   {
     "id": 16,
@@ -220,8 +205,7 @@
     "division_id": null,
     "name_bn": "মুগদা মেডিকেল কলেজ",
     "name_en": "Mugda Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 17,
@@ -234,8 +218,7 @@
     "division_id": null,
     "name_bn": "ময়মনসিংহ মেডিকেল কলেজ",
     "name_en": "Mymensingh Medical College",
-    "type": "public",
-    "seats": 277
+    "type": "public"
   },
   {
     "id": 18,
@@ -248,8 +231,7 @@
     "division_id": null,
     "name_bn": "নওগাঁ মেডিকেল কলেজ",
     "name_en": "Naogaon Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 19,
@@ -262,8 +244,7 @@
     "division_id": null,
     "name_bn": "নেত্রকোণা মেডিকেল কলেজ",
     "name_en": "Netrokona Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 20,
@@ -276,8 +257,7 @@
     "division_id": null,
     "name_bn": "নীলফামারী মেডিকেল কলেজ",
     "name_en": "Nilphamari Medical College",
-    "type": "public",
-    "seats": 75
+    "type": "public"
   },
   {
     "id": 21,
@@ -290,8 +270,7 @@
     "division_id": null,
     "name_bn": "নোয়াখালী মেডিকেল কলেজ",
     "name_en": "Noakhali Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 22,
@@ -304,8 +283,7 @@
     "division_id": null,
     "name_bn": "পাবনা মেডিকেল কলেজ",
     "name_en": "Pabna Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 23,
@@ -318,8 +296,7 @@
     "division_id": null,
     "name_bn": "পটুয়াখালী মেডিকেল কলেজ",
     "name_en": "Patuakhali Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 24,
@@ -332,8 +309,7 @@
     "division_id": null,
     "name_bn": "রাজশাহী মেডিকেল কলেজ",
     "name_en": "Rajshahi Medical College",
-    "type": "public",
-    "seats": 284
+    "type": "public"
   },
   {
     "id": 25,
@@ -346,8 +322,7 @@
     "division_id": null,
     "name_bn": "রাঙ্গামাটি মেডিকেল কলেজ",
     "name_en": "Rangamati Medical College",
-    "type": "public",
-    "seats": 75
+    "type": "public"
   },
   {
     "id": 26,
@@ -360,8 +335,7 @@
     "division_id": null,
     "name_bn": "রংপুর মেডিকেল কলেজ",
     "name_en": "Rangpur Medical College",
-    "type": "public",
-    "seats": 277
+    "type": "public"
   },
   {
     "id": 27,
@@ -374,8 +348,7 @@
     "division_id": null,
     "name_bn": "সাতক্ষীরা মেডিকেল কলেজ",
     "name_en": "Satkhira Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 28,
@@ -388,8 +361,7 @@
     "division_id": null,
     "name_bn": "শহীদ সোহ্‌রাওয়ার্দী মেডিকেল কলেজ",
     "name_en": "Shaheed Suhrawardy Medical College",
-    "type": "public",
-    "seats": 281
+    "type": "public"
   },
   {
     "id": 29,
@@ -402,8 +374,7 @@
     "division_id": null,
     "name_bn": "শহীদ তাজউদ্দীন আহমদ মেডিকেল কলেজ",
     "name_en": "Shaheed Taj Uddin Ahmad Medical College",
-    "type": "public",
-    "seats": 125
+    "type": "public"
   },
   {
     "id": 30,
@@ -416,8 +387,7 @@
     "division_id": null,
     "name_bn": "শহীদ জিয়াউর রহমান মেডিকেল কলেজ",
     "name_en": "Shaheed Ziaur Rahman Medical College",
-    "type": "public",
-    "seats": 200
+    "type": "public"
   },
   {
     "id": 31,
@@ -430,8 +400,7 @@
     "division_id": null,
     "name_bn": "শহীদ সৈয়দ নজরুল ইসলাম মেডিকেল কলেজ",
     "name_en": "Shahid Syed Nazrul Islam Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 32,
@@ -444,8 +413,7 @@
     "division_id": null,
     "name_bn": "শের-ই-বাংলা মেডিকেল কলেজ",
     "name_en": "Sher-E-Bangla Medical College",
-    "type": "public",
-    "seats": 277
+    "type": "public"
   },
   {
     "id": 33,
@@ -458,8 +426,7 @@
     "division_id": null,
     "name_bn": "স্যার সলিমুল্লাহ মেডিকেল কলেজ",
     "name_en": "Sir Salimullah Medical College",
-    "type": "public",
-    "seats": 277
+    "type": "public"
   },
   {
     "id": 34,
@@ -472,8 +439,7 @@
     "division_id": null,
     "name_bn": "সিরাজগঞ্জ মেডিকেল কলেজ",
     "name_en": "Sirajganj Medical College",
-    "type": "public",
-    "seats": 100
+    "type": "public"
   },
   {
     "id": 35,
@@ -486,8 +452,7 @@
     "division_id": null,
     "name_bn": "সুনামগঞ্জ মেডিকেল কলেজ",
     "name_en": "Sunamganj Medical College",
-    "type": "public",
-    "seats": 75
+    "type": "public"
   },
   {
     "id": 36,
@@ -500,8 +465,7 @@
     "division_id": null,
     "name_bn": "সিলেট এম.এ.জি. ওসমানী মেডিকেল কলেজ",
     "name_en": "Sylhet MAG Osmani Medical College",
-    "type": "public",
-    "seats": 277
+    "type": "public"
   },
   {
     "id": 37,
@@ -514,8 +478,7 @@
     "division_id": null,
     "name_bn": "টাঙ্গাইল মেডিকেল কলেজ",
     "name_en": "Tangail Medical College",
-    "type": "public",
-    "seats": 125
+    "type": "public"
   },
   {
     "id": 38,
@@ -528,8 +491,7 @@
     "division_id": null,
     "name_bn": "আদ্-দ্বীন আকিজ মেডিকেল কলেজ",
     "name_en": "Ad din Akij Medical College",
-    "type": "private",
-    "seats": 60
+    "type": "private"
   },
   {
     "id": 39,
@@ -542,8 +504,7 @@
     "division_id": null,
     "name_bn": "আদ্-দ্বীন মোমিন মেডিকেল কলেজ",
     "name_en": "Ad din Momin Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 40,
@@ -556,8 +517,7 @@
     "division_id": null,
     "name_bn": "আদ্-দ্বীন সকিনা উইমেন্স মেডিকেল কলেজ",
     "name_en": "Ad din Sakina Women's Medical College",
-    "type": "private",
-    "seats": 75
+    "type": "private"
   },
   {
     "id": 41,
@@ -570,8 +530,7 @@
     "division_id": null,
     "name_bn": "আদ্-দ্বীন উইমেন্স মেডিকেল কলেজ",
     "name_en": "Ad-din Women's Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 42,
@@ -584,8 +543,7 @@
     "division_id": null,
     "name_bn": "আহছানিয়া মিশন মেডিকেল কলেজ",
     "name_en": "Ahsania Mission Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 43,
@@ -598,8 +556,7 @@
     "division_id": null,
     "name_bn": "আনোয়ার খান মডার্ন মেডিকেল কলেজ",
     "name_en": "Anwer Khan Modern Medical College",
-    "type": "private",
-    "seats": 147
+    "type": "private"
   },
   {
     "id": 44,
@@ -612,8 +569,7 @@
     "division_id": null,
     "name_bn": "আশিয়ান মেডিকেল কলেজ",
     "name_en": "Ashiyan Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 45,
@@ -626,8 +582,7 @@
     "division_id": null,
     "name_bn": "বাংলাদেশ মেডিকেল কলেজ",
     "name_en": "Bangladesh Medical College",
-    "type": "private",
-    "seats": 120
+    "type": "private"
   },
   {
     "id": 46,
@@ -640,8 +595,7 @@
     "division_id": null,
     "name_bn": "বারিন্দ মেডিকেল কলেজ",
     "name_en": "Barind Medical College",
-    "type": "private",
-    "seats": 105
+    "type": "private"
   },
   {
     "id": 47,
@@ -654,8 +608,7 @@
     "division_id": null,
     "name_bn": "ব্যারিস্টার রফিক-উল হক মেডিকেল কলেজ",
     "name_en": "Barister Rafiq-ul-Haq Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 48,
@@ -668,8 +621,7 @@
     "division_id": null,
     "name_bn": "বিজিসি ট্রাস্ট মেডিকেল কলেজ",
     "name_en": "BGC Trust Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 49,
@@ -682,8 +634,7 @@
     "division_id": null,
     "name_bn": "বিক্রমপুর ভূইয়া মেডিকেল কলেজ",
     "name_en": "Bikrampur Bhuiyan's Medical College",
-    "type": "private",
-    "seats": 57
+    "type": "private"
   },
   {
     "id": 50,
@@ -696,8 +647,7 @@
     "division_id": null,
     "name_bn": "ব্রাহ্মণবাড়িয়া মেডিকেল কলেজ",
     "name_en": "Brahmanbaria Medical College",
-    "type": "private",
-    "seats": 60
+    "type": "private"
   },
   {
     "id": 51,
@@ -710,8 +660,7 @@
     "division_id": null,
     "name_bn": "সেন্ট্রাল মেডিকেল কলেজ",
     "name_en": "Central Medical College",
-    "type": "private",
-    "seats": 80
+    "type": "private"
   },
   {
     "id": 52,
@@ -724,8 +673,7 @@
     "division_id": null,
     "name_bn": "চট্টগ্রাম ইন্টারন্যাশনাল মেডিকেল কলেজ",
     "name_en": "Chattogram International Medical College",
-    "type": "private",
-    "seats": 80
+    "type": "private"
   },
   {
     "id": 53,
@@ -738,8 +686,7 @@
     "division_id": null,
     "name_bn": "চট্টগ্রাম মা ও শিশু হাসপাতাল মেডিকেল কলেজ",
     "name_en": "Chattogram Ma O Shishu Hospital Medical College",
-    "type": "private",
-    "seats": 135
+    "type": "private"
   },
   {
     "id": 54,
@@ -752,8 +699,7 @@
     "division_id": null,
     "name_bn": "সিটি মেডিকেল কলেজ",
     "name_en": "City Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 55,
@@ -766,8 +712,7 @@
     "division_id": null,
     "name_bn": "কমিউনিটি বেজড মেডিকেল কলেজ, বাংলাদেশ",
     "name_en": "Community Based Medical College",
-    "type": "private",
-    "seats": 140
+    "type": "private"
   },
   {
     "id": 56,
@@ -780,8 +725,7 @@
     "division_id": null,
     "name_bn": "ডেলটা মেডিকেল কলেজ",
     "name_en": "Delta Medical College",
-    "type": "private",
-    "seats": 75
+    "type": "private"
   },
   {
     "id": 57,
@@ -794,8 +738,7 @@
     "division_id": null,
     "name_bn": "ঢাকা সেন্ট্রাল ইন্টারন্যাশনাল মেডিকেল কলেজ",
     "name_en": "Dhaka Central International Medical College",
-    "type": "private",
-    "seats": 90
+    "type": "private"
   },
   {
     "id": 58,
@@ -808,8 +751,7 @@
     "division_id": null,
     "name_bn": "ঢাকা কমিউনিটি মেডিকেল কলেজ",
     "name_en": "Dhaka Community Medical College",
-    "type": "private",
-    "seats": 130
+    "type": "private"
   },
   {
     "id": 59,
@@ -822,8 +764,7 @@
     "division_id": null,
     "name_bn": "ঢাকা ন্যাশনাল মেডিকেল কলেজ",
     "name_en": "Dhaka National Medical College",
-    "type": "private",
-    "seats": 150
+    "type": "private"
   },
   {
     "id": 60,
@@ -836,8 +777,7 @@
     "division_id": null,
     "name_bn": "ডায়াবেটিক এসোসিয়েশন মেডিকেল কলেজ",
     "name_en": "Diabetic Association Medical College",
-    "type": "private",
-    "seats": 90
+    "type": "private"
   },
   {
     "id": 61,
@@ -850,8 +790,7 @@
     "division_id": null,
     "name_bn": "ডা. সিরাজুল ইসলাম মেডিকেল কলেজ",
     "name_en": "Dr Sirajul Islam Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 62,
@@ -864,8 +803,7 @@
     "division_id": null,
     "name_bn": "ইস্ট-ওয়েস্ট মেডিকেল কলেজ",
     "name_en": "East West Medical College",
-    "type": "private",
-    "seats": 127
+    "type": "private"
   },
   {
     "id": 63,
@@ -878,8 +816,7 @@
     "division_id": null,
     "name_bn": "ইস্টার্ন মেডিকেল কলেজ",
     "name_en": "Eastern Medical College",
-    "type": "private",
-    "seats": 115
+    "type": "private"
   },
   {
     "id": 64,
@@ -892,8 +829,7 @@
     "division_id": null,
     "name_bn": "এনাম মেডিকেল কলেজ",
     "name_en": "Enam Medical College",
-    "type": "private",
-    "seats": 155
+    "type": "private"
   },
   {
     "id": 65,
@@ -906,8 +842,7 @@
     "division_id": null,
     "name_bn": "ফজলুর রহমান মেডিকেল কলেজ",
     "name_en": "Fazlur Rahman (Asgar Ali) Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 66,
@@ -920,8 +855,7 @@
     "division_id": null,
     "name_bn": "গাজী মেডিকেল কলেজ",
     "name_en": "Gazi Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 67,
@@ -934,8 +868,7 @@
     "division_id": null,
     "name_bn": "গণস্বাস্থ্য সমাজ ভিত্তিক মেডিকেল কলেজ",
     "name_en": "Gonoshasthaya Samaj Vittic Medical College",
-    "type": "private",
-    "seats": 80
+    "type": "private"
   },
   {
     "id": 68,
@@ -948,8 +881,7 @@
     "division_id": null,
     "name_bn": "গ্রিন লাইফ মেডিকেল কলেজ",
     "name_en": "Green Life Medical College",
-    "type": "private",
-    "seats": 120
+    "type": "private"
   },
   {
     "id": 69,
@@ -962,8 +894,7 @@
     "division_id": null,
     "name_bn": "হলি ফ্যামিলি রেড ক্রিসেন্ট মেডিকেল কলেজ",
     "name_en": "Holy Family Red Crescent Medical College",
-    "type": "private",
-    "seats": 175
+    "type": "private"
   },
   {
     "id": 70,
@@ -976,8 +907,7 @@
     "division_id": null,
     "name_bn": "ইবনে সিনা মেডিকেল কলেজ",
     "name_en": "IBN Sina Medical College",
-    "type": "private",
-    "seats": 60
+    "type": "private"
   },
   {
     "id": 71,
@@ -990,8 +920,7 @@
     "division_id": null,
     "name_bn": "ইব্রাহিম মেডিকেল কলেজ",
     "name_en": "Ibrahim Medical College",
-    "type": "private",
-    "seats": 155
+    "type": "private"
   },
   {
     "id": 72,
@@ -1004,8 +933,7 @@
     "division_id": null,
     "name_bn": "ইনস্টিটিউট অব অ্যাপ্লাইড হেলথ সায়েন্সেস",
     "name_en": "Institute of Applied Health Sciences",
-    "type": "private",
-    "seats": 80
+    "type": "private"
   },
   {
     "id": 73,
@@ -1018,8 +946,7 @@
     "division_id": null,
     "name_bn": "ইন্টারন্যাশনাল মেডিকেল কলেজ",
     "name_en": "International Medical College",
-    "type": "private",
-    "seats": 130
+    "type": "private"
   },
   {
     "id": 74,
@@ -1032,8 +959,7 @@
     "division_id": null,
     "name_bn": "ইসলামী ব্যাংক মেডিকেল কলেজ",
     "name_en": "Islami Bank Medical College",
-    "type": "private",
-    "seats": 105
+    "type": "private"
   },
   {
     "id": 75,
@@ -1046,8 +972,7 @@
     "division_id": null,
     "name_bn": "জহুরুল ইসলাম মেডিকেল কলেজ",
     "name_en": "Jahurul Islam Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 76,
@@ -1060,8 +985,7 @@
     "division_id": null,
     "name_bn": "জালালাবাদ রাগীব-রাবেয়া মেডিকেল কলেজ",
     "name_en": "Jalalabad Ragib-Rabeya Medical College",
-    "type": "private",
-    "seats": 130
+    "type": "private"
   },
   {
     "id": 77,
@@ -1074,8 +998,7 @@
     "division_id": null,
     "name_bn": "খাজা ইউনুস আলী মেডিকেল কলেজ",
     "name_en": "Khawja Younus Ali Medical College",
-    "type": "private",
-    "seats": 125
+    "type": "private"
   },
   {
     "id": 78,
@@ -1088,8 +1011,7 @@
     "division_id": null,
     "name_bn": "খুলনা সিটি মেডিকেল কলেজ",
     "name_en": "Khulna City Medical College",
-    "type": "private",
-    "seats": 55
+    "type": "private"
   },
   {
     "id": 79,
@@ -1102,8 +1024,7 @@
     "division_id": null,
     "name_bn": "কুমুদিনী উইমেন্স মেডিকেল কলেজ",
     "name_en": "Kumudini Women's Medical College",
-    "type": "private",
-    "seats": 160
+    "type": "private"
   },
   {
     "id": 80,
@@ -1116,8 +1037,7 @@
     "division_id": null,
     "name_bn": "মেরিন সিটি মেডিকেল কলেজ",
     "name_en": "Marine City Medical College",
-    "type": "private",
-    "seats": 65
+    "type": "private"
   },
   {
     "id": 81,
@@ -1130,8 +1050,7 @@
     "division_id": null,
     "name_bn": "মার্কস মেডিকেল কলেজ",
     "name_en": "Marks Medical College",
-    "type": "private",
-    "seats": 120
+    "type": "private"
   },
   {
     "id": 82,
@@ -1144,8 +1063,7 @@
     "division_id": null,
     "name_bn": "মেডিকেল কলেজ ফর উইমেন অ্যান্ড হসপিটাল",
     "name_en": "Medical College for Women",
-    "type": "private",
-    "seats": 95
+    "type": "private"
   },
   {
     "id": 83,
@@ -1158,8 +1076,7 @@
     "division_id": null,
     "name_bn": "এম এইচ শমরিতা মেডিকেল কলেজ",
     "name_en": "MH Shamarita Medical College",
-    "type": "private",
-    "seats": 170
+    "type": "private"
   },
   {
     "id": 84,
@@ -1172,8 +1089,7 @@
     "division_id": null,
     "name_bn": "ময়নামতি মেডিকেল কলেজ",
     "name_en": "Moinamoti Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 85,
@@ -1186,8 +1102,7 @@
     "division_id": null,
     "name_bn": "মুন্নু মেডিকেল কলেজ",
     "name_en": "Monno Medical College",
-    "type": "private",
-    "seats": 85
+    "type": "private"
   },
   {
     "id": 86,
@@ -1200,8 +1115,7 @@
     "division_id": null,
     "name_bn": "মনোয়ারা সিকদার মেডিকেল কলেজ",
     "name_en": "Monowara Sikder Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 87,
@@ -1214,8 +1128,7 @@
     "division_id": null,
     "name_bn": "নর্থ বেঙ্গল মেডিকেল কলেজ",
     "name_en": "North Bengal Medical College",
-    "type": "private",
-    "seats": 85
+    "type": "private"
   },
   {
     "id": 88,
@@ -1228,8 +1141,7 @@
     "division_id": null,
     "name_bn": "নর্থ ইস্ট মেডিকেল কলেজ",
     "name_en": "North East Medical College",
-    "type": "private",
-    "seats": 150
+    "type": "private"
   },
   {
     "id": 89,
@@ -1242,8 +1154,7 @@
     "division_id": null,
     "name_bn": "পার্কভিউ মেডিকেল কলেজ",
     "name_en": "Parkview Medical College",
-    "type": "private",
-    "seats": 82
+    "type": "private"
   },
   {
     "id": 90,
@@ -1256,8 +1167,7 @@
     "division_id": null,
     "name_bn": "পপুলার মেডিকেল কলেজ",
     "name_en": "Popular Medical College",
-    "type": "private",
-    "seats": 105
+    "type": "private"
   },
   {
     "id": 91,
@@ -1270,8 +1180,7 @@
     "division_id": null,
     "name_bn": "রাষ্ট্রপতি আব্দুল হামিদ মেডিকেল কলেজ",
     "name_en": "President Abdul Hamid Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 92,
@@ -1284,8 +1193,7 @@
     "division_id": null,
     "name_bn": "প্রাইম মেডিকেল কলেজ",
     "name_en": "Prime Medical College",
-    "type": "private",
-    "seats": 135
+    "type": "private"
   },
   {
     "id": 93,
@@ -1298,8 +1206,7 @@
     "division_id": null,
     "name_bn": "রংপুর কমিউনিটি মেডিকেল কলেজ",
     "name_en": "Rangpur Community Hospital Medical College",
-    "type": "private",
-    "seats": 135
+    "type": "private"
   },
   {
     "id": 94,
@@ -1312,8 +1219,7 @@
     "division_id": null,
     "name_bn": "সাহাবউদ্দিন মেডিকেল কলেজ",
     "name_en": "Shahabuddin Medical College",
-    "type": "private",
-    "seats": 90
+    "type": "private"
   },
   {
     "id": 95,
@@ -1326,8 +1232,7 @@
     "division_id": null,
     "name_bn": "শহীদ মনসুর আলী মেডিকেল কলেজ",
     "name_en": "Shaheed Monsur Ali Medical College",
-    "type": "private",
-    "seats": 140
+    "type": "private"
   },
   {
     "id": 96,
@@ -1340,8 +1245,7 @@
     "division_id": null,
     "name_bn": "সাউথ অ্যাপোলো মেডিকেল কলেজ",
     "name_en": "South Apollo Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 97,
@@ -1354,8 +1258,7 @@
     "division_id": null,
     "name_bn": "সাউদার্ন মেডিকেল কলেজ",
     "name_en": "Southern Medical College",
-    "type": "private",
-    "seats": 65
+    "type": "private"
   },
   {
     "id": 98,
@@ -1368,8 +1271,7 @@
     "division_id": null,
     "name_bn": "সিলেট উইমেন্স মেডিকেল কলেজ",
     "name_en": "Sylhet Women Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 99,
@@ -1382,8 +1284,7 @@
     "division_id": null,
     "name_bn": "তায়রুননেছা মেমোরিয়াল মেডিকেল কলেজ",
     "name_en": "Tairunnessa Memorial Medical College",
-    "type": "private",
-    "seats": 105
+    "type": "private"
   },
   {
     "id": 100,
@@ -1396,8 +1297,7 @@
     "division_id": null,
     "name_bn": "টিএমএসএস মেডিকেল কলেজ",
     "name_en": "TMSS Medical College",
-    "type": "private",
-    "seats": 200
+    "type": "private"
   },
   {
     "id": 101,
@@ -1410,8 +1310,7 @@
     "division_id": null,
     "name_bn": "ইউনাইটেড মেডিকেল কলেজ",
     "name_en": "United Medical College",
-    "type": "private",
-    "seats": 50
+    "type": "private"
   },
   {
     "id": 102,
@@ -1424,8 +1323,7 @@
     "division_id": null,
     "name_bn": "ইউনিভার্সেল মেডিকেল কলেজ",
     "name_en": "Universal Medical College",
-    "type": "private",
-    "seats": 60
+    "type": "private"
   },
   {
     "id": 103,
@@ -1438,8 +1336,7 @@
     "division_id": null,
     "name_bn": "ইউএস-বাংলা মেডিকেল কলেজ",
     "name_en": "US Bangla Medical College",
-    "type": "private",
-    "seats": 60
+    "type": "private"
   },
   {
     "id": 104,
@@ -1452,8 +1349,7 @@
     "division_id": null,
     "name_bn": "উত্তরা আধুনিক মেডিকেল কলেজ",
     "name_en": "Uttara Adhunik Medical College",
-    "type": "private",
-    "seats": 90
+    "type": "private"
   },
   {
     "id": 105,
@@ -1466,8 +1362,7 @@
     "division_id": null,
     "name_bn": "জেড. এইচ. শিকদার উইমেন্স মেডিকেল কলেজ",
     "name_en": "Zainul Haque Sikder Women's Medical College",
-    "type": "private",
-    "seats": 100
+    "type": "private"
   },
   {
     "id": 106,
@@ -1480,8 +1375,7 @@
     "division_id": null,
     "name_bn": "সরকারি কর্মচারী মেডিকেল কলেজ",
     "name_en": "Government Employees Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 107,
@@ -1494,8 +1388,7 @@
     "division_id": null,
     "name_bn": "নরসিংদী মেডিকেল কলেজ",
     "name_en": "Narsingdi Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 108,
@@ -1508,8 +1401,7 @@
     "division_id": null,
     "name_bn": "ঠাকুরগাঁও মেডিকেল কলেজ",
     "name_en": "Thakurgaon Medical College",
-    "type": "public",
-    "seats": 50
+    "type": "public"
   },
   {
     "id": 109,
@@ -1522,8 +1414,7 @@
     "division_id": null,
     "name_bn": "আর্মড ফোর্সেস মেডিকেল কলেজ",
     "name_en": "Armed Forces Medical College",
-    "type": "armed_forces",
-    "seats": 125
+    "type": "armed_forces"
   },
   {
     "id": 110,
@@ -1536,8 +1427,7 @@
     "division_id": null,
     "name_bn": "আর্মি মেডিকেল কলেজ, বগুড়া",
     "name_en": "Army Medical College, Bogura",
-    "type": "armed_forces",
-    "seats": 60
+    "type": "armed_forces"
   },
   {
     "id": 111,
@@ -1550,8 +1440,7 @@
     "division_id": null,
     "name_bn": "আর্মি মেডিকেল কলেজ, চট্টগ্রাম",
     "name_en": "Army Medical College, Chattogram",
-    "type": "armed_forces",
-    "seats": 50
+    "type": "armed_forces"
   },
   {
     "id": 112,
@@ -1564,8 +1453,7 @@
     "division_id": null,
     "name_bn": "আর্মি মেডিকেল কলেজ, কুমিল্লা",
     "name_en": "Army Medical College, Cumilla",
-    "type": "armed_forces",
-    "seats": 60
+    "type": "armed_forces"
   },
   {
     "id": 113,
@@ -1578,8 +1466,7 @@
     "division_id": null,
     "name_bn": "আর্মি মেডিকেল কলেজ, যশোর",
     "name_en": "Army Medical College, Jashore",
-    "type": "armed_forces",
-    "seats": 50
+    "type": "armed_forces"
   },
   {
     "id": 114,
@@ -1592,8 +1479,7 @@
     "division_id": null,
     "name_bn": "আর্মি মেডিকেল কলেজ, রংপুর",
     "name_en": "Army Medical College, Rangpur",
-    "type": "armed_forces",
-    "seats": 50
+    "type": "armed_forces"
   },
   {
     "id": 115,
@@ -1606,7 +1492,6 @@
     "division_id": null,
     "name_bn": "নেভি মেডিকেল কলেজ, চট্টগ্রাম",
     "name_en": "Navy Medical College, Chattogram",
-    "type": "armed_forces",
-    "seats": 50
+    "type": "armed_forces"
   }
 ]

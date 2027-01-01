@@ -1,15 +1,15 @@
-﻿id,union_id,thana_id,upazila_id,district_id,division_id,name_bn,name_en,type,status,established_year,area_acres
-1,,171,,,,চট্টগ্রাম রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Chattogram Export Processing Zone,epz,operating,1983,453
-2,307,,,,,ঢাকা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Dhaka Export Processing Zone,epz,operating,1993,356.22
-3,,,226,,,মংলা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Mongla Export Processing Zone,epz,operating,1998,302.97
-4,,190,,,,কুমিল্লা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Cumilla Export Processing Zone,epz,operating,2000,267.46
-5,4111,,,,,উত্তরা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Uttara Export Processing Zone,epz,operating,2001,213.66
-6,,,136,,,ঈশ্বরদী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Ishwardi Export Processing Zone,epz,operating,2001,308.97
-7,,75,,,,আদমজী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Adamjee Export Processing Zone,epz,operating,2006,292.62
-8,,163,,,,কর্ণফুলী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Karnaphuli Export Processing Zone,epz,operating,2006,209.06
-9,72,,,,,বেপজা অর্থনৈতিক অঞ্চল-১,BEPZA Economic Zone - 01,economic_zone,operating,2018,640.257
-10,,,47,,,বেপজা অর্থনৈতিক অঞ্চল-২,BEPZA Economic Zone - 02,economic_zone,operating,2026,498.293
-11,386,,,,,যশোর রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Jashore Export Processing Zone,epz,under_development,,503
-12,1750,,,,,পটুয়াখালী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Patuakhali Export Processing Zone,epz,under_development,,410.78
-13,,,427,,,রংপুর রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Rangpur Export Processing Zone,epz,planned,,450
-14,3578,,,,,সিরাজগঞ্জ রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Sirajganj Export Processing Zone,epz,planned,,
+﻿id,union_id,thana_id,upazila_id,district_id,division_id,name_bn,name_en,type,established_year,area_acres
+1,,171,,,,চট্টগ্রাম রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Chattogram Export Processing Zone,epz,1983,453
+2,307,,,,,ঢাকা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Dhaka Export Processing Zone,epz,1993,356.22
+3,,,226,,,মংলা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Mongla Export Processing Zone,epz,1998,302.97
+4,,190,,,,কুমিল্লা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Cumilla Export Processing Zone,epz,2000,267.46
+5,4111,,,,,উত্তরা রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Uttara Export Processing Zone,epz,2001,213.66
+6,,,136,,,ঈশ্বরদী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Ishwardi Export Processing Zone,epz,2001,308.97
+7,,75,,,,আদমজী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Adamjee Export Processing Zone,epz,2006,292.62
+8,,163,,,,কর্ণফুলী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Karnaphuli Export Processing Zone,epz,2006,209.06
+9,72,,,,,বেপজা অর্থনৈতিক অঞ্চল-১,BEPZA Economic Zone - 01,economic_zone,2018,640.257
+10,,,47,,,বেপজা অর্থনৈতিক অঞ্চল-২,BEPZA Economic Zone - 02,economic_zone,2026,498.293
+11,386,,,,,যশোর রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Jashore Export Processing Zone,epz,,503
+12,1750,,,,,পটুয়াখালী রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Patuakhali Export Processing Zone,epz,,410.78
+13,,,427,,,রংপুর রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Rangpur Export Processing Zone,epz,,450
+14,3578,,,,,সিরাজগঞ্জ রপ্তানি প্রক্রিয়াকরণ অঞ্চল,Sirajganj Export Processing Zone,epz,,

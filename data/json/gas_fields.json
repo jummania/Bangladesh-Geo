@@ -8,10 +8,7 @@
     "division_id": null,
     "name_bn": "সিলেট",
     "name_en": "Sylhet",
-    "status": "producing",
-    "discovery_year": 1955,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1955
   },
   {
     "id": 2,
@@ -22,10 +19,7 @@
     "division_id": null,
     "name_bn": "ছাতক",
     "name_en": "Chhatak",
-    "status": "postponed",
-    "discovery_year": 1959,
-    "description_bn": "মূলত দোয়ারাবাজার উপজেলার টেংরাটিলা (ছাতক পশ্চিম) এলাকায়; ছাতক পূর্ব অংশ সংলগ্ন ছাতক এলাকায়।",
-    "description_en": "Mainly at Tengratila (Chhatak West) in Dowarabazar Upazila, with the Chhatak East part in the adjoining Chhatak area."
+    "discovery_year": 1959
   },
   {
     "id": 3,
@@ -36,10 +30,7 @@
     "division_id": null,
     "name_bn": "রশিদপুর",
     "name_en": "Rashidpur",
-    "status": "producing",
-    "discovery_year": 1960,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1960
   },
   {
     "id": 4,
@@ -50,10 +41,7 @@
     "division_id": null,
     "name_bn": "কৈলাশটিলা",
     "name_en": "Kailashtila",
-    "status": "producing",
-    "discovery_year": 1962,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1962
   },
   {
     "id": 5,
@@ -64,10 +52,7 @@
     "division_id": null,
     "name_bn": "তিতাস",
     "name_en": "Titas",
-    "status": "producing",
-    "discovery_year": 1962,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1962
   },
   {
     "id": 6,
@@ -78,10 +63,7 @@
     "division_id": null,
     "name_bn": "হবিগঞ্জ",
     "name_en": "Habiganj",
-    "status": "producing",
-    "discovery_year": 1963,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1963
   },
   {
     "id": 7,
@@ -92,10 +74,7 @@
     "division_id": null,
     "name_bn": "সেমুতাং",
     "name_en": "Semutang",
-    "status": "producing",
-    "discovery_year": 1969,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1969
   },
   {
     "id": 8,
@@ -106,10 +85,7 @@
     "division_id": null,
     "name_bn": "বাখরাবাদ",
     "name_en": "Bakhrabad",
-    "status": "producing",
-    "discovery_year": 1969,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1969
   },
   {
     "id": 9,
@@ -120,10 +96,7 @@
     "division_id": null,
     "name_bn": "কুতুবদিয়া",
     "name_en": "Kutubdia",
-    "status": "not_started",
-    "discovery_year": 1977,
-    "description_bn": "কক্সবাজার জেলার উপকূলবর্তী বঙ্গোপসাগরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।",
-    "description_en": "An offshore gas field in the Bay of Bengal off the coast of Cox's Bazar District."
+    "discovery_year": 1977
   },
   {
     "id": 10,
@@ -134,10 +107,7 @@
     "division_id": null,
     "name_bn": "বেগমগঞ্জ",
     "name_en": "Begumganj",
-    "status": "producing",
-    "discovery_year": 1977,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1977
   },
   {
     "id": 11,
@@ -148,10 +118,7 @@
     "division_id": null,
     "name_bn": "বিয়ানীবাজার",
     "name_en": "Beanibazar",
-    "status": "producing",
-    "discovery_year": 1981,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1981
   },
   {
     "id": 12,
@@ -162,10 +129,7 @@
     "division_id": null,
     "name_bn": "ফেনী",
     "name_en": "Feni",
-    "status": "postponed",
-    "discovery_year": 1981,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1981
   },
   {
     "id": 13,
@@ -176,10 +140,7 @@
     "division_id": null,
     "name_bn": "কামতা",
     "name_en": "Kamta",
-    "status": "postponed",
-    "discovery_year": 1981,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1981
   },
   {
     "id": 14,
@@ -190,10 +151,7 @@
     "division_id": null,
     "name_bn": "জালালাবাদ",
     "name_en": "Jalalabad",
-    "status": "producing",
-    "discovery_year": 1989,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1989
   },
   {
     "id": 15,
@@ -204,10 +162,7 @@
     "division_id": null,
     "name_bn": "ফেঞ্চুগঞ্জ",
     "name_en": "Fenchuganj",
-    "status": "producing",
-    "discovery_year": 1989,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1989
   },
   {
     "id": 16,
@@ -218,10 +173,7 @@
     "division_id": null,
     "name_bn": "মেঘনা",
     "name_en": "Meghna",
-    "status": "producing",
-    "discovery_year": 1990,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1990
   },
   {
     "id": 17,
@@ -232,10 +184,7 @@
     "division_id": null,
     "name_bn": "নরসিংদী",
     "name_en": "Narsingdi",
-    "status": "producing",
-    "discovery_year": 1990,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1990
   },
   {
     "id": 18,
@@ -246,10 +195,7 @@
     "division_id": null,
     "name_bn": "শাহবাজপুর",
     "name_en": "Shahbazpur",
-    "status": "producing",
-    "discovery_year": 1995,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1995
   },
   {
     "id": 19,
@@ -260,10 +206,7 @@
     "division_id": null,
     "name_bn": "সাঙ্গু",
     "name_en": "Sangu",
-    "status": "postponed",
-    "discovery_year": 1996,
-    "description_bn": "বঙ্গোপসাগরের ১৬ নম্বর ব্লকে, চট্টগ্রামের সলিমপুরের কাছাকাছি স্থলভাগ থেকে প্রায় ৫০ কিলোমিটার দূরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।",
-    "description_en": "An offshore gas field in Block 16 of the Bay of Bengal, about 50 kilometres from land near Salimpur, Chattogram."
+    "discovery_year": 1996
   },
   {
     "id": 20,
@@ -274,10 +217,7 @@
     "division_id": null,
     "name_bn": "সালদানদী",
     "name_en": "Salda Nadi",
-    "status": "producing",
-    "discovery_year": 1996,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1996
   },
   {
     "id": 21,
@@ -288,10 +228,7 @@
     "division_id": null,
     "name_bn": "মৌলভীবাজার",
     "name_en": "Moulvibazar",
-    "status": "producing",
-    "discovery_year": 1997,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1997
   },
   {
     "id": 22,
@@ -302,10 +239,7 @@
     "division_id": null,
     "name_bn": "বিবিয়ানা",
     "name_en": "Bibiyana",
-    "status": "producing",
-    "discovery_year": 1998,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 1998
   },
   {
     "id": 23,
@@ -316,10 +250,7 @@
     "division_id": null,
     "name_bn": "বাঙ্গুরা",
     "name_en": "Bangura",
-    "status": "producing",
-    "discovery_year": 2005,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2005
   },
   {
     "id": 24,
@@ -330,10 +261,7 @@
     "division_id": null,
     "name_bn": "সুন্দলপুর",
     "name_en": "Sundalpur",
-    "status": "producing",
-    "discovery_year": 2011,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2011
   },
   {
     "id": 25,
@@ -344,10 +272,7 @@
     "division_id": null,
     "name_bn": "শ্রীকাইল",
     "name_en": "Srikail",
-    "status": "producing",
-    "discovery_year": 2012,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2012
   },
   {
     "id": 26,
@@ -358,10 +283,7 @@
     "division_id": null,
     "name_bn": "রূপগঞ্জ",
     "name_en": "Rupganj",
-    "status": "postponed",
-    "discovery_year": 2014,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2014
   },
   {
     "id": 27,
@@ -372,10 +294,7 @@
     "division_id": null,
     "name_bn": "ভোলা নর্থ",
     "name_en": "Bhola North",
-    "status": "not_started",
-    "discovery_year": 2017,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2017
   },
   {
     "id": 28,
@@ -386,10 +305,7 @@
     "division_id": null,
     "name_bn": "জকিগঞ্জ",
     "name_en": "Zakiganj",
-    "status": "not_started",
-    "discovery_year": 2021,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2021
   },
   {
     "id": 29,
@@ -400,9 +316,6 @@
     "division_id": null,
     "name_bn": "ইলিশা",
     "name_en": "Ilisha",
-    "status": "not_started",
-    "discovery_year": 2023,
-    "description_bn": null,
-    "description_en": null
+    "discovery_year": 2023
   }
 ]

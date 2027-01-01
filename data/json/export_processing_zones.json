@@ -9,7 +9,6 @@
     "name_bn": "চট্টগ্রাম রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Chattogram Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 1983,
     "area_acres": 453
   },
@@ -23,7 +22,6 @@
     "name_bn": "ঢাকা রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Dhaka Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 1993,
     "area_acres": 356.22
   },
@@ -37,7 +35,6 @@
     "name_bn": "মংলা রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Mongla Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 1998,
     "area_acres": 302.97
   },
@@ -51,7 +48,6 @@
     "name_bn": "কুমিল্লা রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Cumilla Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 2000,
     "area_acres": 267.46
   },
@@ -65,7 +61,6 @@
     "name_bn": "উত্তরা রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Uttara Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 2001,
     "area_acres": 213.66
   },
@@ -79,7 +74,6 @@
     "name_bn": "ঈশ্বরদী রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Ishwardi Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 2001,
     "area_acres": 308.97
   },
@@ -93,7 +87,6 @@
     "name_bn": "আদমজী রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Adamjee Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 2006,
     "area_acres": 292.62
   },
@@ -107,7 +100,6 @@
     "name_bn": "কর্ণফুলী রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Karnaphuli Export Processing Zone",
     "type": "epz",
-    "status": "operating",
     "established_year": 2006,
     "area_acres": 209.06
   },
@@ -121,7 +113,6 @@
     "name_bn": "বেপজা অর্থনৈতিক অঞ্চল-১",
     "name_en": "BEPZA Economic Zone - 01",
     "type": "economic_zone",
-    "status": "operating",
     "established_year": 2018,
     "area_acres": 640.257
   },
@@ -135,7 +126,6 @@
     "name_bn": "বেপজা অর্থনৈতিক অঞ্চল-২",
     "name_en": "BEPZA Economic Zone - 02",
     "type": "economic_zone",
-    "status": "operating",
     "established_year": 2026,
     "area_acres": 498.293
   },
@@ -149,7 +139,6 @@
     "name_bn": "যশোর রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Jashore Export Processing Zone",
     "type": "epz",
-    "status": "under_development",
     "established_year": null,
     "area_acres": 503
   },
@@ -163,7 +152,6 @@
     "name_bn": "পটুয়াখালী রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Patuakhali Export Processing Zone",
     "type": "epz",
-    "status": "under_development",
     "established_year": null,
     "area_acres": 410.78
   },
@@ -177,7 +165,6 @@
     "name_bn": "রংপুর রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Rangpur Export Processing Zone",
     "type": "epz",
-    "status": "planned",
     "established_year": null,
     "area_acres": 450
   },
@@ -191,7 +178,6 @@
     "name_bn": "সিরাজগঞ্জ রপ্তানি প্রক্রিয়াকরণ অঞ্চল",
     "name_en": "Sirajganj Export Processing Zone",
     "type": "epz",
-    "status": "planned",
     "established_year": null,
     "area_acres": null
   }

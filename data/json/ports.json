@@ -20,10 +20,7 @@
     "opened_year": 1887,
     "declared_date": null,
     "status": "operational",
-    "authority": "Chattogram Port Authority",
-    "description_bn": "চট্টগ্রাম বন্দর বাংলাদেশের একটি সমুদ্রবন্দর; অবস্থান চট্টগ্রাম জেলা; নদী: কর্ণফুলী; কর্তৃপক্ষ: Chattogram Port Authority।",
-    "description_en": "Chattogram Port is a sea port in Bangladesh (Chattogram District) on the কর্ণফুলী river; authority: Chattogram Port Authority.",
-    "location_text_bn": null
+    "authority": "Chattogram Port Authority"
   },
   {
     "id": 2,
@@ -46,10 +43,7 @@
     "opened_year": 1950,
     "declared_date": null,
     "status": "operational",
-    "authority": "Mongla Port Authority",
-    "description_bn": "মোংলা বন্দর বাংলাদেশের একটি সমুদ্রবন্দর; অবস্থান বাগেরহাট জেলা; নদী: পশুর, মোংলা; কর্তৃপক্ষ: Mongla Port Authority।",
-    "description_en": "Mongla Port is a sea port in Bangladesh (Bagerhat District) on the পশুর, মোংলা river; authority: Mongla Port Authority.",
-    "location_text_bn": null
+    "authority": "Mongla Port Authority"
   },
   {
     "id": 3,
@@ -76,10 +70,7 @@
     "opened_year": 2016,
     "declared_date": null,
     "status": "operational",
-    "authority": "Payra Port Authority",
-    "description_bn": "পায়রা বন্দর বাংলাদেশের একটি সমুদ্রবন্দর; অবস্থান পটুয়াখালী জেলা; নদী: রাবনাবাদ; কর্তৃপক্ষ: Payra Port Authority।",
-    "description_en": "Payra Port is a sea port in Bangladesh (Patuakhali District) on the রাবনাবাদ river; authority: Payra Port Authority.",
-    "location_text_bn": null
+    "authority": "Payra Port Authority"
   },
   {
     "id": 4,
@@ -104,10 +95,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "under_construction",
-    "authority": "Chattogram Port Authority",
-    "description_bn": "মাতারবাড়ি বন্দর বাংলাদেশের একটি সমুদ্রবন্দর; অবস্থান কক্সবাজার জেলা; কর্তৃপক্ষ: Chattogram Port Authority।",
-    "description_en": "Matarbari Port is a sea port in Bangladesh (Coxsbazar District); authority: Chattogram Port Authority.",
-    "location_text_bn": null
+    "authority": "Chattogram Port Authority"
   },
   {
     "id": 5,
@@ -130,10 +118,7 @@
     "opened_year": 2002,
     "declared_date": "2002-01-12",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বেনাপোল স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান যশোর জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Benapole Land Port is a land port in Bangladesh (Jashore District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 6,
@@ -156,10 +141,7 @@
     "opened_year": 2010,
     "declared_date": "2002-01-12",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বুড়িমারী স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান লালমনিরহাট জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Burimari Land Port is a land port in Bangladesh (Lalmonirhat District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 7,
@@ -182,10 +164,7 @@
     "opened_year": 2010,
     "declared_date": "2002-01-12",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "আখাউড়া স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান ব্রাহ্মণবাড়িয়া জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Akhaura Land Port is a land port in Bangladesh (Brahmanbaria District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 8,
@@ -208,10 +187,7 @@
     "opened_year": 2013,
     "declared_date": "2002-01-12",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "ভোমরা স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান সাতক্ষীরা জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Bhomra Land Port is a land port in Bangladesh (Satkhira District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 9,
@@ -234,10 +210,7 @@
     "opened_year": 2017,
     "declared_date": "2002-01-12",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "তামাবিল স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান সিলেট জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Tamabil Land Port is a land port in Bangladesh (Sylhet District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 10,
@@ -260,10 +233,7 @@
     "opened_year": null,
     "declared_date": "2012-10-25",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "সোনাহাট স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান কুড়িগ্রাম জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Sonahat Land Port is a land port in Bangladesh (Kurigram District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 11,
@@ -288,10 +258,7 @@
     "opened_year": 2015,
     "declared_date": "2010-09-30",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "নাকুগাঁও স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান শেরপুর জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Nakugaon Land Port is a land port in Bangladesh (Sherpur District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 12,
@@ -317,10 +284,7 @@
     "opened_year": null,
     "declared_date": "2010-06-14",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "গোবরাকুড়া-কড়ইতলী স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান ময়মনসিংহ জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Gobrakura-Koroitali Land Port is a land port in Bangladesh (Mymensingh District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 13,
@@ -343,10 +307,7 @@
     "opened_year": null,
     "declared_date": "2009-02-23",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বিলোনিয়া স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান ফেনী জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Belonia Land Port is a land port in Bangladesh (Feni District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 14,
@@ -371,10 +332,7 @@
     "opened_year": null,
     "declared_date": "2015-06-30",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "শেওলা স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান সিলেট জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Sheola Land Port is a land port in Bangladesh (Sylhet District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 15,
@@ -397,10 +355,7 @@
     "opened_year": null,
     "declared_date": "2015-05-21",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "ধানুয়া-কামালপুর স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান জামালপুর জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Dhanua-Kamalpur Land Port is a land port in Bangladesh (Jamalpur District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 16,
@@ -423,10 +378,7 @@
     "opened_year": 2025,
     "declared_date": "2019-07-29",
     "status": "operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "ভোলাগঞ্জ স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান সিলেট জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Bholaganj Land Port is a land port in Bangladesh (Sylhet District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 17,
@@ -451,10 +403,7 @@
     "opened_year": 2006,
     "declared_date": "2002-01-12",
     "status": "operational_bot",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "সোনামসজিদ স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান চাঁপাইনবাবগঞ্জ জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Sonamasjid Land Port is a land port in Bangladesh (Chapainawabganj District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 18,
@@ -477,10 +426,7 @@
     "opened_year": 2007,
     "declared_date": "2002-01-12",
     "status": "operational_bot",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "হিলি স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান দিনাজপুর জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Hili Land Port is a land port in Bangladesh (Dinajpur District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 19,
@@ -503,10 +449,7 @@
     "opened_year": null,
     "declared_date": "2002-01-12",
     "status": "operational_bot",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বাংলাবান্ধা স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান পঞ্চগড় জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Banglabandha Land Port is a land port in Bangladesh (Panchagarh District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 20,
@@ -531,10 +474,7 @@
     "opened_year": 2006,
     "declared_date": "2002-01-12",
     "status": "operational_bot",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "টেকনাফ স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান কক্সবাজার জেলা; নদী: নাফ; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Teknaf Land Port is a land port in Bangladesh (Coxsbazar District) on the নাফ river; authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 21,
@@ -557,10 +497,7 @@
     "opened_year": null,
     "declared_date": "2002-11-18",
     "status": "operational_bot",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বিবিরবাজার স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান কুমিল্লা জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Bibirbazar Land Port is a land port in Bangladesh (Cumilla District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 22,
@@ -583,10 +520,7 @@
     "opened_year": null,
     "declared_date": "2010-11-07",
     "status": "declared_awaiting_activation",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "রামগড় স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান খাগড়াছড়ি জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Ramgarh Land Port is a land port in Bangladesh (Khagrachari District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 23,
@@ -611,10 +545,7 @@
     "opened_year": null,
     "declared_date": "2016-03-23",
     "status": "suspended",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বাল্লা স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান হবিগঞ্জ জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Balla Land Port is a land port in Bangladesh (Habiganj District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 24,
@@ -639,10 +570,7 @@
     "opened_year": null,
     "declared_date": "2002-01-12",
     "status": "declared_not_operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "বিরল স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান দিনাজপুর জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Birol Land Port is a land port in Bangladesh (Dinajpur District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 25,
@@ -665,10 +593,7 @@
     "opened_year": null,
     "declared_date": "2002-01-12",
     "status": "declared_not_operational",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "দর্শনা স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান চুয়াডাঙ্গা জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Darshana Land Port is a land port in Bangladesh (Chuadanga District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 26,
@@ -693,10 +618,7 @@
     "opened_year": null,
     "declared_date": "2013-07-28",
     "status": "closed",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "চিলাহাটি স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান নীলফামারী জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Chilahati Land Port is a land port in Bangladesh (Nilphamari District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 27,
@@ -719,10 +641,7 @@
     "opened_year": null,
     "declared_date": "2013-07-31",
     "status": "closed",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "দৌলতগঞ্জ স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান চুয়াডাঙ্গা জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Daulatganj Land Port is a land port in Bangladesh (Chuadanga District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 28,
@@ -745,10 +664,7 @@
     "opened_year": null,
     "declared_date": "2013-06-30",
     "status": "closed",
-    "authority": "Bangladesh Land Port Authority (BLPA)",
-    "description_bn": "তেগামুখ স্থলবন্দর বাংলাদেশের একটি স্থলবন্দর; অবস্থান রাঙ্গামাটি পার্বত্য জেলা; কর্তৃপক্ষ: Bangladesh Land Port Authority (BLPA)।",
-    "description_en": "Tegamukh Land Port is a land port in Bangladesh (Rangamati District); authority: Bangladesh Land Port Authority (BLPA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Land Port Authority (BLPA)"
   },
   {
     "id": 29,
@@ -771,10 +687,7 @@
     "opened_year": null,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ঢাকা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ঢাকা জেলা; নদী: বুড়িগঙ্গা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Dhaka River Port is a river port in Bangladesh (Dhaka District) on the বুড়িগঙ্গা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 30,
@@ -797,10 +710,7 @@
     "opened_year": 2013,
     "declared_date": null,
     "status": "declared",
-    "authority": "Chattogram Port Authority / BIWTA (inland container terminal)",
-    "description_bn": "পানগাঁও বন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ঢাকা জেলা; নদী: বুড়িগঙ্গা; কর্তৃপক্ষ: Chattogram Port Authority / BIWTA (inland container terminal)।",
-    "description_en": "Pangaon Port is a river port in Bangladesh (Dhaka District) on the বুড়িগঙ্গা river; authority: Chattogram Port Authority / BIWTA (inland container terminal).",
-    "location_text_bn": null
+    "authority": "Chattogram Port Authority / BIWTA (inland container terminal)"
   },
   {
     "id": 31,
@@ -823,10 +733,7 @@
     "opened_year": null,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বরিশাল নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান বরিশাল জেলা; নদী: কীর্তনখোলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Barishal River Port is a river port in Bangladesh (Barishal District) on the কীর্তনখোলা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 32,
@@ -849,10 +756,7 @@
     "opened_year": 1862,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নারায়ণগঞ্জ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নারায়ণগঞ্জ জেলা; নদী: শীতলক্ষ্যা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Narayanganj River Port is a river port in Bangladesh (Narayanganj District) on the শীতলক্ষ্যা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 33,
@@ -875,10 +779,7 @@
     "opened_year": null,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "চাঁদপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান চাঁদপুর জেলা; নদী: মেঘনা (লোয়ার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Chandpur River Port is a river port in Bangladesh (Chandpur District) on the মেঘনা (লোয়ার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 34,
@@ -901,10 +802,7 @@
     "opened_year": 1960,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "খুলনা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান খুলনা জেলা; নদী: ভৈরব; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Khulna River Port is a river port in Bangladesh (Khulna District) on the ভৈরব river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 35,
@@ -925,10 +823,7 @@
     "opened_year": null,
     "declared_date": "1960-09-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "টঙ্গী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান গাজীপুর জেলা; নদী: তুরাগ; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Tongi River Port is a river port in Bangladesh (Gazipur District) on the তুরাগ river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 36,
@@ -951,10 +846,7 @@
     "opened_year": null,
     "declared_date": "1975-11-22",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "পটুয়াখালী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান পটুয়াখালী জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Patuakhali River Port is a river port in Bangladesh (Patuakhali District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 37,
@@ -978,10 +870,7 @@
     "opened_year": 2004,
     "declared_date": "2004-10-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "আশুগঞ্জ-ভৈরববাজার নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ব্রাহ্মণবাড়িয়া জেলা, কিশোরগঞ্জ জেলা; নদী: মেঘনা (আপার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Ashuganj-Bhairab Bazar River Port is a river port in Bangladesh (Brahmanbaria District, Kishoreganj District) on the মেঘনা (আপার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 38,
@@ -1002,10 +891,7 @@
     "opened_year": 1983,
     "declared_date": "1983-07-05",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "আরিচা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান মানিকগঞ্জ জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Aricha River Port is a river port in Bangladesh (Manikganj District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 39,
@@ -1026,10 +912,7 @@
     "opened_year": 1981,
     "declared_date": "1981-11-17",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বাঘাবাড়ী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সিরাজগঞ্জ জেলা; নদী: বড়াল; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Baghabari River Port is a river port in Bangladesh (Sirajganj District) on the বড়াল river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 40,
@@ -1052,10 +935,7 @@
     "opened_year": null,
     "declared_date": "1983-07-05",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "দৌলতদিয়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান রাজবাড়ী জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Daulatdia River Port is a river port in Bangladesh (Rajbari District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 41,
@@ -1076,10 +956,7 @@
     "opened_year": null,
     "declared_date": "2004-05-05",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মাওয়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান মুন্সীগঞ্জ জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Mawa River Port is a river port in Bangladesh (Munshiganj District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 42,
@@ -1100,10 +977,7 @@
     "opened_year": null,
     "declared_date": "1983-07-05",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নগরবাড়ী-কাজীরহাট নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান পাবনা জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Nagarbari-Kazirhat River Port is a river port in Bangladesh (Pabna District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 43,
@@ -1126,10 +1000,7 @@
     "opened_year": null,
     "declared_date": "1989-07-30",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নরসিংদী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নরসিংদী জেলা; নদী: মেঘনা (আপার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Narsingdi River Port is a river port in Bangladesh (Narsingdi District) on the মেঘনা (আপার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 44,
@@ -1152,10 +1023,7 @@
     "opened_year": null,
     "declared_date": "2004-04-21",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ভোলা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ভোলা জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Bhola River Port is a river port in Bangladesh (Bhola District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 45,
@@ -1178,10 +1046,7 @@
     "opened_year": null,
     "declared_date": "2004-04-29",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মীরকাদিম নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান মুন্সীগঞ্জ জেলা; নদী: ধলেশ্বরী, বুড়িগঙ্গা, শীতলক্ষ্যা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Mirkadim River Port is a river port in Bangladesh (Munshiganj District) on the ধলেশ্বরী, বুড়িগঙ্গা, শীতলক্ষ্যা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 46,
@@ -1204,10 +1069,7 @@
     "opened_year": 2004,
     "declared_date": "2004-04-29",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নওয়াপাড়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান যশোর জেলা; নদী: ভৈরব; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Noapara River Port is a river port in Bangladesh (Jashore District) on the ভৈরব river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 47,
@@ -1230,10 +1092,7 @@
     "opened_year": null,
     "declared_date": "2004-10-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বরগুনা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান বরগুনা জেলা; নদী: খাগদোন; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Barguna River Port is a river port in Bangladesh (Barguna District) on the খাগদোন river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 48,
@@ -1256,10 +1115,7 @@
     "opened_year": null,
     "declared_date": "2004-10-20",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "চরজানাজাত নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান মাদারীপুর জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Charjanajat River Port is a river port in Bangladesh (Madaripur District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 49,
@@ -1282,10 +1138,7 @@
     "opened_year": null,
     "declared_date": "2006-08-01",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ছাতক নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সুনামগঞ্জ জেলা; নদী: সুরমা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Chhatak River Port is a river port in Bangladesh (Sunamganj District) on the সুরমা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 50,
@@ -1308,10 +1161,7 @@
     "opened_year": null,
     "declared_date": "2006-08-01",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মেঘনাঘাট নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নারায়ণগঞ্জ জেলা; নদী: মেঘনা (আপার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Meghnaghat River Port is a river port in Bangladesh (Narayanganj District) on the মেঘনা (আপার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 51,
@@ -1334,10 +1184,7 @@
     "opened_year": null,
     "declared_date": "2010-02-03",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "কক্সবাজার (কস্তরাঘাট) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান কক্সবাজার জেলা; নদী: বাঁকখালী; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Cox's Bazar (Kasturaghat) River Port is a river port in Bangladesh (Coxsbazar District) on the বাঁকখালী river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 52,
@@ -1360,10 +1207,7 @@
     "opened_year": null,
     "declared_date": "2015-08-16",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ফরিদপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ফরিদপুর জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Faridpur River Port is a river port in Bangladesh (Faridpur District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 53,
@@ -1386,10 +1230,7 @@
     "opened_year": null,
     "declared_date": "2015-08-16",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ঘোড়াশাল নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নরসিংদী জেলা; নদী: শীতলক্ষ্যা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Ghorashal River Port is a river port in Bangladesh (Narsingdi District) on the শীতলক্ষ্যা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 54,
@@ -1412,10 +1253,7 @@
     "opened_year": null,
     "declared_date": "2016-03-28",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "শিমুলিয়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান মুন্সীগঞ্জ জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Shimulia River Port is a river port in Bangladesh (Munshiganj District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 55,
@@ -1438,10 +1276,7 @@
     "opened_year": null,
     "declared_date": "2016-07-17",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "টেকনাফ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান কক্সবাজার জেলা; নদী: নাফ; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Teknaf River Port is a river port in Bangladesh (Coxsbazar District) on the নাফ river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 56,
@@ -1464,10 +1299,7 @@
     "opened_year": null,
     "declared_date": "2016-09-25",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "টেকেরঘাট নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সুনামগঞ্জ জেলা; নদী: পাঠনাই পাইকারতলা (পাটলাই); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Tekerhat River Port is a river port in Bangladesh (Sunamganj District) on the পাঠনাই পাইকারতলা (পাটলাই) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 57,
@@ -1490,10 +1322,7 @@
     "opened_year": null,
     "declared_date": "2016-12-08",
     "status": "declared_reconstruction",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "চিলমারী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান কুড়িগ্রাম জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Chilmari River Port is a river port in Bangladesh (Kurigram District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 58,
@@ -1516,10 +1345,7 @@
     "opened_year": null,
     "declared_date": "2017-01-16",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মজু চৌধুরীরহাট নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান লক্ষ্মীপুর জেলা; নদী: মেঘনা (লোয়ার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Moju Chowdhury Hat River Port is a river port in Bangladesh (Lakshmipur District) on the মেঘনা (লোয়ার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 59,
@@ -1542,10 +1368,7 @@
     "opened_year": null,
     "declared_date": "2017-05-11",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "সুনামগঞ্জ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সুনামগঞ্জ জেলা; নদী: সুরমা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Sunamganj River Port is a river port in Bangladesh (Sunamganj District) on the সুরমা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 60,
@@ -1568,10 +1391,7 @@
     "opened_year": null,
     "declared_date": "2018-07-22",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "রূপপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান পাবনা জেলা; নদী: গঙ্গা/ পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Ruppur River Port is a river port in Bangladesh (Pabna District) on the গঙ্গা/ পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 61,
@@ -1595,10 +1415,7 @@
     "opened_year": null,
     "declared_date": "2019-01-13",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মেঘাইঘাট-নাটুয়াপাড়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সিরাজগঞ্জ জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Meghaighat-Natuapara River Port is a river port in Bangladesh (Sirajganj District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 62,
@@ -1619,10 +1436,7 @@
     "opened_year": null,
     "declared_date": "2020-03-03",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মীরসরাই-রাসমনি নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ফেনী জেলা, চট্টগ্রাম জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Mirsarai-Rasmoni River Port is a river port in Bangladesh (Feni District, Chattogram District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 63,
@@ -1645,10 +1459,7 @@
     "opened_year": null,
     "declared_date": "2020-06-28",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বালাগঞ্জ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সিলেট জেলা; নদী: কুশিয়ারা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Balaganj River Port is a river port in Bangladesh (Sylhet District) on the কুশিয়ারা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 64,
@@ -1669,10 +1480,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মংলা-ঘষিয়াখালী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান বাগেরহাট জেলা; নদী: মোংলা-ঘষিয়াখালী ক্যানেল; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Mongla-Ghosiakhali River Port is a river port in Bangladesh (Bagerhat District) on the মোংলা-ঘষিয়াখালী ক্যানেল river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 65,
@@ -1693,10 +1501,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "রাজশাহী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান রাজশাহী জেলা; নদী: গঙ্গা/ পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Rajshahi River Port is a river port in Bangladesh (Rajshahi District) on the গঙ্গা/ পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 66,
@@ -1719,10 +1524,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নরসিংহপুর (আলুবাজার) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান শরীয়তপুর জেলা, চাঁদপুর জেলা; নদী: মেঘনা (লোয়ার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Narsingpur (Alubazar) River Port is a river port in Bangladesh (Shariatpur District, Chandpur District) on the মেঘনা (লোয়ার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 67,
@@ -1743,10 +1545,7 @@
     "opened_year": 2024,
     "declared_date": null,
     "status": "declared_closed_awaiting_reopening",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "সুলতানগঞ্জ (গোদাগাড়ী) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান রাজশাহী জেলা; নদী: গঙ্গা/ পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Sultanganj (Godagari) River Port is a river port in Bangladesh (Rajshahi District) on the গঙ্গা/ পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 68,
@@ -1769,10 +1568,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বাঞ্ছারামপুর (কড়ইকান্দি) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ব্রাহ্মণবাড়িয়া জেলা; নদী: মেঘনা (আপার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Bancharampur (Koroikandi) River Port is a river port in Bangladesh (Brahmanbaria District) on the মেঘনা (আপার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 69,
@@ -1795,10 +1591,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "নাজিরগঞ্জ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান পাবনা জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Nazirganj River Port is a river port in Bangladesh (Pabna District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 70,
@@ -1821,10 +1614,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ধাওয়াপাড়া (জৌকুড়া) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান রাজবাড়ী জেলা; নদী: পদ্মা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Dhawapara (Joukura) River Port is a river port in Bangladesh (Rajbari District) on the পদ্মা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 71,
@@ -1847,10 +1637,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ইলিশা নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ভোলা জেলা; নদী: মেঘনা (লোয়ার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Ilisha River Port is a river port in Bangladesh (Bhola District) on the মেঘনা (লোয়ার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 72,
@@ -1871,10 +1658,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "রৌমারী-রাজীবপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান কুড়িগ্রাম জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Rowmari-Rajibpur River Port is a river port in Bangladesh (Kurigram District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 73,
@@ -1897,10 +1681,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "মোহনগঞ্জ (গাগলাজুর) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নেত্রকোণা জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Mohanganj (Gaglajur) River Port is a river port in Bangladesh (Netrokona District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 74,
@@ -1921,10 +1702,7 @@
     "opened_year": 2023,
     "declared_date": "2022-10-10",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "বসন্তপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সাতক্ষীরা জেলা; নদী: ইছামতি-কালিন্দি/ ইছামতি/ কালিন্দি, কালিন্দি; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Basantapur River Port is a river port in Bangladesh (Satkhira District) on the ইছামতি-কালিন্দি/ ইছামতি/ কালিন্দি, কালিন্দি river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 75,
@@ -1945,10 +1723,7 @@
     "opened_year": null,
     "declared_date": "2022-04-13",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "গাজীপুর নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান গাজীপুর জেলা; নদী: তুরাগ, বংশী; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Gazipur River Port is a river port in Bangladesh (Gazipur District) on the তুরাগ, বংশী river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 76,
@@ -1969,10 +1744,7 @@
     "opened_year": null,
     "declared_date": "2021-10-24",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "কোম্পানীগঞ্জ-সোনাগাজী নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নোয়াখালী জেলা, ফেনী জেলা; নদী: ফেনী, ছোট ফেনী; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Companiganj-Sonagazi River Port is a river port in Bangladesh (Noakhali District, Feni District) on the ফেনী, ছোট ফেনী river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 77,
@@ -1995,10 +1767,7 @@
     "opened_year": 2023,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "গোসাইরহাট-পট্টি নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান শরীয়তপুর জেলা; নদী: জয়ন্তী (শরীয়তপুর); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Gosairhat-Patti River Port is a river port in Bangladesh (Shariatpur District) on the জয়ন্তী (শরীয়তপুর) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 78,
@@ -2021,10 +1790,7 @@
     "opened_year": null,
     "declared_date": "2021-10-12",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "চরফ্যাশন (বেতুয়া) নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান ভোলা জেলা; নদী: মেঘনা (লোয়ার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Char Fasson (Betua) River Port is a river port in Bangladesh (Bhola District) on the মেঘনা (লোয়ার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 79,
@@ -2045,10 +1811,7 @@
     "opened_year": null,
     "declared_date": "2018-02-11",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "দাউদকান্দি-বাউশিয়া নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান কুমিল্লা জেলা, মুন্সীগঞ্জ জেলা; নদী: মেঘনা (আপার); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Daudkandi-Baushia River Port is a river port in Bangladesh (Cumilla District, Munshiganj District) on the মেঘনা (আপার) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 80,
@@ -2071,10 +1834,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ভোলাগঞ্জ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান সিলেট জেলা; নদী: ধলাই (সিলেট); কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Bholaganj River Port is a river port in Bangladesh (Sylhet District) on the ধলাই (সিলেট) river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 81,
@@ -2097,10 +1857,7 @@
     "opened_year": null,
     "declared_date": null,
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "সন্দ্বীপ নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান চট্টগ্রাম জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Sandwip River Port is a river port in Bangladesh (Chattogram District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 82,
@@ -2123,10 +1880,7 @@
     "opened_year": null,
     "declared_date": "2025",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "হাতিয়া উপকূলীয় নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান নোয়াখালী জেলা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Hatiya Coastal River Port is a river port in Bangladesh (Noakhali District); authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 83,
@@ -2152,10 +1906,7 @@
     "opened_year": null,
     "declared_date": "2026-07-08",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "সারিয়াকান্দি নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান বগুড়া জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Sariakandi River Port is a river port in Bangladesh (Bogura District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   },
   {
     "id": 84,
@@ -2180,9 +1931,6 @@
     "opened_year": null,
     "declared_date": "2026-07-08",
     "status": "declared",
-    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)",
-    "description_bn": "ধুনট নদীবন্দর বাংলাদেশের একটি নদীবন্দর; অবস্থান বগুড়া জেলা; নদী: ব্রহ্মপুত্র-যমুনা; কর্তৃপক্ষ: Bangladesh Inland Water Transport Authority (BIWTA)।",
-    "description_en": "Dhunat River Port is a river port in Bangladesh (Bogura District) on the ব্রহ্মপুত্র-যমুনা river; authority: Bangladesh Inland Water Transport Authority (BIWTA).",
-    "location_text_bn": null
+    "authority": "Bangladesh Inland Water Transport Authority (BIWTA)"
   }
 ]

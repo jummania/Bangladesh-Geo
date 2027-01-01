@@ -1,30 +1,30 @@
-﻿id,union_id,thana_id,upazila_id,district_id,division_id,name_bn,name_en,status,discovery_year,description_bn,description_en
-1,,,75,,,সিলেট,Sylhet,producing,1955,,
-2,,,451,,,ছাতক,Chhatak,postponed,1959,মূলত দোয়ারাবাজার উপজেলার টেংরাটিলা (ছাতক পশ্চিম) এলাকায়; ছাতক পূর্ব অংশ সংলগ্ন ছাতক এলাকায়।,"Mainly at Tengratila (Chhatak West) in Dowarabazar Upazila, with the Chhatak East part in the adjoining Chhatak area."
-3,3614,,,,,রশিদপুর,Rashidpur,producing,1960,,
-4,,,73,,,কৈলাশটিলা,Kailashtila,producing,1962,,
-5,,,399,,,তিতাস,Titas,producing,1962,,
-6,,,287,,,হবিগঞ্জ,Habiganj,producing,1963,,
-7,,,173,,,সেমুতাং,Semutang,producing,1969,,
-8,,,107,,,বাখরাবাদ,Bakhrabad,producing,1969,,
-9,,,,42,,কুতুবদিয়া,Kutubdia,not_started,1977,কক্সবাজার জেলার উপকূলবর্তী বঙ্গোপসাগরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।,An offshore gas field in the Bay of Bengal off the coast of Cox's Bazar District.
-10,,,118,,,বেগমগঞ্জ,Begumganj,producing,1977,,
-11,,,71,,,বিয়ানীবাজার,Beanibazar,producing,1981,,
-12,,,402,,,ফেনী,Feni,postponed,1981,,
-13,,,187,,,কামতা,Kamta,postponed,1981,,
-14,,,77,,,জালালাবাদ,Jalalabad,producing,1989,,
-15,3711,,,,,ফেঞ্চুগঞ্জ,Fenchuganj,producing,1989,,
-16,,,247,,,মেঘনা,Meghna,producing,1990,,
-17,,,216,,,নরসিংদী,Narsingdi,producing,1990,,
-18,,,331,,,শাহবাজপুর,Shahbazpur,producing,1995,,
-19,,,,1,,সাঙ্গু,Sangu,postponed,1996,"বঙ্গোপসাগরের ১৬ নম্বর ব্লকে, চট্টগ্রামের সলিমপুরের কাছাকাছি স্থলভাগ থেকে প্রায় ৫০ কিলোমিটার দূরে অবস্থিত সমুদ্রভিত্তিক (offshore) গ্যাসক্ষেত্র।","An offshore gas field in Block 16 of the Bay of Bengal, about 50 kilometres from land near Salimpur, Chattogram."
-20,2980,,,,,সালদানদী,Salda Nadi,producing,1996,,
-21,,,290,,,মৌলভীবাজার,Moulvibazar,producing,1997,,
-22,,,288,,,বিবিয়ানা,Bibiyana,producing,1998,,
-23,,,107,,,বাঙ্গুরা,Bangura,producing,2005,,
-24,,,120,,,সুন্দলপুর,Sundalpur,producing,2011,,
-25,,,107,,,শ্রীকাইল,Srikail,producing,2012,,
-26,,,214,,,রূপগঞ্জ,Rupganj,postponed,2014,,
-27,4419,,,,,ভোলা নর্থ,Bhola North,not_started,2017,,
-28,,,78,,,জকিগঞ্জ,Zakiganj,not_started,2021,,
-29,4414,,,,,ইলিশা,Ilisha,not_started,2023,,
+﻿id,union_id,thana_id,upazila_id,district_id,division_id,name_bn,name_en,discovery_year
+1,,,75,,,সিলেট,Sylhet,1955
+2,,,451,,,ছাতক,Chhatak,1959
+3,3614,,,,,রশিদপুর,Rashidpur,1960
+4,,,73,,,কৈলাশটিলা,Kailashtila,1962
+5,,,399,,,তিতাস,Titas,1962
+6,,,287,,,হবিগঞ্জ,Habiganj,1963
+7,,,173,,,সেমুতাং,Semutang,1969
+8,,,107,,,বাখরাবাদ,Bakhrabad,1969
+9,,,,42,,কুতুবদিয়া,Kutubdia,1977
+10,,,118,,,বেগমগঞ্জ,Begumganj,1977
+11,,,71,,,বিয়ানীবাজার,Beanibazar,1981
+12,,,402,,,ফেনী,Feni,1981
+13,,,187,,,কামতা,Kamta,1981
+14,,,77,,,জালালাবাদ,Jalalabad,1989
+15,3711,,,,,ফেঞ্চুগঞ্জ,Fenchuganj,1989
+16,,,247,,,মেঘনা,Meghna,1990
+17,,,216,,,নরসিংদী,Narsingdi,1990
+18,,,331,,,শাহবাজপুর,Shahbazpur,1995
+19,,,,1,,সাঙ্গু,Sangu,1996
+20,2980,,,,,সালদানদী,Salda Nadi,1996
+21,,,290,,,মৌলভীবাজার,Moulvibazar,1997
+22,,,288,,,বিবিয়ানা,Bibiyana,1998
+23,,,107,,,বাঙ্গুরা,Bangura,2005
+24,,,120,,,সুন্দলপুর,Sundalpur,2011
+25,,,107,,,শ্রীকাইল,Srikail,2012
+26,,,214,,,রূপগঞ্জ,Rupganj,2014
+27,4419,,,,,ভোলা নর্থ,Bhola North,2017
+28,,,78,,,জকিগঞ্জ,Zakiganj,2021
+29,4414,,,,,ইলিশা,Ilisha,2023

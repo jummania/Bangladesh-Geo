@@ -11,11 +11,7 @@
     "name_en": "Patuakhali Thermal Power Plant (RNPL)",
     "fuel": "coal",
     "owner_en": "RNPL",
-    "ownership": "joint_venture",
-    "capacity_mw": 1244,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "joint_venture"
   },
   {
     "id": 2,
@@ -29,11 +25,7 @@
     "name_en": "Payra Thermal Power Plant",
     "fuel": "coal",
     "owner_en": "BCPCL",
-    "ownership": "joint_venture",
-    "capacity_mw": 1244,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "joint_venture"
   },
   {
     "id": 3,
@@ -47,11 +39,7 @@
     "name_en": "Maitree Super Thermal Power Plant (Rampal)",
     "fuel": "coal",
     "owner_en": "BIFPCL",
-    "ownership": "joint_venture",
-    "capacity_mw": 1234,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "joint_venture"
   },
   {
     "id": 4,
@@ -65,11 +53,7 @@
     "name_en": "SS Power Plant (Banshkhali)",
     "fuel": "coal",
     "owner_en": "SS Power",
-    "ownership": "private",
-    "capacity_mw": 1224,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 5,
@@ -83,11 +67,7 @@
     "name_en": "Rooppur Nuclear Power Plant",
     "fuel": "nuclear",
     "owner_en": "NPCBL",
-    "ownership": "government",
-    "capacity_mw": 1200,
-    "status": "test_run",
-    "description_bn": "প্রথম ইউনিট (১,২০০ মেগাওয়াট) ২০২৬ সালের নভেম্বরে পরীক্ষামূলকভাবে জাতীয় গ্রিডে যুক্ত হয়েছে; বাণিজ্যিক উৎপাদন এখনো শুরু হয়নি। দ্বিতীয় ইউনিট নির্মাণাধীন, তাই ধরা হয়নি।",
-    "description_en": "Unit 1 (1,200 MW) was synchronised to the national grid for test run in November 2026; commercial operation has not yet begun. Unit 2 is under construction and is not counted."
+    "ownership": "government"
   },
   {
     "id": 6,
@@ -101,11 +81,7 @@
     "name_en": "Matarbari Thermal Power Plant",
     "fuel": "coal",
     "owner_en": "CPGCBL",
-    "ownership": "government",
-    "capacity_mw": 1150,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 7,
@@ -119,11 +95,7 @@
     "name_en": "Meghnaghat 718 MW CCPP (JERA)",
     "fuel": "gas",
     "owner_en": "JERA",
-    "ownership": "private",
-    "capacity_mw": 718,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 8,
@@ -137,11 +109,7 @@
     "name_en": "Ghorasal Thermal Power Plant (Units 3, 4 & 5)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 680,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 9,
@@ -155,11 +123,7 @@
     "name_en": "Unique Meghnaghat 584 MW CCPP",
     "fuel": "gas",
     "owner_en": "Unique Power",
-    "ownership": "private",
-    "capacity_mw": 584,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 10,
@@ -173,11 +137,7 @@
     "name_en": "Meghnaghat 583 MW CCPP (Summit)",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 583,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 11,
@@ -191,11 +151,7 @@
     "name_en": "Chattogram Thermal Power Plant (Raozan)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 420,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 12,
@@ -209,11 +165,7 @@
     "name_en": "Sirajganj 414 MW CCPP (Sembcorp)",
     "fuel": "gas",
     "owner_en": "Sembcorp",
-    "ownership": "private",
-    "capacity_mw": 414,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 13,
@@ -227,11 +179,7 @@
     "name_en": "Haripur 412 MW CCPP",
     "fuel": "gas",
     "owner_en": "EGCB",
-    "ownership": "government",
-    "capacity_mw": 412,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 14,
@@ -245,11 +193,7 @@
     "name_en": "Bheramara 410 MW CCPP (NWPGCL)",
     "fuel": "gas",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 410,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 15,
@@ -263,11 +207,7 @@
     "name_en": "Ashuganj 400 MW CCPP East (APSCL)",
     "fuel": "gas",
     "owner_en": "APSCL",
-    "ownership": "government",
-    "capacity_mw": 400,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 16,
@@ -281,11 +221,7 @@
     "name_en": "Bibiyana-III 400 MW CCPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 400,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 17,
@@ -299,11 +235,7 @@
     "name_en": "Bibiyana South 383 MW CCPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 383,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 18,
@@ -317,11 +249,7 @@
     "name_en": "Ghorasal 365 MW CCPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 365,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 19,
@@ -335,11 +263,7 @@
     "name_en": "Ashuganj 360 MW CCPP North (APSCL)",
     "fuel": "gas",
     "owner_en": "APSCL",
-    "ownership": "government",
-    "capacity_mw": 360,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 20,
@@ -353,11 +277,7 @@
     "name_en": "Ashuganj 360 MW CCPP South (APSCL)",
     "fuel": "gas",
     "owner_en": "APSCL",
-    "ownership": "government",
-    "capacity_mw": 360,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 21,
@@ -371,11 +291,7 @@
     "name_en": "Bibiyana-II 341 MW CCPP (Summit)",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 341,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 22,
@@ -389,11 +305,7 @@
     "name_en": "Khulna 330 MW CCPP (BPDB)",
     "fuel": "gas_hsd",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 336,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 23,
@@ -407,11 +319,7 @@
     "name_en": "Meghnaghat 335 MW CCPP (Summit)",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 335,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 24,
@@ -425,11 +333,7 @@
     "name_en": "Siddhirganj 335 MW CCPP (EGCB)",
     "fuel": "gas",
     "owner_en": "EGCB",
-    "ownership": "government",
-    "capacity_mw": 335,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 25,
@@ -443,11 +347,7 @@
     "name_en": "Shahjibazar 330 MW CCPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 330,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 26,
@@ -461,11 +361,7 @@
     "name_en": "Barishal Electric 307 MW Coal Power Plant (Taltali)",
     "fuel": "coal",
     "owner_en": "BEPCL",
-    "ownership": "private",
-    "capacity_mw": 307,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 27,
@@ -479,11 +375,7 @@
     "name_en": "Anwara 300 MW Power Plant (United)",
     "fuel": "hfo",
     "owner_en": "United Power",
-    "ownership": "private",
-    "capacity_mw": 300,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 28,
@@ -497,11 +389,7 @@
     "name_en": "Kodda Summit Power Plant Unit-2",
     "fuel": "hfo",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 300,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 29,
@@ -515,11 +403,7 @@
     "name_en": "Barapukuria Thermal Power Plant Unit-3",
     "fuel": "coal",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 274,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 30,
@@ -533,11 +417,7 @@
     "name_en": "Barapukuria Thermal Power Plant (Units 1 & 2)",
     "fuel": "coal",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 250,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 31,
@@ -551,11 +431,7 @@
     "name_en": "Sylhet 225 MW CCPP (Kumargaon)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 231,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 32,
@@ -569,11 +445,7 @@
     "name_en": "Karnaphuli Hydro Power Plant (Kaptai)",
     "fuel": "hydro",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 230,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 33,
@@ -587,11 +459,7 @@
     "name_en": "Khulna 225 MW Power Plant (NWPGCL)",
     "fuel": "gas_hsd",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 230,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 34,
@@ -605,11 +473,7 @@
     "name_en": "Shikalbaha 225 MW CCPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 225,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 35,
@@ -623,11 +487,7 @@
     "name_en": "Ashuganj 221 MW Power Plant (APSCL)",
     "fuel": "gas",
     "owner_en": "APSCL",
-    "ownership": "government",
-    "capacity_mw": 221,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 36,
@@ -641,11 +501,7 @@
     "name_en": "Bhola Nutan Bidyut Power Plant",
     "fuel": "gas_hsd",
     "owner_en": "Nutan Bidyut",
-    "ownership": "private",
-    "capacity_mw": 220,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 37,
@@ -659,11 +515,7 @@
     "name_en": "Sirajganj Power Plant Unit-2 (NWPGCL)",
     "fuel": "gas",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 220,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 38,
@@ -677,11 +529,7 @@
     "name_en": "Sirajganj Power Plant Unit-3 (NWPGCL)",
     "fuel": "gas",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 220,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 39,
@@ -695,11 +543,7 @@
     "name_en": "RPCL Mymensingh Power Plant",
     "fuel": "gas",
     "owner_en": "RPCL",
-    "ownership": "government",
-    "capacity_mw": 210,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 40,
@@ -713,11 +557,7 @@
     "name_en": "Siddhirganj 210 MW GTPP (EGCB)",
     "fuel": "gas",
     "owner_en": "EGCB",
-    "ownership": "government",
-    "capacity_mw": 210,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 41,
@@ -731,11 +571,7 @@
     "name_en": "Siddhirganj Thermal Power Plant",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 210,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 42,
@@ -749,11 +585,7 @@
     "name_en": "Sirajganj Power Plant Unit-1 (NWPGCL)",
     "fuel": "gas",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 210,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 43,
@@ -767,11 +599,7 @@
     "name_en": "Chandpur 200 MW Power Plant (Desh Energy)",
     "fuel": "hfo",
     "owner_en": "Desh Energy",
-    "ownership": "private",
-    "capacity_mw": 200,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 44,
@@ -785,11 +613,7 @@
     "name_en": "Mymensingh 200 MW Power Plant (United)",
     "fuel": "hfo",
     "owner_en": "United Power",
-    "ownership": "private",
-    "capacity_mw": 200,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 45,
@@ -803,11 +627,7 @@
     "name_en": "Teesta 200 MW Solar Power Plant",
     "fuel": "solar",
     "owner_en": "Teesta Solar",
-    "ownership": "private",
-    "capacity_mw": 200,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 46,
@@ -821,11 +641,7 @@
     "name_en": "Ashuganj 195 MW Power Plant (United)",
     "fuel": "gas",
     "owner_en": "United Power",
-    "ownership": "private",
-    "capacity_mw": 195,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 47,
@@ -839,11 +655,7 @@
     "name_en": "Bhola 194 MW Power Plant (BPDB)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 194,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 48,
@@ -857,11 +669,7 @@
     "name_en": "Baghabari GTPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 171,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 49,
@@ -875,11 +683,7 @@
     "name_en": "Chandpur 163 MW Power Plant (BPDB)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 163,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 50,
@@ -893,11 +697,7 @@
     "name_en": "Kushiara Power Plant",
     "fuel": "gas",
     "owner_en": "Kushiara Power",
-    "ownership": "private",
-    "capacity_mw": 163,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 51,
@@ -911,11 +711,7 @@
     "name_en": "Mirsharai 163 MW Power Plant (BR-Powergen)",
     "fuel": "hfo",
     "owner_en": "BR-Powergen",
-    "ownership": "government",
-    "capacity_mw": 163,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 52,
@@ -929,11 +725,7 @@
     "name_en": "Manikganj 162 MW Power Plant (MPGL)",
     "fuel": "hfo",
     "owner_en": "MPGL",
-    "ownership": "private",
-    "capacity_mw": 162,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 53,
@@ -947,11 +739,7 @@
     "name_en": "Saidpur 150 MW Power Plant (BPDB)",
     "fuel": "hsd",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 162,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 54,
@@ -965,11 +753,7 @@
     "name_en": "Sripur 160 MW Power Plant (BR-Powergen)",
     "fuel": "hfo",
     "owner_en": "BR-Powergen",
-    "ownership": "government",
-    "capacity_mw": 160,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 55,
@@ -983,11 +767,7 @@
     "name_en": "Ashuganj 150 MW Power Plant (Midland)",
     "fuel": "hfo",
     "owner_en": "Midland Power",
-    "ownership": "private",
-    "capacity_mw": 150,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 56,
@@ -1001,11 +781,7 @@
     "name_en": "Patuakhali 150 MW Power Plant (United)",
     "fuel": "hfo",
     "owner_en": "United Power",
-    "ownership": "private",
-    "capacity_mw": 150,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 57,
@@ -1019,11 +795,7 @@
     "name_en": "Shikalbaha 150 MW Peaking Power Plant",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 150,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 58,
@@ -1037,11 +809,7 @@
     "name_en": "Kodda 149 MW Power Plant (BR-Powergen)",
     "fuel": "hfo",
     "owner_en": "BR-Powergen",
-    "ownership": "government",
-    "capacity_mw": 149,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 59,
@@ -1055,11 +823,7 @@
     "name_en": "Kodda Summit Power Plant Unit-1",
     "fuel": "hfo",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 149,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 60,
@@ -1073,11 +837,7 @@
     "name_en": "Chattogram 116 MW Power Plant (Anlima)",
     "fuel": "hfo",
     "owner_en": "Anlima Energy",
-    "ownership": "private",
-    "capacity_mw": 116,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 61,
@@ -1091,11 +851,7 @@
     "name_en": "Chandpur 115 MW Power Plant (Doreen)",
     "fuel": "hfo",
     "owner_en": "Doreen Power",
-    "ownership": "private",
-    "capacity_mw": 115,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 62,
@@ -1109,11 +865,7 @@
     "name_en": "Jamalpur 115 MW Power Plant (United)",
     "fuel": "hfo",
     "owner_en": "United Power",
-    "ownership": "private",
-    "capacity_mw": 115,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 63,
@@ -1127,11 +879,7 @@
     "name_en": "Thakurgaon 115 MW Power Plant (Energypac)",
     "fuel": "hfo",
     "owner_en": "Energypac Power",
-    "ownership": "private",
-    "capacity_mw": 115,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 64,
@@ -1145,11 +893,7 @@
     "name_en": "Feni 114 MW Power Plant (Lakdhanavi)",
     "fuel": "hfo",
     "owner_en": "Lakdhanavi",
-    "ownership": "private",
-    "capacity_mw": 114,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 65,
@@ -1163,11 +907,7 @@
     "name_en": "Bogura Confidence Power Plant Unit-1",
     "fuel": "hfo",
     "owner_en": "Confidence Power",
-    "ownership": "private",
-    "capacity_mw": 113,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 66,
@@ -1181,11 +921,7 @@
     "name_en": "Bogura Confidence Power Plant Unit-2",
     "fuel": "hfo",
     "owner_en": "Confidence Power",
-    "ownership": "private",
-    "capacity_mw": 113,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 67,
@@ -1199,11 +935,7 @@
     "name_en": "Chowmuhani 113 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Chowmuhani Power",
-    "ownership": "private",
-    "capacity_mw": 113,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 68,
@@ -1217,11 +949,7 @@
     "name_en": "Rangpur 113 MW Power Plant (Confidence)",
     "fuel": "hfo",
     "owner_en": "Confidence Power",
-    "ownership": "private",
-    "capacity_mw": 113,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 69,
@@ -1235,11 +963,7 @@
     "name_en": "Barishal 110 MW Power Plant (Summit)",
     "fuel": "hfo",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 110,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 70,
@@ -1253,11 +977,7 @@
     "name_en": "Karnaphuli Power Plant (110 MW)",
     "fuel": "hfo",
     "owner_en": "Karnaphuli Power",
-    "ownership": "private",
-    "capacity_mw": 110,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 71,
@@ -1271,11 +991,7 @@
     "name_en": "Gopalganj 109 MW Peaking Power Plant",
     "fuel": "hfo",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 109,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 72,
@@ -1289,11 +1005,7 @@
     "name_en": "Chattogram 108 MW Power Plant (ECPV)",
     "fuel": "hfo",
     "owner_en": "ECPV",
-    "ownership": "private",
-    "capacity_mw": 108,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 73,
@@ -1307,11 +1019,7 @@
     "name_en": "Ghorashal Regent Power Plant",
     "fuel": "gas",
     "owner_en": "Regent Power",
-    "ownership": "private",
-    "capacity_mw": 108,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 74,
@@ -1325,11 +1033,7 @@
     "name_en": "Gazipur 105 MW Power Plant (RPCL)",
     "fuel": "hfo",
     "owner_en": "RPCL",
-    "ownership": "government",
-    "capacity_mw": 105,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 75,
@@ -1343,11 +1047,7 @@
     "name_en": "Madhumati 105 MW Power Plant (NWPGCL)",
     "fuel": "hfo",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 105,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 76,
@@ -1361,11 +1061,7 @@
     "name_en": "Rupsha 105 MW Power Plant (Orion)",
     "fuel": "hfo",
     "owner_en": "Orion Power",
-    "ownership": "private",
-    "capacity_mw": 105,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 77,
@@ -1379,11 +1075,7 @@
     "name_en": "Shikalbaha 105 MW Power Plant (Baraka)",
     "fuel": "hfo",
     "owner_en": "Baraka Power",
-    "ownership": "private",
-    "capacity_mw": 105,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 78,
@@ -1397,11 +1089,7 @@
     "name_en": "Tongi 105 MW GTPP",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 105,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 79,
@@ -1415,11 +1103,7 @@
     "name_en": "Chapainawabganj 104 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Chapainawabganj Power",
-    "ownership": "private",
-    "capacity_mw": 104,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 80,
@@ -1433,11 +1117,7 @@
     "name_en": "Fenchuganj Power Plant Phase-2",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 104,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 81,
@@ -1451,11 +1131,7 @@
     "name_en": "Meghnaghat 104 MW Power Plant (OPSL)",
     "fuel": "hfo",
     "owner_en": "OPSL",
-    "ownership": "private",
-    "capacity_mw": 104,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 82,
@@ -1469,11 +1145,7 @@
     "name_en": "Dohazari-Kaliaish 102 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Dohazari Power",
-    "ownership": "private",
-    "capacity_mw": 102,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 83,
@@ -1487,11 +1159,7 @@
     "name_en": "Gagnagar 102 MW Power Plant (Digital Power)",
     "fuel": "hfo",
     "owner_en": "Digital Power",
-    "ownership": "private",
-    "capacity_mw": 102,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 84,
@@ -1505,11 +1173,7 @@
     "name_en": "Juldah Power Plant Unit-2 (Acorn)",
     "fuel": "hfo",
     "owner_en": "Acorn Infrastructure",
-    "ownership": "private",
-    "capacity_mw": 100,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 85,
@@ -1523,11 +1187,7 @@
     "name_en": "Juldah Power Plant Unit-3 (Acorn)",
     "fuel": "hfo",
     "owner_en": "Acorn Infrastructure",
-    "ownership": "private",
-    "capacity_mw": 100,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 86,
@@ -1541,11 +1201,7 @@
     "name_en": "Mongla 100 MW Solar Power Plant (Orion)",
     "fuel": "solar",
     "owner_en": "Orion Power",
-    "ownership": "private",
-    "capacity_mw": 100,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 87,
@@ -1559,11 +1215,7 @@
     "name_en": "Pabna 100 MW Solar Power Plant",
     "fuel": "solar",
     "owner_en": "Pabna Solar",
-    "ownership": "private",
-    "capacity_mw": 100,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 88,
@@ -1577,11 +1229,7 @@
     "name_en": "Shahjibazar 100 MW GT Power Plant",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 100,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 89,
@@ -1595,11 +1243,7 @@
     "name_en": "Hathazari 98 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Hathazari Power",
-    "ownership": "private",
-    "capacity_mw": 98,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 90,
@@ -1613,11 +1257,7 @@
     "name_en": "Fenchuganj Power Plant Phase-1",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 97,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 91,
@@ -1631,11 +1271,7 @@
     "name_en": "Shahjibazar 86 MW Power Plant (NENP)",
     "fuel": "gas",
     "owner_en": "NENP",
-    "ownership": "private",
-    "capacity_mw": 86,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 92,
@@ -1649,11 +1285,7 @@
     "name_en": "Sonagazi Solar Power Plant (EGCB)",
     "fuel": "solar",
     "owner_en": "EGCB",
-    "ownership": "government",
-    "capacity_mw": 75,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 93,
@@ -1667,11 +1299,7 @@
     "name_en": "Bera 71 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Bera Power",
-    "ownership": "private",
-    "capacity_mw": 71,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 94,
@@ -1685,11 +1313,7 @@
     "name_en": "Shahjibazar 70 MW GT Power Plant",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 70,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 95,
@@ -1703,11 +1327,7 @@
     "name_en": "Sirajganj 68 MW Solar Park (BCRECL)",
     "fuel": "solar",
     "owner_en": "BCRECL",
-    "ownership": "private",
-    "capacity_mw": 68,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 96,
@@ -1721,11 +1341,7 @@
     "name_en": "Pabna 64 MW Solar Power Plant",
     "fuel": "solar",
     "owner_en": "Pabna Solar",
-    "ownership": "private",
-    "capacity_mw": 65,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 97,
@@ -1739,11 +1355,7 @@
     "name_en": "Cox's Bazar Wind Power Plant",
     "fuel": "wind",
     "owner_en": "US-DK Green Energy",
-    "ownership": "private",
-    "capacity_mw": 60,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 98,
@@ -1757,11 +1369,7 @@
     "name_en": "Ashuganj 55 MW Power Plant (Precision)",
     "fuel": "gas",
     "owner_en": "Precision Energy",
-    "ownership": "private",
-    "capacity_mw": 55,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 99,
@@ -1775,11 +1383,7 @@
     "name_en": "Kanchan Purbachal Power Plant",
     "fuel": "hfo",
     "owner_en": "Kanchan Purbachal",
-    "ownership": "private",
-    "capacity_mw": 55,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 100,
@@ -1793,11 +1397,7 @@
     "name_en": "Madanganj 55 MW Power Plant (Summit)",
     "fuel": "hfo",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 55,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 101,
@@ -1811,11 +1411,7 @@
     "name_en": "Manikganj 55 MW Power Plant (Northern Power)",
     "fuel": "hfo",
     "owner_en": "Northern Power",
-    "ownership": "private",
-    "capacity_mw": 55,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 102,
@@ -1829,11 +1425,7 @@
     "name_en": "Nababganj 55 MW Power Plant (Southern Power)",
     "fuel": "hfo",
     "owner_en": "Southern Power",
-    "ownership": "private",
-    "capacity_mw": 55,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 103,
@@ -1847,11 +1439,7 @@
     "name_en": "Bhairab 54 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Bhairab Power",
-    "ownership": "private",
-    "capacity_mw": 54,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 104,
@@ -1865,11 +1453,7 @@
     "name_en": "Faridpur 54 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Faridpur Power",
-    "ownership": "private",
-    "capacity_mw": 54,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 105,
@@ -1883,11 +1467,7 @@
     "name_en": "Kamalaghat 54 MW Power Plant (Banco Energy)",
     "fuel": "hfo",
     "owner_en": "Banco Energy",
-    "ownership": "private",
-    "capacity_mw": 54,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 106,
@@ -1901,11 +1481,7 @@
     "name_en": "Shikalbaha 54 MW Power Plant (Jodiac)",
     "fuel": "hfo",
     "owner_en": "Jodiac Power",
-    "ownership": "private",
-    "capacity_mw": 54,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 107,
@@ -1919,11 +1495,7 @@
     "name_en": "Ashuganj 53 MW Power Plant (APSCL)",
     "fuel": "gas",
     "owner_en": "APSCL",
-    "ownership": "government",
-    "capacity_mw": 53,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 108,
@@ -1937,11 +1509,7 @@
     "name_en": "Baghabari 50 MW Peaking Power Plant",
     "fuel": "hfo",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 52,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 109,
@@ -1955,11 +1523,7 @@
     "name_en": "Gazipur 52 MW Power Plant (RPCL)",
     "fuel": "hfo",
     "owner_en": "RPCL",
-    "ownership": "government",
-    "capacity_mw": 52,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 110,
@@ -1973,11 +1537,7 @@
     "name_en": "Jangalia 52 MW Power Plant (Lakdhanavi)",
     "fuel": "hfo",
     "owner_en": "Lakdhanavi",
-    "ownership": "private",
-    "capacity_mw": 52,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 111,
@@ -1991,11 +1551,7 @@
     "name_en": "Natore 52 MW Power Plant (Rajlanka)",
     "fuel": "hfo",
     "owner_en": "Rajlanka Power",
-    "ownership": "private",
-    "capacity_mw": 52,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 112,
@@ -2009,11 +1565,7 @@
     "name_en": "Titas 52 MW Peaking Power Plant",
     "fuel": "hfo",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 52,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 113,
@@ -2027,11 +1579,7 @@
     "name_en": "Ashuganj 51 MW Power Plant (Midland)",
     "fuel": "gas",
     "owner_en": "Midland Power",
-    "ownership": "private",
-    "capacity_mw": 51,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 114,
@@ -2045,11 +1593,7 @@
     "name_en": "Katakhali 50 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Katakhali Power",
-    "ownership": "private",
-    "capacity_mw": 50,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 115,
@@ -2063,11 +1607,7 @@
     "name_en": "Patenga 50 MW Power Plant (Baraka)",
     "fuel": "hfo",
     "owner_en": "Baraka Power",
-    "ownership": "private",
-    "capacity_mw": 50,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 116,
@@ -2081,11 +1621,7 @@
     "name_en": "Santahar 50 MW Power Plant",
     "fuel": "hfo",
     "owner_en": "Santahar Power",
-    "ownership": "private",
-    "capacity_mw": 50,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 117,
@@ -2099,11 +1635,7 @@
     "name_en": "Sutiakhali 50 MW Solar Power Plant",
     "fuel": "solar",
     "owner_en": "HDFC Sinpower",
-    "ownership": "private",
-    "capacity_mw": 50,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 118,
@@ -2117,11 +1649,7 @@
     "name_en": "Summit Power Ashulia",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 45,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 119,
@@ -2135,11 +1663,7 @@
     "name_en": "Manikganj 35 MW Solar Power Plant (Spectra)",
     "fuel": "solar",
     "owner_en": "Spectra Solar",
-    "ownership": "private",
-    "capacity_mw": 35,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 120,
@@ -2153,11 +1677,7 @@
     "name_en": "Summit Power Madhabdi",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 35,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 121,
@@ -2171,11 +1691,7 @@
     "name_en": "Lalmonirhat 30 MW Solar Power Plant (Intraco)",
     "fuel": "solar",
     "owner_en": "Intraco Solar",
-    "ownership": "private",
-    "capacity_mw": 30,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 122,
@@ -2189,11 +1705,7 @@
     "name_en": "Cumilla 25 MW Power Plant (Summit)",
     "fuel": "gas",
     "owner_en": "Summit Power",
-    "ownership": "private",
-    "capacity_mw": 25,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 123,
@@ -2207,11 +1719,7 @@
     "name_en": "Raozan 25 MW Power Plant (RPCL)",
     "fuel": "hfo",
     "owner_en": "RPCL",
-    "ownership": "government",
-    "capacity_mw": 25,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 124,
@@ -2225,11 +1733,7 @@
     "name_en": "Shahjahanullah Power Plant",
     "fuel": "gas",
     "owner_en": "Shahjahanullah Power",
-    "ownership": "private",
-    "capacity_mw": 25,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 125,
@@ -2243,11 +1747,7 @@
     "name_en": "Tangail 22 MW Power Plant (PPGL)",
     "fuel": "hfo",
     "owner_en": "Tangail Palli Power",
-    "ownership": "private",
-    "capacity_mw": 22,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 126,
@@ -2261,11 +1761,7 @@
     "name_en": "Muktagacha 20 MW Solar Power Plant (Solartech)",
     "fuel": "solar",
     "owner_en": "Solartech",
-    "ownership": "private",
-    "capacity_mw": 20,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 127,
@@ -2279,11 +1775,7 @@
     "name_en": "Rangpur 20 MW Power Plant (BPDB)",
     "fuel": "hsd",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 20,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 128,
@@ -2297,11 +1789,7 @@
     "name_en": "Saidpur 20 MW Power Plant (BPDB)",
     "fuel": "hsd",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 20,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 129,
@@ -2315,11 +1803,7 @@
     "name_en": "Sylhet 20 MW GTPP (Kumargaon)",
     "fuel": "gas",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 20,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 130,
@@ -2333,11 +1817,7 @@
     "name_en": "Teknaf Solar Power Plant (Solartech)",
     "fuel": "solar",
     "owner_en": "Solartech",
-    "ownership": "private",
-    "capacity_mw": 20,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 131,
@@ -2351,11 +1831,7 @@
     "name_en": "Moulvibazar 10 MW Solar Power Plant",
     "fuel": "solar",
     "owner_en": "Moulvibazar Solar",
-    "ownership": "private",
-    "capacity_mw": 10,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 132,
@@ -2369,11 +1845,7 @@
     "name_en": "Tetulia Solar Power Plant (Sympa)",
     "fuel": "solar",
     "owner_en": "Sympa Solar",
-    "ownership": "private",
-    "capacity_mw": 8,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 133,
@@ -2387,11 +1859,7 @@
     "name_en": "Kaptai Solar Power Plant",
     "fuel": "solar",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 6,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 134,
@@ -2405,11 +1873,7 @@
     "name_en": "Sirajganj Solar Power Plant (NWPGCL)",
     "fuel": "solar",
     "owner_en": "NWPGCL",
-    "ownership": "government",
-    "capacity_mw": 6,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   },
   {
     "id": 135,
@@ -2423,11 +1887,7 @@
     "name_en": "Sarishabari Solar Power Plant",
     "fuel": "solar",
     "owner_en": "Sarishabari Solar",
-    "ownership": "private",
-    "capacity_mw": 3,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "private"
   },
   {
     "id": 136,
@@ -2441,10 +1901,6 @@
     "name_en": "Barishal 1 MW Solar Power Plant (BPDB)",
     "fuel": "solar",
     "owner_en": "BPDB",
-    "ownership": "government",
-    "capacity_mw": 1,
-    "status": "operating",
-    "description_bn": null,
-    "description_en": null
+    "ownership": "government"
   }
 ]

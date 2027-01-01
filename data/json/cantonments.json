@@ -9,9 +9,7 @@
   "name_bn": "আলীকদম সেনানিবাস",
   "name_en": "Alikadam Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 2,
@@ -23,9 +21,7 @@
   "name_bn": "বান্দরবান সেনানিবাস",
   "name_en": "Bandarban Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 3,
@@ -37,9 +33,7 @@
   "name_bn": "বরিশাল সেনানিবাস",
   "name_en": "Barishal Cantonment",
   "former_name_bn": "শেখ হাসিনা সেনানিবাস",
-  "former_name_en": "Sheikh Hasina Cantonment",
-  "description_bn": "লেবুখালী এলাকায়, পায়রা নদীর তীরে; মূলত বরিশাল জেলার বাকেরগঞ্জ উপজেলায়, এলাকার অংশ পটুয়াখালী জেলার দুমকি-মির্জাগঞ্জ দিকেও বিস্তৃত।",
-  "description_en": "In the Lebukhali area on the Payra River; mainly in Bakerganj Upazila of Barishal District, with part of the area extending toward Dumki-Mirzaganj in Patuakhali District."
+  "former_name_en": "Sheikh Hasina Cantonment"
  },
  {
   "id": 4,
@@ -51,9 +45,7 @@
   "name_bn": "বগুড়া সেনানিবাস",
   "name_en": "Bogura Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 5,
@@ -65,9 +57,7 @@
   "name_bn": "চট্টগ্রাম সেনানিবাস",
   "name_en": "Chattogram Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 6,
@@ -79,9 +69,7 @@
   "name_bn": "কুমিল্লা সেনানিবাস",
   "name_en": "Cumilla Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 7,
@@ -93,9 +81,7 @@
   "name_bn": "ঢাকা সেনানিবাস",
   "name_en": "Dhaka Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 8,
@@ -107,9 +93,7 @@
   "name_bn": "দীঘিনালা সেনানিবাস",
   "name_en": "Dighinala Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 9,
@@ -121,9 +105,7 @@
   "name_bn": "গুইমারা সেনানিবাস",
   "name_en": "Guimara Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 10,
@@ -135,9 +117,7 @@
   "name_bn": "হালিশহর সেনানিবাস",
   "name_en": "Halishahar Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 11,
@@ -149,9 +129,7 @@
   "name_bn": "জাহানাবাদ সেনানিবাস",
   "name_en": "Jahanabad Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 12,
@@ -163,9 +141,7 @@
   "name_bn": "জাহাঙ্গীরাবাদ সেনানিবাস",
   "name_en": "Jahangirabad Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 13,
@@ -177,9 +153,7 @@
   "name_bn": "জালালাবাদ সেনানিবাস",
   "name_en": "Jalalabad Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 14,
@@ -191,9 +165,7 @@
   "name_bn": "যমুনা সেনানিবাস",
   "name_en": "Jamuna Cantonment",
   "former_name_bn": "বঙ্গবন্ধু সেনানিবাস",
-  "former_name_en": "Bangabandhu Cantonment",
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": "Bangabandhu Cantonment"
  },
  {
   "id": 15,
@@ -205,9 +177,7 @@
   "name_bn": "যশোর সেনানিবাস",
   "name_en": "Jashore Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 16,
@@ -219,9 +189,7 @@
   "name_bn": "কাপ্তাই সেনানিবাস",
   "name_en": "Kaptai Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 17,
@@ -233,9 +201,7 @@
   "name_bn": "খাগড়াছড়ি সেনানিবাস",
   "name_en": "Khagrachhari Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 18,
@@ -247,9 +213,7 @@
   "name_bn": "খোলাহাটি সেনানিবাস",
   "name_en": "Kholahati Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 19,
@@ -261,9 +225,7 @@
   "name_bn": "লালমনিরহাট সেনানিবাস",
   "name_en": "Lalmonirhat Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 20,
@@ -275,9 +237,7 @@
   "name_bn": "মিরপুর সেনানিবাস",
   "name_en": "Mirpur Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 21,
@@ -289,9 +249,7 @@
   "name_bn": "মিঠামইন সেনানিবাস",
   "name_en": "Mithamoin Cantonment",
   "former_name_bn": "বীর মুক্তিযোদ্ধা আব্দুল হামিদ সেনানিবাস",
-  "former_name_en": "Bir Muktijoddha Abdul Hamid Cantonment",
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": "Bir Muktijoddha Abdul Hamid Cantonment"
  },
  {
   "id": 22,
@@ -303,9 +261,7 @@
   "name_bn": "ময়মনসিংহ সেনানিবাস",
   "name_en": "Mymensingh Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 23,
@@ -317,9 +273,7 @@
   "name_bn": "পদ্মা সেনানিবাস",
   "name_en": "Padma Cantonment",
   "former_name_bn": "শেখ রাসেল সেনানিবাস",
-  "former_name_en": "Sheikh Russell Cantonment",
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": "Sheikh Russell Cantonment"
  },
  {
   "id": 24,
@@ -331,9 +285,7 @@
   "name_bn": "পোস্তগোলা সেনানিবাস",
   "name_en": "Postogola Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 25,
@@ -345,9 +297,7 @@
   "name_bn": "কাদিরাবাদ সেনানিবাস",
   "name_en": "Qadirabad Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 26,
@@ -359,9 +309,7 @@
   "name_bn": "রাজেন্দ্রপুর সেনানিবাস",
   "name_en": "Rajendrapur Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 27,
@@ -373,9 +321,7 @@
   "name_bn": "রাজশাহী সেনানিবাস",
   "name_en": "Rajshahi Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 28,
@@ -387,9 +333,7 @@
   "name_bn": "রামু সেনানিবাস",
   "name_en": "Ramu Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 29,
@@ -401,9 +345,7 @@
   "name_bn": "রাঙামাটি সেনানিবাস",
   "name_en": "Rangamati Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 30,
@@ -415,9 +357,7 @@
   "name_bn": "রংপুর সেনানিবাস",
   "name_en": "Rangpur Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 31,
@@ -429,9 +369,7 @@
   "name_bn": "সৈয়দপুর সেনানিবাস",
   "name_en": "Saidpur Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 32,
@@ -443,9 +381,7 @@
   "name_bn": "সাভার সেনানিবাস",
   "name_en": "Savar Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 33,
@@ -457,9 +393,7 @@
   "name_bn": "শহীদ সালাহউদ্দিন সেনানিবাস",
   "name_en": "Shahid Salahuddin Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  },
  {
   "id": 34,
@@ -471,8 +405,6 @@
   "name_bn": "সিলেট সেনানিবাস",
   "name_en": "Sylhet Cantonment",
   "former_name_bn": null,
-  "former_name_en": null,
-  "description_bn": null,
-  "description_en": null
+  "former_name_en": null
  }
 ]
