@@ -1625,6 +1625,21 @@ function touristFilter(params,active,activeTag){
   filterSelect('type',L('ধরন','Type'),typeOptions)
   +filterSelect('tag',L('প্রকৃতি, বিশেষ ও জল','Nature, special & water'),tagOptions));
 }
+function mergedFilter(table,params,active){
+ const opts=table==='education-institutions'
+  ?[['university','বিশ্ববিদ্যালয়সমূহ','Universities'],['primary_school','সরকারি প্রাথমিক বিদ্যালয়সমূহ','Govt. Primary Schools']]
+  :[['medical_college','মেডিকেল কলেজসমূহ','Medical Colleges']];
+ const plain=!Object.keys(params||{}).some(k=>!['category','sort','order','lang'].includes(k));
+ const base=plain?[]:chipBase(table,params,'category');
+ const counts=plain?(table==='education-institutions'
+   ?{university:181,primary_school:65791}:{medical_college:131}):{};
+ if(!plain)for(const r of base)if(r.category)counts[r.category]=(counts[r.category]||0)+1;
+ const totalAll=plain?(table==='education-institutions'?101750:39479):base.length;
+ const options=filterOption('',L('সব','All'),totalAll,!active)
+  +opts.map(([v,bn,en])=>filterOption(v,isEn()?en:bn,counts[v]||0,active===v)).join('');
+ return filterForm('/'+table,params,['category'],
+  filterSelect('category',L('বিশেষ তালিকা','Merged lists'),options));
+}
 // City areas carry thana as text only (no thana_id in data). Link it
 // only on evidenced resolution in the district of the row's city
 // corporation: exact Bengali name unique in that district (English
@@ -3527,7 +3542,9 @@ module.exports=async(req,res)=>{
       +pageSearchHtml('/'+table,{...filterParams,...sortParams,...Object.fromEntries(Object.entries(combinedState).filter(([k])=>!k.startsWith('page_'))),...(isEn()?{lang:'en'}:{})},q.q,
         combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
       +`${TR()}${combined?`<h3 class="section-title">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`+sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable,kind)}</p>`,'table-main','sentence'):sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable,kind)}</p>`,'table-main','sentence')}`
-      +(table==='tourist-places'?touristFilter({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type,q.tag):'')
+      +(table==='tourist-places'?touristFilter({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type,q.tag)
+        :(table==='education-institutions'||table==='health-facilities')
+          ?mergedFilter(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.category):'')
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
