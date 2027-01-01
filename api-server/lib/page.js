@@ -71,7 +71,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode'],bn:'পোস্টকোড',en:'Postcode',pluralBn:'পোস্টকোডসমূহ',pluralEn:'Postcodes'},
  thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn'],bn:'থানা',en:'Thana',pluralBn:'থানাসমূহ',pluralEn:'Thanas'},
  'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type'],bn:'পোস্ট অফিস',en:'Post Office',pluralBn:'পোস্ট অফিসসমূহ',pluralEn:'Post Offices'},
- 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','tag','nature_kind','forest_type','area_ha','height_m','established_year'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','branch','type','tag','nature_kind','forest_type','area_ha','height_m','established_year'],bn:'ভ্রমণের জায়গা',en:'Tourist Place',pluralBn:'ভ্রমণের জায়গাসমূহ',pluralEn:'Tourist Places'},
  rivers:{file:'rivers',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','parent_river_id','length_km','source_mouth','outfall_mouth'],bn:'নদী',en:'River',pluralBn:'নদীসমূহ',pluralEn:'Rivers'},
  haors:{file:'haors',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'হাওর',en:'Haor',pluralBn:'হাওরসমূহ',pluralEn:'Haors'},
  bils:{file:'bils',filters:['upazila_id','upazila_ids','district_id','district_ids','division_id','division_ids','area_ha'],bn:'বিল',en:'Bil',pluralBn:'বিলসমূহ',pluralEn:'Bils'},
@@ -392,6 +392,10 @@ const touristGroupKey=value=>{
    return n===term||(ft&&foldBn(n)===ft);}));
  return g?g[0]:null;};
 const applyFilter=(rows,f,value,table)=>{
+ if(table==='tourist-places'&&f==='branch')
+   return rows.filter(r=>touristType.branchOf(r)===value);
+ if(table==='tourist-places'&&f==='type'&&(value==='none'||value==='ধরন নেই'||String(value).toLowerCase()==='no type'))
+   return rows.filter(r=>touristType.groupOf(r.type)==='other');
  if(table==='tourist-places'&&f==='type'){
    const g=touristGroupKey(value);
    if(g)return rows.filter(r=>touristType.groupOf(r.type)===g);
@@ -1586,44 +1590,48 @@ const filterSelect=(name,label,options)=>`<label>${esc(label)} `
 const filterOption=(value,label,n,selected)=>
  `<option value="${esc(value||'')}"${selected?' selected':''}>${esc(label)} (${bnNum(n)})</option>`;
 function touristFilter(params,active,activeTag){
- const typeBase=chipBase('tourist-places',params,'type');
- const tagBase=chipBase('tourist-places',params,'tag');
- const counts={},tagCounts={};
- for(const r of typeBase){const g=touristType.groupOf(r.type);
-  counts[g]=(counts[g]||0)+1;}
- for(const r of tagBase)for(const t of r.tags||[])tagCounts[t]=(tagCounts[t]||0)+1;
- // Active ধরন may be a group (new select), one fine type (old
- // link / ধরন column cell — kept as its own selected option so
- // submitting the form never silently widens it to the group),
- // or an unknown value (0 rows; shown as-is, never as সব).
- const activeGroup=active?touristGroupKey(active):null;
- const activeFine=active&&!activeGroup
-  ?canonChip(active,touristType.ORDER,t=>touristType.LABELS[t]||[]):null;
- const fineKnown=activeFine&&touristType.ORDER.includes(activeFine);
- activeTag=canonChip(activeTag,[...touristType.NATURE_ORDER,...touristType.TAG_ORDER,...touristType.WATER_ORDER],
-  t=>touristType.TAG_LABELS[t]||[]);
- const typeOptions=[filterOption('',L('সব','All'),typeBase.length,!active)]
-  .concat(touristType.GROUPS
-   .filter(([key])=>(counts[key]||0)>0||key===activeGroup)
-   .map(([key,bn,en])=>filterOption(key,isEn()?en:bn,counts[key]||0,key===activeGroup)))
-  .concat(fineKnown?[filterOption(activeFine,
-    isEn()?touristType.LABELS[activeFine][1]:touristType.LABELS[activeFine][0],
-    typeBase.filter(r=>r.type===activeFine).length,true)]:[])
-  .concat(active&&!activeGroup&&!fineKnown
-   ?[filterOption(active,active,0,true)]:[])
-  .join('');
- const tagGroup=(label,order)=>{
-  const opts=order.filter(t=>(tagCounts[t]||0)>0||t===activeTag)
-   .map(t=>filterOption(t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
-     tagCounts[t]||0,t===activeTag)).join('');
-  return opts?`<optgroup label="${esc(label)}">${opts}</optgroup>`:'';};
- const tagOptions=filterOption('',L('সব','All'),tagBase.length,!activeTag)
-  +tagGroup(L('প্রকৃতি','Nature'),touristType.NATURE_ORDER)
-  +tagGroup(L('বিশেষ','Special'),touristType.TAG_ORDER)
-  +tagGroup(L('জল','Water'),touristType.WATER_ORDER);
- return filterForm('/tourist-places',params,['type','tag'],
-  filterSelect('type',L('ধরন','Type'),typeOptions)
-  +filterSelect('tag',L('প্রকৃতি, বিশেষ ও জল','Nature, special & water'),tagOptions));
+ const clean={...params};delete clean.branch;delete clean.type;delete clean.tag;
+ const base=chipBase('tourist-places',clean,'branch');
+ const branchCounts={},typeCounts={},tagCounts={};
+ for(const r of base){
+  const b=touristType.branchOf(r);branchCounts[b]=(branchCounts[b]||0)+1;
+  if(r.type)typeCounts[r.type]=(typeCounts[r.type]||0)+1;
+  for(const t of r.tags||[])tagCounts[t]=(tagCounts[t]||0)+1;
+ }
+ // Infer branch from old ?type=/?tag= links so sub-filters show.
+ let branch=params.branch||null;
+ if(!branch&&active){
+  const g=touristGroupKey(active);
+  const fine=touristType.ORDER.includes(active)?active:null;
+  if(fine)branch=touristType.branchOf({type:fine});
+  else if(g==='other'||active==='none')branch='other';
+  else if(g){const grp=touristType.GROUPS.find(x=>x[0]===g);
+   if(grp&&grp[3][0])branch=touristType.branchOf({type:grp[3][0]});}
+ }
+ if(!branch&&activeTag)branch=touristType.branchOfTag(activeTag);
+ const keep=Object.entries(clean)
+  .filter(([k])=>k!=='page')
+  .map(([k,v])=>`${k}=${encodeURIComponent(v)}`).join('&');
+ const href=extra=>`/tourist-places?${[keep,extra].filter(Boolean).join('&')}#table-main`;
+ const chip=(url,label,n,on)=>`<a class="chip${on?' active':''}" href="${esc(url)}">${esc(label)} (${bnNum(n)})</a>`;
+ let html=`<p class="chips">${chip(href(''),L('সব','All'),base.length,!branch&&!active&&!activeTag)}`
+  +touristType.BRANCHES.map(([key,bn,en])=>
+    chip(href('branch='+key),isEn()?en:bn,branchCounts[key]||0,branch===key)).join('')+'</p>';
+ if(branch){
+  const def=touristType.BRANCHES.find(x=>x[0]===branch);
+  if(def){
+   const subs=def[3].filter(t=>(typeCounts[t]||0)>0)
+     .map(t=>chip(href(`branch=${branch}&type=${t}`),
+       isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],
+       typeCounts[t]||0,active===t)).join('');
+   const tags=def[4].filter(t=>(tagCounts[t]||0)>0)
+     .map(t=>chip(href(`branch=${branch}&tag=${t}`),
+       isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
+       tagCounts[t]||0,activeTag===t)).join('');
+   if(subs||tags)html+=`<p class="chips">${subs}${tags}</p>`;
+  }
+ }
+ return html;
 }
 function mergedFilter(table,params,active){
  const opts=table==='education-institutions'

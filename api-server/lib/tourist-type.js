@@ -86,11 +86,26 @@ const GROUPS=[
  ['bridge_ghat_transport','সেতু, ঘাট, বন্দর ও স্টেশন','Bridge, ghat, port & station',['bridge','ghat','transport']],
  ['market_village','হাটবাজার ও গ্রাম','Market & village',['market','village']],
  ['other','অন্যান্য','Other',['cave','fair','theatre','stadium','tree']],
- ['none','ধরন নেই','No type',[]],
 ];
 const GROUP_OF={};
 for(const [key,,,types] of GROUPS)for(const t of types)GROUP_OF[t]=key;
-const groupOf=type=>type?GROUP_OF[type]||'other':'none';
+const groupOf=type=>type?GROUP_OF[type]||'other':'other';
+// Branch tree (Jumman, 2027-01-01): main branch -> sub type/tag.
+// Every row belongs to exactly one branch by its fine type; untyped
+// rows are অন্যান্য (no ধরন নেই). Tags overlap, so they are sub-filters
+// inside their branch, never a second branch membership.
+const BRANCHES=[
+ ['nature','প্রকৃতি','Nature',['beach','waterfall','hill','cave','forest','tea_garden','lake','haor_bil','river','island','tree'],['hills','waterfalls','forests_national_parks','natural_lake','dighi','pond','reservoir']],
+ ['heritage','ঐতিহ্য','Heritage',['archaeological_site','ancient_city','fort','museum','zamindar_house','rajbari','memorial','sculpture','house'],['heritage_structure','historic_fort','archaeological_museum','liberation_war_memorial']],
+ ['religious','ধর্মীয়','Religious',['mosque','temple','shrine','monastery','church'],['pilgrimage_site']],
+ ['recreation','বিনোদন','Recreation',['park','zoo','resort','fair','theatre','stadium'],['cultural_centre']],
+ ['local','স্থানীয় জীবন','Local life',['education','bridge','ghat','market','village','transport'],[]],
+ ['other','অন্যান্য','Other',[],[]],
+];
+const BRANCH_OF={};
+for(const [key,,,types] of BRANCHES)for(const t of types)BRANCH_OF[t]=key;
+const branchOf=row=>row&&row.type?BRANCH_OF[row.type]||'other':'other';
+const branchOfTag=tag=>{const b=BRANCHES.find(x=>x[4].includes(tag));return b?b[0]:null;};
 // Keyword match: at the start, after a space/comma, or ending the
 // name (মুন্সিবাড়ী, লালদীঘি, সোনারচর) — never buried mid-word, so
 // আলেকজান্ডার is not a লেক and রামঠাকুর is not a মঠ.
@@ -270,4 +285,4 @@ function classifyTags(row,type){
  if(row.forest_type||type==='forest')tags.push('forests_national_parks');
  return tags;
 }
-module.exports={LABELS,ORDER,GROUPS,groupOf,classify,TAG_LABELS,TAG_ORDER,NATURE_ORDER,WATER_ORDER,classifyTags};
+module.exports={LABELS,ORDER,GROUPS,groupOf,BRANCHES,branchOf,branchOfTag,classify,TAG_LABELS,TAG_ORDER,NATURE_ORDER,WATER_ORDER,classifyTags};

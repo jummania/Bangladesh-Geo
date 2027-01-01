@@ -14,7 +14,7 @@ const TABLES={
  postcodes:{file:'postcodes',filters:['upazila_id','district_id','division_id','postcode']},
  thanas:{file:'thanas',filters:['upazila_id','city_corporation_id','district_id','division_id','type_bn']},
  'post-offices':{file:'post_offices',filters:['thana_id','upazila_id','city_corporation_id','district_id','division_id','postcode_id','postcode','type']},
- 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','type','tag','nature_kind','forest_type','area_ha','height_m','established_year']},
+ 'tourist-places':{file:'tourist_places',filters:['village_id','city_area_id','municipality_area_id','mouza_id','union_id','thana_id','municipality_id','upazila_id','upazila_ids','city_corporation_id','district_id','district_ids','division_id','division_ids','branch','type','tag','nature_kind','forest_type','area_ha','height_m','established_year']},
  'tourist-place-divisions':{file:'tourist_place_divisions',filters:['division_id','tourist_place_id']},
  'tourist-place-districts':{file:'tourist_place_districts',filters:['district_id','division_id','tourist_place_id']},
  'tourist-place-upazilas':{file:'tourist_place_upazilas',filters:['upazila_id','district_id','division_id','tourist_place_id']},
@@ -1850,7 +1850,11 @@ module.exports=async(req,res)=>{
    // BN/EN label, raw enum or short alias, case/spelling folded --
    // never substring (সরকারি must not pull in বেসরকারি). This also
    // fixes ports?type=সমুদ্রবন্দর (was 0) and post-offices?type=edbo.
-   if(parts[0]==='tourist-places'&&f==='type'&&touristGroupKey(q[f])){
+   if(parts[0]==='tourist-places'&&f==='branch'){
+     filtered=filtered.filter(r=>touristType.branchOf(r)===q[f]);
+   }else if(parts[0]==='tourist-places'&&f==='type'&&(q[f]==='none'||q[f]==='ধরন নেই'||String(q[f]).toLowerCase()==='no type')){
+     filtered=filtered.filter(r=>touristType.groupOf(r.type)==='other');
+   }else if(parts[0]==='tourist-places'&&f==='type'&&touristGroupKey(q[f])){
      const g=touristGroupKey(q[f]);
      filtered=filtered.filter(r=>touristType.groupOf(r.type)===g);
    }else if(CATEGORY_FIELDS.has(f)||f==='tag'){
