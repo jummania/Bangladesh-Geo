@@ -1609,29 +1609,28 @@ function touristFilter(params,active,activeTag){
    if(grp&&grp[3][0])branch=touristType.branchOf({type:grp[3][0]});}
  }
  if(!branch&&activeTag)branch=touristType.branchOfTag(activeTag);
- const keep=Object.entries(clean)
-  .filter(([k])=>k!=='page')
-  .map(([k,v])=>`${k}=${encodeURIComponent(v)}`).join('&');
- const href=extra=>`/tourist-places?${[keep,extra].filter(Boolean).join('&')}#table-main`;
- const chip=(url,label,n,on)=>`<a class="chip${on?' active':''}" href="${esc(url)}">${esc(label)} (${bnNum(n)})</a>`;
- let html=`<p class="chips chips-vertical">${chip(href(''),L('সব','All'),base.length,!branch&&!active&&!activeTag)}`
+ const branchOptions=filterOption('',L('সব','All'),base.length,!branch)
   +touristType.BRANCHES.map(([key,bn,en])=>
-    chip(href('branch='+key),isEn()?en:bn,branchCounts[key]||0,branch===key)).join('')+'</p>';
+    filterOption(key,isEn()?en:bn,branchCounts[key]||0,branch===key)).join('');
+ let subOptions='',tagOptions='';
  if(branch){
   const def=touristType.BRANCHES.find(x=>x[0]===branch);
   if(def){
-   const subs=def[3].filter(t=>(typeCounts[t]||0)>0)
-     .map(t=>chip(href(`branch=${branch}&type=${t}`),
-       isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],
-       typeCounts[t]||0,active===t)).join('');
-   const tags=def[4].filter(t=>(tagCounts[t]||0)>0)
-     .map(t=>chip(href(`branch=${branch}&tag=${t}`),
-       isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
-       tagCounts[t]||0,activeTag===t)).join('');
-   if(subs||tags)html+=`<p class="chips chips-vertical">${subs}${tags}</p>`;
+   subOptions=filterOption('',L('সব','All'),branchCounts[branch]||0,!active)
+    +def[3].filter(t=>(typeCounts[t]||0)>0)
+      .map(t=>filterOption(t,isEn()?touristType.LABELS[t][1]:touristType.LABELS[t][0],
+        typeCounts[t]||0,active===t)).join('');
+   tagOptions=filterOption('',L('সব','All'),branchCounts[branch]||0,!activeTag)
+    +def[4].filter(t=>(tagCounts[t]||0)>0)
+      .map(t=>filterOption(t,isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
+        tagCounts[t]||0,activeTag===t)).join('');
   }
  }
- return html;
+ return filterForm('/tourist-places',{...clean,...(branch?{branch}:{})},['branch','type','tag'],
+  filterSelect('branch',L('শাখা','Branch'),branchOptions)
+  +(subOptions?filterSelect('type',L('ধরন','Type'),subOptions):'')
+  +(tagOptions&&tagOptions.includes('<option value="')&&touristType.BRANCHES.find(x=>x[0]===branch)[4].length
+    ?filterSelect('tag',L('বিশেষ','Special'),tagOptions):''));
 }
 function mergedFilter(table,params,active){
  const opts=table==='education-institutions'
