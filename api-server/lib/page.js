@@ -1627,8 +1627,8 @@ function touristFilter(params,active,activeTag){
 }
 function mergedFilter(table,params,active){
  const opts=table==='education-institutions'
-  ?[['university','বিশ্ববিদ্যালয়সমূহ','Universities'],['primary_school','সরকারি প্রাথমিক বিদ্যালয়সমূহ','Govt. Primary Schools']]
-  :[['medical_college','মেডিকেল কলেজসমূহ','Medical Colleges']];
+  ?[['university','বিশ্ববিদ্যালয়','Universities'],['primary_school','সরকারি প্রাথমিক বিদ্যালয়','Govt. Primary School']]
+  :[['medical_college','মেডিকেল কলেজ','Medical College']];
  const plain=!Object.keys(params||{}).some(k=>!['category','sort','order','lang'].includes(k));
  const base=plain?[]:chipBase(table,params,'category');
  const counts=plain?(table==='education-institutions'
@@ -1836,7 +1836,7 @@ const TABLE_COLS={
  // stays on detail + API). Label is স্বাস্থ্য প্রতিষ্ঠান, not হাসপাতাল —
  // registry includes offices, not only hospitals.
  'health-facilities':[districtCol,typeCol,['সরকারি',r=>textCell(r.is_private==null?'—':(r.is_private?L('না','No'):L('হ্যাঁ','Yes'))),'is_government']],
- 'education-institutions':[districtCol,['শ্রেণি',r=>textCell(r.category?({university:L('বিশ্ববিদ্যালয়','University'),primary_school:L('সরকারি প্রাথমিক বিদ্যালয়','Govt. Primary School')}[r.category]||r.category):'—'),'category'],typeCol,['স্তর',r=>textCell(r.level?(isEn()?r.level.replace(/_/g,' '):(LEVEL_BN[r.level]||r.level)):'—'),'level']],
+ 'education-institutions':[districtCol,['স্তর',r=>textCell(r.level?(isEn()?r.level.replace(/_/g,' '):(LEVEL_BN[r.level]||r.level)):'—'),'level']],
  'power-plants':[districtCol,['জ্বালানি',r=>filterCell('power-plants','fuel',r.fuel,isEn()?FUEL_EN[r.fuel]:FUEL_BN[r.fuel]),'fuel'],['মালিক/পরিচালক',r=>filterCell('power-plants','owner_en',r.owner_en,r.owner_en),'owner_en'],['মালিকানা',r=>filterCell('power-plants','ownership',r.ownership,isEn()?OWN_EN[r.ownership]:OWN_BN[r.ownership]),'ownership']],
  cantonments:[districtCol],
  hatbazars:[districtCol],
