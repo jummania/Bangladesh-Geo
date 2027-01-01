@@ -16,7 +16,7 @@ const CACHE_CDN='public, max-age=0, s-maxage=2592000, stale-while-revalidate=604
 // not misleading later. Update this ONE constant when data changes;
 // never render today's date automatically. shell.html/app.js carry the
 // same text as fallback/JS-toggle mirror — keep them in sync.
-const DATA_UPDATED='2026-12-31';
+const DATA_UPDATED='2027-01-01';
 const lastUpdatedText=()=>{const [y,m,d]=DATA_UPDATED.split('-').map(Number);
  const bnM=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
  const enM=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -1329,7 +1329,7 @@ const EN_LABELS={skipMain:'Skip to main content',title:'Bangladesh Geo',eyebrow:
  footContact:'Contact',footIssues:'Report an error',
  footNotGovt:'This is not a government website and has no affiliation with the government.',
  footCopyright:'© 2026 Bangladesh Geo — Sharif Uddin Jumman (Jummania)',
- lastUpdated:'Last updated: 31 December 2026'};
+ lastUpdated:'Last updated: 1 January 2027'};
 const EN_PH={searchPh:'Search village, union, upazila… e.g. Talshahar',
  filterPh:'Search this list…',postcodePh:'Search post office, upazila or code… e.g. 1000'};
 let currentLang='bn',currentPath='/',currentQuery='';
@@ -1355,7 +1355,7 @@ function render(meta,prerender,status){
    html=html.replace('aria-label="তালিকা"','aria-label="Lists"');
    html=html.replace('aria-label="বিশ্বাস ও যোগাযোগ"','aria-label="Trust and contact"');
    html=html.replace(/<p class="hero-note">[\s\S]*?<\/p>/,
-     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,248 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/api/search?q=Talshahar">Search Talshahar</a></p>');
+     '<p class="hero-note">Listed with us so far: 90,049 villages, 1,415 rivers, 2,236 tourist places, 9,788 post offices and many more lists. API: <a href="/api">/api</a> · <a href="/api/search?q=Talshahar">Search Talshahar</a></p>');
    html=html.split('<small class="brand-alt">Bangladesh Geo</small>').join('<small class="brand-alt">বাংলাদেশ জিও</small>');
    html=html.split('<span class="brand-alt">Bangladesh Geo</span>').join('<span class="brand-alt">বাংলাদেশ জিও</span>');
    html=html.replace('<form id="searchForm" class="searchbox" autocomplete="off" method="get" action="/search#results">',
@@ -1366,7 +1366,7 @@ function render(meta,prerender,status){
    // Footer internal links keep English; /api and /sitemap.xml stay plain.
    html=html.replace(/<footer>[\s\S]*?<\/footer>/,f=>f.replace(/href="\/(?!api"|sitemap\.xml")([^"]*)"/g,
      (m,p)=>{const [pp,ph]=p.split('#');return 'href="/'+pp+'?lang=en'+(ph?'#'+ph:'')+'"';}));
-   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,248','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['571','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
+   const statEn=[['8','Divisions'],['64','Districts'],['503','Upazilas'],['4,582','Unions'],['90,049','Villages'],['13','City Corporations'],['325','Municipalities'],['3,058','Killing Fields & Mass Graves'],['1,404','Postcodes'],['639','Thanas'],['9,788','Post Offices'],['2,236','Tourist Places'],['1,415','Rivers'],['313','Haors'],['2,844','Bils'],['108','Islands'],['81','Chars'],['35','Hills'],['40','Waterfalls'],['53','Forests & National Parks'],['571','Railway Stations'],['15','Airports'],['84','River Ports'],['181','Universities']];
    html=html.replace(/<div id="stats"[^>]*>[\s\S]*?<\/div>\s*<p class="hero-note">/,
      '<div id="stats" class="stats">'
      +statEn.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')
@@ -2043,7 +2043,7 @@ const TABLE_RANK={villages:0,'city-areas':1,'municipality-areas':2,unions:3,than
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
-// hatbazars and transport places: 28 tables, 195,440 rows. The
+// hatbazars and transport places: 28 tables, 195,428 rows. The
 // other 14 lists (school, hospital, bank, post office, fire
 // station, university, GI, EPZ, gas, power, cantonment, weather…:
 // 164,052 rows) stay in the site/API/tables/details and keep their
@@ -3502,8 +3502,8 @@ module.exports=async(req,res)=>{
   }else{
     out=render({title:L('বাংলাদেশ জিও — Bangladesh Geo | গ্রাম, নদী, ভ্রমণের জায়গাসহ বাংলাদেশের উন্মুক্ত তথ্য',
         'Bangladesh Geo — বাংলাদেশ জিও | Open data on Bangladesh: villages, rivers, tourist places and more'),
-      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,২৪৮ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭১ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
-        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,248 tourist places, 9,788 post offices, 571 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
+      description:L('Bangladesh Geo — বিভাগ থেকে গ্রাম পর্যন্ত বাংলাদেশের প্রশাসনিক কাঠামোর উন্মুক্ত তথ্য: ৯০,০৪৯ গ্রাম, ৪,৫৮২ ইউনিয়ন, ৬৩৯ থানা; সঙ্গে ১,৪১৫ নদী, ৩১৩ হাওর, ২,২৩৬ ভ্রমণের জায়গা, ৯,৭৮৮ পোস্ট অফিস, ৫৭১ রেলস্টেশন ও ১৮১ বিশ্ববিদ্যালয়, প্রতিটি তার parent জায়গার সঙ্গে যুক্ত। Bilingual relational dataset, free API ও UI।',
+        'Bangladesh Geo — open data on the administrative structure of Bangladesh from division to village: 90,049 villages, 4,582 unions, 639 thanas; plus 1,415 rivers, 313 haors, 2,236 tourist places, 9,788 post offices, 571 railway stations and 181 universities, each linked to its parent place. Bilingual relational dataset with free API and UI.'),
       canonical:SITE+'/',noindex:dirtyParams(q).length>0},
       `<section class="seo-prerender"><h2>${L('বিভাগসমূহ','Divisions')}</h2>`
       +pageSearchHtml('/',{...(sortState(q).sort?{sort:q.sort,order:sortState(q).order}:{}),...(isEn()?{lang:'en'}:{})},q.q,L('এই তালিকায় খুঁজুন…','Search this list…'))

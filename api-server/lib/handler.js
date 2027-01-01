@@ -150,7 +150,7 @@ const TABLE_RANK={villages:0,'city-areas':1,'municipality-areas':2,unions:3,than
 // Global search is place-only (Jumman, 2026-12-31, plain259):
 // /search, /api/search and the home search box search places only —
 // admin (mouzas included), nature, tourist places, mass graves,
-// hatbazars and transport places: 28 tables, 195,440 rows. The
+// hatbazars and transport places: 28 tables, 195,428 rows. The
 // other 14 lists (school, hospital, bank, post office, fire
 // station, university, GI, EPZ, gas, power, cantonment, weather…:
 // 164,052 rows) stay in the site/API/tables/details and keep their
@@ -1422,7 +1422,7 @@ module.exports=async(req,res)=>{
    return send(res,200,{name:'Bangladesh Geo API',version:'1.0.0',
      endpoints:Object.keys(TABLES).map(t=>'/api/'+t).concat(['/api/search?q=তালশহর','/api/analysis']),
      pagination:{defaultPerPage:10,minPerPage:5,maxPerPage:100,parameters:['page','perPage','per_page','limit','offset','sort','order','q']},
-     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2248,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569,'bank-branches':11533,cantonments:34,'power-plants':136,mouzas:63238,hatbazars:8500,'fire-stations':543,'bus-terminals':86}},'public, max-age=300, s-maxage=300, stale-while-revalidate=604800');
+     counts:{divisions:8,districts:64,upazilas:503,unions:4582,villages:90049,'city-corporations':13,'city-areas':4517,municipalities:325,'municipality-areas':10636,'special-units':12,'mass-graves':3058,postcodes:1404,thanas:639,'post-offices':9788,'tourist-places':2236,rivers:1415,haors:313,bils:2844,islands:108,chars:81,hills:35,waterfalls:40,forests:53,'railway-stations':571,airports:15,ports:84,universities:181,'health-facilities':39458,'medical-colleges':115,'gas-fields':29,'gi-products':67,'export-processing-zones':14,'weather-stations':51,'education-institutions':36534,'primary-schools':65569,'bank-branches':11533,cantonments:34,'power-plants':136,mouzas:63238,hatbazars:8499,'fire-stations':543,'bus-terminals':86}},'public, max-age=300, s-maxage=300, stale-while-revalidate=604800');
  }
 
  if(parts[0]==='analysis'){

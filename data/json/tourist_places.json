@@ -530,24 +530,6 @@
     "coordinate_precision": "area_point"
   },
   {
-    "id": 30,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": 174,
-    "municipality_id": null,
-    "upazila_id": 45,
-    "district_id": 1,
-    "name_bn": "চট্টগ্রাম বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 22.4710021,
-    "longitude": 91.7884693,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 31,
     "village_id": null,
     "city_area_id": null,
@@ -4005,24 +3987,6 @@
     "coordinate_precision": "exact_place"
   },
   {
-    "id": 224,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": 752,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": 8,
-    "district_id": 8,
-    "name_bn": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 25.698,
-    "longitude": 88.655,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 225,
     "village_id": 21750,
     "city_area_id": null,
@@ -5672,24 +5636,6 @@
     "coordinate_precision": "exact_place"
   },
   {
-    "id": 315,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 3,
-    "name_bn": "জগন্নাথ বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 23.71027778,
-    "longitude": 90.41111111,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 316,
     "village_id": null,
     "city_area_id": null,
@@ -5892,24 +5838,6 @@
     "coordinate_precision": "exact_place"
   },
   {
-    "id": 327,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": 314,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": 59,
-    "district_id": 3,
-    "name_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 23.8824,
-    "longitude": 90.2671,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 328,
     "village_id": null,
     "city_area_id": null,
@@ -5927,24 +5855,6 @@
     ],
     "latitude": 23.7338159,
     "longitude": 90.3923407,
-    "coordinate_precision": "exact_place"
-  },
-  {
-    "id": 329,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 3,
-    "name_bn": "ঢাকা বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 23.73305556,
-    "longitude": 90.39111111,
     "coordinate_precision": "exact_place"
   },
   {
@@ -9522,24 +9432,6 @@
     "latitude": 24.361965,
     "longitude": 88.598984,
     "coordinate_precision": "exact_place"
-  },
-  {
-    "id": 525,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 4,
-    "name_bn": "রাজশাহী বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 24.37,
-    "longitude": 88.637,
-    "coordinate_precision": "area_point"
   },
   {
     "id": 526,
@@ -14063,24 +13955,6 @@
     "tags": [],
     "latitude": 24.7688103,
     "longitude": 90.3995819,
-    "coordinate_precision": "exact_place"
-  },
-  {
-    "id": 783,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 9,
-    "name_bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 24.724,
-    "longitude": 90.4374,
     "coordinate_precision": "exact_place"
   },
   {
@@ -22037,24 +21911,6 @@
     "coordinate_precision": "district_centroid"
   },
   {
-    "id": 1268,
-    "village_id": 38692,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": 2079,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": 192,
-    "district_id": 25,
-    "name_bn": "জহুরুল ইসলাম মেডিকেল কলেজ",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 24.1993,
-    "longitude": 90.9166,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 1269,
     "village_id": null,
     "city_area_id": null,
@@ -26293,24 +26149,6 @@
     "coordinate_precision": "exact_place"
   },
   {
-    "id": 1533,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 6,
-    "name_bn": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 24.91205,
-    "longitude": 91.832224,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 1534,
     "village_id": null,
     "city_area_id": null,
@@ -30132,24 +29970,6 @@
     "coordinate_precision": "district_centroid"
   },
   {
-    "id": 1823,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": 1146,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": 114,
-    "district_id": 11,
-    "name_bn": "বরিশাল বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 22.659691,
-    "longitude": 90.362371,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 1825,
     "village_id": null,
     "city_area_id": null,
@@ -30370,24 +30190,6 @@
     "coordinate_precision": "district_centroid"
   },
   {
-    "id": 1839,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": 460,
-    "district_id": 18,
-    "name_bn": "পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 22.46424,
-    "longitude": 90.38252,
-    "coordinate_precision": "exact_place"
-  },
-  {
     "id": 1840,
     "village_id": null,
     "city_area_id": null,
@@ -30403,24 +30205,6 @@
     "tags": [],
     "latitude": 21.812326,
     "longitude": 90.137519,
-    "coordinate_precision": "exact_place"
-  },
-  {
-    "id": 1841,
-    "village_id": null,
-    "city_area_id": null,
-    "municipality_area_id": null,
-    "union_id": null,
-    "thana_id": null,
-    "municipality_id": null,
-    "upazila_id": null,
-    "district_id": 18,
-    "name_bn": "পটুয়াখালী মেডিকেল কলেজ",
-    "name_en": null,
-    "type": "education",
-    "tags": [],
-    "latitude": 22.3629,
-    "longitude": 90.3271,
     "coordinate_precision": "exact_place"
   },
   {

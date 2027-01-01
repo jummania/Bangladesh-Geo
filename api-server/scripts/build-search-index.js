@@ -24,7 +24,7 @@ const SUPPLEMENT=/\bst\.?\s|ward|ওয়ার্ড|chittagong|chottogram|com
 const tables=[],ids=[],fParts=[],supIdx=[],supParts=[];
 for(const [table,cfg] of Object.entries(TABLES)){
   // Global search is place-only (plain259): 28 place tables,
-  // 195,440 rows. Junction rows and the 14 non-place lists
+  // 195,428 rows. Junction rows and the 14 non-place lists
   // (school/hospital/bank/…) are not in the global index; their
   // per-table ?q= search scans their own table instead.
   if(!PLACE_TABLES.has(table))continue;
