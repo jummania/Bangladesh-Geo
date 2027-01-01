@@ -1614,7 +1614,7 @@ function touristFilter(params,active,activeTag){
   .map(([k,v])=>`${k}=${encodeURIComponent(v)}`).join('&');
  const href=extra=>`/tourist-places?${[keep,extra].filter(Boolean).join('&')}#table-main`;
  const chip=(url,label,n,on)=>`<a class="chip${on?' active':''}" href="${esc(url)}">${esc(label)} (${bnNum(n)})</a>`;
- let html=`<p class="chips">${chip(href(''),L('সব','All'),base.length,!branch&&!active&&!activeTag)}`
+ let html=`<p class="chips chips-vertical">${chip(href(''),L('সব','All'),base.length,!branch&&!active&&!activeTag)}`
   +touristType.BRANCHES.map(([key,bn,en])=>
     chip(href('branch='+key),isEn()?en:bn,branchCounts[key]||0,branch===key)).join('')+'</p>';
  if(branch){
@@ -1628,7 +1628,7 @@ function touristFilter(params,active,activeTag){
      .map(t=>chip(href(`branch=${branch}&tag=${t}`),
        isEn()?touristType.TAG_LABELS[t][1]:touristType.TAG_LABELS[t][0],
        tagCounts[t]||0,activeTag===t)).join('');
-   if(subs||tags)html+=`<p class="chips">${subs}${tags}</p>`;
+   if(subs||tags)html+=`<p class="chips chips-vertical">${subs}${tags}</p>`;
   }
  }
  return html;

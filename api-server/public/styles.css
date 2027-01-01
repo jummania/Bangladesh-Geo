@@ -285,3 +285,4 @@ a.place-link:hover,.seo-prerender a:hover{color:#d81f36}
 .chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none}
 .chip.active{background:var(--green,#166534);color:#fff}
 .chip.active:hover{color:#fff}
+.chips-vertical{flex-direction:column;align-items:flex-start}
