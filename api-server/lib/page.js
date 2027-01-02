@@ -3552,7 +3552,7 @@ module.exports=async(req,res)=>{
     // so its page shows BOTH lists — post offices first, then postcodes
     // (and the reverse on /postcodes). One search filters both; each list
     // paginates/sorts independently (page_postcodes / sort_postcodes …).
-    const combined=table==='post-offices'?'postcodes':table==='postcodes'?'post-offices':null;
+    const combined=table==='post-offices'?'postcodes':table==='postcodes'?'post-offices':table==='ports'?'airports':table==='airports'?'ports':null;
     let combinedHtml='',combinedState={},combinedApiParams=null;
     if(combined){
       let rows2=load(TABLES[combined].file);
