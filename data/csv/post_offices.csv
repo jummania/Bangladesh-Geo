@@ -1208,7 +1208,7 @@
 1207,611,168,19,563,ঘুঘুরা কান্দি ইডিবিও,Ghughura kandi EDBO,228
 1208,611,168,19,563,গোড়ারকান্দা ইডিবিও,Gorar Kanda EDBO,228
 1209,98,156,17,563,,Hagurakun EDBO,228
-1210,611,168,19,563,জামিরা ইডিবিও,Jamira EDBO,228
+1210,611,168,19,1087,জামিরা ইডিবিও,Jamira EDBO,228
 1211,611,168,19,563,লাহিড়ীকান্দা ইডিবিও,Lahiri Kanda EDBO,228
 1212,611,168,19,563,নান্দিনা এসও,Nandina SO,227
 1213,611,168,19,563,,Polashtola EDBO,228
@@ -1216,7 +1216,7 @@
 1215,98,156,17,563,শোলাকুড়ি ইডিবিও,Solakuri EDBO,228
 1216,611,168,19,563,শ্রীপুর কুমারিয়া ইডিবিও,Sreepur Kumaria EDBO,228
 1217,611,168,19,563,,Sreepur Notun Bazar EDBO,228
-1218,611,168,19,563,শ্রীরামপুর ইডিবিও,Sreerampur EDBO,228
+1218,611,168,19,1347,শ্রীরামপুর ইডিবিও,Sreerampur EDBO,228
 1219,611,168,19,563,,Tebir Chor EDBO,228
 1220,617,170,19,563,,Tebir Chor EDBO,228
 1221,611,168,19,563,তুলসীপুর ইডিবিও,Tulshipur EDBO,228
@@ -1224,7 +1224,7 @@
 1223,611,168,19,564,,Boroikura EDBO,228
 1224,611,168,19,564,,Douatola EDBO,228
 1225,611,168,19,564,ঘোড়াধাপ ইডিবিও,Ghoradhap EDBO,228
-1226,611,168,19,564,গোপালপুর ইডিবিও,Gopalpur EDBO,228
+1226,611,168,19,1202,গোপালপুর ইডিবিও,Gopalpur EDBO,228
 1227,611,168,19,564,ইটাইল ইডিবিও,Itail EDBO,228
 1228,611,168,19,564,৬নং নরুন্দী এসও,Narundi SO,227
 1229,611,168,19,564,,Vasani Nagar EDBO,228
@@ -2387,65 +2387,65 @@
 2386,467,32,52,1280,,Moinpur SO,227
 2387,467,32,52,1278,,Jahidpur E D S O,
 2388,451,72,6,1277,,Islamabad E D SO,227
-2389,,77,6,1347,,Akhaliya- EDBO,228
+2389,435,77,6,1347,,Akhaliya- EDBO,228
 2390,450,71,6,1347,আলীনগর ইডিবিও,Alinagar EDBO,228
 2391,451,72,6,1347,,Batsundi Munshibazar EDBO,228
-2392,,77,6,1347,,Bolaura EDBO,228
+2392,435,77,6,1347,,Bolaura EDBO,228
 2393,445,73,6,1347,,Boraya EDBO,228
 2394,444,74,6,1347,,Boronagar EDBO,228
-2395,,77,6,1347,,Chowhatta-TSO,224
+2395,435,77,6,1347,,Chowhatta-TSO,224
 2396,440,470,6,1347,দক্ষিণ সুরমা টিএসও,Dakshin SURMA-TSO,224
 2397,447,75,6,1347,দরবস্ত ইডিবিও,Darbast EDBO,228
-2398,,77,6,1347,দরগাহ শরীফ টিএসও,Dargah SHARIF-TSO,224
+2398,435,77,6,1347,দরগাহ শরীফ টিএসও,Dargah SHARIF-TSO,224
 2399,441,488,6,1347,,Dowamir EDBO,228
-2400,,77,6,1347,সরকারি কলেজ টিএসও,Government COLLEGE-TSO,224
+2400,435,77,6,1347,সরকারি কলেজ টিএসও,Government COLLEGE-TSO,224
 2401,445,73,6,1347,,Hetimganj EDBO,228
 2402,447,75,6,1347,,Horipur EDBO,228
-2403,,77,6,1347,,Islamgonj bazar EDBO,228
-2404,,77,6,1347,ইসলামপুর ইডিবিও,Islampur- EDBO,228
+2403,435,77,6,1347,,Islamgonj bazar EDBO,228
+2404,435,77,6,1347,ইসলামপুর ইডিবিও,Islampur- EDBO,228
 2405,440,470,6,1347,,Jaforabad EDBO,228
-2406,,77,6,1347,জালালাবাদ ইডিবিও,Jalalabad EDBO,228
+2406,435,77,6,1347,জালালাবাদ ইডিবিও,Jalalabad EDBO,228
 2407,450,71,6,1347,কাউদিয়া ইডিবিও,Kaudia EDBO,228
 2408,443,7,6,1347,খাগাইল ইডিবিও,Khagail EDBO,228
 2409,440,470,6,1347,,Khujar KHOLA-EDSO,230
-2410,,77,6,1347,,Korimganj EDBO,228
-2411,,77,6,1347,কুমারপাড়া ইডিবিও,Kumarpara- EDBO,228
-2412,,77,6,1347,লাখাউরা ইডিবিও,Lakhaura - EDBO,228
-2413,,77,6,1347,মদন মোহন কলেজ টিএসও,Madan Mohan COLLEGE-TSO,224
-2414,,77,6,1347,মেডিকেল কলেজ টিএসও,Medical COLLEGE-TSO,224
-2415,,77,6,1347,,Mira BAZAR-TSO,224
-2416,,77,6,1347,মোবাইল পোস্ট টিএসও,Mobile POST-TSO,224
+2410,435,77,6,1347,,Korimganj EDBO,228
+2411,435,77,6,1347,কুমারপাড়া ইডিবিও,Kumarpara- EDBO,228
+2412,435,77,6,1347,লাখাউরা ইডিবিও,Lakhaura - EDBO,228
+2413,435,77,6,1347,মদন মোহন কলেজ টিএসও,Madan Mohan COLLEGE-TSO,224
+2414,435,77,6,1347,মেডিকেল কলেজ টিএসও,Medical COLLEGE-TSO,224
+2415,435,77,6,1347,,Mira BAZAR-TSO,224
+2416,435,77,6,1347,মোবাইল পোস্ট টিএসও,Mobile POST-TSO,224
 2417,440,470,6,1347,মোহাম্মদপুর ইডিবিও,Mohammadpur- EDBO,228
-2418,,77,6,1347,,Mojumdari- EDBO,228
-2419,,77,6,1347,,Moktirchak- EDBO,228
+2418,435,77,6,1347,,Mojumdari- EDBO,228
+2419,435,77,6,1347,,Moktirchak- EDBO,228
 2420,440,470,6,1347,,Mullargaon- EDBO,228
 2421,440,470,6,1347,,Nazirbazar EDBO,228
 2422,440,470,6,1347,নূরপুর ইডিবিও,Noorpur EDBO,228
-2423,,77,6,1347,,Noya Sorok- EDSO,230
+2423,435,77,6,1347,,Noya Sorok- EDSO,230
 2424,451,72,6,1347,,Panaullah Bazar EDBO,228
 2425,445,73,6,1347,ফুলবাড়ি ইডিবিও,Phulbari EDBO,228
 2426,440,470,6,1347,,Poshimbagh EDBO,228
 2427,451,72,6,1347,,Ragib NAGAR-TSO,224
-2428,,77,6,1347,,Ragib Rabeya Medical College TSO,224
+2428,435,77,6,1347,,Ragib Rabeya Medical College TSO,224
 2429,450,71,6,1347,,Ramdhabazar EDBO,228
-2430,,77,6,1347,,Saheber Bazar EDBO,228
+2430,435,77,6,1347,,Saheber Bazar EDBO,228
 2431,444,74,6,1347,,Shalutikor EDBO,228
-2432,,77,6,1347,,Shiberbazar EDBO,228
+2432,435,77,6,1347,,Shiberbazar EDBO,228
 2433,440,470,6,1347,,Shilpo Alaka- EDBO,228
 2434,445,73,6,1347,শ্রীবহর ইডিবিও,Shreebahar EDBO,228
-2435,,77,6,1347,,Sonatola- EDBO,228
+2435,435,77,6,1347,,Sonatola- EDBO,228
 2436,440,470,6,1347,শ্রীরামপুর ইডিবিও,Sreerampur-EDBO,228
-2437,,77,6,1347,,Star Tea Estate- EDBO,228
-2438,,77,6,1347,সিলেট কোর্ট টিএসও,Sylhet COURT-TSO,224
-2439,,77,6,1347,সিলেট হেড পোস্ট অফিস,Sylhet Head Post Office,
-2440,,77,6,1347,সিলেট নাইট পোস্ট অফিস টিএসও,Sylhet Night Post Office- TSO,224
+2437,435,77,6,1347,,Star Tea Estate- EDBO,228
+2438,435,77,6,1347,সিলেট কোর্ট টিএসও,Sylhet COURT-TSO,224
+2439,435,77,6,1347,সিলেট হেড পোস্ট অফিস,Sylhet Head Post Office,
+2440,435,77,6,1347,সিলেট নাইট পোস্ট অফিস টিএসও,Sylhet Night Post Office- TSO,224
 2441,440,470,6,1347,তেলিরাই ইডিবিও,Telirai-EDBO,228
 2442,444,74,6,1347,তোয়াকুল ইডিবিও,Towakul EDBO,228
-2443,,77,6,1347,টুকেরবাজার ইডিবিও,Tukerbazar EDBO,228
+2443,435,77,6,1347,টুকেরবাজার ইডিবিও,Tukerbazar EDBO,228
 2444,445,73,6,1347,তুরুকভাগ ইডিবিও,Turukbhag EDBO,228
-2445,,77,6,1349,ক্যাডেট কলেজ টিএসও,Cadet COLLEGE-TSO,224
-2446,,77,6,1341,খাদিমনগর টিএসও,Khadim NAGAR-TSO,224
-2447,,77,6,1338,জালালাবাদ সেনানিবাস এসও,Jalalabad Cantonment SO,227
+2445,435,77,6,1349,ক্যাডেট কলেজ টিএসও,Cadet COLLEGE-TSO,224
+2446,435,77,6,1341,খাদিমনগর টিএসও,Khadim NAGAR-TSO,224
+2447,435,77,6,1338,জালালাবাদ সেনানিবাস এসও,Jalalabad Cantonment SO,227
 2448,440,470,6,1346,সিলাম টিএসও,Silam-TSO,224
 2449,440,470,6,1336,বিরাহিমপুর টিএসও,Birahimpur-TSO,224
 2450,440,470,6,1337,হাসামপুর ইডিবিও,Hashampur EDBO,228
@@ -2468,7 +2468,7 @@
 2467,440,470,6,1339,কদমতলি টিএসও,Kadamtali-TSO,224
 2468,451,72,6,1340,কামালবাজার টিএসও,Kamal BAZAR-TSO,224
 2469,440,470,6,1342,লালাবাজার টিএসও,Lala BAZAR-TSO,224
-2470,,77,6,1345,,Shahjalal University Of S & T TSO,224
+2470,435,77,6,1345,,Shahjalal University Of S & T TSO,224
 2471,448,2,6,1317,,Bade Deulee EDBO,228
 2472,449,6,6,1317,,Donaram EDBO,228
 2473,448,2,6,1317,ফেঞ্চুগঞ্জ ইউপিও,Fenchuganj UPO,229
@@ -5333,46 +5333,46 @@
 5332,509,309,56,1182,,Darojganj,
 5333,509,309,56,1182,,Khaga kharobari SO,227
 5334,509,309,56,1182,,Satnai,
-5335,,345,2,1208,আক্কেলপুর ইডিবিও,Akkelpur EDBO,228
-5336,,345,2,1208,,Babukha EDBO,228
+5335,480,345,2,1208,আক্কেলপুর ইডিবিও,Akkelpur EDBO,228
+5336,480,345,2,1208,,Babukha EDBO,228
 5337,488,348,2,1208,,Bedgari EDBO,228
 5338,492,346,2,1208,,Begum Rokeya SMRITIEDBO,
 5339,486,53,2,1208,,Bhogirot Machhari EDBO,228
-5340,,345,2,1208,,Borobari EDBO,228
-5341,,345,2,1208,,Burir hat Farm EDBO,228
+5340,480,345,2,1208,,Borobari EDBO,228
+5341,480,345,2,1208,,Burir hat Farm EDBO,228
 5342,488,348,2,1208,চান্দামারী ইডিবিও,Chandamari EDBO,228
 5343,488,348,2,1208,,Dhontola EDBO,228
-5344,,345,2,1208,,Horidebpur EDBO,228
-5345,,345,2,1208,,Kamini kutir TSO,224
-5346,,345,2,1208,,Kellabond EDSO,230
-5347,,345,2,1208,,Keranir hat EDBO,228
-5348,,345,2,1208,,Kholeya EDBO,228
-5349,,345,2,1208,,Khotkhotia EDBO,228
-5350,,345,2,1208,মোমিনপুর ইডিবিও,Mominpur EDBO,228
-5351,,345,2,1208,,Monohorpur Golaganj EDBO,228
-5352,,345,2,1208,নিউ সাহেবগঞ্জ ইডিবিও,New Sahebganj EDBO,228
-5353,,345,2,1208,,Paglapir EDBO,228
+5344,480,345,2,1208,,Horidebpur EDBO,228
+5345,480,345,2,1208,,Kamini kutir TSO,224
+5346,480,345,2,1208,,Kellabond EDSO,230
+5347,480,345,2,1208,,Keranir hat EDBO,228
+5348,480,345,2,1208,,Kholeya EDBO,228
+5349,480,345,2,1208,,Khotkhotia EDBO,228
+5350,480,345,2,1208,মোমিনপুর ইডিবিও,Mominpur EDBO,228
+5351,480,345,2,1208,,Monohorpur Golaganj EDBO,228
+5352,480,345,2,1208,নিউ সাহেবগঞ্জ ইডিবিও,New Sahebganj EDBO,228
+5353,480,345,2,1208,,Paglapir EDBO,228
 5354,488,348,2,1208,পাকুরিয়া ইডিবিও,Pakuria EDBO,228
 5355,492,346,2,1208,,Payrabondedbo,
-5356,,345,2,1208,রংপুর বাজার টিএসও,Rangpur bazar TSO,224
-5357,,345,2,1208,রংপুর এইচও,Rangpur HO,226
+5356,480,345,2,1208,রংপুর বাজার টিএসও,Rangpur bazar TSO,224
+5357,480,345,2,1208,রংপুর এইচও,Rangpur HO,226
 5358,507,308,56,1208,,Rangpur Magura EDBO,228
-5359,,345,2,1208,রংপুর মেডিকেল কলেজ টিএসও,Rangpur Medical College TSO,224
-5360,,345,2,1208,রংপুর নাইট টিএসও,Rangpur Night TSO,224
-5361,,345,2,1208,,Rangpur Zilla board TSO,224
+5359,480,345,2,1208,রংপুর মেডিকেল কলেজ টিএসও,Rangpur Medical College TSO,224
+5360,480,345,2,1208,রংপুর নাইট টিএসও,Rangpur Night TSO,224
+5361,480,345,2,1208,,Rangpur Zilla board TSO,224
 5362,507,308,56,1208,,Singergari EDBO,228
-5363,,345,2,1208,দক্ষিণ মোমিনপুর ইডিবিও,South Mominpur EDBO,228
-5364,,345,2,1208,উত্তম ইডিবিও,Uttam EDBO,228
-5365,,345,2,1209,,Rangpur upa-shahar,
-5366,,345,2,1204,আলমনগর টিএসও,Alam nagar TSO,224
-5367,,345,2,1205,,Azizullah EDBO,228
+5363,480,345,2,1208,দক্ষিণ মোমিনপুর ইডিবিও,South Mominpur EDBO,228
+5364,480,345,2,1208,উত্তম ইডিবিও,Uttam EDBO,228
+5365,480,345,2,1209,,Rangpur upa-shahar,
+5366,480,345,2,1204,আলমনগর টিএসও,Alam nagar TSO,224
+5367,480,345,2,1205,,Azizullah EDBO,228
 5368,490,54,2,1205,,Borodarga hat EDBO,228
 5369,490,54,2,1205,দেউতি ইডিবিও,Deuti EDBO,228
 5370,490,54,2,1205,মাদ্রাসা সৈয়দপুর ইডিবিও,Madrasa Syedpur EDBO,228
-5371,,345,2,1205,,Mahigonj TSO,224
-5372,,345,2,1205,নগর মীরগঞ্জ ইডিবিও,Nagarmirganj EDBO,228
-5373,,345,2,1206,,Rangpur caded College TSO,224
-5374,,345,2,1207,,Rangpur karmichael College TSO,224
+5371,480,345,2,1205,,Mahigonj TSO,224
+5372,480,345,2,1205,নগর মীরগঞ্জ ইডিবিও,Nagarmirganj EDBO,228
+5373,480,345,2,1206,,Rangpur caded College TSO,224
+5374,480,345,2,1207,,Rangpur karmichael College TSO,224
 5375,488,348,2,1199,,Alam biditor,
 5376,488,348,2,1199,,Borobil EDBO,228
 5377,488,348,2,1199,চেংমারী ইডিবিও,Chengmari EDBO,228
@@ -5382,7 +5382,7 @@
 5381,488,348,2,1199,,Kolkondo EDBO,228
 5382,488,348,2,1199,,Mohipur EDBO,228
 5383,488,348,2,1199,,Moniram EDBO,228
-5384,,345,2,1199,,Moynakuthi EDBO,228
+5384,480,345,2,1199,,Moynakuthi EDBO,228
 5385,488,348,2,1199,,Saud para EDBO,228
 5386,488,348,2,1199,,Uttor pana pukur EDBO,228
 5387,489,347,2,1210,,Boiddonathpur,
@@ -5406,15 +5406,15 @@
 5405,491,52,2,1198,,Chandonpat EDBO,228
 5406,492,346,2,1198,খোরাগাছ ইডিবিও,Khoragach EDBO,228
 5407,491,52,2,1198,কুতুবপুর ইডিবিও,Kutubpur EDBO.,
-5408,,345,2,1198,,Lahhiri hat EDBO,228
+5408,480,345,2,1198,,Lahhiri hat EDBO,228
 5409,491,52,2,1198,লোহানীপাড়া ইডিবিও,Lohani para EDBO,228
 5410,491,52,2,1198,,Mather hat EDBO,228
 5411,491,52,2,1198,,Notaram EDBO,228
 5412,491,52,2,1198,,Orunnesa hat EDBO,228
-5413,,345,2,1198,,Palichara hat EDBO,228
+5413,480,345,2,1198,,Palichara hat EDBO,228
 5414,492,346,2,1198,,Rukoniganj EDBO,228
 5415,491,52,2,1198,শ্যামপুর এসও,Shyampur SO,227
-5416,,345,2,1198,,Uttor janki EDBO,228
+5416,480,345,2,1198,,Uttor janki EDBO,228
 5417,486,53,2,1201,,Bhayarhat,
 5418,486,53,2,1201,,Bhotchora EDBO,228
 5419,486,53,2,1201,কাউনিয়া ইউপিও,Kaunia UPO,229
@@ -8229,62 +8229,62 @@
 8228,80,17,24,552,নওহাটা বাজার ইডিবিও,Naohata Bazar EDBO,228
 8229,135,79,7,553,খান্দারপাড়া ইডিএসও,Khandarpara EDSO,230
 8230,595,336,63,21,আমিরাবাদ ইডিবিও,Amirabad EDBO,228
-8231,,114,11,21,,Amirganj Bazar EDBO,228
+8231,547,114,11,21,,Amirganj Bazar EDBO,228
 8232,555,111,11,21,বাদলপাড়া ইডিবিও,Badalpara EDBO,228
-8233,,114,11,21,বরিশাল এইচও,Barishal HO,226
-8234,,114,11,21,,Barishal Wapda,
+8233,547,114,11,21,বরিশাল এইচও,Barishal HO,226
+8234,547,114,11,21,,Barishal Wapda,
 8235,593,442,63,21,বিনয়কাঠি ইডিবিও,Binoykathi EDBO,228
-8236,,114,11,21,চর হোগলা মডেল মাদ্রাসা,Char Hogla Model Madrasa,
-8237,,114,11,21,,Char Karanjihat,
-8238,,114,11,21,চরকাউয়া,Char Kaua,
+8236,547,114,11,21,চর হোগলা মডেল মাদ্রাসা,Char Hogla Model Madrasa,
+8237,547,114,11,21,,Char Karanjihat,
+8238,547,114,11,21,চরকাউয়া,Char Kaua,
 8239,555,111,11,21,চরাদি ইডিবিও,Charadi EDBO,228
-8240,,114,11,21,চরমোনাই ইডিবিও,Charmonai EDBO,228
-8241,,114,11,21,চূড়ামন ইডিবিও,Churaman EDBO,228
-8242,,114,11,21,,Dapdopia,
+8240,547,114,11,21,চরমোনাই ইডিবিও,Charmonai EDBO,228
+8241,547,114,11,21,চূড়ামন ইডিবিও,Churaman EDBO,228
+8242,547,114,11,21,,Dapdopia,
 8243,557,110,11,21,,Dehergoti EDBO,228
 8244,552,117,11,21,,Dohorpara EDBO,228
 8245,593,442,63,21,,Gogon EDBO,228
-8246,,114,11,21,,Gonopara EDBO,228
+8246,547,114,11,21,,Gonopara EDBO,228
 8247,552,117,11,21,গুঠিয়া ইডিবিও,Guthia EDBO,228
-8248,,114,11,21,,Harinafulia EDBO,228
-8249,,114,11,21,,Hijoltola EDBO,228
-8250,,114,11,21,হোগলা ইডিবিও,Hogla EDBO,228
+8248,547,114,11,21,,Harinafulia EDBO,228
+8249,547,114,11,21,,Hijoltola EDBO,228
+8250,547,114,11,21,হোগলা ইডিবিও,Hogla EDBO,228
 8251,595,336,63,21,জুরকাঠি ইডিবিও,Jurkathi EDBO,228
 8252,595,336,63,21,,Kayabazar EDBO,228
 8253,593,442,63,21,খাগুটিয়া ইডিবিও,Khagutia EDBO,228
-8254,,114,11,21,,Khanpur EDBO,228
-8255,,114,11,21,,Kishormajlish EDSO,230
-8256,,114,11,21,,Korapur EDBO,228
-8257,,114,11,21,,Kornokathi EDBO,228
-8258,,114,11,21,নতুন বাজার ইডিবিও,Natunbazar EDBO,228
-8259,,114,11,21,,Noimitro EDBO,228
-8260,,114,11,21,,Panchgaon EDBO,228
+8254,547,114,11,21,,Khanpur EDBO,228
+8255,547,114,11,21,,Kishormajlish EDSO,230
+8256,547,114,11,21,,Korapur EDBO,228
+8257,547,114,11,21,,Kornokathi EDBO,228
+8258,547,114,11,21,নতুন বাজার ইডিবিও,Natunbazar EDBO,228
+8259,547,114,11,21,,Noimitro EDBO,228
+8260,547,114,11,21,,Panchgaon EDBO,228
 8261,557,110,11,21,পাংশা ইডিবিও,Pangsha EDBO,228
-8262,,114,11,21,,Raipasha Shaestabad EDBO,228
+8262,547,114,11,21,,Raipasha Shaestabad EDBO,228
 8263,555,111,11,21,,Ranir hat EDBO,228
-8264,,114,11,21,,Shaestabad EDBO,228
-8265,,114,11,21,সোলনা ইডিবিও,Sholna EDBO,228
+8264,547,114,11,21,,Shaestabad EDBO,228
+8265,547,114,11,21,সোলনা ইডিবিও,Sholna EDBO,228
 8266,590,342,64,21,সিংহেরকাঠি ইডিবিও,Singherkathi EDBO,228
-8267,,114,11,21,,Talukdar Hat EDBO,228
+8267,547,114,11,21,,Talukdar Hat EDBO,228
 8268,595,336,63,21,তিমিরকাঠি ইডিবিও,Timirkathi EDBO,228
 8269,593,442,63,21,উত্তমনগর ইডিবিও,Uttamnagar EDBO,228
-8270,,114,11,22,,Bukhainagor EDSO,230
-8271,,114,11,26,সাহেবেরহাট ইডিএসও,Saheber hat EDSO,230
+8270,547,114,11,22,,Bukhainagor EDSO,230
+8271,547,114,11,26,সাহেবেরহাট ইডিএসও,Saheber hat EDSO,230
 8272,593,442,63,27,সুগন্ধিয়া ইডিএসও,Sugandia EDSO,230
-8273,,114,11,25,পতাং ইডিএসও,Patang EDSO,230
+8273,547,114,11,25,পতাং ইডিএসও,Patang EDSO,230
 8274,557,110,11,12,বাবুগঞ্জ ইউপিও,Babuganj UPO,229
 8275,557,110,11,12,বাহেরচর,Baherchar,
 8276,557,110,11,17,রহমতপুর এসও,Rahamatpur SO,227
 8277,557,110,11,14,চাঁদপাশা ইডিএসও,Chandpasha EDSO,230
 8278,557,110,11,15,মাধবপাশা ইডিএসও,Madhabpasha EDSO,230
 8279,554,10,11,18,হোসনাবাদ ইডিবিও,Hosnabad EDBO,228
-8280,,114,11,18,ইসলামপুর ইডিবিও,Islampur EDBO,228
-8281,,114,11,18,চর জাহাপুর ইডিবিও,Jahapur EDBO,228
+8280,547,114,11,18,ইসলামপুর ইডিবিও,Islampur EDBO,228
+8281,547,114,11,18,চর জাহাপুর ইডিবিও,Jahapur EDBO,228
 8282,557,110,11,18,ঠাকুর মল্লিক এসও,Thakur Mallik SO,227
 8283,554,10,11,16,,Nizam Uddin College EDSO,230
 8284,557,110,11,13,,Ballakhali EDBO,228
 8285,557,110,11,13,বরিশাল ক্যাডেট কলেজ এসও,Barishal Cadet College SO,227
-8286,,114,11,13,লাখুটিয়া ইডিবিও,Lakutia EDBO,228
+8286,547,114,11,13,লাখুটিয়া ইডিবিও,Lakutia EDBO,228
 8287,557,110,11,1429,বাবুগঞ্জ বন্দর এসও,Babuganj Bandar SO,227
 8288,557,110,11,1429,,Bhuoterdia EDBO,228
 8289,557,110,11,1429,কেদারপুর ইডিবিও,Kedarpur EDBO,228
@@ -8398,7 +8398,7 @@
 8397,558,116,11,38,কাজীর চর ইডিএসও,Kazir Chor EDSO,230
 8398,558,116,11,37,,Chor Kalekhan EDSO,230
 8399,558,116,11,1430,নাজিরপুর স্কুল এসও,Nazirpur School SO,227
-8400,,114,11,1431,বরিশাল বিশ্ববিদ্যালয় এসও,Barishal University SO,227
+8400,547,114,11,1431,বরিশাল বিশ্ববিদ্যালয় এসও,Barishal University SO,227
 8401,559,115,11,19,,Andar Manik EDBO,228
 8402,560,113,11,19,হিজলা ইউপিও,Hizla UPO,229
 8403,560,113,11,19,,Kahalir hat EDBO,228
@@ -8467,7 +8467,7 @@
 8466,555,111,11,41,,Robipur EDBO,228
 8467,555,111,11,41,,Shadish EDBO,228
 8468,555,111,11,1432,,Bamonikathi EDBO,228
-8469,,114,11,1432,চন্দ্রমোহন ইডিবিও,Chandramohan EDBO,228
+8469,547,114,11,1432,চন্দ্রমোহন ইডিবিও,Chandramohan EDBO,228
 8470,555,111,11,1432,দাড়িয়াল ইডিবিও,Darial EDBO,228
 8471,555,111,11,1432,কালেঙ্গা ইডিবিও,Kalenga EDBO,228
 8472,555,111,11,1432,,Kamerkhali EDBO,228

@@ -12094,7 +12094,7 @@
   "thana_id": 611,
   "upazila_id": 168,
   "district_id": 19,
-  "postcode_id": 563,
+  "postcode_id": 1087,
   "name_bn": "জামিরা ইডিবিও",
   "name_en": "Jamira EDBO",
   "type_category_id": 228
@@ -12174,7 +12174,7 @@
   "thana_id": 611,
   "upazila_id": 168,
   "district_id": 19,
-  "postcode_id": 563,
+  "postcode_id": 1347,
   "name_bn": "শ্রীরামপুর ইডিবিও",
   "name_en": "Sreerampur EDBO",
   "type_category_id": 228
@@ -12254,7 +12254,7 @@
   "thana_id": 611,
   "upazila_id": 168,
   "district_id": 19,
-  "postcode_id": 564,
+  "postcode_id": 1202,
   "name_bn": "গোপালপুর ইডিবিও",
   "name_en": "Gopalpur EDBO",
   "type_category_id": 228
@@ -23881,7 +23881,7 @@
  },
  {
   "id": 2389,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -23911,7 +23911,7 @@
  },
  {
   "id": 2392,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -23941,7 +23941,7 @@
  },
  {
   "id": 2395,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -23971,7 +23971,7 @@
  },
  {
   "id": 2398,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -23991,7 +23991,7 @@
  },
  {
   "id": 2400,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24021,7 +24021,7 @@
  },
  {
   "id": 2403,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24031,7 +24031,7 @@
  },
  {
   "id": 2404,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24051,7 +24051,7 @@
  },
  {
   "id": 2406,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24091,7 +24091,7 @@
  },
  {
   "id": 2410,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24101,7 +24101,7 @@
  },
  {
   "id": 2411,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24111,7 +24111,7 @@
  },
  {
   "id": 2412,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24121,7 +24121,7 @@
  },
  {
   "id": 2413,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24131,7 +24131,7 @@
  },
  {
   "id": 2414,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24141,7 +24141,7 @@
  },
  {
   "id": 2415,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24151,7 +24151,7 @@
  },
  {
   "id": 2416,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24171,7 +24171,7 @@
  },
  {
   "id": 2418,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24181,7 +24181,7 @@
  },
  {
   "id": 2419,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24221,7 +24221,7 @@
  },
  {
   "id": 2423,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24271,7 +24271,7 @@
  },
  {
   "id": 2428,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24291,7 +24291,7 @@
  },
  {
   "id": 2430,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24311,7 +24311,7 @@
  },
  {
   "id": 2432,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24341,7 +24341,7 @@
  },
  {
   "id": 2435,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24361,7 +24361,7 @@
  },
  {
   "id": 2437,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24371,7 +24371,7 @@
  },
  {
   "id": 2438,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24381,7 +24381,7 @@
  },
  {
   "id": 2439,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24391,7 +24391,7 @@
  },
  {
   "id": 2440,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24421,7 +24421,7 @@
  },
  {
   "id": 2443,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1347,
@@ -24441,7 +24441,7 @@
  },
  {
   "id": 2445,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1349,
@@ -24451,7 +24451,7 @@
  },
  {
   "id": 2446,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1341,
@@ -24461,7 +24461,7 @@
  },
  {
   "id": 2447,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1338,
@@ -24691,7 +24691,7 @@
  },
  {
   "id": 2470,
-  "thana_id": null,
+  "thana_id": 435,
   "upazila_id": 77,
   "district_id": 6,
   "postcode_id": 1345,
@@ -53341,7 +53341,7 @@
  },
  {
   "id": 5335,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53351,7 +53351,7 @@
  },
  {
   "id": 5336,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53391,7 +53391,7 @@
  },
  {
   "id": 5340,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53401,7 +53401,7 @@
  },
  {
   "id": 5341,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53431,7 +53431,7 @@
  },
  {
   "id": 5344,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53441,7 +53441,7 @@
  },
  {
   "id": 5345,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53451,7 +53451,7 @@
  },
  {
   "id": 5346,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53461,7 +53461,7 @@
  },
  {
   "id": 5347,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53471,7 +53471,7 @@
  },
  {
   "id": 5348,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53481,7 +53481,7 @@
  },
  {
   "id": 5349,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53491,7 +53491,7 @@
  },
  {
   "id": 5350,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53501,7 +53501,7 @@
  },
  {
   "id": 5351,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53511,7 +53511,7 @@
  },
  {
   "id": 5352,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53521,7 +53521,7 @@
  },
  {
   "id": 5353,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53551,7 +53551,7 @@
  },
  {
   "id": 5356,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53561,7 +53561,7 @@
  },
  {
   "id": 5357,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53581,7 +53581,7 @@
  },
  {
   "id": 5359,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53591,7 +53591,7 @@
  },
  {
   "id": 5360,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53601,7 +53601,7 @@
  },
  {
   "id": 5361,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53621,7 +53621,7 @@
  },
  {
   "id": 5363,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53631,7 +53631,7 @@
  },
  {
   "id": 5364,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1208,
@@ -53641,7 +53641,7 @@
  },
  {
   "id": 5365,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1209,
@@ -53651,7 +53651,7 @@
  },
  {
   "id": 5366,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1204,
@@ -53661,7 +53661,7 @@
  },
  {
   "id": 5367,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1205,
@@ -53701,7 +53701,7 @@
  },
  {
   "id": 5371,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1205,
@@ -53711,7 +53711,7 @@
  },
  {
   "id": 5372,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1205,
@@ -53721,7 +53721,7 @@
  },
  {
   "id": 5373,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1206,
@@ -53731,7 +53731,7 @@
  },
  {
   "id": 5374,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1207,
@@ -53831,7 +53831,7 @@
  },
  {
   "id": 5384,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1199,
@@ -54071,7 +54071,7 @@
  },
  {
   "id": 5408,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1198,
@@ -54121,7 +54121,7 @@
  },
  {
   "id": 5413,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1198,
@@ -54151,7 +54151,7 @@
  },
  {
   "id": 5416,
-  "thana_id": null,
+  "thana_id": 480,
   "upazila_id": 345,
   "district_id": 2,
   "postcode_id": 1198,
@@ -82301,7 +82301,7 @@
  },
  {
   "id": 8231,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82321,7 +82321,7 @@
  },
  {
   "id": 8233,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82331,7 +82331,7 @@
  },
  {
   "id": 8234,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82351,7 +82351,7 @@
  },
  {
   "id": 8236,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82361,7 +82361,7 @@
  },
  {
   "id": 8237,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82371,7 +82371,7 @@
  },
  {
   "id": 8238,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82391,7 +82391,7 @@
  },
  {
   "id": 8240,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82401,7 +82401,7 @@
  },
  {
   "id": 8241,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82411,7 +82411,7 @@
  },
  {
   "id": 8242,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82451,7 +82451,7 @@
  },
  {
   "id": 8246,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82471,7 +82471,7 @@
  },
  {
   "id": 8248,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82481,7 +82481,7 @@
  },
  {
   "id": 8249,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82491,7 +82491,7 @@
  },
  {
   "id": 8250,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82531,7 +82531,7 @@
  },
  {
   "id": 8254,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82541,7 +82541,7 @@
  },
  {
   "id": 8255,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82551,7 +82551,7 @@
  },
  {
   "id": 8256,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82561,7 +82561,7 @@
  },
  {
   "id": 8257,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82571,7 +82571,7 @@
  },
  {
   "id": 8258,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82581,7 +82581,7 @@
  },
  {
   "id": 8259,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82591,7 +82591,7 @@
  },
  {
   "id": 8260,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82611,7 +82611,7 @@
  },
  {
   "id": 8262,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82631,7 +82631,7 @@
  },
  {
   "id": 8264,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82641,7 +82641,7 @@
  },
  {
   "id": 8265,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82661,7 +82661,7 @@
  },
  {
   "id": 8267,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 21,
@@ -82691,7 +82691,7 @@
  },
  {
   "id": 8270,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 22,
@@ -82701,7 +82701,7 @@
  },
  {
   "id": 8271,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 26,
@@ -82721,7 +82721,7 @@
  },
  {
   "id": 8273,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 25,
@@ -82791,7 +82791,7 @@
  },
  {
   "id": 8280,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 18,
@@ -82801,7 +82801,7 @@
  },
  {
   "id": 8281,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 18,
@@ -82851,7 +82851,7 @@
  },
  {
   "id": 8286,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 13,
@@ -83991,7 +83991,7 @@
  },
  {
   "id": 8400,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 1431,
@@ -84681,7 +84681,7 @@
  },
  {
   "id": 8469,
-  "thana_id": null,
+  "thana_id": 547,
   "upazila_id": 114,
   "district_id": 11,
   "postcode_id": 1432,

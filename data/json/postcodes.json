@@ -264,30 +264,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 23,
-  "upazila_id": 114,
-  "district_id": 11,
-  "name_bn": null,
-  "name_en": "Jaguarhat",
-  "postcode": "8206",
-  "latitude": 22.7435,
-  "longitude": 90.4393,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 24,
-  "upazila_id": 114,
-  "district_id": 11,
-  "name_bn": "কাশীপুর",
-  "name_en": "Kashipur",
-  "postcode": "8205",
-  "latitude": null,
-  "longitude": null,
-  "upazila_en": null,
-  "coordinate_precision_category_id": null
- },
- {
   "id": 25,
   "upazila_id": 114,
   "district_id": 11,
@@ -313,8 +289,8 @@
  },
  {
   "id": 27,
-  "upazila_id": 114,
-  "district_id": 11,
+  "upazila_id": null,
+  "district_id": 63,
   "name_bn": null,
   "name_en": "Sugandia",
   "postcode": "8203",
@@ -961,8 +937,8 @@
  },
  {
   "id": 83,
-  "upazila_id": 164,
-  "district_id": 18,
+  "upazila_id": null,
+  "district_id": 61,
   "name_bn": "গাজীপুর বন্দর",
   "name_en": "Gazipur Bandar",
   "postcode": "8641",
@@ -1033,8 +1009,8 @@
  },
  {
   "id": 89,
-  "upazila_id": 163,
-  "district_id": 18,
+  "upazila_id": null,
+  "district_id": 61,
   "name_bn": "রহিমাবাদ",
   "name_en": "Rahimabad",
   "postcode": "8603",
@@ -1081,8 +1057,8 @@
  },
  {
   "id": 95,
-  "upazila_id": 338,
-  "district_id": 64,
+  "upazila_id": null,
+  "district_id": 63,
   "name_bn": null,
   "name_en": "Kanudashkathi",
   "postcode": "8551",
@@ -1465,7 +1441,7 @@
  },
  {
   "id": 127,
-  "upazila_id": 399,
+  "upazila_id": 462,
   "district_id": 40,
   "name_bn": "আশুগঞ্জ",
   "name_en": "Ashuganj",
@@ -1477,10 +1453,10 @@
  },
  {
   "id": 128,
-  "upazila_id": 399,
+  "upazila_id": 462,
   "district_id": 40,
-  "name_bn": null,
-  "name_en": "Ashuganj Share",
+  "name_bn": "আশুগঞ্জ সার কারখানা",
+  "name_en": "Ashuganj Fertilizer Factory",
   "postcode": "3403",
   "latitude": 24.0402,
   "longitude": 91.0117,
@@ -1489,10 +1465,10 @@
  },
  {
   "id": 129,
-  "upazila_id": 399,
+  "upazila_id": 462,
   "district_id": 40,
-  "name_bn": null,
-  "name_en": "Brahamanbaria Sadar",
+  "name_bn": "তারুয়া",
+  "name_en": "Tarua",
   "postcode": "3400",
   "latitude": 24.0402,
   "longitude": 91.0117,
@@ -1513,7 +1489,7 @@
  },
  {
   "id": 131,
-  "upazila_id": 399,
+  "upazila_id": 462,
   "district_id": 40,
   "name_bn": "তালশহর",
   "name_en": "Talshahar",
@@ -1837,8 +1813,8 @@
  },
  {
   "id": 159,
-  "upazila_id": 26,
-  "district_id": 41,
+  "upazila_id": null,
+  "district_id": 10,
   "name_bn": "রামপুরবাজার",
   "name_en": "Rampurbazar",
   "postcode": "3654",
@@ -1998,18 +1974,6 @@
   "name_bn": null,
   "name_en": "Chotoshi",
   "postcode": "3623",
-  "latitude": 23.2748,
-  "longitude": 90.7355,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 173,
-  "upazila_id": 253,
-  "district_id": 41,
-  "name_bn": null,
-  "name_en": "Islamia Madrasha",
-  "postcode": "3624",
   "latitude": 23.2748,
   "longitude": 90.7355,
   "upazila_en": null,
@@ -3405,18 +3369,6 @@
   "latitude": 23.3484,
   "longitude": 91.0583,
   "upazila_en": "Comilla Sadar",
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 292,
-  "upazila_id": 104,
-  "district_id": 10,
-  "name_bn": "দশপাড়া",
-  "name_en": "Dashpara",
-  "postcode": "3518",
-  "latitude": 23.539,
-  "longitude": 90.7511,
-  "upazila_en": null,
   "coordinate_precision_category_id": 357
  },
  {
@@ -6120,18 +6072,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 529,
-  "upazila_id": 187,
-  "district_id": 23,
-  "name_bn": "সান্তানপাড়া",
-  "name_en": "Santanpara",
-  "postcode": "1722",
-  "latitude": 23.9193,
-  "longitude": 90.6112,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 530,
   "upazila_id": 187,
   "district_id": 23,
@@ -6198,30 +6138,6 @@
   "name_bn": "বরমী",
   "name_en": "Barmi",
   "postcode": "1743",
-  "latitude": null,
-  "longitude": null,
-  "upazila_en": null,
-  "coordinate_precision_category_id": null
- },
- {
-  "id": 536,
-  "upazila_id": 188,
-  "district_id": 23,
-  "name_bn": null,
-  "name_en": "Bashamur",
-  "postcode": "1747",
-  "latitude": null,
-  "longitude": null,
-  "upazila_en": null,
-  "coordinate_precision_category_id": null
- },
- {
-  "id": 537,
-  "upazila_id": 188,
-  "district_id": 23,
-  "name_bn": null,
-  "name_en": "Boubi",
-  "postcode": "1748",
   "latitude": null,
   "longitude": null,
   "upazila_en": null,
@@ -6397,8 +6313,8 @@
  },
  {
   "id": 553,
-  "upazila_id": 17,
-  "district_id": 24,
+  "upazila_id": null,
+  "district_id": 7,
   "name_bn": "খান্দারপাড়া",
   "name_en": "Khandarpara",
   "postcode": "8142",
@@ -6512,30 +6428,6 @@
   "postcode": "2000",
   "latitude": 24.9197,
   "longitude": 89.9481,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 563,
-  "upazila_id": 168,
-  "district_id": 19,
-  "name_bn": "নান্দিনা",
-  "name_en": "Nandina",
-  "postcode": "2001",
-  "latitude": 24.8672,
-  "longitude": 90.0332,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 564,
-  "upazila_id": 168,
-  "district_id": 19,
-  "name_bn": "৬নং নরুন্দী",
-  "name_en": "Narundi",
-  "postcode": "2002",
-  "latitude": 24.8529,
-  "longitude": 90.1331,
   "upazila_en": null,
   "coordinate_precision_category_id": 357
  },
@@ -7320,18 +7212,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 632,
-  "upazila_id": null,
-  "district_id": 28,
-  "name_bn": null,
-  "name_en": "Gouragonj",
-  "postcode": "1334",
-  "latitude": 23.5412,
-  "longitude": 90.2538,
-  "upazila_en": "Lohajong",
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 633,
   "upazila_id": null,
   "district_id": 28,
@@ -7358,7 +7238,7 @@
  {
   "id": 635,
   "upazila_id": null,
-  "district_id": 28,
+  "district_id": 3,
   "name_bn": "হাড়িদিয়া",
   "name_en": "Haridia",
   "postcode": "1333",
@@ -7400,18 +7280,6 @@
   "postcode": "1530",
   "latitude": 23.45,
   "longitude": 90.35,
-  "upazila_en": "Lohajong",
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 639,
-  "upazila_id": null,
-  "district_id": 28,
-  "name_bn": null,
-  "name_en": "Madini Mandal",
-  "postcode": "1335",
-  "latitude": 23.5412,
-  "longitude": 90.2538,
   "upazila_en": "Lohajong",
   "coordinate_precision_category_id": 357
  },
@@ -7537,8 +7405,8 @@
  },
  {
   "id": 650,
-  "upazila_id": 210,
-  "district_id": 28,
+  "upazila_id": null,
+  "district_id": 30,
   "name_bn": "বাঘড়া",
   "name_en": "Baghra",
   "postcode": "1557",
@@ -7712,18 +7580,6 @@
   "postcode": "2216",
   "latitude": 24.6323,
   "longitude": 90.269,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 669,
-  "upazila_id": 92,
-  "district_id": 9,
-  "name_bn": null,
-  "name_en": "Duttarbazar",
-  "postcode": "2234",
-  "latitude": 24.3738,
-  "longitude": 90.5918,
   "upazila_en": null,
   "coordinate_precision_category_id": 357
  },
@@ -7908,18 +7764,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 688,
-  "upazila_id": 365,
-  "district_id": 9,
-  "name_bn": null,
-  "name_en": "Shombhuganj",
-  "postcode": "2203",
-  "latitude": 24.7192,
-  "longitude": 90.6501,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 689,
   "upazila_id": 96,
   "district_id": 9,
@@ -7968,18 +7812,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 694,
-  "upazila_id": 98,
-  "district_id": 9,
-  "name_bn": null,
-  "name_en": "Ahmadbad",
-  "postcode": "2221",
-  "latitude": 24.5571,
-  "longitude": 90.4455,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 695,
   "upazila_id": 98,
   "district_id": 9,
@@ -7988,18 +7820,6 @@
   "postcode": "2223",
   "latitude": 24.5324,
   "longitude": 90.4961,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 696,
-  "upazila_id": 98,
-  "district_id": 9,
-  "name_bn": "রাম অমৃতগঞ্জ",
-  "name_en": "Ram Amritaganj",
-  "postcode": "2222",
-  "latitude": 24.5571,
-  "longitude": 90.4455,
   "upazila_en": null,
   "coordinate_precision_category_id": 357
  },
@@ -8084,18 +7904,6 @@
   "postcode": "1410",
   "latitude": 23.6173,
   "longitude": 90.5283,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 704,
-  "upazila_id": 457,
-  "district_id": 29,
-  "name_bn": null,
-  "name_en": "BIDS",
-  "postcode": "1413",
-  "latitude": 23.6106,
-  "longitude": 90.5234,
   "upazila_en": null,
   "coordinate_precision_category_id": 357
  },
@@ -8376,18 +8184,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 729,
-  "upazila_id": 20,
-  "district_id": 30,
-  "name_bn": null,
-  "name_en": "Char Sindhur",
-  "postcode": "1612",
-  "latitude": 23.9456,
-  "longitude": 90.6277,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 730,
   "upazila_id": 20,
   "district_id": 30,
@@ -8522,7 +8318,7 @@
  {
   "id": 741,
   "upazila_id": null,
-  "district_id": 59,
+  "district_id": 9,
   "name_bn": "ধোবাউড়া",
   "name_en": "Dhobaura",
   "postcode": "2416",
@@ -8594,7 +8390,7 @@
  {
   "id": 748,
   "upazila_id": null,
-  "district_id": 59,
+  "district_id": 52,
   "name_bn": null,
   "name_en": "Moddoynagar",
   "postcode": "2456",
@@ -10032,18 +9828,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 870,
-  "upazila_id": 354,
-  "district_id": 5,
-  "name_bn": null,
-  "name_en": "Jessore Upa-Shahar",
-  "postcode": "7401",
-  "latitude": 23.1586,
-  "longitude": 89.2586,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 871,
   "upazila_id": 354,
   "district_id": 5,
@@ -10522,18 +10306,6 @@
   "longitude": 89.5392,
   "upazila_en": "Khulna Sadar",
   "coordinate_precision_category_id": 357
- },
- {
-  "id": 911,
-  "upazila_id": null,
-  "district_id": 15,
-  "name_bn": null,
-  "name_en": "Khulna Shipyard",
-  "postcode": "9201",
-  "latitude": null,
-  "longitude": null,
-  "upazila_en": "Khulna Sadar",
-  "coordinate_precision_category_id": null
  },
  {
   "id": 912,
@@ -11460,18 +11232,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 990,
-  "upazila_id": 398,
-  "district_id": 39,
-  "name_bn": null,
-  "name_en": "Satkhira Islamia Acc",
-  "postcode": "9401",
-  "latitude": 22.6297,
-  "longitude": 89.1474,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 991,
   "upazila_id": 398,
   "district_id": 39,
@@ -11809,8 +11569,8 @@
  },
  {
   "id": 1019,
-  "upazila_id": 412,
-  "district_id": 48,
+  "upazila_id": null,
+  "district_id": 4,
   "name_bn": null,
   "name_en": "Mandumala",
   "postcode": "6311",
@@ -13404,18 +13164,6 @@
   "coordinate_precision_category_id": null
  },
  {
-  "id": 1152,
-  "upazila_id": 296,
-  "district_id": 53,
-  "name_bn": "পলাশবাড়ি",
-  "name_en": "Palashbari",
-  "postcode": "5730",
-  "latitude": 25.2821,
-  "longitude": 89.353,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 1153,
   "upazila_id": 425,
   "district_id": 53,
@@ -13666,18 +13414,6 @@
   "longitude": 89.1408,
   "upazila_en": null,
   "coordinate_precision_category_id": 357
- },
- {
-  "id": 1174,
-  "upazila_id": 433,
-  "district_id": 55,
-  "name_bn": "কুলাঘাট এসও",
-  "name_en": "Kulaghat SO",
-  "postcode": "5502",
-  "latitude": null,
-  "longitude": null,
-  "upazila_en": null,
-  "coordinate_precision_category_id": null
  },
  {
   "id": 1175,
@@ -14124,18 +13860,6 @@
   "coordinate_precision_category_id": 357
  },
  {
-  "id": 1212,
-  "upazila_id": 313,
-  "district_id": 58,
-  "name_bn": null,
-  "name_en": "Lahiri",
-  "postcode": "5141",
-  "latitude": 26.1456,
-  "longitude": 88.2941,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
   "id": 1213,
   "upazila_id": null,
   "district_id": 58,
@@ -14161,8 +13885,8 @@
  },
  {
   "id": 1215,
-  "upazila_id": 315,
-  "district_id": 58,
+  "upazila_id": null,
+  "district_id": 2,
   "name_bn": "পীরগঞ্জ",
   "name_en": "Pirganj",
   "postcode": "5470",
@@ -14857,8 +14581,8 @@
  },
  {
   "id": 1274,
-  "upazila_id": 32,
-  "district_id": 52,
+  "upazila_id": null,
+  "district_id": 12,
   "name_bn": null,
   "name_en": "Chourangi Bazar",
   "postcode": "3893",
@@ -14893,8 +14617,8 @@
  },
  {
   "id": 1277,
-  "upazila_id": 32,
-  "district_id": 52,
+  "upazila_id": null,
+  "district_id": 6,
   "name_bn": "ইসলামাবাদ",
   "name_en": "Islamabad",
   "postcode": "3088",
@@ -15193,8 +14917,8 @@
  },
  {
   "id": 1302,
-  "upazila_id": 6,
-  "district_id": 6,
+  "upazila_id": null,
+  "district_id": 52,
   "name_bn": null,
   "name_en": "Kathal Khair",
   "postcode": "3127",
@@ -15738,18 +15462,6 @@
   "name_bn": null,
   "name_en": "Sylhe Sadar",
   "postcode": "3100",
-  "latitude": 24.9328,
-  "longitude": 91.8739,
-  "upazila_en": null,
-  "coordinate_precision_category_id": 357
- },
- {
-  "id": 1348,
-  "upazila_id": 77,
-  "district_id": 6,
-  "name_bn": null,
-  "name_en": "Sylhet Biman Bondar",
-  "postcode": "3102",
   "latitude": 24.9328,
   "longitude": 91.8739,
   "upazila_en": null,

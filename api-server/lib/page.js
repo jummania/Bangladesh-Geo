@@ -534,7 +534,7 @@ const fmtDec=(v,d)=>{const k=(isEn()?'en':'bn')+d;let f=_fmtDecCache.get(k);
 // (89,051 of 90,049 villages showed দেশের ০% / 0.00% before).
 const sharePct=v=>v>0&&v<0.01?'<'+fmtDec(0.01,2):fmtDec(v,2);
 const SOURCES={
- postcodes:'তথ্যসূত্র: বাংলাদেশ ডাক বিভাগ ও একডাক; অবস্থান GeoNames থেকে।',
+ postcodes:'তথ্যসূত্র: একডাক (ডাক অধিদপ্তর)।',
  thanas:'তথ্যসূত্র: NICAR অনুমোদন; মূল তালিকা বাংলা উইকিপিডিয়া।',
  'post-offices':'তথ্যসূত্র: একডাক (ডাক অধিদপ্তর)।',
  'mass-graves':'তথ্যসূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়; সহায়ক সংগ্রামের নোটবুক।',
@@ -562,7 +562,7 @@ const SOURCES={
  'bus-terminals':'তথ্যসূত্র: AllOfBD বাস ডিরেক্টরি (বেসরকারি, যাচাই সীমিত)।',
 };
 const SOURCES_EN={
- postcodes:'Source: Bangladesh Post and ekdak; locations from GeoNames.',
+ postcodes:'Source: ekdak (Bangladesh Post Office).',
  thanas:'Source: NICAR approvals; base list Bengali Wikipedia.',
  'post-offices':'Source: ekdak (Bangladesh Post Office).',
  'mass-graves':'Source: Ministry of Liberation War Affairs.',
