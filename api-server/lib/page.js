@@ -611,8 +611,8 @@ const listKind=(table,q)=>{
 function listSentence(table,total,parentRow,kind){
  const cfg=kind||TABLES[table];
  if(isEn())return parentRow?`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far in ${nm(parentRow)}:`:`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far:`;
- const where=parentRow?locative(nm(parentRow))+' ':'';
- return `${where}আমাদের কাছে থাকা বাংলাদেশের ${bnNum(total)}টি ${cfg.bn}ের তালিকা নিম্নরূপ:`;
+ const where=parentRow?nm(parentRow)+'এর ':'বাংলাদেশের ';
+ return `আমাদের কাছে থাকা ${where}${bnNum(total)}টি ${cfg.bn}ের তালিকা নিম্নরূপ:`;
 }
 // Same sentence with the parent place name linked to its detail page.
 function listSentenceHtml(table,total,parentRow,parentTable,kind){
@@ -624,9 +624,9 @@ function listSentenceHtml(table,total,parentRow,parentTable,kind){
    return `<strong>${bnNum(total)}</strong> ${total===1?cfg.en:cfg.pluralEn} listed with us so far${where}:`;
  }
  const where=parentRow&&parentTable
-   ?`<a href="${detailPath(parentTable,parentRow)}">${esc(locative(nm(parentRow)))}</a> `
-   :(parentRow?esc(locative(nm(parentRow)))+' ':'');
- return `${where}আমাদের কাছে থাকা বাংলাদেশের <strong>${bnNum(total)}টি</strong> ${cfg.bn}ের তালিকা নিম্নরূপ:`;
+   ?`<a href="${detailPath(parentTable,parentRow)}">${esc(nm(parentRow))}</a>এর `
+   :(parentRow?esc(nm(parentRow))+'এর ':'বাংলাদেশের ');
+ return `আমাদের কাছে থাকা ${where}<strong>${bnNum(total)}টি</strong> ${cfg.bn}ের তালিকা নিম্নরূপ:`;
 }
 
 function rowTotals(table,row){
