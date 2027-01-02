@@ -534,16 +534,16 @@ const fmtDec=(v,d)=>{const k=(isEn()?'en':'bn')+d;let f=_fmtDecCache.get(k);
 // (89,051 of 90,049 villages showed দেশের ০% / 0.00% before).
 const sharePct=v=>v>0&&v<0.01?'<'+fmtDec(0.01,2):fmtDec(v,2);
 const SOURCES={
- postcodes:'তথ্যসূত্র: একডাক (ডাক অধিদপ্তর)।',
+ postcodes:'তথ্যসূত্রঃ ১ঃ <a href="https://ekdak.com/">একডাক</a>',
  thanas:'তথ্যসূত্র: NICAR অনুমোদন; মূল তালিকা বাংলা উইকিপিডিয়া।',
- 'post-offices':'তথ্যসূত্র: একডাক (ডাক অধিদপ্তর)।',
+ 'post-offices':'তথ্যসূত্রঃ ১ঃ <a href="https://ekdak.com/">একডাক</a>',
  'mass-graves':'তথ্যসূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়; সহায়ক সংগ্রামের নোটবুক।',
  'tourist-places':'তথ্যসূত্র: বাংলাদেশ পর্যটন কর্পোরেশন, প্রত্নতত্ত্ব অধিদপ্তর ও Beautiful Bangladesh; সহায়ক বাংলা উইকিপিডিয়া ও উইকিভ্রমণ।',
  haors:'তথ্যসূত্র: মৎস্য অধিদপ্তর (২০২৫); সহায়ক হাওর বোর্ড Master Plan।',
  bils:'তথ্যসূত্র: DBHWD Classification of Wetlands (২০১৬)।',
  islands:'তথ্যসূত্র: PDO-ICZM/WARPO Inventory (২০০২)।',
  chars:'তথ্যসূত্র: PDO-ICZM/WARPO Inventory (২০০২)।',
- rivers:'তথ্যসূত্র: সরকারি নদ-নদীর তালিকা (১লা বৈশাখ ১৪৩২)।',
+ rivers:'তথ্যসূত্রঃ ১ঃ <a href="https://bwdb.gov.bd/">বাংলাদেশের নদ-নদীর তালিকা</a> ২ঃ <a href="https://bwdb.gov.bd/">BWDB/CEGIS খসড়া প্রতিবেদন</a>',
  'railway-stations':'তথ্যসূত্র: বাংলা উইকিপিডিয়া ও RailTrack BD।',
  airports:'তথ্যসূত্র: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB)।',
  ports:'তথ্যসূত্র: সংশ্লিষ্ট বন্দর কর্তৃপক্ষ।',
@@ -612,7 +612,7 @@ function listSentence(table,total,parentRow,kind){
  const cfg=kind||TABLES[table];
  if(isEn())return parentRow?`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far in ${nm(parentRow)}:`:`${bnNum(total)} ${total===1?cfg.en:cfg.pluralEn} listed with us so far:`;
  const where=parentRow?locative(nm(parentRow))+' ':'';
- return `${where}আমাদের কাছে তালিকাভুক্ত ${bnNum(total)}টি ${cfg.bn}:`;
+ return `${where}আমাদের কাছে থাকা বাংলাদেশের ${bnNum(total)}টি ${cfg.bn}ের তালিকা নিম্নরূপ:`;
 }
 // Same sentence with the parent place name linked to its detail page.
 function listSentenceHtml(table,total,parentRow,parentTable,kind){
@@ -626,7 +626,7 @@ function listSentenceHtml(table,total,parentRow,parentTable,kind){
  const where=parentRow&&parentTable
    ?`<a href="${detailPath(parentTable,parentRow)}">${esc(locative(nm(parentRow)))}</a> `
    :(parentRow?esc(locative(nm(parentRow)))+' ':'');
- return `${where}আমাদের কাছে তালিকাভুক্ত <strong>${bnNum(total)}টি</strong> ${cfg.bn}:`;
+ return `${where}আমাদের কাছে থাকা বাংলাদেশের <strong>${bnNum(total)}টি</strong> ${cfg.bn}ের তালিকা নিম্নরূপ:`;
 }
 
 function rowTotals(table,row){
@@ -3597,7 +3597,7 @@ module.exports=async(req,res)=>{
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
       +`${linkList(table,rows,pg,'/'+table,{...filterParams,...sortParams,...combinedState,...(q.q?{q:q.q}:{}),...(q.perPage?{perPage:q.perPage}:{})},{anchor:'table-main',sliced:rowsSliced})}${TRE}`
       +combinedHtml
-      +`<p>${esc(sourceLine(table))}</p>`
+      +`<p>${sourceLine(table)}</p>`
       +(combined?`<p>${esc(sourceLine(combined))}</p>`:'')
       +`<p>${apiLink(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{}),...(pg.page>1?{page:pg.page}:{}),...(pg.perPage!==10?{perPage:pg.perPage}:{})})}${combined?` · ${apiLink(combined,combinedApiParams,'JSON API ('+(isEn()?TABLES[combined].pluralEn:TABLES[combined].pluralBn)+')')}`:''}</p></section>`);
   }else if(Object.hasOwn(TABLES,parts[0])&&(parts.length===2||parts.length===3)){
