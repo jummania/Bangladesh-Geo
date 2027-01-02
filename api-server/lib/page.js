@@ -2844,7 +2844,12 @@ const INLINE_CHILDREN={divisions:['districts'],
  'city-corporations':['city-areas','thanas','mouzas'],
  municipalities:['municipality-areas','mouzas'],
  mouzas:['villages','city-areas','municipality-areas'],
- 'special-units':['villages'],postcodes:['post-offices'],rivers:['rivers']};
+ 'special-units':['villages'],postcodes:['post-offices'],rivers:['rivers'],
+ // Smallest areas have no child list; their tourist places are the
+ // one list worth showing inline there (Jumman, 2027-01-02: Rampura
+ // thana has Bangladesh Television Bhaban but showed no table).
+ thanas:['tourist-places'],villages:['tourist-places'],
+ 'city-areas':['tourist-places'],'municipality-areas':['tourist-places']};
 const isInlineChild=(table,t,row)=>(INLINE_CHILDREN[table]||[]).includes(t);
 // Filtered-list URL for a related category, used beside its count
 // in the detail facts: count (সম্পূর্ণ তালিকা দেখুন). The link is
@@ -3694,9 +3699,11 @@ module.exports=async(req,res)=>{
         +`</nav><h2 class="detail-title">${esc(nm(row))}${otherName&&nm(row)!==otherName?' ('+esc(otherName)+')':''}</h2>`
         +detailFacts(table,row,extraCounts,chain,describeHtml(table,row,chain))
         +detailMapPlaceholder(row,chain)
-        +(relData.length?pageSearchHtml(detailPath(table,row),
+        +((relatedHtml||q.q)?pageSearchHtml(detailPath(table,row),
           {...Object.fromEntries(Object.entries(detailParams).filter(([k])=>k!=='q'&&!k.startsWith('page')&&k!=='touristPage')),
            ...(isEn()?{lang:'en'}:{})},q.q,L('সব টেবিলে খুঁজুন…','Search all tables…')):'')
+        // No table on the page -> no search-all-tables box (Jumman,
+        // 2027-01-02); a ?q= in the URL keeps the box so it can be cleared.
         +(q.q&&relData.length&&!shownRelated
           ?`<p>${L('কিছু পাওয়া যায়নি। বানান বদলে আবার খুঁজুন।','Nothing found. Try a different spelling.')}</p>`:'')
         +relatedHtml
