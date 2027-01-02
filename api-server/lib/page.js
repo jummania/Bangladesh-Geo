@@ -3582,7 +3582,7 @@ module.exports=async(req,res)=>{
           {pageParam:'page_'+combined,sortParam:'sort_'+combined,orderParam:'order_'+combined,anchor:'table-rel-'+combined})
         +TRE:'';
     }
-    const heading=combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
+    const heading=(table==='ports'||table==='airports')?L('বন্দরসমূহ','Ports'):combined?L('পোস্ট অফিস ও পোস্টকোডসমূহ','Post Offices & Postcodes')
       :(isEn()?(kind||cfg).pluralEn:(kind||cfg).pluralBn);
     out=render({title:(combined?`${heading} — Bangladesh Geo`:title)+(pg.page>1?L(` — পৃষ্ঠা ${bnNum(pg.page)}`,` — Page ${pg.page}`):''),description:desc,canonical:SITE+'/'+table+(canonQuery?'?'+canonQuery:''),noindex:listNoindex,jsonld,tab:kind?kind.tab:TABLE_TAB[table]},
       `<section class="seo-prerender"><h2>${esc(heading)}</h2>`
