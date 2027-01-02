@@ -1667,7 +1667,7 @@ function touristFilter(params,active,activeTag){
   );
 }
 function mergedFilter(table,params,active){
- const opts=table==='education-institutions'
+ const opts=table==='ports'?[['river','নদী-বন্দর','River Ports'],['sea','সমুদ্রবন্দর','Sea Ports'],['land','স্থলবন্দর','Land Ports']]:table==='education-institutions'
   ?[['university','বিশ্ববিদ্যালয়','Universities'],['primary_school','সরকারি প্রাথমিক বিদ্যালয়','Govt. Primary School']]
   :[['medical_college','মেডিকেল কলেজ','Medical College']];
  const plain=!Object.keys(params||{}).some(k=>!['category','sort','order','lang'].includes(k));
@@ -3590,8 +3590,8 @@ module.exports=async(req,res)=>{
         combined?L('সব টেবিলে খুঁজুন…','Search all tables…'):L('এই তালিকায় খুঁজুন…','Search this list…'))
       +`${TR()}${combined?`<h3 class="section-title">${esc(isEn()?cfg.pluralEn:cfg.pluralBn)}</h3>`+sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable,kind)}</p>`,'table-main','sentence'):sectionHead(`<p>${listSentenceHtml(table,total,parentRow,parentTable,kind)}</p>`,'table-main','sentence')}`
       +(table==='tourist-places'?touristFilter({...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.type,q.tag)
-        :(table==='education-institutions'||table==='health-facilities')
-          ?mergedFilter(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})},q.category):'')
+        :(table==='education-institutions'||table==='health-facilities'||table==='ports')
+          ?mergedFilter(table,{...filterParams,...sortParams,...(q.q?{q:q.q}:{})},table==='ports'?q.type:q.category):'')
       +(isEn()
         ?`<p class="meta">Total <strong>${bnNum(total)}</strong> · Page ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · Showing ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`
         :`<p class="meta">মোট <strong>${bnNum(total)}টি</strong> · পৃষ্ঠা ${bnNum(pg.page)}/${bnNum(pg.totalPages)} · দেখানো হচ্ছে ${bnNum(total?pg.offset+1:0)}–${bnNum(Math.min(pg.offset+pg.perPage,total))}</p>`)
