@@ -692,7 +692,7 @@ function directionClause(table,row,chain,html){
  const full=!t||norm(n).includes(norm(t))?n:n+' '+t;
  const gen=full+(/া$/.test(full)?'র':'ের');
  const name=html&&par.table?`<a href="${detailPath(par.table,par.row)}">${esc(gen)}</a>`:gen;
- return dist<2?` এটি ${name} আনুমানিক মাঝামাঝি অংশে অবস্থিত।`
+ return dist<2?` এটি ${name} আনুমানিক মধ্যবর্তী অংশে অবস্থিত।`
   :` এটি ${name} আনুমানিক ${bnDirs[idx]} দিকে অবস্থিত।`;
 }
 const kindLabel=(table,row)=>{ // merged rows keep their own kind name
@@ -722,10 +722,10 @@ function describeParts(table,row,chain){
   if(row.latitude!=null&&row.longitude!=null)facts.push(`location ${row.latitude}, ${row.longitude}`);
   return [first,facts.length?facts.join(', ')+'.':''];
  }
- let first=`${nm(row)} একটি ${kind?kind[0]:cfg.bn}`;
+ let first=`${nm(row)} `;
  const flowBn=flowClause(table,row,false);
  if(flowBn)first+=flowBn;
- else if(chain.length)first+=`, যা ${chain.map(p=>parentLoc(p)).join(', ')} অবস্থিত`;
+ else if(chain.length)first+=`${[...chain].reverse().map(p=>parentLoc(p).replace(/য়$/,'ের').replace(/তে$/,'ের')).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
  first+='।'+directionClause(table,row,chain,false);
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি ${nm(prBn)}-এর শাখা নদী।`;
@@ -771,10 +771,10 @@ function describeHtml(table,row,chain){
   if(prEn)first+=` It is a distributary of <a href="${detailPath('rivers',prEn)}?lang=en">${esc(nm(prEn))}</a>.`;
   return `<p class="detail-sentence">${first}</p>`;
  }
- let first=`${esc(nm(row))} একটি ${kind?kind[0]:cfg.bn}`;
+ let first=`${esc(nm(row))} `;
  const flowBnH=flowClause(table,row,true);
  if(flowBnH)first+=flowBnH;
- else if(chain.length)first+=`, যা ${chain.map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p))}</a>`).join(', ')} অবস্থিত`;
+ else if(chain.length)first+=`${[...chain].reverse().map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p).replace(/য়$/,'ের').replace(/তে$/,'ের'))}</a>`).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
  const dirBn=directionClause(table,row,chain,true);first+='।'+(dirBn?'<br>'+dirBn.trimStart():'');
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি <a href="${detailPath('rivers',prBn)}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
