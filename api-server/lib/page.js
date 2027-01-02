@@ -534,16 +534,16 @@ const fmtDec=(v,d)=>{const k=(isEn()?'en':'bn')+d;let f=_fmtDecCache.get(k);
 // (89,051 of 90,049 villages showed দেশের ০% / 0.00% before).
 const sharePct=v=>v>0&&v<0.01?'<'+fmtDec(0.01,2):fmtDec(v,2);
 const SOURCES={
- postcodes:'তথ্যসূত্রঃ ১ঃ <a href="https://ekdak.com/">একডাক</a>',
+ postcodes:'তথ্যসূত্র: ১ঃ <a href="https://ekdak.com/">একডাক</a>',
  thanas:'তথ্যসূত্র: NICAR অনুমোদন; মূল তালিকা বাংলা উইকিপিডিয়া।',
- 'post-offices':'তথ্যসূত্রঃ ১ঃ <a href="https://ekdak.com/">একডাক</a>',
+ 'post-offices':'তথ্যসূত্র: ১ঃ <a href="https://ekdak.com/">একডাক</a>',
  'mass-graves':'তথ্যসূত্র: মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়; সহায়ক সংগ্রামের নোটবুক।',
  'tourist-places':'তথ্যসূত্র: বাংলাদেশ পর্যটন কর্পোরেশন, প্রত্নতত্ত্ব অধিদপ্তর ও Beautiful Bangladesh; সহায়ক বাংলা উইকিপিডিয়া ও উইকিভ্রমণ।',
  haors:'তথ্যসূত্র: মৎস্য অধিদপ্তর (২০২৫); সহায়ক হাওর বোর্ড Master Plan।',
  bils:'তথ্যসূত্র: DBHWD Classification of Wetlands (২০১৬)।',
  islands:'তথ্যসূত্র: PDO-ICZM/WARPO Inventory (২০০২)।',
  chars:'তথ্যসূত্র: PDO-ICZM/WARPO Inventory (২০০২)।',
- rivers:'তথ্যসূত্রঃ ১ঃ <a href="https://bwdb.gov.bd/">বাংলাদেশের নদ-নদীর তালিকা</a> ২ঃ <a href="https://bwdb.gov.bd/">BWDB/CEGIS খসড়া প্রতিবেদন</a>',
+ rivers:'তথ্যসূত্র: ১ঃ <a href="https://bwdb.gov.bd/">বাংলাদেশের নদ-নদীর তালিকা</a> ২ঃ <a href="https://bwdb.gov.bd/">BWDB/CEGIS খসড়া প্রতিবেদন</a>',
  'railway-stations':'তথ্যসূত্র: বাংলা উইকিপিডিয়া ও RailTrack BD।',
  airports:'তথ্যসূত্র: বেসামরিক বিমান চলাচল কর্তৃপক্ষ (CAAB)।',
  ports:'তথ্যসূত্র: সংশ্লিষ্ট বন্দর কর্তৃপক্ষ।',
@@ -2254,14 +2254,14 @@ function sourcesPageHtml(){
   else if(e.tables)count=e.tables.map(t=>bnNum(countOf(TABLES[t].file))).join(' + ');
   else count=bnNum(['river_divisions','river_districts','river_upazilas','haor_divisions','haor_districts','haor_upazilas','bil_divisions','bil_districts','bil_upazilas','island_divisions','island_districts','island_upazilas','char_divisions','char_districts','char_upazilas','tourist_place_divisions','tourist_place_districts','tourist_place_upazilas','education_institution_divisions','education_institution_districts','education_institution_upazilas','port_divisions','port_districts','port_upazilas','port_rivers','airport_divisions','airport_districts','airport_upazilas','railway_station_divisions','railway_station_districts','railway_station_upazilas'].reduce((a,f)=>a+countOf(f),0));
   const linkLabelEn={'বাংলাদেশের থানার তালিকা':'List of thanas in Bangladesh','সংগ্রামের নোটবুক':'Songramer Notebook'};
-  const links=(e.links||[]).map(([label,url],i)=>(en?(i+1)+': ':'১২৩৪৫৬৭৮৯'[i]+'ঃ ')+'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join(' ');
+  const links=(e.links||[]).map(([label,url],i)=>(en?(i+1)+': ':'১২৩৪৫৬৭৮৯'[i]+': ')+'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join(' ');
   const name=e.href?'<a href="'+e.href+(en?(e.href.includes('?')?'&':'?')+'lang=en':'')+'">'+esc(d.name)+'</a>'
    :e.tables?e.tables.map(t=>'<a href="/'+t+(en?'?lang=en':'')+'">'+esc(en?TABLES[t].pluralEn:TABLES[t].pluralBn)+'</a>').join(', '):esc(d.name);
   // Public /sources shows only where the data came from (dataset, count,
   // source, year, links). Field lists, limits and update steps stay in the
   // internal runbook docs/SOURCES.md (Jumman, 2026-12-27).
   return '<li><strong>'+name+'</strong> ('+count+')<br>'
-   +(en?'Source: ':'তথ্যসূত্রঃ ')+(links||esc(d.src))+'</li>';
+   +(en?'Source: ':'তথ্যসূত্র: ')+(links||esc(d.src))+'</li>';
  }).join('');
  return '<section class="seo-prerender sources-page"><h2>'+(en?'Sources':'তথ্যসূত্র')+'</h2>'
   +'<p>'+(en?'Where each Bangladesh Geo list came from.'
