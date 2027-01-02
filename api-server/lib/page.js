@@ -1175,20 +1175,23 @@ function analysisHtml(q){
 }
 // All useful Excel/API fields, shown once as a structured table:
 // population breakdown first, then the remaining fields.
-let thanaPostcodeMap=null;
-function thanaPostcodes(tid){
- if(!thanaPostcodeMap){thanaPostcodeMap=new Map();
+let areaPostcodeMaps=null;
+function areaPostcodes(kind,id){
+ if(!areaPostcodeMaps){areaPostcodeMaps={thana:new Map(),upazila:new Map()};
   const pc=new Map(dataStore.lightRows('postcodes',['id','postcode']).map(r=>[r.id,r.postcode]));
-  for(const o of dataStore.lightRows('post_offices',['thana_id','postcode_id'])){
-   if(!o.thana_id||!o.postcode_id||!pc.has(o.postcode_id))continue;
-   if(!thanaPostcodeMap.has(o.thana_id))thanaPostcodeMap.set(o.thana_id,new Map());
-   thanaPostcodeMap.get(o.thana_id).set(o.postcode_id,pc.get(o.postcode_id));}
-  for(const [k,m] of thanaPostcodeMap)
-   thanaPostcodeMap.set(k,[...m].map(([id,postcode])=>({id,postcode})).sort((a,b)=>a.postcode<b.postcode?-1:1));}
- return thanaPostcodeMap.get(tid)||[];}
+  for(const o of dataStore.lightRows('post_offices',['thana_id','upazila_id','postcode_id'])){
+   if(!o.postcode_id||!pc.has(o.postcode_id))continue;
+   for(const [kind,key] of [['thana',o.thana_id],['upazila',o.upazila_id]]){
+    if(!key)continue;
+    if(!areaPostcodeMaps[kind].has(key))areaPostcodeMaps[kind].set(key,new Map());
+    areaPostcodeMaps[kind].get(key).set(o.postcode_id,pc.get(o.postcode_id));}}
+  for(const kind of ['thana','upazila'])
+   for(const [k,m] of areaPostcodeMaps[kind])
+    areaPostcodeMaps[kind].set(k,[...m].map(([id,postcode])=>({id,postcode})).sort((a,b)=>a.postcode<b.postcode?-1:1));}
+ return areaPostcodeMaps[kind].get(id)||[];}
 function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  const items=[];
- const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','থানার পোস্টকোড':'Thana postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','বিশেষ':'Special','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','কোড':'Code','শয্যা':'Beds','সংস্থা':'Agency','সরকারি':'Government','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','বন্ধ':'Closed','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','অবস্থার অর্থ':'What this means','ধরনের অর্থ':'What this means','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)','ওয়েবসাইট':'Website','ট্র্যাক':'Tracks','প্রবাহিত বিভাগ':'Divisions it flows through','অবস্থিত বিভাগ':'Divisions','অবস্থিত ইউনিয়ন':'Unions','অবস্থিত থানা':'Thanas','অবস্থিত পৌরসভা':'Municipalities','আসন':'Seats','আবিষ্কার':'Discovered','নিবন্ধিত নাম':'Registered name','নিবন্ধন নং':'Registration no.','আবেদন':'Application','সনদ':'Certificate','WMO কোড':'WMO code','শিক্ষক':'Teachers','শিক্ষার্থী':'Students','ক্লাস্টার':'Cluster','স্তর':'Level','পরিচালনা':'Management','এমপিওভুক্ত':'MPO','ডাকঘর':'Post office','পূর্বনাম':'Former name','জ্বালানি':'Fuel','মালিক/পরিচালক':'Owner/Operator','মালিকানা':'Ownership','স্থাপিত ক্ষমতা':'Installed capacity','ক্ষমতা (মেগাওয়াট)':'Capacity (MW)','চান্দিনা ভিটির সংখ্যা':'Chandina viti count','যোগাযোগ নম্বর':'Contact number','শ্রেণি':'Category','বিশ্ববিদ্যালয়ের ধরন':'University type','প্রাথমিক বিদ্যালয়ের ধরন':'Primary school type','মেডিকেল কলেজের ধরন':'Medical college type','চরের ধরন':'Char type','খণ্ড':'Segments','প্রকৃতির ধরন':'Nature kind','বনের ধরন':'Forest type','প্রধান কার্যালয়':'Head office','ব্যাংক':'Bank','ব্যাংক কোড':'Bank code','শাখা কোড':'Branch code'};
+ const LABEL_EN={'মোট জনসংখ্যা':'Total population','জনসংখ্যা':'Population','পুরুষ':'Male','নারী':'Female','হিজড়া':'Hijra','খানা':'Households','পোস্টকোড':'Postcode','থানার পোস্টকোড':'Thana postcode','উপজেলার পোস্টকোড':'Upazila postcode','গঠিত':'Formed','অবস্থান':'Location','ধরন':'Type','বিশেষ':'Special','ওয়ার্ড':'Ward','ওয়ার্ড কোড':'Ward code','থানা':'Thana','থানা কোড':'Thana code','মৌজা':'Mauza','মৌজা কোড':'Mauza code','গ্রাম কোড':'Village code','BBS কোড':'BBS code','অবস্থান (বিবরণ)':'Location (description)','জনসংখ্যার অবস্থান':'Rank by population','আয়তন':'Area','প্রতিষ্ঠিত':'Established','উচ্চতা':'Height','দৈর্ঘ্য':'Length','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','স্থানীয় নাম':'Local name','মূল নদী':'Parent river','শাখা নদী':'Distributaries','প্রবাহিত জেলা':'Districts it flows through','প্রবাহিত উপজেলা':'Upazilas it flows through','অবস্থিত জেলা':'District','অবস্থিত উপজেলা':'Upazila','ঠিকানা':'Address','রেললাইন':'Railway line','স্টেশন কোড':'Station code','কোড':'Code','শয্যা':'Beds','সংস্থা':'Agency','সরকারি':'Government','ট্রেন চলাচল':'Trains','আগের স্টেশন':'Previous station','পরের স্টেশন':'Next station','চালু':'Opened','বন্ধ':'Closed','প্ল্যাটফর্ম':'Platforms','পার্কিং':'Parking','সাইকেল সুবিধা':'Bicycle facility','প্রতিবন্ধী প্রবেশাধিকার':'Disabled access','পরিচালক':'Operator','IATA কোড':'IATA code','ICAO কোড':'ICAO code','রানওয়ে':'Runway','উচ্চতা (সমুদ্রপৃষ্ঠ)':'Elevation','ঘোষণার তারিখ':'Declaration date','কর্তৃপক্ষ':'Authority','নদী':'River','অবস্থা':'Status','অবস্থার অর্থ':'What this means','ধরনের অর্থ':'What this means','বাপাউবো জোন':'BWDB zone','সীমান্ত নদী':'Border river','প্রবাহ':'Flow','তারিখ':'Date','দাগ নম্বর':'Dag no.','খতিয়ান নম্বর':'Khatian no.','জেলা (সূত্র অনুযায়ী)':'District (according to source)','উপজেলা (সূত্র অনুযায়ী)':'Upazila (according to source)','গ্রাম (সূত্র অনুযায়ী)':'Village (according to source)','ওয়েবসাইট':'Website','ট্র্যাক':'Tracks','প্রবাহিত বিভাগ':'Divisions it flows through','অবস্থিত বিভাগ':'Divisions','অবস্থিত ইউনিয়ন':'Unions','অবস্থিত থানা':'Thanas','অবস্থিত পৌরসভা':'Municipalities','আসন':'Seats','আবিষ্কার':'Discovered','নিবন্ধিত নাম':'Registered name','নিবন্ধন নং':'Registration no.','আবেদন':'Application','সনদ':'Certificate','WMO কোড':'WMO code','শিক্ষক':'Teachers','শিক্ষার্থী':'Students','ক্লাস্টার':'Cluster','স্তর':'Level','পরিচালনা':'Management','এমপিওভুক্ত':'MPO','ডাকঘর':'Post office','পূর্বনাম':'Former name','জ্বালানি':'Fuel','মালিক/পরিচালক':'Owner/Operator','মালিকানা':'Ownership','স্থাপিত ক্ষমতা':'Installed capacity','ক্ষমতা (মেগাওয়াট)':'Capacity (MW)','চান্দিনা ভিটির সংখ্যা':'Chandina viti count','যোগাযোগ নম্বর':'Contact number','শ্রেণি':'Category','বিশ্ববিদ্যালয়ের ধরন':'University type','প্রাথমিক বিদ্যালয়ের ধরন':'Primary school type','মেডিকেল কলেজের ধরন':'Medical college type','চরের ধরন':'Char type','খণ্ড':'Segments','প্রকৃতির ধরন':'Nature kind','বনের ধরন':'Forest type','প্রধান কার্যালয়':'Head office','ব্যাংক':'Bank','ব্যাংক কোড':'Bank code','শাখা কোড':'Branch code'};
  const fmtVal=v=>{ // never raw JSON/object/array/boolean in UI facts
    if(Array.isArray(v))return v.map(fmtVal).filter(Boolean).join(', ');
    if(typeof v==='boolean')return v?L('হ্যাঁ','Yes'):L('না','No');
@@ -1231,13 +1234,21 @@ function detailFacts(table,row,extraCounts,chain,sentenceHtml){
  // Area postcode (Jumman, 2027-01-02): a postcode is a post office's
  // service code, not an administrative boundary, so a thana/city area
  // shows the distinct codes of the post offices in its thana (Badda
- // thana: all three offices 1212), each clickable. Derived at render
- // from post_offices.thana_id + postcode_id, nothing stored, no guess:
+ // thana: all three offices 1212), each clickable. Villages/unions/
+ // municipality areas follow the ID parent chain to their upazila and
+ // show that upazila's codes, labelled as such (Talshahar village:
+ // Ashuganj codes 3400-3403, its own office 3401 among them). Derived
+ // at render from post_offices parent ids + postcode_id, nothing stored:
  // 471 of 558 thanas with offices have more than one code, all listed.
- if(table==='thanas'||table==='city-areas'){
-  const tid=table==='thanas'?row.id:cityThanaId(row);
-  const codes=tid?thanaPostcodes(tid):[];
-  if(codes.length)addHtml(table==='thanas'?'পোস্টকোড':'থানার পোস্টকোড',
+ {let kind=null,pid=null,label='পোস্টকোড';
+  if(table==='thanas'){kind='thana';pid=row.id;}
+  else if(table==='city-areas'){kind='thana';pid=cityThanaId(row);label='থানার পোস্টকোড';}
+  else if(table==='upazilas'){kind='upazila';pid=row.id;}
+  else if(table==='unions'||table==='municipalities'){kind='upazila';pid=row.upazila_id;label='উপজেলার পোস্টকোড';}
+  else if(table==='villages'&&row.union_id){kind='upazila';pid=byId('unions',row.union_id)?.upazila_id;label='উপজেলার পোস্টকোড';}
+  else if(table==='municipality-areas'&&row.municipality_id){kind='upazila';pid=byId('municipalities',row.municipality_id)?.upazila_id;label='উপজেলার পোস্টকোড';}
+  const codes=kind&&pid?areaPostcodes(kind,pid):[];
+  if(codes.length)addHtml(label,
    codes.map(c=>`<a href="${detailPathById('postcodes',c.id)}${langQ()}">${esc(c.postcode)}</a>`).join(', '));}
  if(row.upazila_en&&!row.upazila_id)add('উপজেলা (সূত্র অনুযায়ী)',row.upazila_en);
  if(row.formed_year)addHtml('গঠিত',filterCell(table,'formed_year',row.formed_year,isEn()?`in ${bnYear(row.formed_year)}`:`${bnYear(row.formed_year)} সালে`));
@@ -2045,7 +2056,7 @@ function dataTable(table,rows,pg,basePath,params,opts){
   +(table==='ports'?th(L('নদী','River'),'river'):'')
   +(showArea(table)?th(nearestParentLabel(table),'nearest_parent'):'')
   +(NO_POP.has(table)||table==='mouzas'?'':th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'))
-  +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode','থানার পোস্টকোড':'Thana postcode','মূল নদী':'Parent River','প্রবাহিত উপজেলা':'Flowing Upazilas','দৈর্ঘ্য (কিমি)':'Length (km)','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','আয়তন (হেক্টর)':'Area (hectares)','উচ্চতা (মিটার)':'Height (m)','স্টেশন কোড':'Station code','কোড':'Code','শয্যা':'Beds','সংস্থা':'Agency','সরকারি':'Government','অবস্থা':'Status','প্রতিষ্ঠিত':'Established','আসন':'Seats','আবিষ্কার':'Discovered','নিবন্ধন নং':'Registration no.','আবেদন':'Application','আয়তন (একর)':'Area (acres)','শিক্ষক':'Teachers','শিক্ষার্থী':'Students','স্তর':'Level','জ্বালানি':'Fuel','মালিক/পরিচালক':'Owner/Operator','মালিকানা':'Ownership','ক্ষমতা (মেগাওয়াট)':'Capacity (MW)','আয়তন (একর)':'Area (acres)'}[label]||label):label,key)).join('')
+  +cols.map(([label,,key])=>th(isEn()?({'গঠিত বছর':'Formed year','উপজেলা':'Upazila','জেলা':'District','বিভাগ':'Division','মৌজা':'Mauza','ওয়ার্ড':'Ward','ধরন':'Type','ইউনিয়ন':'Union','থানা':'Thana','সিটি কর্পোরেশন':'City Corporation','পৌরসভা':'Municipality','অবস্থান':'Location','পোস্টকোড':'Postcode','থানার পোস্টকোড':'Thana postcode','উপজেলার পোস্টকোড':'Upazila postcode','মূল নদী':'Parent River','প্রবাহিত উপজেলা':'Flowing Upazilas','দৈর্ঘ্য (কিমি)':'Length (km)','উৎস মুখ':'Source mouth','পতিত মুখ':'Outfall mouth','আয়তন (হেক্টর)':'Area (hectares)','উচ্চতা (মিটার)':'Height (m)','স্টেশন কোড':'Station code','কোড':'Code','শয্যা':'Beds','সংস্থা':'Agency','সরকারি':'Government','অবস্থা':'Status','প্রতিষ্ঠিত':'Established','আসন':'Seats','আবিষ্কার':'Discovered','নিবন্ধন নং':'Registration no.','আবেদন':'Application','আয়তন (একর)':'Area (acres)','শিক্ষক':'Teachers','শিক্ষার্থী':'Students','স্তর':'Level','জ্বালানি':'Fuel','মালিক/পরিচালক':'Owner/Operator','মালিকানা':'Ownership','ক্ষমতা (মেগাওয়াট)':'Capacity (MW)','আয়তন (একর)':'Area (acres)'}[label]||label):label,key)).join('')
   +(table==='mouzas'?th(L('জনসংখ্যা','Population'),'population')+th(L('খানা','Households'),'households'):'')
   +`</tr></thead>`
   +`<tbody>${body}</tbody></table></div>`
