@@ -2254,7 +2254,7 @@ function sourcesPageHtml(){
   else if(e.tables)count=e.tables.map(t=>bnNum(countOf(TABLES[t].file))).join(' + ');
   else count=bnNum(['river_divisions','river_districts','river_upazilas','haor_divisions','haor_districts','haor_upazilas','bil_divisions','bil_districts','bil_upazilas','island_divisions','island_districts','island_upazilas','char_divisions','char_districts','char_upazilas','tourist_place_divisions','tourist_place_districts','tourist_place_upazilas','education_institution_divisions','education_institution_districts','education_institution_upazilas','port_divisions','port_districts','port_upazilas','port_rivers','airport_divisions','airport_districts','airport_upazilas','railway_station_divisions','railway_station_districts','railway_station_upazilas'].reduce((a,f)=>a+countOf(f),0));
   const linkLabelEn={'বাংলাদেশের থানার তালিকা':'List of thanas in Bangladesh','সংগ্রামের নোটবুক':'Songramer Notebook'};
-  const links=(e.links||[]).map(([label,url],i)=>(en?(i+1)+': ':'১২৩৪৫৬৭৮৯'[i]+': ')+'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join(' ');
+  const links=(e.links||[]).map(([label,url],i)=>(en?(i+1)+': ':'১২৩৪৫৬৭৮৯'[i]+': ')+'<a href="'+url+'" target="_blank" rel="noopener">'+esc(en?(linkLabelEn[label]||label):label)+'</a>').join('<br>');
   const name=e.href?'<a href="'+e.href+(en?(e.href.includes('?')?'&':'?')+'lang=en':'')+'">'+esc(d.name)+'</a>'
    :e.tables?e.tables.map(t=>'<a href="/'+t+(en?'?lang=en':'')+'">'+esc(en?TABLES[t].pluralEn:TABLES[t].pluralBn)+'</a>').join(', '):esc(d.name);
   // Public /sources shows only where the data came from (dataset, count,
