@@ -2261,7 +2261,7 @@ function sourcesPageHtml(){
   // source, year, links). Field lists, limits and update steps stay in the
   // internal runbook docs/SOURCES.md (Jumman, 2026-12-27).
   return '<li><strong>'+name+'</strong> ('+count+')<br>'
-   +(en?'Source: ':'তথ্যসূত্র: ')+(links||esc(d.src))+'</li>';
+   +(links||esc(d.src))+'</li>';
  }).join('');
  return '<section class="seo-prerender sources-page"><h2>'+(en?'Sources':'তথ্যসূত্র')+'</h2>'
   +'<p>'+(en?'Where each Bangladesh Geo list came from.'
