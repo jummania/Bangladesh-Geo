@@ -592,6 +592,7 @@ const SOURCES_EN={
 const sourceLine=t=>isEn()?(SOURCES_EN[t]||'Source: Population and Housing Census 2022, Bangladesh Bureau of Statistics (BBS); Bengali names from the BBS geocode list.')
  :(SOURCES[t]||'তথ্যসূত্র: জনশুমারি ও গৃহগণনা ২০২২, বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS); বাংলা নাম BBS জিওকোড তালিকা থেকে।');
 const locative=name=>{name=String(name||'');return /া$/.test(name)?name+'য়':/[িীুূৃেৈোৌ]$/.test(name)?name+'তে':name+'ে';};
+const genitive=n=>/[ািীুূেৈোৌয়]$/.test(n)?n+'র':n+'ের';
 const parentLoc=p=>{const n=String(nm(p.row)).split(',')[0].trim(),t=TABLES[p.table].bn;const norm=x=>x.replace(/\u09df/g,'\u09af\u09bc');return locative(norm(n).includes(norm(t))?n:n+' '+t);};
 // Human sentence: "চতুল ইউনিয়নে আমাদের কাছে তালিকাভুক্ত ২৪টি গ্রাম:" / "আমাদের কাছে তালিকাভুক্ত ১,৪১৫টি নদী:"
 const listKind=(table,q)=>{
@@ -725,7 +726,7 @@ function describeParts(table,row,chain){
  let first=`${nm(row)} `;
  const flowBn=flowClause(table,row,false);
  if(flowBn)first+=flowBn;
- else if(chain.length)first+=`${[...chain].reverse().map(p=>parentLoc(p).replace(/য়$/,'ের').replace(/তে$/,'ের')).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
+ else if(chain.length)first+=`${[...chain].reverse().map(p=>genitive(parentLoc(p).replace(/য়$/,'').replace(/তে$/,''))).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
  first+='।'+directionClause(table,row,chain,false);
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি ${nm(prBn)}-এর শাখা নদী।`;
@@ -774,7 +775,7 @@ function describeHtml(table,row,chain){
  let first=`${esc(nm(row))} `;
  const flowBnH=flowClause(table,row,true);
  if(flowBnH)first+=flowBnH;
- else if(chain.length)first+=`${[...chain].reverse().map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(parentLoc(p).replace(/য়$/,'ের').replace(/তে$/,'ের'))}</a>`).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
+ else if(chain.length)first+=`${[...chain].reverse().map(p=>`<a href="${detailPath(p.table,p.row)}">${esc(genitive(parentLoc(p).replace(/য়$/,'').replace(/তে$/,'')))}</a>`).join(' ')} অবস্থিত একটি ${kind?kind[0]:cfg.bn}`;
  const dirBn=directionClause(table,row,chain,true);first+='।'+(dirBn?'<br>'+dirBn.trimStart():'');
  const prBn=table==='rivers'?byId('rivers',row.parent_river_id):null;
  if(prBn)first+=` এটি <a href="${detailPath('rivers',prBn)}">${esc(nm(prBn))}</a>-এর শাখা নদী।`;
